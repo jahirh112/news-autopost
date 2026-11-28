@@ -4,7 +4,7 @@
 dailysangram.com  ->  Gemini (রিরাইট)  ->  Facebook Page
 
 Secrets (GitHub Actions থেকে আসে):
-  1518062634713902, EAGnTBmKHke8BTC984scFspeZCnDIBmZCfSlBzBVqzl3foRA4H86BHC0Pa4UPg9BNJpaZAR40QTR0kSdOZAZCJSqeZCjUZAd0eyPfqZAMscgoD0YZAsaseSEh51pW7EZAsEeftUdUOEI8UHF3UR5Vt2jHUyInLAxhJMex8mLfLHjjKt2gwgiZADsja53zewwLB5nDGA9wPtf, AQ.Ab8RN6KEs_RY533tE1uSZEt0SiXVRNNthZlnopjWURiPBCRXeA
+  FB_PAGE_ID, FB_PAGE_TOKEN, AI_API_KEY
 """
 import itertools
 import json
