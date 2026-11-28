@@ -1,0 +1,49 @@
+name: autopost
+
+on:
+  schedule:
+    # প্রতি ৩০ মিনিটে। প্রাইভেট রিপোজিটরির ফ্রি মিনিটের মধ্যে থাকার জন্য এর চেয়ে ঘন করবেন না।
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = শুধু দেখাবে, ফেসবুকে পোস্ট করবে না। 0 = আসল পোস্ট"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DRY_RUN: ${{ inputs.dry_run || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Run autopost
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+        run: python autopost.py
+
+      - name: Save state
+        if: always() && env.DRY_RUN != '1'
+        run: |
+          git config user.name "autopost-bot"
+          git config user.email "autopost-bot@users.noreply.github.com"
+          git add posted.json || true
+          git diff --cached --quiet || (git commit -m "update state" && git push)
