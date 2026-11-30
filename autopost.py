@@ -20,25 +20,42 @@ import requests
 from bs4 import BeautifulSoup
 
 # ------------------------- সেটিংস (এখানে বদলাতে পারবেন) -------------------------
-BASE = "https://dailysangram.com"
-# bangladesh = দেশ, international = আন্তর্জাতিক, sports = খেলা, economy = অর্থনীতি
-CATEGORIES = ["bangladesh", "international", "sports", "economy"]
-# এই পথের খবর পোস্ট হবে না। রাজনীতির খবরও পোস্ট করতে চাইলে লাইনটা [] করে দিন।
-SKIP_PATHS = ["/bangladesh/politics/"]
+# প্রতিটা সাইটের জন্য একটা করে ব্লক। নতুন সাইট যোগ করতে নিচের ব্লক কপি করে বদলে নিন।
+#   id           : ছোট ইংরেজি নাম (একবার দিলে আর বদলাবেন না)
+#   name         : ক্যাপশনের শেষে "সূত্র: ..." এ যে নাম বসবে
+#   pages        : যেসব পেজে খবরের লিংকের তালিকা আছে
+#   link_re      : খবরের লিংক চেনার নিয়ম (regex)
+#   skip_paths   : লিংকে এই অংশ থাকলে পোস্ট হবে না (যেমন রাজনীতির পথ)
+SOURCES = [
+    {
+        "id": "dailysangram",
+        "name": "দৈনিক সংগ্রাম",
+        "trailing_slash": True,
+        # bangladesh = দেশ, international = আন্তর্জাতিক, sports = খেলা, economy = অর্থনীতি
+        "pages": [f"https://dailysangram.com/{c}/" for c in ("bangladesh", "international", "sports", "economy")],
+        "link_re": r"https://dailysangram\.com/(?:bangladesh|international|sports|economy)(?:/[a-z0-9\-]+)*/[A-Za-z0-9]{12,16}/",
+        "skip_paths": ["/bangladesh/politics/"],  # রাজনীতিও চাইলে [] করে দিন
+    },
+    {
+        "id": "mzamin",
+        "name": "মানবজমিন",
+        "trailing_slash": False,
+        # দেশ-বিদেশ, বাংলারজমিন (দেশ), বিশ্বজমিন (আন্তর্জাতিক), খেলা, অর্থ-বাণিজ্য। রাজনীতি পেজ ইচ্ছা করেই বাদ।
+        "pages": ["https://www.mzamin.com/category/" + c
+                  for c in ("দেশ-বিদেশ", "বাংলারজমিন", "বিশ্বজমিন", "খেলা", "অর্থ-বাণিজ্য")],
+        "link_re": r"https://www\.mzamin\.com/article/\d+",
+        "skip_paths": [],
+    },
+]
 MAX_POSTS_PER_RUN = 2      # প্রতি রানে সর্বোচ্চ কয়টা পোস্ট
 MAX_POSTS_PER_DAY = 25     # ২৪ ঘণ্টায় সর্বোচ্চ কয়টা পোস্ট
 DEFAULT_MODEL = "gemini-3.1-flash-lite"
 FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite"]
 GRAPH_VERSION = "v27.0"
-SOURCE_NAME = "দৈনিক সংগ্রাম"
 # --------------------------------------------------------------------------------
 
 UA = "Mozilla/5.0 (compatible; DeshchitraBot/1.0)"
 STATE_FILE = Path("posted.json")
-ID_PART = r"[A-Za-z0-9]{12,16}"
-LINK_RE = re.compile(
-    r"https://dailysangram\.com/(?:%s)(?:/[a-z0-9\-]+)*/%s/" % ("|".join(CATEGORIES), ID_PART)
-)
 # এই কোডগুলো এলে বুঝতে হবে টোকেন/পারমিশনে সমস্যা, তাই আর পোস্টের চেষ্টা হবে না
 FB_STOP_CODES = {10, 102, 190, 200, 368}
 
@@ -64,21 +81,34 @@ def get(url):
     return r
 
 
-def article_links(category):
-    """একটি ক্যাটাগরি পেজ থেকে খবরের লিংক বের করে (পেজে যে ক্রমে আছে সেই ক্রমে)।"""
-    soup = BeautifulSoup(get(f"{BASE}/{category}/").text, "html.parser")
-    links = []
-    for a in soup.find_all("a", href=True):
-        u = urljoin(BASE + "/", a["href"]).split("#")[0].split("?")[0]
-        if not u.endswith("/"):
-            u += "/"
-        if LINK_RE.fullmatch(u) and u not in links:
-            links.append(u)
-    return links
+def canon(u, src):
+    u = u.split("#")[0].split("?")[0]
+    return (u.rstrip("/") + "/") if src.get("trailing_slash") else u.rstrip("/")
+
+
+def collect_links(src):
+    """সাইটের প্রতিটা পেজ থেকে খবরের লিংক বের করে। পেজ অনুযায়ী আলাদা তালিকা ফেরত দেয়।"""
+    pattern = re.compile(src["link_re"])
+    result = []
+    for page in src["pages"]:
+        links = []
+        try:
+            soup = BeautifulSoup(get(page).text, "html.parser")
+            for a in soup.find_all("a", href=True):
+                u = canon(urljoin(page, a["href"]), src)
+                if pattern.fullmatch(u) and u not in links:
+                    links.append(u)
+        except Exception as e:
+            print(f"  ✘ {page} আনা যায়নি: {e}")
+        else:
+            warn = "  ← ০টি! সাইট ব্লক করছে বা কাঠামো বদলেছে?" if not links else ""
+            print(f"  {page}: {len(links)}টি লিংক{warn}")
+        result.append(links)
+    return result
 
 
 def interleave(lists):
-    """চার ক্যাটাগরি থেকে পালা করে লিংক নেয়, যাতে পেজে সব বিষয় মিশে থাকে।"""
+    """সব পেজ থেকে পালা করে লিংক নেয়, যাতে সাইট ও বিষয় মিশে থাকে।"""
     result, seen = [], set()
     for group in itertools.zip_longest(*lists):
         for u in group:
@@ -86,6 +116,24 @@ def interleave(lists):
                 seen.add(u)
                 result.append(u)
     return result
+
+
+def _words(text):
+    return {w for w in re.findall(r"[\u0980-\u09FFa-zA-Z0-9]+", text) if len(w) >= 3}
+
+
+def is_duplicate(title, recent_titles):
+    """একই খবর অন্য সাইট থেকে আগেই পোস্ট হয়েছে কি না, শিরোনামের শব্দ মিলিয়ে আন্দাজ করে।
+    কমপক্ষে ৩টা শব্দ মিলতে হবে এবং ছোট শিরোনামের অর্ধেক বা বেশি শব্দ মিলতে হবে। নিখুঁত নয়।"""
+    wa = _words(title)
+    if len(wa) < 3:
+        return False
+    for other in recent_titles:
+        wb = _words(other)
+        common = len(wa & wb)
+        if common >= 3 and common / min(len(wa), len(wb)) >= 0.5:
+            return True
+    return False
 
 
 def read_article(url):
@@ -184,18 +232,34 @@ def main():
         sys.exit("FB_PAGE_ID বা FB_PAGE_TOKEN secret পাওয়া যায়নি।")
 
     state, first_run = load_state()
+    state.setdefault("titles", [])
     seen = set(state["seen"])
     now = datetime.now(timezone.utc)
 
-    lists = []
-    for cat in CATEGORIES:
-        try:
-            lists.append(article_links(cat))
-        except Exception as e:  # একটা ক্যাটাগরি ফেল করলে বাকিগুলো চলবে
-            print(f"{cat} পেজ আনা যায়নি: {e}")
+    # যেসব সাইট আগে কখনো চালানো হয়নি, প্রথম রানে সেগুলোর পুরোনো খবর শুধু "দেখা হয়েছে" ধরা হয়
+    seeded = set(state.get("seeded", []))
+    if not first_run and "seeded" not in state:
+        seeded = {"dailysangram"}  # আগের সংস্করণের স্টেট
+    new_sources = [] if first_run else [s["id"] for s in SOURCES if s["id"] not in seeded]
+
+    lists, src_of = [], {}
+    for src in SOURCES:
+        print(f"\n{src['name']}:")
+        for links in collect_links(src):
+            lists.append(links)
+            for u in links:
+                src_of.setdefault(u, src)
+
     candidates = [u for u in interleave(lists) if u not in seen]
-    postable = [u for u in candidates if not any(p in u for p in SKIP_PATHS)]
-    print(f"নতুন লিংক: {len(candidates)}, পোস্টযোগ্য: {len(postable)}, ড্রাই রান: {dry}")
+    seed_urls = [u for u in candidates if src_of[u]["id"] in new_sources]
+    postable = [
+        u for u in candidates
+        if src_of[u]["id"] not in new_sources
+        and not any(p in u for p in src_of[u].get("skip_paths", []))
+    ]
+    print(f"\nনতুন লিংক: {len(candidates)}, পোস্টযোগ্য: {len(postable)}, ড্রাই রান: {dry}")
+    if new_sources:
+        print(f"নতুন সাইট {new_sources}: এই রানে শুধু দেখা হবে, পোস্ট হবে না ({len(seed_urls)}টি লিংক)।")
 
     if first_run and not candidates:
         print("কোনো লিংক পাওয়া যায়নি, স্টেট তৈরি করছি না।")
@@ -208,15 +272,20 @@ def main():
     if first_run:
         print("প্রথম রান: সবচেয়ে ওপরের ১টা খবর পোস্ট হবে, বাকিগুলো দেখা হয়েছে ধরা হবে।")
 
+    recent_titles = list(state["titles"])
     posted = 0
     for url in postable:
         if posted >= limit:
             break
-        print(f"\n→ {url}")
+        src = src_of[url]
+        print(f"\n→ [{src['name']}] {url}")
         try:
             title, desc, body = read_article(url)
             if len(desc) + len(body) < 80:
                 print("  খবরের লেখা খুব কম, বাদ")
+                continue
+            if is_duplicate(title, recent_titles):
+                print("  একই খবর আগেই পোস্ট হয়েছে মনে হচ্ছে, বাদ:", title)
                 continue
             caption = rewrite(title, desc, body, api_key)
         except Exception as e:
@@ -226,13 +295,16 @@ def main():
             print("  ক্যাপশন তৈরি হয়নি (SKIP), বাদ")
             continue
 
-        message = f"{caption}\n\nসূত্র: {SOURCE_NAME}"
+        message = f"{caption}\n\nসূত্র: {src['name']}"
         print("  ক্যাপশন:\n" + "\n".join("    " + line for line in message.splitlines()))
         if dry:
             posted += 1
+            recent_titles.append(title)
             continue
         if post_to_facebook(message, url, page_id, token):
             posted += 1
+            recent_titles.append(title)
+            state["titles"] = recent_titles[-300:]
             state["posts"].append({"url": url, "time": datetime.now(timezone.utc).isoformat()})
             state["seen"].append(url)
             save_state(state)  # প্রতিটা সফল পোস্টের পরেই সেভ, যাতে ডুপ্লিকেট না হয়
@@ -242,6 +314,7 @@ def main():
         for u in candidates:  # এই রানে যা দেখা হলো, পরের রানে আর ধরা হবে না
             if u not in state["seen"]:
                 state["seen"].append(u)
+        state["seeded"] = sorted({s["id"] for s in SOURCES} if first_run else seeded | set(new_sources))
         save_state(state)
     print(f"\nশেষ। এই রানে পোস্ট: {posted}")
 
