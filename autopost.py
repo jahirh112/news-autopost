@@ -47,8 +47,10 @@ SOURCES = [
         "skip_paths": [],
     },
 ]
-MAX_POSTS_PER_RUN = 2      # প্রতি রানে সর্বোচ্চ কয়টা পোস্ট
-MAX_POSTS_PER_DAY = 25     # ২৪ ঘণ্টায় সর্বোচ্চ কয়টা পোস্ট
+# সীমা: ফেসবুক ঘনঘন বেশি পোস্টকে স্প্যাম ধরতে পারে, তাই এগুলো একটা নিরাপত্তা-বেড়া।
+# বাড়াতে বা কমাতে নিচের সংখ্যা বদলান (অথবা workflow-তে MAX_POSTS_PER_RUN / MAX_POSTS_PER_DAY দিন)।
+MAX_POSTS_PER_RUN = int(os.getenv("MAX_POSTS_PER_RUN") or 10)    # প্রতি রানে সর্বোচ্চ কয়টা পোস্ট
+MAX_POSTS_PER_DAY = int(os.getenv("MAX_POSTS_PER_DAY") or 300)   # ২৪ ঘণ্টায় সর্বোচ্চ কয়টা পোস্ট
 DEFAULT_MODEL = "gemini-3.1-flash-lite"
 FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite"]
 GRAPH_VERSION = "v27.0"
@@ -189,6 +191,39 @@ def rewrite(title, desc, body, api_key):
 
 
 # ------------------------------------ Facebook ------------------------------------
+def graph_get(path, **params):
+    r = requests.get(f"https://graph.facebook.com/{GRAPH_VERSION}/{path}", params=params, timeout=30)
+    try:
+        return r.status_code, r.json()
+    except ValueError:
+        return r.status_code, {}
+
+
+def resolve_page_token(page_id, token):
+    """User বা System User টোকেন দিলে তা থেকে পেজ টোকেন বের করে নেয়। পেজ টোকেন হলে যেমন আছে তেমনই রাখে।"""
+    code, data = graph_get(page_id, fields="access_token", access_token=token)
+    if code == 200 and data.get("access_token"):
+        return data["access_token"]
+    return token
+
+
+def diagnose_token(token):
+    """টোকেন নষ্ট হলে লগে কারণ দেখায়। টোকেনের মান কখনো প্রিন্ট হয় না।"""
+    def ts(v):
+        return "Never" if not v else datetime.fromtimestamp(v, timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+    _, data = graph_get("debug_token", input_token=token, access_token=token)
+    d = data.get("data") or {}
+    if not d:
+        print("  টোকেন যাচাই: ফেসবুক টোকেনটাকেই অচল বলছে:", (data.get("error") or {}).get("message"))
+        return
+    print("  টোকেন যাচাই → type:", d.get("type"), "| valid:", d.get("is_valid"),
+          "| expires:", ts(d.get("expires_at")), "| data_access_expires:", ts(d.get("data_access_expires_at")))
+    print("  scopes:", ", ".join(d.get("scopes", [])))
+    if d.get("error"):
+        print("  কারণ:", d["error"].get("message"))
+
+
 def post_to_facebook(message, link, page_id, token):
     r = requests.post(
         f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed",
@@ -204,6 +239,7 @@ def post_to_facebook(message, link, page_id, token):
         err = {}
     print("  ✘ ফেসবুক এরর:", err.get("code"), err.get("message") or r.text[:300])
     if err.get("code") in FB_STOP_CODES:
+        diagnose_token(token)
         sys.exit("টোকেন বা পারমিশনে সমস্যা, আজকের মতো থামছি। টোকেন ও অ্যাপের পারমিশন দেখুন।")
     return False
 
@@ -230,6 +266,8 @@ def main():
     token = os.getenv("FB_PAGE_TOKEN")
     if not dry and not (page_id and token):
         sys.exit("FB_PAGE_ID বা FB_PAGE_TOKEN secret পাওয়া যায়নি।")
+    if not dry:
+        token = resolve_page_token(page_id, token)
 
     state, first_run = load_state()
     state.setdefault("titles", [])
@@ -242,15 +280,17 @@ def main():
         seeded = {"dailysangram"}  # আগের সংস্করণের স্টেট
     new_sources = [] if first_run else [s["id"] for s in SOURCES if s["id"] not in seeded]
 
-    lists, src_of = [], {}
+    per_source, src_of = [], {}
     for src in SOURCES:
         print(f"\n{src['name']}:")
-        for links in collect_links(src):
-            lists.append(links)
+        page_lists = collect_links(src)
+        for links in page_lists:
             for u in links:
                 src_of.setdefault(u, src)
+        per_source.append(interleave(page_lists))
 
-    candidates = [u for u in interleave(lists) if u not in seen]
+    # সাইট ধরে পালা করে: ১ম সাইটের ১ম, ২য় সাইটের ১ম, ১ম সাইটের ২য়... যাতে একটা সাইট বাকিদের ঠেলে না দেয়
+    candidates = [u for u in interleave(per_source) if u not in seen]
     seed_urls = [u for u in candidates if src_of[u]["id"] in new_sources]
     postable = [
         u for u in candidates
@@ -274,9 +314,11 @@ def main():
 
     recent_titles = list(state["titles"])
     posted = 0
+    handled = set()
     for url in postable:
         if posted >= limit:
             break
+        handled.add(url)
         src = src_of[url]
         print(f"\n→ [{src['name']}] {url}")
         try:
@@ -311,8 +353,11 @@ def main():
             time.sleep(5)
 
     if not dry:
-        for u in candidates:  # এই রানে যা দেখা হলো, পরের রানে আর ধরা হবে না
-            if u not in state["seen"]:
+        # যা দেখা হলো তা পরের রানে আর ধরা হবে না। সীমার কারণে যেগুলোয় পৌঁছানো যায়নি, সেগুলো পরের রানের জন্য থাকবে
+        # (তবে প্রথম রান বা দৈনিক সীমা শেষ হলে বাকিগুলো বাদ, যাতে পুরোনো খবরের স্তূপ না জমে)
+        keep_for_next = set() if (first_run or quota == 0) else set(postable) - handled
+        for u in candidates:
+            if u not in keep_for_next and u not in state["seen"]:
                 state["seen"].append(u)
         state["seeded"] = sorted({s["id"] for s in SOURCES} if first_run else seeded | set(new_sources))
         save_state(state)
