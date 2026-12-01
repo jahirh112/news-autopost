@@ -613,7 +613,14 @@
   "https://www.mzamin.com/article/65368",
   "https://dailysangram.com/bangladesh/capital/1ijQIv9GqUQANhds/",
   "https://dailysangram.com/bangladesh/capital/2RarBMO9yc7KzArC/",
-  "https://dailysangram.com/bangladesh/capital/5wu3D38beS20EBEL/"
+  "https://dailysangram.com/bangladesh/capital/5wu3D38beS20EBEL/",
+  "https://dailysangram.com/bangladesh/education-campus/0TQrmBAs65RKBBuu/",
+  "https://dailysangram.com/bangladesh/crime/oPxLBtQIIm3VBxlO/",
+  "https://www.mzamin.com/article/65696",
+  "https://www.mzamin.com/article/65699",
+  "https://www.mzamin.com/article/65698",
+  "https://www.mzamin.com/article/65697",
+  "https://www.mzamin.com/article/65695"
  ],
  "posts": [
   {
@@ -1035,6 +1042,18 @@
   {
    "url": "https://www.mzamin.com/article/65690",
    "time": "2026-12-01T13:27:26.216362+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/0TQrmBAs65RKBBuu/",
+   "time": "2026-12-01T13:32:54.558100+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/oPxLBtQIIm3VBxlO/",
+   "time": "2026-12-01T13:33:04.366635+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65696",
+   "time": "2026-12-01T13:34:15.575204+00:00"
   }
  ],
  "titles": [
@@ -1135,7 +1154,10 @@
   "নবাবগঞ্জে সাবেক ইউপি চেয়ারম্যান গ্রেপ্তার - MZamin",
   "নভেম্বরে ডেঙ্গুতে মৃত্যু ১১৪, হাসপাতালে ভর্তি ৪৬ হাজার ৬২০ জন",
   "নবাবগঞ্জে জামায়াত নেতার কলাবাগানে আগুন, পুড়লো ৬ শতাধিক গাছ - MZamin",
-  "বিশ্বজুড়ে মানব উন্নয়নের অগ্রগতি ধীর হওয়ার শঙ্কা: ইউএনডিপি - MZamin"
+  "বিশ্বজুড়ে মানব উন্নয়নের অগ্রগতি ধীর হওয়ার শঙ্কা: ইউএনডিপি - MZamin",
+  "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার তারিখ ঘোষণা",
+  "ঝিনাইদহে অ্যাম্বুলেন্সে ডাকাতি, নবজাতকের মৃত্যুর ঘটনায় সর্দারসহ ৩ ডাকাত গ্রেপ্তার",
+  "প্রথম দিনে অনুপস্থিত ৪৩১৩, বহিষ্কার ২২ পরীক্ষার্থী - MZamin"
  ],
  "seeded": [
   "dailysangram",
