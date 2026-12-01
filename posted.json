@@ -599,7 +599,21 @@
   "https://dailysangram.com/bangladesh/court/I6E3StCI0G6jufvs/",
   "https://dailysangram.com/international/JijekOCcy2hmaPtd/",
   "https://www.mzamin.com/article/65565",
-  "https://www.mzamin.com/article/65383"
+  "https://www.mzamin.com/article/65383",
+  "https://www.mzamin.com/article/65381",
+  "https://www.mzamin.com/article/65370",
+  "https://www.mzamin.com/article/65369",
+  "https://dailysangram.com/bangladesh/capital/sKQttHSS6Abzvtnv/",
+  "https://www.mzamin.com/article/65367",
+  "https://www.mzamin.com/article/65690",
+  "https://www.mzamin.com/article/65693",
+  "https://www.mzamin.com/article/65382",
+  "https://dailysangram.com/bangladesh/crime/SFR2FUqU5jL5UcxO/",
+  "https://dailysangram.com/bangladesh/capital/dSnHzQKnmPxX/",
+  "https://www.mzamin.com/article/65368",
+  "https://dailysangram.com/bangladesh/capital/1ijQIv9GqUQANhds/",
+  "https://dailysangram.com/bangladesh/capital/2RarBMO9yc7KzArC/",
+  "https://dailysangram.com/bangladesh/capital/5wu3D38beS20EBEL/"
  ],
  "posts": [
   {
@@ -997,6 +1011,30 @@
   {
    "url": "https://dailysangram.com/bangladesh/court/I6E3StCI0G6jufvs/",
    "time": "2026-12-01T13:19:17.440756+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65381",
+   "time": "2026-12-01T13:21:43.720634+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65370",
+   "time": "2026-12-01T13:22:57.087295+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65369",
+   "time": "2026-12-01T13:23:08.088699+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/sKQttHSS6Abzvtnv/",
+   "time": "2026-12-01T13:25:49.870487+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65367",
+   "time": "2026-12-01T13:27:16.214451+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65690",
+   "time": "2026-12-01T13:27:26.216362+00:00"
   }
  ],
  "titles": [
@@ -1091,7 +1129,13 @@
   "জাতীয় ঐক্য, গণতন্ত্র ও দেশ গঠনের প্রেরণার নাম ৭ই নভেম্বর - MZamin",
   "৫০০ টাকা কমিয়ে দায় সারল ইবি, অধরা ৫ম সমাবর্তন ফি",
   "মামলায় কক্সবাজারের সাবেক ডিসি ও এডিসিকে ১৫ বছরের কারাদণ্ড",
-  "বোন হিসেবে ট্রাইব্যুনালে ভিন্ন আচরণ করছেন জিয়াউলের আইনজীবী"
+  "বোন হিসেবে ট্রাইব্যুনালে ভিন্ন আচরণ করছেন জিয়াউলের আইনজীবী",
+  "শীতার্ত মানুষের জন্য এক লাখ শীতবস্ত্র চেয়ে মন্ত্রণালয়ে চাহিদাপত্র - MZamin",
+  "সাতদফা দাবিতে গোবিন্দগঞ্জে সাঁওতালদের বিক্ষোভ-মানববন্ধন - MZamin",
+  "নবাবগঞ্জে সাবেক ইউপি চেয়ারম্যান গ্রেপ্তার - MZamin",
+  "নভেম্বরে ডেঙ্গুতে মৃত্যু ১১৪, হাসপাতালে ভর্তি ৪৬ হাজার ৬২০ জন",
+  "নবাবগঞ্জে জামায়াত নেতার কলাবাগানে আগুন, পুড়লো ৬ শতাধিক গাছ - MZamin",
+  "বিশ্বজুড়ে মানব উন্নয়নের অগ্রগতি ধীর হওয়ার শঙ্কা: ইউএনডিপি - MZamin"
  ],
  "seeded": [
   "dailysangram",
