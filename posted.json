@@ -620,7 +620,10 @@
   "https://www.mzamin.com/article/65699",
   "https://www.mzamin.com/article/65698",
   "https://www.mzamin.com/article/65697",
-  "https://www.mzamin.com/article/65695"
+  "https://www.mzamin.com/article/65695",
+  "https://www.mzamin.com/article/65700",
+  "https://www.mzamin.com/article/65701",
+  "https://dailysangram.com/bangladesh/national/PWbps7PE8igUtsuP/"
  ],
  "posts": [
   {
@@ -1054,6 +1057,14 @@
   {
    "url": "https://www.mzamin.com/article/65696",
    "time": "2026-12-01T13:34:15.575204+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65700",
+   "time": "2026-12-01T14:05:42.260294+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65701",
+   "time": "2026-12-01T14:05:54.021783+00:00"
   }
  ],
  "titles": [
@@ -1157,7 +1168,9 @@
   "বিশ্বজুড়ে মানব উন্নয়নের অগ্রগতি ধীর হওয়ার শঙ্কা: ইউএনডিপি - MZamin",
   "গুচ্ছভুক্ত ২৪ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার তারিখ ঘোষণা",
   "ঝিনাইদহে অ্যাম্বুলেন্সে ডাকাতি, নবজাতকের মৃত্যুর ঘটনায় সর্দারসহ ৩ ডাকাত গ্রেপ্তার",
-  "প্রথম দিনে অনুপস্থিত ৪৩১৩, বহিষ্কার ২২ পরীক্ষার্থী - MZamin"
+  "প্রথম দিনে অনুপস্থিত ৪৩১৩, বহিষ্কার ২২ পরীক্ষার্থী - MZamin",
+  "রাতভর সৌদি সীমান্তে অতর্কিত হামলা, ৬০ সেনা নিহত - MZamin",
+  "প্রধানমন্ত্রীর জনকল্যাণমূলক কর্মসূচি বাস্তবায়নে আন্তরিক হওয়ার আহ্বান ধর্মমন্ত্রীর - MZamin"
  ],
  "seeded": [
   "dailysangram",
