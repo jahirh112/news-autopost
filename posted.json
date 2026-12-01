@@ -639,7 +639,9 @@
   "https://dailysangram.com/bangladesh/politics/tu4JxlHA7axM7F1O/",
   "https://www.mzamin.com/article/65937",
   "https://dailysangram.com/bangladesh/politics/QgPwyGn6ylVX9GYY/",
-  "https://dailysangram.com/bangladesh/capital/MrC4lz78WlDlFF86/"
+  "https://dailysangram.com/bangladesh/capital/MrC4lz78WlDlFF86/",
+  "https://dailysangram.com/bangladesh/country-news/txEqoG9Pfb7DMT2S/",
+  "https://dailysangram.com/bangladesh/capital/hx3DJHaZi2krtspC/"
  ],
  "posts": [
   {
@@ -1109,6 +1111,14 @@
   {
    "url": "https://www.mzamin.com/article/65937",
    "time": "2026-12-01T16:00:59.017767+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/txEqoG9Pfb7DMT2S/",
+   "time": "2026-12-01T16:16:02.410561+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/hx3DJHaZi2krtspC/",
+   "time": "2026-12-01T16:16:21.847084+00:00"
   }
  ],
  "titles": [
@@ -1221,7 +1231,9 @@
   "মন্ত্রিসভার সদস্যদের দেশেই চিকিৎসা নিতে উৎসাহিত করলেন প্রধানমন্ত্রী - MZamin",
   "ভারতের লোকসভায় আসন বৃদ্ধি ও নারী সংরক্ষণ বিল পাস - MZamin",
   "নরসিংদীতে নিজেদের ককটেল বিস্ফোরণে আওয়ামী লীগের ২ কর্মী নিহত - MZamin",
-  "বাংলাদেশ সফরে আসছেন মার্কিন আন্ডার সেক্রেটারি অ্যালিসন হুকার - MZamin"
+  "বাংলাদেশ সফরে আসছেন মার্কিন আন্ডার সেক্রেটারি অ্যালিসন হুকার - MZamin",
+  "পার্বত্য চুক্তির পুনর্মূল্যায়ন এখন সময়ের দাবি",
+  "বিজয়ের মাস ডিসেম্বর"
  ],
  "seeded": [
   "dailysangram",
