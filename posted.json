@@ -657,7 +657,21 @@
   "https://dailysangram.com/bangladesh/crime/Umq6VnhnAD1JqHQM/",
   "https://dailysangram.com/bangladesh/politics/9Z1Pdgg4TX4rb1Uj/",
   "https://dailysangram.com/bangladesh/national/iM04BMt6dLbDjjjJ/",
-  "https://dailysangram.com/bangladesh/politics/6Kt4X35GJ6PvBssg/"
+  "https://dailysangram.com/bangladesh/politics/6Kt4X35GJ6PvBssg/",
+  "https://www.mzamin.com/article/65918",
+  "https://www.mzamin.com/article/65935",
+  "https://www.mzamin.com/article/65944",
+  "https://www.mzamin.com/article/65917",
+  "https://www.mzamin.com/article/65943",
+  "https://www.mzamin.com/article/65916",
+  "https://www.mzamin.com/article/65942",
+  "https://www.mzamin.com/article/65915",
+  "https://www.mzamin.com/article/65941",
+  "https://www.mzamin.com/article/65913",
+  "https://www.mzamin.com/article/65936",
+  "https://www.mzamin.com/article/65945",
+  "https://www.mzamin.com/article/65914",
+  "https://www.mzamin.com/article/65940"
  ],
  "posts": [
   {
@@ -1143,6 +1157,46 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/IeHhkSLpj9vihGqw/",
    "time": "2026-12-01T17:35:48.441134+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65918",
+   "time": "2026-12-01T18:00:57.400687+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65935",
+   "time": "2026-12-01T18:01:08.687361+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65944",
+   "time": "2026-12-01T18:01:28.309536+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65917",
+   "time": "2026-12-01T18:01:38.112335+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65943",
+   "time": "2026-12-01T18:01:48.538531+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65916",
+   "time": "2026-12-01T18:02:04.780105+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65942",
+   "time": "2026-12-01T18:02:32.886528+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65915",
+   "time": "2026-12-01T18:02:43.553391+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65941",
+   "time": "2026-12-01T18:02:53.238324+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65913",
+   "time": "2026-12-01T18:03:13.089413+00:00"
   }
  ],
  "titles": [
@@ -1259,7 +1313,17 @@
   "পার্বত্য চুক্তির পুনর্মূল্যায়ন এখন সময়ের দাবি",
   "বিজয়ের মাস ডিসেম্বর",
   "খুলনায় সীমান্ত এক্সপ্রেসে আগুন ॥ পুড়ল তিন বগি",
-  "রাজনৈতিক দলের সাথে ইসির সংলাপ ভোটযুদ্ধ নয়, ভোট উৎসব চায় ইসি: সিইসি"
+  "রাজনৈতিক দলের সাথে ইসির সংলাপ ভোটযুদ্ধ নয়, ভোট উৎসব চায় ইসি: সিইসি",
+  "ইমনকে কেন আউট দেয়া হলো - MZamin",
+  "প্রধানমন্ত্রীর সঙ্গে ইউএনওদের নির্বাহী সংলাপ অনুষ্ঠিত - MZamin",
+  "নাটোরে ২ শিশু উদ্ধারের ঘটনায় তোলপাড় - MZamin",
+  "৫০ ওভার খেলার সামর্থ্য হারিয়েছে টাইগাররা! - MZamin",
+  "নওগাঁয় চাচাকে কুপিয়ে হত্যা - MZamin",
+  "মোহামেডানের জয়ের দিনে হোঁচট কিংসের - MZamin",
+  "ধোবাউড়ায় ওষুধের কৃত্রিম সংকট - MZamin",
+  "নিউজিল্যান্ড সফরের দলে নতুন মুখ আফিয়া - MZamin",
+  "মানব পাচারকারীর বাড়িতে বিক্ষুব্ধ জনতার হামলা, আহত ৫ - MZamin",
+  "বিএফএলে ম্যাচ পাতানোর অভিযোগের মাঝে আলোচনায় কোচের ভিডিও - MZamin"
  ],
  "seeded": [
   "dailysangram",
