@@ -636,7 +636,8 @@
   "https://www.mzamin.com/article/65706",
   "https://www.mzamin.com/article/65708",
   "https://www.mzamin.com/article/65907",
-  "https://dailysangram.com/bangladesh/politics/tu4JxlHA7axM7F1O/"
+  "https://dailysangram.com/bangladesh/politics/tu4JxlHA7axM7F1O/",
+  "https://www.mzamin.com/article/65937"
  ],
  "posts": [
   {
@@ -1102,6 +1103,10 @@
   {
    "url": "https://www.mzamin.com/article/65907",
    "time": "2026-12-01T15:35:50.626692+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65937",
+   "time": "2026-12-01T16:00:59.017767+00:00"
   }
  ],
  "titles": [
@@ -1213,7 +1218,8 @@
   "সাংবাদিক এমএ বাকীর পরিবারের ওপর হামলা, ডিআরইউ'র উদ্বেগ - MZamin",
   "মন্ত্রিসভার সদস্যদের দেশেই চিকিৎসা নিতে উৎসাহিত করলেন প্রধানমন্ত্রী - MZamin",
   "ভারতের লোকসভায় আসন বৃদ্ধি ও নারী সংরক্ষণ বিল পাস - MZamin",
-  "নরসিংদীতে নিজেদের ককটেল বিস্ফোরণে আওয়ামী লীগের ২ কর্মী নিহত - MZamin"
+  "নরসিংদীতে নিজেদের ককটেল বিস্ফোরণে আওয়ামী লীগের ২ কর্মী নিহত - MZamin",
+  "বাংলাদেশ সফরে আসছেন মার্কিন আন্ডার সেক্রেটারি অ্যালিসন হুকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
