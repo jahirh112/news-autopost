@@ -517,7 +517,17 @@
   "https://www.mzamin.com/article/65597",
   "https://www.mzamin.com/article/65670",
   "https://dailysangram.com/bangladesh/national/oKKsBsz6FwT0h7tG/",
-  "https://dailysangram.com/international/JH3WXuGoBYXT/"
+  "https://dailysangram.com/international/JH3WXuGoBYXT/",
+  "https://www.mzamin.com/article/65669",
+  "https://www.mzamin.com/article/65346",
+  "https://dailysangram.com/bangladesh/country-news/Le6HNR95G6ANQV0d/",
+  "https://www.mzamin.com/article/65353",
+  "https://www.mzamin.com/article/65596",
+  "https://www.mzamin.com/article/65653",
+  "https://www.mzamin.com/article/65664",
+  "https://dailysangram.com/bangladesh/national/2cpBscv6bsy7YU1G/",
+  "https://www.mzamin.com/article/65333",
+  "https://www.mzamin.com/article/65595"
  ],
  "posts": [
   {
@@ -675,6 +685,46 @@
   {
    "url": "https://www.mzamin.com/article/65670",
    "time": "2026-12-01T12:38:49.339749+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65669",
+   "time": "2026-12-01T12:41:53.384507+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65346",
+   "time": "2026-12-01T12:42:04.643337+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Le6HNR95G6ANQV0d/",
+   "time": "2026-12-01T12:42:18.165663+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65353",
+   "time": "2026-12-01T12:42:34.213370+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65596",
+   "time": "2026-12-01T12:42:56.934311+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65653",
+   "time": "2026-12-01T12:43:28.547924+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65664",
+   "time": "2026-12-01T12:43:37.945852+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/2cpBscv6bsy7YU1G/",
+   "time": "2026-12-01T12:43:49.021087+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65333",
+   "time": "2026-12-01T12:43:58.917834+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65595",
+   "time": "2026-12-01T12:44:09.354417+00:00"
   }
  ],
  "titles": [
@@ -709,7 +759,17 @@
   "তরুণদের ২০ লাখ টাকা ঋণ, ‘উদ্যোগ’ কর্মসূচিতে আবেদনের সময় বাড়লো - MZamin",
   "নির্বাহী ম্যাজিস্ট্রেটরা এক বছরের জন্য বিচারিক ক্ষমতা পেলেন - MZamin",
   "সীতাকুণ্ডে জামায়াতের বিক্ষোভ মিছিল ও সমাবেশ - MZamin",
-  "কলকাতা-শিলিগুড়িতে বাংলাদেশের নতুন ভিসা কেন্দ্র চালু - MZamin"
+  "কলকাতা-শিলিগুড়িতে বাংলাদেশের নতুন ভিসা কেন্দ্র চালু - MZamin",
+  "হৃদয়ের ফিফটির পর বিতর্কিত সিদ্ধান্তে পারভেজের আক্ষেপ - MZamin",
+  "তৃতীয় কর্মসংস্থান বিপ্লবের দিকে এগিয়ে যেতে চায় সরকার: ড. তিতুমীর - MZamin",
+  "বিচার বিভাগ ও পুলিশের সমন্বয় জোরদারে জিএমপি কমিশনারের উদ্যোগ",
+  "স্বাস্থ্যমন্ত্রীর নির্দেশে অবশেষে বরকত উল রইসের বদলি - MZamin",
+  "গোবিন্দগঞ্জে জোরপূর্বক কৃষকের জমির মাটি বিক্রি - MZamin",
+  "মৃত্যু ঝুঁকি নিয়েও ফিরতে প্রস্তুত, প্রয়োজনে স্থলসীমান্ত পাড়ি দেব - MZamin",
+  "বল টেম্পারিং বিতর্কে উদ্বিগ্ন ট্রাভিস হেড - MZamin",
+  "হিন্দুত্ববাদীদের সাথে হাত মিলিয়েছে আওয়ামী লীগ: ফরহাদ মজহার",
+  "তৃতীয় টার্মিনালে খুলছে সম্ভাবনার দুয়ার, এভিয়েশন হাব হতে চাই বাস্তব প্রস্তুতি - MZamin",
+  "প্রধানমন্ত্রীর জনসভা সফল করতে সাঘাটায় বিএনপি’র প্রস্তুতি সভা - MZamin"
  ],
  "seeded": [
   "dailysangram",
