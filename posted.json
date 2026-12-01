@@ -634,7 +634,8 @@
   "https://dailysangram.com/bangladesh/country-news/ruFPO6iqzs788alX/",
   "https://www.mzamin.com/article/65707",
   "https://www.mzamin.com/article/65706",
-  "https://www.mzamin.com/article/65708"
+  "https://www.mzamin.com/article/65708",
+  "https://www.mzamin.com/article/65907"
  ],
  "posts": [
   {
@@ -1096,6 +1097,10 @@
   {
    "url": "https://www.mzamin.com/article/65708",
    "time": "2026-12-01T15:15:41.242324+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65907",
+   "time": "2026-12-01T15:35:50.626692+00:00"
   }
  ],
  "titles": [
@@ -1206,7 +1211,8 @@
   "সাতক্ষীরায় জলাবদ্ধ জমিতে পানিফল চাষে কর্মসংস্থান বাড়ছে, বছরে ২৫ কোটি টাকার বাণিজ্যের সম্ভাবনা",
   "সাংবাদিক এমএ বাকীর পরিবারের ওপর হামলা, ডিআরইউ'র উদ্বেগ - MZamin",
   "মন্ত্রিসভার সদস্যদের দেশেই চিকিৎসা নিতে উৎসাহিত করলেন প্রধানমন্ত্রী - MZamin",
-  "ভারতের লোকসভায় আসন বৃদ্ধি ও নারী সংরক্ষণ বিল পাস - MZamin"
+  "ভারতের লোকসভায় আসন বৃদ্ধি ও নারী সংরক্ষণ বিল পাস - MZamin",
+  "নরসিংদীতে নিজেদের ককটেল বিস্ফোরণে আওয়ামী লীগের ২ কর্মী নিহত - MZamin"
  ],
  "seeded": [
   "dailysangram",
