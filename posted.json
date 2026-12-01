@@ -630,7 +630,10 @@
   "https://dailysangram.com/bangladesh/politics/KAxn46gk9NQiZJPi/",
   "https://dailysangram.com/bangladesh/accidents/UD03lVCgSfGO5shU/",
   "https://www.mzamin.com/article/65704",
-  "https://www.mzamin.com/article/65705"
+  "https://www.mzamin.com/article/65705",
+  "https://dailysangram.com/bangladesh/country-news/ruFPO6iqzs788alX/",
+  "https://www.mzamin.com/article/65707",
+  "https://www.mzamin.com/article/65706"
  ],
  "posts": [
   {
@@ -1076,6 +1079,18 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/X1JTqJaoNFAQatY9/",
    "time": "2026-12-01T14:15:45.199787+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/ruFPO6iqzs788alX/",
+   "time": "2026-12-01T15:06:00.637703+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65707",
+   "time": "2026-12-01T15:06:11.488763+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65706",
+   "time": "2026-12-01T15:06:20.715894+00:00"
   }
  ],
  "titles": [
@@ -1182,7 +1197,10 @@
   "প্রথম দিনে অনুপস্থিত ৪৩১৩, বহিষ্কার ২২ পরীক্ষার্থী - MZamin",
   "রাতভর সৌদি সীমান্তে অতর্কিত হামলা, ৬০ সেনা নিহত - MZamin",
   "প্রধানমন্ত্রীর জনকল্যাণমূলক কর্মসূচি বাস্তবায়নে আন্তরিক হওয়ার আহ্বান ধর্মমন্ত্রীর - MZamin",
-  "ইউনিয়ন পরিষদ নির্বাচন সুন্দর ও গ্রহণযোগ্য হবে : সিইসি"
+  "ইউনিয়ন পরিষদ নির্বাচন সুন্দর ও গ্রহণযোগ্য হবে : সিইসি",
+  "সাতক্ষীরায় জলাবদ্ধ জমিতে পানিফল চাষে কর্মসংস্থান বাড়ছে, বছরে ২৫ কোটি টাকার বাণিজ্যের সম্ভাবনা",
+  "সাংবাদিক এমএ বাকীর পরিবারের ওপর হামলা, ডিআরইউ'র উদ্বেগ - MZamin",
+  "মন্ত্রিসভার সদস্যদের দেশেই চিকিৎসা নিতে উৎসাহিত করলেন প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
