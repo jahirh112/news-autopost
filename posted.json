@@ -735,7 +735,8 @@
   "https://dailysangram.com/bangladesh/country-news/gzyvWIAq7LJi/",
   "https://dailysangram.com/international/Phxgyx86dpnJ/",
   "https://www.mzamin.com/article/65988",
-  "https://www.mzamin.com/article/65987"
+  "https://www.mzamin.com/article/65987",
+  "https://www.mzamin.com/article/65989"
  ],
  "posts": [
   {
@@ -1417,6 +1418,10 @@
   {
    "url": "https://www.mzamin.com/article/65987",
    "time": "2026-12-02T05:00:56.149281+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65989",
+   "time": "2026-12-02T05:15:33.714473+00:00"
   }
  ],
  "titles": [
@@ -1582,7 +1587,8 @@
   "ডিএমপির তিন ঊর্ধ্বতন কর্মকর্তাকে বদলি",
   "পঞ্চগড়ে তাপমাত্রা আজ ১১ ডিগ্রির ঘরে",
   "৯ মাসে প্রায় ৬ বাংলাদেশিসহ ৪৬ হাজারের বেশি অবৈধ অভিবাসীকে ফেরত পাঠিয়েছে মালয়েশিয়া - MZamin",
-  "কংগ্রেসের জেরায় জেনসেন হুয়াং - MZamin"
+  "কংগ্রেসের জেরায় জেনসেন হুয়াং - MZamin",
+  "যশোরে প্রেসিডেন্ট প্যারেড অনুষ্ঠানে প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
