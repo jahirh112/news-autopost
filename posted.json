@@ -729,7 +729,11 @@
   "https://dailysangram.com/bangladesh/country-news/L13VwNncktG2/",
   "https://dailysangram.com/bangladesh/country-news/yqKvqMUoZ0ay/",
   "https://dailysangram.com/bangladesh/country-news/3ARmtdix2NmB/",
-  "https://www.mzamin.com/article/65986"
+  "https://www.mzamin.com/article/65986",
+  "https://dailysangram.com/bangladesh/DRNNB5SJRc13/",
+  "https://dailysangram.com/bangladesh/national/uBIBPa6vEhoG/",
+  "https://dailysangram.com/bangladesh/country-news/gzyvWIAq7LJi/",
+  "https://dailysangram.com/international/Phxgyx86dpnJ/"
  ],
  "posts": [
   {
@@ -1391,6 +1395,18 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/yqKvqMUoZ0ay/",
    "time": "2026-12-02T04:31:12.704451+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/DRNNB5SJRc13/",
+   "time": "2026-12-02T04:50:46.501883+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/uBIBPa6vEhoG/",
+   "time": "2026-12-02T04:50:58.880136+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/gzyvWIAq7LJi/",
+   "time": "2026-12-02T04:51:11.784407+00:00"
   }
  ],
  "titles": [
@@ -1551,7 +1567,10 @@
   "খুবিতে বাড়ল কর্মঘণ্টা, ক্লাস-অফিস চলবে বিকেল ৫টা পর্যন্ত",
   "খুলনায় দুর্বৃত্তের গুলিতে যুবক হত্যা",
   "গাজীপুরে অগ্নিকাণ্ডে ক্ষতিগ্রস্ত ৯ শ্রমিক পরিবারের পাশে জামায়াত",
-  "সোনালী জুটমিল গেট থেকে নিষিদ্ধ আ.লীগের দুই নেতাকর্মী গ্রেপ্তার"
+  "সোনালী জুটমিল গেট থেকে নিষিদ্ধ আ.লীগের দুই নেতাকর্মী গ্রেপ্তার",
+  "লিবিয়ার বন্দিশালা থেকে দেশে ফিরলেন ১৭৪ বাংলাদেশি",
+  "ডিএমপির তিন ঊর্ধ্বতন কর্মকর্তাকে বদলি",
+  "পঞ্চগড়ে তাপমাত্রা আজ ১১ ডিগ্রির ঘরে"
  ],
  "seeded": [
   "dailysangram",
