@@ -750,7 +750,8 @@
   "https://www.mzamin.com/article/65997",
   "https://dailysangram.com/bangladesh/country-news/FSvp9wY7eivR/",
   "https://dailysangram.com/bangladesh/country-news/EzqBWdM2YYKE/",
-  "https://dailysangram.com/bangladesh/country-news/EelnBgrTgQhg/"
+  "https://dailysangram.com/bangladesh/country-news/EelnBgrTgQhg/",
+  "https://www.mzamin.com/article/65998"
  ],
  "posts": [
   {
@@ -1468,6 +1469,10 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/FSvp9wY7eivR/",
    "time": "2026-12-02T07:11:43.947424+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65998",
+   "time": "2026-12-02T07:15:42.686258+00:00"
   }
  ],
  "titles": [
@@ -1642,7 +1647,8 @@
   "নকআউট রাজনীতি আর কত দিন? - MZamin",
   "তদন্তে বিঘ্ন এড়াতে ফারহানের দেশত্যাগে নিষেধাজ্ঞা - MZamin",
   "কুয়েতে ৬ সেনা নিহতের ঘটনায় মার্কিন প্রতিরক্ষা ব্যবস্থা ফাঁকি দেয় ইরানি ড্রোন - MZamin",
-  "গ্রেপ্তারের পরদিনই জামিনে মুক্ত যুব মহিলা লীগ নেত্রী"
+  "গ্রেপ্তারের পরদিনই জামিনে মুক্ত যুব মহিলা লীগ নেত্রী",
+  "ভারত এক পা এগোলে পাকিস্তান দুই পা এগোবে: নাকভি - MZamin"
  ],
  "seeded": [
   "dailysangram",
