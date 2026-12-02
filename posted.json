@@ -909,7 +909,9 @@
   "https://www.mzamin.com/article/66061",
   "https://www.mzamin.com/article/66060",
   "https://www.mzamin.com/article/66329",
-  "https://www.mzamin.com/article/66327"
+  "https://www.mzamin.com/article/66327",
+  "https://dailysangram.com/bangladesh/capital/LAs4rbXx5ekkwLAc/",
+  "https://dailysangram.com/bangladesh/country-news/wRjWVz7Phhg5X2Xi/"
  ],
  "posts": [
   {
@@ -1879,6 +1881,10 @@
   {
    "url": "https://www.mzamin.com/article/66328",
    "time": "2026-12-02T18:22:46.145192+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/LAs4rbXx5ekkwLAc/",
+   "time": "2026-12-02T18:29:18.080604+00:00"
   }
  ],
  "titles": [
@@ -2116,7 +2122,8 @@
   "চাঁদপুরে অনুমোদনহীন শিশু খাদ্য ধ্বংস, দুই প্রতিষ্ঠান মালিকের জরিমানা - MZamin",
   "বাসের সঙ্গে সিএনজি’র মুখোমুখি সংঘর্ষ, চালক নিহত - MZamin",
   "অগ্নিসন্ত্রাসীদের জবাব দিতে হবে - MZamin",
-  "পোশাক রপ্তানি আয়ে ধাক্কা - MZamin"
+  "পোশাক রপ্তানি আয়ে ধাক্কা - MZamin",
+  "স্বচ্ছতা ও জবাবদিহিতায় গড়ে তুলবো আধুনিক ঢাকা"
  ],
  "seeded": [
   "dailysangram",
