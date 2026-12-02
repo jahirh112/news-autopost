@@ -759,7 +759,9 @@
   "https://dailysangram.com/bangladesh/country-news/aF0ZStj3Xzid/",
   "https://www.mzamin.com/article/66003",
   "https://www.mzamin.com/article/66002",
-  "https://www.mzamin.com/article/66004"
+  "https://www.mzamin.com/article/66004",
+  "https://www.mzamin.com/article/66005",
+  "https://www.mzamin.com/article/66006"
  ],
  "posts": [
   {
@@ -1501,6 +1503,14 @@
   {
    "url": "https://www.mzamin.com/article/66003",
    "time": "2026-12-02T07:50:41.454879+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66005",
+   "time": "2026-12-02T08:10:34.806733+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66006",
+   "time": "2026-12-02T08:10:45.175517+00:00"
   }
  ],
  "titles": [
@@ -1681,7 +1691,9 @@
   "বইয়ের ‘ফায়ার সেল’: এক অবিশ্বাস্য কাহিনী - MZamin",
   "প্যানেল ঘোষণার দাবিতে জিরো পয়েন্টে সড়ক অবরোধ",
   "মেসিকে নিয়ে এমএলএসের ঐতিহাসিক বর্ষসেরা একাদশ - MZamin",
-  "দেশের স্বার্থকে অগ্রাধিকার দিয়ে দায়িত্ব পালনের আহ্বান প্রধানমন্ত্রীর - MZamin"
+  "দেশের স্বার্থকে অগ্রাধিকার দিয়ে দায়িত্ব পালনের আহ্বান প্রধানমন্ত্রীর - MZamin",
+  "ভারতের হারেই সন্তানদের হত্যার হুমকি পেয়েছি: কেটলবরো - MZamin",
+  "রাত ৮টার পর কোনো কিশোরকে বাইরে দেখলেই গ্রেপ্তার - MZamin"
  ],
  "seeded": [
   "dailysangram",
