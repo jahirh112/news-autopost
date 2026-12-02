@@ -765,7 +765,8 @@
   "https://www.mzamin.com/article/66007",
   "https://dailysangram.com/bangladesh/court/OkLgbwEkqeU1/",
   "https://dailysangram.com/bangladesh/country-news/oDzM9GYmkdur/",
-  "https://www.mzamin.com/article/66008"
+  "https://www.mzamin.com/article/66008",
+  "https://www.mzamin.com/article/66009"
  ],
  "posts": [
   {
@@ -1527,6 +1528,10 @@
   {
    "url": "https://www.mzamin.com/article/66008",
    "time": "2026-12-02T08:35:45.106072+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66009",
+   "time": "2026-12-02T08:50:36.351137+00:00"
   }
  ],
  "titles": [
@@ -1712,7 +1717,8 @@
   "রাত ৮টার পর কোনো কিশোরকে বাইরে দেখলেই গ্রেপ্তার - MZamin",
   "নির্বাহী ম্যাজিস্ট্রেটদের বাড়তি ক্ষমতা দেওয়ার প্রজ্ঞাপন স্থগিত",
   "অপরাধীদের সঙ্গে আপস নয়, রাজনৈতিক প্রভাবকে প্রশ্রয় দেওয়া হবে না : খুলনার এসপি",
-  "রুল খারিজ করে হাইকোর্টের গাইডলাইন - MZamin"
+  "রুল খারিজ করে হাইকোর্টের গাইডলাইন - MZamin",
+  "কুষ্টিয়ায় পৌঁছেছেন প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
