@@ -773,7 +773,8 @@
   "https://www.mzamin.com/article/66013",
   "https://www.mzamin.com/article/66014",
   "https://www.mzamin.com/article/66015",
-  "https://www.mzamin.com/article/66016"
+  "https://www.mzamin.com/article/66016",
+  "https://www.mzamin.com/article/66017"
  ],
  "posts": [
   {
@@ -1559,6 +1560,10 @@
   {
    "url": "https://www.mzamin.com/article/66016",
    "time": "2026-12-02T09:45:42.267748+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66017",
+   "time": "2026-12-02T09:50:37.415180+00:00"
   }
  ],
  "titles": [
@@ -1750,7 +1755,8 @@
   "ভোট কেনায় হাজার হাজার কোটি রুপি খরচের অভিযোগ - MZamin",
   "বাংলাদেশ ঘুরে দাঁড়াবে, আশাবাদী সাকিব - MZamin",
   "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের আবাসিক থেকে রুশ প্রকৌশলীর মরদেহ উদ্ধার - MZamin",
-  "ফেনী কারাগারে অসুস্থ, হাসপাতালে নেয়ার পথে আওয়ামী লীগ নেতার মৃত্যু - MZamin"
+  "ফেনী কারাগারে অসুস্থ, হাসপাতালে নেয়ার পথে আওয়ামী লীগ নেতার মৃত্যু - MZamin",
+  "‘বার্সেলোনা ছাড়তে চাইনি’, প্রকাশ্যেই জানালেন নেইমার - MZamin"
  ],
  "seeded": [
   "dailysangram",
