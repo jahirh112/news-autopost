@@ -741,7 +741,8 @@
   "https://www.mzamin.com/article/65991",
   "https://dailysangram.com/bangladesh/odmxIDpOxRjO/",
   "https://www.mzamin.com/article/65992",
-  "https://www.mzamin.com/article/65993"
+  "https://www.mzamin.com/article/65993",
+  "https://dailysangram.com/bangladesh/national/yNWsIhGTqRpW/"
  ],
  "posts": [
   {
@@ -1439,6 +1440,10 @@
   {
    "url": "https://www.mzamin.com/article/65993",
    "time": "2026-12-02T06:20:46.924850+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/yNWsIhGTqRpW/",
+   "time": "2026-12-02T06:30:47.176366+00:00"
   }
  ],
  "titles": [
@@ -1608,7 +1613,8 @@
   "যশোরে প্রেসিডেন্ট প্যারেড অনুষ্ঠানে প্রধানমন্ত্রী - MZamin",
   "পৃথিবীর কক্ষপথে মহাকাশ অস্ত্রের পরীক্ষা চালিয়েছে চীন: পেন্টাগন - MZamin",
   "পুতিনের সঙ্গে বৈঠকের পর রাশিয়ার সাথে বাণিজ্য জোরদারের অঙ্গীকার শেহবাজ শরিফের - MZamin",
-  "নির্বাহী ম্যাজিস্ট্রেটদের ক্ষমতাসংক্রান্ত প্রজ্ঞাপন চ্যালেঞ্জ করে রিটের শুনানি চলছে - MZamin"
+  "নির্বাহী ম্যাজিস্ট্রেটদের ক্ষমতাসংক্রান্ত প্রজ্ঞাপন চ্যালেঞ্জ করে রিটের শুনানি চলছে - MZamin",
+  "অতিরিক্ত ডিআইজিসহ তিন পুলিশ কর্মকর্তা বরখাস্ত"
  ],
  "seeded": [
   "dailysangram",
