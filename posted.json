@@ -778,7 +778,8 @@
   "https://www.mzamin.com/article/66018",
   "https://dailysangram.com/bangladesh/country-news/dW8qzwluRnwqqj9Z/",
   "https://dailysangram.com/bangladesh/education-campus/GzUatJbhLPFDUJlT/",
-  "https://dailysangram.com/bangladesh/crime/NFX477DeEITF17vC/"
+  "https://dailysangram.com/bangladesh/crime/NFX477DeEITF17vC/",
+  "https://www.mzamin.com/article/66019"
  ],
  "posts": [
   {
@@ -1572,6 +1573,10 @@
   {
    "url": "https://www.mzamin.com/article/66018",
    "time": "2026-12-02T10:00:54.405374+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66019",
+   "time": "2026-12-02T10:20:42.672750+00:00"
   }
  ],
  "titles": [
@@ -1765,7 +1770,8 @@
   "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের আবাসিক থেকে রুশ প্রকৌশলীর মরদেহ উদ্ধার - MZamin",
   "ফেনী কারাগারে অসুস্থ, হাসপাতালে নেয়ার পথে আওয়ামী লীগ নেতার মৃত্যু - MZamin",
   "‘বার্সেলোনা ছাড়তে চাইনি’, প্রকাশ্যেই জানালেন নেইমার - MZamin",
-  "একই জমিতে চাষাবাদ-সৌরবিদ্যুৎ উৎপাদন জ্বালানি রূপান্তরের একটি সম্ভাবনাময় উপায়: পরিবেশমন্ত্রী - MZamin"
+  "একই জমিতে চাষাবাদ-সৌরবিদ্যুৎ উৎপাদন জ্বালানি রূপান্তরের একটি সম্ভাবনাময় উপায়: পরিবেশমন্ত্রী - MZamin",
+  "গঙ্গা-কপোতাক্ষ সেচ প্রকল্পের পুনর্বাসন কার্যক্রম উদ্বোধন করলেন প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
