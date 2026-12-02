@@ -733,7 +733,9 @@
   "https://dailysangram.com/bangladesh/DRNNB5SJRc13/",
   "https://dailysangram.com/bangladesh/national/uBIBPa6vEhoG/",
   "https://dailysangram.com/bangladesh/country-news/gzyvWIAq7LJi/",
-  "https://dailysangram.com/international/Phxgyx86dpnJ/"
+  "https://dailysangram.com/international/Phxgyx86dpnJ/",
+  "https://www.mzamin.com/article/65988",
+  "https://www.mzamin.com/article/65987"
  ],
  "posts": [
   {
@@ -1407,6 +1409,14 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/gzyvWIAq7LJi/",
    "time": "2026-12-02T04:51:11.784407+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65988",
+   "time": "2026-12-02T05:00:46.120496+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65987",
+   "time": "2026-12-02T05:00:56.149281+00:00"
   }
  ],
  "titles": [
@@ -1570,7 +1580,9 @@
   "সোনালী জুটমিল গেট থেকে নিষিদ্ধ আ.লীগের দুই নেতাকর্মী গ্রেপ্তার",
   "লিবিয়ার বন্দিশালা থেকে দেশে ফিরলেন ১৭৪ বাংলাদেশি",
   "ডিএমপির তিন ঊর্ধ্বতন কর্মকর্তাকে বদলি",
-  "পঞ্চগড়ে তাপমাত্রা আজ ১১ ডিগ্রির ঘরে"
+  "পঞ্চগড়ে তাপমাত্রা আজ ১১ ডিগ্রির ঘরে",
+  "৯ মাসে প্রায় ৬ বাংলাদেশিসহ ৪৬ হাজারের বেশি অবৈধ অভিবাসীকে ফেরত পাঠিয়েছে মালয়েশিয়া - MZamin",
+  "কংগ্রেসের জেরায় জেনসেন হুয়াং - MZamin"
  ],
  "seeded": [
   "dailysangram",
