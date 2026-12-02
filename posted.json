@@ -812,7 +812,9 @@
   "https://dailysangram.com/bangladesh/national/VORHnDHa2lXG7hzc/",
   "https://www.mzamin.com/article/66035",
   "https://dailysangram.com/international/iIXYk84zAWW2v77L/",
-  "https://www.mzamin.com/article/66036"
+  "https://www.mzamin.com/article/66036",
+  "https://dailysangram.com/bangladesh/national/HpmcTM4rj5I6OzFO/",
+  "https://www.mzamin.com/article/66045"
  ],
  "posts": [
   {
@@ -1674,6 +1676,10 @@
   {
    "url": "https://www.mzamin.com/article/66036",
    "time": "2026-12-02T13:30:56.920264+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/HpmcTM4rj5I6OzFO/",
+   "time": "2026-12-02T13:40:45.887960+00:00"
   }
  ],
  "titles": [
@@ -1884,7 +1890,8 @@
   "ধনকুবের হয়েও কেন সাধারণ জীবন কাটিয়েছেন ওয়ারেন বাফেট - MZamin",
   "শ্রমিকের অধিকার প্রতিষ্ঠায় সরকারকে দ্রুত নতুন মজুরি বাস্তবায়ন করতে হবে: গোলাম পরওয়ার",
   "ভারতে ডা. জাকির নায়েককে ‘পলাতক অর্থনৈতিক অপরাধী’ ঘোষণা",
-  "এবার ইসরাইলের আগে হামলা চালাবে ইরান? - MZamin"
+  "এবার ইসরাইলের আগে হামলা চালাবে ইরান? - MZamin",
+  "এসআরবির নতুন মুখপাত্র উইং কমান্ডার তাজমিনুর রহমান চৌধুরী"
  ],
  "seeded": [
   "dailysangram",
