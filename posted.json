@@ -753,7 +753,10 @@
   "https://dailysangram.com/bangladesh/country-news/EelnBgrTgQhg/",
   "https://www.mzamin.com/article/65998",
   "https://dailysangram.com/bangladesh/court/fTEtGXA0q9Ai/",
-  "https://www.mzamin.com/article/65999"
+  "https://www.mzamin.com/article/65999",
+  "https://dailysangram.com/bangladesh/capital/Iv6irMt2cHg6/",
+  "https://www.mzamin.com/article/66000",
+  "https://dailysangram.com/bangladesh/country-news/aF0ZStj3Xzid/"
  ],
  "posts": [
   {
@@ -1483,6 +1486,14 @@
   {
    "url": "https://www.mzamin.com/article/65999",
    "time": "2026-12-02T07:40:39.724733+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/Iv6irMt2cHg6/",
+   "time": "2026-12-02T07:45:39.946362+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66000",
+   "time": "2026-12-02T07:45:56.407617+00:00"
   }
  ],
  "titles": [
@@ -1660,7 +1671,9 @@
   "গ্রেপ্তারের পরদিনই জামিনে মুক্ত যুব মহিলা লীগ নেত্রী",
   "ভারত এক পা এগোলে পাকিস্তান দুই পা এগোবে: নাকভি - MZamin",
   "শহীদ নোমানী হত্যার আসামি রাবি ছাত্রলীগের সাবেক সভাপতি জয় গ্রেপ্তার",
-  "বইয়ের ‘ফায়ার সেল’: এক অবিশ্বাস্য কাহিনী - MZamin"
+  "বইয়ের ‘ফায়ার সেল’: এক অবিশ্বাস্য কাহিনী - MZamin",
+  "প্যানেল ঘোষণার দাবিতে জিরো পয়েন্টে সড়ক অবরোধ",
+  "মেসিকে নিয়ে এমএলএসের ঐতিহাসিক বর্ষসেরা একাদশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
