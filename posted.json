@@ -785,7 +785,10 @@
   "https://dailysangram.com/bangladesh/crime/pmcHQkUXajYBQbPt/",
   "https://www.mzamin.com/article/66021",
   "https://dailysangram.com/bangladesh/education-campus/o52Neg8kTKPr1KCw/",
-  "https://dailysangram.com/bangladesh/national/4CFIIrB1QxdC9vs0/"
+  "https://dailysangram.com/bangladesh/national/4CFIIrB1QxdC9vs0/",
+  "https://www.mzamin.com/article/66022",
+  "https://dailysangram.com/bangladesh/health/iz6grt74WhX0aUMS/",
+  "https://www.mzamin.com/article/66023"
  ],
  "posts": [
   {
@@ -1603,6 +1606,10 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/4CFIIrB1QxdC9vs0/",
    "time": "2026-12-02T10:51:03.089616+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66022",
+   "time": "2026-12-02T11:01:08.979234+00:00"
   }
  ],
  "titles": [
@@ -1802,7 +1809,8 @@
   "খুলনা মহানগরীর চয়নিকা ফার্মেসিতে গুলি, প্রধান শুটারসহ গ্রেপ্তার ৪",
   "ট্রাইব্যুনালের মামলায় আসামি হচ্ছেন সাবেক মেয়র সাঈদ খোকন, ৪ জানুয়ারি হাজিরের নির্দেশ - MZamin",
   "৪৩ কর্মদিবসেই জাতীয় বিশ্ববিদ্যালয়ের অনার্স প্রথম বর্ষের ফল প্রকাশ : পাসের হার ৮৬.১৯%",
-  "দশম ওয়েজ বোর্ড বাস্তবায়ন ও ভুয়া সাংবাদিক শনাক্ত করতে হবে: কাদের গনি চৌধুরী"
+  "দশম ওয়েজ বোর্ড বাস্তবায়ন ও ভুয়া সাংবাদিক শনাক্ত করতে হবে: কাদের গনি চৌধুরী",
+  "র‌্যাঙ্কিংয়ে হৃদয়ের উন্নতি, ক্যারিয়ার সেরা অবস্থানে তানভীর - MZamin"
  ],
  "seeded": [
   "dailysangram",
