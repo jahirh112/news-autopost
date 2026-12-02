@@ -788,7 +788,9 @@
   "https://dailysangram.com/bangladesh/national/4CFIIrB1QxdC9vs0/",
   "https://www.mzamin.com/article/66022",
   "https://dailysangram.com/bangladesh/health/iz6grt74WhX0aUMS/",
-  "https://www.mzamin.com/article/66023"
+  "https://www.mzamin.com/article/66023",
+  "https://www.mzamin.com/article/66025",
+  "https://www.mzamin.com/article/66024"
  ],
  "posts": [
   {
@@ -1610,6 +1612,14 @@
   {
    "url": "https://www.mzamin.com/article/66022",
    "time": "2026-12-02T11:01:08.979234+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66025",
+   "time": "2026-12-02T11:10:40.223599+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66024",
+   "time": "2026-12-02T11:10:54.091920+00:00"
   }
  ],
  "titles": [
@@ -1810,7 +1820,9 @@
   "ট্রাইব্যুনালের মামলায় আসামি হচ্ছেন সাবেক মেয়র সাঈদ খোকন, ৪ জানুয়ারি হাজিরের নির্দেশ - MZamin",
   "৪৩ কর্মদিবসেই জাতীয় বিশ্ববিদ্যালয়ের অনার্স প্রথম বর্ষের ফল প্রকাশ : পাসের হার ৮৬.১৯%",
   "দশম ওয়েজ বোর্ড বাস্তবায়ন ও ভুয়া সাংবাদিক শনাক্ত করতে হবে: কাদের গনি চৌধুরী",
-  "র‌্যাঙ্কিংয়ে হৃদয়ের উন্নতি, ক্যারিয়ার সেরা অবস্থানে তানভীর - MZamin"
+  "র‌্যাঙ্কিংয়ে হৃদয়ের উন্নতি, ক্যারিয়ার সেরা অবস্থানে তানভীর - MZamin",
+  "হরমুজ প্রণালিতে একের পর এক তেল ট্যাংকারে বিস্ফোরণ - MZamin",
+  "ইসির সংলাপে অংশ নিবে বড় দুই দল জামায়াত ৬, বিএনপি ৮ ডিসেম্বর - MZamin"
  ],
  "seeded": [
   "dailysangram",
