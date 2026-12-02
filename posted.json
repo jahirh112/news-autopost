@@ -783,7 +783,9 @@
   "https://www.mzamin.com/article/66020",
   "https://dailysangram.com/bangladesh/education-campus/wXwTs2VOg4zCrQPo/",
   "https://dailysangram.com/bangladesh/crime/pmcHQkUXajYBQbPt/",
-  "https://www.mzamin.com/article/66021"
+  "https://www.mzamin.com/article/66021",
+  "https://dailysangram.com/bangladesh/education-campus/o52Neg8kTKPr1KCw/",
+  "https://dailysangram.com/bangladesh/national/4CFIIrB1QxdC9vs0/"
  ],
  "posts": [
   {
@@ -1593,6 +1595,14 @@
   {
    "url": "https://www.mzamin.com/article/66021",
    "time": "2026-12-02T10:40:32.036821+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/o52Neg8kTKPr1KCw/",
+   "time": "2026-12-02T10:50:45.646615+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/4CFIIrB1QxdC9vs0/",
+   "time": "2026-12-02T10:51:03.089616+00:00"
   }
  ],
  "titles": [
@@ -1790,7 +1800,9 @@
   "গঙ্গা-কপোতাক্ষ সেচ প্রকল্পের পুনর্বাসন কার্যক্রম উদ্বোধন করলেন প্রধানমন্ত্রী - MZamin",
   "বাউবির এইচএসসি (নিশ-১) পরীক্ষায় পাসের হার ৮৩.৯৬ শতাংশ",
   "খুলনা মহানগরীর চয়নিকা ফার্মেসিতে গুলি, প্রধান শুটারসহ গ্রেপ্তার ৪",
-  "ট্রাইব্যুনালের মামলায় আসামি হচ্ছেন সাবেক মেয়র সাঈদ খোকন, ৪ জানুয়ারি হাজিরের নির্দেশ - MZamin"
+  "ট্রাইব্যুনালের মামলায় আসামি হচ্ছেন সাবেক মেয়র সাঈদ খোকন, ৪ জানুয়ারি হাজিরের নির্দেশ - MZamin",
+  "৪৩ কর্মদিবসেই জাতীয় বিশ্ববিদ্যালয়ের অনার্স প্রথম বর্ষের ফল প্রকাশ : পাসের হার ৮৬.১৯%",
+  "দশম ওয়েজ বোর্ড বাস্তবায়ন ও ভুয়া সাংবাদিক শনাক্ত করতে হবে: কাদের গনি চৌধুরী"
  ],
  "seeded": [
   "dailysangram",
