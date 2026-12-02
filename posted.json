@@ -739,7 +739,8 @@
   "https://www.mzamin.com/article/65989",
   "https://www.mzamin.com/article/65990",
   "https://www.mzamin.com/article/65991",
-  "https://dailysangram.com/bangladesh/odmxIDpOxRjO/"
+  "https://dailysangram.com/bangladesh/odmxIDpOxRjO/",
+  "https://www.mzamin.com/article/65992"
  ],
  "posts": [
   {
@@ -1429,6 +1430,10 @@
   {
    "url": "https://www.mzamin.com/article/65991",
    "time": "2026-12-02T06:05:37.444063+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/65992",
+   "time": "2026-12-02T06:15:46.115124+00:00"
   }
  ],
  "titles": [
@@ -1596,7 +1601,8 @@
   "৯ মাসে প্রায় ৬ বাংলাদেশিসহ ৪৬ হাজারের বেশি অবৈধ অভিবাসীকে ফেরত পাঠিয়েছে মালয়েশিয়া - MZamin",
   "কংগ্রেসের জেরায় জেনসেন হুয়াং - MZamin",
   "যশোরে প্রেসিডেন্ট প্যারেড অনুষ্ঠানে প্রধানমন্ত্রী - MZamin",
-  "পৃথিবীর কক্ষপথে মহাকাশ অস্ত্রের পরীক্ষা চালিয়েছে চীন: পেন্টাগন - MZamin"
+  "পৃথিবীর কক্ষপথে মহাকাশ অস্ত্রের পরীক্ষা চালিয়েছে চীন: পেন্টাগন - MZamin",
+  "পুতিনের সঙ্গে বৈঠকের পর রাশিয়ার সাথে বাণিজ্য জোরদারের অঙ্গীকার শেহবাজ শরিফের - MZamin"
  ],
  "seeded": [
   "dailysangram",
