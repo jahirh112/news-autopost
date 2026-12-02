@@ -47,6 +47,13 @@ SOURCES = [
         "skip_paths": [],
     },
 ]
+# ---- ফেসবুক কমিউনিটি স্ট্যান্ডার্ডের জন্য শব্দ-নিয়ন্ত্রণ ----
+# SKIP_WORDS : খবরে (বা তৈরি ক্যাপশনে) এই শব্দ থাকলে খবরটা পোস্টই হবে না।   যেমন: ["শব্দ১", "শব্দ২"]
+# AVOID_WORDS: ক্যাপশনে এই শব্দ এলে বদলে বিকল্প বসবে। বিকল্প "" দিলে শব্দটা মুছে যাবে।   যেমন: {"শব্দ": "বিকল্প"}
+# শব্দগুলো আপনার পেজের অভিজ্ঞতা থেকে (কোন পোস্ট ফেসবুক আটকাল) ঠিক করুন।
+SKIP_WORDS = []
+AVOID_WORDS = {}
+
 # সীমা: ফেসবুক ঘনঘন বেশি পোস্টকে স্প্যাম ধরতে পারে, তাই এগুলো একটা নিরাপত্তা-বেড়া।
 # বাড়াতে বা কমাতে নিচের সংখ্যা বদলান (অথবা workflow-তে MAX_POSTS_PER_RUN / MAX_POSTS_PER_DAY দিন)।
 MAX_POSTS_PER_RUN = int(os.getenv("MAX_POSTS_PER_RUN") or 10)    # প্রতি রানে সর্বোচ্চ কয়টা পোস্ট
@@ -66,6 +73,8 @@ PROMPT = """তুমি একটি বাংলা নিউজ ফেসব�
 - ২-৩টি ছোট বাক্য, সহজ ও স্বাভাবিক বাংলায়, নিজের ভাষায় লিখবে। মূল লেখার বাক্য হুবহু তুলবে না।
 - শুধু নিচের লেখায় থাকা তথ্য ব্যবহার করবে। নিজে কোনো তথ্য, সংখ্যা, নাম বা মন্তব্য যোগ করবে না।
 - কারও বক্তব্য বা অভিযোগ হলে স্পষ্ট করবে কে বলেছেন (যেমন "... বলেছেন", "... দাবি করেছেন"); সেটাকে নিশ্চিত তথ্যের মতো লিখবে না।
+- ফেসবুকের কমিউনিটি স্ট্যান্ডার্ড মেনে শান্ত ও তথ্যভিত্তিক ভাষায় লিখবে। রক্তাক্ত বা বীভৎস বিবরণ, আত্মহত্যার পদ্ধতি, যৌন সহিংসতার খুঁটিনাটি, শিশু বা নির্যাতিত ব্যক্তির পরিচয়, ঘৃণা বা উসকানিমূলক ভাষা এবং গালি লিখবে না।{avoid}
+- খবরের মূল বিষয়ই যদি বীভৎস সহিংসতা, আত্মহত্যা বা যৌন সহিংসতার বিবরণ হয়, তাহলে শুধু SKIP লিখবে।
 - হ্যাশট্যাগ, ইমোজি বা সূত্রের নাম লিখবে না।
 - লেখা থেকে নির্ভরযোগ্যভাবে ক্যাপশন লেখা না গেলে শুধু SKIP লিখবে।
 শুধু ক্যাপশনটাই আউটপুট দেবে।
@@ -183,14 +192,22 @@ def gemini(prompt, api_key):
     raise RuntimeError("কোনো Gemini মডেলে উত্তর পাওয়া যায়নি (লিমিট বা মডেলের নাম দেখুন)")
 
 
+def contains_skip_word(text):
+    return next((w for w in SKIP_WORDS if w and w in text), None)
+
+
 def rewrite(title, desc, body, api_key):
-    text = gemini(PROMPT.format(title=title, desc=desc, body=body), api_key)
+    avoid = ""
+    if AVOID_WORDS:
+        avoid = "\n- এই শব্দগুলো ব্যবহার করবে না, বিকল্প ভাষায় বলবে: " + ", ".join(AVOID_WORDS)
+    text = gemini(PROMPT.format(title=title, desc=desc, body=body, avoid=avoid), api_key)
     if not text or text.upper().startswith("SKIP") or len(text) < 30 or len(text) > 1500:
         return None
-    return text
+    for word, replacement in AVOID_WORDS.items():  # মডেল ভুলে ব্যবহার করলেও এখানে বদলে যাবে
+        text = text.replace(word, replacement)
+    return text.strip()
 
 
-# ------------------------------------ Facebook ------------------------------------
 def graph_get(path, **params):
     r = requests.get(f"https://graph.facebook.com/{GRAPH_VERSION}/{path}", params=params, timeout=30)
     try:
@@ -326,6 +343,10 @@ def main():
             if len(desc) + len(body) < 80:
                 print("  খবরের লেখা খুব কম, বাদ")
                 continue
+            hit = contains_skip_word(f"{title} {desc} {body}")
+            if hit:
+                print(f"  নিষিদ্ধ শব্দ ({hit}) আছে, বাদ")
+                continue
             if is_duplicate(title, recent_titles):
                 print("  একই খবর আগেই পোস্ট হয়েছে মনে হচ্ছে, বাদ:", title)
                 continue
@@ -337,6 +358,10 @@ def main():
             print("  ক্যাপশন তৈরি হয়নি (SKIP), বাদ")
             continue
 
+        hit = contains_skip_word(caption)
+        if hit:
+            print(f"  ক্যাপশনে নিষিদ্ধ শব্দ ({hit}) এসেছে, বাদ")
+            continue
         message = f"{caption}\n\nসূত্র: {src['name']}"
         print("  ক্যাপশন:\n" + "\n".join("    " + line for line in message.splitlines()))
         if dry:
