@@ -794,7 +794,8 @@
   "https://dailysangram.com/bangladesh/national/9Jpv8zIBcyz2tTdr/",
   "https://dailysangram.com/bangladesh/national/Af7OaNcEpY19VPFg/",
   "https://www.mzamin.com/article/66026",
-  "https://www.mzamin.com/article/66027"
+  "https://www.mzamin.com/article/66027",
+  "https://www.mzamin.com/article/66028"
  ],
  "posts": [
   {
@@ -1628,6 +1629,10 @@
   {
    "url": "https://www.mzamin.com/article/66027",
    "time": "2026-12-02T11:30:51.900749+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66028",
+   "time": "2026-12-02T11:36:13.492266+00:00"
   }
  ],
  "titles": [
@@ -1831,7 +1836,8 @@
   "র‌্যাঙ্কিংয়ে হৃদয়ের উন্নতি, ক্যারিয়ার সেরা অবস্থানে তানভীর - MZamin",
   "হরমুজ প্রণালিতে একের পর এক তেল ট্যাংকারে বিস্ফোরণ - MZamin",
   "ইসির সংলাপে অংশ নিবে বড় দুই দল জামায়াত ৬, বিএনপি ৮ ডিসেম্বর - MZamin",
-  "পাক সেনাবাহিনীর যে ছকে ইমরান খানই এখন ‘ভরসা’ - MZamin"
+  "পাক সেনাবাহিনীর যে ছকে ইমরান খানই এখন ‘ভরসা’ - MZamin",
+  "আমির হামজার পদত্যাগের বিষয়ে যা জানালো জামায়াত - MZamin"
  ],
  "seeded": [
   "dailysangram",
