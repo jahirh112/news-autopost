@@ -770,7 +770,8 @@
   "https://www.mzamin.com/article/66010",
   "https://www.mzamin.com/article/66011",
   "https://www.mzamin.com/article/66012",
-  "https://www.mzamin.com/article/66013"
+  "https://www.mzamin.com/article/66013",
+  "https://www.mzamin.com/article/66014"
  ],
  "posts": [
   {
@@ -1544,6 +1545,10 @@
   {
    "url": "https://www.mzamin.com/article/66012",
    "time": "2026-12-02T09:10:53.317002+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66014",
+   "time": "2026-12-02T09:30:47.841456+00:00"
   }
  ],
  "titles": [
@@ -1732,7 +1737,8 @@
   "রুল খারিজ করে হাইকোর্টের গাইডলাইন - MZamin",
   "কুষ্টিয়ায় পৌঁছেছেন প্রধানমন্ত্রী - MZamin",
   "নির্বাহী ম্যাজিস্ট্রেটদের ক্ষমতা স্থগিতের আদেশ চূড়ান্ত নয়, সরকারের নির্দেশনা অনুযায়ী পরবর্তী আইনি পদক্ষেপ - MZamin",
-  "ভোট কেনায় হাজার হাজার কোটি রুপি খরচের অভিযোগ - MZamin"
+  "ভোট কেনায় হাজার হাজার কোটি রুপি খরচের অভিযোগ - MZamin",
+  "বাংলাদেশ ঘুরে দাঁড়াবে, আশাবাদী সাকিব - MZamin"
  ],
  "seeded": [
   "dailysangram",
