@@ -826,7 +826,9 @@
   "https://dailysangram.com/bangladesh/national/yuaddR4cvciPFd38/",
   "https://dailysangram.com/bangladesh/country-news/Z8ygwPyMGX93jmgX/",
   "https://www.mzamin.com/article/66095",
-  "https://www.mzamin.com/article/66096"
+  "https://www.mzamin.com/article/66096",
+  "https://www.mzamin.com/article/66097",
+  "https://www.mzamin.com/article/66099"
  ],
  "posts": [
   {
@@ -1712,6 +1714,10 @@
   {
    "url": "https://www.mzamin.com/article/66056",
    "time": "2026-12-02T14:15:45.191180+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66097",
+   "time": "2026-12-02T14:40:41.933359+00:00"
   }
  ],
  "titles": [
@@ -1928,7 +1934,8 @@
   "শিরোমণিতে পিলখানা হত্যাকাণ্ডের বিচারের দাবিতে মানববন্ধন",
   "মোদির ‘মাস্টারপ্ল্যান’, বিপাকে বিরোধীরা - MZamin",
   "আমির হামজার সংসদ সদস্যপদ বাতিল ও গ্রেপ্তারের দাবি এনসিপির - MZamin",
-  "কোম্পানীগুলোর বিপণন ও মার্কেটিং এর নীতিমালা প্রণয়ন করতে হবে - MZamin"
+  "কোম্পানীগুলোর বিপণন ও মার্কেটিং এর নীতিমালা প্রণয়ন করতে হবে - MZamin",
+  "বিড়ির আগুনে পুড়ে গেলো ১২ একর ধান - MZamin"
  ],
  "seeded": [
   "dailysangram",
