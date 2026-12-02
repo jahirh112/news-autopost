@@ -799,7 +799,10 @@
   "https://www.mzamin.com/article/66029",
   "https://dailysangram.com/bangladesh/politics/hZ0Dd2fDEAMDYQtp/",
   "https://dailysangram.com/bangladesh/country-news/Vq0so66Z8GR7nweb/",
-  "https://dailysangram.com/bangladesh/health/uPCET4ikBUqQO6D4/"
+  "https://dailysangram.com/bangladesh/health/uPCET4ikBUqQO6D4/",
+  "https://www.mzamin.com/article/66030",
+  "https://www.mzamin.com/article/66031",
+  "https://dailysangram.com/bangladesh/country-news/uXR1LPMI0MNnesiP/"
  ],
  "posts": [
   {
@@ -1637,6 +1640,14 @@
   {
    "url": "https://www.mzamin.com/article/66028",
    "time": "2026-12-02T11:36:13.492266+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66030",
+   "time": "2026-12-02T12:21:53.502351+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66031",
+   "time": "2026-12-02T12:22:04.107824+00:00"
   }
  ],
  "titles": [
@@ -1841,7 +1852,9 @@
   "হরমুজ প্রণালিতে একের পর এক তেল ট্যাংকারে বিস্ফোরণ - MZamin",
   "ইসির সংলাপে অংশ নিবে বড় দুই দল জামায়াত ৬, বিএনপি ৮ ডিসেম্বর - MZamin",
   "পাক সেনাবাহিনীর যে ছকে ইমরান খানই এখন ‘ভরসা’ - MZamin",
-  "আমির হামজার পদত্যাগের বিষয়ে যা জানালো জামায়াত - MZamin"
+  "আমির হামজার পদত্যাগের বিষয়ে যা জানালো জামায়াত - MZamin",
+  "টানা দ্বিতীয় সেঞ্চুরিতে মার্শের রেকর্ড, জয় অস্ট্রেলিয়ার - MZamin",
+  "দুর্নীতিবাজদের বিরুদ্ধে দল-মত নির্বিশেষে কার্যকর ব্যবস্থা গ্রহণের আহ্বান প্রেসিডেন্টের - MZamin"
  ],
  "seeded": [
   "dailysangram",
