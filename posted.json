@@ -762,7 +762,9 @@
   "https://www.mzamin.com/article/66004",
   "https://www.mzamin.com/article/66005",
   "https://www.mzamin.com/article/66006",
-  "https://www.mzamin.com/article/66007"
+  "https://www.mzamin.com/article/66007",
+  "https://dailysangram.com/bangladesh/court/OkLgbwEkqeU1/",
+  "https://dailysangram.com/bangladesh/country-news/oDzM9GYmkdur/"
  ],
  "posts": [
   {
@@ -1512,6 +1514,14 @@
   {
    "url": "https://www.mzamin.com/article/66006",
    "time": "2026-12-02T08:10:45.175517+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/OkLgbwEkqeU1/",
+   "time": "2026-12-02T08:31:08.158658+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/oDzM9GYmkdur/",
+   "time": "2026-12-02T08:31:21.915244+00:00"
   }
  ],
  "titles": [
@@ -1694,7 +1704,9 @@
   "মেসিকে নিয়ে এমএলএসের ঐতিহাসিক বর্ষসেরা একাদশ - MZamin",
   "দেশের স্বার্থকে অগ্রাধিকার দিয়ে দায়িত্ব পালনের আহ্বান প্রধানমন্ত্রীর - MZamin",
   "ভারতের হারেই সন্তানদের হত্যার হুমকি পেয়েছি: কেটলবরো - MZamin",
-  "রাত ৮টার পর কোনো কিশোরকে বাইরে দেখলেই গ্রেপ্তার - MZamin"
+  "রাত ৮টার পর কোনো কিশোরকে বাইরে দেখলেই গ্রেপ্তার - MZamin",
+  "নির্বাহী ম্যাজিস্ট্রেটদের বাড়তি ক্ষমতা দেওয়ার প্রজ্ঞাপন স্থগিত",
+  "অপরাধীদের সঙ্গে আপস নয়, রাজনৈতিক প্রভাবকে প্রশ্রয় দেওয়া হবে না : খুলনার এসপি"
  ],
  "seeded": [
   "dailysangram",
