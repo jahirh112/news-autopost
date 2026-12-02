@@ -751,7 +751,8 @@
   "https://dailysangram.com/bangladesh/country-news/FSvp9wY7eivR/",
   "https://dailysangram.com/bangladesh/country-news/EzqBWdM2YYKE/",
   "https://dailysangram.com/bangladesh/country-news/EelnBgrTgQhg/",
-  "https://www.mzamin.com/article/65998"
+  "https://www.mzamin.com/article/65998",
+  "https://dailysangram.com/bangladesh/court/fTEtGXA0q9Ai/"
  ],
  "posts": [
   {
@@ -1473,6 +1474,10 @@
   {
    "url": "https://www.mzamin.com/article/65998",
    "time": "2026-12-02T07:15:42.686258+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/fTEtGXA0q9Ai/",
+   "time": "2026-12-02T07:30:55.323426+00:00"
   }
  ],
  "titles": [
@@ -1648,7 +1653,8 @@
   "তদন্তে বিঘ্ন এড়াতে ফারহানের দেশত্যাগে নিষেধাজ্ঞা - MZamin",
   "কুয়েতে ৬ সেনা নিহতের ঘটনায় মার্কিন প্রতিরক্ষা ব্যবস্থা ফাঁকি দেয় ইরানি ড্রোন - MZamin",
   "গ্রেপ্তারের পরদিনই জামিনে মুক্ত যুব মহিলা লীগ নেত্রী",
-  "ভারত এক পা এগোলে পাকিস্তান দুই পা এগোবে: নাকভি - MZamin"
+  "ভারত এক পা এগোলে পাকিস্তান দুই পা এগোবে: নাকভি - MZamin",
+  "শহীদ নোমানী হত্যার আসামি রাবি ছাত্রলীগের সাবেক সভাপতি জয় গ্রেপ্তার"
  ],
  "seeded": [
   "dailysangram",
