@@ -724,7 +724,10 @@
   "https://www.mzamin.com/article/65983",
   "https://www.mzamin.com/article/65984",
   "https://dailysangram.com/bangladesh/country-news/kvORWbrtGwta/",
-  "https://www.mzamin.com/article/65985"
+  "https://www.mzamin.com/article/65985",
+  "https://dailysangram.com/bangladesh/country-news/zEC55FkG6rvd/",
+  "https://dailysangram.com/bangladesh/country-news/L13VwNncktG2/",
+  "https://dailysangram.com/bangladesh/country-news/yqKvqMUoZ0ay/"
  ],
  "posts": [
   {
@@ -1374,6 +1377,18 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/kvORWbrtGwta/",
    "time": "2026-12-02T04:26:44.710170+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/zEC55FkG6rvd/",
+   "time": "2026-12-02T04:30:48.017002+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/L13VwNncktG2/",
+   "time": "2026-12-02T04:31:00.967981+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/yqKvqMUoZ0ay/",
+   "time": "2026-12-02T04:31:12.704451+00:00"
   }
  ],
  "titles": [
@@ -1531,7 +1546,10 @@
   "২১ বছর পর কুষ্টিয়া সফরে তারেক রহমান - MZamin",
   "মারা গেলেন বৃটিশ চলচ্চিত্রের কিংবদন্তি মাইকেল কেইন - MZamin",
   "জাতিসংঘ মহাসচিব পদে লড়াই থেকে সরে দাঁড়ালেন ইকুয়েডরের প্রার্থী - MZamin",
-  "খুবিতে বাড়ল কর্মঘণ্টা, ক্লাস-অফিস চলবে বিকেল ৫টা পর্যন্ত"
+  "খুবিতে বাড়ল কর্মঘণ্টা, ক্লাস-অফিস চলবে বিকেল ৫টা পর্যন্ত",
+  "খুলনায় দুর্বৃত্তের গুলিতে যুবক হত্যা",
+  "গাজীপুরে অগ্নিকাণ্ডে ক্ষতিগ্রস্ত ৯ শ্রমিক পরিবারের পাশে জামায়াত",
+  "সোনালী জুটমিল গেট থেকে নিষিদ্ধ আ.লীগের দুই নেতাকর্মী গ্রেপ্তার"
  ],
  "seeded": [
   "dailysangram",
