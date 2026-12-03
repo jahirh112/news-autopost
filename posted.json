@@ -1001,7 +1001,10 @@
   "https://www.mzamin.com/article/66390",
   "https://dailysangram.com/bangladesh/country-news/G3C4VsII4ppwA1OK/",
   "https://dailysangram.com/bangladesh/country-news/Zr8Qxxpd7lmg3oh0/",
-  "https://www.mzamin.com/article/66400"
+  "https://www.mzamin.com/article/66400",
+  "https://dailysangram.com/bangladesh/country-news/Sr5SRlZrb27VXwxU/",
+  "https://www.mzamin.com/article/66402",
+  "https://www.mzamin.com/article/66401"
  ],
  "posts": [
   {
@@ -2247,10 +2250,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/G3C4VsII4ppwA1OK/",
    "time": "2026-12-03T12:25:41.097923+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Sr5SRlZrb27VXwxU/",
+   "time": "2026-12-03T12:30:53.911314+00:00"
   }
  ],
  "titles": [
-  "পঞ্চগড়ে মাধ্যমিকে শিক্ষক কর্মকর্তা-কর্মচারী সংকট - MZamin",
   "ফায়ারিং স্কোয়াডে হাসানের মৃত্যুদণ্ড কার্যকরে স্থগিতাদেশ দিলেন মার্কিন বিচারক - MZamin",
   "ওয়ানডে বিশ্বকাপের ড্রেস রিহার্সেল শুরু টাইগারদের - MZamin",
   "গাজীপুরে মা-ছেলেকে হত্যা, যুবকের মৃত্যুদণ্ড",
@@ -2549,7 +2555,8 @@
   "লুটপাট করে অর্থনীতিকে পঙ্গু করে দিয়েছিল ফ্যাসিস্ট সরকার: শামা ওবায়েদ - MZamin",
   "মানবিক কার্যক্রম শক্তিশালী করার প্রত্যয়ে সাতক্ষীরা রেড ক্রিসেন্টের বার্ষিক সাধারণ সভা",
   "মাত্র ১ হাজার ১০০ টাকার কেনাকাটায় স্বপ্নের লাখপতি হলেন সিলেটের ক্রেতা - MZamin",
-  "কুড়িগ্রাম জেলা বিল্ডিং ডিজাইন এন্ড কনসালটেন্সি এসোসিয়েশনের আত্মপ্রকাশ"
+  "কুড়িগ্রাম জেলা বিল্ডিং ডিজাইন এন্ড কনসালটেন্সি এসোসিয়েশনের আত্মপ্রকাশ",
+  "কুমারখালীতে অসহায় মা-ছেলের মুখে হাসি ফোটালেন ইউএনও, দিলেন নতুন ভ্যান"
  ],
  "seeded": [
   "dailysangram",
