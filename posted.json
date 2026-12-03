@@ -1039,7 +1039,9 @@
   "https://dailysangram.com/bangladesh/court/jj2af3XQi24slHMZ/",
   "https://www.mzamin.com/article/66708",
   "https://dailysangram.com/bangladesh/country-news/0MCeyYl4wbTfO6xQ/",
-  "https://dailysangram.com/bangladesh/court/OZxmxlLTQtt2fvTb/"
+  "https://dailysangram.com/bangladesh/court/OZxmxlLTQtt2fvTb/",
+  "https://dailysangram.com/bangladesh/country-news/GxdRAP64dVo9t9mH/",
+  "https://dailysangram.com/bangladesh/capital/99v6OlPZnkjkiIig/"
  ],
  "posts": [
   {
@@ -2313,10 +2315,13 @@
   {
    "url": "https://www.mzamin.com/article/66410",
    "time": "2026-12-03T13:15:46.649606+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/GxdRAP64dVo9t9mH/",
+   "time": "2026-12-03T16:25:56.155881+00:00"
   }
  ],
  "titles": [
-  "নওগাঁয় চলন্ত ট্রেনের নিচে কাটা পড়ে মা ও দুই শিশু সন্তানের মৃত্যু - MZamin",
   "গুরুদাসপুরে ৩০ লাখ টাকার হেরোইনসহ মাইক্রোবাস জব্দ",
   "গাজা নিয়ে শান্তি পরিকল্পনা বাস্তবায়নে ‘বোর্ড অব পিস’-এর সাথে ট্রাম্পের বৈঠক",
   "মুক্তিযুদ্ধ নিয়ে স্পিকারের বক্তব্যে ভারতের জবাব - MZamin",
@@ -2615,7 +2620,8 @@
   "ভারত সফরে ফিরলেন নিশাঙ্কা, ওয়ানডে অভিষেকের অপেক্ষায় দিনুশা - MZamin",
   "দেশে ও বিদেশে সব সরকারি-বেসরকারি প্রতিষ্ঠানে কালেমা তাইয়্যেবা প্রদর্শনের নির্দেশ",
   "প্রতিবন্ধীদের অধিকার-মর্যাদা প্রতিষ্ঠায় সবাইকে এগিয়ে আসার আহ্বান এমপি বাচ্চুর",
-  "বাংলা একাডেমির সভাপতির দায়িত্ব গ্রহণ করলেন অধ্যাপক সুকোমল বড়ুয়া - MZamin"
+  "বাংলা একাডেমির সভাপতির দায়িত্ব গ্রহণ করলেন অধ্যাপক সুকোমল বড়ুয়া - MZamin",
+  "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ অগ্নিকাণ্ড"
  ],
  "seeded": [
   "dailysangram",
