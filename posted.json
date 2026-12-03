@@ -911,7 +911,8 @@
   "https://www.mzamin.com/article/66329",
   "https://www.mzamin.com/article/66327",
   "https://dailysangram.com/bangladesh/capital/LAs4rbXx5ekkwLAc/",
-  "https://dailysangram.com/bangladesh/country-news/wRjWVz7Phhg5X2Xi/"
+  "https://dailysangram.com/bangladesh/country-news/wRjWVz7Phhg5X2Xi/",
+  "https://www.mzamin.com/article/66332"
  ],
  "posts": [
   {
@@ -1885,6 +1886,10 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/LAs4rbXx5ekkwLAc/",
    "time": "2026-12-02T18:29:18.080604+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66332",
+   "time": "2026-12-03T02:50:32.317458+00:00"
   }
  ],
  "titles": [
@@ -2123,7 +2128,8 @@
   "বাসের সঙ্গে সিএনজি’র মুখোমুখি সংঘর্ষ, চালক নিহত - MZamin",
   "অগ্নিসন্ত্রাসীদের জবাব দিতে হবে - MZamin",
   "পোশাক রপ্তানি আয়ে ধাক্কা - MZamin",
-  "স্বচ্ছতা ও জবাবদিহিতায় গড়ে তুলবো আধুনিক ঢাকা"
+  "স্বচ্ছতা ও জবাবদিহিতায় গড়ে তুলবো আধুনিক ঢাকা",
+  "মাধ্যমিক শিক্ষায় জোড়াতালি, ৬৮% প্রধান শিক্ষক নেই - MZamin"
  ],
  "seeded": [
   "dailysangram",
