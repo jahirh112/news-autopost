@@ -960,7 +960,8 @@
   "https://www.mzamin.com/article/66364",
   "https://www.mzamin.com/article/66363",
   "https://dailysangram.com/bangladesh/crime/9KCP1YlZeVTuK1ql/",
-  "https://www.mzamin.com/article/66365"
+  "https://www.mzamin.com/article/66365",
+  "https://dailysangram.com/bangladesh/country-news/KKOX53O1vqIxX1gy/"
  ],
  "posts": [
   {
@@ -2090,6 +2091,10 @@
   {
    "url": "https://www.mzamin.com/article/66365",
    "time": "2026-12-03T08:20:55.885221+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/KKOX53O1vqIxX1gy/",
+   "time": "2026-12-03T08:30:45.898190+00:00"
   }
  ],
  "titles": [
@@ -2367,7 +2372,8 @@
   "বিজয় দিবসে ৪ বিভাগে ‘বিজয় কনসার্ট’ করবে সবার আগে বাংলাদেশ - MZamin",
   "চেয়ারম্যানকে সরিয়ে দিল নরওয়ের ক্ষমতাসীন দল - MZamin",
   "খুলনায় ট্রেনে আগুন: তিনজনের নামসহ ১৫ জনের বিরুদ্ধে মামলা",
-  "জিয়াউল আহসানের পক্ষে যুক্তিতর্ক শেষ, রাষ্ট্রপক্ষের জবাব পৌনে ৩টায় - MZamin"
+  "জিয়াউল আহসানের পক্ষে যুক্তিতর্ক শেষ, রাষ্ট্রপক্ষের জবাব পৌনে ৩টায় - MZamin",
+  "পাইকগাছায় বিএডিসি খামারে এমপি আবুল কালাম আজাদের ব্যতিক্রমী ধান কাটা উৎসব"
  ],
  "seeded": [
   "dailysangram",
