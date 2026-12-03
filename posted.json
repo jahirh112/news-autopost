@@ -958,7 +958,9 @@
   "https://dailysangram.com/bangladesh/country-news/cV6lhtT3Iok70RQZ/",
   "https://dailysangram.com/bangladesh/country-news/2y9dV0hA9Hc9Lda0/",
   "https://www.mzamin.com/article/66364",
-  "https://www.mzamin.com/article/66363"
+  "https://www.mzamin.com/article/66363",
+  "https://dailysangram.com/bangladesh/crime/9KCP1YlZeVTuK1ql/",
+  "https://www.mzamin.com/article/66365"
  ],
  "posts": [
   {
@@ -2080,6 +2082,14 @@
   {
    "url": "https://www.mzamin.com/article/66363",
    "time": "2026-12-03T08:16:01.662825+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/9KCP1YlZeVTuK1ql/",
+   "time": "2026-12-03T08:20:41.110492+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66365",
+   "time": "2026-12-03T08:20:55.885221+00:00"
   }
  ],
  "titles": [
@@ -2355,7 +2365,9 @@
   "ঘূর্ণিঝড় ‘আকভান’-এর প্রভাবে খুলনাঞ্চলে কৃষি বিপর্যয়",
   "খুলনা ওয়াসার নতুন নলকূপ নীতিতে নাগরিক ক্ষোভ",
   "বিজয় দিবসে ৪ বিভাগে ‘বিজয় কনসার্ট’ করবে সবার আগে বাংলাদেশ - MZamin",
-  "চেয়ারম্যানকে সরিয়ে দিল নরওয়ের ক্ষমতাসীন দল - MZamin"
+  "চেয়ারম্যানকে সরিয়ে দিল নরওয়ের ক্ষমতাসীন দল - MZamin",
+  "খুলনায় ট্রেনে আগুন: তিনজনের নামসহ ১৫ জনের বিরুদ্ধে মামলা",
+  "জিয়াউল আহসানের পক্ষে যুক্তিতর্ক শেষ, রাষ্ট্রপক্ষের জবাব পৌনে ৩টায় - MZamin"
  ],
  "seeded": [
   "dailysangram",
