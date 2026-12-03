@@ -968,7 +968,9 @@
   "https://www.mzamin.com/article/66368",
   "https://www.mzamin.com/article/66367",
   "https://dailysangram.com/bangladesh/country-news/7tksvg1ChzSHqQhV/",
-  "https://dailysangram.com/bangladesh/crime/XbU7syaVaM2Kudwp/"
+  "https://dailysangram.com/bangladesh/crime/XbU7syaVaM2Kudwp/",
+  "https://www.mzamin.com/article/66370",
+  "https://www.mzamin.com/article/66369"
  ],
  "posts": [
   {
@@ -2130,6 +2132,14 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/XbU7syaVaM2Kudwp/",
    "time": "2026-12-03T09:00:50.768109+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66370",
+   "time": "2026-12-03T09:06:00.127471+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66369",
+   "time": "2026-12-03T09:06:11.413265+00:00"
   }
  ],
  "titles": [
@@ -2415,7 +2425,9 @@
   "সিলেটে আল-হামরা শপিংমলে ভয়াবহ আগুন, নিয়ন্ত্রণে ১০ ইউনিট - MZamin",
   "দারাজের ১১.১১ ক্যাম্পেইনে ক্রেতাদের ৭ কোটি টাকার বেশি সাশ্রয় - MZamin",
   "আগামীকাল থেকে টঙ্গীতে পাঁচ দিনের জোড় ইজতেমা, নিরাপত্তায় জিএমপির ব্যাপক প্রস্তুতি",
-  "গাজীপুরে দেশীয় অস্ত্রসহ তিন ডাকাত গ্রেপ্তার"
+  "গাজীপুরে দেশীয় অস্ত্রসহ তিন ডাকাত গ্রেপ্তার",
+  "মাস্তুল ফাউন্ডেশনের ডিরেক্টর হলেন সাবেক সচিব - MZamin",
+  "সমান্তরাল বিচারব্যবস্থা প্রতিষ্ঠা হলে ন্যায়বিচার বাধাগ্রস্ত হবে : বিজেএসএ মহাসচিব - MZamin"
  ],
  "seeded": [
   "dailysangram",
