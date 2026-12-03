@@ -998,7 +998,10 @@
   "https://www.mzamin.com/article/66388",
   "https://dailysangram.com/bangladesh/country-news/cGvIug3Q1Msshpto/",
   "https://www.mzamin.com/article/66389",
-  "https://www.mzamin.com/article/66390"
+  "https://www.mzamin.com/article/66390",
+  "https://dailysangram.com/bangladesh/country-news/G3C4VsII4ppwA1OK/",
+  "https://dailysangram.com/bangladesh/country-news/Zr8Qxxpd7lmg3oh0/",
+  "https://www.mzamin.com/article/66400"
  ],
  "posts": [
   {
@@ -2240,10 +2243,13 @@
   {
    "url": "https://www.mzamin.com/article/66389",
    "time": "2026-12-03T12:16:03.722828+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/G3C4VsII4ppwA1OK/",
+   "time": "2026-12-03T12:25:41.097923+00:00"
   }
  ],
  "titles": [
-  "যুক্তরাষ্ট্রের অবরোধ মোকাবিলায় নতুন পদক্ষেপের ঘোষণা ইরানের",
   "পঞ্চগড়ে মাধ্যমিকে শিক্ষক কর্মকর্তা-কর্মচারী সংকট - MZamin",
   "ফায়ারিং স্কোয়াডে হাসানের মৃত্যুদণ্ড কার্যকরে স্থগিতাদেশ দিলেন মার্কিন বিচারক - MZamin",
   "ওয়ানডে বিশ্বকাপের ড্রেস রিহার্সেল শুরু টাইগারদের - MZamin",
@@ -2542,7 +2548,8 @@
   "৫ ডিসেম্বর সাতক্ষীরায় জামায়াত আমীরের জনসভার প্রস্তুতি সম্পন্ন",
   "লুটপাট করে অর্থনীতিকে পঙ্গু করে দিয়েছিল ফ্যাসিস্ট সরকার: শামা ওবায়েদ - MZamin",
   "মানবিক কার্যক্রম শক্তিশালী করার প্রত্যয়ে সাতক্ষীরা রেড ক্রিসেন্টের বার্ষিক সাধারণ সভা",
-  "মাত্র ১ হাজার ১০০ টাকার কেনাকাটায় স্বপ্নের লাখপতি হলেন সিলেটের ক্রেতা - MZamin"
+  "মাত্র ১ হাজার ১০০ টাকার কেনাকাটায় স্বপ্নের লাখপতি হলেন সিলেটের ক্রেতা - MZamin",
+  "কুড়িগ্রাম জেলা বিল্ডিং ডিজাইন এন্ড কনসালটেন্সি এসোসিয়েশনের আত্মপ্রকাশ"
  ],
  "seeded": [
   "dailysangram",
