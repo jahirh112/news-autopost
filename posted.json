@@ -928,7 +928,8 @@
   "https://dailysangram.com/bangladesh/national/KjRaG2QWq6w3KSkZ/",
   "https://dailysangram.com/bangladesh/politics/YRLqDgJzrMvVcUpa/",
   "https://dailysangram.com/bangladesh/politics/Gv7jzt05yWuRMlUN/",
-  "https://www.mzamin.com/article/66345"
+  "https://www.mzamin.com/article/66345",
+  "https://www.mzamin.com/article/66346"
  ],
  "posts": [
   {
@@ -1938,6 +1939,10 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/KjRaG2QWq6w3KSkZ/",
    "time": "2026-12-03T04:05:52.327106+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66346",
+   "time": "2026-12-03T04:25:30.368385+00:00"
   }
  ],
  "titles": [
@@ -2185,7 +2190,8 @@
   "যুক্তরাষ্ট্র-ইরান যুদ্ধের সম্মুখসারিতে ‘ভূতুড়ে জাহাজ’ ও জনশূন্য সৈকত - MZamin",
   "সোনারগাঁয়ে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণ ৫ ইউনিট - MZamin",
   "ইউক্রেন যুদ্ধ অন্য দেশে ছড়িয়ে পড়ার আশঙ্কা, সতর্ক করলেন রুবিও, পুতিনের ভূয়সী প্রশংসায় কুশনার - MZamin",
-  "২০২৭ সালের হজ্ব নিবন্ধন চালু করলো সৌদি আরব"
+  "২০২৭ সালের হজ্ব নিবন্ধন চালু করলো সৌদি আরব",
+  "আরব দলগুলোর সমর্থনপুষ্ট আইজেনকোটের সরকার মানবেন না বেনেট - MZamin"
  ],
  "seeded": [
   "dailysangram",
