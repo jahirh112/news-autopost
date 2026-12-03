@@ -963,7 +963,10 @@
   "https://www.mzamin.com/article/66365",
   "https://dailysangram.com/bangladesh/country-news/KKOX53O1vqIxX1gy/",
   "https://dailysangram.com/bangladesh/crime/oYHnCBrpcuVv0vLA/",
-  "https://www.mzamin.com/article/66366"
+  "https://www.mzamin.com/article/66366",
+  "https://dailysangram.com/bangladesh/crime/StOMGgjwideXyQut/",
+  "https://www.mzamin.com/article/66368",
+  "https://www.mzamin.com/article/66367"
  ],
  "posts": [
   {
@@ -2105,6 +2108,18 @@
   {
    "url": "https://www.mzamin.com/article/66366",
    "time": "2026-12-03T08:36:15.236099+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/StOMGgjwideXyQut/",
+   "time": "2026-12-03T08:45:44.094216+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66368",
+   "time": "2026-12-03T08:45:54.717752+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66367",
+   "time": "2026-12-03T08:46:05.841193+00:00"
   }
  ],
  "titles": [
@@ -2385,7 +2400,10 @@
   "জিয়াউল আহসানের পক্ষে যুক্তিতর্ক শেষ, রাষ্ট্রপক্ষের জবাব পৌনে ৩টায় - MZamin",
   "পাইকগাছায় বিএডিসি খামারে এমপি আবুল কালাম আজাদের ব্যতিক্রমী ধান কাটা উৎসব",
   "খুলনায় একের পর এক নাশকতার নেপথ্যে অর্থের যোগান  ও নেটওয়ার্ক শনাক্ত",
-  "আওয়ামী লীগের সঙ্গে মিলেমিশে চলা গোষ্ঠীরা বিএনপিতে মিশে সরকারের বিরুদ্ধে কাজ করছে - MZamin"
+  "আওয়ামী লীগের সঙ্গে মিলেমিশে চলা গোষ্ঠীরা বিএনপিতে মিশে সরকারের বিরুদ্ধে কাজ করছে - MZamin",
+  "বিডিআর হত্যাকাণ্ডে শেখ হাসিনা-তাপসের ভূমিকা ও ভারতের সম্পৃক্ততা তদন্তের দাবি",
+  "সিলেটে আল-হামরা শপিংমলে ভয়াবহ আগুন, নিয়ন্ত্রণে ১০ ইউনিট - MZamin",
+  "দারাজের ১১.১১ ক্যাম্পেইনে ক্রেতাদের ৭ কোটি টাকার বেশি সাশ্রয় - MZamin"
  ],
  "seeded": [
   "dailysangram",
