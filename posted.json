@@ -990,7 +990,11 @@
   "https://www.mzamin.com/article/66382",
   "https://www.mzamin.com/article/66383",
   "https://www.mzamin.com/article/66384",
-  "https://dailysangram.com/bangladesh/national/y0As0HUSYqpZbqws/"
+  "https://dailysangram.com/bangladesh/national/y0As0HUSYqpZbqws/",
+  "https://dailysangram.com/bangladesh/country-news/caI57adpGJfypv3o/",
+  "https://www.mzamin.com/article/66386",
+  "https://www.mzamin.com/article/66387",
+  "https://www.mzamin.com/article/66385"
  ],
  "posts": [
   {
@@ -2216,10 +2220,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/y0As0HUSYqpZbqws/",
    "time": "2026-12-03T11:40:43.785951+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/caI57adpGJfypv3o/",
+   "time": "2026-12-03T12:00:59.393174+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66386",
+   "time": "2026-12-03T12:01:29.983934+00:00"
   }
  ],
  "titles": [
-  "ভূরুঙ্গামারীতে আওয়ামীলীগের নৈরাজ্যের বিরুদ্ধে জামায়াতের বিক্ষোভ",
   "জননিরাপত্তা নিশ্চিতের দাবিতে শ্রীপুরে জামায়াতের বিক্ষোভ",
   "তৃতীয় টার্মিনাল পরিচালনায় জাপানি কনসোর্টিয়ামের সঙ্গে বেবিচকের কনসেশন চুক্তি সই - MZamin",
   "যুক্তরাষ্ট্রের অবরোধ মোকাবিলায় নতুন পদক্ষেপের ঘোষণা ইরানের",
@@ -2517,7 +2528,9 @@
   "‘পাচার হওয়া অর্থ ফেরাতে সম্পদ জব্দে গুরুত্ব দিচ্ছে দুদক’ - MZamin",
   "শেখ হাসিনার রাজনীতি দাফন হয়ে গেছে: হুমায়ুন কবির - MZamin",
   "ওয়ারেন বাফেটের হাজার হাজার কোটি ডলারের সম্পদের এখন কী হবে? - MZamin",
-  "প্রতিশ্রুতি ভেঙে জ্বালানির দাম বাড়াচ্ছে সরকার, দুর্বিষহ হচ্ছে নিম্ন ও মধ্যবিত্তের জীবন: জামায়াত"
+  "প্রতিশ্রুতি ভেঙে জ্বালানির দাম বাড়াচ্ছে সরকার, দুর্বিষহ হচ্ছে নিম্ন ও মধ্যবিত্তের জীবন: জামায়াত",
+  "৫ ডিসেম্বর সাতক্ষীরায় জামায়াত আমীরের জনসভার প্রস্তুতি সম্পন্ন",
+  "লুটপাট করে অর্থনীতিকে পঙ্গু করে দিয়েছিল ফ্যাসিস্ট সরকার: শামা ওবায়েদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
