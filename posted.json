@@ -913,7 +913,13 @@
   "https://dailysangram.com/bangladesh/capital/LAs4rbXx5ekkwLAc/",
   "https://dailysangram.com/bangladesh/country-news/wRjWVz7Phhg5X2Xi/",
   "https://www.mzamin.com/article/66332",
-  "https://www.mzamin.com/article/66333"
+  "https://www.mzamin.com/article/66333",
+  "https://www.mzamin.com/article/66338",
+  "https://www.mzamin.com/article/66337",
+  "https://www.mzamin.com/article/66336",
+  "https://www.mzamin.com/article/66334",
+  "https://www.mzamin.com/article/66339",
+  "https://www.mzamin.com/article/66335"
  ],
  "posts": [
   {
@@ -1891,6 +1897,22 @@
   {
    "url": "https://www.mzamin.com/article/66332",
    "time": "2026-12-03T02:50:32.317458+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66338",
+   "time": "2026-12-03T03:15:39.055664+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66337",
+   "time": "2026-12-03T03:15:49.399491+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66336",
+   "time": "2026-12-03T03:15:59.502689+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66334",
+   "time": "2026-12-03T03:16:10.331606+00:00"
   }
  ],
  "titles": [
@@ -2130,7 +2152,11 @@
   "অগ্নিসন্ত্রাসীদের জবাব দিতে হবে - MZamin",
   "পোশাক রপ্তানি আয়ে ধাক্কা - MZamin",
   "স্বচ্ছতা ও জবাবদিহিতায় গড়ে তুলবো আধুনিক ঢাকা",
-  "মাধ্যমিক শিক্ষায় জোড়াতালি, ৬৮% প্রধান শিক্ষক নেই - MZamin"
+  "মাধ্যমিক শিক্ষায় জোড়াতালি, ৬৮% প্রধান শিক্ষক নেই - MZamin",
+  "বিদেশি আয় দেশে আনতে ব্যাংকের নজরদারি বাড়ানোর নির্দেশ - MZamin",
+  "হাসপাতালের বর্জ্য থেকে ছড়ানো জীবাণুতে প্রতি বছর ৩০ হাজার মানুষের মৃত্যু: স্বাস্থ্য প্রতিমন্ত্রী - MZamin",
+  "রমজান সামনে রেখে ৬ হাজার ২০০ টন খেজুর ১০ হাজার টন ডাল কিনবে সরকার - MZamin",
+  "সম্মতিতে যৌন সম্পর্কের পর বিয়ে না হওয়া অপরাধ নয়: হাইকোর্ট - MZamin"
  ],
  "seeded": [
   "dailysangram",
