@@ -979,7 +979,9 @@
   "https://dailysangram.com/bangladesh/country-news/Y6NFNQUQgqF8ij0k/",
   "https://dailysangram.com/bangladesh/crime/qRRu2mOo4fxhggnP/",
   "https://www.mzamin.com/article/66375",
-  "https://dailysangram.com/bangladesh/crime/cCpI7l6Fe4w5OLGU/"
+  "https://dailysangram.com/bangladesh/crime/cCpI7l6Fe4w5OLGU/",
+  "https://dailysangram.com/bangladesh/country-news/ZJQX2oZnl6sU/",
+  "https://www.mzamin.com/article/66376"
  ],
  "posts": [
   {
@@ -2177,6 +2179,14 @@
   {
    "url": "https://www.mzamin.com/article/66375",
    "time": "2026-12-03T10:25:28.612354+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/ZJQX2oZnl6sU/",
+   "time": "2026-12-03T10:40:40.234753+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66376",
+   "time": "2026-12-03T10:41:23.131044+00:00"
   }
  ],
  "titles": [
@@ -2471,7 +2481,9 @@
   "এআই হুমকির মুখে সাইবার নিরাপত্তা জোরদারের জরুরি আহ্বান শীর্ষ প্রযুক্তি কোম্পানিগুলোর - MZamin",
   "জোড় ইজতেমার নিরাপত্তা প্রস্তুতি তদারকিতে মাঠে জিএমপি কমিশনার",
   "মতলবে যুবকের ছবি দিয়ে ভুয়া ফেসবুক আইডি, অশ্লীল ভিডিও প্রচার ও প্রাণনাশের হুমকির অভিযোগ",
-  "বাড়লো ১২ কেজি এলপিজি সিলিন্ডারের দাম - MZamin"
+  "বাড়লো ১২ কেজি এলপিজি সিলিন্ডারের দাম - MZamin",
+  "নাগেশ্বরীতে মোটরসাইকেল চোর, উলিপুরে অনলাইন জুয়ার এজেন্টসহ আটক-২",
+  "টানা দ্বিতীয়বার আফ্রিকার বর্ষসেরা হাকিমি - MZamin"
  ],
  "seeded": [
   "dailysangram",
