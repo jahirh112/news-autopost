@@ -936,7 +936,10 @@
   "https://www.mzamin.com/article/66348",
   "https://dailysangram.com/bangladesh/environment/Vu3Dom6YD83DMBiN/",
   "https://www.mzamin.com/article/66349",
-  "https://www.mzamin.com/article/66350"
+  "https://www.mzamin.com/article/66350",
+  "https://dailysangram.com/bangladesh/country-news/EcAcZJ2AUDWbWzfC/",
+  "https://dailysangram.com/bangladesh/country-news/Lfsa3Gk2K4KBHesE/",
+  "https://dailysangram.com/bangladesh/capital/Xuy6oYBKixUq4trc/"
  ],
  "posts": [
   {
@@ -1978,6 +1981,18 @@
   {
    "url": "https://www.mzamin.com/article/66350",
    "time": "2026-12-03T05:05:36.390365+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/EcAcZJ2AUDWbWzfC/",
+   "time": "2026-12-03T05:15:45.026074+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Lfsa3Gk2K4KBHesE/",
+   "time": "2026-12-03T05:15:58.180669+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/Xuy6oYBKixUq4trc/",
+   "time": "2026-12-03T05:16:10.875019+00:00"
   }
  ],
  "titles": [
@@ -2233,7 +2248,10 @@
   "হাসিনা ১৬ ডিসেম্বর ফিরছেন না, প্রস্তাবিত যাত্রা স্থগিত করেছেন - MZamin",
   "বঙ্গোপসাগরে লঘুচাপ, ৩ বিভাগে বাড়তে পারে শীত",
   "দিলজিৎ দোসাঞ্জকে আইনি নোটিস শিশুসুরক্ষা দপ্তরের - MZamin",
-  "ইন্দোনেশিয়ার পাপুয়ায় সহিংসতায় নিহত অন্তত ১৭ - MZamin"
+  "ইন্দোনেশিয়ার পাপুয়ায় সহিংসতায় নিহত অন্তত ১৭ - MZamin",
+  "শহীদ মতিউর রহমান নিজামীর কবর জিয়ারত করলেন পাকিস্তান ছাত্রসংগঠনের সাবেক সভাপতি শাকিল আহমদ",
+  "বটিয়াঘাটায় জামায়াতে ইসলামীর   অফিসে অগ্নিসংযোগ",
+  "যুবককে পুড়িয়ে হত্যাচেষ্টা বামপন্থীদের সহিংস  ও ফ্যাসিবাদী চরিত্রের বহিঃপ্রকাশ  ---ছাত্রশিবির"
  ],
  "seeded": [
   "dailysangram",
