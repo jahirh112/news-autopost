@@ -947,7 +947,8 @@
   "https://www.mzamin.com/article/66354",
   "https://www.mzamin.com/article/66355",
   "https://www.mzamin.com/article/66356",
-  "https://dailysangram.com/bangladesh/crime/9DoSd1Ky8FrkceSV/"
+  "https://dailysangram.com/bangladesh/crime/9DoSd1Ky8FrkceSV/",
+  "https://www.mzamin.com/article/66357"
  ],
  "posts": [
   {
@@ -2029,6 +2030,10 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/9DoSd1Ky8FrkceSV/",
    "time": "2026-12-03T06:35:36.962136+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66357",
+   "time": "2026-12-03T06:50:46.174647+00:00"
   }
  ],
  "titles": [
@@ -2294,7 +2299,8 @@
   "২৪ ঘণ্টার মধ্যে সচলের নির্দেশনা চেয়ে হাইকোর্টে রিট - MZamin",
   "ডিএইচএল–দ্য ডেইলি স্টার বাংলাদেশ বিজনেস অ্যাওয়ার্ডসে ‘বিজনেস পারসন অব দ্য ইয়ার’ সম্মাননায় ভূষিত অঞ্জন চৌধুরী - MZamin",
   "সিমন্স আউট, রেকর্ড বেতনে টাইগারদের কোচ হচ্ছেন ট্রট! - MZamin",
-  "তনু হত্যা মামলায় সাবেক সেনা সদস্য শাহিন আলম কুয়েতে গ্রেফতার"
+  "তনু হত্যা মামলায় সাবেক সেনা সদস্য শাহিন আলম কুয়েতে গ্রেফতার",
+  "সিলেটে হারিছ চৌধুরীর কবর জিয়ারত করলেন স্পিকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
