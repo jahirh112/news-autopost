@@ -982,7 +982,9 @@
   "https://dailysangram.com/bangladesh/crime/cCpI7l6Fe4w5OLGU/",
   "https://dailysangram.com/bangladesh/country-news/ZJQX2oZnl6sU/",
   "https://www.mzamin.com/article/66376",
-  "https://www.mzamin.com/article/66377"
+  "https://www.mzamin.com/article/66377",
+  "https://www.mzamin.com/article/66378",
+  "https://www.mzamin.com/article/66379"
  ],
  "posts": [
   {
@@ -2188,6 +2190,10 @@
   {
    "url": "https://www.mzamin.com/article/66376",
    "time": "2026-12-03T10:41:23.131044+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66378",
+   "time": "2026-12-03T10:50:39.925341+00:00"
   }
  ],
  "titles": [
@@ -2484,7 +2490,8 @@
   "মতলবে যুবকের ছবি দিয়ে ভুয়া ফেসবুক আইডি, অশ্লীল ভিডিও প্রচার ও প্রাণনাশের হুমকির অভিযোগ",
   "বাড়লো ১২ কেজি এলপিজি সিলিন্ডারের দাম - MZamin",
   "নাগেশ্বরীতে মোটরসাইকেল চোর, উলিপুরে অনলাইন জুয়ার এজেন্টসহ আটক-২",
-  "টানা দ্বিতীয়বার আফ্রিকার বর্ষসেরা হাকিমি - MZamin"
+  "টানা দ্বিতীয়বার আফ্রিকার বর্ষসেরা হাকিমি - MZamin",
+  "বোরকা থেকে মসজিদ, ইসলাম নিয়ে ইতালির উপপ্রধানমন্ত্রীর তীব্র আক্রমণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
