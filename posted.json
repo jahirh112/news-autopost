@@ -929,7 +929,9 @@
   "https://dailysangram.com/bangladesh/politics/YRLqDgJzrMvVcUpa/",
   "https://dailysangram.com/bangladesh/politics/Gv7jzt05yWuRMlUN/",
   "https://www.mzamin.com/article/66345",
-  "https://www.mzamin.com/article/66346"
+  "https://www.mzamin.com/article/66346",
+  "https://dailysangram.com/bangladesh/education-campus/nozyLLIPgIfBEC43/",
+  "https://www.mzamin.com/article/66347"
  ],
  "posts": [
   {
@@ -1943,6 +1945,14 @@
   {
    "url": "https://www.mzamin.com/article/66346",
    "time": "2026-12-03T04:25:30.368385+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/nozyLLIPgIfBEC43/",
+   "time": "2026-12-03T04:30:44.921485+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66347",
+   "time": "2026-12-03T04:30:57.190001+00:00"
   }
  ],
  "titles": [
@@ -2191,7 +2201,9 @@
   "সোনারগাঁয়ে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণ ৫ ইউনিট - MZamin",
   "ইউক্রেন যুদ্ধ অন্য দেশে ছড়িয়ে পড়ার আশঙ্কা, সতর্ক করলেন রুবিও, পুতিনের ভূয়সী প্রশংসায় কুশনার - MZamin",
   "২০২৭ সালের হজ্ব নিবন্ধন চালু করলো সৌদি আরব",
-  "আরব দলগুলোর সমর্থনপুষ্ট আইজেনকোটের সরকার মানবেন না বেনেট - MZamin"
+  "আরব দলগুলোর সমর্থনপুষ্ট আইজেনকোটের সরকার মানবেন না বেনেট - MZamin",
+  "আজ থেকে শুরু স্কুলে ভর্তির অনলাইন আবেদন",
+  "সন্ধিক্ষণে বাংলাদেশ-ভারত সম্পর্ক, মেটাতে হবে পানি নিয়ে বিভেদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
