@@ -1211,7 +1211,9 @@
   "https://dailysangram.com/bangladesh/country-news/3DhHzI7YLNKOe62R/",
   "https://dailysangram.com/bangladesh/country-news/X5GGvCJK4nT6evLL/",
   "https://www.mzamin.com/article/66782",
-  "https://dailysangram.com/bangladesh/accidents/rxMlvMjOxvDvejk2/"
+  "https://dailysangram.com/bangladesh/accidents/rxMlvMjOxvDvejk2/",
+  "https://www.mzamin.com/article/66783",
+  "https://www.mzamin.com/article/66784"
  ],
  "posts": [
   {
@@ -2785,10 +2787,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/accidents/rxMlvMjOxvDvejk2/",
    "time": "2026-12-04T12:56:02.703550+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66783",
+   "time": "2026-12-04T13:00:53.434524+00:00"
   }
  ],
  "titles": [
-  "ক্যালেন্ডারের ভুলে তোলপাড় জাতীয় বিশ্ববিদ্যালয়",
   "ফিলিস্তিনের প্রতি সংহতি প্রকাশ করে ঢাবি ছাত্রশিবিরের ‘ কেফিয়াহ মার্চ’ অনুষ্ঠিত",
   "জাতীয় ঐক্য, গণতন্ত্র ও দেশ গঠনের প্রেরণার নাম ৭ই নভেম্বর - MZamin",
   "৫০০ টাকা কমিয়ে দায় সারল ইবি, অধরা ৫ম সমাবর্তন ফি",
@@ -3087,7 +3092,8 @@
   "শ্রমিকের ন্যায্য মজুরি ও অধিকার নিশ্চিত করতে হবে: শ্রমিক কল্যাণের এমপি মন্ডল",
   "নাটোরে তেবাড়িয়া ইউনিয়নে জামায়াত মনোনীত চেয়ারম্যান প্রার্থী হারুন অর রশিদের মোটরসাইকেল শোডাউন",
   "যুক্তরাষ্ট্রে মসজিদে কোরআন পোড়ানোর পর রাখা হলো মৃত শূকর - MZamin",
-  "সিরাজদিখানে দুই মোটরসাইকেলের সংঘর্ষে নিহত ২, অপর চালক পলাতক"
+  "সিরাজদিখানে দুই মোটরসাইকেলের সংঘর্ষে নিহত ২, অপর চালক পলাতক",
+  "সীমান্তের পিলার মেরামত ও স্ট্রিপ ম্যাপ হালনাগাদ নিয়ে বাংলাদেশ-ভারত আলোচনা - MZamin"
  ],
  "seeded": [
   "dailysangram",
