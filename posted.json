@@ -1149,7 +1149,9 @@
   "https://www.mzamin.com/article/66742",
   "https://dailysangram.com/bangladesh/national/6IbOkFVscGNB/",
   "https://dailysangram.com/bangladesh/country-news/1KE3T2RTxL5m/",
-  "https://www.mzamin.com/article/66743"
+  "https://www.mzamin.com/article/66743",
+  "https://dailysangram.com/bangladesh/country-news/EX2gzsFNb9Y3/",
+  "https://dailysangram.com/bangladesh/country-news/uesmWN15KkQQ/"
  ],
  "posts": [
   {
@@ -2523,11 +2525,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/1KE3T2RTxL5m/",
    "time": "2026-12-04T06:05:45.498284+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/EX2gzsFNb9Y3/",
+   "time": "2026-12-04T06:25:35.814652+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/uesmWN15KkQQ/",
+   "time": "2026-12-04T06:25:44.009644+00:00"
   }
  ],
  "titles": [
-  "গোবিন্দগঞ্জে জোরপূর্বক কৃষকের জমির মাটি বিক্রি - MZamin",
-  "মৃত্যু ঝুঁকি নিয়েও ফিরতে প্রস্তুত, প্রয়োজনে স্থলসীমান্ত পাড়ি দেব - MZamin",
   "বল টেম্পারিং বিতর্কে উদ্বিগ্ন ট্রাভিস হেড - MZamin",
   "হিন্দুত্ববাদীদের সাথে হাত মিলিয়েছে আওয়ামী লীগ: ফরহাদ মজহার",
   "তৃতীয় টার্মিনালে খুলছে সম্ভাবনার দুয়ার, এভিয়েশন হাব হতে চাই বাস্তব প্রস্তুতি - MZamin",
@@ -2825,7 +2833,9 @@
   "চিকিৎসক দেখাতে ঢাকায় এসে স্বামী নিহত, স্ত্রী আহত - MZamin",
   "রাজধানীতে গ্রেপ্তার ৪৭৮ - MZamin",
   "বান্দরবান সীমান্তে ঘটনাস্থলে যাচ্ছেন বিজিবি মহাপরিচালক",
-  "প্রধানমন্ত্রীর জনসভায় মোবাইল চুরির হিড়িক"
+  "প্রধানমন্ত্রীর জনসভায় মোবাইল চুরির হিড়িক",
+  "‘শান্তি, স্থিতিশীলতা ও গণতান্ত্রিক পরিবেশ বজায় রাখতে সবাইকে দায়িত্বশীল ভূমিকা পালন করতে হবে’",
+  "দৈনিক সংগ্রামের দিঘলিয়া উপজেলা সংবাদদাতা মহসিন উদ্দীন ইন্তিকাল করেছেন"
  ],
  "seeded": [
   "dailysangram",
