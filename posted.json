@@ -1137,7 +1137,9 @@
   "https://www.mzamin.com/article/66735",
   "https://dailysangram.com/international/Wq23lNcZB7nv/",
   "https://www.mzamin.com/article/66737",
-  "https://dailysangram.com/bangladesh/country-news/HWYvtwag4cYB/"
+  "https://dailysangram.com/bangladesh/country-news/HWYvtwag4cYB/",
+  "https://dailysangram.com/bangladesh/country-news/Ekwqrd8vlxwb/",
+  "https://dailysangram.com/bangladesh/country-news/mdy2z8UGOGXZ/"
  ],
  "posts": [
   {
@@ -2479,11 +2481,17 @@
   {
    "url": "https://www.mzamin.com/article/66737",
    "time": "2026-12-04T04:45:50.304039+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Ekwqrd8vlxwb/",
+   "time": "2026-12-04T04:50:38.782344+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mdy2z8UGOGXZ/",
+   "time": "2026-12-04T04:50:50.421674+00:00"
   }
  ],
  "titles": [
-  "তরুণদের ২০ লাখ টাকা ঋণ, ‘উদ্যোগ’ কর্মসূচিতে আবেদনের সময় বাড়লো - MZamin",
-  "নির্বাহী ম্যাজিস্ট্রেটরা এক বছরের জন্য বিচারিক ক্ষমতা পেলেন - MZamin",
   "সীতাকুণ্ডে জামায়াতের বিক্ষোভ মিছিল ও সমাবেশ - MZamin",
   "কলকাতা-শিলিগুড়িতে বাংলাদেশের নতুন ভিসা কেন্দ্র চালু - MZamin",
   "হৃদয়ের ফিফটির পর বিতর্কিত সিদ্ধান্তে পারভেজের আক্ষেপ - MZamin",
@@ -2781,7 +2789,9 @@
   "জোট ছাড়ার শর্ত দিয়ে বিপাকে বেনেট, অনিশ্চিত নেতানিয়াহুর ভবিষ্যৎ - MZamin",
   "৬৩ জনকে ক্ষমা ও সাজা মওকুফ করলেন ডনাল্ড ট্রাম্প - MZamin",
   "চীনে নিষিদ্ধ চিপ সরবরাহ, সিনেটের জেরার মুখে এনভিডিয়ার সিইও",
-  "ফের বাড়লো স্বর্ণের দাম - MZamin"
+  "ফের বাড়লো স্বর্ণের দাম - MZamin",
+  "খুলনায় ওয়াসার প্রকৌশলীর হাত ভেঙে দিলেন বিএনপি নেতারা",
+  "তোপের মুখে ফকির সমিতির সভাপতির পদত্যাগ, চাইলেন ক্ষমা"
  ],
  "seeded": [
   "dailysangram",
