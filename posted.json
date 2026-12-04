@@ -1236,7 +1236,8 @@
   "https://dailysangram.com/bangladesh/capital/nbVcazDqdNWMdS61/",
   "https://www.mzamin.com/article/67063",
   "https://dailysangram.com/bangladesh/capital/DRdak2dHDzjZUZiD/",
-  "https://dailysangram.com/bangladesh/capital/HE4AnXcvihwa0abu/"
+  "https://dailysangram.com/bangladesh/capital/HE4AnXcvihwa0abu/",
+  "https://dailysangram.com/international/asia/cPt4SWZ1acY7xLDu/"
  ],
  "posts": [
   {
@@ -2878,10 +2879,13 @@
   {
    "url": "https://www.mzamin.com/article/67063",
    "time": "2026-12-04T15:50:46.351796+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/asia/cPt4SWZ1acY7xLDu/",
+   "time": "2026-12-04T16:45:39.196020+00:00"
   }
  ],
  "titles": [
-  "ইউনিয়ন পরিষদ নির্বাচন সুন্দর ও গ্রহণযোগ্য হবে : সিইসি",
   "সাতক্ষীরায় জলাবদ্ধ জমিতে পানিফল চাষে কর্মসংস্থান বাড়ছে, বছরে ২৫ কোটি টাকার বাণিজ্যের সম্ভাবনা",
   "সাংবাদিক এমএ বাকীর পরিবারের ওপর হামলা, ডিআরইউ'র উদ্বেগ - MZamin",
   "মন্ত্রিসভার সদস্যদের দেশেই চিকিৎসা নিতে উৎসাহিত করলেন প্রধানমন্ত্রী - MZamin",
@@ -3180,7 +3184,8 @@
   "মার্কিন তরুণদের অর্ধেকের চোখে ইসরাইল এখন শত্রু - MZamin",
   "ডিএনসিসির ফুটবল টুর্নামেন্ট উদ্বোধনে গ্যাস বেলুন বিস্ফোরণ - MZamin",
   "এদেশের মানুষ নতুন করে কোনো জালিম বা ফ্যাসিবাদকে মেনে নিবেনা: শেরেবাংলা নগরে সেলিম উদ্দিন",
-  "প্রতিবন্ধী শিশুদের শিক্ষার মূলধারায় যুক্ত করতে সমন্বিত উদ্যোগ জরুরি - MZamin"
+  "প্রতিবন্ধী শিশুদের শিক্ষার মূলধারায় যুক্ত করতে সমন্বিত উদ্যোগ জরুরি - MZamin",
+  "অবৈধ অনুপ্রবেশ ঠেকাতে বাংলাদেশ সীমান্তে দেখামাত্র গুলীর সুপারিশ আসাম সরকারের কমিটির"
  ],
  "seeded": [
   "dailysangram",
