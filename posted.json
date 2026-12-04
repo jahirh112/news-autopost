@@ -1214,7 +1214,9 @@
   "https://dailysangram.com/bangladesh/accidents/rxMlvMjOxvDvejk2/",
   "https://www.mzamin.com/article/66783",
   "https://www.mzamin.com/article/66784",
-  "https://www.mzamin.com/article/66785"
+  "https://www.mzamin.com/article/66785",
+  "https://dailysangram.com/bangladesh/country-news/Zl6OQ8tkOdhTPac7/",
+  "https://www.mzamin.com/article/66786"
  ],
  "posts": [
   {
@@ -2796,11 +2798,17 @@
   {
    "url": "https://www.mzamin.com/article/66785",
    "time": "2026-12-04T13:05:33.327245+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Zl6OQ8tkOdhTPac7/",
+   "time": "2026-12-04T13:25:34.768784+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66786",
+   "time": "2026-12-04T13:25:46.625056+00:00"
   }
  ],
  "titles": [
-  "জাতীয় ঐক্য, গণতন্ত্র ও দেশ গঠনের প্রেরণার নাম ৭ই নভেম্বর - MZamin",
-  "৫০০ টাকা কমিয়ে দায় সারল ইবি, অধরা ৫ম সমাবর্তন ফি",
   "মামলায় কক্সবাজারের সাবেক ডিসি ও এডিসিকে ১৫ বছরের কারাদণ্ড",
   "বোন হিসেবে ট্রাইব্যুনালে ভিন্ন আচরণ করছেন জিয়াউলের আইনজীবী",
   "শীতার্ত মানুষের জন্য এক লাখ শীতবস্ত্র চেয়ে মন্ত্রণালয়ে চাহিদাপত্র - MZamin",
@@ -3098,7 +3106,9 @@
   "যুক্তরাষ্ট্রে মসজিদে কোরআন পোড়ানোর পর রাখা হলো মৃত শূকর - MZamin",
   "সিরাজদিখানে দুই মোটরসাইকেলের সংঘর্ষে নিহত ২, অপর চালক পলাতক",
   "সীমান্তের পিলার মেরামত ও স্ট্রিপ ম্যাপ হালনাগাদ নিয়ে বাংলাদেশ-ভারত আলোচনা - MZamin",
-  "নতুন সিনেমায় জয়া? - MZamin"
+  "নতুন সিনেমায় জয়া? - MZamin",
+  "৪০ বছর পর বিধবা কমেলা খাতুনের ঘরে নলকূপ স্থাপন করল YDF",
+  "সেনাবাহিনীকে নিয়ে টেলিগ্রাফের প্রতিবেদন ভিত্তিহীন ও বিভ্রান্তিকর: দিল্লিস্থ বাংলাদেশ হাইকমিশন - MZamin"
  ],
  "seeded": [
   "dailysangram",
