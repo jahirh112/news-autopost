@@ -1134,7 +1134,10 @@
   "https://www.mzamin.com/article/66732",
   "https://www.mzamin.com/article/66733",
   "https://www.mzamin.com/article/66734",
-  "https://www.mzamin.com/article/66735"
+  "https://www.mzamin.com/article/66735",
+  "https://dailysangram.com/international/Wq23lNcZB7nv/",
+  "https://www.mzamin.com/article/66737",
+  "https://dailysangram.com/bangladesh/country-news/HWYvtwag4cYB/"
  ],
  "posts": [
   {
@@ -2468,11 +2471,17 @@
   {
    "url": "https://www.mzamin.com/article/66734",
    "time": "2026-12-04T04:35:28.987762+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/Wq23lNcZB7nv/",
+   "time": "2026-12-04T04:45:36.720935+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66737",
+   "time": "2026-12-04T04:45:50.304039+00:00"
   }
  ],
  "titles": [
-  "ভারতের কাছে ৮০০ মিলিয়ন ডলারের ব্রহ্মস ক্ষেপণাস্ত্র ‘কেনার পথে’ আমিরাত - MZamin",
-  "‘শুধু টি-টোয়েন্টি নয়, ওয়ানডেতেও নিজেকে প্রমাণ করতে চেয়েছি’ - MZamin",
   "তরুণদের ২০ লাখ টাকা ঋণ, ‘উদ্যোগ’ কর্মসূচিতে আবেদনের সময় বাড়লো - MZamin",
   "নির্বাহী ম্যাজিস্ট্রেটরা এক বছরের জন্য বিচারিক ক্ষমতা পেলেন - MZamin",
   "সীতাকুণ্ডে জামায়াতের বিক্ষোভ মিছিল ও সমাবেশ - MZamin",
@@ -2770,7 +2779,9 @@
   "৩ মাসে গ্যাসের দাম বেড়েছে ৩৫%, চাপে কোটি গ্রাহক - MZamin",
   "সিলেটে মাহফিলে পদদলিত হয়ে দুজনের মৃত্যু - MZamin",
   "জোট ছাড়ার শর্ত দিয়ে বিপাকে বেনেট, অনিশ্চিত নেতানিয়াহুর ভবিষ্যৎ - MZamin",
-  "৬৩ জনকে ক্ষমা ও সাজা মওকুফ করলেন ডনাল্ড ট্রাম্প - MZamin"
+  "৬৩ জনকে ক্ষমা ও সাজা মওকুফ করলেন ডনাল্ড ট্রাম্প - MZamin",
+  "চীনে নিষিদ্ধ চিপ সরবরাহ, সিনেটের জেরার মুখে এনভিডিয়ার সিইও",
+  "ফের বাড়লো স্বর্ণের দাম - MZamin"
  ],
  "seeded": [
   "dailysangram",
