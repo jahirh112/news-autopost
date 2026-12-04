@@ -1248,7 +1248,10 @@
   "https://dailysangram.com/bangladesh/capital/E9PF56F6Ky7fQ78D/",
   "https://dailysangram.com/bangladesh/capital/KsG7IloSFpTsCzJv/",
   "https://dailysangram.com/bangladesh/capital/JCTKhdOLS8Y58tHU/",
-  "https://dailysangram.com/bangladesh/capital/IgaW0IAdHQ8ANntl/"
+  "https://dailysangram.com/bangladesh/capital/IgaW0IAdHQ8ANntl/",
+  "https://dailysangram.com/economy/markets/KoECMFEmRmRZ6exQ/",
+  "https://dailysangram.com/bangladesh/country-news/EB9l6O4VMZDwlIQy/",
+  "https://dailysangram.com/bangladesh/politics/XDvdlzF1LvJKDWrd/"
  ],
  "posts": [
   {
@@ -2914,11 +2917,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/JCTKhdOLS8Y58tHU/",
    "time": "2026-12-04T17:16:07.514742+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/markets/KoECMFEmRmRZ6exQ/",
+   "time": "2026-12-04T17:20:42.731431+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/EB9l6O4VMZDwlIQy/",
+   "time": "2026-12-04T17:20:54.040473+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশ সফরে আসছেন মার্কিন আন্ডার সেক্রেটারি অ্যালিসন হুকার - MZamin",
-  "পার্বত্য চুক্তির পুনর্মূল্যায়ন এখন সময়ের দাবি",
   "বিজয়ের মাস ডিসেম্বর",
   "খুলনায় সীমান্ত এক্সপ্রেসে আগুন ॥ পুড়ল তিন বগি",
   "রাজনৈতিক দলের সাথে ইসির সংলাপ ভোটযুদ্ধ নয়, ভোট উৎসব চায় ইসি: সিইসি",
@@ -3216,7 +3225,9 @@
   "শ্রমিক অসন্তোষে ৬৬৭ মিলিয়ন ডলারের পণ্যে মূল্যছাড় দিতে হয়েছে",
   "আন্তর্জাতিক প্রতিবন্ধী দিবসে ডাকসু-ডিআরবির সেমিনার",
   "ফ্যাসিবাদ ও সন্ত্রাসবাদের পুনরুত্থান ঠেকাতে সর্বদলীয় ঐক্যের ডাক",
-  "বনশ্রীতে হাসপাতালে হামলার ঘটনায় দোষীদের দৃষ্টান্তমূলক শাস্তি দাবি এনডিএফের"
+  "বনশ্রীতে হাসপাতালে হামলার ঘটনায় দোষীদের দৃষ্টান্তমূলক শাস্তি দাবি এনডিএফের",
+  "শীতের সবজি বাজারে দামে উত্তাপ কমছে না",
+  "প্রধানমন্ত্রী বগুড়া ও গাইবান্ধা সফরে আসছেন আজ"
  ],
  "seeded": [
   "dailysangram",
