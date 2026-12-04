@@ -1116,7 +1116,8 @@
   "https://www.mzamin.com/article/66717",
   "https://www.mzamin.com/article/66716",
   "https://dailysangram.com/bangladesh/national/jVsK2xew0lMwQNum/",
-  "https://dailysangram.com/bangladesh/national/ypBpkcMuTwNxEoQM/"
+  "https://dailysangram.com/bangladesh/national/ypBpkcMuTwNxEoQM/",
+  "https://www.mzamin.com/article/66721"
  ],
  "posts": [
   {
@@ -2394,10 +2395,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/GxdRAP64dVo9t9mH/",
    "time": "2026-12-03T16:25:56.155881+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66721",
+   "time": "2026-12-04T01:25:38.209579+00:00"
   }
  ],
  "titles": [
-  "গুরুদাসপুরে ৩০ লাখ টাকার হেরোইনসহ মাইক্রোবাস জব্দ",
   "গাজা নিয়ে শান্তি পরিকল্পনা বাস্তবায়নে ‘বোর্ড অব পিস’-এর সাথে ট্রাম্পের বৈঠক",
   "মুক্তিযুদ্ধ নিয়ে স্পিকারের বক্তব্যে ভারতের জবাব - MZamin",
   "হৃদয়ের ফিফটিতে ২৪৫ রান বাংলাদেশের - MZamin",
@@ -2696,7 +2700,8 @@
   "দেশে ও বিদেশে সব সরকারি-বেসরকারি প্রতিষ্ঠানে কালেমা তাইয়্যেবা প্রদর্শনের নির্দেশ",
   "প্রতিবন্ধীদের অধিকার-মর্যাদা প্রতিষ্ঠায় সবাইকে এগিয়ে আসার আহ্বান এমপি বাচ্চুর",
   "বাংলা একাডেমির সভাপতির দায়িত্ব গ্রহণ করলেন অধ্যাপক সুকোমল বড়ুয়া - MZamin",
-  "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ অগ্নিকাণ্ড"
+  "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ অগ্নিকাণ্ড",
+  "বাংলাদেশ ভ্রমণে কর্মকর্তাদের সতর্ক করল জাতিসংঘ - MZamin"
  ],
  "seeded": [
   "dailysangram",
