@@ -1229,7 +1229,10 @@
   "https://www.mzamin.com/article/66837",
   "https://www.mzamin.com/article/67028",
   "https://dailysangram.com/bangladesh/country-news/Kie9lt1LIlSNEo4J/",
-  "https://www.mzamin.com/article/67029"
+  "https://www.mzamin.com/article/67029",
+  "https://www.mzamin.com/article/67038",
+  "https://www.mzamin.com/article/67036",
+  "https://www.mzamin.com/article/67037"
  ],
  "posts": [
   {
@@ -2859,10 +2862,13 @@
   {
    "url": "https://www.mzamin.com/article/67028",
    "time": "2026-12-04T15:06:38.816965+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67038",
+   "time": "2026-12-04T15:15:45.604545+00:00"
   }
  ],
  "titles": [
-  "প্রথম দিনে অনুপস্থিত ৪৩১৩, বহিষ্কার ২২ পরীক্ষার্থী - MZamin",
   "রাতভর সৌদি সীমান্তে অতর্কিত হামলা, ৬০ সেনা নিহত - MZamin",
   "প্রধানমন্ত্রীর জনকল্যাণমূলক কর্মসূচি বাস্তবায়নে আন্তরিক হওয়ার আহ্বান ধর্মমন্ত্রীর - MZamin",
   "ইউনিয়ন পরিষদ নির্বাচন সুন্দর ও গ্রহণযোগ্য হবে : সিইসি",
@@ -3161,7 +3167,8 @@
   "এর প্রতিদান তাদেরকে দিতে হবেই: বিজিবি মহাপরিচালক - MZamin",
   "ফ্যাসিবাদের নিকৃষ্টতম রূপ হাসিনা: রিজভী - MZamin",
   "জীবিত আছেন নিখোঁজ বিজিবি সদস্যসহ তিনজন, উদ্ধারে অভিযান - MZamin",
-  "মার্কিন তরুণদের অর্ধেকের চোখে ইসরাইল এখন শত্রু - MZamin"
+  "মার্কিন তরুণদের অর্ধেকের চোখে ইসরাইল এখন শত্রু - MZamin",
+  "ডিএনসিসির ফুটবল টুর্নামেন্ট উদ্বোধনে গ্যাস বেলুন বিস্ফোরণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
