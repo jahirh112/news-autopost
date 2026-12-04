@@ -1118,7 +1118,8 @@
   "https://dailysangram.com/bangladesh/national/jVsK2xew0lMwQNum/",
   "https://dailysangram.com/bangladesh/national/ypBpkcMuTwNxEoQM/",
   "https://www.mzamin.com/article/66721",
-  "https://www.mzamin.com/article/66722"
+  "https://www.mzamin.com/article/66722",
+  "https://www.mzamin.com/article/66723"
  ],
  "posts": [
   {
@@ -2404,10 +2405,13 @@
   {
    "url": "https://www.mzamin.com/article/66722",
    "time": "2026-12-04T02:50:34.811672+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66723",
+   "time": "2026-12-04T03:05:32.387768+00:00"
   }
  ],
  "titles": [
-  "মুক্তিযুদ্ধ নিয়ে স্পিকারের বক্তব্যে ভারতের জবাব - MZamin",
   "হৃদয়ের ফিফটিতে ২৪৫ রান বাংলাদেশের - MZamin",
   "সিরাজদীখানে দুই ইটভাটাকে দেড় লাখ টাকা জরিমানা, কার্যক্রম বন্ধ রাখার নির্দেশ",
   "ব্যাংকের অফিস ও লেনদেনের নতুন সময়সূচি ঘোষণা",
@@ -2706,7 +2710,8 @@
   "বাংলা একাডেমির সভাপতির দায়িত্ব গ্রহণ করলেন অধ্যাপক সুকোমল বড়ুয়া - MZamin",
   "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ অগ্নিকাণ্ড",
   "বাংলাদেশ ভ্রমণে কর্মকর্তাদের সতর্ক করল জাতিসংঘ - MZamin",
-  "হাসিনার ছায়া, অস্থিরতার শঙ্কা - MZamin"
+  "হাসিনার ছায়া, অস্থিরতার শঙ্কা - MZamin",
+  "বিএনপির প্রার্থী সাইফুল ইসলাম সুমন - MZamin"
  ],
  "seeded": [
   "dailysangram",
