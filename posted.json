@@ -1194,7 +1194,8 @@
   "https://www.mzamin.com/article/66771",
   "https://dailysangram.com/bangladesh/politics/dosIRIsxXL6uknD2/",
   "https://www.mzamin.com/article/66772",
-  "https://dailysangram.com/bangladesh/crime/WDZB7FGJEsWkW8KS/"
+  "https://dailysangram.com/bangladesh/crime/WDZB7FGJEsWkW8KS/",
+  "https://dailysangram.com/bangladesh/country-news/Bxr1ddEUVtA5q1mk/"
  ],
  "posts": [
   {
@@ -2712,10 +2713,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/WDZB7FGJEsWkW8KS/",
    "time": "2026-12-04T10:45:42.655412+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Bxr1ddEUVtA5q1mk/",
+   "time": "2026-12-04T10:50:39.764709+00:00"
   }
  ],
  "titles": [
-  "বিএফএলে পাতানো ম্যাচের ছায়া, তদন্তে বাফুফে - MZamin",
   "টেকনাফে পৃথক অভিযানে ১ লাখ ইয়াবা উদ্ধার, আটক ১ - MZamin",
   "ছোট পর্দায় আজকের খেলা - MZamin",
   "সুন্দরবন সংলগ্ন শাকবাড়িয়ার তীরে বাঘের আতঙ্ক ও মেছো বিড়ালের চিহ্ন",
@@ -3014,7 +3018,8 @@
   "বাংলাদেশের ফুটবল উন্নয়নে গুরুত্ব ফিফার - MZamin",
   "বহিঃশক্তির ইন্ধনে পার্বত্য অঞ্চলে সশস্ত্র সন্ত্রাসী গোষ্ঠীর তৎপরতা রাষ্ট্রের সার্বভৌমত্ব ও নিরাপত্তার জন্য হুমকি: এনসিপি - MZamin",
   "আফগানিস্তানে নাম হারিয়ে নারীরা শুধুই ‘বিবি’! ভাইরাল খবরের পেছনের অজানা সত্য - MZamin",
-  "এমপি আমির হামজাকে নিয়ে নাগেশ্বরী স্বাস্থ্য কর্মকর্তা সুজনের মানহানিকর পোস্ট, এলাকায় তোলপাড়"
+  "এমপি আমির হামজাকে নিয়ে নাগেশ্বরী স্বাস্থ্য কর্মকর্তা সুজনের মানহানিকর পোস্ট, এলাকায় তোলপাড়",
+  "পটুয়াখালীতে শত শত মুসল্লির অংশগ্রহণে আব্দুল্লাহ নাহিয়ানের ‘ফজর হিরোস’ ক্যাম্পেইন শুরু"
  ],
  "seeded": [
   "dailysangram",
