@@ -1306,7 +1306,19 @@
   "https://www.mzamin.com/article/66805",
   "https://www.mzamin.com/article/66804",
   "https://www.mzamin.com/article/66823",
-  "https://www.mzamin.com/article/66822"
+  "https://www.mzamin.com/article/66822",
+  "https://www.mzamin.com/article/66802",
+  "https://www.mzamin.com/article/66800",
+  "https://www.mzamin.com/article/66797",
+  "https://www.mzamin.com/article/67067",
+  "https://www.mzamin.com/article/66803",
+  "https://www.mzamin.com/article/66801",
+  "https://www.mzamin.com/article/66799",
+  "https://www.mzamin.com/article/66798",
+  "https://www.mzamin.com/article/67069",
+  "https://www.mzamin.com/article/67068",
+  "https://www.mzamin.com/article/67066",
+  "https://www.mzamin.com/article/67065"
  ],
  "posts": [
   {
@@ -3144,13 +3156,25 @@
   {
    "url": "https://www.mzamin.com/article/66804",
    "time": "2026-12-04T18:17:34.384527+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66802",
+   "time": "2026-12-04T18:20:37.893637+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66800",
+   "time": "2026-12-04T18:21:49.367855+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66797",
+   "time": "2026-12-04T18:23:02.514220+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67067",
+   "time": "2026-12-04T18:24:21.328763+00:00"
   }
  ],
  "titles": [
-  "মারা গেলেন বৃটিশ চলচ্চিত্রের কিংবদন্তি মাইকেল কেইন - MZamin",
-  "জাতিসংঘ মহাসচিব পদে লড়াই থেকে সরে দাঁড়ালেন ইকুয়েডরের প্রার্থী - MZamin",
-  "খুবিতে বাড়ল কর্মঘণ্টা, ক্লাস-অফিস চলবে বিকেল ৫টা পর্যন্ত",
-  "খুলনায় দুর্বৃত্তের গুলিতে যুবক হত্যা",
   "গাজীপুরে অগ্নিকাণ্ডে ক্ষতিগ্রস্ত ৯ শ্রমিক পরিবারের পাশে জামায়াত",
   "সোনালী জুটমিল গেট থেকে নিষিদ্ধ আ.লীগের দুই নেতাকর্মী গ্রেপ্তার",
   "লিবিয়ার বন্দিশালা থেকে দেশে ফিরলেন ১৭৪ বাংলাদেশি",
@@ -3446,7 +3470,11 @@
   "ব্রিজ দেবে ঝুলে আছে ট্রাক, যান চলাচল বন্ধ - MZamin",
   "বাবুলের দুর্দশার জীবন - MZamin",
   "দুই মাসের বেতন পাননি চুয়েটের ৭৭ আনসার সদস্য - MZamin",
-  "ভিপি সুমন মনোনয়ন পাওয়ায় তৃণমূলে উচ্ছ্বাস - MZamin"
+  "ভিপি সুমন মনোনয়ন পাওয়ায় তৃণমূলে উচ্ছ্বাস - MZamin",
+  "মশার কয়েল থেকে আগুন, গৃহবধূ দগ্ধসহ পুড়লো বসতঘর - MZamin",
+  "গজারিয়ায় বিএনপি’র নেতার বাড়ির জানালার কাঁচ ভাঙচুর - MZamin",
+  "মেহেরপুরে মাদ্রাসা কাণ্ডের ঘটনায় ধর্ষণ মামলা করলেন সেই নারী - MZamin",
+  "গোপালগঞ্জে ক্ষমতার সমীকরণে নতুন বাস্তবতা - MZamin"
  ],
  "seeded": [
   "dailysangram",
