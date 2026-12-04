@@ -1195,7 +1195,9 @@
   "https://dailysangram.com/bangladesh/politics/dosIRIsxXL6uknD2/",
   "https://www.mzamin.com/article/66772",
   "https://dailysangram.com/bangladesh/crime/WDZB7FGJEsWkW8KS/",
-  "https://dailysangram.com/bangladesh/country-news/Bxr1ddEUVtA5q1mk/"
+  "https://dailysangram.com/bangladesh/country-news/Bxr1ddEUVtA5q1mk/",
+  "https://dailysangram.com/bangladesh/national/H1vIg1u7d1HnpcRj/",
+  "https://www.mzamin.com/article/66773"
  ],
  "posts": [
   {
@@ -2717,11 +2719,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Bxr1ddEUVtA5q1mk/",
    "time": "2026-12-04T10:50:39.764709+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/H1vIg1u7d1HnpcRj/",
+   "time": "2026-12-04T10:55:36.563199+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66773",
+   "time": "2026-12-04T10:55:56.466916+00:00"
   }
  ],
  "titles": [
-  "টেকনাফে পৃথক অভিযানে ১ লাখ ইয়াবা উদ্ধার, আটক ১ - MZamin",
-  "ছোট পর্দায় আজকের খেলা - MZamin",
   "সুন্দরবন সংলগ্ন শাকবাড়িয়ার তীরে বাঘের আতঙ্ক ও মেছো বিড়ালের চিহ্ন",
   "এক বছরে খুলনায় ১০২ জন এইচআইভি শনাক্ত, মৃত্যু ১৯",
   "খুলনায় ৪০ কেজি ওজনের সামুদ্রিক কাছিম জব্দ",
@@ -3019,7 +3027,9 @@
   "বহিঃশক্তির ইন্ধনে পার্বত্য অঞ্চলে সশস্ত্র সন্ত্রাসী গোষ্ঠীর তৎপরতা রাষ্ট্রের সার্বভৌমত্ব ও নিরাপত্তার জন্য হুমকি: এনসিপি - MZamin",
   "আফগানিস্তানে নাম হারিয়ে নারীরা শুধুই ‘বিবি’! ভাইরাল খবরের পেছনের অজানা সত্য - MZamin",
   "এমপি আমির হামজাকে নিয়ে নাগেশ্বরী স্বাস্থ্য কর্মকর্তা সুজনের মানহানিকর পোস্ট, এলাকায় তোলপাড়",
-  "পটুয়াখালীতে শত শত মুসল্লির অংশগ্রহণে আব্দুল্লাহ নাহিয়ানের ‘ফজর হিরোস’ ক্যাম্পেইন শুরু"
+  "পটুয়াখালীতে শত শত মুসল্লির অংশগ্রহণে আব্দুল্লাহ নাহিয়ানের ‘ফজর হিরোস’ ক্যাম্পেইন শুরু",
+  "সেনা ও বিজিবি সদস্য হত্যার প্রতিবাদে সন্ধ্যায় বায়তুল মোকাররমে জামায়াতের বিক্ষোভ",
+  "স্যান্ডপেপার-কাণ্ডের পুনর্জন্ম ‘বিপজ্জনক’ হয়ে উঠছে, সতর্ক করলেন স্টোকস - MZamin"
  ],
  "seeded": [
   "dailysangram",
