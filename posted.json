@@ -1130,7 +1130,8 @@
   "https://dailysangram.com/bangladesh/ks2hcdHPnU6y/",
   "https://dailysangram.com/bangladesh/national/ehGNflLd1b3vbQXq/",
   "https://www.mzamin.com/article/66730",
-  "https://www.mzamin.com/article/66731"
+  "https://www.mzamin.com/article/66731",
+  "https://www.mzamin.com/article/66732"
  ],
  "posts": [
   {
@@ -2452,10 +2453,13 @@
   {
    "url": "https://www.mzamin.com/article/66730",
    "time": "2026-12-04T03:50:47.399417+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66732",
+   "time": "2026-12-04T04:15:32.656596+00:00"
   }
  ],
  "titles": [
-  "নভেম্বরে রেমিট্যান্স এলো ৩৬ হাজার ১৭৪ কোটি টাকা",
   "সমাবেশ দিয়ে বিজয় মাসের বিএনপি’র কর্মসূচি শুরু - MZamin",
   "রাজনগরে শাহ হাছন আলী ফাউন্ডেশনের ৩য় ফ্রি মেডিকেল ক্যাম্প সম্পন্ন - MZamin",
   "ভারতের কাছে ৮০০ মিলিয়ন ডলারের ব্রহ্মস ক্ষেপণাস্ত্র ‘কেনার পথে’ আমিরাত - MZamin",
@@ -2754,7 +2758,8 @@
   "সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬",
   "সেই দুই শিক্ষককে আটকের পর নারীও পুলিশি হেফাজতে - MZamin",
   "বাংলাদেশে ভ্রমণ সতর্কতা জারি জাতিসংঘের",
-  "৩ মাসে গ্যাসের দাম বেড়েছে ৩৫%, চাপে কোটি গ্রাহক - MZamin"
+  "৩ মাসে গ্যাসের দাম বেড়েছে ৩৫%, চাপে কোটি গ্রাহক - MZamin",
+  "সিলেটে মাহফিলে পদদলিত হয়ে দুজনের মৃত্যু - MZamin"
  ],
  "seeded": [
   "dailysangram",
