@@ -1145,7 +1145,8 @@
   "https://dailysangram.com/bangladesh/politics/DDvlQvSfnehPaaru/",
   "https://www.mzamin.com/article/66740",
   "https://dailysangram.com/bangladesh/country-news/2jn6kJXTvh2o/",
-  "https://www.mzamin.com/article/66741"
+  "https://www.mzamin.com/article/66741",
+  "https://www.mzamin.com/article/66742"
  ],
  "posts": [
   {
@@ -2507,10 +2508,13 @@
   {
    "url": "https://www.mzamin.com/article/66741",
    "time": "2026-12-04T05:25:38.177979+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66742",
+   "time": "2026-12-04T05:50:35.709792+00:00"
   }
  ],
  "titles": [
-  "তৃতীয় কর্মসংস্থান বিপ্লবের দিকে এগিয়ে যেতে চায় সরকার: ড. তিতুমীর - MZamin",
   "বিচার বিভাগ ও পুলিশের সমন্বয় জোরদারে জিএমপি কমিশনারের উদ্যোগ",
   "স্বাস্থ্যমন্ত্রীর নির্দেশে অবশেষে বরকত উল রইসের বদলি - MZamin",
   "গোবিন্দগঞ্জে জোরপূর্বক কৃষকের জমির মাটি বিক্রি - MZamin",
@@ -2809,7 +2813,8 @@
   "তোপের মুখে ফকির সমিতির সভাপতির পদত্যাগ, চাইলেন ক্ষমা",
   "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলি: নিখোঁজ ৪ বিজিবি সদস্যের মধ্যে ৩ জনের মরদেহ উদ্ধার - MZamin",
   "জমি বাজেয়াপ্ত, হাইকোর্টে রাম চরণ - MZamin",
-  "চিকিৎসক দেখাতে ঢাকায় এসে স্বামী নিহত, স্ত্রী আহত - MZamin"
+  "চিকিৎসক দেখাতে ঢাকায় এসে স্বামী নিহত, স্ত্রী আহত - MZamin",
+  "রাজধানীতে গ্রেপ্তার ৪৭৮ - MZamin"
  ],
  "seeded": [
   "dailysangram",
