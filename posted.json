@@ -1170,7 +1170,11 @@
   "https://www.mzamin.com/article/66757",
   "https://www.mzamin.com/article/66756",
   "https://dailysangram.com/bangladesh/country-news/NGR67BdqQojq/",
-  "https://dailysangram.com/bangladesh/AeFvjakxEmcm/"
+  "https://dailysangram.com/bangladesh/AeFvjakxEmcm/",
+  "https://dailysangram.com/bangladesh/country-news/dQeXRdx2EYo3/",
+  "https://dailysangram.com/bangladesh/country-news/pU1SId496pay/",
+  "https://www.mzamin.com/article/66759",
+  "https://www.mzamin.com/article/66758"
  ],
  "posts": [
   {
@@ -2612,13 +2616,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/AeFvjakxEmcm/",
    "time": "2026-12-04T08:35:35.215376+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/dQeXRdx2EYo3/",
+   "time": "2026-12-04T08:40:41.384468+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/pU1SId496pay/",
+   "time": "2026-12-04T08:40:54.383984+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66759",
+   "time": "2026-12-04T08:41:04.574104+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66758",
+   "time": "2026-12-04T08:41:16.811528+00:00"
   }
  ],
  "titles": [
-  "কালাইয়ে প্রতিপক্ষকে ফাঁসাতে স্ত্রীকে হত্যা, স্বামীর যাবজ্জীবন - MZamin",
-  "তদন্তের মুখে ইন্ডিগোর সিইও, কিনেছেন ব্যক্তিগত দ্বীপ - MZamin",
-  "দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ হওয়ার আহ্বান রাষ্ট্রপতির",
-  "‘আমরা সঠিক পথেই আছি’ - MZamin",
   "ধুনটে নাশকতার মামলায় ছাত্রলীগ নেতা গ্রেপ্তার - MZamin",
   "দণ্ডিত আসামি শেখ হাসিনাকে ট্রাভেল ডকুমেন্ট দিয়ে ফিরিয়ে আনা হবে না: তথ্য উপদেষ্টা",
   "স্পেনের নির্বাচনের ফল ইউরোপের রাজনীতিতে কী প্রভাব ফেলবে? - MZamin",
@@ -2914,7 +2930,11 @@
   "দেশকে এগিয়ে নিতে রাজনৈতিক সংলাপ হওয়া উচিত:  প্রেসিডেন্ট - MZamin",
   "প্রধানমন্ত্রীর সফর ঘিরে বগুড়া ও গাইবান্ধাসহ উত্তরাঞ্চলে ব্যাপক প্রস্তুতি - MZamin",
   "৫ ডিসেম্বর সাতক্ষীরায় ডা. শফিকুর রহমানের জনসভা, প্রস্তুতি পরিদর্শনে কেন্দ্রীয় নেতারা",
-  "অনাগত সন্তানকে দেখা হলো না ফিরোজের, অপেক্ষায় অন্তঃসত্ত্বা স্ত্রী-ছোট্ট শিশু"
+  "অনাগত সন্তানকে দেখা হলো না ফিরোজের, অপেক্ষায় অন্তঃসত্ত্বা স্ত্রী-ছোট্ট শিশু",
+  "নাগরপুরে নূরানী শিক্ষা উন্নয়ন সংস্থার মেধাবৃত্তি পরীক্ষা অনুষ্ঠিত, অংশ নেয় ৩৫০ শিক্ষার্থী",
+  "বিচারক এখন নিজেই বিচারপ্রার্থী, স্ত্রীর সম্পদ রক্ষায় চাইলেন প্রশাসনের সহায়তা",
+  "চলে গেলেন পশ্চিমবঙ্গের রাজনীতির বর্ণময় বিধায়ক মদন মিত্র - MZamin",
+  "জুলাই আন্দোলনে নৃশংস ঘটনার বিচার নিশ্চিত করতে হবে: রিজভী - MZamin"
  ],
  "seeded": [
   "dailysangram",
