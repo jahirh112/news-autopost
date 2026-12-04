@@ -1208,7 +1208,10 @@
   "https://www.mzamin.com/article/66780",
   "https://dailysangram.com/bangladesh/national/t7XsLZKhi38ub9wo/",
   "https://www.mzamin.com/article/66781",
-  "https://dailysangram.com/bangladesh/country-news/3DhHzI7YLNKOe62R/"
+  "https://dailysangram.com/bangladesh/country-news/3DhHzI7YLNKOe62R/",
+  "https://dailysangram.com/bangladesh/country-news/X5GGvCJK4nT6evLL/",
+  "https://www.mzamin.com/article/66782",
+  "https://dailysangram.com/bangladesh/accidents/rxMlvMjOxvDvejk2/"
  ],
  "posts": [
   {
@@ -2770,12 +2773,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/3DhHzI7YLNKOe62R/",
    "time": "2026-12-04T12:40:39.292344+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/X5GGvCJK4nT6evLL/",
+   "time": "2026-12-04T12:55:38.021850+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66782",
+   "time": "2026-12-04T12:55:49.900727+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/rxMlvMjOxvDvejk2/",
+   "time": "2026-12-04T12:56:02.703550+00:00"
   }
  ],
  "titles": [
-  "জাতীয় বিশ্ববিদ্যালয়ে ৩০ কর্মকর্তা-কর্মচারী বদলি",
-  "মহান বিজয় দিবস উপলক্ষ্যে ঢাকা বিশ্ববিদ্যালয়ে বিজয় র‌্যালি",
-  "প্রেমের প্রস্তাবে রাজি না হওয়ায় স্কুলছাত্রীকে অপহরণের অভিযোগ, পরে উদ্ধার - MZamin",
   "ক্যালেন্ডারের ভুলে তোলপাড় জাতীয় বিশ্ববিদ্যালয়",
   "ফিলিস্তিনের প্রতি সংহতি প্রকাশ করে ঢাবি ছাত্রশিবিরের ‘ কেফিয়াহ মার্চ’ অনুষ্ঠিত",
   "জাতীয় ঐক্য, গণতন্ত্র ও দেশ গঠনের প্রেরণার নাম ৭ই নভেম্বর - MZamin",
@@ -3072,7 +3084,10 @@
   "উড্ডয়নের পর ঢাকায় ফিরল শ্রীলঙ্কান এয়ারলাইনসের ফ্লাইট - MZamin",
   "পার্বত্য চট্টগ্রাম রক্ষার আন্দোলনে বেগম খালেদা জিয়া ও মাওলানা সাঈদী, স্মরণীয় সেই দিন",
   "বাংলাদেশে শাসক বদলেছে, বদলায়নি রাষ্ট্রব্যবস্থা - MZamin",
-  "শ্রমিকের ন্যায্য মজুরি ও অধিকার নিশ্চিত করতে হবে: শ্রমিক কল্যাণের এমপি মন্ডল"
+  "শ্রমিকের ন্যায্য মজুরি ও অধিকার নিশ্চিত করতে হবে: শ্রমিক কল্যাণের এমপি মন্ডল",
+  "নাটোরে তেবাড়িয়া ইউনিয়নে জামায়াত মনোনীত চেয়ারম্যান প্রার্থী হারুন অর রশিদের মোটরসাইকেল শোডাউন",
+  "যুক্তরাষ্ট্রে মসজিদে কোরআন পোড়ানোর পর রাখা হলো মৃত শূকর - MZamin",
+  "সিরাজদিখানে দুই মোটরসাইকেলের সংঘর্ষে নিহত ২, অপর চালক পলাতক"
  ],
  "seeded": [
   "dailysangram",
