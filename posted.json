@@ -1239,7 +1239,11 @@
   "https://dailysangram.com/bangladesh/capital/HE4AnXcvihwa0abu/",
   "https://dailysangram.com/international/asia/cPt4SWZ1acY7xLDu/",
   "https://dailysangram.com/bangladesh/capital/Ukf5nQjCrfePvI16/",
-  "https://dailysangram.com/bangladesh/politics/4vxeHXgsHd2SjmNp/"
+  "https://dailysangram.com/bangladesh/politics/4vxeHXgsHd2SjmNp/",
+  "https://dailysangram.com/bangladesh/capital/KndKndvZSR1I2UUY/",
+  "https://dailysangram.com/bangladesh/politics/gHJiLttrnFNS9MnN/",
+  "https://dailysangram.com/bangladesh/country-news/yplrMSxHppaihaCP/",
+  "https://dailysangram.com/bangladesh/capital/dgBrZCIky4Xp0mTs/"
  ],
  "posts": [
   {
@@ -2889,10 +2893,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/Ukf5nQjCrfePvI16/",
    "time": "2026-12-04T16:51:04.326131+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/KndKndvZSR1I2UUY/",
+   "time": "2026-12-04T16:55:43.958057+00:00"
   }
  ],
  "titles": [
-  "সাংবাদিক এমএ বাকীর পরিবারের ওপর হামলা, ডিআরইউ'র উদ্বেগ - MZamin",
   "মন্ত্রিসভার সদস্যদের দেশেই চিকিৎসা নিতে উৎসাহিত করলেন প্রধানমন্ত্রী - MZamin",
   "ভারতের লোকসভায় আসন বৃদ্ধি ও নারী সংরক্ষণ বিল পাস - MZamin",
   "নরসিংদীতে নিজেদের ককটেল বিস্ফোরণে আওয়ামী লীগের ২ কর্মী নিহত - MZamin",
@@ -3191,7 +3198,8 @@
   "এদেশের মানুষ নতুন করে কোনো জালিম বা ফ্যাসিবাদকে মেনে নিবেনা: শেরেবাংলা নগরে সেলিম উদ্দিন",
   "প্রতিবন্ধী শিশুদের শিক্ষার মূলধারায় যুক্ত করতে সমন্বিত উদ্যোগ জরুরি - MZamin",
   "অবৈধ অনুপ্রবেশ ঠেকাতে বাংলাদেশ সীমান্তে দেখামাত্র গুলীর সুপারিশ আসাম সরকারের কমিটির",
-  "সাভারে শহীদ আসহাবুল ইয়ামিনের কবর জিয়ারত ডা. শফিকুর রহমানের"
+  "সাভারে শহীদ আসহাবুল ইয়ামিনের কবর জিয়ারত ডা. শফিকুর রহমানের",
+  "শ্রমিক অসন্তোষে ৬৬৭ মিলিয়ন ডলারের পণ্যে মূল্যছাড় দিতে হয়েছে"
  ],
  "seeded": [
   "dailysangram",
