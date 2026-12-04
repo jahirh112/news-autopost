@@ -1237,7 +1237,9 @@
   "https://www.mzamin.com/article/67063",
   "https://dailysangram.com/bangladesh/capital/DRdak2dHDzjZUZiD/",
   "https://dailysangram.com/bangladesh/capital/HE4AnXcvihwa0abu/",
-  "https://dailysangram.com/international/asia/cPt4SWZ1acY7xLDu/"
+  "https://dailysangram.com/international/asia/cPt4SWZ1acY7xLDu/",
+  "https://dailysangram.com/bangladesh/capital/Ukf5nQjCrfePvI16/",
+  "https://dailysangram.com/bangladesh/politics/4vxeHXgsHd2SjmNp/"
  ],
  "posts": [
   {
@@ -2883,10 +2885,13 @@
   {
    "url": "https://dailysangram.com/international/asia/cPt4SWZ1acY7xLDu/",
    "time": "2026-12-04T16:45:39.196020+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/Ukf5nQjCrfePvI16/",
+   "time": "2026-12-04T16:51:04.326131+00:00"
   }
  ],
  "titles": [
-  "সাতক্ষীরায় জলাবদ্ধ জমিতে পানিফল চাষে কর্মসংস্থান বাড়ছে, বছরে ২৫ কোটি টাকার বাণিজ্যের সম্ভাবনা",
   "সাংবাদিক এমএ বাকীর পরিবারের ওপর হামলা, ডিআরইউ'র উদ্বেগ - MZamin",
   "মন্ত্রিসভার সদস্যদের দেশেই চিকিৎসা নিতে উৎসাহিত করলেন প্রধানমন্ত্রী - MZamin",
   "ভারতের লোকসভায় আসন বৃদ্ধি ও নারী সংরক্ষণ বিল পাস - MZamin",
@@ -3185,7 +3190,8 @@
   "ডিএনসিসির ফুটবল টুর্নামেন্ট উদ্বোধনে গ্যাস বেলুন বিস্ফোরণ - MZamin",
   "এদেশের মানুষ নতুন করে কোনো জালিম বা ফ্যাসিবাদকে মেনে নিবেনা: শেরেবাংলা নগরে সেলিম উদ্দিন",
   "প্রতিবন্ধী শিশুদের শিক্ষার মূলধারায় যুক্ত করতে সমন্বিত উদ্যোগ জরুরি - MZamin",
-  "অবৈধ অনুপ্রবেশ ঠেকাতে বাংলাদেশ সীমান্তে দেখামাত্র গুলীর সুপারিশ আসাম সরকারের কমিটির"
+  "অবৈধ অনুপ্রবেশ ঠেকাতে বাংলাদেশ সীমান্তে দেখামাত্র গুলীর সুপারিশ আসাম সরকারের কমিটির",
+  "সাভারে শহীদ আসহাবুল ইয়ামিনের কবর জিয়ারত ডা. শফিকুর রহমানের"
  ],
  "seeded": [
   "dailysangram",
