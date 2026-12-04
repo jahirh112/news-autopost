@@ -1142,7 +1142,9 @@
   "https://dailysangram.com/bangladesh/country-news/mdy2z8UGOGXZ/",
   "https://www.mzamin.com/article/66738",
   "https://www.mzamin.com/article/66739",
-  "https://dailysangram.com/bangladesh/politics/DDvlQvSfnehPaaru/"
+  "https://dailysangram.com/bangladesh/politics/DDvlQvSfnehPaaru/",
+  "https://www.mzamin.com/article/66740",
+  "https://dailysangram.com/bangladesh/country-news/2jn6kJXTvh2o/"
  ],
  "posts": [
   {
@@ -2496,10 +2498,13 @@
   {
    "url": "https://www.mzamin.com/article/66738",
    "time": "2026-12-04T05:00:50.115626+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66740",
+   "time": "2026-12-04T05:10:38.689266+00:00"
   }
  ],
  "titles": [
-  "কলকাতা-শিলিগুড়িতে বাংলাদেশের নতুন ভিসা কেন্দ্র চালু - MZamin",
   "হৃদয়ের ফিফটির পর বিতর্কিত সিদ্ধান্তে পারভেজের আক্ষেপ - MZamin",
   "তৃতীয় কর্মসংস্থান বিপ্লবের দিকে এগিয়ে যেতে চায় সরকার: ড. তিতুমীর - MZamin",
   "বিচার বিভাগ ও পুলিশের সমন্বয় জোরদারে জিএমপি কমিশনারের উদ্যোগ",
@@ -2798,7 +2803,8 @@
   "ফের বাড়লো স্বর্ণের দাম - MZamin",
   "খুলনায় ওয়াসার প্রকৌশলীর হাত ভেঙে দিলেন বিএনপি নেতারা",
   "তোপের মুখে ফকির সমিতির সভাপতির পদত্যাগ, চাইলেন ক্ষমা",
-  "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলি: নিখোঁজ ৪ বিজিবি সদস্যের মধ্যে ৩ জনের মরদেহ উদ্ধার - MZamin"
+  "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলি: নিখোঁজ ৪ বিজিবি সদস্যের মধ্যে ৩ জনের মরদেহ উদ্ধার - MZamin",
+  "জমি বাজেয়াপ্ত, হাইকোর্টে রাম চরণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
