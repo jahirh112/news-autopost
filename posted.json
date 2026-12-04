@@ -1124,7 +1124,10 @@
   "https://www.mzamin.com/article/66728",
   "https://www.mzamin.com/article/66727",
   "https://www.mzamin.com/article/66726",
-  "https://www.mzamin.com/article/66725"
+  "https://www.mzamin.com/article/66725",
+  "https://dailysangram.com/bangladesh/national/IX1RvEGBeulsosu0/",
+  "https://www.mzamin.com/article/66729",
+  "https://dailysangram.com/bangladesh/ks2hcdHPnU6y/"
  ],
  "posts": [
   {
@@ -2430,11 +2433,17 @@
   {
    "url": "https://www.mzamin.com/article/66725",
    "time": "2026-12-04T03:16:07.913419+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/IX1RvEGBeulsosu0/",
+   "time": "2026-12-04T03:25:36.666272+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66729",
+   "time": "2026-12-04T03:25:48.726436+00:00"
   }
  ],
  "titles": [
-  "হামের উপসর্গে আরও ৪ শিশুর মৃত্যু",
-  "‘ভিএআরের সিদ্ধান্তের ব্যাখ্যা পুরো বিশ্বের জানা উচিত’— মারেস্কা - MZamin",
   "আভিভা ইকুইটি ও প্রতিষ্ঠানটির পাঁচ কর্মকর্তাকে ২০ কোটি টাকা জরিমানা - MZamin",
   "গোমস্তাপুরে জামায়াত নেতা আব্দুল হাকিমের দাফন সম্পন্ন, কেন্দ্রীয় ও স্থানীয় নেতাকর্মীদের অংশগ্রহণ",
   "নভেম্বরে রেমিট্যান্স এলো ৩৬ হাজার ১৭৪ কোটি টাকা",
@@ -2732,7 +2741,9 @@
   "স্ট্যান্ডার্ড চার্টার্ডকে ডলার আমদানির সুযোগ দিলো বাংলাদেশ ব্যাংক - MZamin",
   "অপহরণের নাটক করে বাবার কাছে মুক্তিপণ দাবি - MZamin",
   "২৪ ঘণ্টায় গ্রেপ্তার ৪১৩ - MZamin",
-  "ফ্রান্সে বিদেশি কর্মীদের চাকরি বদলের অপেক্ষা ১২ মাস থেকে ৬ মাস - MZamin"
+  "ফ্রান্সে বিদেশি কর্মীদের চাকরি বদলের অপেক্ষা ১২ মাস থেকে ৬ মাস - MZamin",
+  "সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬",
+  "সেই দুই শিক্ষককে আটকের পর নারীও পুলিশি হেফাজতে - MZamin"
  ],
  "seeded": [
   "dailysangram",
