@@ -1146,7 +1146,8 @@
   "https://www.mzamin.com/article/66740",
   "https://dailysangram.com/bangladesh/country-news/2jn6kJXTvh2o/",
   "https://www.mzamin.com/article/66741",
-  "https://www.mzamin.com/article/66742"
+  "https://www.mzamin.com/article/66742",
+  "https://dailysangram.com/bangladesh/national/6IbOkFVscGNB/"
  ],
  "posts": [
   {
@@ -2512,10 +2513,13 @@
   {
    "url": "https://www.mzamin.com/article/66742",
    "time": "2026-12-04T05:50:35.709792+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/6IbOkFVscGNB/",
+   "time": "2026-12-04T06:00:47.037019+00:00"
   }
  ],
  "titles": [
-  "বিচার বিভাগ ও পুলিশের সমন্বয় জোরদারে জিএমপি কমিশনারের উদ্যোগ",
   "স্বাস্থ্যমন্ত্রীর নির্দেশে অবশেষে বরকত উল রইসের বদলি - MZamin",
   "গোবিন্দগঞ্জে জোরপূর্বক কৃষকের জমির মাটি বিক্রি - MZamin",
   "মৃত্যু ঝুঁকি নিয়েও ফিরতে প্রস্তুত, প্রয়োজনে স্থলসীমান্ত পাড়ি দেব - MZamin",
@@ -2814,7 +2818,8 @@
   "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলি: নিখোঁজ ৪ বিজিবি সদস্যের মধ্যে ৩ জনের মরদেহ উদ্ধার - MZamin",
   "জমি বাজেয়াপ্ত, হাইকোর্টে রাম চরণ - MZamin",
   "চিকিৎসক দেখাতে ঢাকায় এসে স্বামী নিহত, স্ত্রী আহত - MZamin",
-  "রাজধানীতে গ্রেপ্তার ৪৭৮ - MZamin"
+  "রাজধানীতে গ্রেপ্তার ৪৭৮ - MZamin",
+  "বান্দরবান সীমান্তে ঘটনাস্থলে যাচ্ছেন বিজিবি মহাপরিচালক"
  ],
  "seeded": [
   "dailysangram",
