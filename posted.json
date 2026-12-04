@@ -1176,7 +1176,9 @@
   "https://www.mzamin.com/article/66759",
   "https://www.mzamin.com/article/66758",
   "https://dailysangram.com/bangladesh/politics/ffGrwUjvLnIk/",
-  "https://www.mzamin.com/article/66760"
+  "https://www.mzamin.com/article/66760",
+  "https://dailysangram.com/international/HoSmIAJrwkkH/",
+  "https://dailysangram.com/bangladesh/politics/KvBOSawn2PvM/"
  ],
  "posts": [
   {
@@ -2638,10 +2640,13 @@
   {
    "url": "https://www.mzamin.com/article/66760",
    "time": "2026-12-04T08:55:30.755956+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/HoSmIAJrwkkH/",
+   "time": "2026-12-04T09:00:53.068860+00:00"
   }
  ],
  "titles": [
-  "দণ্ডিত আসামি শেখ হাসিনাকে ট্রাভেল ডকুমেন্ট দিয়ে ফিরিয়ে আনা হবে না: তথ্য উপদেষ্টা",
   "স্পেনের নির্বাচনের ফল ইউরোপের রাজনীতিতে কী প্রভাব ফেলবে? - MZamin",
   "জয়ের খোঁজে আজ সিঙ্গাপুরের মুখোমুখি বাংলাদেশের মেয়েরা - MZamin",
   "কৃত্রিম পণ্যের ভিড়ে কুটির শিল্প যেন হারিয়ে না যায়: ডা. জুবাইদা রহমান",
@@ -2940,7 +2945,8 @@
   "বিচারক এখন নিজেই বিচারপ্রার্থী, স্ত্রীর সম্পদ রক্ষায় চাইলেন প্রশাসনের সহায়তা",
   "চলে গেলেন পশ্চিমবঙ্গের রাজনীতির বর্ণময় বিধায়ক মদন মিত্র - MZamin",
   "জুলাই আন্দোলনে নৃশংস ঘটনার বিচার নিশ্চিত করতে হবে: রিজভী - MZamin",
-  "আইপিএলের মিনি নিলাম থেকে যে কারণে বাদ বাংলাদেশিরা - MZamin"
+  "আইপিএলের মিনি নিলাম থেকে যে কারণে বাদ বাংলাদেশিরা - MZamin",
+  "সীমান্তে বাংলাদেশিদের ‘দেখামাত্র গুলির’ নির্দেশ জারির সুপারিশ আসামে"
  ],
  "seeded": [
   "dailysangram",
