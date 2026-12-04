@@ -1127,7 +1127,8 @@
   "https://www.mzamin.com/article/66725",
   "https://dailysangram.com/bangladesh/national/IX1RvEGBeulsosu0/",
   "https://www.mzamin.com/article/66729",
-  "https://dailysangram.com/bangladesh/ks2hcdHPnU6y/"
+  "https://dailysangram.com/bangladesh/ks2hcdHPnU6y/",
+  "https://dailysangram.com/bangladesh/national/ehGNflLd1b3vbQXq/"
  ],
  "posts": [
   {
@@ -2441,10 +2442,13 @@
   {
    "url": "https://www.mzamin.com/article/66729",
    "time": "2026-12-04T03:25:48.726436+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/ehGNflLd1b3vbQXq/",
+   "time": "2026-12-04T03:45:37.628122+00:00"
   }
  ],
  "titles": [
-  "আভিভা ইকুইটি ও প্রতিষ্ঠানটির পাঁচ কর্মকর্তাকে ২০ কোটি টাকা জরিমানা - MZamin",
   "গোমস্তাপুরে জামায়াত নেতা আব্দুল হাকিমের দাফন সম্পন্ন, কেন্দ্রীয় ও স্থানীয় নেতাকর্মীদের অংশগ্রহণ",
   "নভেম্বরে রেমিট্যান্স এলো ৩৬ হাজার ১৭৪ কোটি টাকা",
   "সমাবেশ দিয়ে বিজয় মাসের বিএনপি’র কর্মসূচি শুরু - MZamin",
@@ -2743,7 +2747,8 @@
   "২৪ ঘণ্টায় গ্রেপ্তার ৪১৩ - MZamin",
   "ফ্রান্সে বিদেশি কর্মীদের চাকরি বদলের অপেক্ষা ১২ মাস থেকে ৬ মাস - MZamin",
   "সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, নিখোঁজ ৬",
-  "সেই দুই শিক্ষককে আটকের পর নারীও পুলিশি হেফাজতে - MZamin"
+  "সেই দুই শিক্ষককে আটকের পর নারীও পুলিশি হেফাজতে - MZamin",
+  "বাংলাদেশে ভ্রমণ সতর্কতা জারি জাতিসংঘের"
  ],
  "seeded": [
   "dailysangram",
