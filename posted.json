@@ -1251,7 +1251,9 @@
   "https://dailysangram.com/bangladesh/capital/IgaW0IAdHQ8ANntl/",
   "https://dailysangram.com/economy/markets/KoECMFEmRmRZ6exQ/",
   "https://dailysangram.com/bangladesh/country-news/EB9l6O4VMZDwlIQy/",
-  "https://dailysangram.com/bangladesh/politics/XDvdlzF1LvJKDWrd/"
+  "https://dailysangram.com/bangladesh/politics/XDvdlzF1LvJKDWrd/",
+  "https://dailysangram.com/economy/agriculture/lTelnzUrOKx3Mj4D/",
+  "https://dailysangram.com/bangladesh/politics/7AhyBNIf2pPqwdY4/"
  ],
  "posts": [
   {
@@ -2925,10 +2927,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/EB9l6O4VMZDwlIQy/",
    "time": "2026-12-04T17:20:54.040473+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/agriculture/lTelnzUrOKx3Mj4D/",
+   "time": "2026-12-04T17:25:36.264319+00:00"
   }
  ],
  "titles": [
-  "বিজয়ের মাস ডিসেম্বর",
   "খুলনায় সীমান্ত এক্সপ্রেসে আগুন ॥ পুড়ল তিন বগি",
   "রাজনৈতিক দলের সাথে ইসির সংলাপ ভোটযুদ্ধ নয়, ভোট উৎসব চায় ইসি: সিইসি",
   "ইমনকে কেন আউট দেয়া হলো - MZamin",
@@ -3227,7 +3232,8 @@
   "ফ্যাসিবাদ ও সন্ত্রাসবাদের পুনরুত্থান ঠেকাতে সর্বদলীয় ঐক্যের ডাক",
   "বনশ্রীতে হাসপাতালে হামলার ঘটনায় দোষীদের দৃষ্টান্তমূলক শাস্তি দাবি এনডিএফের",
   "শীতের সবজি বাজারে দামে উত্তাপ কমছে না",
-  "প্রধানমন্ত্রী বগুড়া ও গাইবান্ধা সফরে আসছেন আজ"
+  "প্রধানমন্ত্রী বগুড়া ও গাইবান্ধা সফরে আসছেন আজ",
+  "বরেন্দ্র অঞ্চলে শাক-সব্জিতে কীটনাশকের ব্যাপক ব্যবহার"
  ],
  "seeded": [
   "dailysangram",
