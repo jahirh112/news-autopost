@@ -1220,7 +1220,8 @@
   "https://www.mzamin.com/article/66788",
   "https://www.mzamin.com/article/66787",
   "https://dailysangram.com/bangladesh/country-news/aUUTC2IPSkL4ZxjX/",
-  "https://dailysangram.com/bangladesh/country-news/M47lpHi0qLALTKEX/"
+  "https://dailysangram.com/bangladesh/country-news/M47lpHi0qLALTKEX/",
+  "https://dailysangram.com/bangladesh/crime/ED21a7AHz8Nvs1dG/"
  ],
  "posts": [
   {
@@ -2826,10 +2827,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/M47lpHi0qLALTKEX/",
    "time": "2026-12-04T14:01:04.144532+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/ED21a7AHz8Nvs1dG/",
+   "time": "2026-12-04T14:05:38.718141+00:00"
   }
  ],
  "titles": [
-  "নবাবগঞ্জে সাবেক ইউপি চেয়ারম্যান গ্রেপ্তার - MZamin",
   "নভেম্বরে ডেঙ্গুতে মৃত্যু ১১৪, হাসপাতালে ভর্তি ৪৬ হাজার ৬২০ জন",
   "নবাবগঞ্জে জামায়াত নেতার কলাবাগানে আগুন, পুড়লো ৬ শতাধিক গাছ - MZamin",
   "বিশ্বজুড়ে মানব উন্নয়নের অগ্রগতি ধীর হওয়ার শঙ্কা: ইউএনডিপি - MZamin",
@@ -3128,7 +3132,8 @@
   "যুক্তরাষ্ট্রের কারাগারে হ্যাকারদের হানা, বন্দিদের ট্যাবলেটেই বোমা হামলার হুমকি - MZamin",
   "তবে কি মেসি-রোনালদোকে একসঙ্গে দেখা যাবে না! - MZamin",
   "খোকসা হানাদারমুক্ত দিবস আজ, খুলনা বিভাগের প্রথম হানাদারমুক্ত থানা",
-  "টাঙ্গাইলে জামায়াতের জেলা মজলিসে শূরার অধিবেশন অনুষ্ঠিত"
+  "টাঙ্গাইলে জামায়াতের জেলা মজলিসে শূরার অধিবেশন অনুষ্ঠিত",
+  "গাজীপুরে রাষ্ট্রবিরোধী কর্মকাণ্ডের উদ্দেশ্যে জড়ো হওয়া নিষিদ্ধ ছাত্রলীগের সাত নেতাকর্মী গ্রেপ্তার"
  ],
  "seeded": [
   "dailysangram",
