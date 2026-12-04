@@ -1139,7 +1139,9 @@
   "https://www.mzamin.com/article/66737",
   "https://dailysangram.com/bangladesh/country-news/HWYvtwag4cYB/",
   "https://dailysangram.com/bangladesh/country-news/Ekwqrd8vlxwb/",
-  "https://dailysangram.com/bangladesh/country-news/mdy2z8UGOGXZ/"
+  "https://dailysangram.com/bangladesh/country-news/mdy2z8UGOGXZ/",
+  "https://www.mzamin.com/article/66738",
+  "https://www.mzamin.com/article/66739"
  ],
  "posts": [
   {
@@ -2489,10 +2491,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mdy2z8UGOGXZ/",
    "time": "2026-12-04T04:50:50.421674+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/66738",
+   "time": "2026-12-04T05:00:50.115626+00:00"
   }
  ],
  "titles": [
-  "সীতাকুণ্ডে জামায়াতের বিক্ষোভ মিছিল ও সমাবেশ - MZamin",
   "কলকাতা-শিলিগুড়িতে বাংলাদেশের নতুন ভিসা কেন্দ্র চালু - MZamin",
   "হৃদয়ের ফিফটির পর বিতর্কিত সিদ্ধান্তে পারভেজের আক্ষেপ - MZamin",
   "তৃতীয় কর্মসংস্থান বিপ্লবের দিকে এগিয়ে যেতে চায় সরকার: ড. তিতুমীর - MZamin",
@@ -2791,7 +2796,8 @@
   "চীনে নিষিদ্ধ চিপ সরবরাহ, সিনেটের জেরার মুখে এনভিডিয়ার সিইও",
   "ফের বাড়লো স্বর্ণের দাম - MZamin",
   "খুলনায় ওয়াসার প্রকৌশলীর হাত ভেঙে দিলেন বিএনপি নেতারা",
-  "তোপের মুখে ফকির সমিতির সভাপতির পদত্যাগ, চাইলেন ক্ষমা"
+  "তোপের মুখে ফকির সমিতির সভাপতির পদত্যাগ, চাইলেন ক্ষমা",
+  "বান্দরবানে কেএনএফের সঙ্গে গোলাগুলি: নিখোঁজ ৪ বিজিবি সদস্যের মধ্যে ৩ জনের মরদেহ উদ্ধার - MZamin"
  ],
  "seeded": [
   "dailysangram",
