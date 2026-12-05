@@ -1433,7 +1433,8 @@
   "https://www.mzamin.com/article/67391",
   "https://www.mzamin.com/article/67388",
   "https://dailysangram.com/international/fXgPsyF8xsLBs8Am/",
-  "https://dailysangram.com/international/RvOdIrcsjLcCuDkS/"
+  "https://dailysangram.com/international/RvOdIrcsjLcCuDkS/",
+  "https://dailysangram.com/bangladesh/national/PVSs2J1prW5Ram3r/"
  ],
  "posts": [
   {
@@ -3691,10 +3692,13 @@
   {
    "url": "https://www.mzamin.com/article/67388",
    "time": "2026-12-05T15:06:04.051942+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/PVSs2J1prW5Ram3r/",
+   "time": "2026-12-05T15:30:42.868966+00:00"
   }
  ],
  "titles": [
-  "সাভারে গ্যাস সিলিন্ডারের লিকেজ থেকে আগুন, একই পরিবারের দগ্ধ ৩ - MZamin",
   "২৪ ঘণ্টার মধ্যে সচলের নির্দেশনা চেয়ে হাইকোর্টে রিট - MZamin",
   "ডিএইচএল–দ্য ডেইলি স্টার বাংলাদেশ বিজনেস অ্যাওয়ার্ডসে ‘বিজনেস পারসন অব দ্য ইয়ার’ সম্মাননায় ভূষিত অঞ্জন চৌধুরী - MZamin",
   "সিমন্স আউট, রেকর্ড বেতনে টাইগারদের কোচ হচ্ছেন ট্রট! - MZamin",
@@ -3993,7 +3997,8 @@
   "ভারত থেকে প্রশিক্ষণ নিয়ে এসে সেনাবাহিনী-বিজিবি সদস্যদের হত্যা করা হচ্ছে: স্পিকার - MZamin",
   "রোহিঙ্গা শিবিরে হেপাটাইটিস সি-এর ভয়াবহ সংক্রমণ, প্রতি পাঁচজনে আক্রান্ত একজন - MZamin",
   "মানারাতে দিনব্যাপি আলোকচিত্র কর্মশালা - MZamin",
-  "অ্যাটর্নি-জেনারেল কার্যালয়ে পবিত্র কালেমা তাইয়্যেবা স্থাপন - MZamin"
+  "অ্যাটর্নি-জেনারেল কার্যালয়ে পবিত্র কালেমা তাইয়্যেবা স্থাপন - MZamin",
+  "এক মাসে হামলা, আইনি হয়রানি ও হুমকির শিকার ৪২ সংবাদকর্মী"
  ],
  "seeded": [
   "dailysangram",
