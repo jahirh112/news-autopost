@@ -1411,13 +1411,10 @@
   "https://dailysangram.com/bangladesh/country-news/HmckWURiocGhEHwG/",
   "https://dailysangram.com/bangladesh/country-news/RVGM0llGS8IalnmX/",
   "https://dailysangram.com/bangladesh/country-news/Q0MXddNF1tnVtHx6/",
-  "https://dailysangram.com/bangladesh/national/xqrjVn1wx08mt5dL/"
+  "https://dailysangram.com/bangladesh/national/xqrjVn1wx08mt5dL/",
+  "https://www.mzamin.com/article/67126"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/bTLHUlcMUeQH/",
-   "time": "2026-11-28T13:33:06.619504+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/v2EViLsT7L2GHv6g/",
    "time": "2026-11-28T20:50:07.327678+00:00"
@@ -3601,10 +3598,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/xqrjVn1wx08mt5dL/",
    "time": "2026-12-05T13:30:44.326609+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67126",
+   "time": "2026-12-05T13:35:37.579898+00:00"
   }
  ],
  "titles": [
-  "সম্মতিতে যৌন সম্পর্কের পর বিয়ে না হওয়া অপরাধ নয়: হাইকোর্ট - MZamin",
   "যুক্তরাষ্ট্র-ইরান যুদ্ধের সম্মুখসারিতে ‘ভূতুড়ে জাহাজ’ ও জনশূন্য সৈকত - MZamin",
   "সোনারগাঁয়ে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণ ৫ ইউনিট - MZamin",
   "ইউক্রেন যুদ্ধ অন্য দেশে ছড়িয়ে পড়ার আশঙ্কা, সতর্ক করলেন রুবিও, পুতিনের ভূয়সী প্রশংসায় কুশনার - MZamin",
@@ -3903,7 +3903,8 @@
   "গবেষণায় পৃষ্ঠপোষকতা জ্ঞানভিত্তিক জাতি গঠনের অন্যতম ভিত্তি: ব্যারিস্টার ড. নাজিবুর রহমান",
   "অভাব ঘোচানোর স্বপ্ন শেষ কেএনএফের গুলিতে, একমাত্র ছেলেকে হারিয়ে দিশেহারা পরিবার",
   "গাজীপুরে ২৪ ঘণ্টায় ৪৬ জন গ্রেপ্তার, মাদক উদ্ধার",
-  "‘স্বৈরাচার পতন ও কেয়ারটেকার সরকার দিবস’ উপলক্ষে জামায়াতের আলোচনা সভা কাল"
+  "‘স্বৈরাচার পতন ও কেয়ারটেকার সরকার দিবস’ উপলক্ষে জামায়াতের আলোচনা সভা কাল",
+  "রাজধানীতে ইসলামী আন্দোলনের বিক্ষোভ সমাবেশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
