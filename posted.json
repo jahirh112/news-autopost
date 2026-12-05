@@ -1394,7 +1394,11 @@
   "https://dailysangram.com/bangladesh/crime/6fRjzF2N27Mc0duW/",
   "https://www.mzamin.com/article/67117",
   "https://www.mzamin.com/article/67118",
-  "https://dailysangram.com/bangladesh/immigrants/MuF3V5PIEgDPcAtp/"
+  "https://dailysangram.com/bangladesh/immigrants/MuF3V5PIEgDPcAtp/",
+  "https://dailysangram.com/bangladesh/national/uUWDdc7Aono3QM2h/",
+  "https://www.mzamin.com/article/67121",
+  "https://www.mzamin.com/article/67119",
+  "https://www.mzamin.com/article/67120"
  ],
  "posts": [
   {
@@ -3520,13 +3524,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/immigrants/MuF3V5PIEgDPcAtp/",
    "time": "2026-12-05T12:35:40.677172+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/uUWDdc7Aono3QM2h/",
+   "time": "2026-12-05T12:40:39.658480+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67121",
+   "time": "2026-12-05T12:40:51.017850+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67119",
+   "time": "2026-12-05T12:41:01.740384+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67120",
+   "time": "2026-12-05T12:41:11.563032+00:00"
   }
  ],
  "titles": [
-  "পূজা দেয়ার সময় প্রদীপের আগুনে দগ্ধ কলেজছাত্রী দিশা - MZamin",
-  "মাউশি বলেছিল ৭ দিন, মাস পেরিয়েও হয়নি ফল - MZamin",
-  "পূর্বধলায় গ্রাম আদালতে শ্রেষ্ঠ চেয়ারম্যান আনোয়ার হোসেন ফজল - MZamin",
-  "স্বাধীন ফিলিস্তিন রাষ্ট্রের প্রতি দৃঢ় সমর্থন পুনর্ব্যক্ত রাষ্ট্রপতির",
   "টর্চ লাইটের আলোতে দু’পক্ষের সংঘর্ষ, পুলিশসহ আহত ১৫ - MZamin",
   "শ্রীনগরে গ্যাস সিলিন্ডার বিস্ফোরণে দগ্ধ স্বামী-স্ত্রী - MZamin",
   "সিলেট জেলা ও মহানগর ১১ দলীয় ঐক্যের সভা - MZamin",
@@ -3822,7 +3838,11 @@
   "হরিণের গোশতের দাওয়াতে ছাত্রলীগ নেতার বাড়িতে ১২ পুলিশ, পরে গ্রেপ্তার নেতা",
   "ঢাকায় শেষ হলো তিন দিনব্যাপী ‘হার্থ সামিট বাংলাদেশ ২০২৬’ - MZamin",
   "নজিরবিহীন বিপদের মুখে বিশ্ব, ২০২৭ নিয়ে ভয়ংকর বার্তা বৃটিশ গোয়েন্দাপ্রধানের - MZamin",
-  "প‍্যারিসের সভায় পিনাকী: জাতীয় স্বার্থ ও সার্বভৌমত্ব রক্ষায় সকলকে ঐক্যবদ্ধ হওয়ার আহ্বান"
+  "প‍্যারিসের সভায় পিনাকী: জাতীয় স্বার্থ ও সার্বভৌমত্ব রক্ষায় সকলকে ঐক্যবদ্ধ হওয়ার আহ্বান",
+  "ভারত থেকে প্রশিক্ষণ নিয়ে চাকমারা সেনা-বিজিবিকে হত্যা করছে, সেনা সরাতে বলে ভারতের পতাকা ওড়াতে",
+  "অস্ট্রেলিয়ার টেস্ট দলে বিবেচনায় সেই ব্যানক্রফট - MZamin",
+  "আবাহনীর বিপক্ষে জয় বসুন্ধরা কিংসের - MZamin",
+  "শহীদদের এক ফোঁটা রক্তও বৃথা যেতে দেব না : স্বরাষ্ট্রমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
