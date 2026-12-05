@@ -1369,7 +1369,8 @@
   "https://www.mzamin.com/article/67102",
   "https://dailysangram.com/bangladesh/education-campus/TNjBvFtB0EC1vl4q/",
   "https://www.mzamin.com/article/67103",
-  "https://dailysangram.com/bangladesh/country-news/zo1MH8BA5NG5uYHV/"
+  "https://dailysangram.com/bangladesh/country-news/zo1MH8BA5NG5uYHV/",
+  "https://www.mzamin.com/article/67104"
  ],
  "posts": [
   {
@@ -3407,10 +3408,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/zo1MH8BA5NG5uYHV/",
    "time": "2026-12-05T10:26:11.204069+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67104",
+   "time": "2026-12-05T10:30:43.526499+00:00"
   }
  ],
  "titles": [
-  "টানা দ্বিতীয় সেঞ্চুরিতে মার্শের রেকর্ড, জয় অস্ট্রেলিয়ার - MZamin",
   "দুর্নীতিবাজদের বিরুদ্ধে দল-মত নির্বিশেষে কার্যকর ব্যবস্থা গ্রহণের আহ্বান প্রেসিডেন্টের - MZamin",
   "ধনকুবের হয়েও কেন সাধারণ জীবন কাটিয়েছেন ওয়ারেন বাফেট - MZamin",
   "শ্রমিকের অধিকার প্রতিষ্ঠায় সরকারকে দ্রুত নতুন মজুরি বাস্তবায়ন করতে হবে: গোলাম পরওয়ার",
@@ -3709,7 +3713,8 @@
   "এক রাতেই বাপ-বেটার গোল দেখলো ফুটবলবিশ্ব - MZamin",
   "ঠাকুরগাঁওয়ে জাতীয় বিশ্ববিদ্যালয়ের ১৩তম আঞ্চলিক কেন্দ্র উদ্বোধন",
   "পাকিস্তানে খনিতে হামলায় সেনাসহ নিহত ৫, এখনো জিম্মি কয়েক ডজন - MZamin",
-  "হজ ও উমরায় স্বচ্ছতা ও সেবার মানোন্নয়নে প্রতিটি এজেন্সিকে কাজ করতে হবে: কবীরুল ইসলাম"
+  "হজ ও উমরায় স্বচ্ছতা ও সেবার মানোন্নয়নে প্রতিটি এজেন্সিকে কাজ করতে হবে: কবীরুল ইসলাম",
+  "ভারতীয় আধিপত্যবাদের বিরুদ্ধে ঐক্যের আহ্বান অবসরপ্রাপ্ত সেনা কর্মকর্তাদের - MZamin"
  ],
  "seeded": [
   "dailysangram",
