@@ -1441,7 +1441,9 @@
   "https://dailysangram.com/economy/power-energy/WTF8RjI9CSBkKmOB/",
   "https://dailysangram.com/bangladesh/capital/Ao2Aqhy4dqt9dt3q/",
   "https://dailysangram.com/bangladesh/national/NH8KLeIyx9nwcuwj/",
-  "https://dailysangram.com/bangladesh/capital/pDLvwvIgd9cO2QoE/"
+  "https://dailysangram.com/bangladesh/capital/pDLvwvIgd9cO2QoE/",
+  "https://dailysangram.com/bangladesh/capital/qbFUhPCXART98q9C/",
+  "https://dailysangram.com/bangladesh/capital/2dfnfyYMtCfOeFjN/"
  ],
  "posts": [
   {
@@ -3727,11 +3729,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/NH8KLeIyx9nwcuwj/",
    "time": "2026-12-05T17:10:40.170283+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/qbFUhPCXART98q9C/",
+   "time": "2026-12-05T17:15:59.545261+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/2dfnfyYMtCfOeFjN/",
+   "time": "2026-12-05T17:16:20.886301+00:00"
   }
  ],
  "titles": [
-  "ইতিহাদে গোলের সেঞ্চুরি হালান্দের - MZamin",
-  "অ্যাতলেটিকোকে ২-১ গোলে হারানোর পরও কেন স্বস্তিতে নেই বার্সা - MZamin",
   "বেলিংহ্যাম ছাড়াই রিয়ালের ৪ গোল, নায়ক কে - MZamin",
   "হাসপাতাল ছেড়েছেন নাহিদ রানা - MZamin",
   "ঘূর্ণিঝড় ‘আকভান’-এর প্রভাবে খুলনাঞ্চলে কৃষি বিপর্যয়",
@@ -4029,7 +4037,9 @@
   "ইবির ৫ম সমাবর্তনে অনাগ্রহী গ্রাজুয়েটরা, ২৫ দিনে রেজিস্ট্রেশন মাত্র ১৩ শতাংশ",
   "রূপপুর পুরোদমে চালু হলে নির্ভরতা কমবে আদানীর বিদ্যুতের ওপর",
   "চোখের পানিতে সহকর্মীদের বিদায় জানালেন বিজিবি সদস্যরা",
-  "সকলকে ঐক্যবদ্ধ থেকে ষড়যন্ত্রকারীদের  বিষদাঁত ভেঙে দিতে হবে          --প্রধানমন্ত্রী"
+  "সকলকে ঐক্যবদ্ধ থেকে ষড়যন্ত্রকারীদের  বিষদাঁত ভেঙে দিতে হবে          --প্রধানমন্ত্রী",
+  "গার্মেন্টস মালিকরা ৬ হাজার ৬৫০ কোটি টাকার বাড়তি চাপে",
+  "বিজয়ের মাস ডিসেম্বর"
  ],
  "seeded": [
   "dailysangram",
