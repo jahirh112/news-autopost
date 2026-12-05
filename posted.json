@@ -1334,7 +1334,8 @@
   "https://www.mzamin.com/article/67083",
   "https://www.mzamin.com/article/67082",
   "https://dailysangram.com/bangladesh/fX0lFBNoE8VF/",
-  "https://www.mzamin.com/article/67084"
+  "https://www.mzamin.com/article/67084",
+  "https://dailysangram.com/bangladesh/national/capJWseE3GNY/"
  ],
  "posts": [
   {
@@ -3252,10 +3253,13 @@
   {
    "url": "https://www.mzamin.com/article/67084",
    "time": "2026-12-05T05:25:54.713031+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/capJWseE3GNY/",
+   "time": "2026-12-05T05:30:49.821042+00:00"
   }
  ],
  "titles": [
-  "ভারত এক পা এগোলে পাকিস্তান দুই পা এগোবে: নাকভি - MZamin",
   "শহীদ নোমানী হত্যার আসামি রাবি ছাত্রলীগের সাবেক সভাপতি জয় গ্রেপ্তার",
   "বইয়ের ‘ফায়ার সেল’: এক অবিশ্বাস্য কাহিনী - MZamin",
   "প্যানেল ঘোষণার দাবিতে জিরো পয়েন্টে সড়ক অবরোধ",
@@ -3554,7 +3558,8 @@
   "বগুড়ায় ড্রোন তৈরির কারখানার ভিত্তি প্রস্তর স্থাপন প্রধানমন্ত্রীর - MZamin",
   "এনভিডিয়া প্রধানের প্রতি ট্রাম্পের অন্ধ সমর্থনে বড় রাজনৈতিক ঝুঁকি - MZamin",
   "পাহাড়ে সেনা হত্যার পর ফেসবুক আইডি ডিএক্টিভ করলেন হেমা চাকমা",
-  "মারা গেছেন অভিনেতা কেনেথ ‘চি’ ম্যাকব্রাইড - MZamin"
+  "মারা গেছেন অভিনেতা কেনেথ ‘চি’ ম্যাকব্রাইড - MZamin",
+  "ভিসা নিয়ে নতুন করে সতর্ক করল মার্কিন দূতাবাস"
  ],
  "seeded": [
   "dailysangram",
