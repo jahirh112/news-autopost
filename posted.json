@@ -1412,7 +1412,10 @@
   "https://dailysangram.com/bangladesh/country-news/RVGM0llGS8IalnmX/",
   "https://dailysangram.com/bangladesh/country-news/Q0MXddNF1tnVtHx6/",
   "https://dailysangram.com/bangladesh/national/xqrjVn1wx08mt5dL/",
-  "https://www.mzamin.com/article/67126"
+  "https://www.mzamin.com/article/67126",
+  "https://www.mzamin.com/article/67128",
+  "https://dailysangram.com/bangladesh/country-news/48vCvuHQ6kspCeVa/",
+  "https://www.mzamin.com/article/67127"
  ],
  "posts": [
   {
@@ -3602,12 +3605,21 @@
   {
    "url": "https://www.mzamin.com/article/67126",
    "time": "2026-12-05T13:35:37.579898+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67128",
+   "time": "2026-12-05T13:40:35.875677+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/48vCvuHQ6kspCeVa/",
+   "time": "2026-12-05T13:40:48.727234+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67127",
+   "time": "2026-12-05T13:40:59.763625+00:00"
   }
  ],
  "titles": [
-  "যুক্তরাষ্ট্র-ইরান যুদ্ধের সম্মুখসারিতে ‘ভূতুড়ে জাহাজ’ ও জনশূন্য সৈকত - MZamin",
-  "সোনারগাঁয়ে মোবাইল কারখানায় আগুন, নিয়ন্ত্রণ ৫ ইউনিট - MZamin",
-  "ইউক্রেন যুদ্ধ অন্য দেশে ছড়িয়ে পড়ার আশঙ্কা, সতর্ক করলেন রুবিও, পুতিনের ভূয়সী প্রশংসায় কুশনার - MZamin",
   "২০২৭ সালের হজ্ব নিবন্ধন চালু করলো সৌদি আরব",
   "আরব দলগুলোর সমর্থনপুষ্ট আইজেনকোটের সরকার মানবেন না বেনেট - MZamin",
   "আজ থেকে শুরু স্কুলে ভর্তির অনলাইন আবেদন",
@@ -3904,7 +3916,10 @@
   "অভাব ঘোচানোর স্বপ্ন শেষ কেএনএফের গুলিতে, একমাত্র ছেলেকে হারিয়ে দিশেহারা পরিবার",
   "গাজীপুরে ২৪ ঘণ্টায় ৪৬ জন গ্রেপ্তার, মাদক উদ্ধার",
   "‘স্বৈরাচার পতন ও কেয়ারটেকার সরকার দিবস’ উপলক্ষে জামায়াতের আলোচনা সভা কাল",
-  "রাজধানীতে ইসলামী আন্দোলনের বিক্ষোভ সমাবেশ - MZamin"
+  "রাজধানীতে ইসলামী আন্দোলনের বিক্ষোভ সমাবেশ - MZamin",
+  "‘ক্ষুধায় মরব, তবু যুক্তরাষ্ট্রের কাছে মাথা নত করব না’ - MZamin",
+  "রহনপুরের যোগাযোগের অস্থায়ী সাঁকো পরিদর্শন করলেন ড. মু. মিজানুর রহমান এমপি",
+  "ভিসা নিয়ে বাংলাদেশিদের জন্য নতুন সতর্কবার্তা যুক্তরাষ্ট্রের - MZamin"
  ],
  "seeded": [
   "dailysangram",
