@@ -1337,7 +1337,8 @@
   "https://www.mzamin.com/article/67084",
   "https://dailysangram.com/bangladesh/national/capJWseE3GNY/",
   "https://dailysangram.com/bangladesh/country-news/4RicM2rxekTc/",
-  "https://www.mzamin.com/article/67085"
+  "https://www.mzamin.com/article/67085",
+  "https://www.mzamin.com/article/67086"
  ],
  "posts": [
   {
@@ -3263,10 +3264,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/4RicM2rxekTc/",
    "time": "2026-12-05T05:35:53.195072+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67086",
+   "time": "2026-12-05T05:41:03.969122+00:00"
   }
  ],
  "titles": [
-  "বইয়ের ‘ফায়ার সেল’: এক অবিশ্বাস্য কাহিনী - MZamin",
   "প্যানেল ঘোষণার দাবিতে জিরো পয়েন্টে সড়ক অবরোধ",
   "মেসিকে নিয়ে এমএলএসের ঐতিহাসিক বর্ষসেরা একাদশ - MZamin",
   "দেশের স্বার্থকে অগ্রাধিকার দিয়ে দায়িত্ব পালনের আহ্বান প্রধানমন্ত্রীর - MZamin",
@@ -3565,7 +3569,8 @@
   "পাহাড়ে সেনা হত্যার পর ফেসবুক আইডি ডিএক্টিভ করলেন হেমা চাকমা",
   "মারা গেছেন অভিনেতা কেনেথ ‘চি’ ম্যাকব্রাইড - MZamin",
   "ভিসা নিয়ে নতুন করে সতর্ক করল মার্কিন দূতাবাস",
-  "বিপুল অবৈধ তেল-স্ক্র‍্যাপ ও ট্যাংকারসহ আটক ১৮"
+  "বিপুল অবৈধ তেল-স্ক্র‍্যাপ ও ট্যাংকারসহ আটক ১৮",
+  "প্রযুক্তিতে স্বনির্ভর হতে হবে - MZamin"
  ],
  "seeded": [
   "dailysangram",
