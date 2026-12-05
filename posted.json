@@ -1424,7 +1424,10 @@
   "https://www.mzamin.com/article/67188",
   "https://www.mzamin.com/article/67190",
   "https://www.mzamin.com/article/67189",
-  "https://dailysangram.com/bangladesh/national/joKl6NhJxW4yvyeV/"
+  "https://dailysangram.com/bangladesh/national/joKl6NhJxW4yvyeV/",
+  "https://www.mzamin.com/article/67191",
+  "https://www.mzamin.com/article/67192",
+  "https://dailysangram.com/bangladesh/politics/A7uDjrME7dbqiBLS/"
  ],
  "posts": [
   {
@@ -3658,11 +3661,17 @@
   {
    "url": "https://www.mzamin.com/article/67189",
    "time": "2026-12-05T14:41:01.626778+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67191",
+   "time": "2026-12-05T14:45:36.677684+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67192",
+   "time": "2026-12-05T14:45:47.245294+00:00"
   }
  ],
  "titles": [
-  "ইন্দোনেশিয়ার পাপুয়ায় সহিংসতায় নিহত অন্তত ১৭ - MZamin",
-  "শহীদ মতিউর রহমান নিজামীর কবর জিয়ারত করলেন পাকিস্তান ছাত্রসংগঠনের সাবেক সভাপতি শাকিল আহমদ",
   "বটিয়াঘাটায় জামায়াতে ইসলামীর   অফিসে অগ্নিসংযোগ",
   "যুবককে পুড়িয়ে হত্যাচেষ্টা বামপন্থীদের সহিংস  ও ফ্যাসিবাদী চরিত্রের বহিঃপ্রকাশ  ---ছাত্রশিবির",
   "জুরাইনে ‘রিজালুল ফজর ও ফজর হিরোজ’ ক্যাম্পেইন অনুষ্ঠিত",
@@ -3960,7 +3969,9 @@
   "চিড়িয়াখানা থেকে মানুষখেকো বাঘ উধাও, ১০ ড্রোন ও ২৫০ পুলিশ মোতায়েন - MZamin",
   "কর্ণফুলীতে ইতালি প্রবাসীর জমি ও বসতঘর জবরদখলের চেষ্টা - MZamin",
   "সৌদি আরবের বন্দরে হুতিদের ক্ষেপণাস্ত্র হামলা - MZamin",
-  "জাতীয় বস্ত্র দিবসে বিজিএমইএকে রাষ্ট্রপতির সম্মাননা - MZamin"
+  "জাতীয় বস্ত্র দিবসে বিজিএমইএকে রাষ্ট্রপতির সম্মাননা - MZamin",
+  "উৎপাদনহীন সময়ে পোশাক খাতের ক্ষতি ২ হাজার ১৫০ কোটি টাকা - MZamin",
+  "কেএনএফ দমনে সরকারের প্রতি ছাত্রশক্তির আহ্বান - MZamin"
  ],
  "seeded": [
   "dailysangram",
