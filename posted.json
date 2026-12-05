@@ -1418,7 +1418,9 @@
   "https://www.mzamin.com/article/67127",
   "https://dailysangram.com/bangladesh/capital/mmPyKTIFec6paKit/",
   "https://dailysangram.com/bangladesh/country-news/MwEKxl7h60dFTNp2/",
-  "https://dailysangram.com/bangladesh/national/dCkfmdNrrdtRofk4/"
+  "https://dailysangram.com/bangladesh/national/dCkfmdNrrdtRofk4/",
+  "https://dailysangram.com/bangladesh/education-campus/X1tci5JIwwQypih6/",
+  "https://www.mzamin.com/article/67187"
  ],
  "posts": [
   {
@@ -3632,11 +3634,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/dCkfmdNrrdtRofk4/",
    "time": "2026-12-05T14:25:54.283369+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/X1tci5JIwwQypih6/",
+   "time": "2026-12-05T14:30:44.276363+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67187",
+   "time": "2026-12-05T14:30:53.966008+00:00"
   }
  ],
  "titles": [
-  "সন্ধিক্ষণে বাংলাদেশ-ভারত সম্পর্ক, মেটাতে হবে পানি নিয়ে বিভেদ - MZamin",
-  "বিয়ের প্রলোভনে শারীরিক সম্পর্কে পুরুষের শাস্তির  বৈধতার রিট খারিজ",
   "হাসিনা ১৬ ডিসেম্বর ফিরছেন না, প্রস্তাবিত যাত্রা স্থগিত করেছেন - MZamin",
   "বঙ্গোপসাগরে লঘুচাপ, ৩ বিভাগে বাড়তে পারে শীত",
   "দিলজিৎ দোসাঞ্জকে আইনি নোটিস শিশুসুরক্ষা দপ্তরের - MZamin",
@@ -3934,7 +3942,9 @@
   "ভিসা নিয়ে বাংলাদেশিদের জন্য নতুন সতর্কবার্তা যুক্তরাষ্ট্রের - MZamin",
   "ঢাকা-৪ এলাকায় স্বাস্থ্যসেবা নিশ্চিতে অত্যাধুনিক হাসপাতাল প্রতিষ্ঠা করা হবে: জয়নুল আবেদীন এমপি",
   "পাহাড়ে নিরাপত্তা কর্মী হত্যার দৃশ্যমান বিচার ও জিম্মিদের নিঃশর্ত মুক্তি দাবি",
-  "নিহত দুই বিজিবি সদস্যের জানাজা সম্পন্ন"
+  "নিহত দুই বিজিবি সদস্যের জানাজা সম্পন্ন",
+  "‘প্রতিবেশী রাষ্ট্রের সঙ্গে বন্ধুত্ব মানে দাসত্ব নয়, সহযোগিতা হবে পারস্পরিক সম্মানের ভিত্তিতে’: ববি উপাচার্য",
+  "চিড়িয়াখানা থেকে মানুষখেকো বাঘ উধাও, ১০ ড্রোন ও ২৫০ পুলিশ মোতায়েন - MZamin"
  ],
  "seeded": [
   "dailysangram",
