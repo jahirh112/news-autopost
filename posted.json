@@ -1416,7 +1416,9 @@
   "https://www.mzamin.com/article/67128",
   "https://dailysangram.com/bangladesh/country-news/48vCvuHQ6kspCeVa/",
   "https://www.mzamin.com/article/67127",
-  "https://dailysangram.com/bangladesh/capital/mmPyKTIFec6paKit/"
+  "https://dailysangram.com/bangladesh/capital/mmPyKTIFec6paKit/",
+  "https://dailysangram.com/bangladesh/country-news/MwEKxl7h60dFTNp2/",
+  "https://dailysangram.com/bangladesh/national/dCkfmdNrrdtRofk4/"
  ],
  "posts": [
   {
@@ -3622,11 +3624,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/mmPyKTIFec6paKit/",
    "time": "2026-12-05T14:10:39.540296+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/MwEKxl7h60dFTNp2/",
+   "time": "2026-12-05T14:25:38.095850+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/dCkfmdNrrdtRofk4/",
+   "time": "2026-12-05T14:25:54.283369+00:00"
   }
  ],
  "titles": [
-  "আরব দলগুলোর সমর্থনপুষ্ট আইজেনকোটের সরকার মানবেন না বেনেট - MZamin",
-  "আজ থেকে শুরু স্কুলে ভর্তির অনলাইন আবেদন",
   "সন্ধিক্ষণে বাংলাদেশ-ভারত সম্পর্ক, মেটাতে হবে পানি নিয়ে বিভেদ - MZamin",
   "বিয়ের প্রলোভনে শারীরিক সম্পর্কে পুরুষের শাস্তির  বৈধতার রিট খারিজ",
   "হাসিনা ১৬ ডিসেম্বর ফিরছেন না, প্রস্তাবিত যাত্রা স্থগিত করেছেন - MZamin",
@@ -3924,7 +3932,9 @@
   "‘ক্ষুধায় মরব, তবু যুক্তরাষ্ট্রের কাছে মাথা নত করব না’ - MZamin",
   "রহনপুরের যোগাযোগের অস্থায়ী সাঁকো পরিদর্শন করলেন ড. মু. মিজানুর রহমান এমপি",
   "ভিসা নিয়ে বাংলাদেশিদের জন্য নতুন সতর্কবার্তা যুক্তরাষ্ট্রের - MZamin",
-  "ঢাকা-৪ এলাকায় স্বাস্থ্যসেবা নিশ্চিতে অত্যাধুনিক হাসপাতাল প্রতিষ্ঠা করা হবে: জয়নুল আবেদীন এমপি"
+  "ঢাকা-৪ এলাকায় স্বাস্থ্যসেবা নিশ্চিতে অত্যাধুনিক হাসপাতাল প্রতিষ্ঠা করা হবে: জয়নুল আবেদীন এমপি",
+  "পাহাড়ে নিরাপত্তা কর্মী হত্যার দৃশ্যমান বিচার ও জিম্মিদের নিঃশর্ত মুক্তি দাবি",
+  "নিহত দুই বিজিবি সদস্যের জানাজা সম্পন্ন"
  ],
  "seeded": [
   "dailysangram",
