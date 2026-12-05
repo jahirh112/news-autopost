@@ -1427,7 +1427,8 @@
   "https://dailysangram.com/bangladesh/national/joKl6NhJxW4yvyeV/",
   "https://www.mzamin.com/article/67191",
   "https://www.mzamin.com/article/67192",
-  "https://dailysangram.com/bangladesh/politics/A7uDjrME7dbqiBLS/"
+  "https://dailysangram.com/bangladesh/politics/A7uDjrME7dbqiBLS/",
+  "https://www.mzamin.com/article/67199"
  ],
  "posts": [
   {
@@ -3669,10 +3670,13 @@
   {
    "url": "https://www.mzamin.com/article/67192",
    "time": "2026-12-05T14:45:47.245294+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67199",
+   "time": "2026-12-05T15:00:49.363506+00:00"
   }
  ],
  "titles": [
-  "বটিয়াঘাটায় জামায়াতে ইসলামীর   অফিসে অগ্নিসংযোগ",
   "যুবককে পুড়িয়ে হত্যাচেষ্টা বামপন্থীদের সহিংস  ও ফ্যাসিবাদী চরিত্রের বহিঃপ্রকাশ  ---ছাত্রশিবির",
   "জুরাইনে ‘রিজালুল ফজর ও ফজর হিরোজ’ ক্যাম্পেইন অনুষ্ঠিত",
   "আলী বাঁচতে চায়, সাহায্যের আবেদন - MZamin",
@@ -3971,7 +3975,8 @@
   "সৌদি আরবের বন্দরে হুতিদের ক্ষেপণাস্ত্র হামলা - MZamin",
   "জাতীয় বস্ত্র দিবসে বিজিএমইএকে রাষ্ট্রপতির সম্মাননা - MZamin",
   "উৎপাদনহীন সময়ে পোশাক খাতের ক্ষতি ২ হাজার ১৫০ কোটি টাকা - MZamin",
-  "কেএনএফ দমনে সরকারের প্রতি ছাত্রশক্তির আহ্বান - MZamin"
+  "কেএনএফ দমনে সরকারের প্রতি ছাত্রশক্তির আহ্বান - MZamin",
+  "ভারত থেকে প্রশিক্ষণ নিয়ে এসে সেনাবাহিনী-বিজিবি সদস্যদের হত্যা করা হচ্ছে: স্পিকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
