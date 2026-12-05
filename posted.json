@@ -1366,7 +1366,10 @@
   "https://www.mzamin.com/article/67099",
   "https://www.mzamin.com/article/67101",
   "https://www.mzamin.com/article/67100",
-  "https://www.mzamin.com/article/67102"
+  "https://www.mzamin.com/article/67102",
+  "https://dailysangram.com/bangladesh/education-campus/TNjBvFtB0EC1vl4q/",
+  "https://www.mzamin.com/article/67103",
+  "https://dailysangram.com/bangladesh/country-news/zo1MH8BA5NG5uYHV/"
  ],
  "posts": [
   {
@@ -3392,12 +3395,21 @@
   {
    "url": "https://www.mzamin.com/article/67102",
    "time": "2026-12-05T09:50:43.013804+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/TNjBvFtB0EC1vl4q/",
+   "time": "2026-12-05T10:25:42.256625+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67103",
+   "time": "2026-12-05T10:25:56.271060+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/zo1MH8BA5NG5uYHV/",
+   "time": "2026-12-05T10:26:11.204069+00:00"
   }
  ],
  "titles": [
-  "ইসির সংলাপে অংশ নিবে বড় দুই দল জামায়াত ৬, বিএনপি ৮ ডিসেম্বর - MZamin",
-  "পাক সেনাবাহিনীর যে ছকে ইমরান খানই এখন ‘ভরসা’ - MZamin",
-  "আমির হামজার পদত্যাগের বিষয়ে যা জানালো জামায়াত - MZamin",
   "টানা দ্বিতীয় সেঞ্চুরিতে মার্শের রেকর্ড, জয় অস্ট্রেলিয়ার - MZamin",
   "দুর্নীতিবাজদের বিরুদ্ধে দল-মত নির্বিশেষে কার্যকর ব্যবস্থা গ্রহণের আহ্বান প্রেসিডেন্টের - MZamin",
   "ধনকুবের হয়েও কেন সাধারণ জীবন কাটিয়েছেন ওয়ারেন বাফেট - MZamin",
@@ -3694,7 +3706,10 @@
   "শান্তর সেঞ্চুরির দিনে প্রথমবার এমন অভিজ্ঞতা বাংলাদেশের - MZamin",
   "এনভয় টেক্সটাইলসের ৩১তম এজিএমে ৩২.৫ শতাংশ নগদ লভ্যাংশ ঘোষণা, পিএলসি নামকরণের সিদ্ধান্ত - MZamin",
   "স্বাস্থ্যসেবা বিকেন্দ্রীকরণ ও দেশে বিশ্বমানের চিকিৎসাসেবা নিশ্চিতের আহ্বান প্রেসিডেন্টের - MZamin",
-  "এক রাতেই বাপ-বেটার গোল দেখলো ফুটবলবিশ্ব - MZamin"
+  "এক রাতেই বাপ-বেটার গোল দেখলো ফুটবলবিশ্ব - MZamin",
+  "ঠাকুরগাঁওয়ে জাতীয় বিশ্ববিদ্যালয়ের ১৩তম আঞ্চলিক কেন্দ্র উদ্বোধন",
+  "পাকিস্তানে খনিতে হামলায় সেনাসহ নিহত ৫, এখনো জিম্মি কয়েক ডজন - MZamin",
+  "হজ ও উমরায় স্বচ্ছতা ও সেবার মানোন্নয়নে প্রতিটি এজেন্সিকে কাজ করতে হবে: কবীরুল ইসলাম"
  ],
  "seeded": [
   "dailysangram",
