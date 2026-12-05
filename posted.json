@@ -1390,7 +1390,9 @@
   "https://www.mzamin.com/article/67114",
   "https://www.mzamin.com/article/67116",
   "https://www.mzamin.com/article/67115",
-  "https://dailysangram.com/international/J8AfJcHqEMRDW96j/"
+  "https://dailysangram.com/international/J8AfJcHqEMRDW96j/",
+  "https://dailysangram.com/bangladesh/crime/6fRjzF2N27Mc0duW/",
+  "https://www.mzamin.com/article/67117"
  ],
  "posts": [
   {
@@ -3500,11 +3502,17 @@
   {
    "url": "https://dailysangram.com/international/J8AfJcHqEMRDW96j/",
    "time": "2026-12-05T12:10:40.356714+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/6fRjzF2N27Mc0duW/",
+   "time": "2026-12-05T12:15:35.869702+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67117",
+   "time": "2026-12-05T12:15:51.063519+00:00"
   }
  ],
  "titles": [
-  "পণ্য রপ্তানি কমলেও সেবা খাতে প্রবৃদ্ধি - MZamin",
-  "জাবিতে শিক্ষার্থীকে অপদস্থের অভিযোগ - MZamin",
   "সাংবাদিক রাশিম মোল্লাকে জড়িয়ে অপপ্রচার, ডিআরইউ’র নিন্দা - MZamin",
   "সিলেটে বিনিয়োগে ইইউ রাষ্ট্রদূতকে আহ্বান কাইয়ুমের - MZamin",
   "পূজা দেয়ার সময় প্রদীপের আগুনে দগ্ধ কলেজছাত্রী দিশা - MZamin",
@@ -3802,7 +3810,9 @@
   "হাসিনার মৃত্যুদণ্ড কার্যকর নিয়ে জামায়াতের ‘কৌশলী নীরবতা’, নেপথ্যে কী? - MZamin",
   "ইসাব’র ৮ম বার্ষিক সাধারণ সভা ২০২৬ অনুষ্ঠিত - MZamin",
   "সোশ্যাল মিডিয়া ছাড়া ২৪-এর আন্দোলন হতো না, তবে নিয়ন্ত্রণও জরুরি: শিক্ষামন্ত্রী - MZamin",
-  "স্বর্ণের বেলচা পছন্দ হওয়ায় উদ্বোধন শেষে নিয়ে গেলেন ট্রাম্প"
+  "স্বর্ণের বেলচা পছন্দ হওয়ায় উদ্বোধন শেষে নিয়ে গেলেন ট্রাম্প",
+  "হরিণের গোশতের দাওয়াতে ছাত্রলীগ নেতার বাড়িতে ১২ পুলিশ, পরে গ্রেপ্তার নেতা",
+  "ঢাকায় শেষ হলো তিন দিনব্যাপী ‘হার্থ সামিট বাংলাদেশ ২০২৬’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
