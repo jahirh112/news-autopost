@@ -1374,7 +1374,9 @@
   "https://dailysangram.com/bangladesh/national/l8PT0lJ59Zsya6UP/",
   "https://www.mzamin.com/article/67105",
   "https://www.mzamin.com/article/67106",
-  "https://dailysangram.com/bangladesh/national/86WPv4K0pal3AKnq/"
+  "https://dailysangram.com/bangladesh/national/86WPv4K0pal3AKnq/",
+  "https://dailysangram.com/bangladesh/national/dCe1GEKMzlgTvr1S/",
+  "https://www.mzamin.com/article/67107"
  ],
  "posts": [
   {
@@ -3432,11 +3434,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/86WPv4K0pal3AKnq/",
    "time": "2026-12-05T10:55:38.061491+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/dCe1GEKMzlgTvr1S/",
+   "time": "2026-12-05T11:00:52.887537+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67107",
+   "time": "2026-12-05T11:01:05.072307+00:00"
   }
  ],
  "titles": [
-  "এবার ইসরাইলের আগে হামলা চালাবে ইরান? - MZamin",
-  "এসআরবির নতুন মুখপাত্র উইং কমান্ডার তাজমিনুর রহমান চৌধুরী",
   "কসবায় আওয়ামী লীগ নেতাদের প্রবেশ ঠেকাতে  সীমান্তের ৩৫ কিলোমিটারে বিএনপি'র মোটরসাইকেল মহড়া।।",
   "শিরোমণিতে পিলখানা হত্যাকাণ্ডের বিচারের দাবিতে মানববন্ধন",
   "মোদির ‘মাস্টারপ্ল্যান’, বিপাকে বিরোধীরা - MZamin",
@@ -3734,7 +3742,9 @@
   "কুকি চিনের হামলায় গোয়েন্দা ব্যর্থতা ছিল না: স্বরাষ্ট্রমন্ত্রী",
   "হাম উপসর্গে আরও ৫ মৃত্যু - MZamin",
   "অবৈধ বোলিং অ্যাকশনে নিষিদ্ধ আলিস আল ইসলাম - MZamin",
-  "আমরা আর ভোট দখলের রাজনীতিতে ফিরতে চাই না: প্রধানমন্ত্রী"
+  "আমরা আর ভোট দখলের রাজনীতিতে ফিরতে চাই না: প্রধানমন্ত্রী",
+  "উন্নয়ন বরাদ্দ নিয়ে হুমকি, ‘বেহেশত’ নিয়ে কটূক্তি; প্রতিমন্ত্রীর বক্তব্যকে দায়িত্বজ্ঞানহীন আখ্যা জামায়াতের",
+  "মুখোশ পরে এসে বিয়েবাড়ির অনুষ্ঠানে এলোপাতাড়ি গুলি - MZamin"
  ],
  "seeded": [
   "dailysangram",
