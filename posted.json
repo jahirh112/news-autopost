@@ -1338,7 +1338,10 @@
   "https://dailysangram.com/bangladesh/national/capJWseE3GNY/",
   "https://dailysangram.com/bangladesh/country-news/4RicM2rxekTc/",
   "https://www.mzamin.com/article/67085",
-  "https://www.mzamin.com/article/67086"
+  "https://www.mzamin.com/article/67086",
+  "https://dailysangram.com/bangladesh/country-news/xB3we2DAhLMH/",
+  "https://dailysangram.com/bangladesh/country-news/hmvz7QXSy5zh/",
+  "https://dailysangram.com/bangladesh/country-news/cd00rQgZMCjD/"
  ],
  "posts": [
   {
@@ -3268,12 +3271,21 @@
   {
    "url": "https://www.mzamin.com/article/67086",
    "time": "2026-12-05T05:41:03.969122+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/xB3we2DAhLMH/",
+   "time": "2026-12-05T05:50:41.974557+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/hmvz7QXSy5zh/",
+   "time": "2026-12-05T05:50:55.294628+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/cd00rQgZMCjD/",
+   "time": "2026-12-05T05:51:22.582236+00:00"
   }
  ],
  "titles": [
-  "প্যানেল ঘোষণার দাবিতে জিরো পয়েন্টে সড়ক অবরোধ",
-  "মেসিকে নিয়ে এমএলএসের ঐতিহাসিক বর্ষসেরা একাদশ - MZamin",
-  "দেশের স্বার্থকে অগ্রাধিকার দিয়ে দায়িত্ব পালনের আহ্বান প্রধানমন্ত্রীর - MZamin",
   "ভারতের হারেই সন্তানদের হত্যার হুমকি পেয়েছি: কেটলবরো - MZamin",
   "রাত ৮টার পর কোনো কিশোরকে বাইরে দেখলেই গ্রেপ্তার - MZamin",
   "নির্বাহী ম্যাজিস্ট্রেটদের বাড়তি ক্ষমতা দেওয়ার প্রজ্ঞাপন স্থগিত",
@@ -3570,7 +3582,10 @@
   "মারা গেছেন অভিনেতা কেনেথ ‘চি’ ম্যাকব্রাইড - MZamin",
   "ভিসা নিয়ে নতুন করে সতর্ক করল মার্কিন দূতাবাস",
   "বিপুল অবৈধ তেল-স্ক্র‍্যাপ ও ট্যাংকারসহ আটক ১৮",
-  "প্রযুক্তিতে স্বনির্ভর হতে হবে - MZamin"
+  "প্রযুক্তিতে স্বনির্ভর হতে হবে - MZamin",
+  "কুষ্টিয়ায় নবীন-প্রবীনদের করণীয় শীর্ষক গোলটেবিল মতবিনিময়",
+  "পটুয়াখালী সদর উপজেলা জামায়াতের শুরা ও কর্মপরিষদ সদস্য মনোনয়ন সম্পন্ন",
+  "খুলনায় ‘বি কোম্পানি’র সদস্য ব্লেড বাবু গ্রেপ্তার"
  ],
  "seeded": [
   "dailysangram",
