@@ -1349,7 +1349,8 @@
   "https://www.mzamin.com/article/67088",
   "https://www.mzamin.com/article/67089",
   "https://dailysangram.com/bangladesh/country-news/9qzDE9MRPJVe/",
-  "https://dailysangram.com/bangladesh/politics/OzSTaBjS5znx/"
+  "https://dailysangram.com/bangladesh/politics/OzSTaBjS5znx/",
+  "https://dailysangram.com/bangladesh/vi9AfMUG1MbS/"
  ],
  "posts": [
   {
@@ -3315,10 +3316,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/9qzDE9MRPJVe/",
    "time": "2026-12-05T06:45:48.501165+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/vi9AfMUG1MbS/",
+   "time": "2026-12-05T07:00:50.915416+00:00"
   }
  ],
  "titles": [
-  "নির্বাহী ম্যাজিস্ট্রেটদের ক্ষমতা স্থগিতের আদেশ চূড়ান্ত নয়, সরকারের নির্দেশনা অনুযায়ী পরবর্তী আইনি পদক্ষেপ - MZamin",
   "ভোট কেনায় হাজার হাজার কোটি রুপি খরচের অভিযোগ - MZamin",
   "বাংলাদেশ ঘুরে দাঁড়াবে, আশাবাদী সাকিব - MZamin",
   "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের আবাসিক থেকে রুশ প্রকৌশলীর মরদেহ উদ্ধার - MZamin",
@@ -3617,7 +3621,8 @@
   "সিমেন্ট ম্যানুফ্যাকচারিং ক্যাটাগরিতে আবারও অ্যাওয়ার্ড বিজয়ী প্রিমিয়ার সিমেন্ট মিল্‌স পিএলসি - MZamin",
   "বেলুচিস্তানে রেকো ডিক খনি প্রকল্পে সশস্ত্র হামলা, বিদেশিসহ কয়েকজনকে জিম্মি - MZamin",
   "সুপ্রিম কোর্টের জ্যেষ্ঠ আইনজীবী সৈয়দ মিজানুর রহমান আর নেই - MZamin",
-  "গাজীপুরে পিবিআইয়ের তদন্তে ২ বছর পর রনি হত্যা রহস্য উদ্‌ঘাটন, গ্রেপ্তার ২"
+  "গাজীপুরে পিবিআইয়ের তদন্তে ২ বছর পর রনি হত্যা রহস্য উদ্‌ঘাটন, গ্রেপ্তার ২",
+  "এবার আসছে ‘গবাদি পশু কার্ড’, নাকের ছাপে শনাক্ত হবে পরিচয়"
  ],
  "seeded": [
   "dailysangram",
