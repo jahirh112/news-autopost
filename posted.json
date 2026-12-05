@@ -1405,7 +1405,9 @@
   "https://dailysangram.com/bangladesh/politics/7F3wxBg1YU1iKkSZ/",
   "https://dailysangram.com/bangladesh/country-news/gIIcuHJVPSa8QMze/",
   "https://dailysangram.com/bangladesh/education-campus/6qo1I1O0Pt7fbXkc/",
-  "https://www.mzamin.com/article/67124"
+  "https://www.mzamin.com/article/67124",
+  "https://dailysangram.com/bangladesh/country-news/AVCKS2a9AKPwMIUE/",
+  "https://www.mzamin.com/article/67125"
  ],
  "posts": [
   {
@@ -3571,11 +3573,17 @@
   {
    "url": "https://www.mzamin.com/article/67124",
    "time": "2026-12-05T13:01:12.509757+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/AVCKS2a9AKPwMIUE/",
+   "time": "2026-12-05T13:05:41.046029+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67125",
+   "time": "2026-12-05T13:05:51.876001+00:00"
   }
  ],
  "titles": [
-  "পোশাক রপ্তানি আয়ে ধাক্কা - MZamin",
-  "স্বচ্ছতা ও জবাবদিহিতায় গড়ে তুলবো আধুনিক ঢাকা",
   "মাধ্যমিক শিক্ষায় জোড়াতালি, ৬৮% প্রধান শিক্ষক নেই - MZamin",
   "বিদেশি আয় দেশে আনতে ব্যাংকের নজরদারি বাড়ানোর নির্দেশ - MZamin",
   "হাসপাতালের বর্জ্য থেকে ছড়ানো জীবাণুতে প্রতি বছর ৩০ হাজার মানুষের মৃত্যু: স্বাস্থ্য প্রতিমন্ত্রী - MZamin",
@@ -3873,7 +3881,9 @@
   "চীনে এক্সপ্রেসওয়ের সুড়ঙ্গে ভয়াবহ আগুন, নিহত ২৬ - MZamin",
   "বান্দরবানে হামলাস্থলে প্রতিরক্ষা উপদেষ্টা, কেএনএফের বিরুদ্ধে কঠোর অভিযানের নির্দেশ",
   "মানারাত ইউনিভার্সিটিতে  দিনব্যাপী ফটোগ্রাফি কর্মশালা",
-  "কেউ আধিপত্য বিস্তার করতে চাইলে গণপ্রতিরোধ গড়ে তোলা হবে: ফয়জুল করীম - MZamin"
+  "কেউ আধিপত্য বিস্তার করতে চাইলে গণপ্রতিরোধ গড়ে তোলা হবে: ফয়জুল করীম - MZamin",
+  "মুক্তাগাছায় ১৩টি মসজিদ ও একটি মন্দিরের সংস্কারে সরকারি অনুদানের চেক বিতরণ",
+  "সীমান্তের ওপার থেকে ভারতের ভূখণ্ড ব্যবহার করে দেশবিরোধী কর্মকাণ্ড চলছে: নাহিদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
