@@ -1399,7 +1399,10 @@
   "https://www.mzamin.com/article/67121",
   "https://www.mzamin.com/article/67119",
   "https://www.mzamin.com/article/67120",
-  "https://www.mzamin.com/article/67122"
+  "https://www.mzamin.com/article/67122",
+  "https://dailysangram.com/bangladesh/capital/87G3TtbZv0hmvR0A/",
+  "https://www.mzamin.com/article/67123",
+  "https://dailysangram.com/bangladesh/politics/7F3wxBg1YU1iKkSZ/"
  ],
  "posts": [
   {
@@ -3545,11 +3548,17 @@
   {
    "url": "https://www.mzamin.com/article/67122",
    "time": "2026-12-05T12:50:42.840610+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/87G3TtbZv0hmvR0A/",
+   "time": "2026-12-05T12:55:43.212805+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67123",
+   "time": "2026-12-05T12:55:56.874847+00:00"
   }
  ],
  "titles": [
-  "শ্রীনগরে গ্যাস সিলিন্ডার বিস্ফোরণে দগ্ধ স্বামী-স্ত্রী - MZamin",
-  "সিলেট জেলা ও মহানগর ১১ দলীয় ঐক্যের সভা - MZamin",
   "চাঁদপুরে অনুমোদনহীন শিশু খাদ্য ধ্বংস, দুই প্রতিষ্ঠান মালিকের জরিমানা - MZamin",
   "বাসের সঙ্গে সিএনজি’র মুখোমুখি সংঘর্ষ, চালক নিহত - MZamin",
   "অগ্নিসন্ত্রাসীদের জবাব দিতে হবে - MZamin",
@@ -3847,7 +3856,9 @@
   "অস্ট্রেলিয়ার টেস্ট দলে বিবেচনায় সেই ব্যানক্রফট - MZamin",
   "আবাহনীর বিপক্ষে জয় বসুন্ধরা কিংসের - MZamin",
   "শহীদদের এক ফোঁটা রক্তও বৃথা যেতে দেব না : স্বরাষ্ট্রমন্ত্রী - MZamin",
-  "দাঙ্গা নিয়ন্ত্রণে বিশেষ প্রশিক্ষণে আনসার ব্যাটালিয়ন, মাঠে সক্রিয় ৭৮ প্লাটুন - MZamin"
+  "দাঙ্গা নিয়ন্ত্রণে বিশেষ প্রশিক্ষণে আনসার ব্যাটালিয়ন, মাঠে সক্রিয় ৭৮ প্লাটুন - MZamin",
+  "মা, শিশু ও সিনিয়র সিটিজেনসহ সবার জন্য নিরাপদ ঢাকা শহর গড়া হবে: সেলিম উদ্দিন",
+  "চীনে এক্সপ্রেসওয়ের সুড়ঙ্গে ভয়াবহ আগুন, নিহত ২৬ - MZamin"
  ],
  "seeded": [
   "dailysangram",
