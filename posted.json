@@ -1343,7 +1343,9 @@
   "https://dailysangram.com/bangladesh/country-news/hmvz7QXSy5zh/",
   "https://dailysangram.com/bangladesh/country-news/cd00rQgZMCjD/",
   "https://dailysangram.com/bangladesh/country-news/gpr6lx4p6Ts5/",
-  "https://dailysangram.com/bangladesh/country-news/w5qdEBhi4JDT/"
+  "https://dailysangram.com/bangladesh/country-news/w5qdEBhi4JDT/",
+  "https://dailysangram.com/international/vRfw7V6ilXLP/",
+  "https://www.mzamin.com/article/67087"
  ],
  "posts": [
   {
@@ -3289,11 +3291,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/gpr6lx4p6Ts5/",
    "time": "2026-12-05T05:55:39.872476+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/vRfw7V6ilXLP/",
+   "time": "2026-12-05T06:25:36.298233+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67087",
+   "time": "2026-12-05T06:25:46.680298+00:00"
   }
  ],
  "titles": [
-  "রাত ৮টার পর কোনো কিশোরকে বাইরে দেখলেই গ্রেপ্তার - MZamin",
-  "নির্বাহী ম্যাজিস্ট্রেটদের বাড়তি ক্ষমতা দেওয়ার প্রজ্ঞাপন স্থগিত",
   "অপরাধীদের সঙ্গে আপস নয়, রাজনৈতিক প্রভাবকে প্রশ্রয় দেওয়া হবে না : খুলনার এসপি",
   "রুল খারিজ করে হাইকোর্টের গাইডলাইন - MZamin",
   "কুষ্টিয়ায় পৌঁছেছেন প্রধানমন্ত্রী - MZamin",
@@ -3591,7 +3599,9 @@
   "কুষ্টিয়ায় নবীন-প্রবীনদের করণীয় শীর্ষক গোলটেবিল মতবিনিময়",
   "পটুয়াখালী সদর উপজেলা জামায়াতের শুরা ও কর্মপরিষদ সদস্য মনোনয়ন সম্পন্ন",
   "খুলনায় ‘বি কোম্পানি’র সদস্য ব্লেড বাবু গ্রেপ্তার",
-  "ভূরুঙ্গামারী ৩০ হাজার গাছ রোপণ করলেন ২২ তরুণ"
+  "ভূরুঙ্গামারী ৩০ হাজার গাছ রোপণ করলেন ২২ তরুণ",
+  "যুক্তরাষ্ট্রে তিনটি মসজিদে হামলা ও অগ্নিসংযোগ",
+  "সিমেন্ট ম্যানুফ্যাকচারিং ক্যাটাগরিতে আবারও অ্যাওয়ার্ড বিজয়ী প্রিমিয়ার সিমেন্ট মিল্‌স পিএলসি - MZamin"
  ],
  "seeded": [
   "dailysangram",
