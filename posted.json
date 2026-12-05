@@ -1351,7 +1351,8 @@
   "https://dailysangram.com/bangladesh/country-news/9qzDE9MRPJVe/",
   "https://dailysangram.com/bangladesh/politics/OzSTaBjS5znx/",
   "https://dailysangram.com/bangladesh/vi9AfMUG1MbS/",
-  "https://www.mzamin.com/article/67090"
+  "https://www.mzamin.com/article/67090",
+  "https://www.mzamin.com/article/67091"
  ],
  "posts": [
   {
@@ -3325,10 +3326,13 @@
   {
    "url": "https://www.mzamin.com/article/67090",
    "time": "2026-12-05T07:15:37.043624+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67091",
+   "time": "2026-12-05T07:25:36.603695+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশ ঘুরে দাঁড়াবে, আশাবাদী সাকিব - MZamin",
   "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের আবাসিক থেকে রুশ প্রকৌশলীর মরদেহ উদ্ধার - MZamin",
   "ফেনী কারাগারে অসুস্থ, হাসপাতালে নেয়ার পথে আওয়ামী লীগ নেতার মৃত্যু - MZamin",
   "‘বার্সেলোনা ছাড়তে চাইনি’, প্রকাশ্যেই জানালেন নেইমার - MZamin",
@@ -3627,7 +3631,8 @@
   "সুপ্রিম কোর্টের জ্যেষ্ঠ আইনজীবী সৈয়দ মিজানুর রহমান আর নেই - MZamin",
   "গাজীপুরে পিবিআইয়ের তদন্তে ২ বছর পর রনি হত্যা রহস্য উদ্‌ঘাটন, গ্রেপ্তার ২",
   "এবার আসছে ‘গবাদি পশু কার্ড’, নাকের ছাপে শনাক্ত হবে পরিচয়",
-  "দুই মাসের মধ্যে সর্বোচ্চ সোনার দাম বাড়ল আজ, ভরিতে কত? - MZamin"
+  "দুই মাসের মধ্যে সর্বোচ্চ সোনার দাম বাড়ল আজ, ভরিতে কত? - MZamin",
+  "প্রধানমন্ত্রীর হাতে চকলেট, ফুল ও ধানের শীষ উপহার দিলো শিশুরা - MZamin"
  ],
  "seeded": [
   "dailysangram",
