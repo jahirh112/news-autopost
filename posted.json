@@ -1377,7 +1377,9 @@
   "https://dailysangram.com/bangladesh/national/86WPv4K0pal3AKnq/",
   "https://dailysangram.com/bangladesh/national/dCe1GEKMzlgTvr1S/",
   "https://www.mzamin.com/article/67107",
-  "https://dailysangram.com/bangladesh/health/Bqwo6xHknM3qceHE/"
+  "https://dailysangram.com/bangladesh/health/Bqwo6xHknM3qceHE/",
+  "https://dailysangram.com/bangladesh/national/0ZEcBRESUxrc9nBG/",
+  "https://www.mzamin.com/article/67108"
  ],
  "posts": [
   {
@@ -3443,10 +3445,13 @@
   {
    "url": "https://www.mzamin.com/article/67107",
    "time": "2026-12-05T11:01:05.072307+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/0ZEcBRESUxrc9nBG/",
+   "time": "2026-12-05T11:40:41.134090+00:00"
   }
  ],
  "titles": [
-  "কসবায় আওয়ামী লীগ নেতাদের প্রবেশ ঠেকাতে  সীমান্তের ৩৫ কিলোমিটারে বিএনপি'র মোটরসাইকেল মহড়া।।",
   "শিরোমণিতে পিলখানা হত্যাকাণ্ডের বিচারের দাবিতে মানববন্ধন",
   "মোদির ‘মাস্টারপ্ল্যান’, বিপাকে বিরোধীরা - MZamin",
   "আমির হামজার সংসদ সদস্যপদ বাতিল ও গ্রেপ্তারের দাবি এনসিপির - MZamin",
@@ -3745,7 +3750,8 @@
   "অবৈধ বোলিং অ্যাকশনে নিষিদ্ধ আলিস আল ইসলাম - MZamin",
   "আমরা আর ভোট দখলের রাজনীতিতে ফিরতে চাই না: প্রধানমন্ত্রী",
   "উন্নয়ন বরাদ্দ নিয়ে হুমকি, ‘বেহেশত’ নিয়ে কটূক্তি; প্রতিমন্ত্রীর বক্তব্যকে দায়িত্বজ্ঞানহীন আখ্যা জামায়াতের",
-  "মুখোশ পরে এসে বিয়েবাড়ির অনুষ্ঠানে এলোপাতাড়ি গুলি - MZamin"
+  "মুখোশ পরে এসে বিয়েবাড়ির অনুষ্ঠানে এলোপাতাড়ি গুলি - MZamin",
+  "শান্তিচুক্তির আড়ালে সংঘঠিত হচ্ছে সশস্ত্র গোষ্ঠী: প্রধানমন্ত্রীর প্রতিরক্ষা উপদেষ্টা"
  ],
  "seeded": [
   "dailysangram",
