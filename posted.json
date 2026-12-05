@@ -1415,7 +1415,8 @@
   "https://www.mzamin.com/article/67126",
   "https://www.mzamin.com/article/67128",
   "https://dailysangram.com/bangladesh/country-news/48vCvuHQ6kspCeVa/",
-  "https://www.mzamin.com/article/67127"
+  "https://www.mzamin.com/article/67127",
+  "https://dailysangram.com/bangladesh/capital/mmPyKTIFec6paKit/"
  ],
  "posts": [
   {
@@ -3617,10 +3618,13 @@
   {
    "url": "https://www.mzamin.com/article/67127",
    "time": "2026-12-05T13:40:59.763625+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/mmPyKTIFec6paKit/",
+   "time": "2026-12-05T14:10:39.540296+00:00"
   }
  ],
  "titles": [
-  "২০২৭ সালের হজ্ব নিবন্ধন চালু করলো সৌদি আরব",
   "আরব দলগুলোর সমর্থনপুষ্ট আইজেনকোটের সরকার মানবেন না বেনেট - MZamin",
   "আজ থেকে শুরু স্কুলে ভর্তির অনলাইন আবেদন",
   "সন্ধিক্ষণে বাংলাদেশ-ভারত সম্পর্ক, মেটাতে হবে পানি নিয়ে বিভেদ - MZamin",
@@ -3919,7 +3923,8 @@
   "রাজধানীতে ইসলামী আন্দোলনের বিক্ষোভ সমাবেশ - MZamin",
   "‘ক্ষুধায় মরব, তবু যুক্তরাষ্ট্রের কাছে মাথা নত করব না’ - MZamin",
   "রহনপুরের যোগাযোগের অস্থায়ী সাঁকো পরিদর্শন করলেন ড. মু. মিজানুর রহমান এমপি",
-  "ভিসা নিয়ে বাংলাদেশিদের জন্য নতুন সতর্কবার্তা যুক্তরাষ্ট্রের - MZamin"
+  "ভিসা নিয়ে বাংলাদেশিদের জন্য নতুন সতর্কবার্তা যুক্তরাষ্ট্রের - MZamin",
+  "ঢাকা-৪ এলাকায় স্বাস্থ্যসেবা নিশ্চিতে অত্যাধুনিক হাসপাতাল প্রতিষ্ঠা করা হবে: জয়নুল আবেদীন এমপি"
  ],
  "seeded": [
   "dailysangram",
