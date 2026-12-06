@@ -1554,7 +1554,10 @@
   "https://dailysangram.com/bangladesh/country-news/l8AwH8mXBhMn/",
   "https://dailysangram.com/bangladesh/country-news/TSb0ngIgejfS/",
   "https://dailysangram.com/bangladesh/country-news/KlO4sV2mJ9xE/",
-  "https://dailysangram.com/bangladesh/politics/79TyYNYYWNVB/"
+  "https://dailysangram.com/bangladesh/politics/79TyYNYYWNVB/",
+  "https://dailysangram.com/bangladesh/3v7UcCrCi0Oy/",
+  "https://www.mzamin.com/article/67453",
+  "https://www.mzamin.com/article/67452"
  ],
  "posts": [
   {
@@ -4184,12 +4187,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/TSb0ngIgejfS/",
    "time": "2026-12-06T06:55:59.507408+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/3v7UcCrCi0Oy/",
+   "time": "2026-12-06T07:05:36.946330+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67453",
+   "time": "2026-12-06T07:05:46.888634+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67452",
+   "time": "2026-12-06T07:05:56.498943+00:00"
   }
  ],
  "titles": [
-  "নাগরপুরে নূরানী শিক্ষা উন্নয়ন সংস্থার মেধাবৃত্তি পরীক্ষা অনুষ্ঠিত, অংশ নেয় ৩৫০ শিক্ষার্থী",
-  "বিচারক এখন নিজেই বিচারপ্রার্থী, স্ত্রীর সম্পদ রক্ষায় চাইলেন প্রশাসনের সহায়তা",
-  "চলে গেলেন পশ্চিমবঙ্গের রাজনীতির বর্ণময় বিধায়ক মদন মিত্র - MZamin",
   "জুলাই আন্দোলনে নৃশংস ঘটনার বিচার নিশ্চিত করতে হবে: রিজভী - MZamin",
   "আইপিএলের মিনি নিলাম থেকে যে কারণে বাদ বাংলাদেশিরা - MZamin",
   "সীমান্তে বাংলাদেশিদের ‘দেখামাত্র গুলির’ নির্দেশ জারির সুপারিশ আসামে",
@@ -4486,7 +4498,10 @@
   "বটিয়াঘাটায় ইয়াবাসহ চয়ন চৌকিদার গ্রেপ্তার",
   "হেলিকপ্টারে বাড়ি ফিরলেন শহীদ মেহেদীর লাশ",
   "ঝিনাইদহ হানাদার মুক্ত দিবস আজ",
-  "কাপাসিয়ায় কফিনবন্দি ছেলের অপেক্ষায় মা"
+  "কাপাসিয়ায় কফিনবন্দি ছেলের অপেক্ষায় মা",
+  "কেএনএফের অদৃশ্য ‘ডিজিটাল দুর্গ’",
+  "নাটোরে গ্রামীণ ব্যাংককে লক্ষ্য করে ককটেল বিস্ফোরণ - MZamin",
+  "স্থানীয় নির্বাচনে দলীয় স্লোগান ও নেতাদের ছবি ব্যবহার থেকে বিরত থাকার আহ্বান সিইসির - MZamin"
  ],
  "seeded": [
   "dailysangram",
