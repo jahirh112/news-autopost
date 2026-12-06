@@ -1643,7 +1643,8 @@
   "https://www.mzamin.com/article/67506",
   "https://www.mzamin.com/article/67508",
   "https://www.mzamin.com/article/67507",
-  "https://dailysangram.com/bangladesh/politics/0Wgj0uCyivoSgwv1/"
+  "https://dailysangram.com/bangladesh/politics/0Wgj0uCyivoSgwv1/",
+  "https://www.mzamin.com/article/67509"
  ],
  "posts": [
   {
@@ -4561,10 +4562,13 @@
   {
    "url": "https://www.mzamin.com/article/67507",
    "time": "2026-12-06T13:26:40.396588+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67509",
+   "time": "2026-12-06T13:35:39.633872+00:00"
   }
  ],
  "titles": [
-  "মাছের বক্সে অস্ত্র পাচার পুলিশ চেকপোস্টে গ্রেপ্তার ২ - MZamin",
   "ঝরেপড়া গর্তের ধানে গরিবের শখ পূরণ - MZamin",
   "জলবায়ু লড়াইয়ে গণমাধ্যমকে সক্রিয় ভূমিকা পালন করতে হবে: ভূমিমন্ত্রী - MZamin",
   "ছোট পর্দায় আজকের খেলা - MZamin",
@@ -4863,7 +4867,8 @@
   "এবার ভারত সীমান্তে আ.লীগের পলাতক ছয় নেতা",
   "ফ্যামিলি কার্ডে দারিদ্র্য কমতে পারে ৫২ লাখ মানুষের: র‌্যাপিড - MZamin",
   "অস্ট্রেলিয়ায় ১৫ লাখ ‘কিশোর অ্যাকাউন্ট’ বন্ধ করল মেটা - MZamin",
-  "জবাবদিহিতা ছাড়া সত্যিকার গণতন্ত্র প্রতিষ্ঠা সম্ভব নয়: স্থানীয় সরকারমন্ত্রী - MZamin"
+  "জবাবদিহিতা ছাড়া সত্যিকার গণতন্ত্র প্রতিষ্ঠা সম্ভব নয়: স্থানীয় সরকারমন্ত্রী - MZamin",
+  "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস - MZamin"
  ],
  "seeded": [
   "dailysangram",
