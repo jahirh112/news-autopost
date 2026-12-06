@@ -1646,7 +1646,8 @@
   "https://dailysangram.com/bangladesh/politics/0Wgj0uCyivoSgwv1/",
   "https://www.mzamin.com/article/67509",
   "https://www.mzamin.com/article/67511",
-  "https://www.mzamin.com/article/67510"
+  "https://www.mzamin.com/article/67510",
+  "https://dailysangram.com/bangladesh/country-news/NLxPIMEgBJx7oasQ/"
  ],
  "posts": [
   {
@@ -4576,10 +4577,13 @@
   {
    "url": "https://www.mzamin.com/article/67510",
    "time": "2026-12-06T13:40:57.910432+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/NLxPIMEgBJx7oasQ/",
+   "time": "2026-12-06T13:50:39.674400+00:00"
   }
  ],
  "titles": [
-  "ছোট পর্দায় আজকের খেলা - MZamin",
   "‘চট্টগ্রামে বিএনপি’র জনসভা গণজোয়ারে পরিণত হবে’ - MZamin",
   "স্ট্যামফোর্ড ব্রিজে লাল-নীলের লড়াই মুখোমুখি ‘লেইট ড্রামা’ নায়কেরা - MZamin",
   "প্রধানমন্ত্রীর অপেক্ষায় উত্তরের জনতা - MZamin",
@@ -4878,7 +4882,8 @@
   "জবাবদিহিতা ছাড়া সত্যিকার গণতন্ত্র প্রতিষ্ঠা সম্ভব নয়: স্থানীয় সরকারমন্ত্রী - MZamin",
   "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস - MZamin",
   "অনিশ্চয়তা কাটিয়ে মাঠে গড়াচ্ছে শাহরাস্তি প্রিমিয়ার লীগ - MZamin",
-  "চীনের আগেই শূন্য দারিদ্র্যের দিকে যেতে পারে বাংলাদেশ: ড. তিতুমীর - MZamin"
+  "চীনের আগেই শূন্য দারিদ্র্যের দিকে যেতে পারে বাংলাদেশ: ড. তিতুমীর - MZamin",
+  "সীমান্তের ৬৫ কিলোমিটার নদীপথ, কুষ্টিয়ায় ভারতীয় সীমান্তে বেড়েছে চোরাচালান"
  ],
  "seeded": [
   "dailysangram",
