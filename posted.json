@@ -1549,7 +1549,11 @@
   "https://www.mzamin.com/article/67451",
   "https://dailysangram.com/bangladesh/country-news/OX1B3BSrt7DY/",
   "https://dailysangram.com/bangladesh/country-news/lSdegRrW0y1h/",
-  "https://dailysangram.com/bangladesh/country-news/OvQf8VblCUTt/"
+  "https://dailysangram.com/bangladesh/country-news/OvQf8VblCUTt/",
+  "https://dailysangram.com/bangladesh/country-news/pDzkzjmasfSr/",
+  "https://dailysangram.com/bangladesh/country-news/l8AwH8mXBhMn/",
+  "https://dailysangram.com/bangladesh/country-news/TSb0ngIgejfS/",
+  "https://dailysangram.com/bangladesh/country-news/KlO4sV2mJ9xE/"
  ],
  "posts": [
   {
@@ -4167,12 +4171,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/OvQf8VblCUTt/",
    "time": "2026-12-06T06:50:52.695416+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/pDzkzjmasfSr/",
+   "time": "2026-12-06T06:55:36.145802+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/l8AwH8mXBhMn/",
+   "time": "2026-12-06T06:55:47.907207+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/TSb0ngIgejfS/",
+   "time": "2026-12-06T06:55:59.507408+00:00"
   }
  ],
  "titles": [
-  "প্রধানমন্ত্রীর সফর ঘিরে বগুড়া ও গাইবান্ধাসহ উত্তরাঞ্চলে ব্যাপক প্রস্তুতি - MZamin",
-  "৫ ডিসেম্বর সাতক্ষীরায় ডা. শফিকুর রহমানের জনসভা, প্রস্তুতি পরিদর্শনে কেন্দ্রীয় নেতারা",
-  "অনাগত সন্তানকে দেখা হলো না ফিরোজের, অপেক্ষায় অন্তঃসত্ত্বা স্ত্রী-ছোট্ট শিশু",
   "নাগরপুরে নূরানী শিক্ষা উন্নয়ন সংস্থার মেধাবৃত্তি পরীক্ষা অনুষ্ঠিত, অংশ নেয় ৩৫০ শিক্ষার্থী",
   "বিচারক এখন নিজেই বিচারপ্রার্থী, স্ত্রীর সম্পদ রক্ষায় চাইলেন প্রশাসনের সহায়তা",
   "চলে গেলেন পশ্চিমবঙ্গের রাজনীতির বর্ণময় বিধায়ক মদন মিত্র - MZamin",
@@ -4469,7 +4482,10 @@
   "‘মোটা অংকের টাকার বিনিময়ে’ আওয়ামী লীগ নেতাকে ছেড়ে দেয়ার অভিযোগ, ওসি প্রত্যাহার - MZamin",
   "শ্রীপুরে আইনজীবীর বিরুদ্ধে নারী নির্যাতন ও স্বর্ণালংকার-টাকা লুটের অভিযোগ",
   "খুবির অ্যালামনাই অ্যাসোসিয়েশনের কার্যনির্বাহী কমিটির পরিচিতি সভা",
-  "বটিয়াঘাটায় ইয়াবাসহ চয়ন চৌকিদার গ্রেপ্তার"
+  "বটিয়াঘাটায় ইয়াবাসহ চয়ন চৌকিদার গ্রেপ্তার",
+  "হেলিকপ্টারে বাড়ি ফিরলেন শহীদ মেহেদীর লাশ",
+  "ঝিনাইদহ হানাদার মুক্ত দিবস আজ",
+  "কাপাসিয়ায় কফিনবন্দি ছেলের অপেক্ষায় মা"
  ],
  "seeded": [
   "dailysangram",
