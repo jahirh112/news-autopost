@@ -1618,7 +1618,11 @@
   "https://www.mzamin.com/article/67491",
   "https://www.mzamin.com/article/67492",
   "https://dailysangram.com/bangladesh/national/WAWgwV2TvlCVw2cy/",
-  "https://www.mzamin.com/article/67493"
+  "https://www.mzamin.com/article/67493",
+  "https://dailysangram.com/bangladesh/crime/FxcpYLICH45Bj9Tq/",
+  "https://www.mzamin.com/article/67495",
+  "https://dailysangram.com/bangladesh/politics/N6VwugNnK8kCrsJG/",
+  "https://www.mzamin.com/article/67494"
  ],
  "posts": [
   {
@@ -4456,11 +4460,17 @@
   {
    "url": "https://www.mzamin.com/article/67493",
    "time": "2026-12-06T12:20:54.109240+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/FxcpYLICH45Bj9Tq/",
+   "time": "2026-12-06T12:25:37.610696+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67495",
+   "time": "2026-12-06T12:25:48.114826+00:00"
   }
  ],
  "titles": [
-  "ফ্যাসিবাদ ও সন্ত্রাসবাদের পুনরুত্থান ঠেকাতে সর্বদলীয় ঐক্যের ডাক",
-  "বনশ্রীতে হাসপাতালে হামলার ঘটনায় দোষীদের দৃষ্টান্তমূলক শাস্তি দাবি এনডিএফের",
   "শীতের সবজি বাজারে দামে উত্তাপ কমছে না",
   "প্রধানমন্ত্রী বগুড়া ও গাইবান্ধা সফরে আসছেন আজ",
   "বরেন্দ্র অঞ্চলে শাক-সব্জিতে কীটনাশকের ব্যাপক ব্যবহার",
@@ -4758,7 +4768,9 @@
   "যেকোনো পরামর্শ ও অভিজ্ঞতা নিঃসংকোচে আমাদের জানাবেন - MZamin",
   "হত্যা মামলায় জামিনের নথি জালিয়াতির অভিযোগে আইনজীবীর মোবাইল জব্দ, রেজিস্ট্রার জেনারেলকে তদন্তের নির্দেশ - MZamin",
   "রমজানে দ্রব্যমূল্য নিয়ন্ত্রণ ও শ্রমিকদের জাতীয় ন্যূনতম মজুরি ঘোষণার আহ্বান অ্যাড. আতিকের",
-  "সাদিয়ার নেতৃত্বে অনূর্ধ্ব-১৯ নারী এশিয়া কাপের দল ঘোষণা - MZamin"
+  "সাদিয়ার নেতৃত্বে অনূর্ধ্ব-১৯ নারী এশিয়া কাপের দল ঘোষণা - MZamin",
+  "খুমেক হাসপাতালে ওষুধের মজুদে গরমিল, দুদকের অভিযান",
+  "এমপক্স নিয়ে দেশের সব বন্দরে সতর্কতা জারি - MZamin"
  ],
  "seeded": [
   "dailysangram",
