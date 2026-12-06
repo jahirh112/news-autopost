@@ -1613,7 +1613,9 @@
   "https://www.mzamin.com/article/67489",
   "https://www.mzamin.com/article/67488",
   "https://www.mzamin.com/article/67490",
-  "https://dailysangram.com/bangladesh/country-news/UauAqQleirWvwpgU/"
+  "https://dailysangram.com/bangladesh/country-news/UauAqQleirWvwpgU/",
+  "https://dailysangram.com/bangladesh/country-news/4btCdVBtjTw1RgiB/",
+  "https://www.mzamin.com/article/67491"
  ],
  "posts": [
   {
@@ -4431,11 +4433,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/UauAqQleirWvwpgU/",
    "time": "2026-12-06T12:01:23.298132+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/4btCdVBtjTw1RgiB/",
+   "time": "2026-12-06T12:05:37.226016+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67491",
+   "time": "2026-12-06T12:05:50.550784+00:00"
   }
  ],
  "titles": [
-  "প্রতিবন্ধী শিশুদের শিক্ষার মূলধারায় যুক্ত করতে সমন্বিত উদ্যোগ জরুরি - MZamin",
-  "অবৈধ অনুপ্রবেশ ঠেকাতে বাংলাদেশ সীমান্তে দেখামাত্র গুলীর সুপারিশ আসাম সরকারের কমিটির",
   "সাভারে শহীদ আসহাবুল ইয়ামিনের কবর জিয়ারত ডা. শফিকুর রহমানের",
   "শ্রমিক অসন্তোষে ৬৬৭ মিলিয়ন ডলারের পণ্যে মূল্যছাড় দিতে হয়েছে",
   "আন্তর্জাতিক প্রতিবন্ধী দিবসে ডাকসু-ডিআরবির সেমিনার",
@@ -4733,7 +4741,9 @@
   "দেশজুড়ে সন্ত্রাস-নাশকতা প্রতিরোধে দাউদকান্দি মডেল থানার সমাবেশ ও র‌্যালি - MZamin",
   "নির্বাচন কমিশনের ভারপ্রাপ্ত সচিব জিয়াউদ্দিন, তথ্যে ভারপ্রাপ্ত সচিব আকনুর - MZamin",
   "থাইল্যান্ডে আরাকান আর্মির শীর্ষ কমান্ডার আটক - MZamin",
-  "গাজীপুরে শ্রমিকদের জন্য ১০০ শয্যার হাসপাতাল চান এমপি বাচ্চু"
+  "গাজীপুরে শ্রমিকদের জন্য ১০০ শয্যার হাসপাতাল চান এমপি বাচ্চু",
+  "নাটোরে লক্ষ্মীপুর খোলাবাড়িয়ায় জামায়াত মনোনীত চেয়ারম্যান প্রার্থী সাজেদুরের মোটরসাইকেল শোডাউন",
+  "যেকোনো পরামর্শ ও অভিজ্ঞতা নিঃসংকোচে আমাদের জানাবেন - MZamin"
  ],
  "seeded": [
   "dailysangram",
