@@ -1627,7 +1627,9 @@
   "https://www.mzamin.com/article/67496",
   "https://www.mzamin.com/article/67497",
   "https://dailysangram.com/bangladesh/education-campus/IgJsN0G765NryWDY/",
-  "https://dailysangram.com/bangladesh/country-news/YZYDtObRDPPHvBL1/"
+  "https://dailysangram.com/bangladesh/country-news/YZYDtObRDPPHvBL1/",
+  "https://www.mzamin.com/article/67498",
+  "https://www.mzamin.com/article/67499"
  ],
  "posts": [
   {
@@ -4493,11 +4495,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/YZYDtObRDPPHvBL1/",
    "time": "2026-12-06T12:40:36.198291+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67498",
+   "time": "2026-12-06T12:45:54.273999+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67499",
+   "time": "2026-12-06T12:46:05.065320+00:00"
   }
  ],
  "titles": [
-  "আইপিএলের মিনি নিলামে নেই কেন বাংলাদেশি ক্রিকেটাররা - MZamin",
-  "সীমান্ত এলাকায় নিরাপত্তা জোরদারের দাবি জামায়াত আমীরের - MZamin",
   "দুই বছর পর হত্যা মামলার আসামি গ্রেপ্তার - MZamin",
   "সিসে বললেন ‘আমি দুঃখিত’ - MZamin",
   "নাতিন জামাতাকে বাঁচাতে গিয়ে বৃদ্ধের মৃত্যু - MZamin",
@@ -4795,7 +4803,9 @@
   "অংশ নেন চার হাজারের বেশি শিক্ষক-শিক্ষার্থী - MZamin",
   "কেনিয়া থেকে সাকিব ছাড়া বাকিরা ফিরছেন, কারণ কি - MZamin",
   "ঠাকুরগাঁওয়ের দুই কলেজে ভর্তি বন্ধ, শিক্ষকদের টিএমআইএস আইডি বাতিল",
-  "মারধরের ১৬ ঘণ্টা পর খুলল খুলনা রেলস্টেশনের দোকান"
+  "মারধরের ১৬ ঘণ্টা পর খুলল খুলনা রেলস্টেশনের দোকান",
+  "নেতানিয়াহুর পতন ঘটাতে শেষ মুহূর্তের দৌড়ঝাঁপ আইজেনকোটের - MZamin",
+  "‘ব্রেইন ড্রেন’ নয়, ‘ব্রেইন সার্কুলেশনের’ মাধ্যমে প্রবাসীদের মেধা কাজে লাগাতে চায় সরকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
