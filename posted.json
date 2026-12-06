@@ -1631,7 +1631,11 @@
   "https://www.mzamin.com/article/67498",
   "https://www.mzamin.com/article/67499",
   "https://www.mzamin.com/article/67500",
-  "https://www.mzamin.com/article/67501"
+  "https://www.mzamin.com/article/67501",
+  "https://dailysangram.com/bangladesh/capital/ttwQAMKFzxPjhcjw/",
+  "https://www.mzamin.com/article/67503",
+  "https://www.mzamin.com/article/67502",
+  "https://dailysangram.com/bangladesh/court/pYnAR9spC7pfTPU9/"
  ],
  "posts": [
   {
@@ -4509,12 +4513,21 @@
   {
    "url": "https://www.mzamin.com/article/67500",
    "time": "2026-12-06T12:50:44.197218+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/ttwQAMKFzxPjhcjw/",
+   "time": "2026-12-06T12:55:44.599422+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67503",
+   "time": "2026-12-06T12:56:04.009332+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67502",
+   "time": "2026-12-06T12:56:16.789776+00:00"
   }
  ],
  "titles": [
-  "সিসে বললেন ‘আমি দুঃখিত’ - MZamin",
-  "নাতিন জামাতাকে বাঁচাতে গিয়ে বৃদ্ধের মৃত্যু - MZamin",
-  "কানাইঘাটে মানব পাচারকারী সহ ৫ জন আটক - MZamin",
   "কী আলোচনা হলো ফিফা প্রধানের সঙ্গে - MZamin",
   "প্রতিবন্ধীরা রাষ্ট্র ও সমাজের বোঝা নয়: রিজভী - MZamin",
   "কর্ণফুলীতে এনসিপি’র উদ্যোগে বাইক র‌্যালি শোডাউন ও প্রতিবাদ সভা - MZamin",
@@ -4811,7 +4824,10 @@
   "মারধরের ১৬ ঘণ্টা পর খুলল খুলনা রেলস্টেশনের দোকান",
   "নেতানিয়াহুর পতন ঘটাতে শেষ মুহূর্তের দৌড়ঝাঁপ আইজেনকোটের - MZamin",
   "‘ব্রেইন ড্রেন’ নয়, ‘ব্রেইন সার্কুলেশনের’ মাধ্যমে প্রবাসীদের মেধা কাজে লাগাতে চায় সরকার - MZamin",
-  "প্রধানমন্ত্রী ও জুবাইদা রহমানের উদ্যোগে রাবেয়ায় অস্ত্রোপচার সম্পন্ন - MZamin"
+  "প্রধানমন্ত্রী ও জুবাইদা রহমানের উদ্যোগে রাবেয়ায় অস্ত্রোপচার সম্পন্ন - MZamin",
+  "জনগণের টাকায় উন্নয়নমূলক কাজে দলীয় বিবেচনায় বৈষম্য করা যাবে না: বিরোধীদলীয় নেতা",
+  "রিহ্যাবের অচলাবস্থা, অনিশ্চয়তায় রিহ্যাব ফেয়ার, উদ্বিগ্ন ব্যবসায়ীরা - MZamin",
+  "এলপিজির মূল্য নির্ধারণ সংক্রান্ত কমিটির কার্যক্রম ৬ মাসের জন্য স্থগিত - MZamin"
  ],
  "seeded": [
   "dailysangram",
