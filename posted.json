@@ -1543,7 +1543,10 @@
   "https://www.mzamin.com/article/67448",
   "https://www.mzamin.com/article/67449",
   "https://dailysangram.com/bangladesh/country-news/ZBJmnqd3ywQi/",
-  "https://dailysangram.com/bangladesh/country-news/SgFfVW7eM4Ix/"
+  "https://dailysangram.com/bangladesh/country-news/SgFfVW7eM4Ix/",
+  "https://dailysangram.com/bangladesh/country-news/rjQLFBh74EEL/",
+  "https://dailysangram.com/bangladesh/country-news/3jdS3l2kI2Hx/",
+  "https://www.mzamin.com/article/67451"
  ],
  "posts": [
   {
@@ -4137,12 +4140,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/SgFfVW7eM4Ix/",
    "time": "2026-12-06T06:41:23.713083+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/rjQLFBh74EEL/",
+   "time": "2026-12-06T06:45:38.943069+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/3jdS3l2kI2Hx/",
+   "time": "2026-12-06T06:45:48.840128+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67451",
+   "time": "2026-12-06T06:46:00.873544+00:00"
   }
  ],
  "titles": [
-  "কোয়ার্টার ফাইনালে আর্জেন্টিনা-স্পেন ও ব্রাজিল-ইতালি লড়াই - MZamin",
-  "সাংগঠনিক শৃঙ্খলা ও জনসম্পৃক্ততা বাড়াতে হবে: মোবারক হোসেন",
-  "আসাদ আমলের ৪.৮ বিলিয়ন ডলারের ঋণ নিয়ে ইরান-সিরিয়া টানাপড়েন - MZamin",
   "সৌদি আরবে সেনা মোতায়েনে ইরানের সঙ্গে সম্পর্কে প্রভাব পড়বে না: পাকিস্তানের প্রতিরক্ষামন্ত্রী - MZamin",
   "সিরাজগঞ্জে মাকে গলাকেটে হত্যা, পুলিশ হেফাজতে ছেলে - MZamin",
   "দেশকে এগিয়ে নিতে রাজনৈতিক সংলাপ হওয়া উচিত:  প্রেসিডেন্ট - MZamin",
@@ -4439,7 +4451,10 @@
   "মৃত্যুদণ্ড কি সত্যিই অপরাধ কমাতে পারে? যা বলছে গবেষণা - MZamin",
   "পশ্চিম সুন্দরবনে আবারও পর্যটক নিখোঁজ - MZamin",
   "ফুল কিনতে গিয়ে আর বাড়ি ফেরা হলো না দুই ভাইয়ের",
-  "টঙ্গীর জোড় ইজতেমায় দুই মুসল্লির মৃত্যু"
+  "টঙ্গীর জোড় ইজতেমায় দুই মুসল্লির মৃত্যু",
+  "খুলনায়  মাদকসহ বাবা ও ছেলে আটক",
+  "খুলনায় অস্ত্রের মুখে মোবাইল মেরামতকারীকে অপহরণ",
+  "‘মোটা অংকের টাকার বিনিময়ে’ আওয়ামী লীগ নেতাকে ছেড়ে দেয়ার অভিযোগ, ওসি প্রত্যাহার - MZamin"
  ],
  "seeded": [
   "dailysangram",
