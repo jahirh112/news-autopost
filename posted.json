@@ -1636,7 +1636,9 @@
   "https://www.mzamin.com/article/67503",
   "https://www.mzamin.com/article/67502",
   "https://dailysangram.com/bangladesh/court/pYnAR9spC7pfTPU9/",
-  "https://www.mzamin.com/article/67504"
+  "https://www.mzamin.com/article/67504",
+  "https://dailysangram.com/bangladesh/country-news/lAggDtwfMJXSZKwc/",
+  "https://www.mzamin.com/article/67505"
  ],
  "posts": [
   {
@@ -4530,11 +4532,17 @@
   {
    "url": "https://www.mzamin.com/article/67504",
    "time": "2026-12-06T13:00:46.186621+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/lAggDtwfMJXSZKwc/",
+   "time": "2026-12-06T13:05:42.006071+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67505",
+   "time": "2026-12-06T13:05:53.821359+00:00"
   }
  ],
  "titles": [
-  "প্রতিবন্ধীরা রাষ্ট্র ও সমাজের বোঝা নয়: রিজভী - MZamin",
-  "কর্ণফুলীতে এনসিপি’র উদ্যোগে বাইক র‌্যালি শোডাউন ও প্রতিবাদ সভা - MZamin",
   "আবাহনী-কিংস লড়াই আজ - MZamin",
   "ময়মনসিংহে পৃথক ঘটনায় দুই খুন - MZamin",
   "মুন্সীগঞ্জে জমি চাষাবাদ নিয়ে দ্বন্দ্ব ছুরিকাঘাতে আহত ট্রাক্টরচালকের মৃত্যু - MZamin",
@@ -4832,7 +4840,9 @@
   "জনগণের টাকায় উন্নয়নমূলক কাজে দলীয় বিবেচনায় বৈষম্য করা যাবে না: বিরোধীদলীয় নেতা",
   "রিহ্যাবের অচলাবস্থা, অনিশ্চয়তায় রিহ্যাব ফেয়ার, উদ্বিগ্ন ব্যবসায়ীরা - MZamin",
   "এলপিজির মূল্য নির্ধারণ সংক্রান্ত কমিটির কার্যক্রম ৬ মাসের জন্য স্থগিত - MZamin",
-  "আওয়ামী লীগের নাশকতা প্রতিরোধের হুঁশিয়ারি খন্দকার মারুফের - MZamin"
+  "আওয়ামী লীগের নাশকতা প্রতিরোধের হুঁশিয়ারি খন্দকার মারুফের - MZamin",
+  "বটিয়াঘাটায় কার্যক্রম নিষিদ্ধ মহিলা লীগ নেত্রী চঞ্চলা গ্রেফতার",
+  "ভিএসও ন্যাশনাল ভলান্টিয়ার অ্যাওয়ার্ড পেলেন সাংবাদিক হোসেন আলী - MZamin"
  ],
  "seeded": [
   "dailysangram",
