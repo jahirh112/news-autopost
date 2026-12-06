@@ -1590,7 +1590,8 @@
   "https://www.mzamin.com/article/67475",
   "https://www.mzamin.com/article/67476",
   "https://dailysangram.com/bangladesh/court/LLwqQ5cGdRLBf3Ba/",
-  "https://www.mzamin.com/article/67477"
+  "https://www.mzamin.com/article/67477",
+  "https://dailysangram.com/bangladesh/education-campus/AAC3YcLnXKk6bhgp/"
  ],
  "posts": [
   {
@@ -4336,10 +4337,13 @@
   {
    "url": "https://www.mzamin.com/article/67477",
    "time": "2026-12-06T10:40:42.522349+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/AAC3YcLnXKk6bhgp/",
+   "time": "2026-12-06T10:45:40.234873+00:00"
   }
  ],
  "titles": [
-  "যুক্তরাষ্ট্রে মসজিদে কোরআন পোড়ানোর পর রাখা হলো মৃত শূকর - MZamin",
   "সিরাজদিখানে দুই মোটরসাইকেলের সংঘর্ষে নিহত ২, অপর চালক পলাতক",
   "সীমান্তের পিলার মেরামত ও স্ট্রিপ ম্যাপ হালনাগাদ নিয়ে বাংলাদেশ-ভারত আলোচনা - MZamin",
   "নতুন সিনেমায় জয়া? - MZamin",
@@ -4638,7 +4642,8 @@
   "আমিরাতের জাতীয় দিবসে আল দাহিদে প্রবাসীদের দিনব্যাপী আনন্দ উৎসব - MZamin",
   "মিডিয়াকম ব্যাডমিন্টনে চ্যাম্পিয়ন ওয়ালটন - MZamin",
   "পাহাড়ে সেনা ক্যাম্প পুনঃস্থাপন ও সশস্ত্র গোষ্ঠীর তৎপরতা বন্ধে আইনি নোটিশ",
-  "গাজায় ইসরাইলের রাতভর হামলা, হামাসের সামরিক প্রধান নিহত - MZamin"
+  "গাজায় ইসরাইলের রাতভর হামলা, হামাসের সামরিক প্রধান নিহত - MZamin",
+  "সমাবর্তন ফি নিয়ে শিক্ষার্থীদের সাথে দরকষাকষিতে বিশ্ববিদ্যালয় প্রশাসন"
  ],
  "seeded": [
   "dailysangram",
