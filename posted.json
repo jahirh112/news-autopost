@@ -1538,7 +1538,12 @@
   "https://www.mzamin.com/article/67444",
   "https://www.mzamin.com/article/67445",
   "https://www.mzamin.com/article/67446",
-  "https://www.mzamin.com/article/67447"
+  "https://www.mzamin.com/article/67447",
+  "https://www.mzamin.com/article/67450",
+  "https://www.mzamin.com/article/67448",
+  "https://www.mzamin.com/article/67449",
+  "https://dailysangram.com/bangladesh/country-news/ZBJmnqd3ywQi/",
+  "https://dailysangram.com/bangladesh/country-news/SgFfVW7eM4Ix/"
  ],
  "posts": [
   {
@@ -4112,14 +4117,29 @@
   {
    "url": "https://www.mzamin.com/article/67447",
    "time": "2026-12-06T06:10:32.564556+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67450",
+   "time": "2026-12-06T06:40:39.088681+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67448",
+   "time": "2026-12-06T06:40:51.058596+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67449",
+   "time": "2026-12-06T06:41:02.039671+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/ZBJmnqd3ywQi/",
+   "time": "2026-12-06T06:41:11.127341+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/SgFfVW7eM4Ix/",
+   "time": "2026-12-06T06:41:23.713083+00:00"
   }
  ],
  "titles": [
-  "বিশ্বের প্রথম বেগুনি স্বর্ণমুদ্রা ও ৩০০ রিয়ালের নোট ছাড়ছে সৌদি আরব - MZamin",
-  "বিলিয়নেয়ারের সংখ্যায় রেকর্ড, তাদের সম্পদ কত? - MZamin",
-  "ধনকুবের বাফেটের অনন্য দৃষ্টান্ত: সম্পদের মাহাত্ম্য কোথায়? - MZamin",
-  "কুমিল্লায় ৭২ ঘণ্টার সাঁড়াশি অভিযান, নিষিদ্ধ সংগঠনের ৭৭ সদস্যসহ আটক ৪২৭ - MZamin",
-  "ভারতের সাংবিধানিক রূপান্তর ও রাজনৈতিক ভবিষ্যৎ - MZamin",
   "কোয়ার্টার ফাইনালে আর্জেন্টিনা-স্পেন ও ব্রাজিল-ইতালি লড়াই - MZamin",
   "সাংগঠনিক শৃঙ্খলা ও জনসম্পৃক্ততা বাড়াতে হবে: মোবারক হোসেন",
   "আসাদ আমলের ৪.৮ বিলিয়ন ডলারের ঋণ নিয়ে ইরান-সিরিয়া টানাপড়েন - MZamin",
@@ -4414,7 +4434,12 @@
   "হামলা’র শিকার অভিনেতা প্রকাশ রাজ - MZamin",
   "কীভাবে ‘বর্ষসেরা শব্দ’ নির্বাচন করে অভিধানগুলো? - MZamin",
   "ট্রাম্পের সাম্প্রতিক ক্ষমা পাওয়া ব্যক্তিদের তালিকায় ক্যাসিনো কর্মকর্তা ও সামরিক অস্ত্র বিক্রেতা - MZamin",
-  "উগান্ডায় হানিমুন শেষে যুক্তরাষ্ট্রে ফিরতে বাধা, দম্পতির দুঃস্বপ্ন - MZamin"
+  "উগান্ডায় হানিমুন শেষে যুক্তরাষ্ট্রে ফিরতে বাধা, দম্পতির দুঃস্বপ্ন - MZamin",
+  "কুমিল্লায় মেধা ও যোগ্যতায় পুলিশে চাকরি পেলেন ২৫৯ জন - MZamin",
+  "মৃত্যুদণ্ড কি সত্যিই অপরাধ কমাতে পারে? যা বলছে গবেষণা - MZamin",
+  "পশ্চিম সুন্দরবনে আবারও পর্যটক নিখোঁজ - MZamin",
+  "ফুল কিনতে গিয়ে আর বাড়ি ফেরা হলো না দুই ভাইয়ের",
+  "টঙ্গীর জোড় ইজতেমায় দুই মুসল্লির মৃত্যু"
  ],
  "seeded": [
   "dailysangram",
