@@ -1635,7 +1635,8 @@
   "https://dailysangram.com/bangladesh/capital/ttwQAMKFzxPjhcjw/",
   "https://www.mzamin.com/article/67503",
   "https://www.mzamin.com/article/67502",
-  "https://dailysangram.com/bangladesh/court/pYnAR9spC7pfTPU9/"
+  "https://dailysangram.com/bangladesh/court/pYnAR9spC7pfTPU9/",
+  "https://www.mzamin.com/article/67504"
  ],
  "posts": [
   {
@@ -4525,10 +4526,13 @@
   {
    "url": "https://www.mzamin.com/article/67502",
    "time": "2026-12-06T12:56:16.789776+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67504",
+   "time": "2026-12-06T13:00:46.186621+00:00"
   }
  ],
  "titles": [
-  "কী আলোচনা হলো ফিফা প্রধানের সঙ্গে - MZamin",
   "প্রতিবন্ধীরা রাষ্ট্র ও সমাজের বোঝা নয়: রিজভী - MZamin",
   "কর্ণফুলীতে এনসিপি’র উদ্যোগে বাইক র‌্যালি শোডাউন ও প্রতিবাদ সভা - MZamin",
   "আবাহনী-কিংস লড়াই আজ - MZamin",
@@ -4827,7 +4831,8 @@
   "প্রধানমন্ত্রী ও জুবাইদা রহমানের উদ্যোগে রাবেয়ায় অস্ত্রোপচার সম্পন্ন - MZamin",
   "জনগণের টাকায় উন্নয়নমূলক কাজে দলীয় বিবেচনায় বৈষম্য করা যাবে না: বিরোধীদলীয় নেতা",
   "রিহ্যাবের অচলাবস্থা, অনিশ্চয়তায় রিহ্যাব ফেয়ার, উদ্বিগ্ন ব্যবসায়ীরা - MZamin",
-  "এলপিজির মূল্য নির্ধারণ সংক্রান্ত কমিটির কার্যক্রম ৬ মাসের জন্য স্থগিত - MZamin"
+  "এলপিজির মূল্য নির্ধারণ সংক্রান্ত কমিটির কার্যক্রম ৬ মাসের জন্য স্থগিত - MZamin",
+  "আওয়ামী লীগের নাশকতা প্রতিরোধের হুঁশিয়ারি খন্দকার মারুফের - MZamin"
  ],
  "seeded": [
   "dailysangram",
