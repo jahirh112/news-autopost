@@ -1546,7 +1546,10 @@
   "https://dailysangram.com/bangladesh/country-news/SgFfVW7eM4Ix/",
   "https://dailysangram.com/bangladesh/country-news/rjQLFBh74EEL/",
   "https://dailysangram.com/bangladesh/country-news/3jdS3l2kI2Hx/",
-  "https://www.mzamin.com/article/67451"
+  "https://www.mzamin.com/article/67451",
+  "https://dailysangram.com/bangladesh/country-news/OX1B3BSrt7DY/",
+  "https://dailysangram.com/bangladesh/country-news/lSdegRrW0y1h/",
+  "https://dailysangram.com/bangladesh/country-news/OvQf8VblCUTt/"
  ],
  "posts": [
   {
@@ -4152,12 +4155,21 @@
   {
    "url": "https://www.mzamin.com/article/67451",
    "time": "2026-12-06T06:46:00.873544+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/OX1B3BSrt7DY/",
+   "time": "2026-12-06T06:50:35.463747+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/lSdegRrW0y1h/",
+   "time": "2026-12-06T06:50:43.598725+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/OvQf8VblCUTt/",
+   "time": "2026-12-06T06:50:52.695416+00:00"
   }
  ],
  "titles": [
-  "সৌদি আরবে সেনা মোতায়েনে ইরানের সঙ্গে সম্পর্কে প্রভাব পড়বে না: পাকিস্তানের প্রতিরক্ষামন্ত্রী - MZamin",
-  "সিরাজগঞ্জে মাকে গলাকেটে হত্যা, পুলিশ হেফাজতে ছেলে - MZamin",
-  "দেশকে এগিয়ে নিতে রাজনৈতিক সংলাপ হওয়া উচিত:  প্রেসিডেন্ট - MZamin",
   "প্রধানমন্ত্রীর সফর ঘিরে বগুড়া ও গাইবান্ধাসহ উত্তরাঞ্চলে ব্যাপক প্রস্তুতি - MZamin",
   "৫ ডিসেম্বর সাতক্ষীরায় ডা. শফিকুর রহমানের জনসভা, প্রস্তুতি পরিদর্শনে কেন্দ্রীয় নেতারা",
   "অনাগত সন্তানকে দেখা হলো না ফিরোজের, অপেক্ষায় অন্তঃসত্ত্বা স্ত্রী-ছোট্ট শিশু",
@@ -4454,7 +4466,10 @@
   "টঙ্গীর জোড় ইজতেমায় দুই মুসল্লির মৃত্যু",
   "খুলনায়  মাদকসহ বাবা ও ছেলে আটক",
   "খুলনায় অস্ত্রের মুখে মোবাইল মেরামতকারীকে অপহরণ",
-  "‘মোটা অংকের টাকার বিনিময়ে’ আওয়ামী লীগ নেতাকে ছেড়ে দেয়ার অভিযোগ, ওসি প্রত্যাহার - MZamin"
+  "‘মোটা অংকের টাকার বিনিময়ে’ আওয়ামী লীগ নেতাকে ছেড়ে দেয়ার অভিযোগ, ওসি প্রত্যাহার - MZamin",
+  "শ্রীপুরে আইনজীবীর বিরুদ্ধে নারী নির্যাতন ও স্বর্ণালংকার-টাকা লুটের অভিযোগ",
+  "খুবির অ্যালামনাই অ্যাসোসিয়েশনের কার্যনির্বাহী কমিটির পরিচিতি সভা",
+  "বটিয়াঘাটায় ইয়াবাসহ চয়ন চৌকিদার গ্রেপ্তার"
  ],
  "seeded": [
   "dailysangram",
