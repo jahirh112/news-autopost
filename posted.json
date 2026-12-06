@@ -1502,7 +1502,8 @@
   "https://www.mzamin.com/article/67159",
   "https://www.mzamin.com/article/67423",
   "https://www.mzamin.com/article/67422",
-  "https://www.mzamin.com/article/67421"
+  "https://www.mzamin.com/article/67421",
+  "https://www.mzamin.com/article/67426"
  ],
  "posts": [
   {
@@ -3964,10 +3965,13 @@
   {
    "url": "https://www.mzamin.com/article/67422",
    "time": "2026-12-05T18:20:56.990186+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67426",
+   "time": "2026-12-06T02:45:32.252781+00:00"
   }
  ],
  "titles": [
-  "সিলেটের আল-হামরা শপিং সিটিতে ভয়াবহ অগ্নিকাণ্ড",
   "বাংলাদেশ ভ্রমণে কর্মকর্তাদের সতর্ক করল জাতিসংঘ - MZamin",
   "হাসিনার ছায়া, অস্থিরতার শঙ্কা - MZamin",
   "বিএনপির প্রার্থী সাইফুল ইসলাম সুমন - MZamin",
@@ -4266,7 +4270,8 @@
   "রংপুরে ছাত্রদলের বিক্ষোভ মিছিল - MZamin",
   "ডালের বড়া তৈরি করে স্বাবলম্বী গ্রামীণ নারীরা - MZamin",
   "জিম্মিদের উদ্ধারে নেগোসিয়েশন চলছে - MZamin",
-  "দু’টি দেশ থেকে অস্ত্র পায় তারা - MZamin"
+  "দু’টি দেশ থেকে অস্ত্র পায় তারা - MZamin",
+  "সফটওয়্যার খাতের উন্নয়নে সব ধরনের সহযোগিতার চেষ্টা করবে সরকার: দুলু - MZamin"
  ],
  "seeded": [
   "dailysangram",
