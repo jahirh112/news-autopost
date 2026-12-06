@@ -1601,7 +1601,8 @@
   "https://www.mzamin.com/article/67481",
   "https://dailysangram.com/bangladesh/country-news/EGHqofWyFg2PxUOU/",
   "https://dailysangram.com/bangladesh/country-news/KucRfRTxdqrPM1qz/",
-  "https://www.mzamin.com/article/67482"
+  "https://www.mzamin.com/article/67482",
+  "https://www.mzamin.com/article/67483"
  ],
  "posts": [
   {
@@ -4371,10 +4372,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/KucRfRTxdqrPM1qz/",
    "time": "2026-12-06T11:20:42.531156+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67483",
+   "time": "2026-12-06T11:25:34.851697+00:00"
   }
  ],
  "titles": [
-  "যুক্তরাষ্ট্রের কারাগারে হ্যাকারদের হানা, বন্দিদের ট্যাবলেটেই বোমা হামলার হুমকি - MZamin",
   "তবে কি মেসি-রোনালদোকে একসঙ্গে দেখা যাবে না! - MZamin",
   "খোকসা হানাদারমুক্ত দিবস আজ, খুলনা বিভাগের প্রথম হানাদারমুক্ত থানা",
   "টাঙ্গাইলে জামায়াতের জেলা মজলিসে শূরার অধিবেশন অনুষ্ঠিত",
@@ -4673,7 +4677,8 @@
   "গম্ভীরের মন্তব্যে দুই রাত ঘুমাতে পারেননি কপিল - MZamin",
   "রমজানে বাড়বে না সয়াবিন তেলের দাম: বাণিজ্যমন্ত্রী - MZamin",
   "ভূরুঙ্গামারীতে আমান ধান-চাল সংগ্রহ কার্যক্রমের উদ্বোধন করলেন এমপি আনোয়ারুল",
-  "দিনাজপুরের নবাবগঞ্জে ৪০ পিস ট্যাপেন্টাডল ট্যাবলেটসহ নারী গ্রেফতার"
+  "দিনাজপুরের নবাবগঞ্জে ৪০ পিস ট্যাপেন্টাডল ট্যাবলেটসহ নারী গ্রেফতার",
+  "শতাধিক গুম-খুন: জিয়াউল আহসানের মামলার রায় যেকোনো দিন - MZamin"
  ],
  "seeded": [
   "dailysangram",
