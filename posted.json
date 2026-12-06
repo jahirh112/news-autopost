@@ -1638,7 +1638,9 @@
   "https://dailysangram.com/bangladesh/court/pYnAR9spC7pfTPU9/",
   "https://www.mzamin.com/article/67504",
   "https://dailysangram.com/bangladesh/country-news/lAggDtwfMJXSZKwc/",
-  "https://www.mzamin.com/article/67505"
+  "https://www.mzamin.com/article/67505",
+  "https://dailysangram.com/bangladesh/country-news/J52OvqzLUHQrVec3/",
+  "https://www.mzamin.com/article/67506"
  ],
  "posts": [
   {
@@ -4540,11 +4542,17 @@
   {
    "url": "https://www.mzamin.com/article/67505",
    "time": "2026-12-06T13:05:53.821359+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/J52OvqzLUHQrVec3/",
+   "time": "2026-12-06T13:15:38.729421+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67506",
+   "time": "2026-12-06T13:15:54.311297+00:00"
   }
  ],
  "titles": [
-  "আবাহনী-কিংস লড়াই আজ - MZamin",
-  "ময়মনসিংহে পৃথক ঘটনায় দুই খুন - MZamin",
   "মুন্সীগঞ্জে জমি চাষাবাদ নিয়ে দ্বন্দ্ব ছুরিকাঘাতে আহত ট্রাক্টরচালকের মৃত্যু - MZamin",
   "সরাইলে কলেজের দখলে পুলিশ ফাঁড়ির জায়গা - MZamin",
   "মাছের বক্সে অস্ত্র পাচার পুলিশ চেকপোস্টে গ্রেপ্তার ২ - MZamin",
@@ -4842,7 +4850,9 @@
   "এলপিজির মূল্য নির্ধারণ সংক্রান্ত কমিটির কার্যক্রম ৬ মাসের জন্য স্থগিত - MZamin",
   "আওয়ামী লীগের নাশকতা প্রতিরোধের হুঁশিয়ারি খন্দকার মারুফের - MZamin",
   "বটিয়াঘাটায় কার্যক্রম নিষিদ্ধ মহিলা লীগ নেত্রী চঞ্চলা গ্রেফতার",
-  "ভিএসও ন্যাশনাল ভলান্টিয়ার অ্যাওয়ার্ড পেলেন সাংবাদিক হোসেন আলী - MZamin"
+  "ভিএসও ন্যাশনাল ভলান্টিয়ার অ্যাওয়ার্ড পেলেন সাংবাদিক হোসেন আলী - MZamin",
+  "এবার ভারত সীমান্তে আ.লীগের পলাতক ছয় নেতা",
+  "ফ্যামিলি কার্ডে দারিদ্র্য কমতে পারে ৫২ লাখ মানুষের: র‌্যাপিড - MZamin"
  ],
  "seeded": [
   "dailysangram",
