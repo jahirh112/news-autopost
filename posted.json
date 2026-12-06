@@ -1518,7 +1518,8 @@
   "https://dailysangram.com/bangladesh/politics/zlBqairu8wTR/",
   "https://dailysangram.com/bangladesh/politics/nU0YUGCs8OkE/",
   "https://dailysangram.com/bangladesh/politics/kkknEXmR47wB/",
-  "https://www.mzamin.com/article/67428"
+  "https://www.mzamin.com/article/67428",
+  "https://www.mzamin.com/article/67429"
  ],
  "posts": [
   {
@@ -4024,10 +4025,13 @@
   {
    "url": "https://www.mzamin.com/article/67428",
    "time": "2026-12-06T03:35:27.133056+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67429",
+   "time": "2026-12-06T03:40:39.077210+00:00"
   }
  ],
  "titles": [
-  "৩ মাসে গ্যাসের দাম বেড়েছে ৩৫%, চাপে কোটি গ্রাহক - MZamin",
   "সিলেটে মাহফিলে পদদলিত হয়ে দুজনের মৃত্যু - MZamin",
   "জোট ছাড়ার শর্ত দিয়ে বিপাকে বেনেট, অনিশ্চিত নেতানিয়াহুর ভবিষ্যৎ - MZamin",
   "৬৩ জনকে ক্ষমা ও সাজা মওকুফ করলেন ডনাল্ড ট্রাম্প - MZamin",
@@ -4326,7 +4330,8 @@
   "সুন্দরবনের খাঁটি মধু কমছে, বাজারে বাড়ছে ভেজালের দৌরাত্ম্য",
   "রাষ্ট্রীয় সম্মানে শেষ বিদায় সিপাহী রাজনের",
   "পাহাড়ে সেনা-বিজিবির ওপর হামলার প্রতিবাদে ঢাবিতে গায়েবানা জানাযা",
-  "প্রতিহিংসার রাজনীতি নয়, প্রয়োজন জাতীয় পুনর্মিলন - MZamin"
+  "প্রতিহিংসার রাজনীতি নয়, প্রয়োজন জাতীয় পুনর্মিলন - MZamin",
+  "নিদাল হাসানের মৃত্যুদণ্ড ফায়ারিং স্কোয়াডে কার্যকর - MZamin"
  ],
  "seeded": [
   "dailysangram",
