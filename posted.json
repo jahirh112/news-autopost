@@ -1592,7 +1592,11 @@
   "https://dailysangram.com/bangladesh/court/LLwqQ5cGdRLBf3Ba/",
   "https://www.mzamin.com/article/67477",
   "https://dailysangram.com/bangladesh/education-campus/AAC3YcLnXKk6bhgp/",
-  "https://dailysangram.com/bangladesh/health/AIZ4EZVAtZajWgCg/"
+  "https://dailysangram.com/bangladesh/health/AIZ4EZVAtZajWgCg/",
+  "https://www.mzamin.com/article/67478",
+  "https://www.mzamin.com/article/67479",
+  "https://www.mzamin.com/article/67480",
+  "https://dailysangram.com/bangladesh/politics/tpDBpI2mWYOtVzQd/"
  ],
  "posts": [
   {
@@ -4342,12 +4346,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/AAC3YcLnXKk6bhgp/",
    "time": "2026-12-06T10:45:40.234873+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67478",
+   "time": "2026-12-06T11:06:13.244338+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67479",
+   "time": "2026-12-06T11:06:27.144236+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67480",
+   "time": "2026-12-06T11:06:57.914443+00:00"
   }
  ],
  "titles": [
-  "সিরাজদিখানে দুই মোটরসাইকেলের সংঘর্ষে নিহত ২, অপর চালক পলাতক",
-  "সীমান্তের পিলার মেরামত ও স্ট্রিপ ম্যাপ হালনাগাদ নিয়ে বাংলাদেশ-ভারত আলোচনা - MZamin",
-  "নতুন সিনেমায় জয়া? - MZamin",
   "৪০ বছর পর বিধবা কমেলা খাতুনের ঘরে নলকূপ স্থাপন করল YDF",
   "সেনাবাহিনীকে নিয়ে টেলিগ্রাফের প্রতিবেদন ভিত্তিহীন ও বিভ্রান্তিকর: দিল্লিস্থ বাংলাদেশ হাইকমিশন - MZamin",
   "যুক্তরাষ্ট্রের কারাগারে হ্যাকারদের হানা, বন্দিদের ট্যাবলেটেই বোমা হামলার হুমকি - MZamin",
@@ -4644,7 +4657,10 @@
   "মিডিয়াকম ব্যাডমিন্টনে চ্যাম্পিয়ন ওয়ালটন - MZamin",
   "পাহাড়ে সেনা ক্যাম্প পুনঃস্থাপন ও সশস্ত্র গোষ্ঠীর তৎপরতা বন্ধে আইনি নোটিশ",
   "গাজায় ইসরাইলের রাতভর হামলা, হামাসের সামরিক প্রধান নিহত - MZamin",
-  "সমাবর্তন ফি নিয়ে শিক্ষার্থীদের সাথে দরকষাকষিতে বিশ্ববিদ্যালয় প্রশাসন"
+  "সমাবর্তন ফি নিয়ে শিক্ষার্থীদের সাথে দরকষাকষিতে বিশ্ববিদ্যালয় প্রশাসন",
+  "পাকিস্তানের ট্রিলিয়ন ডলারের স্বপ্ন ঝুঁকিতে, খনি প্রকল্প স্থগিত কানাডীয় কোম্পানির - MZamin",
+  "গম্ভীরের মন্তব্যে দুই রাত ঘুমাতে পারেননি কপিল - MZamin",
+  "রমজানে বাড়বে না সয়াবিন তেলের দাম: বাণিজ্যমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
