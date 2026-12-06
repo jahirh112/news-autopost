@@ -1622,7 +1622,10 @@
   "https://dailysangram.com/bangladesh/crime/FxcpYLICH45Bj9Tq/",
   "https://www.mzamin.com/article/67495",
   "https://dailysangram.com/bangladesh/politics/N6VwugNnK8kCrsJG/",
-  "https://www.mzamin.com/article/67494"
+  "https://www.mzamin.com/article/67494",
+  "https://dailysangram.com/bangladesh/accidents/MG5my5FMP4sQ1ySc/",
+  "https://www.mzamin.com/article/67496",
+  "https://www.mzamin.com/article/67497"
  ],
  "posts": [
   {
@@ -4468,12 +4471,21 @@
   {
    "url": "https://www.mzamin.com/article/67495",
    "time": "2026-12-06T12:25:48.114826+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/MG5my5FMP4sQ1ySc/",
+   "time": "2026-12-06T12:30:43.083502+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67496",
+   "time": "2026-12-06T12:30:54.070507+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67497",
+   "time": "2026-12-06T12:31:05.071642+00:00"
   }
  ],
  "titles": [
-  "শীতের সবজি বাজারে দামে উত্তাপ কমছে না",
-  "প্রধানমন্ত্রী বগুড়া ও গাইবান্ধা সফরে আসছেন আজ",
-  "বরেন্দ্র অঞ্চলে শাক-সব্জিতে কীটনাশকের ব্যাপক ব্যবহার",
   "পুড়িয়ে দেয়া মুকসুদপুর থানার কার্যক্রম শুরু, বন্ধ টুঙ্গিপাড়া - MZamin",
   "হাতাহাতি ও লাল কার্ডের ম্যাচে পয়েন্ট ভাগাভাগি মোহামেডান-পুলিশের - MZamin",
   "আইপিএলের মিনি নিলামে নেই কেন বাংলাদেশি ক্রিকেটাররা - MZamin",
@@ -4770,7 +4782,10 @@
   "রমজানে দ্রব্যমূল্য নিয়ন্ত্রণ ও শ্রমিকদের জাতীয় ন্যূনতম মজুরি ঘোষণার আহ্বান অ্যাড. আতিকের",
   "সাদিয়ার নেতৃত্বে অনূর্ধ্ব-১৯ নারী এশিয়া কাপের দল ঘোষণা - MZamin",
   "খুমেক হাসপাতালে ওষুধের মজুদে গরমিল, দুদকের অভিযান",
-  "এমপক্স নিয়ে দেশের সব বন্দরে সতর্কতা জারি - MZamin"
+  "এমপক্স নিয়ে দেশের সব বন্দরে সতর্কতা জারি - MZamin",
+  "সুন্দরবনে ১৮ ঘণ্টার শ্বাসরুদ্ধকর অভিযান, অবশেষে পর্যটকের লাশ উদ্ধার",
+  "অংশ নেন চার হাজারের বেশি শিক্ষক-শিক্ষার্থী - MZamin",
+  "কেনিয়া থেকে সাকিব ছাড়া বাকিরা ফিরছেন, কারণ কি - MZamin"
  ],
  "seeded": [
   "dailysangram",
