@@ -164,11 +164,16 @@ def read_article(url):
 
 
 # ------------------------------------- Gemini -------------------------------------
+class GeminiLimit(Exception):
+    """Gemini-র ফ্রি সীমা শেষ বা মডেল পাওয়া যাচ্ছে না।"""
+
+
 def gemini(prompt, api_key):
     models = [os.getenv("GEMINI_MODEL") or DEFAULT_MODEL] + FALLBACK_MODELS
-    for model in dict.fromkeys(models):
+    for i, model in enumerate(dict.fromkeys(models)):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(3):
+        waits = (15, 30) if i == 0 else ()  # শুধু প্রথম মডেলে অল্প অপেক্ষা, বাকিগুলোতে সরাসরি পরের মডেল
+        for attempt in range(len(waits) + 1):
             r = requests.post(
                 url,
                 headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
@@ -178,9 +183,12 @@ def gemini(prompt, api_key):
                 },
                 timeout=60,
             )
-            if r.status_code == 429:  # প্রতি মিনিটের সীমা, একটু অপেক্ষা করে আবার
-                time.sleep(20 * (attempt + 1))
-                continue
+            if r.status_code == 429:  # সীমা ছুঁয়েছে
+                if attempt < len(waits):
+                    time.sleep(waits[attempt])
+                    continue
+                print(f"  {model}: সীমা শেষ (429)")
+                break
             if r.status_code == 404:  # মডেলের নাম বদলে গেছে, পরের মডেলে যাও
                 print(f"  মডেল পাওয়া যায়নি: {model}")
                 break
@@ -189,7 +197,7 @@ def gemini(prompt, api_key):
                 return r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
             except (KeyError, IndexError):
                 return None  # Gemini উত্তর দেয়নি (সেফটি ব্লক ইত্যাদি)
-    raise RuntimeError("কোনো Gemini মডেলে উত্তর পাওয়া যায়নি (লিমিট বা মডেলের নাম দেখুন)")
+    raise GeminiLimit("কোনো Gemini মডেলে উত্তর পাওয়া যায়নি (দৈনিক/মিনিটের সীমা বা মডেলের নাম)")
 
 
 def contains_skip_word(text):
@@ -241,6 +249,21 @@ def diagnose_token(token):
         print("  কারণ:", d["error"].get("message"))
 
 
+def check_token_matches_page(page_id, token):
+    """পোস্টের আগেই যাচাই: টোকেনটা কি সত্যিই এই পেজের? না হলে কারণ দেখিয়ে থামে (Gemini/সাইটে আর কিছু করে না)।"""
+    code, me = graph_get("me", fields="id,name", access_token=token)
+    if code != 200:
+        print("✘ টোকেন কাজ করছে না:", (me.get("error") or {}).get("message"))
+        diagnose_token(token)
+        sys.exit("টোকেন ঠিক না করা পর্যন্ত থামছি।")
+    if str(me.get("id")) != str(page_id):
+        sys.exit(
+            f"✘ টোকেনটা এই পেজের নয়। টোকেনের মালিক: {me.get('name')} (আইডি {me.get('id')}), "
+            f"কিন্তু FB_PAGE_ID = {page_id}। দেশচিত্রের পেজ-টোকেন বসান।"
+        )
+    print(f"✔ টোকেন ঠিক আছে, পেজ: {me.get('name')}")
+
+
 def post_to_facebook(message, link, page_id, token):
     r = requests.post(
         f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed",
@@ -285,6 +308,7 @@ def main():
         sys.exit("FB_PAGE_ID বা FB_PAGE_TOKEN secret পাওয়া যায়নি।")
     if not dry:
         token = resolve_page_token(page_id, token)
+        check_token_matches_page(page_id, token)
 
     state, first_run = load_state()
     state.setdefault("titles", [])
@@ -351,6 +375,9 @@ def main():
                 print("  একই খবর আগেই পোস্ট হয়েছে মনে হচ্ছে, বাদ:", title)
                 continue
             caption = rewrite(title, desc, body, api_key)
+        except GeminiLimit as e:
+            print("  Gemini:", e, "\n  এই রানে আর চেষ্টা করছি না।")
+            break
         except Exception as e:
             print("  পড়া/রিরাইট ব্যর্থ:", e)
             continue
