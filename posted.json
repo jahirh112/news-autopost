@@ -1651,25 +1651,15 @@
   "https://dailysangram.com/bangladesh/country-news/90ICmzJHpB2qcmtj/",
   "https://dailysangram.com/bangladesh/health/xnvkddBjdviX10eJ/",
   "https://www.mzamin.com/article/67513",
-  "https://www.mzamin.com/article/67512"
+  "https://www.mzamin.com/article/67512",
+  "https://www.mzamin.com/article/67852",
+  "https://dailysangram.com/international/mRkgKgEIEh1G/",
+  "https://www.mzamin.com/article/67854",
+  "https://dailysangram.com/international/asia/middle-east/Wb6JRBlerYKr/",
+  "https://www.mzamin.com/article/67859",
+  "https://www.mzamin.com/article/67840"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/Tv5h5TTnpZ31/",
-   "time": "2026-11-30T11:53:45.048847+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/1Zo3YGKQOvwH/",
-   "time": "2026-11-30T11:53:58.455060+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/ldtAAFytBfxq/",
-   "time": "2026-11-30T12:11:45.706978+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/vFzmu7K35jhh/",
-   "time": "2026-11-30T12:11:56.496954+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/65613",
    "time": "2026-12-01T04:13:21.920646+00:00"
@@ -4601,15 +4591,33 @@
   {
    "url": "https://www.mzamin.com/article/67512",
    "time": "2026-12-06T14:01:44.555209+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67852",
+   "time": "2026-12-07T12:26:46.014651+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/mRkgKgEIEh1G/",
+   "time": "2026-12-07T12:27:04.405265+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67854",
+   "time": "2026-12-07T12:27:54.751264+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/asia/middle-east/Wb6JRBlerYKr/",
+   "time": "2026-12-07T12:29:30.717295+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67859",
+   "time": "2026-12-07T12:30:06.521194+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/67840",
+   "time": "2026-12-07T12:30:21.595327+00:00"
   }
  ],
  "titles": [
-  "ইয়ামাল ও কেইনকে নিয়ে নেই সুখবর পেদ্রোকে নিয়ে স্বস্তি চেলসি শিবিরে - MZamin",
-  "‘মানি হসপিটাল’ - MZamin",
-  "চট্টগ্রামে মাদ্রাসার ছাদে বল আনতে গিয়ে প্রাণ গেল শিক্ষার্থীর - MZamin",
-  "‘ভালো সাহিত্যের অবদান কখনো পুরনো হয় না’ - MZamin",
-  "বিরামপুরে বিজিবি-পুলিশের যৌথ অভিযানে মাদকসহ আটক ৩ - MZamin",
-  "যুবলীগ নেতার ট্রাক্টর জব্দ করায় স্বেচ্ছাসেবক দল নেতাকে পেটালেন বিএনপি নেতা - MZamin",
   "তারাকান্দায় নদী দখল করে বিল্ডিং নির্মাণের অভিযোগ - MZamin",
   "অগ্নিসন্ত্রাস শিগগিরই নিয়ন্ত্রণে আনবে সরকার: আইনমন্ত্রী - MZamin",
   "ডাকাতিতে আনসারের পোশাক ব্যবহার অস্ত্র-গুলিসহ গ্রেপ্তার ৬ - MZamin",
@@ -4903,7 +4911,13 @@
   "কুষ্টিয়ার বড়ি পল্লীর তৈরি কুমড়া বড়ির চাহিদা এখন সারা দেশে",
   "মস্তিষ্কের টিউমার কোষ ধ্বংস করতে পারে মৌমাছির বিষ: তুর্কি গবেষক",
   "যুক্তরাষ্ট্রে মসজিদে মসজিদে হামলার হুমকি, আতঙ্কে মুসলিমরা - MZamin",
-  "যে হুমকি আসুক, বাংলাদেশকে আগের মতো দেখার সুযোগ নেই: হুমায়ুন কবির - MZamin"
+  "যে হুমকি আসুক, বাংলাদেশকে আগের মতো দেখার সুযোগ নেই: হুমায়ুন কবির - MZamin",
+  "এপেক্স ক্লাব অব উত্তরার নেতৃত্বে বেলাল-আকাশ, সোহেলকে সংবর্ধনা - MZamin",
+  "কেএনএফ সংশ্লিষ্টতা নিয়ে মুখ খুলল ভারত",
+  "করোনার নতুন ভ্যারিয়েন্ট ‘পেরিজোভ’, কী কী উপসর্গ, কতটা উদ্বেগের? - MZamin",
+  "রিয়াদের বিখ্যাত ফয়সলিয়া টাওয়ারে ড্রোন হামলা",
+  "রাষ্ট্রীয় মালিকানা রেখেই বন্ধ শিল্পে বিনিয়োগ হবে: বস্ত্র ও পাটমন্ত্রী - MZamin",
+  "যুদ্ধজাহাজ বানাতে নাগরিকদের দ্বারস্থ উত্তর কোরিয়া - MZamin"
  ],
  "seeded": [
   "dailysangram",
