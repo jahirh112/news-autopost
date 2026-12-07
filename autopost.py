@@ -172,7 +172,7 @@ def gemini(prompt, api_key):
     models = [os.getenv("GEMINI_MODEL") or DEFAULT_MODEL] + FALLBACK_MODELS
     for i, model in enumerate(dict.fromkeys(models)):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        waits = (15, 30) if i == 0 else ()  # শুধু প্রথম মডেলে অল্প অপেক্ষা, বাকিগুলোতে সরাসরি পরের মডেল
+        waits = (8, 20) if i == 0 else ()  # শুধু প্রথম মডেলে অল্প অপেক্ষা, বাকিগুলোতে সরাসরি পরের মডেল
         for attempt in range(len(waits) + 1):
             r = requests.post(
                 url,
@@ -183,11 +183,11 @@ def gemini(prompt, api_key):
                 },
                 timeout=60,
             )
-            if r.status_code == 429:  # সীমা ছুঁয়েছে
+            if r.status_code in (429, 500, 502, 503, 504):  # সীমা শেষ বা গুগলের সার্ভার সাময়িকভাবে ব্যস্ত
                 if attempt < len(waits):
                     time.sleep(waits[attempt])
                     continue
-                print(f"  {model}: সীমা শেষ (429)")
+                print(f"  {model}: সাড়া পাওয়া যায়নি ({r.status_code}), পরের মডেলে যাচ্ছি")
                 break
             if r.status_code == 404:  # মডেলের নাম বদলে গেছে, পরের মডেলে যাও
                 print(f"  মডেল পাওয়া যায়নি: {model}")
@@ -197,7 +197,7 @@ def gemini(prompt, api_key):
                 return r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
             except (KeyError, IndexError):
                 return None  # Gemini উত্তর দেয়নি (সেফটি ব্লক ইত্যাদি)
-    raise GeminiLimit("কোনো Gemini মডেলে উত্তর পাওয়া যায়নি (দৈনিক/মিনিটের সীমা বা মডেলের নাম)")
+    raise GeminiLimit("কোনো Gemini মডেল এখন সাড়া দিচ্ছে না (সীমা শেষ, গুগলের সার্ভার ব্যস্ত বা মডেলের নাম বদলেছে)")
 
 
 def contains_skip_word(text):
@@ -356,6 +356,7 @@ def main():
     recent_titles = list(state["titles"])
     posted = 0
     handled = set()
+    fail_streak = 0
     for url in postable:
         if posted >= limit:
             break
@@ -380,7 +381,12 @@ def main():
             break
         except Exception as e:
             print("  পড়া/রিরাইট ব্যর্থ:", e)
+            fail_streak += 1
+            if fail_streak >= 3:
+                print("  পরপর ৩টা ব্যর্থ, এই রানে আর চেষ্টা করছি না।")
+                break
             continue
+        fail_streak = 0
         if not caption:
             print("  ক্যাপশন তৈরি হয়নি (SKIP), বাদ")
             continue
