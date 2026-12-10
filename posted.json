@@ -1703,7 +1703,12 @@
   "https://dailysangram.com/bangladesh/politics/ZD5MgP0rnHZ6dXIf/",
   "https://dailysangram.com/bangladesh/politics/U7phkHVTJuw0I4RM/",
   "https://dailysangram.com/bangladesh/politics/HjlVamQSnZJxrxIf/",
-  "https://dailysangram.com/bangladesh/politics/EVrMHCZWboSrerUg/"
+  "https://dailysangram.com/bangladesh/politics/EVrMHCZWboSrerUg/",
+  "https://dailysangram.com/bangladesh/national/s3hnJGZa9NiGv2KU/",
+  "https://www.mzamin.com/article/68739",
+  "https://www.mzamin.com/article/68772",
+  "https://www.mzamin.com/article/68749",
+  "https://dailysangram.com/international/Ki3QoR6E9Lc36mM8/"
  ],
  "posts": [
   {
@@ -3465,11 +3470,17 @@
   {
    "url": "https://dailysangram.com/economy/bWbYBFtT4CPARELY/",
    "time": "2026-12-10T14:38:25.861816+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/s3hnJGZa9NiGv2KU/",
+   "time": "2026-12-10T14:56:11.706553+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/68739",
+   "time": "2026-12-10T14:57:28.271274+00:00"
   }
  ],
  "titles": [
-  "ভিপি সুমন মনোনয়ন পাওয়ায় তৃণমূলে উচ্ছ্বাস - MZamin",
-  "মশার কয়েল থেকে আগুন, গৃহবধূ দগ্ধসহ পুড়লো বসতঘর - MZamin",
   "গজারিয়ায় বিএনপি’র নেতার বাড়ির জানালার কাঁচ ভাঙচুর - MZamin",
   "মেহেরপুরে মাদ্রাসা কাণ্ডের ঘটনায় ধর্ষণ মামলা করলেন সেই নারী - MZamin",
   "গোপালগঞ্জে ক্ষমতার সমীকরণে নতুন বাস্তবতা - MZamin",
@@ -3767,7 +3778,9 @@
   "বিক্ষোভে সাংবাদিকদের ওপর হামলা-হয়রানি, ২০২৬ সালে ঝুঁকির শীর্ষে ফ্রান্স: আরএসএফ",
   "বিআইডব্লিউটিসি’র তিনটি জাহাজে হবে ভাসমান হাসপাতাল - MZamin",
   "শাজাহানপুরে ককটেল ও পেট্রোল বোমা উদ্ধার - MZamin",
-  "ক্ষুদ্র উদ্যোক্তাদের ঋণসীমা নির্ধারণ, সর্বোচ্চ ৫০ লাখ টাকা"
+  "ক্ষুদ্র উদ্যোক্তাদের ঋণসীমা নির্ধারণ, সর্বোচ্চ ৫০ লাখ টাকা",
+  "শুক্রবার জাতীয় মুক্তিযোদ্ধা পরিষদের মুক্তিযোদ্ধাদের জাতীয় সমাবেশে প্রধান অতিথি বিরোধীদলীয় নেতা",
+  "বিশ্বকাপে সমান প্রাইজমানি ও উন্নত সুযোগ-সুবিধার দাবি নারী ফুটবলারদের - MZamin"
  ],
  "seeded": [
   "dailysangram",
