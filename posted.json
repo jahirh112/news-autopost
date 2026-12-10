@@ -1779,13 +1779,17 @@
   "https://www.mzamin.com/article/68706",
   "https://www.mzamin.com/article/68621",
   "https://www.mzamin.com/article/67860",
-  "https://www.mzamin.com/article/67927"
+  "https://www.mzamin.com/article/67927",
+  "https://www.mzamin.com/article/69005",
+  "https://www.mzamin.com/article/68708",
+  "https://www.mzamin.com/article/68662",
+  "https://www.mzamin.com/article/68705",
+  "https://www.mzamin.com/article/67928",
+  "https://www.mzamin.com/article/68663",
+  "https://dailysangram.com/bangladesh/national/lR3fqsjax1bRp5BN/",
+  "https://www.mzamin.com/article/68619"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/GxdRAP64dVo9t9mH/",
-   "time": "2026-12-03T16:25:56.155881+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66721",
    "time": "2026-12-04T01:25:38.209579+00:00"
@@ -3789,13 +3793,25 @@
   {
    "url": "https://www.mzamin.com/article/67927",
    "time": "2026-12-10T16:10:21.588224+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69005",
+   "time": "2026-12-10T16:22:16.734688+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/68708",
+   "time": "2026-12-10T16:23:00.805303+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/68662",
+   "time": "2026-12-10T16:25:15.950378+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/68705",
+   "time": "2026-12-10T16:26:12.627744+00:00"
   }
  ],
  "titles": [
-  "ঢাকায় আসছেন তুর্কি প্রেসিডেন্টের ছেলে প্রিন্স বিলাল - MZamin",
-  "ট্রাম্পের নতুন প্রেস সেক্রেটারি কে এই ওয়াল্টজ? - MZamin",
-  "সোহরাওয়ার্দীর স্বাধীন বাংলার স্বপ্ন রুখেছিল দিল্লি: রাশেদ প্রধান - MZamin",
-  "হাসিনার মৃত্যুদণ্ড কার্যকর নিয়ে জামায়াতের ‘কৌশলী নীরবতা’, নেপথ্যে কী? - MZamin",
   "ইসাব’র ৮ম বার্ষিক সাধারণ সভা ২০২৬ অনুষ্ঠিত - MZamin",
   "সোশ্যাল মিডিয়া ছাড়া ২৪-এর আন্দোলন হতো না, তবে নিয়ন্ত্রণও জরুরি: শিক্ষামন্ত্রী - MZamin",
   "স্বর্ণের বেলচা পছন্দ হওয়ায় উদ্বোধন শেষে নিয়ে গেলেন ট্রাম্প",
@@ -4091,7 +4107,11 @@
   "গঙ্গা চুক্তির মেয়াদ শেষের ক্ষণগণনা শুরু, নিজেদের স্বার্থকে অগ্রাধিকার দিচ্ছে দিল্লি - MZamin",
   "র‌্যাঙ্কিংয়ে বড় লাফ জাকেরের - MZamin",
   "এলডিসি উত্তরণের বর্ধিত বছরগুলো কৌশলগত প্রস্তুতির সুযোগ: বাণিজ্য সচিব - MZamin",
-  "মুক্তিযুদ্ধের স্মৃতিস্তম্ভ ও ঐতিহাসিক নথি সংরক্ষণে হাইকোর্টে রিট - MZamin"
+  "মুক্তিযুদ্ধের স্মৃতিস্তম্ভ ও ঐতিহাসিক নথি সংরক্ষণে হাইকোর্টে রিট - MZamin",
+  "পদ হারাচ্ছেন ৬৭ বীমা কোম্পানির সিএফও, ডিসেম্বরের মধ্যে নতুন নিয়োগের নির্দেশ - MZamin",
+  "জেনসেন হুয়াংয়ের বার্ষিক বেতন কমিয়ে ১ ডলার করল এনভিডিয়া, হতে পারে আরও শাস্তি - MZamin",
+  "সিরাজগঞ্জে ছোট ভাইয়ের নামে বড় ভাইয়ের চাকরি বাবা-ছেলের কারাদণ্ড - MZamin",
+  "‘বাংলাদেশের সরকার নয়, জনগণের কথা ভাবুন’, গঙ্গা চুক্তি নিয়ে ভারতের সাবেক প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
