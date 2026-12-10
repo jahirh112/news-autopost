@@ -1956,7 +1956,12 @@
   "https://dailysangram.com/bangladesh/health/7HYtg7zXqwItrc9k/",
   "https://www.mzamin.com/article/68761",
   "https://www.mzamin.com/article/68328",
-  "https://www.mzamin.com/article/69045"
+  "https://www.mzamin.com/article/69045",
+  "https://www.mzamin.com/article/69044",
+  "https://www.mzamin.com/article/69043",
+  "https://dailysangram.com/bangladesh/jobs/T5DKNnqSe9WFMhBh/",
+  "https://www.mzamin.com/article/69042",
+  "https://www.mzamin.com/article/69041"
  ],
  "posts": [
   {
@@ -4510,12 +4515,21 @@
   {
    "url": "https://www.mzamin.com/article/69045",
    "time": "2026-12-10T19:18:08.061968+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69044",
+   "time": "2026-12-10T19:21:07.643300+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69043",
+   "time": "2026-12-10T19:21:53.353837+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/jobs/T5DKNnqSe9WFMhBh/",
+   "time": "2026-12-10T19:23:05.073842+00:00"
   }
  ],
  "titles": [
-  "হেলিকপ্টারে বাড়ি ফিরলেন শহীদ মেহেদীর লাশ",
-  "ঝিনাইদহ হানাদার মুক্ত দিবস আজ",
-  "কাপাসিয়ায় কফিনবন্দি ছেলের অপেক্ষায় মা",
   "কেএনএফের অদৃশ্য ‘ডিজিটাল দুর্গ’",
   "নাটোরে গ্রামীণ ব্যাংককে লক্ষ্য করে ককটেল বিস্ফোরণ - MZamin",
   "স্থানীয় নির্বাচনে দলীয় স্লোগান ও নেতাদের ছবি ব্যবহার থেকে বিরত থাকার আহ্বান সিইসির - MZamin",
@@ -4812,7 +4826,10 @@
   "চট্টগ্রাম বিভাগে হামের প্রাদুর্ভাব, ৯ মাসে ৫৩ হাজারের বেশি আক্রান্ত",
   "গাজীপুরে ২৩ বছরে বনাঞ্চল কমেছে ৫৯ দশমিক ৫১ শতাংশ - MZamin",
   "ইরান যেন এক ফোঁটা তেলও বিক্রি করতে না পারে, নিশ্চিত করবে যুক্তরাষ্ট্র: বেসেন্ট - MZamin",
-  "পূর্ব লন্ডনে গুলিতে বৃটিশ বাংলাদেশি যুবক নিহত - MZamin"
+  "পূর্ব লন্ডনে গুলিতে বৃটিশ বাংলাদেশি যুবক নিহত - MZamin",
+  "মাঠে গড়ালো ইউপি ভোট - MZamin",
+  "মরণোত্তর রোকেয়া পদক পেলেন বেগম খালেদা জিয়া - MZamin",
+  "চাকরিচ্যুত সাংবাদিকদের পুনর্বহাল দাবি ডিইউজের"
  ],
  "seeded": [
   "dailysangram",
