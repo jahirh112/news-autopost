@@ -2027,13 +2027,10 @@
   "https://dailysangram.com/bangladesh/politics/eL1yV0bqiaydWmLk/",
   "https://www.mzamin.com/article/69084",
   "https://dailysangram.com/bangladesh/crime/VVlanWkx4YlR7ibm/",
-  "https://www.mzamin.com/article/69085"
+  "https://www.mzamin.com/article/69085",
+  "https://dailysangram.com/bangladesh/national/DyAoF98HUmcdv3CN/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66780",
-   "time": "2026-12-04T12:10:41.745189+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/t7XsLZKhi38ub9wo/",
    "time": "2026-12-04T12:25:35.576093+00:00"
@@ -4533,10 +4530,13 @@
   {
    "url": "https://www.mzamin.com/article/69085",
    "time": "2026-12-11T12:01:34.740813+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/DyAoF98HUmcdv3CN/",
+   "time": "2026-12-11T12:11:04.329798+00:00"
   }
  ],
  "titles": [
-  "রমজানে দ্রব্যমূল্য নিয়ন্ত্রণ ও শ্রমিকদের জাতীয় ন্যূনতম মজুরি ঘোষণার আহ্বান অ্যাড. আতিকের",
   "সাদিয়ার নেতৃত্বে অনূর্ধ্ব-১৯ নারী এশিয়া কাপের দল ঘোষণা - MZamin",
   "খুমেক হাসপাতালে ওষুধের মজুদে গরমিল, দুদকের অভিযান",
   "এমপক্স নিয়ে দেশের সব বন্দরে সতর্কতা জারি - MZamin",
@@ -4835,7 +4835,8 @@
   "ভবনের দেয়ালে রং করতে গিয়ে বিদ্যুৎস্পৃষ্টে তরুণের মৃত্যু",
   "ভারতের আধিপত্যবাদী প্রতিহত করার হুঁশিয়ারি রিজভীর - MZamin",
   "সাতক্ষীরায় এসআরবির অভিযানে মাদকসহ আটক ৬",
-  "ডিসেম্বরেই কেন বড় পরীক্ষার মুখে ঢাকা-দিল্লি সম্পর্ক? - MZamin"
+  "ডিসেম্বরেই কেন বড় পরীক্ষার মুখে ঢাকা-দিল্লি সম্পর্ক? - MZamin",
+  "শান্তি চুক্তির নামে শেখ হাসিনা সন্ত্রাসীদের হাতে পার্বত্য চট্টগ্রামকে তুলে দিয়েছিল: গোলাম পরওয়ার"
  ],
  "seeded": [
   "dailysangram",
