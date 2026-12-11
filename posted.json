@@ -2037,13 +2037,11 @@
   "https://www.mzamin.com/article/69090",
   "https://www.mzamin.com/article/69091",
   "https://dailysangram.com/bangladesh/national/QExFZygBR9Md8Owu/",
-  "https://www.mzamin.com/article/69092"
+  "https://www.mzamin.com/article/69092",
+  "https://dailysangram.com/bangladesh/country-news/Bv36tRrkFQWQYTXC/",
+  "https://dailysangram.com/bangladesh/politics/KHp84Sk9pKiKs3ax/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/ED21a7AHz8Nvs1dG/",
-   "time": "2026-12-04T14:05:38.718141+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/KPv42pSscEf3odM3/",
    "time": "2026-12-04T14:30:51.617679+00:00"
@@ -4519,10 +4517,13 @@
   {
    "url": "https://www.mzamin.com/article/69092",
    "time": "2026-12-11T14:01:20.249262+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Bv36tRrkFQWQYTXC/",
+   "time": "2026-12-11T14:10:39.288524+00:00"
   }
  ],
  "titles": [
-  "নেতানিয়াহুর পতন ঘটাতে শেষ মুহূর্তের দৌড়ঝাঁপ আইজেনকোটের - MZamin",
   "‘ব্রেইন ড্রেন’ নয়, ‘ব্রেইন সার্কুলেশনের’ মাধ্যমে প্রবাসীদের মেধা কাজে লাগাতে চায় সরকার - MZamin",
   "প্রধানমন্ত্রী ও জুবাইদা রহমানের উদ্যোগে রাবেয়ায় অস্ত্রোপচার সম্পন্ন - MZamin",
   "জনগণের টাকায় উন্নয়নমূলক কাজে দলীয় বিবেচনায় বৈষম্য করা যাবে না: বিরোধীদলীয় নেতা",
@@ -4821,7 +4822,8 @@
   "কিয়েভে গাড়িবোমা বিস্ফোরণে ইউক্রেনের জেনারেলসহ নিহত ৪ - MZamin",
   "হাসিনার বিচারের মধ্য দিয়ে গুম ও খুনের রাজনীতির অবসান হবে: আইনমন্ত্রী - MZamin",
   "এমপিওভুক্ত শিক্ষকদের নবম বেতন স্কেলে অন্তর্ভুক্তিসহ চার দাবি আদর্শ শিক্ষক ফেডারেশনের",
-  "নকশায় ভুল হলে প্রকৌশলীদের বিরুদ্ধে ফৌজদারি মামলা: রাজউক চেয়ারম্যান - MZamin"
+  "নকশায় ভুল হলে প্রকৌশলীদের বিরুদ্ধে ফৌজদারি মামলা: রাজউক চেয়ারম্যান - MZamin",
+  "যশোরের সীমান্তে পাহারায় বিজিবির পাশে থাকবে জামায়াত: আজীজুর রহমান এমপি"
  ],
  "seeded": [
   "dailysangram",
