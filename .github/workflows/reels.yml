@@ -29,11 +29,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
       - name: Install dependencies & ffmpeg
         run: |
           sudo apt-get update -y
           sudo apt-get install -y ffmpeg
-          pip install -r requirements.txt
+          pip install -U -r requirements.txt
 
       - name: Run reels autopost
         env:
