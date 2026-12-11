@@ -2047,13 +2047,11 @@
   "https://dailysangram.com/bangladesh/country-news/BwRsqWQZqv5ZlFVW/",
   "https://www.mzamin.com/article/69319",
   "https://dailysangram.com/bangladesh/national/Uzj1CbAjASxhPqN9/",
-  "https://www.mzamin.com/article/69318"
+  "https://www.mzamin.com/article/69318",
+  "https://dailysangram.com/bangladesh/education-campus/frk4IMvFasR27zZh/",
+  "https://dailysangram.com/bangladesh/education-campus/DWkkeH0t9yq0lOHL/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67028",
-   "time": "2026-12-04T15:06:38.816965+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67038",
    "time": "2026-12-04T15:15:45.604545+00:00"
@@ -4545,11 +4543,17 @@
   {
    "url": "https://www.mzamin.com/article/69318",
    "time": "2026-12-11T15:01:40.805924+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/frk4IMvFasR27zZh/",
+   "time": "2026-12-11T15:10:49.243846+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/DWkkeH0t9yq0lOHL/",
+   "time": "2026-12-11T15:11:08.526784+00:00"
   }
  ],
  "titles": [
-  "এবার ভারত সীমান্তে আ.লীগের পলাতক ছয় নেতা",
-  "ফ্যামিলি কার্ডে দারিদ্র্য কমতে পারে ৫২ লাখ মানুষের: র‌্যাপিড - MZamin",
   "অস্ট্রেলিয়ায় ১৫ লাখ ‘কিশোর অ্যাকাউন্ট’ বন্ধ করল মেটা - MZamin",
   "জবাবদিহিতা ছাড়া সত্যিকার গণতন্ত্র প্রতিষ্ঠা সম্ভব নয়: স্থানীয় সরকারমন্ত্রী - MZamin",
   "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস - MZamin",
@@ -4847,7 +4851,9 @@
   "অবশেষে রংপুর থেকে উদ্ধার তিন কিশোরী, গাজীপুরে আনছে পুলিশ",
   "প্রধানমন্ত্রিত্ব হারিয়ে এবার কোন পথে নেতানিয়াহু? - MZamin",
   "শ্রমিকের অধিকার প্রতিষ্ঠায় মালিক-শ্রমিকের ন্যায্য সমন্বয় জরুরি: ডা. শফিকুর রহমান",
-  "সম্পর্কে নাটকীয় মোড়, মোদিকে বরণে প্রস্তুত কানাডা - MZamin"
+  "সম্পর্কে নাটকীয় মোড়, মোদিকে বরণে প্রস্তুত কানাডা - MZamin",
+  "ভিসির আকস্মিক পরিদর্শনে ধরা পড়ল নকল, বহিষ্কার ১৯ পরীক্ষার্থী",
+  "দ্যা স্কলার্স ফোরাম ঢাকার সংবর্ধনা ও বৃত্তি প্রদান অনুষ্ঠান অনুষ্ঠিত"
  ],
  "seeded": [
   "dailysangram",
