@@ -2000,17 +2000,10 @@
   "https://www.mzamin.com/article/69070",
   "https://www.mzamin.com/article/69071",
   "https://www.mzamin.com/article/69072",
-  "https://dailysangram.com/international/W7LqKW8QZJzf/"
+  "https://dailysangram.com/international/W7LqKW8QZJzf/",
+  "https://www.mzamin.com/article/69073"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66760",
-   "time": "2026-12-04T08:55:30.755956+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/HoSmIAJrwkkH/",
-   "time": "2026-12-04T09:00:53.068860+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66762",
    "time": "2026-12-04T09:25:39.988437+00:00"
@@ -4510,10 +4503,13 @@
   {
    "url": "https://dailysangram.com/international/W7LqKW8QZJzf/",
    "time": "2026-12-11T08:50:51.114122+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69073",
+   "time": "2026-12-11T09:00:49.552815+00:00"
   }
  ],
  "titles": [
-  "সমাবর্তন ফি নিয়ে শিক্ষার্থীদের সাথে দরকষাকষিতে বিশ্ববিদ্যালয় প্রশাসন",
   "পাকিস্তানের ট্রিলিয়ন ডলারের স্বপ্ন ঝুঁকিতে, খনি প্রকল্প স্থগিত কানাডীয় কোম্পানির - MZamin",
   "গম্ভীরের মন্তব্যে দুই রাত ঘুমাতে পারেননি কপিল - MZamin",
   "রমজানে বাড়বে না সয়াবিন তেলের দাম: বাণিজ্যমন্ত্রী - MZamin",
@@ -4812,7 +4808,8 @@
   "শীতকালেও সবজির বাজারে অস্থিরতা",
   "মরুভূমির গুবরে পোকা ‘টকটকি’, গবেষকদের দেখাচ্ছে পানি সংগ্রহের পথ - MZamin",
   "রাজধানীসহ ৯ জেলায় ১১০ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৬১ - MZamin",
-  "যুক্তরাষ্ট্রের শতাধিক মসজিদ ও ইসলামিক প্রতিষ্ঠানে হামলার হুমকি"
+  "যুক্তরাষ্ট্রের শতাধিক মসজিদ ও ইসলামিক প্রতিষ্ঠানে হামলার হুমকি",
+  "২১ বছর বয়সেই বিশ্ব দাবার মুকুট সিন্দারভের - MZamin"
  ],
  "seeded": [
   "dailysangram",
