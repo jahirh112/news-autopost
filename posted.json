@@ -1966,17 +1966,10 @@
   "https://www.mzamin.com/article/69048",
   "https://www.mzamin.com/article/69047",
   "https://dailysangram.com/bangladesh/politics/ptJ6Pwp7dtpp/",
-  "https://dailysangram.com/international/bNh0t4vPM5jN/"
+  "https://dailysangram.com/international/bNh0t4vPM5jN/",
+  "https://www.mzamin.com/article/69049"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/ehGNflLd1b3vbQXq/",
-   "time": "2026-12-04T03:45:37.628122+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/66730",
-   "time": "2026-12-04T03:50:47.399417+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66732",
    "time": "2026-12-04T04:15:32.656596+00:00"
@@ -4508,10 +4501,13 @@
   {
    "url": "https://www.mzamin.com/article/69047",
    "time": "2026-12-11T03:11:39.979440+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69049",
+   "time": "2026-12-11T03:51:03.016116+00:00"
   }
  ],
  "titles": [
-  "রাফিনহার ১০০তম গোল, বড় জয় বার্সেলোনার - MZamin",
   "বিক্ষোভে ৯৫ মিনিট দেরিতে ম্যাচ, তবু জয় ইউনাইটেডের; হোঁচট সিটি-লিভারপুলের - MZamin",
   "ভোটকেন্দ্রে সেনা মোতায়েন চায় ১১ দলীয় জোট, ইসিতে ২৯ দফা প্রস্তাব - MZamin",
   "জাতীয় বিশ্ববিদ্যালয়কে প্রকৃত বিশ্ববিদ্যালয়ে রূপান্তরে কাজ চলছে: ভিসি আমানুল্লাহ",
@@ -4810,7 +4806,8 @@
   "চাকরিচ্যুত সাংবাদিকদের পুনর্বহাল দাবি ডিইউজের",
   "নেতানিয়াহুর বিদায়, ইসরাইলের নতুন প্রধানমন্ত্রী আইজেনকোট - MZamin",
   "গঙ্গা চুক্তির শেষপ্রান্তে: উজানের শক্তি না ভাটির অধিকার? - MZamin",
-  "দিল্লিতে হাসিনা, সীমান্তে পাহারা! - MZamin"
+  "দিল্লিতে হাসিনা, সীমান্তে পাহারা! - MZamin",
+  "ঈশ্বরদীতে বালুর ব্যবসা নিয়ে সংঘর্ষ, যুবদল নেতা নিহত - MZamin"
  ],
  "seeded": [
   "dailysangram",
