@@ -1980,7 +1980,9 @@
   "https://www.mzamin.com/article/69059",
   "https://dailysangram.com/bangladesh/country-news/RFXmLO8ie0g2/",
   "https://www.mzamin.com/article/69057",
-  "https://www.mzamin.com/article/69058"
+  "https://www.mzamin.com/article/69058",
+  "https://dailysangram.com/bangladesh/MTZMVahgTdaV/",
+  "https://dailysangram.com/bangladesh/country-news/PfnuvjWkf19y/"
  ],
  "posts": [
   {
@@ -4518,11 +4520,17 @@
   {
    "url": "https://www.mzamin.com/article/69057",
    "time": "2026-12-11T05:33:09.122566+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/MTZMVahgTdaV/",
+   "time": "2026-12-11T05:41:07.687554+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/PfnuvjWkf19y/",
+   "time": "2026-12-11T05:41:51.367893+00:00"
   }
  ],
  "titles": [
-  "দেশীয় কসমেটিকস শিল্পের অগ্রগতিতে গর্বিত বিএসটিআই - MZamin",
-  "দ্য ওয়েস্টিন ঢাকায় চলছে ‘টেস্ট অব থাইল্যান্ড’, উপভোগ করা যাবে ঐতিহ্যবাহী থাই খাবার - MZamin",
   "ঢাকায় রাশিয়া-বাংলাদেশের সাংস্কৃতিক বন্ধুত্ব উদযাপন - MZamin",
   "‘তৎকালীন প্রধানমন্ত্রী শেখ হাসিনা নিজেকে জীবন নেওয়া ও দেওয়ার মালিক হিসেবে পরিণত করেছিলেন’ - MZamin",
   "ছাত্রলীগ নেতার বাড়িতে হরিণভোজের অভিযোগে ১১ পুলিশ সদস্য ক্লোজ - MZamin",
@@ -4820,7 +4828,9 @@
   "পাহাড়ে নৈরাজ্য ও হত্যাকাণ্ডের প্রতিবাদে কুড়িগ্রামে মানববন্ধন",
   "কেন একটি দেশের সব নাগরিকদের ভ্রমণ ভিসা স্থগিত করল বৃটেন? - MZamin",
   "বিশ্বদরবারে মাটির টালি, জিআই স্বীকৃতি ও নতুন সম্ভাবনার হাতছানি",
-  "ভরিতে ৫২৪৯ টাকা কমলো স্বর্ণের দাম - MZamin"
+  "ভরিতে ৫২৪৯ টাকা কমলো স্বর্ণের দাম - MZamin",
+  "বড় সুখবর পাচ্ছেন পুলিশ সদস্যরা",
+  "বান্দরবানের তিন উপজেলায় পর্যটক ভ্রমণে নিরুৎসাহিতকরণ"
  ],
  "seeded": [
   "dailysangram",
