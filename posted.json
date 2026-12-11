@@ -2049,13 +2049,10 @@
   "https://dailysangram.com/bangladesh/national/Uzj1CbAjASxhPqN9/",
   "https://www.mzamin.com/article/69318",
   "https://dailysangram.com/bangladesh/education-campus/frk4IMvFasR27zZh/",
-  "https://dailysangram.com/bangladesh/education-campus/DWkkeH0t9yq0lOHL/"
+  "https://dailysangram.com/bangladesh/education-campus/DWkkeH0t9yq0lOHL/",
+  "https://www.mzamin.com/article/69329"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67038",
-   "time": "2026-12-04T15:15:45.604545+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/nbVcazDqdNWMdS61/",
    "time": "2026-12-04T15:25:44.998021+00:00"
@@ -4551,10 +4548,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/DWkkeH0t9yq0lOHL/",
    "time": "2026-12-11T15:11:08.526784+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69329",
+   "time": "2026-12-11T15:20:43.885399+00:00"
   }
  ],
  "titles": [
-  "অস্ট্রেলিয়ায় ১৫ লাখ ‘কিশোর অ্যাকাউন্ট’ বন্ধ করল মেটা - MZamin",
   "জবাবদিহিতা ছাড়া সত্যিকার গণতন্ত্র প্রতিষ্ঠা সম্ভব নয়: স্থানীয় সরকারমন্ত্রী - MZamin",
   "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস - MZamin",
   "অনিশ্চয়তা কাটিয়ে মাঠে গড়াচ্ছে শাহরাস্তি প্রিমিয়ার লীগ - MZamin",
@@ -4853,7 +4853,8 @@
   "শ্রমিকের অধিকার প্রতিষ্ঠায় মালিক-শ্রমিকের ন্যায্য সমন্বয় জরুরি: ডা. শফিকুর রহমান",
   "সম্পর্কে নাটকীয় মোড়, মোদিকে বরণে প্রস্তুত কানাডা - MZamin",
   "ভিসির আকস্মিক পরিদর্শনে ধরা পড়ল নকল, বহিষ্কার ১৯ পরীক্ষার্থী",
-  "দ্যা স্কলার্স ফোরাম ঢাকার সংবর্ধনা ও বৃত্তি প্রদান অনুষ্ঠান অনুষ্ঠিত"
+  "দ্যা স্কলার্স ফোরাম ঢাকার সংবর্ধনা ও বৃত্তি প্রদান অনুষ্ঠান অনুষ্ঠিত",
+  "এমওইউর মেয়াদ বাড়াতে সম্মত মালয়েশিয়া ও বাংলাদেশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
