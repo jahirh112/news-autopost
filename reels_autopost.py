@@ -33,6 +33,26 @@ YOUTUBE_CHANNELS = [
         "name": "সময় টিভি বুলেটিন",
         "url": "https://www.youtube.com/@SOMOYTVBulletin",
     },
+   {
+        "id": "somoy_bulletin",
+        "name": "যমুনা টিভি",
+        "url": "https://www.youtube.com/@jamunatvbd",
+    },
+   {
+        "id": "somoy_bulletin",
+        "name": "চ্যানেল ২৪",
+        "url": "https://www.youtube.com/@channel24digital",
+    },
+   {
+        "id": "somoy_bulletin",
+        "name": "ইন্ডিপেন্ডেড টিভি",
+        "url": "https://www.youtube.com/@independenttelevision",
+    },
+  {
+        "id": "somoy_bulletin",
+        "name": "এটি এন",
+        "url": "https://www.youtube.com/@atnbanglanews",
+    },
 ]
 
 # ক্যাপশনের শেষে "ভিডিও সূত্র: ..." যোগ করতে চাইলে True, না চাইলে False রাখুন
