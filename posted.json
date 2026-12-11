@@ -2016,13 +2016,11 @@
   "https://dailysangram.com/bangladesh/national/yA25UGS17QvhmjtC/",
   "https://www.mzamin.com/article/69078",
   "https://www.mzamin.com/article/69079",
-  "https://dailysangram.com/bangladesh/national/py8W8qmSbsYk393X/"
+  "https://dailysangram.com/bangladesh/national/py8W8qmSbsYk393X/",
+  "https://www.mzamin.com/article/69080",
+  "https://dailysangram.com/bangladesh/politics/wLCQFd3nRq5t5CVp/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66775",
-   "time": "2026-12-04T11:10:40.869002+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66778",
    "time": "2026-12-04T11:35:32.553499+00:00"
@@ -4510,10 +4508,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/py8W8qmSbsYk393X/",
    "time": "2026-12-11T11:01:29.762336+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69080",
+   "time": "2026-12-11T11:11:12.070962+00:00"
   }
  ],
  "titles": [
-  "দেশজুড়ে সন্ত্রাস-নাশকতা প্রতিরোধে দাউদকান্দি মডেল থানার সমাবেশ ও র‌্যালি - MZamin",
   "নির্বাচন কমিশনের ভারপ্রাপ্ত সচিব জিয়াউদ্দিন, তথ্যে ভারপ্রাপ্ত সচিব আকনুর - MZamin",
   "থাইল্যান্ডে আরাকান আর্মির শীর্ষ কমান্ডার আটক - MZamin",
   "গাজীপুরে শ্রমিকদের জন্য ১০০ শয্যার হাসপাতাল চান এমপি বাচ্চু",
@@ -4812,7 +4813,8 @@
   "কুড়িগ্রামে ২ কেজি গাঁজাসহ মাদক কারবারি গ্রেফতার",
   "মুক্তিযুদ্ধের মূল চেতনাকে দলীয় স্বার্থে বারবার বিকৃত করা হয়েছে",
   "জুমার নামাজ শেষে শিশু-কিশোরদের সঙ্গে সময় কাটালেন প্রধানমন্ত্রী - MZamin",
-  "শহীদ আব্দুল কাদের মোল্লার শাহাদাতবার্ষিকী কাল, তাঁর স্বপ্ন বাস্তবায়নের আহ্বান বিরোধীদলীয় নেতার"
+  "শহীদ আব্দুল কাদের মোল্লার শাহাদাতবার্ষিকী কাল, তাঁর স্বপ্ন বাস্তবায়নের আহ্বান বিরোধীদলীয় নেতার",
+  "মোহামেডানের জয়ে ফেরার দিনে শীর্ষস্থান মজবুত পুলিশের - MZamin"
  ],
  "seeded": [
   "dailysangram",
