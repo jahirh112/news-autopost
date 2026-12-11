@@ -2014,17 +2014,10 @@
   "https://www.mzamin.com/article/69077",
   "https://dailysangram.com/bangladesh/crime/OulMlEHlHqZXnONx/",
   "https://dailysangram.com/bangladesh/national/yA25UGS17QvhmjtC/",
-  "https://www.mzamin.com/article/69078"
+  "https://www.mzamin.com/article/69078",
+  "https://www.mzamin.com/article/69079"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/WDZB7FGJEsWkW8KS/",
-   "time": "2026-12-04T10:45:42.655412+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Bxr1ddEUVtA5q1mk/",
-   "time": "2026-12-04T10:50:39.764709+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/H1vIg1u7d1HnpcRj/",
    "time": "2026-12-04T10:55:36.563199+00:00"
@@ -4516,10 +4509,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/yA25UGS17QvhmjtC/",
    "time": "2026-12-11T10:31:34.436261+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69079",
+   "time": "2026-12-11T10:51:14.176979+00:00"
   }
  ],
  "titles": [
-  "এয়ারপোর্ট থেকে ফেরত এসেছে হকি দল, অনিশ্চিয়তায় বিশ্বকাপ - MZamin",
   "পাহাড়ে সন্ত্রাস নির্মূল ও সেনা ক্যাম্প পুনঃস্থাপনের দাবি নাগরিক পরিষদের",
   "দেশজুড়ে সন্ত্রাস-নাশকতা প্রতিরোধে দাউদকান্দি মডেল থানার সমাবেশ ও র‌্যালি - MZamin",
   "নির্বাচন কমিশনের ভারপ্রাপ্ত সচিব জিয়াউদ্দিন, তথ্যে ভারপ্রাপ্ত সচিব আকনুর - MZamin",
@@ -4818,7 +4814,8 @@
   "ম্যাক্রন, মোদিসহ বহু বিশ্বনেতার পাসপোর্ট-ভিসার নথি ফাঁস - MZamin",
   "ফ্যাসিস্টদের আর বাংলাদেশে আশ্রয়-প্রশ্রয় দেয়া হবে না: পানিসম্পদ প্রতিমন্ত্রী - MZamin",
   "কুড়িগ্রামে ২ কেজি গাঁজাসহ মাদক কারবারি গ্রেফতার",
-  "মুক্তিযুদ্ধের মূল চেতনাকে দলীয় স্বার্থে বারবার বিকৃত করা হয়েছে"
+  "মুক্তিযুদ্ধের মূল চেতনাকে দলীয় স্বার্থে বারবার বিকৃত করা হয়েছে",
+  "জুমার নামাজ শেষে শিশু-কিশোরদের সঙ্গে সময় কাটালেন প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
