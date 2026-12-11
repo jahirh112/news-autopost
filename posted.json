@@ -2031,25 +2031,10 @@
   "https://dailysangram.com/bangladesh/national/DyAoF98HUmcdv3CN/",
   "https://dailysangram.com/bangladesh/crime/H12tmMvRJaY3sC9S/",
   "https://www.mzamin.com/article/69086",
-  "https://www.mzamin.com/article/69087"
+  "https://www.mzamin.com/article/69087",
+  "https://www.mzamin.com/article/69088"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/X5GGvCJK4nT6evLL/",
-   "time": "2026-12-04T12:55:38.021850+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/66782",
-   "time": "2026-12-04T12:55:49.900727+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/accidents/rxMlvMjOxvDvejk2/",
-   "time": "2026-12-04T12:56:02.703550+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/66783",
-   "time": "2026-12-04T13:00:53.434524+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66785",
    "time": "2026-12-04T13:05:33.327245+00:00"
@@ -4537,10 +4522,13 @@
   {
    "url": "https://www.mzamin.com/article/69087",
    "time": "2026-12-11T12:50:48.544076+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69088",
+   "time": "2026-12-11T13:00:50.823175+00:00"
   }
  ],
  "titles": [
-  "সুন্দরবনে ১৮ ঘণ্টার শ্বাসরুদ্ধকর অভিযান, অবশেষে পর্যটকের লাশ উদ্ধার",
   "অংশ নেন চার হাজারের বেশি শিক্ষক-শিক্ষার্থী - MZamin",
   "কেনিয়া থেকে সাকিব ছাড়া বাকিরা ফিরছেন, কারণ কি - MZamin",
   "ঠাকুরগাঁওয়ের দুই কলেজে ভর্তি বন্ধ, শিক্ষকদের টিএমআইএস আইডি বাতিল",
@@ -4839,7 +4827,8 @@
   "শান্তি চুক্তির নামে শেখ হাসিনা সন্ত্রাসীদের হাতে পার্বত্য চট্টগ্রামকে তুলে দিয়েছিল: গোলাম পরওয়ার",
   "টঙ্গীতে হামলায় অটো পার্টস ব্যবসায়ী সালেক মিয়া নিহত",
   "যার গল্প কাঁদিয়েছিল বিশ্বকে, সেই শিশু বানর পাঞ্চ আর নেই - MZamin",
-  "কমানোর ৭ ঘণ্টার ব্যবধানে দেশে স্বর্ণের দামে বড় লাফ - MZamin"
+  "কমানোর ৭ ঘণ্টার ব্যবধানে দেশে স্বর্ণের দামে বড় লাফ - MZamin",
+  "দাউদকান্দির সার্কেল খলিলুর রহমানের অতিরিক্ত পুলিশ সুপার হিসেবে পদোন্নতি - MZamin"
  ],
  "seeded": [
   "dailysangram",
