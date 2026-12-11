@@ -2043,13 +2043,13 @@
   "https://www.mzamin.com/article/69109",
   "https://www.mzamin.com/article/69108",
   "https://dailysangram.com/bangladesh/national/R0zB5ZgSPk1VLTUN/",
-  "https://www.mzamin.com/article/69313"
+  "https://www.mzamin.com/article/69313",
+  "https://dailysangram.com/bangladesh/country-news/BwRsqWQZqv5ZlFVW/",
+  "https://www.mzamin.com/article/69319",
+  "https://dailysangram.com/bangladesh/national/Uzj1CbAjASxhPqN9/",
+  "https://www.mzamin.com/article/69318"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66837",
-   "time": "2026-12-04T14:55:43.037159+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67028",
    "time": "2026-12-04T15:06:38.816965+00:00"
@@ -4529,13 +4529,25 @@
   {
    "url": "https://www.mzamin.com/article/69313",
    "time": "2026-12-11T14:50:36.424382+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/BwRsqWQZqv5ZlFVW/",
+   "time": "2026-12-11T15:00:59.363467+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69319",
+   "time": "2026-12-11T15:01:12.110631+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/Uzj1CbAjASxhPqN9/",
+   "time": "2026-12-11T15:01:28.775776+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69318",
+   "time": "2026-12-11T15:01:40.805924+00:00"
   }
  ],
  "titles": [
-  "এলপিজির মূল্য নির্ধারণ সংক্রান্ত কমিটির কার্যক্রম ৬ মাসের জন্য স্থগিত - MZamin",
-  "আওয়ামী লীগের নাশকতা প্রতিরোধের হুঁশিয়ারি খন্দকার মারুফের - MZamin",
-  "বটিয়াঘাটায় কার্যক্রম নিষিদ্ধ মহিলা লীগ নেত্রী চঞ্চলা গ্রেফতার",
-  "ভিএসও ন্যাশনাল ভলান্টিয়ার অ্যাওয়ার্ড পেলেন সাংবাদিক হোসেন আলী - MZamin",
   "এবার ভারত সীমান্তে আ.লীগের পলাতক ছয় নেতা",
   "ফ্যামিলি কার্ডে দারিদ্র্য কমতে পারে ৫২ লাখ মানুষের: র‌্যাপিড - MZamin",
   "অস্ট্রেলিয়ায় ১৫ লাখ ‘কিশোর অ্যাকাউন্ট’ বন্ধ করল মেটা - MZamin",
@@ -4831,7 +4843,11 @@
   "মানবাধিকার সুরক্ষায় তরুণদের উদ্যোগ রাষ্ট্রযন্ত্রের জন্য ‘ঘুম ভাঙানোর ডাক’: আইনমন্ত্রী - MZamin",
   "মানবজমিনের কর্মী দুলাল হাসান আর নেই - MZamin",
   "আগামীকাল সর্বসাধারণের জিয়ারতের জন্য উন্মুক্ত থাকবে শহীদ ওসমান হাদির কবর",
-  "২৬শে ডিসেম্বর শিক্ষকরা পাবেন অবসরভাতা, ৪ দিন পর উপবৃত্তি কার্যক্রমের উদ্বোধন - MZamin"
+  "২৬শে ডিসেম্বর শিক্ষকরা পাবেন অবসরভাতা, ৪ দিন পর উপবৃত্তি কার্যক্রমের উদ্বোধন - MZamin",
+  "অবশেষে রংপুর থেকে উদ্ধার তিন কিশোরী, গাজীপুরে আনছে পুলিশ",
+  "প্রধানমন্ত্রিত্ব হারিয়ে এবার কোন পথে নেতানিয়াহু? - MZamin",
+  "শ্রমিকের অধিকার প্রতিষ্ঠায় মালিক-শ্রমিকের ন্যায্য সমন্বয় জরুরি: ডা. শফিকুর রহমান",
+  "সম্পর্কে নাটকীয় মোড়, মোদিকে বরণে প্রস্তুত কানাডা - MZamin"
  ],
  "seeded": [
   "dailysangram",
