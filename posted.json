@@ -1995,13 +1995,10 @@
   "https://www.mzamin.com/article/69067",
   "https://www.mzamin.com/article/69068",
   "https://dailysangram.com/international/YvId3gz7waeR/",
-  "https://www.mzamin.com/article/69069"
+  "https://www.mzamin.com/article/69069",
+  "https://dailysangram.com/economy/markets/tCCnuame1tey/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/vb0xEHe40TDH/",
-   "time": "2026-12-04T08:10:38.900209+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66753",
    "time": "2026-12-04T08:10:50.044926+00:00"
@@ -4537,10 +4534,13 @@
   {
    "url": "https://www.mzamin.com/article/69069",
    "time": "2026-12-11T07:51:51.487072+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/markets/tCCnuame1tey/",
+   "time": "2026-12-11T08:10:40.543793+00:00"
   }
  ],
  "titles": [
-  "আমিরাতের জাতীয় দিবসে আল দাহিদে প্রবাসীদের দিনব্যাপী আনন্দ উৎসব - MZamin",
   "মিডিয়াকম ব্যাডমিন্টনে চ্যাম্পিয়ন ওয়ালটন - MZamin",
   "পাহাড়ে সেনা ক্যাম্প পুনঃস্থাপন ও সশস্ত্র গোষ্ঠীর তৎপরতা বন্ধে আইনি নোটিশ",
   "গাজায় ইসরাইলের রাতভর হামলা, হামাসের সামরিক প্রধান নিহত - MZamin",
@@ -4839,7 +4839,8 @@
   "সেঞ্চুরির জন্য ধীরে খেলার অভিযোগ অস্বীকার তানজিদের - MZamin",
   "অনূর্ধ্ব-১৭ বিশ্বকাপ প্রথমবার ফাইনালে ইতালি, সামনে স্পেন - MZamin",
   "বাংলাদেশ-ভারত সীমান্তে ১০টি ড্রোন জব্দ করল বিএসএফ, গ্রেপ্তার ১",
-  "বান্দরবানের কয়েকটি পর্যটনকেন্দ্র ভ্রমণে নিরুৎসাহিত করল জেলা প্রশাসন - MZamin"
+  "বান্দরবানের কয়েকটি পর্যটনকেন্দ্র ভ্রমণে নিরুৎসাহিত করল জেলা প্রশাসন - MZamin",
+  "শীতকালেও সবজির বাজারে অস্থিরতা"
  ],
  "seeded": [
   "dailysangram",
