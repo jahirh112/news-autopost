@@ -10,6 +10,7 @@ import itertools
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -55,6 +56,12 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 STATE_FILE = Path("posted_reels.json")
 FB_STOP_CODES = {10, 102, 190, 200, 368}
 
+CLIENT_STRATEGIES = [
+    None,
+    ["--extractor-args", "youtube:player_client=tv,web_safari"],
+    ["--extractor-args", "youtube:player_client=mweb"],
+]
+
 PROMPT = """তুমি একটি বাংলা নিউজ ফেসবুক পেজের রিলস সম্পাদক। নিচের ইউটিউব শর্টস-এর শিরোনাম ও বিবরণ দেখে ফেসবুক রিলসের জন্য আকর্ষণীয় ও তথ্যভিত্তিক ক্যাপশন লেখো।
 নিয়ম:
 - ১-২টি ছোট, সহজ ও স্বাভাবিক বাংলা বাক্যে লিখবে। শিরোনামের অপ্রয়োজনীয় ইংরেজি হ্যাশট্যাগ বা চ্যানেলের নাম বাদ দিয়ে মূল বিষয়টা সুন্দরভাবে লিখবে।
@@ -70,6 +77,18 @@ PROMPT = """তুমি একটি বাংলা নিউজ ফেসব�
 
 
 # ----------------------------------- ইউটিউব -----------------------------------
+def ytdlp_base_cmd(cookies_path=None, extra_args=None):
+    cmd = ["yt-dlp", "--no-playlist", "--no-warnings", "--remote-components", "ejs:github"]
+    for rt in ("deno", "node"):
+        if shutil.which(rt):
+            cmd += ["--js-runtimes", rt]
+    if cookies_path:
+        cmd += ["--cookies", str(cookies_path)]
+    if extra_args:
+        cmd += list(extra_args)
+    return cmd
+
+
 def is_youtube_short(video_id):
     try:
         r = requests.head(
@@ -84,7 +103,6 @@ def is_youtube_short(video_id):
 
 
 def resolve_channel_id(channel_url):
-    """চ্যানেলের @handle লিংক থেকে UC... আইডি বের করে।"""
     r = requests.get(
         channel_url,
         headers={"User-Agent": UA},
@@ -99,7 +117,6 @@ def resolve_channel_id(channel_url):
 
 
 def fetch_channel_rss_fallback(channel):
-    """yt-dlp প্লেলিস্ট কাজ না করলে RSS থেকে ভিডিও খুঁজে নেয়।"""
     try:
         cid = resolve_channel_id(channel["url"])
         if not cid:
@@ -135,19 +152,8 @@ def fetch_channel_rss_fallback(channel):
 
 
 def fetch_channel_shorts(channel, cookies_path=None):
-    """সরাসরি চ্যানেলের /shorts ট্যাব থেকে সর্বশেষ ১০টি শর্টস আনে।"""
     shorts_url = channel["url"].rstrip("/") + "/shorts"
-    cmd = [
-        "yt-dlp",
-        "--flat-playlist",
-        "--playlist-end", "10",
-        "--dump-single-json",
-        "--no-warnings",
-    ]
-    if cookies_path:
-        cmd += ["--cookies", str(cookies_path)]
-    cmd.append(shorts_url)
-
+    cmd = ytdlp_base_cmd(cookies_path, ["--flat-playlist", "--playlist-end", "10", "--dump-single-json"]) + [shorts_url]
     try:
         proc = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
         if proc.returncode == 0 and proc.stdout.strip():
@@ -183,38 +189,35 @@ def interleave(lists):
 
 
 def get_video_info(video_id, cookies_path=None):
-    """ডাউনলোডের আগেই ভিডিওর মেটাডাটা (দৈর্ঘ্য, সাইজ, বিবরণ) আনে।"""
+    """ডাউনলোডের আগেই ভিডিওর মেটাডাটা আনে (একাধিক ক্লায়েন্ট ফলব্যাকসহ)।"""
     url = f"https://www.youtube.com/shorts/{video_id}"
-    cmd = ["yt-dlp", "--no-playlist", "--no-warnings", "--dump-single-json"]
-    if cookies_path:
-        cmd += ["--cookies", str(cookies_path)]
-    cmd.append(url)
+    last_err = "Unknown error"
+    for strategy in CLIENT_STRATEGIES:
+        cmd = ytdlp_base_cmd(cookies_path, ["--skip-download", "--dump-single-json"] + (strategy or [])) + [url]
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
+        if proc.returncode == 0 and proc.stdout.strip():
+            return json.loads(proc.stdout), strategy
+        lines = (proc.stderr or proc.stdout).strip().splitlines()
+        last_err = lines[-1] if lines else "Unknown error"
+    raise RuntimeError(f"yt-dlp মেটাডাটা এরর: {last_err}")
 
-    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
-    if proc.returncode != 0:
-        err = (proc.stderr or proc.stdout).strip().splitlines()[-1:] or ["Unknown error"]
-        raise RuntimeError(f"yt-dlp মেটাডাটা এরর: {err[0]}")
-    return json.loads(proc.stdout)
 
-
-def download_video(video_id, out_dir, cookies_path=None):
+def download_video(video_id, out_dir, cookies_path=None, extra_args=None):
     """ফেসবুক রিলসের জন্য MP4 (H.264 + AAC) ফরম্যাটে ডাউনলোড করে।"""
     url = f"https://www.youtube.com/shorts/{video_id}"
     out_tmpl = str(Path(out_dir) / f"{video_id}.%(ext)s")
-    cmd = ["yt-dlp", "--no-playlist", "--no-warnings"]
-    if cookies_path:
-        cmd += ["--cookies", str(cookies_path)]
-    cmd += [
+    args = [
         "-S", "vcodec:h264,acodec:aac,ext:mp4",
         "-f", "bv*[vcodec^=avc1]+ba[acodec^=mp4a]/b[ext=mp4]/bv*+ba/b",
         "--merge-output-format", "mp4",
         "-o", out_tmpl,
-        url,
-    ]
+    ] + (extra_args or [])
+    cmd = ytdlp_base_cmd(cookies_path, args) + [url]
     proc = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
     if proc.returncode != 0:
-        err = (proc.stderr or proc.stdout).strip().splitlines()[-1:] or ["Download failed"]
-        raise RuntimeError(f"ডাউনলোড ব্যর্থ: {err[0]}")
+        lines = (proc.stderr or proc.stdout).strip().splitlines()
+        err = lines[-1] if lines else "Download failed"
+        raise RuntimeError(f"ডাউনলোড ব্যর্থ: {err}")
 
     mp4_path = Path(out_dir) / f"{video_id}.mp4"
     if not mp4_path.exists():
@@ -408,7 +411,7 @@ def main():
         cookies_path = None
         if yt_cookies_raw:
             cookies_path = Path(tmp_dir) / "cookies.txt"
-            cookies_path.write_text(yt_cookies_raw, encoding="utf-8")
+            cookies_path.write_text(yt_cookies_raw.replace("\r\n", "\n") + "\n", encoding="utf-8")
 
         per_channel = [fetch_channel_shorts(ch, cookies_path) for ch in YOUTUBE_CHANNELS]
         candidates = [item for item in interleave(per_channel) if item["video_id"] not in seen]
@@ -426,23 +429,31 @@ def main():
             print("প্রথম রান: সবচেয়ে ওপরের ১টি শর্ট রিলস হিসেবে পোস্ট হবে, বাকিগুলো seen হিসেবে সেভ হবে।")
 
         handled = set()
+        fail_streak = 0
         for item in postable:
             if posted >= limit:
                 break
             vid = item["video_id"]
             ch = item["channel"]
-            handled.add(vid)
             print(f"\n→ [{ch['name']}] {item['url']} | {item['title']}")
 
             if contains_skip_word(item["title"]):
                 print("  নিষিদ্ধ শব্দ পাওয়া গেছে, বাদ")
+                handled.add(vid)
                 continue
 
             try:
-                info = get_video_info(vid, cookies_path)
+                info, used_strategy = get_video_info(vid, cookies_path)
+                fail_streak = 0
             except Exception as e:
                 print("  ✘ মেটাডাটা পাওয়া যায়নি:", e)
+                fail_streak += 1
+                if fail_streak >= 3:
+                    print("  পরপর ৩টি ব্যর্থ, এই রানে আর চেষ্টা করছি না।")
+                    break
                 continue
+
+            handled.add(vid)
 
             if info.get("is_live"):
                 print("  লাইভ স্ট্রিম, বাদ")
@@ -486,9 +497,10 @@ def main():
             print("  ক্যাপশন:\n" + "\n".join("    " + l for l in final_caption.splitlines()))
 
             try:
-                mp4_path = download_video(vid, tmp_dir, cookies_path)
+                mp4_path = download_video(vid, tmp_dir, cookies_path, used_strategy)
             except Exception as e:
                 print("  ✘ ডাউনলোড এরর:", e)
+                handled.discard(vid)
                 continue
 
             if dry:
@@ -503,11 +515,14 @@ def main():
                     state["seen"].append(vid)
                     save_state(state)
                     time.sleep(5)
+                else:
+                    handled.discard(vid)
             except Exception as e:
                 print("  ✘ আপলোড এরর:", e)
+                handled.discard(vid)
                 continue
 
-        if not dry:
+        if not dry and (posted > 0 or not fail_streak):
             keep_for_next = set() if (first_run or quota == 0) else {i["video_id"] for i in postable} - handled
             for item in candidates:
                 vid = item["video_id"]
