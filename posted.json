@@ -1968,17 +1968,11 @@
   "https://dailysangram.com/bangladesh/politics/ptJ6Pwp7dtpp/",
   "https://dailysangram.com/international/bNh0t4vPM5jN/",
   "https://www.mzamin.com/article/69049",
-  "https://www.mzamin.com/article/69050"
+  "https://www.mzamin.com/article/69050",
+  "https://www.mzamin.com/article/69051",
+  "https://www.mzamin.com/article/69052"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66732",
-   "time": "2026-12-04T04:15:32.656596+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/66733",
-   "time": "2026-12-04T04:20:32.130420+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66734",
    "time": "2026-12-04T04:35:28.987762+00:00"
@@ -4510,10 +4504,13 @@
   {
    "url": "https://www.mzamin.com/article/69050",
    "time": "2026-12-11T04:00:44.793754+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69051",
+   "time": "2026-12-11T04:20:32.144842+00:00"
   }
  ],
  "titles": [
-  "ভোটকেন্দ্রে সেনা মোতায়েন চায় ১১ দলীয় জোট, ইসিতে ২৯ দফা প্রস্তাব - MZamin",
   "জাতীয় বিশ্ববিদ্যালয়কে প্রকৃত বিশ্ববিদ্যালয়ে রূপান্তরে কাজ চলছে: ভিসি আমানুল্লাহ",
   "ঝিনাইদহে ইসলামী ব্যাংকের স্টুডেন্ট ব্যাংকিং মেলা",
   "ঐক্যের ডাক দিলে বিভক্তির আওয়াজ বাদ দিতে হবে: ডা. শফিকুর রহমান - MZamin",
@@ -4812,7 +4809,8 @@
   "গঙ্গা চুক্তির শেষপ্রান্তে: উজানের শক্তি না ভাটির অধিকার? - MZamin",
   "দিল্লিতে হাসিনা, সীমান্তে পাহারা! - MZamin",
   "ঈশ্বরদীতে বালুর ব্যবসা নিয়ে সংঘর্ষ, যুবদল নেতা নিহত - MZamin",
-  "ডনাল্ড ট্রাম্পকে সম্মানসূচক বিশেষ এজেন্ট বানাল এফবিআই - MZamin"
+  "ডনাল্ড ট্রাম্পকে সম্মানসূচক বিশেষ এজেন্ট বানাল এফবিআই - MZamin",
+  "পাঠ্যবইয়ে ইতিহাস বর্ণনায় পরিবর্তন - MZamin"
  ],
  "seeded": [
   "dailysangram",
