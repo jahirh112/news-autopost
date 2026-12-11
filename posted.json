@@ -2054,7 +2054,11 @@
   "https://www.mzamin.com/article/69361",
   "https://www.mzamin.com/article/69373",
   "https://dailysangram.com/bangladesh/capital/UEsNwp6foiOvMvcn/",
-  "https://dailysangram.com/bangladesh/capital/PQXPllhrty4Isv3O/"
+  "https://dailysangram.com/bangladesh/capital/PQXPllhrty4Isv3O/",
+  "https://dailysangram.com/bangladesh/country-news/vJNAuY05ofHSR1Cg/",
+  "https://dailysangram.com/bangladesh/capital/drvkP4fcOCPfG0eO/",
+  "https://dailysangram.com/bangladesh/politics/GZwcRmOjuPUH6gg7/",
+  "https://dailysangram.com/bangladesh/capital/YIK5OosZrVC6mnLQ/"
  ],
  "posts": [
   {
@@ -4560,11 +4564,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/UEsNwp6foiOvMvcn/",
    "time": "2026-12-11T16:31:15.781517+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/vJNAuY05ofHSR1Cg/",
+   "time": "2026-12-11T16:41:26.684153+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/drvkP4fcOCPfG0eO/",
+   "time": "2026-12-11T16:41:41.196896+00:00"
   }
  ],
  "titles": [
-  "চীনের আগেই শূন্য দারিদ্র্যের দিকে যেতে পারে বাংলাদেশ: ড. তিতুমীর - MZamin",
-  "সীমান্তের ৬৫ কিলোমিটার নদীপথ, কুষ্টিয়ায় ভারতীয় সীমান্তে বেড়েছে চোরাচালান",
   "কুষ্টিয়ার বড়ি পল্লীর তৈরি কুমড়া বড়ির চাহিদা এখন সারা দেশে",
   "মস্তিষ্কের টিউমার কোষ ধ্বংস করতে পারে মৌমাছির বিষ: তুর্কি গবেষক",
   "যুক্তরাষ্ট্রে মসজিদে মসজিদে হামলার হুমকি, আতঙ্কে মুসলিমরা - MZamin",
@@ -4862,7 +4872,9 @@
   "এমওইউর মেয়াদ বাড়াতে সম্মত মালয়েশিয়া ও বাংলাদেশ - MZamin",
   "গোয়ালন্দে মেয়রপ্রার্থী জাহাঙ্গীর খানের শীতবস্ত্র বিতরণ - MZamin",
   "তিন দশক পর অ্যালামনাই অ্যাসোসিয়েশন পাচ্ছে ঢাবির থিয়েটার বিভাগ - MZamin",
-  "অপহৃত তিনজনকে উদ্ধারে তৎপর যৌথবাহিনী"
+  "অপহৃত তিনজনকে উদ্ধারে তৎপর যৌথবাহিনী",
+  "প্রয়োজনে আন্তর্জাতিক ফোরামে যাবে বাংলাদেশ",
+  "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এখন কী করবে"
  ],
  "seeded": [
   "dailysangram",
