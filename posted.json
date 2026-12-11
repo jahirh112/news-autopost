@@ -1997,21 +1997,10 @@
   "https://dailysangram.com/international/YvId3gz7waeR/",
   "https://www.mzamin.com/article/69069",
   "https://dailysangram.com/economy/markets/tCCnuame1tey/",
-  "https://www.mzamin.com/article/69070"
+  "https://www.mzamin.com/article/69070",
+  "https://www.mzamin.com/article/69071"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66757",
-   "time": "2026-12-04T08:20:55.225358+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/66756",
-   "time": "2026-12-04T08:21:09.512024+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/NGR67BdqQojq/",
-   "time": "2026-12-04T08:30:45.810709+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/AeFvjakxEmcm/",
    "time": "2026-12-04T08:35:35.215376+00:00"
@@ -4531,10 +4520,13 @@
   {
    "url": "https://www.mzamin.com/article/69070",
    "time": "2026-12-11T08:20:41.851380+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69071",
+   "time": "2026-12-11T08:30:42.044874+00:00"
   }
  ],
  "titles": [
-  "পাহাড়ে সেনা ক্যাম্প পুনঃস্থাপন ও সশস্ত্র গোষ্ঠীর তৎপরতা বন্ধে আইনি নোটিশ",
   "গাজায় ইসরাইলের রাতভর হামলা, হামাসের সামরিক প্রধান নিহত - MZamin",
   "সমাবর্তন ফি নিয়ে শিক্ষার্থীদের সাথে দরকষাকষিতে বিশ্ববিদ্যালয় প্রশাসন",
   "পাকিস্তানের ট্রিলিয়ন ডলারের স্বপ্ন ঝুঁকিতে, খনি প্রকল্প স্থগিত কানাডীয় কোম্পানির - MZamin",
@@ -4833,7 +4825,8 @@
   "বাংলাদেশ-ভারত সীমান্তে ১০টি ড্রোন জব্দ করল বিএসএফ, গ্রেপ্তার ১",
   "বান্দরবানের কয়েকটি পর্যটনকেন্দ্র ভ্রমণে নিরুৎসাহিত করল জেলা প্রশাসন - MZamin",
   "শীতকালেও সবজির বাজারে অস্থিরতা",
-  "মরুভূমির গুবরে পোকা ‘টকটকি’, গবেষকদের দেখাচ্ছে পানি সংগ্রহের পথ - MZamin"
+  "মরুভূমির গুবরে পোকা ‘টকটকি’, গবেষকদের দেখাচ্ছে পানি সংগ্রহের পথ - MZamin",
+  "রাজধানীসহ ৯ জেলায় ১১০ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৬১ - MZamin"
  ],
  "seeded": [
   "dailysangram",
