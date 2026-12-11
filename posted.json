@@ -2009,13 +2009,11 @@
   "https://dailysangram.com/bangladesh/country-news/VXKO8hFmB793/",
   "https://dailysangram.com/international/Wk8u04bHYWHO/",
   "https://www.mzamin.com/article/69075",
-  "https://dailysangram.com/bangladesh/national/HiiVghawtfsnzrVV/"
+  "https://dailysangram.com/bangladesh/national/HiiVghawtfsnzrVV/",
+  "https://www.mzamin.com/article/69076",
+  "https://www.mzamin.com/article/69077"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66769",
-   "time": "2026-12-04T10:05:30.692429+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/N7ZkgnlLeAhzS0ZO/",
    "time": "2026-12-04T10:20:35.910634+00:00"
@@ -4515,11 +4513,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/HiiVghawtfsnzrVV/",
    "time": "2026-12-11T10:01:34.583666+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69076",
+   "time": "2026-12-11T10:11:27.396066+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69077",
+   "time": "2026-12-11T10:12:08.332210+00:00"
   }
  ],
  "titles": [
-  "টঙ্গীর জোড়ে ২৭ দেশের ৭০০ বিদেশি মেহমান, দেশি-বিদেশি প্রায় আড়াই লাখ মুসল্লির সমাগম",
-  "লিবিয়ায় বাংলাদেশিদের প্রবেশে নিষেধাজ্ঞার নেপথ্যে ইতালি - MZamin",
   "রাজসাক্ষী হওয়ার প্রস্তাব প্রত্যাখ্যান করায় জিয়াউল আহসানকে আসামি করা হয়েছে: আইনজীবী নাজনীন - MZamin",
   "সুহিলপুরে চেয়ারম্যান পদে আলোচনায় রোকন উদ্দিন, ওয়ার্ডে ওয়ার্ডে ব্যাপক গণসংযোগ।",
   "এয়ারপোর্ট থেকে ফেরত এসেছে হকি দল, অনিশ্চিয়তায় বিশ্বকাপ - MZamin",
@@ -4817,7 +4821,9 @@
   "জুলাই সনদ ও গণভোট বাস্তবায়ন হলে জাতীয় ঐক্য স্বয়ংক্রিয়ভাবে হবে : জামায়াত আমীর - MZamin",
   "৮ হাজার ফুট উচ্চতায় বিমানে দুই পাইলটের মারামারি",
   "‘প্রেক্ষাপট বুঝতে হবে’, জোকোভিচের ২৫তম গ্র্যান্ড স্লাম নিয়ে মন্তব্যের ব্যাখ্যায় নাদাল - MZamin",
-  "ফ্যামিলি কার্ডের তথ্যে সব পরিবারকে সম্পৃক্ত করার নির্দেশ সমাজকল্যাণ মন্ত্রণালয়ের"
+  "ফ্যামিলি কার্ডের তথ্যে সব পরিবারকে সম্পৃক্ত করার নির্দেশ সমাজকল্যাণ মন্ত্রণালয়ের",
+  "ম্যাক্রন, মোদিসহ বহু বিশ্বনেতার পাসপোর্ট-ভিসার নথি ফাঁস - MZamin",
+  "ফ্যাসিস্টদের আর বাংলাদেশে আশ্রয়-প্রশ্রয় দেয়া হবে না: পানিসম্পদ প্রতিমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
