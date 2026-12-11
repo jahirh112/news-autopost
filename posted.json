@@ -1996,21 +1996,10 @@
   "https://www.mzamin.com/article/69068",
   "https://dailysangram.com/international/YvId3gz7waeR/",
   "https://www.mzamin.com/article/69069",
-  "https://dailysangram.com/economy/markets/tCCnuame1tey/"
+  "https://dailysangram.com/economy/markets/tCCnuame1tey/",
+  "https://www.mzamin.com/article/69070"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66753",
-   "time": "2026-12-04T08:10:50.044926+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/66752",
-   "time": "2026-12-04T08:11:00.706740+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/66755",
-   "time": "2026-12-04T08:15:32.645720+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66757",
    "time": "2026-12-04T08:20:55.225358+00:00"
@@ -4538,10 +4527,13 @@
   {
    "url": "https://dailysangram.com/economy/markets/tCCnuame1tey/",
    "time": "2026-12-11T08:10:40.543793+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69070",
+   "time": "2026-12-11T08:20:41.851380+00:00"
   }
  ],
  "titles": [
-  "মিডিয়াকম ব্যাডমিন্টনে চ্যাম্পিয়ন ওয়ালটন - MZamin",
   "পাহাড়ে সেনা ক্যাম্প পুনঃস্থাপন ও সশস্ত্র গোষ্ঠীর তৎপরতা বন্ধে আইনি নোটিশ",
   "গাজায় ইসরাইলের রাতভর হামলা, হামাসের সামরিক প্রধান নিহত - MZamin",
   "সমাবর্তন ফি নিয়ে শিক্ষার্থীদের সাথে দরকষাকষিতে বিশ্ববিদ্যালয় প্রশাসন",
@@ -4840,7 +4832,8 @@
   "অনূর্ধ্ব-১৭ বিশ্বকাপ প্রথমবার ফাইনালে ইতালি, সামনে স্পেন - MZamin",
   "বাংলাদেশ-ভারত সীমান্তে ১০টি ড্রোন জব্দ করল বিএসএফ, গ্রেপ্তার ১",
   "বান্দরবানের কয়েকটি পর্যটনকেন্দ্র ভ্রমণে নিরুৎসাহিত করল জেলা প্রশাসন - MZamin",
-  "শীতকালেও সবজির বাজারে অস্থিরতা"
+  "শীতকালেও সবজির বাজারে অস্থিরতা",
+  "মরুভূমির গুবরে পোকা ‘টকটকি’, গবেষকদের দেখাচ্ছে পানি সংগ্রহের পথ - MZamin"
  ],
  "seeded": [
   "dailysangram",
