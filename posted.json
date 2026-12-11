@@ -2001,7 +2001,12 @@
   "https://www.mzamin.com/article/69071",
   "https://www.mzamin.com/article/69072",
   "https://dailysangram.com/international/W7LqKW8QZJzf/",
-  "https://www.mzamin.com/article/69073"
+  "https://www.mzamin.com/article/69073",
+  "https://dailysangram.com/bangladesh/country-news/Ommg2on48OXg/",
+  "https://dailysangram.com/bangladesh/country-news/qd8S7C4wKDAk/",
+  "https://dailysangram.com/bangladesh/country-news/spd1hf43k00L/",
+  "https://www.mzamin.com/article/69074",
+  "https://dailysangram.com/bangladesh/country-news/VXKO8hFmB793/"
  ],
  "posts": [
   {
@@ -4507,13 +4512,25 @@
   {
    "url": "https://www.mzamin.com/article/69073",
    "time": "2026-12-11T09:00:49.552815+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Ommg2on48OXg/",
+   "time": "2026-12-11T09:11:42.474984+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/qd8S7C4wKDAk/",
+   "time": "2026-12-11T09:11:56.013934+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/spd1hf43k00L/",
+   "time": "2026-12-11T09:12:20.949667+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69074",
+   "time": "2026-12-11T09:13:06.083904+00:00"
   }
  ],
  "titles": [
-  "পাকিস্তানের ট্রিলিয়ন ডলারের স্বপ্ন ঝুঁকিতে, খনি প্রকল্প স্থগিত কানাডীয় কোম্পানির - MZamin",
-  "গম্ভীরের মন্তব্যে দুই রাত ঘুমাতে পারেননি কপিল - MZamin",
-  "রমজানে বাড়বে না সয়াবিন তেলের দাম: বাণিজ্যমন্ত্রী - MZamin",
-  "ভূরুঙ্গামারীতে আমান ধান-চাল সংগ্রহ কার্যক্রমের উদ্বোধন করলেন এমপি আনোয়ারুল",
   "দিনাজপুরের নবাবগঞ্জে ৪০ পিস ট্যাপেন্টাডল ট্যাবলেটসহ নারী গ্রেফতার",
   "শতাধিক গুম-খুন: জিয়াউল আহসানের মামলার রায় যেকোনো দিন - MZamin",
   "সালথায় আধিপত্য বিস্তার নিয়ে দুই পক্ষের সংঘর্ষে নিহত ১, আহত অন্তত ১০ - MZamin",
@@ -4809,7 +4826,11 @@
   "মরুভূমির গুবরে পোকা ‘টকটকি’, গবেষকদের দেখাচ্ছে পানি সংগ্রহের পথ - MZamin",
   "রাজধানীসহ ৯ জেলায় ১১০ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৬১ - MZamin",
   "যুক্তরাষ্ট্রের শতাধিক মসজিদ ও ইসলামিক প্রতিষ্ঠানে হামলার হুমকি",
-  "২১ বছর বয়সেই বিশ্ব দাবার মুকুট সিন্দারভের - MZamin"
+  "২১ বছর বয়সেই বিশ্ব দাবার মুকুট সিন্দারভের - MZamin",
+  "কুষ্টিয়ায় জামায়াতের দায়িত্বশীল সমাবেশ অনুষ্ঠিত",
+  "খুলনা মহানগরী জামায়াতের বিক্ষোভ মিছিল",
+  "নিরাপত্তাহীনতায় শ্রীপুর সেটেলমেন্ট অফিস, গুরুত্বপূর্ণ নথি হারানোর শঙ্কা",
+  "জুলাই সনদ ও গণভোট বাস্তবায়ন হলে জাতীয় ঐক্য স্বয়ংক্রিয়ভাবে হবে : জামায়াত আমীর - MZamin"
  ],
  "seeded": [
   "dailysangram",
