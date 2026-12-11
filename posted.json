@@ -1984,13 +1984,10 @@
   "https://dailysangram.com/bangladesh/MTZMVahgTdaV/",
   "https://dailysangram.com/bangladesh/country-news/PfnuvjWkf19y/",
   "https://dailysangram.com/bangladesh/country-news/Ll3oxYp1XJDr/",
-  "https://dailysangram.com/bangladesh/country-news/oheMZV4yAqo4/"
+  "https://dailysangram.com/bangladesh/country-news/oheMZV4yAqo4/",
+  "https://www.mzamin.com/article/69060"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/6IbOkFVscGNB/",
-   "time": "2026-12-04T06:00:47.037019+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/1KE3T2RTxL5m/",
    "time": "2026-12-04T06:05:45.498284+00:00"
@@ -4530,10 +4527,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Ll3oxYp1XJDr/",
    "time": "2026-12-11T05:51:40.619721+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69060",
+   "time": "2026-12-11T06:01:18.877876+00:00"
   }
  ],
  "titles": [
-  "‘তৎকালীন প্রধানমন্ত্রী শেখ হাসিনা নিজেকে জীবন নেওয়া ও দেওয়ার মালিক হিসেবে পরিণত করেছিলেন’ - MZamin",
   "ছাত্রলীগ নেতার বাড়িতে হরিণভোজের অভিযোগে ১১ পুলিশ সদস্য ক্লোজ - MZamin",
   "নিজেদের মাঠেই দুয়োধ্বনি শুনতে হতে পারে অস্ট্রেলিয়াকে, শঙ্কায় হেড - MZamin",
   "দোহা থেকে আম্মানগামী ফ্লাইটে জাতিসংঘ মহাসচিবের সঙ্গে প্রেসিডেন্টের সাক্ষাৎ - MZamin",
@@ -4832,7 +4832,8 @@
   "ভরিতে ৫২৪৯ টাকা কমলো স্বর্ণের দাম - MZamin",
   "বড় সুখবর পাচ্ছেন পুলিশ সদস্যরা",
   "বান্দরবানের তিন উপজেলায় পর্যটক ভ্রমণে নিরুৎসাহিতকরণ",
-  "অবকাঠামোগত জটিলতায় থমকে যাবে সুন্দরবনের পর্যটন?"
+  "অবকাঠামোগত জটিলতায় থমকে যাবে সুন্দরবনের পর্যটন?",
+  "স্বাস্থ্যবিধি লঙ্ঘনের অভিযোগে বন্ধ শাহরুখপত্নীর রেস্তোরাঁ - MZamin"
  ],
  "seeded": [
   "dailysangram",
