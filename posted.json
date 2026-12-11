@@ -1974,7 +1974,9 @@
   "https://www.mzamin.com/article/69053",
   "https://www.mzamin.com/article/69054",
   "https://www.mzamin.com/article/69055",
-  "https://www.mzamin.com/article/69056"
+  "https://www.mzamin.com/article/69056",
+  "https://dailysangram.com/bangladesh/country-news/4sQWbHPOWrct/",
+  "https://dailysangram.com/bangladesh/country-news/iAmmuVvm6qfM/"
  ],
  "posts": [
   {
@@ -4496,11 +4498,17 @@
   {
    "url": "https://www.mzamin.com/article/69056",
    "time": "2026-12-11T05:10:57.454451+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/4sQWbHPOWrct/",
+   "time": "2026-12-11T05:21:17.168045+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/iAmmuVvm6qfM/",
+   "time": "2026-12-11T05:21:57.121061+00:00"
   }
  ],
  "titles": [
-  "কূটনৈতিক তৎপরতা বাড়ানোর আহ্বান সৌদি, ইরানসহ ছয় আঞ্চলিক শক্তির - MZamin",
-  "ঠাকুরগাঁওয়ে দুই কলেজের বেহাল চিত্র, অধ্যক্ষ-সভাপতি পরিবর্তনের নির্দেশ ভিসির",
   "শ্রীপুরে স্পিড ব্রেকারের দাবিতে দুই ঘণ্টা মহাসড়ক অবরোধ, তীব্র যানজট - MZamin",
   "ইউরো ২০২৮-এর বাছাইপর্বের ড্র এত জটিল কেন - MZamin",
   "সুন্দরবনের খালে ট্রলার থেকে পড়ে পর্যটক নিখোঁজ",
@@ -4798,7 +4806,9 @@
   "পাঠ্যবইয়ে ইতিহাস বর্ণনায় পরিবর্তন - MZamin",
   "নোবেল মঞ্চে গাজা গণহত্যার প্রতিবেদন তুলে ধরলেন নাভি পিল্লাই - MZamin",
   "বিদেশি গোয়েন্দা সংস্থা চালু করছে কানাডা - MZamin",
-  "সুনামগঞ্জে সুরমা নদীতে বালুবাহী নৌকা ডুবি, নিখোঁজ ২ শ্রমিক - MZamin"
+  "সুনামগঞ্জে সুরমা নদীতে বালুবাহী নৌকা ডুবি, নিখোঁজ ২ শ্রমিক - MZamin",
+  "রামদিয়া স্লুইজ গেট খোলা",
+  "পাহাড়ে নৈরাজ্য ও হত্যাকাণ্ডের প্রতিবাদে কুড়িগ্রামে মানববন্ধন"
  ],
  "seeded": [
   "dailysangram",
