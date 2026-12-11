@@ -1976,13 +1976,13 @@
   "https://www.mzamin.com/article/69055",
   "https://www.mzamin.com/article/69056",
   "https://dailysangram.com/bangladesh/country-news/4sQWbHPOWrct/",
-  "https://dailysangram.com/bangladesh/country-news/iAmmuVvm6qfM/"
+  "https://dailysangram.com/bangladesh/country-news/iAmmuVvm6qfM/",
+  "https://www.mzamin.com/article/69059",
+  "https://dailysangram.com/bangladesh/country-news/RFXmLO8ie0g2/",
+  "https://www.mzamin.com/article/69057",
+  "https://www.mzamin.com/article/69058"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66741",
-   "time": "2026-12-04T05:25:38.177979+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66742",
    "time": "2026-12-04T05:50:35.709792+00:00"
@@ -4506,12 +4506,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/iAmmuVvm6qfM/",
    "time": "2026-12-11T05:21:57.121061+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69059",
+   "time": "2026-12-11T05:31:17.835135+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/RFXmLO8ie0g2/",
+   "time": "2026-12-11T05:32:29.286577+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69057",
+   "time": "2026-12-11T05:33:09.122566+00:00"
   }
  ],
  "titles": [
-  "শ্রীপুরে স্পিড ব্রেকারের দাবিতে দুই ঘণ্টা মহাসড়ক অবরোধ, তীব্র যানজট - MZamin",
-  "ইউরো ২০২৮-এর বাছাইপর্বের ড্র এত জটিল কেন - MZamin",
-  "সুন্দরবনের খালে ট্রলার থেকে পড়ে পর্যটক নিখোঁজ",
   "দেশীয় কসমেটিকস শিল্পের অগ্রগতিতে গর্বিত বিএসটিআই - MZamin",
   "দ্য ওয়েস্টিন ঢাকায় চলছে ‘টেস্ট অব থাইল্যান্ড’, উপভোগ করা যাবে ঐতিহ্যবাহী থাই খাবার - MZamin",
   "ঢাকায় রাশিয়া-বাংলাদেশের সাংস্কৃতিক বন্ধুত্ব উদযাপন - MZamin",
@@ -4808,7 +4817,10 @@
   "বিদেশি গোয়েন্দা সংস্থা চালু করছে কানাডা - MZamin",
   "সুনামগঞ্জে সুরমা নদীতে বালুবাহী নৌকা ডুবি, নিখোঁজ ২ শ্রমিক - MZamin",
   "রামদিয়া স্লুইজ গেট খোলা",
-  "পাহাড়ে নৈরাজ্য ও হত্যাকাণ্ডের প্রতিবাদে কুড়িগ্রামে মানববন্ধন"
+  "পাহাড়ে নৈরাজ্য ও হত্যাকাণ্ডের প্রতিবাদে কুড়িগ্রামে মানববন্ধন",
+  "কেন একটি দেশের সব নাগরিকদের ভ্রমণ ভিসা স্থগিত করল বৃটেন? - MZamin",
+  "বিশ্বদরবারে মাটির টালি, জিআই স্বীকৃতি ও নতুন সম্ভাবনার হাতছানি",
+  "ভরিতে ৫২৪৯ টাকা কমলো স্বর্ণের দাম - MZamin"
  ],
  "seeded": [
   "dailysangram",
