@@ -2042,13 +2042,10 @@
   "https://dailysangram.com/bangladesh/politics/KHp84Sk9pKiKs3ax/",
   "https://www.mzamin.com/article/69109",
   "https://www.mzamin.com/article/69108",
-  "https://dailysangram.com/bangladesh/national/R0zB5ZgSPk1VLTUN/"
+  "https://dailysangram.com/bangladesh/national/R0zB5ZgSPk1VLTUN/",
+  "https://www.mzamin.com/article/69313"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66833",
-   "time": "2026-12-04T14:45:40.377918+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66837",
    "time": "2026-12-04T14:55:43.037159+00:00"
@@ -4528,10 +4525,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/R0zB5ZgSPk1VLTUN/",
    "time": "2026-12-11T14:40:45.734832+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69313",
+   "time": "2026-12-11T14:50:36.424382+00:00"
   }
  ],
  "titles": [
-  "রিহ্যাবের অচলাবস্থা, অনিশ্চয়তায় রিহ্যাব ফেয়ার, উদ্বিগ্ন ব্যবসায়ীরা - MZamin",
   "এলপিজির মূল্য নির্ধারণ সংক্রান্ত কমিটির কার্যক্রম ৬ মাসের জন্য স্থগিত - MZamin",
   "আওয়ামী লীগের নাশকতা প্রতিরোধের হুঁশিয়ারি খন্দকার মারুফের - MZamin",
   "বটিয়াঘাটায় কার্যক্রম নিষিদ্ধ মহিলা লীগ নেত্রী চঞ্চলা গ্রেফতার",
@@ -4830,7 +4830,8 @@
   "যশোরের সীমান্তে পাহারায় বিজিবির পাশে থাকবে জামায়াত: আজীজুর রহমান এমপি",
   "মানবাধিকার সুরক্ষায় তরুণদের উদ্যোগ রাষ্ট্রযন্ত্রের জন্য ‘ঘুম ভাঙানোর ডাক’: আইনমন্ত্রী - MZamin",
   "মানবজমিনের কর্মী দুলাল হাসান আর নেই - MZamin",
-  "আগামীকাল সর্বসাধারণের জিয়ারতের জন্য উন্মুক্ত থাকবে শহীদ ওসমান হাদির কবর"
+  "আগামীকাল সর্বসাধারণের জিয়ারতের জন্য উন্মুক্ত থাকবে শহীদ ওসমান হাদির কবর",
+  "২৬শে ডিসেম্বর শিক্ষকরা পাবেন অবসরভাতা, ৪ দিন পর উপবৃত্তি কার্যক্রমের উদ্বোধন - MZamin"
  ],
  "seeded": [
   "dailysangram",
