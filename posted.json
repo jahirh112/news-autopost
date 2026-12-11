@@ -2028,7 +2028,9 @@
   "https://www.mzamin.com/article/69084",
   "https://dailysangram.com/bangladesh/crime/VVlanWkx4YlR7ibm/",
   "https://www.mzamin.com/article/69085",
-  "https://dailysangram.com/bangladesh/national/DyAoF98HUmcdv3CN/"
+  "https://dailysangram.com/bangladesh/national/DyAoF98HUmcdv3CN/",
+  "https://dailysangram.com/bangladesh/crime/H12tmMvRJaY3sC9S/",
+  "https://www.mzamin.com/article/69086"
  ],
  "posts": [
   {
@@ -4534,11 +4536,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/DyAoF98HUmcdv3CN/",
    "time": "2026-12-11T12:11:04.329798+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/H12tmMvRJaY3sC9S/",
+   "time": "2026-12-11T12:21:12.760626+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69086",
+   "time": "2026-12-11T12:22:23.810635+00:00"
   }
  ],
  "titles": [
-  "সাদিয়ার নেতৃত্বে অনূর্ধ্ব-১৯ নারী এশিয়া কাপের দল ঘোষণা - MZamin",
-  "খুমেক হাসপাতালে ওষুধের মজুদে গরমিল, দুদকের অভিযান",
   "এমপক্স নিয়ে দেশের সব বন্দরে সতর্কতা জারি - MZamin",
   "সুন্দরবনে ১৮ ঘণ্টার শ্বাসরুদ্ধকর অভিযান, অবশেষে পর্যটকের লাশ উদ্ধার",
   "অংশ নেন চার হাজারের বেশি শিক্ষক-শিক্ষার্থী - MZamin",
@@ -4836,7 +4844,9 @@
   "ভারতের আধিপত্যবাদী প্রতিহত করার হুঁশিয়ারি রিজভীর - MZamin",
   "সাতক্ষীরায় এসআরবির অভিযানে মাদকসহ আটক ৬",
   "ডিসেম্বরেই কেন বড় পরীক্ষার মুখে ঢাকা-দিল্লি সম্পর্ক? - MZamin",
-  "শান্তি চুক্তির নামে শেখ হাসিনা সন্ত্রাসীদের হাতে পার্বত্য চট্টগ্রামকে তুলে দিয়েছিল: গোলাম পরওয়ার"
+  "শান্তি চুক্তির নামে শেখ হাসিনা সন্ত্রাসীদের হাতে পার্বত্য চট্টগ্রামকে তুলে দিয়েছিল: গোলাম পরওয়ার",
+  "টঙ্গীতে হামলায় অটো পার্টস ব্যবসায়ী সালেক মিয়া নিহত",
+  "যার গল্প কাঁদিয়েছিল বিশ্বকে, সেই শিশু বানর পাঞ্চ আর নেই - MZamin"
  ],
  "seeded": [
   "dailysangram",
