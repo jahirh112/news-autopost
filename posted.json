@@ -2058,13 +2058,13 @@
   "https://dailysangram.com/bangladesh/country-news/vJNAuY05ofHSR1Cg/",
   "https://dailysangram.com/bangladesh/capital/drvkP4fcOCPfG0eO/",
   "https://dailysangram.com/bangladesh/politics/GZwcRmOjuPUH6gg7/",
-  "https://dailysangram.com/bangladesh/capital/YIK5OosZrVC6mnLQ/"
+  "https://dailysangram.com/bangladesh/capital/YIK5OosZrVC6mnLQ/",
+  "https://dailysangram.com/bangladesh/national/EOQn3N1Y6y4dCbVW/",
+  "https://dailysangram.com/bangladesh/capital/4eag9PraqlxQ48as/",
+  "https://dailysangram.com/bangladesh/politics/cYpZY5PClmAcQnh4/",
+  "https://dailysangram.com/bangladesh/politics/wUHLCHvicrgKQQFG/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/asia/cPt4SWZ1acY7xLDu/",
-   "time": "2026-12-04T16:45:39.196020+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/Ukf5nQjCrfePvI16/",
    "time": "2026-12-04T16:51:04.326131+00:00"
@@ -4572,11 +4572,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/drvkP4fcOCPfG0eO/",
    "time": "2026-12-11T16:41:41.196896+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/EOQn3N1Y6y4dCbVW/",
+   "time": "2026-12-11T16:50:40.789178+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/4eag9PraqlxQ48as/",
+   "time": "2026-12-11T16:50:52.308173+00:00"
   }
  ],
  "titles": [
-  "কুষ্টিয়ার বড়ি পল্লীর তৈরি কুমড়া বড়ির চাহিদা এখন সারা দেশে",
-  "মস্তিষ্কের টিউমার কোষ ধ্বংস করতে পারে মৌমাছির বিষ: তুর্কি গবেষক",
   "যুক্তরাষ্ট্রে মসজিদে মসজিদে হামলার হুমকি, আতঙ্কে মুসলিমরা - MZamin",
   "যে হুমকি আসুক, বাংলাদেশকে আগের মতো দেখার সুযোগ নেই: হুমায়ুন কবির - MZamin",
   "এপেক্স ক্লাব অব উত্তরার নেতৃত্বে বেলাল-আকাশ, সোহেলকে সংবর্ধনা - MZamin",
@@ -4874,7 +4880,9 @@
   "তিন দশক পর অ্যালামনাই অ্যাসোসিয়েশন পাচ্ছে ঢাবির থিয়েটার বিভাগ - MZamin",
   "অপহৃত তিনজনকে উদ্ধারে তৎপর যৌথবাহিনী",
   "প্রয়োজনে আন্তর্জাতিক ফোরামে যাবে বাংলাদেশ",
-  "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এখন কী করবে"
+  "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এখন কী করবে",
+  "বিজয়ের মাস ডিসেম্বর",
+  "ইসলামী ছাত্রীসংস্থার সভানেত্রী ডা. নাহিয়ান, সেক্রেটারী তামিমা"
  ],
  "seeded": [
   "dailysangram",
