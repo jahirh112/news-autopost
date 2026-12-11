@@ -1961,7 +1961,8 @@
   "https://www.mzamin.com/article/69043",
   "https://dailysangram.com/bangladesh/jobs/T5DKNnqSe9WFMhBh/",
   "https://www.mzamin.com/article/69042",
-  "https://www.mzamin.com/article/69041"
+  "https://www.mzamin.com/article/69041",
+  "https://www.mzamin.com/article/69046"
  ],
  "posts": [
   {
@@ -4523,10 +4524,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/jobs/T5DKNnqSe9WFMhBh/",
    "time": "2026-12-10T19:23:05.073842+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69046",
+   "time": "2026-12-11T02:10:51.756076+00:00"
   }
  ],
  "titles": [
-  "কেএনএফের অদৃশ্য ‘ডিজিটাল দুর্গ’",
   "নাটোরে গ্রামীণ ব্যাংককে লক্ষ্য করে ককটেল বিস্ফোরণ - MZamin",
   "স্থানীয় নির্বাচনে দলীয় স্লোগান ও নেতাদের ছবি ব্যবহার থেকে বিরত থাকার আহ্বান সিইসির - MZamin",
   "রাফিনহার ১০০তম গোল, বড় জয় বার্সেলোনার - MZamin",
@@ -4825,7 +4829,8 @@
   "পূর্ব লন্ডনে গুলিতে বৃটিশ বাংলাদেশি যুবক নিহত - MZamin",
   "মাঠে গড়ালো ইউপি ভোট - MZamin",
   "মরণোত্তর রোকেয়া পদক পেলেন বেগম খালেদা জিয়া - MZamin",
-  "চাকরিচ্যুত সাংবাদিকদের পুনর্বহাল দাবি ডিইউজের"
+  "চাকরিচ্যুত সাংবাদিকদের পুনর্বহাল দাবি ডিইউজের",
+  "নেতানিয়াহুর বিদায়, ইসরাইলের নতুন প্রধানমন্ত্রী আইজেনকোট - MZamin"
  ],
  "seeded": [
   "dailysangram",
