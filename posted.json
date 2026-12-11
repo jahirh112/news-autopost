@@ -2062,17 +2062,14 @@
   "https://dailysangram.com/bangladesh/national/EOQn3N1Y6y4dCbVW/",
   "https://dailysangram.com/bangladesh/capital/4eag9PraqlxQ48as/",
   "https://dailysangram.com/bangladesh/politics/cYpZY5PClmAcQnh4/",
-  "https://dailysangram.com/bangladesh/politics/wUHLCHvicrgKQQFG/"
+  "https://dailysangram.com/bangladesh/politics/wUHLCHvicrgKQQFG/",
+  "https://dailysangram.com/economy/markets/5H05Dbs7Y0zSndMD/",
+  "https://dailysangram.com/bangladesh/country-news/v1mUM1tXyN1ptEpK/",
+  "https://dailysangram.com/economy/power-energy/UZJKlo2071dd4mx6/",
+  "https://dailysangram.com/bangladesh/capital/UawDSc3dANEYbBqD/",
+  "https://dailysangram.com/bangladesh/politics/2YyLbeZKTlbvTFkJ/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/Ukf5nQjCrfePvI16/",
-   "time": "2026-12-04T16:51:04.326131+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/KndKndvZSR1I2UUY/",
-   "time": "2026-12-04T16:55:43.958057+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/E9PF56F6Ky7fQ78D/",
    "time": "2026-12-04T17:10:48.302132+00:00"
@@ -4580,13 +4577,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/4eag9PraqlxQ48as/",
    "time": "2026-12-11T16:50:52.308173+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/markets/5H05Dbs7Y0zSndMD/",
+   "time": "2026-12-11T17:00:56.326358+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/v1mUM1tXyN1ptEpK/",
+   "time": "2026-12-11T17:01:10.685125+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/power-energy/UZJKlo2071dd4mx6/",
+   "time": "2026-12-11T17:01:24.513044+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/UawDSc3dANEYbBqD/",
+   "time": "2026-12-11T17:01:36.652944+00:00"
   }
  ],
  "titles": [
-  "যুক্তরাষ্ট্রে মসজিদে মসজিদে হামলার হুমকি, আতঙ্কে মুসলিমরা - MZamin",
-  "যে হুমকি আসুক, বাংলাদেশকে আগের মতো দেখার সুযোগ নেই: হুমায়ুন কবির - MZamin",
-  "এপেক্স ক্লাব অব উত্তরার নেতৃত্বে বেলাল-আকাশ, সোহেলকে সংবর্ধনা - MZamin",
-  "কেএনএফ সংশ্লিষ্টতা নিয়ে মুখ খুলল ভারত",
   "করোনার নতুন ভ্যারিয়েন্ট ‘পেরিজোভ’, কী কী উপসর্গ, কতটা উদ্বেগের? - MZamin",
   "রিয়াদের বিখ্যাত ফয়সলিয়া টাওয়ারে ড্রোন হামলা",
   "রাষ্ট্রীয় মালিকানা রেখেই বন্ধ শিল্পে বিনিয়োগ হবে: বস্ত্র ও পাটমন্ত্রী - MZamin",
@@ -4882,7 +4891,11 @@
   "প্রয়োজনে আন্তর্জাতিক ফোরামে যাবে বাংলাদেশ",
   "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এখন কী করবে",
   "বিজয়ের মাস ডিসেম্বর",
-  "ইসলামী ছাত্রীসংস্থার সভানেত্রী ডা. নাহিয়ান, সেক্রেটারী তামিমা"
+  "ইসলামী ছাত্রীসংস্থার সভানেত্রী ডা. নাহিয়ান, সেক্রেটারী তামিমা",
+  "শীতের সবজিতে বাজার সয়লাব তবুও কমছে না দাম",
+  "ঈশ্বরদীতে জামায়াত নেতাদের ১০ ঘরে আগুন, আটক ১",
+  "বন্ধ হচ্ছে আবাসিক গ্যাস লাইনের সিঙ্গেল বার্নার",
+  "নিহত সেনা ও বিজিবি সদস্যদের মাগফিরাত কামনায় সারাদেশে বিশেষ দোয়া"
  ],
  "seeded": [
   "dailysangram",
