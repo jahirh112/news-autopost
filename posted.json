@@ -2035,17 +2035,11 @@
   "https://www.mzamin.com/article/69088",
   "https://www.mzamin.com/article/69089",
   "https://www.mzamin.com/article/69090",
-  "https://www.mzamin.com/article/69091"
+  "https://www.mzamin.com/article/69091",
+  "https://dailysangram.com/bangladesh/national/QExFZygBR9Md8Owu/",
+  "https://www.mzamin.com/article/69092"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/aUUTC2IPSkL4ZxjX/",
-   "time": "2026-12-04T13:55:42.467612+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/M47lpHi0qLALTKEX/",
-   "time": "2026-12-04T14:01:04.144532+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/ED21a7AHz8Nvs1dG/",
    "time": "2026-12-04T14:05:38.718141+00:00"
@@ -4517,11 +4511,17 @@
   {
    "url": "https://www.mzamin.com/article/69091",
    "time": "2026-12-11T13:40:40.137115+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/QExFZygBR9Md8Owu/",
+   "time": "2026-12-11T14:01:04.397689+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69092",
+   "time": "2026-12-11T14:01:20.249262+00:00"
   }
  ],
  "titles": [
-  "ঠাকুরগাঁওয়ের দুই কলেজে ভর্তি বন্ধ, শিক্ষকদের টিএমআইএস আইডি বাতিল",
-  "মারধরের ১৬ ঘণ্টা পর খুলল খুলনা রেলস্টেশনের দোকান",
   "নেতানিয়াহুর পতন ঘটাতে শেষ মুহূর্তের দৌড়ঝাঁপ আইজেনকোটের - MZamin",
   "‘ব্রেইন ড্রেন’ নয়, ‘ব্রেইন সার্কুলেশনের’ মাধ্যমে প্রবাসীদের মেধা কাজে লাগাতে চায় সরকার - MZamin",
   "প্রধানমন্ত্রী ও জুবাইদা রহমানের উদ্যোগে রাবেয়ায় অস্ত্রোপচার সম্পন্ন - MZamin",
@@ -4819,7 +4819,9 @@
   "কমানোর ৭ ঘণ্টার ব্যবধানে দেশে স্বর্ণের দামে বড় লাফ - MZamin",
   "দাউদকান্দির সার্কেল খলিলুর রহমানের অতিরিক্ত পুলিশ সুপার হিসেবে পদোন্নতি - MZamin",
   "কিয়েভে গাড়িবোমা বিস্ফোরণে ইউক্রেনের জেনারেলসহ নিহত ৪ - MZamin",
-  "হাসিনার বিচারের মধ্য দিয়ে গুম ও খুনের রাজনীতির অবসান হবে: আইনমন্ত্রী - MZamin"
+  "হাসিনার বিচারের মধ্য দিয়ে গুম ও খুনের রাজনীতির অবসান হবে: আইনমন্ত্রী - MZamin",
+  "এমপিওভুক্ত শিক্ষকদের নবম বেতন স্কেলে অন্তর্ভুক্তিসহ চার দাবি আদর্শ শিক্ষক ফেডারেশনের",
+  "নকশায় ভুল হলে প্রকৌশলীদের বিরুদ্ধে ফৌজদারি মামলা: রাজউক চেয়ারম্যান - MZamin"
  ],
  "seeded": [
   "dailysangram",
