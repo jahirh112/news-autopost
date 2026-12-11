@@ -2012,17 +2012,10 @@
   "https://dailysangram.com/bangladesh/national/HiiVghawtfsnzrVV/",
   "https://www.mzamin.com/article/69076",
   "https://www.mzamin.com/article/69077",
-  "https://dailysangram.com/bangladesh/crime/OulMlEHlHqZXnONx/"
+  "https://dailysangram.com/bangladesh/crime/OulMlEHlHqZXnONx/",
+  "https://dailysangram.com/bangladesh/national/yA25UGS17QvhmjtC/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66770",
-   "time": "2026-12-04T10:25:28.801700+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/66771",
-   "time": "2026-12-04T10:30:42.909617+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66772",
    "time": "2026-12-04T10:35:41.841925+00:00"
@@ -4522,10 +4515,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/OulMlEHlHqZXnONx/",
    "time": "2026-12-11T10:21:04.473498+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/yA25UGS17QvhmjtC/",
+   "time": "2026-12-11T10:31:34.436261+00:00"
   }
  ],
  "titles": [
-  "সুহিলপুরে চেয়ারম্যান পদে আলোচনায় রোকন উদ্দিন, ওয়ার্ডে ওয়ার্ডে ব্যাপক গণসংযোগ।",
   "এয়ারপোর্ট থেকে ফেরত এসেছে হকি দল, অনিশ্চিয়তায় বিশ্বকাপ - MZamin",
   "পাহাড়ে সন্ত্রাস নির্মূল ও সেনা ক্যাম্প পুনঃস্থাপনের দাবি নাগরিক পরিষদের",
   "দেশজুড়ে সন্ত্রাস-নাশকতা প্রতিরোধে দাউদকান্দি মডেল থানার সমাবেশ ও র‌্যালি - MZamin",
@@ -4824,7 +4820,8 @@
   "ফ্যামিলি কার্ডের তথ্যে সব পরিবারকে সম্পৃক্ত করার নির্দেশ সমাজকল্যাণ মন্ত্রণালয়ের",
   "ম্যাক্রন, মোদিসহ বহু বিশ্বনেতার পাসপোর্ট-ভিসার নথি ফাঁস - MZamin",
   "ফ্যাসিস্টদের আর বাংলাদেশে আশ্রয়-প্রশ্রয় দেয়া হবে না: পানিসম্পদ প্রতিমন্ত্রী - MZamin",
-  "কুড়িগ্রামে ২ কেজি গাঁজাসহ মাদক কারবারি গ্রেফতার"
+  "কুড়িগ্রামে ২ কেজি গাঁজাসহ মাদক কারবারি গ্রেফতার",
+  "মুক্তিযুদ্ধের মূল চেতনাকে দলীয় স্বার্থে বারবার বিকৃত করা হয়েছে"
  ],
  "seeded": [
   "dailysangram",
