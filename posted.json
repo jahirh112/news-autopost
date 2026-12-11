@@ -2020,13 +2020,14 @@
   "https://www.mzamin.com/article/69080",
   "https://dailysangram.com/bangladesh/politics/wLCQFd3nRq5t5CVp/",
   "https://www.mzamin.com/article/69081",
-  "https://www.mzamin.com/article/69082"
+  "https://www.mzamin.com/article/69082",
+  "https://dailysangram.com/bangladesh/accidents/O09C5AUghctXZL5B/",
+  "https://www.mzamin.com/article/69083",
+  "https://dailysangram.com/bangladesh/politics/IHTzGjccIbHFtGVk/",
+  "https://dailysangram.com/bangladesh/politics/eL1yV0bqiaydWmLk/",
+  "https://www.mzamin.com/article/69084"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/66778",
-   "time": "2026-12-04T11:35:32.553499+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/66779",
    "time": "2026-12-04T11:55:32.697387+00:00"
@@ -4522,11 +4523,17 @@
   {
    "url": "https://www.mzamin.com/article/69082",
    "time": "2026-12-11T11:31:07.872394+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/O09C5AUghctXZL5B/",
+   "time": "2026-12-11T11:41:21.251006+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69083",
+   "time": "2026-12-11T11:42:57.185286+00:00"
   }
  ],
  "titles": [
-  "গাজীপুরে শ্রমিকদের জন্য ১০০ শয্যার হাসপাতাল চান এমপি বাচ্চু",
-  "নাটোরে লক্ষ্মীপুর খোলাবাড়িয়ায় জামায়াত মনোনীত চেয়ারম্যান প্রার্থী সাজেদুরের মোটরসাইকেল শোডাউন",
   "যেকোনো পরামর্শ ও অভিজ্ঞতা নিঃসংকোচে আমাদের জানাবেন - MZamin",
   "হত্যা মামলায় জামিনের নথি জালিয়াতির অভিযোগে আইনজীবীর মোবাইল জব্দ, রেজিস্ট্রার জেনারেলকে তদন্তের নির্দেশ - MZamin",
   "রমজানে দ্রব্যমূল্য নিয়ন্ত্রণ ও শ্রমিকদের জাতীয় ন্যূনতম মজুরি ঘোষণার আহ্বান অ্যাড. আতিকের",
@@ -4824,7 +4831,9 @@
   "শহীদ আব্দুল কাদের মোল্লার শাহাদাতবার্ষিকী কাল, তাঁর স্বপ্ন বাস্তবায়নের আহ্বান বিরোধীদলীয় নেতার",
   "মোহামেডানের জয়ে ফেরার দিনে শীর্ষস্থান মজবুত পুলিশের - MZamin",
   "আইজেনকটের উত্থানে যুক্তরাষ্ট্র ও বিশ্বরাজনীতিতে কী বদল আসছে? - MZamin",
-  "নিকোলসের শতকের পর ফিলিপস-ব্লান্ডেলের প্রতিরোধ, এগিয়ে নিউজিল্যান্ড - MZamin"
+  "নিকোলসের শতকের পর ফিলিপস-ব্লান্ডেলের প্রতিরোধ, এগিয়ে নিউজিল্যান্ড - MZamin",
+  "ভবনের দেয়ালে রং করতে গিয়ে বিদ্যুৎস্পৃষ্টে তরুণের মৃত্যু",
+  "ভারতের আধিপত্যবাদী প্রতিহত করার হুঁশিয়ারি রিজভীর - MZamin"
  ],
  "seeded": [
   "dailysangram",
