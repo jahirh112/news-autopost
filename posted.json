@@ -2268,21 +2268,14 @@
   "https://dailysangram.com/bangladesh/capital/NzZXIaQ5PigqU4Po/",
   "https://dailysangram.com/bangladesh/national/lfefH2fmZzTXyTWW/",
   "https://dailysangram.com/bangladesh/iGg2ThFBNF2xFbGQ/",
-  "https://www.mzamin.com/article/69741"
+  "https://www.mzamin.com/article/69741",
+  "https://dailysangram.com/bangladesh/crime/CflnRfZYfEjjD6SW/",
+  "https://dailysangram.com/bangladesh/crime/slnCsymrPnfRYrDv/",
+  "https://dailysangram.com/bangladesh/health/38zzPizluGUS61Jn/",
+  "https://www.mzamin.com/article/69742",
+  "https://dailysangram.com/bangladesh/capital/Zlnt0Hm0dUKCt6BF/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/qbFUhPCXART98q9C/",
-   "time": "2026-12-05T17:15:59.545261+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/2dfnfyYMtCfOeFjN/",
-   "time": "2026-12-05T17:16:20.886301+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/BW2j4oNQiZLeejq9/",
-   "time": "2026-12-05T17:21:13.251346+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67425",
    "time": "2026-12-05T17:50:36.191505+00:00"
@@ -4782,13 +4775,25 @@
   {
    "url": "https://www.mzamin.com/article/69741",
    "time": "2026-12-12T17:10:40.777249+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/CflnRfZYfEjjD6SW/",
+   "time": "2026-12-12T17:20:43.273888+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/slnCsymrPnfRYrDv/",
+   "time": "2026-12-12T17:20:57.685625+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/health/38zzPizluGUS61Jn/",
+   "time": "2026-12-12T17:21:09.683545+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69742",
+   "time": "2026-12-12T17:21:21.024827+00:00"
   }
  ],
  "titles": [
-  "সাবেক এমপিপুত্র রাজীবসহ ১২ জনের বিচার শুরুর আদেশ - MZamin",
-  "২০২৭ সালে ব্যস্ত সূচি যুবাদের - MZamin",
-  "সিয়ামের বাঁচার লড়াই - MZamin",
-  "ছোট পর্দায় আজকের খেলা - MZamin",
   "১০ বছরের সাজা এড়াতে ৩০ বছর পলাতক, অতঃপর গ্রেপ্তার - MZamin",
   "‘ইউরোপের রাজা’র কাছে তুলোধুনো আর্সেনাল - MZamin",
   "লালমোহনে পাঁচ অদম্য নারীকে জয়িতা সম্মাননা - MZamin",
@@ -5084,7 +5089,11 @@
   "অপহৃতদের উদ্ধারে সামরিক কৌশল কাজে লাগানোর সুপারিশ",
   "শহীদ কাদের মোল্লাসহ নেতৃবৃন্দের আত্মত্যাগ বৃথা যেতে দেব না",
   "নয়া দিগন্তের প্রকাশক শামসুল হুদার ইন্তিকাল",
-  "পর পর তৃতীয় বারের মতো আবারও Best Brand Award পেল পোলার - MZamin"
+  "পর পর তৃতীয় বারের মতো আবারও Best Brand Award পেল পোলার - MZamin",
+  "দক্ষিণ-পশ্চিমাঞ্চলের অপরাধজগতে বি কোম্পানির গ্রেনেড বাবু আতঙ্ক",
+  "বই উৎসবের আগেই বই বিক্রির অভিযোগে যশোরে তোলপাড়",
+  "শীতে শিশুদের রোগসংক্রমণ বাড়ছে",
+  "২৪তম বিসিএস প্রশাসন অ্যাসোসিয়েশনের সভাপতি শাহীনুর, সম্পাদক সাইফুল - MZamin"
  ],
  "seeded": [
   "dailysangram",
