@@ -2238,17 +2238,10 @@
   "https://dailysangram.com/bangladesh/national/kU9vGlnyekWfaUuq/",
   "https://www.mzamin.com/article/69446",
   "https://dailysangram.com/bangladesh/national/roaM8vbZHQv0raLB/",
-  "https://www.mzamin.com/article/69445"
+  "https://www.mzamin.com/article/69445",
+  "https://www.mzamin.com/article/69447"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Q0MXddNF1tnVtHx6/",
-   "time": "2026-12-05T13:25:38.027554+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/xqrjVn1wx08mt5dL/",
-   "time": "2026-12-05T13:30:44.326609+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67126",
    "time": "2026-12-05T13:35:37.579898+00:00"
@@ -4780,10 +4773,13 @@
   {
    "url": "https://www.mzamin.com/article/69445",
    "time": "2026-12-12T13:22:17.541354+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69447",
+   "time": "2026-12-12T13:30:44.965867+00:00"
   }
  ],
  "titles": [
-  "টালমাটাল ব্রাদার্সের বিপক্ষে আবাহনীর গোল উৎসব - MZamin",
   "গুম, খুন ও গায়েবি মামলার রাজনীতি বন্ধে সরকার বদ্ধপরিকর: আইনমন্ত্রী - MZamin",
   "‘স্থানীয় সরকার নির্বাচন দলীয় প্রতীকে করবে না বিএনপি’ - MZamin",
   "ফরচুনের সব ম্যাচ ঢাকায় - MZamin",
@@ -5082,7 +5078,8 @@
   "দেশের আকাশে অজ্ঞাত উড়ন্ত বস্তু, ভূপাতিত করলো বিমানবাহিনী",
   "পুঠিয়ায় জিপিএ-৫ পাওয়া ১৯৩ শিক্ষার্থীকে সংবর্ধনা - MZamin",
   "আল্লামা সাঈদীকে নিয়ে ধৃষ্টতা দেখানোর সাহস হয় কী করে নুরুল হক নুরের, প্রশ্ন এবি জুবায়েরের",
-  "বাংলাদেশের আকাশসীমায় অজ্ঞাত উড়ন্ত বস্তু, সফলভাবে ভুপাতিত করেছে বিমান বাহিনী - MZamin"
+  "বাংলাদেশের আকাশসীমায় অজ্ঞাত উড়ন্ত বস্তু, সফলভাবে ভুপাতিত করেছে বিমান বাহিনী - MZamin",
+  "শব্দ ছাড়াই ঠোঁট নাড়িয়ে মনের কথা লেখা যাবে যে হেডফোনে - MZamin"
  ],
  "seeded": [
   "dailysangram",
