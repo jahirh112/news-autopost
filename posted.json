@@ -2212,37 +2212,14 @@
   "https://www.mzamin.com/article/69429",
   "https://www.mzamin.com/article/69431",
   "https://www.mzamin.com/article/69430",
-  "https://www.mzamin.com/article/69432"
+  "https://www.mzamin.com/article/69432",
+  "https://www.mzamin.com/article/69434",
+  "https://www.mzamin.com/article/69433",
+  "https://dailysangram.com/bangladesh/politics/ciuG2R6rwEiolFD7/",
+  "https://dailysangram.com/bangladesh/politics/eOSJrjLW1spQ7zDJ/",
+  "https://dailysangram.com/bangladesh/politics/06snPNMB7iOWPhjO/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/0ZEcBRESUxrc9nBG/",
-   "time": "2026-12-05T11:40:41.134090+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67110",
-   "time": "2026-12-05T11:45:37.269550+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67111",
-   "time": "2026-12-05T11:45:50.704350+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/58BXqDKRU0WQWqSz/",
-   "time": "2026-12-05T11:45:59.675190+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67109",
-   "time": "2026-12-05T11:46:11.535614+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67112",
-   "time": "2026-12-05T11:50:38.153271+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67113",
-   "time": "2026-12-05T11:50:51.060633+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67114",
    "time": "2026-12-05T12:00:46.166136+00:00"
@@ -4790,11 +4767,17 @@
   {
    "url": "https://www.mzamin.com/article/69432",
    "time": "2026-12-12T11:30:44.341264+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69434",
+   "time": "2026-12-12T11:50:41.357836+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69433",
+   "time": "2026-12-12T11:50:55.527281+00:00"
   }
  ],
  "titles": [
-  "ঝিনাইদহে আন্তর্জাতিক মানবাধিকার দিবস উদযাপন",
-  "রাষ্ট্রের সার্বভৌত্ব রক্ষার চেষ্টা করা আমাদের ইমানি দায়িত্ব  -শিবির সভাপতি",
   "কেরানীগঞ্জে দুর্নীতিবিরোধী দিবস পালিত - MZamin",
   "ট্রাম্পকে পাশ কাটিয়ে ভারতের দ্বারস্থ কানাডা, মোদির শর্ত ১০০ বিলিয়ন ডলার - MZamin",
   "ফিরতি আঘাত কতটা নিতে পারবেন - MZamin",
@@ -5092,7 +5075,9 @@
   "কৃষক বাঁচলে বাংলাদেশ বাঁচবে: দুলু - MZamin",
   "আইজেনকোটকে হোয়াইট হাউসে আমন্ত্রণ ট্রাম্পের - MZamin",
   "গঙ্গা চুক্তি: শেখ মুজিবের ৪১ দিন আর হাসিনার ৩০ বছর, দুটোই দিল্লির স্বার্থে: রাশেদ প্রধান - MZamin",
-  "চট্টগ্রামে জাপানের অনারারি কনসাল ইসরাফিল খসরু’র সংবর্ধনা অনুষ্ঠিত - MZamin"
+  "চট্টগ্রামে জাপানের অনারারি কনসাল ইসরাফিল খসরু’র সংবর্ধনা অনুষ্ঠিত - MZamin",
+  "ইয়েমেনে হুতি পরিচালিত কারাগারে বিমান হামলায় নিহত বেড়ে ৪১ - MZamin",
+  "ক্রিস্টাল প্যালেসের বিপক্ষে মাঠে ফিরতে পারেন রাশফোর্ড - MZamin"
  ],
  "seeded": [
   "dailysangram",
