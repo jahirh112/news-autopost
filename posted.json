@@ -2164,7 +2164,10 @@
   "https://dailysangram.com/bangladesh/country-news/9l4Hbtxqdbn7/",
   "https://dailysangram.com/bangladesh/country-news/A0svpB8LxTfd/",
   "https://dailysangram.com/bangladesh/country-news/5DzDgUwmxOKp/",
-  "https://www.mzamin.com/article/69400"
+  "https://www.mzamin.com/article/69400",
+  "https://dailysangram.com/bangladesh/nGl1c6zLZ9Ol/",
+  "https://www.mzamin.com/article/69401",
+  "https://dailysangram.com/bangladesh/country-news/7poqCW2RE30q/"
  ],
  "posts": [
   {
@@ -4682,12 +4685,21 @@
   {
    "url": "https://www.mzamin.com/article/69400",
    "time": "2026-12-12T06:31:22.605962+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/nGl1c6zLZ9Ol/",
+   "time": "2026-12-12T06:40:43.705756+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69401",
+   "time": "2026-12-12T06:40:53.826176+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/7poqCW2RE30q/",
+   "time": "2026-12-12T06:41:07.732099+00:00"
   }
  ],
  "titles": [
-  "মুক্তিযুদ্ধের স্মৃতিস্তম্ভ ও ঐতিহাসিক নথি সংরক্ষণে হাইকোর্টে রিট - MZamin",
-  "পদ হারাচ্ছেন ৬৭ বীমা কোম্পানির সিএফও, ডিসেম্বরের মধ্যে নতুন নিয়োগের নির্দেশ - MZamin",
-  "জেনসেন হুয়াংয়ের বার্ষিক বেতন কমিয়ে ১ ডলার করল এনভিডিয়া, হতে পারে আরও শাস্তি - MZamin",
   "সিরাজগঞ্জে ছোট ভাইয়ের নামে বড় ভাইয়ের চাকরি বাবা-ছেলের কারাদণ্ড - MZamin",
   "‘বাংলাদেশের সরকার নয়, জনগণের কথা ভাবুন’, গঙ্গা চুক্তি নিয়ে ভারতের সাবেক প্রধানমন্ত্রী - MZamin",
   "ভারতের লাদাখের পার্বত্য পরিষদ নির্বাচনে বিজেপি’র শোচনীয় পরাজয়, বিপুলভাবে জয়ী কংগ্রেস - MZamin",
@@ -4984,7 +4996,10 @@
   "শীতের সবজি বাজারে অস্বস্তি, পকেটে টান সাধারণ মানুষের",
   "চট্টগ্রাম মহানগর জামায়াতের বিক্ষোভ",
   "ভূরুঙ্গামারীতে জামায়াতের সহযোগী ও কর্মী সম্মেলন",
-  "মারা গেছেন অভিনেতা ফাইয়াজ আহমেদ ববি - MZamin"
+  "মারা গেছেন অভিনেতা ফাইয়াজ আহমেদ ববি - MZamin",
+  "জিম্মিদের মুক্তিতে কেএনএফের সাথে আবারো যোগাযোগ বম কাউন্সিলের",
+  "আবারো বড় ব্যবধানে হার বাংলাদেশের, সিরিজ নিউজিল্যান্ডের - MZamin",
+  "পারিবারিক শাসনে অভিমান, গাজীপুর ছেড়ে রংপুরে তিন কিশোরী"
  ],
  "seeded": [
   "dailysangram",
