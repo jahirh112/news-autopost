@@ -2180,7 +2180,9 @@
   "https://www.mzamin.com/article/69408",
   "https://www.mzamin.com/article/69409",
   "https://dailysangram.com/bangladesh/country-news/BLnVH6F1QPGU/",
-  "https://dailysangram.com/bangladesh/politics/XBnvnSa2HcfV/"
+  "https://dailysangram.com/bangladesh/politics/XBnvnSa2HcfV/",
+  "https://dailysangram.com/bangladesh/country-news/WuPUgcr7g5na/",
+  "https://www.mzamin.com/article/69410"
  ],
  "posts": [
   {
@@ -4714,11 +4716,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/BLnVH6F1QPGU/",
    "time": "2026-12-12T08:20:40.745327+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/WuPUgcr7g5na/",
+   "time": "2026-12-12T08:30:47.955201+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69410",
+   "time": "2026-12-12T08:30:58.575889+00:00"
   }
  ],
  "titles": [
-  "তুরস্কে রপ্তানি বেড়েছে রেকর্ড ৬৯ শতাংশ - MZamin",
-  "দুদকের কমিশনার সেজে প্রতারণা, সোয়া ৬ লাখ টাকার চেইনসহ গ্রেপ্তার ১ - MZamin",
   "পাকিস্তানে আইএসআই স্থাপনায় হামলায় হতাহত ২৪, দাবি আফগানিস্তানের - MZamin",
   "শেখ হাসিনার প্রত্যাবর্তনের গুঞ্জনে সীমান্তে উত্তেজনা॥ পাহারায় বিএনপি-জামায়াত",
   "উদ্বোধনী ম্যাচে ভারতের কাছে হার বাংলাদেশের - MZamin",
@@ -5016,7 +5024,9 @@
   "ওসমান হাদির খুনিদেরকে দেশে ফিরিয়ে আনতে সরকারের আন্তরিকতা আছে - MZamin",
   "স্বাধীনতা-সার্বভৌমত্বের দিকে কেউ কুদৃষ্টি দিলে কোনোভাবেই মেনে নেয়া হবে না: আইনমন্ত্রী - MZamin",
   "আল নাসরে বছরে ৬ কোটি টাকা পেতে পারেন রোনালদোপুত্র - MZamin",
-  "গুরুদাসপুরে মরুভূমির দুম্বা পালনে ভাগ্যবদল দুই ভাইয়ের"
+  "গুরুদাসপুরে মরুভূমির দুম্বা পালনে ভাগ্যবদল দুই ভাইয়ের",
+  "কুড়িগ্রামে বিল্ডিং ডিজাইন এন্ড কনসালটেন্সির পক্ষ থেকে ফুলেল শুভেচ্ছা",
+  "হাসপাতালে ভর্তি খন্দকার মোশাররফ - MZamin"
  ],
  "seeded": [
   "dailysangram",
