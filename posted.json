@@ -2182,17 +2182,13 @@
   "https://dailysangram.com/bangladesh/country-news/BLnVH6F1QPGU/",
   "https://dailysangram.com/bangladesh/politics/XBnvnSa2HcfV/",
   "https://dailysangram.com/bangladesh/country-news/WuPUgcr7g5na/",
-  "https://www.mzamin.com/article/69410"
+  "https://www.mzamin.com/article/69410",
+  "https://dailysangram.com/bangladesh/Lq2Uvpgr9RhU/",
+  "https://www.mzamin.com/article/69413",
+  "https://www.mzamin.com/article/69412",
+  "https://www.mzamin.com/article/69411"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/BKFfw9b4H1A9/",
-   "time": "2026-12-05T08:40:44.421488+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/pqAZxhOexMpx/",
-   "time": "2026-12-05T08:40:58.433076+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67097",
    "time": "2026-12-05T09:15:33.255882+00:00"
@@ -4724,13 +4720,25 @@
   {
    "url": "https://www.mzamin.com/article/69410",
    "time": "2026-12-12T08:30:58.575889+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/Lq2Uvpgr9RhU/",
+   "time": "2026-12-12T08:58:38.404597+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69413",
+   "time": "2026-12-12T08:58:47.760282+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69412",
+   "time": "2026-12-12T08:58:57.240624+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69411",
+   "time": "2026-12-12T08:59:06.485744+00:00"
   }
  ],
  "titles": [
-  "পাকিস্তানে আইএসআই স্থাপনায় হামলায় হতাহত ২৪, দাবি আফগানিস্তানের - MZamin",
-  "শেখ হাসিনার প্রত্যাবর্তনের গুঞ্জনে সীমান্তে উত্তেজনা॥ পাহারায় বিএনপি-জামায়াত",
-  "উদ্বোধনী ম্যাচে ভারতের কাছে হার বাংলাদেশের - MZamin",
-  "সরকারি উন্নয়ন তহবিলের অর্থ প্রকৃত উপকারভোগীদের কাছে পৌঁছাতে হবে: এটিএম আজহার এমপি",
   "নেতানিয়াহুর দীর্ঘ শাসনের অবসান কালই? - MZamin",
   "অভিষেকে সেঞ্চুরি পেলেন অস্ট্রেলিয়ার ক্লেটন - MZamin",
   "কেএনএফের হাতে জিম্মি তিনজন উদ্ধার হয়নি ৬ দিনেও - MZamin",
@@ -5026,7 +5034,11 @@
   "আল নাসরে বছরে ৬ কোটি টাকা পেতে পারেন রোনালদোপুত্র - MZamin",
   "গুরুদাসপুরে মরুভূমির দুম্বা পালনে ভাগ্যবদল দুই ভাইয়ের",
   "কুড়িগ্রামে বিল্ডিং ডিজাইন এন্ড কনসালটেন্সির পক্ষ থেকে ফুলেল শুভেচ্ছা",
-  "হাসপাতালে ভর্তি খন্দকার মোশাররফ - MZamin"
+  "হাসপাতালে ভর্তি খন্দকার মোশাররফ - MZamin",
+  "শিক্ষার্থীরা দমনমূলক শাসন থেকে জাতিকে মুক্ত করেছেন",
+  "ভয়াবহ বিস্ফোরণে তছনছ সার্বিয়ার জনপদ, আহত ৭০০, নিহত কয়েকজন - MZamin",
+  "গণভোটের রায় উপেক্ষা করলে সরকারকে পরিণতি ভোগ করতে হবে - MZamin",
+  "ক্ষমতাসীন দলকে যারা ‘ওন’ করেন, তাদের সরকারি প্রতিষ্ঠানে দায়িত্ব দেওয়া উচিত: শাহে আলম - MZamin"
  ],
  "seeded": [
   "dailysangram",
