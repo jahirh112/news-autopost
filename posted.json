@@ -2224,13 +2224,10 @@
   "https://dailysangram.com/bangladesh/education-campus/1a433h9Q1ltOgzH4/",
   "https://www.mzamin.com/article/69435",
   "https://dailysangram.com/bangladesh/country-news/qmXn7m3b18OcuKeL/",
-  "https://dailysangram.com/bangladesh/accidents/UPaxPMIQGCsnNYOB/"
+  "https://dailysangram.com/bangladesh/accidents/UPaxPMIQGCsnNYOB/",
+  "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67118",
-   "time": "2026-12-05T12:30:44.236170+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/immigrants/MuF3V5PIEgDPcAtp/",
    "time": "2026-12-05T12:35:40.677172+00:00"
@@ -4778,10 +4775,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/accidents/UPaxPMIQGCsnNYOB/",
    "time": "2026-12-12T12:20:32.994880+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/",
+   "time": "2026-12-12T12:30:41.025455+00:00"
   }
  ],
  "titles": [
-  "বিপর্যস্ত আকাশপথ, জাপানজুড়ে একের পর এক ফ্লাইট বাতিল - MZamin",
   "বাংলাদেশের আকাশসীমায় ৯ ভারতীয় ড্রোনের অনুপ্রবেশ নিয়ে যা বললো জাতিসংঘ",
   "ফিক্সিং কাণ্ডে অভিযুক্তদের দেশত্যাগে নিষেধাজ্ঞার উদ্যোগ - MZamin",
   "কয়েকটি ট্রেনে ফিরছে কার্ডের টিকিট - MZamin",
@@ -5080,7 +5080,8 @@
   "ক্লাসে না ফিরলে শিক্ষকদের বিরুদ্ধে আইনগত ব্যবস্থা: শিক্ষামন্ত্রী",
   "পুলিশ ও সাংবাদিক একই লক্ষ্য নিয়ে কাজ করে : ঢাকা রেঞ্জ ডিআইজি - MZamin",
   "দিনাজপুরে দেশব্যাপী সন্ত্রাস ও নৈরাজ্যের প্রতিবাদে শিক্ষক-কর্মচারী ঐক্যজোটের বিক্ষোভ সমাবেশ ও মিছিল",
-  "আকস্মিক ভাঙনে তীব্র ঝুঁকিতে কাঁচকোল স্লুইস গেট, বাজার ও বসতবাড়ি"
+  "আকস্মিক ভাঙনে তীব্র ঝুঁকিতে কাঁচকোল স্লুইস গেট, বাজার ও বসতবাড়ি",
+  "বিএনপির ভাইস চেয়ারম্যান রাবেয়া চৌধুরী ইন্তেকাল, বিএনপি-জামায়াত নেতৃবৃন্দের শোক"
  ],
  "seeded": [
   "dailysangram",
