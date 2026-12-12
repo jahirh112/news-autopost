@@ -48,4 +48,20 @@ jobs:
           git config user.name "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
           git add posted.json || true
-          git diff --cached --quiet || (git commit -m "update state" && git push)
+          if git diff --cached --quiet; then
+            echo "নতুন কিছু সেভ করার নেই"
+            exit 0
+          fi
+          git commit -m "update state"
+          # রান চলাকালে রিপোজিটরিতে অন্য কমিট এলে (আপনার ফাইল বদল বা অন্য রান) পুশ আটকে যায়।
+          # তাই আগে সর্বশেষটা নামিয়ে তার ওপর বসিয়ে আবার পুশ করা হয়।
+          for i in 1 2 3 4; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "সেভ হয়েছে"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 3))
+          done
+          echo "state সেভ করা যায়নি"
+          exit 1
