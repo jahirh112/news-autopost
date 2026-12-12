@@ -2250,7 +2250,10 @@
   "https://dailysangram.com/bangladesh/country-news/uSjbx0PSsX9kA1nt/",
   "https://www.mzamin.com/article/69669",
   "https://dailysangram.com/bangladesh/crime/UX66h0SbyxijFyvs/",
-  "https://dailysangram.com/bangladesh/politics/h0S0XpPUFRuSRES6/"
+  "https://dailysangram.com/bangladesh/politics/h0S0XpPUFRuSRES6/",
+  "https://dailysangram.com/bangladesh/national/Vh3VOB1Tv3f0TeFi/",
+  "https://dailysangram.com/bangladesh/country-news/XK67LTC1DnPOvtYj/",
+  "https://dailysangram.com/bangladesh/politics/N4ZquF5LopOXjWQk/"
  ],
  "posts": [
   {
@@ -4744,11 +4747,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/UX66h0SbyxijFyvs/",
    "time": "2026-12-12T15:10:50.064834+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/Vh3VOB1Tv3f0TeFi/",
+   "time": "2026-12-12T15:20:40.877539+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/XK67LTC1DnPOvtYj/",
+   "time": "2026-12-12T15:20:53.956096+00:00"
   }
  ],
  "titles": [
-  "মাগুরায় অনলাইন প্রতারণা চক্রের পাঁচ সদস্য গ্রেপ্তার - MZamin",
-  "আমের খানসহ চারজনের দেশত্যাগে নিষেধাজ্ঞা - MZamin",
   "আলোচনার নামে বেশি সময়ক্ষেপণ করা হবে না - MZamin",
   "মোহামেডান-সিটি’র দ্বৈরথ আজ - MZamin",
   "পানি যেন সংঘাতের উৎস না হয় - MZamin",
@@ -5046,7 +5055,9 @@
   "সরকার সৃজনশীল অর্থনীতিকে বিকশিত করতে অঙ্গীকারাবদ্ধ: প্রধানমন্ত্রী - MZamin",
   "শাহবাগে বিশ্বের নিকৃষ্টতম মব করে মৃত্যুদণ্ডের ব্যবস্থা করা হয়, তারাই খুনের উসকানিদাতা",
   "যশোরের পুটখালী সীমান্তে নৈরাজ্য ও অগ্নিসন্ত্রাসের বিরুদ্ধে জামায়াতের বিশাল জনসভা",
-  "অনিয়মের সংবাদ প্রকাশের পর সাংবাদিককে ফাঁসানোর অভিযোগ"
+  "অনিয়মের সংবাদ প্রকাশের পর সাংবাদিককে ফাঁসানোর অভিযোগ",
+  "গঙ্গা পানি বণ্টন চুক্তি নবায়নে কার্যকর উদ্যোগ গ্রহণের দাবি জানিয়েছেন বিরোধীদলীয় নেতা",
+  "ঝিনাইদহে সোহেলের পিঠার দোকানে ভিড়"
  ],
  "seeded": [
   "dailysangram",
