@@ -2203,17 +2203,11 @@
   "https://www.mzamin.com/article/69423",
   "https://dailysangram.com/bangladesh/country-news/7cMh6DlrnhmUq5qC/",
   "https://dailysangram.com/bangladesh/crime/bC61KgYzGVu7kMqK/",
-  "https://www.mzamin.com/article/69425"
+  "https://www.mzamin.com/article/69425",
+  "https://dailysangram.com/bangladesh/crime/4jmVwyDXyV58ygVQ/",
+  "https://dailysangram.com/bangladesh/country-news/lgFZ9v5SgY8CHjN0/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/l8PT0lJ59Zsya6UP/",
-   "time": "2026-12-05T10:40:42.517726+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67105",
-   "time": "2026-12-05T10:40:56.879404+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67106",
    "time": "2026-12-05T10:45:40.845759+00:00"
@@ -4769,11 +4763,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/bC61KgYzGVu7kMqK/",
    "time": "2026-12-12T10:30:53.226143+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/4jmVwyDXyV58ygVQ/",
+   "time": "2026-12-12T10:40:45.512797+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/lgFZ9v5SgY8CHjN0/",
+   "time": "2026-12-12T10:40:59.680350+00:00"
   }
  ],
  "titles": [
-  "দুর্নীতি প্রতিরোধে আগে নিজেকে, পরিবার ও দপ্তরকে বদলাতে হবে - MZamin",
-  "গুম ও বিচারবহির্ভূত হত্যার জন্য শেখ হাসিনা ও তার লোকজন দায়ী  ---স্পিকার",
   "কুমিল্লায় হিউম্যান রাইটস ফাউন্ডেশনের মানবাধিকার দিবসের র‌্যালি ও আলোচনা সভা",
   "পুতিনের বিদায়, বিশ্ব অর্থনীতিতে ধস-২০২৭ নিয়ে বাবা ভাঙ্গার চাঞ্চল্যকর পূর্বাভাস - MZamin",
   "১২ নারীসহ বিলাসবহুল হোটেলে চেলসির দুই তারকা, পুলিশ ডাকল কর্তৃপক্ষ! - MZamin",
@@ -5071,7 +5071,9 @@
   "পঞ্চগড়ে ট্রেনে কাটা পড়ে মানসিক ভারসাম্যহীন বৃদ্ধের মৃত্যু - MZamin",
   "অ্যাটর্নি জেনারেলের বক্তব্য যে কারণে বিশ্লেষণ করা জরুরি - MZamin",
   "হাম উপসর্গে আরও ৫ মৃত্যু - MZamin",
-  "দক্ষিণ-পশ্চিমাঞ্চলে ‘বি কোম্পানি’ ও গ্রেনেড বাবুর আতঙ্ক, স্বাভাবিক মৃত্যুর নিশ্চয়তা চায় মানুষ"
+  "দক্ষিণ-পশ্চিমাঞ্চলে ‘বি কোম্পানি’ ও গ্রেনেড বাবুর আতঙ্ক, স্বাভাবিক মৃত্যুর নিশ্চয়তা চায় মানুষ",
+  "গাজীপুরে যুবলীগের চার নেতাকর্মী গ্রেফতার",
+  "খুলনা-পাইকগাছা- কয়রা রুটে অনির্দিষ্টকালের পরিবহন ধর্মঘট, চরম ভোগান্তিতে যাত্রীরা"
  ],
  "seeded": [
   "dailysangram",
