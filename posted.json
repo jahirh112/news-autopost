@@ -2228,17 +2228,11 @@
   "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/",
   "https://dailysangram.com/bangladesh/crime/dmNCo2iOACfOzTTb/",
   "https://www.mzamin.com/article/69437",
-  "https://www.mzamin.com/article/69436"
+  "https://www.mzamin.com/article/69436",
+  "https://dailysangram.com/bangladesh/national/J5L7vTjeJ7OK6sct/",
+  "https://www.mzamin.com/article/69438"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67120",
-   "time": "2026-12-05T12:41:11.563032+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67122",
-   "time": "2026-12-05T12:50:42.840610+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/87G3TtbZv0hmvR0A/",
    "time": "2026-12-05T12:55:43.212805+00:00"
@@ -4778,11 +4772,17 @@
   {
    "url": "https://www.mzamin.com/article/69436",
    "time": "2026-12-12T12:40:57.237231+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/J5L7vTjeJ7OK6sct/",
+   "time": "2026-12-12T12:50:44.918087+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69438",
+   "time": "2026-12-12T12:50:57.110845+00:00"
   }
  ],
  "titles": [
-  "আন্তর্জাতিক বিজ্ঞান অলিম্পিয়াডে অংশ নিতে ইন্দোনেশিয়ায় তা’মীরুল মিল্লাত টঙ্গীর তিন শিক্ষার্থী",
-  "পতনের আগেই বড় ধাক্কা খেলেন নেতানিয়াহু - MZamin",
   "চক্রের হোতাদের ধরতে সিআইডি এনএসআইয়ের সহায়তা, নজরদারি বাড়বে স্টেডিয়ামেও - MZamin",
   "গাজীপুর থেকে বাসে রংপুরের পথে তিন কিশোরী ॥ খুঁজছে পুলিশ",
   "পাকিস্তানে খনিতে হামলায় নিহত ৯",
@@ -5080,7 +5080,9 @@
   "বিএনপির ভাইস চেয়ারম্যান রাবেয়া চৌধুরী ইন্তেকাল, বিএনপি-জামায়াত নেতৃবৃন্দের শোক",
   "হাটহাজারীতে ৪১ শতক সরকারি জমি দখলের চেষ্টা, আইনগত ব্যবস্থার হুঁশিয়ারি ইউএনওর",
   "দুদিনে নিহত ১৩, মায়ের মৃত্যুর পর জন্ম নিল নবজাতক - MZamin",
-  "আওয়ামী লীগ ছাড়া কেউ দিল্লির কাছে মাথা নত করে না: রিজভী - MZamin"
+  "আওয়ামী লীগ ছাড়া কেউ দিল্লির কাছে মাথা নত করে না: রিজভী - MZamin",
+  "জিম্মিদের মুক্তির বিষয়ে আশার আলো দেখছেন মধ্যস্থতাকারীরা",
+  "আগামী ডিসেম্বরের মধ্যে সড়ক নিরাপত্তা আইন প্রণয়নের উদ্যোগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
