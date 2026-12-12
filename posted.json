@@ -2217,13 +2217,12 @@
   "https://www.mzamin.com/article/69433",
   "https://dailysangram.com/bangladesh/politics/ciuG2R6rwEiolFD7/",
   "https://dailysangram.com/bangladesh/politics/eOSJrjLW1spQ7zDJ/",
-  "https://dailysangram.com/bangladesh/politics/06snPNMB7iOWPhjO/"
+  "https://dailysangram.com/bangladesh/politics/06snPNMB7iOWPhjO/",
+  "https://dailysangram.com/bangladesh/capital/BfsJn1DFtMBFIDqL/",
+  "https://dailysangram.com/bangladesh/politics/ZA0vBCqHa3ziFnNm/",
+  "https://dailysangram.com/bangladesh/politics/whKRbua7TA6zF5Pa/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67114",
-   "time": "2026-12-05T12:00:46.166136+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67116",
    "time": "2026-12-05T12:01:01.600569+00:00"
@@ -4775,10 +4774,13 @@
   {
    "url": "https://www.mzamin.com/article/69433",
    "time": "2026-12-12T11:50:55.527281+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/BfsJn1DFtMBFIDqL/",
+   "time": "2026-12-12T12:00:51.412227+00:00"
   }
  ],
  "titles": [
-  "কেরানীগঞ্জে দুর্নীতিবিরোধী দিবস পালিত - MZamin",
   "ট্রাম্পকে পাশ কাটিয়ে ভারতের দ্বারস্থ কানাডা, মোদির শর্ত ১০০ বিলিয়ন ডলার - MZamin",
   "ফিরতি আঘাত কতটা নিতে পারবেন - MZamin",
   "ফুলপুরে ভারতীয় আধিপত্যবাদের বিরুদ্ধে মানববন্ধন - MZamin",
@@ -5077,7 +5079,8 @@
   "গঙ্গা চুক্তি: শেখ মুজিবের ৪১ দিন আর হাসিনার ৩০ বছর, দুটোই দিল্লির স্বার্থে: রাশেদ প্রধান - MZamin",
   "চট্টগ্রামে জাপানের অনারারি কনসাল ইসরাফিল খসরু’র সংবর্ধনা অনুষ্ঠিত - MZamin",
   "ইয়েমেনে হুতি পরিচালিত কারাগারে বিমান হামলায় নিহত বেড়ে ৪১ - MZamin",
-  "ক্রিস্টাল প্যালেসের বিপক্ষে মাঠে ফিরতে পারেন রাশফোর্ড - MZamin"
+  "ক্রিস্টাল প্যালেসের বিপক্ষে মাঠে ফিরতে পারেন রাশফোর্ড - MZamin",
+  "বিমানবন্দর থেকে ফিরিয়ে দেয়া হলো সালমান মুক্তাদিরকে"
  ],
  "seeded": [
   "dailysangram",
