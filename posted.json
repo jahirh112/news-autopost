@@ -2245,13 +2245,12 @@
   "https://www.mzamin.com/article/69458",
   "https://www.mzamin.com/article/69459",
   "https://www.mzamin.com/article/69465",
-  "https://dailysangram.com/bangladesh/politics/kPl1Pv5VmEV72YEp/"
+  "https://dailysangram.com/bangladesh/politics/kPl1Pv5VmEV72YEp/",
+  "https://dailysangram.com/bangladesh/national/nncZjlkSGpgFewMk/",
+  "https://dailysangram.com/bangladesh/country-news/uSjbx0PSsX9kA1nt/",
+  "https://www.mzamin.com/article/69669"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67199",
-   "time": "2026-12-05T15:00:49.363506+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67392",
    "time": "2026-12-05T15:05:39.407474+00:00"
@@ -4743,11 +4742,17 @@
   {
    "url": "https://www.mzamin.com/article/69465",
    "time": "2026-12-12T14:30:43.941427+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/nncZjlkSGpgFewMk/",
+   "time": "2026-12-12T15:00:44.187422+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/uSjbx0PSsX9kA1nt/",
+   "time": "2026-12-12T15:00:59.851009+00:00"
   }
  ],
  "titles": [
-  "চকরিয়ায় আশ্রয়ণের ঘর থেকে নারীর মরদেহ উদ্ধার - MZamin",
-  "জ্যোতির ঝলকেও রক্ষা হলো না বাংলাদেশের - MZamin",
   "বিচার বিভাগে বড় রদবদল: ১১৬ বিচারককে বদলি - MZamin",
   "মাগুরায় অনলাইন প্রতারণা চক্রের পাঁচ সদস্য গ্রেপ্তার - MZamin",
   "আমের খানসহ চারজনের দেশত্যাগে নিষেধাজ্ঞা - MZamin",
@@ -5045,7 +5050,9 @@
   "রাজধানীতে এনসিপির সন্ত্রাস ও আধিপত্যবাদবিরোধী মিছিল - MZamin",
   "ভারত তাদের পদলেহনকারী সরকার বাংলাদেশে চায়: ডিএসসিসি প্রশাসক - MZamin",
   "দেশ রক্ষায় তরুণরা অতন্দ্র প্রহরীর মতো জেগে থাকবেন, প্রত্যাশা আইনমন্ত্রীর - MZamin",
-  "সরকার সৃজনশীল অর্থনীতিকে বিকশিত করতে অঙ্গীকারাবদ্ধ: প্রধানমন্ত্রী - MZamin"
+  "সরকার সৃজনশীল অর্থনীতিকে বিকশিত করতে অঙ্গীকারাবদ্ধ: প্রধানমন্ত্রী - MZamin",
+  "শাহবাগে বিশ্বের নিকৃষ্টতম মব করে মৃত্যুদণ্ডের ব্যবস্থা করা হয়, তারাই খুনের উসকানিদাতা",
+  "যশোরের পুটখালী সীমান্তে নৈরাজ্য ও অগ্নিসন্ত্রাসের বিরুদ্ধে জামায়াতের বিশাল জনসভা"
  ],
  "seeded": [
   "dailysangram",
