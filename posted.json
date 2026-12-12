@@ -2243,21 +2243,10 @@
   "https://www.mzamin.com/article/69454",
   "https://dailysangram.com/bangladesh/politics/d2Rd4h3bzjApCtmg/",
   "https://www.mzamin.com/article/69458",
-  "https://www.mzamin.com/article/69459"
+  "https://www.mzamin.com/article/69459",
+  "https://www.mzamin.com/article/69465"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/MwEKxl7h60dFTNp2/",
-   "time": "2026-12-05T14:25:38.095850+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/dCkfmdNrrdtRofk4/",
-   "time": "2026-12-05T14:25:54.283369+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/X1tci5JIwwQypih6/",
-   "time": "2026-12-05T14:30:44.276363+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67187",
    "time": "2026-12-05T14:30:53.966008+00:00"
@@ -4773,10 +4762,13 @@
   {
    "url": "https://www.mzamin.com/article/69459",
    "time": "2026-12-12T14:20:40.551521+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69465",
+   "time": "2026-12-12T14:30:43.941427+00:00"
   }
  ],
  "titles": [
-  "সাতক্ষীরার আকাশসীমায় ড্রোন নয়, ফানুস: বিজিবি - MZamin",
   "চকরিয়ায় আশ্রয়ণের ঘর থেকে নারীর মরদেহ উদ্ধার - MZamin",
   "জ্যোতির ঝলকেও রক্ষা হলো না বাংলাদেশের - MZamin",
   "বিচার বিভাগে বড় রদবদল: ১১৬ বিচারককে বদলি - MZamin",
@@ -5075,7 +5067,8 @@
   "শব্দ ছাড়াই ঠোঁট নাড়িয়ে মনের কথা লেখা যাবে যে হেডফোনে - MZamin",
   "রাজধানীতে এনসিপির সন্ত্রাস ও আধিপত্যবাদবিরোধী মিছিল - MZamin",
   "ভারত তাদের পদলেহনকারী সরকার বাংলাদেশে চায়: ডিএসসিসি প্রশাসক - MZamin",
-  "দেশ রক্ষায় তরুণরা অতন্দ্র প্রহরীর মতো জেগে থাকবেন, প্রত্যাশা আইনমন্ত্রীর - MZamin"
+  "দেশ রক্ষায় তরুণরা অতন্দ্র প্রহরীর মতো জেগে থাকবেন, প্রত্যাশা আইনমন্ত্রীর - MZamin",
+  "সরকার সৃজনশীল অর্থনীতিকে বিকশিত করতে অঙ্গীকারাবদ্ধ: প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
