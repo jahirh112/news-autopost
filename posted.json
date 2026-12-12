@@ -2273,7 +2273,11 @@
   "https://dailysangram.com/bangladesh/crime/slnCsymrPnfRYrDv/",
   "https://dailysangram.com/bangladesh/health/38zzPizluGUS61Jn/",
   "https://www.mzamin.com/article/69742",
-  "https://dailysangram.com/bangladesh/capital/Zlnt0Hm0dUKCt6BF/"
+  "https://dailysangram.com/bangladesh/capital/Zlnt0Hm0dUKCt6BF/",
+  "https://dailysangram.com/bangladesh/national/bIqMpzBJLGD4zzul/",
+  "https://dailysangram.com/bangladesh/country-news/lVY5O6HgdoqpNgJ9/",
+  "https://dailysangram.com/bangladesh/national/4vQBNfSIMkkiqogy/",
+  "https://dailysangram.com/bangladesh/national/xna8cyEthSwAnar8/"
  ],
  "posts": [
   {
@@ -4791,11 +4795,17 @@
   {
    "url": "https://www.mzamin.com/article/69742",
    "time": "2026-12-12T17:21:21.024827+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/bIqMpzBJLGD4zzul/",
+   "time": "2026-12-12T17:30:48.713372+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/lVY5O6HgdoqpNgJ9/",
+   "time": "2026-12-12T17:31:05.258714+00:00"
   }
  ],
  "titles": [
-  "১০ বছরের সাজা এড়াতে ৩০ বছর পলাতক, অতঃপর গ্রেপ্তার - MZamin",
-  "‘ইউরোপের রাজা’র কাছে তুলোধুনো আর্সেনাল - MZamin",
   "লালমোহনে পাঁচ অদম্য নারীকে জয়িতা সম্মাননা - MZamin",
   "চ্যাম্পিয়নস লীগে এক যুগ পর ‘দুঃস্বপ্ন’ ইংলিশ ক্লাবগুলোর - MZamin",
   "লালমোহনে বিনামূল্যে সার-বীজ বিতরণ কার্যক্রমের উদ্বোধন - MZamin",
@@ -5093,7 +5103,9 @@
   "দক্ষিণ-পশ্চিমাঞ্চলের অপরাধজগতে বি কোম্পানির গ্রেনেড বাবু আতঙ্ক",
   "বই উৎসবের আগেই বই বিক্রির অভিযোগে যশোরে তোলপাড়",
   "শীতে শিশুদের রোগসংক্রমণ বাড়ছে",
-  "২৪তম বিসিএস প্রশাসন অ্যাসোসিয়েশনের সভাপতি শাহীনুর, সম্পাদক সাইফুল - MZamin"
+  "২৪তম বিসিএস প্রশাসন অ্যাসোসিয়েশনের সভাপতি শাহীনুর, সম্পাদক সাইফুল - MZamin",
+  "চট্টগ্রামে প্রধানমন্ত্রীর জনসভা আজ",
+  "সখিপুরে আজহারীর মাহফিলে লাখো জনতার ঢল"
  ],
  "seeded": [
   "dailysangram",
