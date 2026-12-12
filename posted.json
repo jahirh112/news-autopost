@@ -2201,25 +2201,11 @@
   "https://www.mzamin.com/article/69421",
   "https://www.mzamin.com/article/69424",
   "https://www.mzamin.com/article/69423",
-  "https://dailysangram.com/bangladesh/country-news/7cMh6DlrnhmUq5qC/"
+  "https://dailysangram.com/bangladesh/country-news/7cMh6DlrnhmUq5qC/",
+  "https://dailysangram.com/bangladesh/crime/bC61KgYzGVu7kMqK/",
+  "https://www.mzamin.com/article/69425"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/TNjBvFtB0EC1vl4q/",
-   "time": "2026-12-05T10:25:42.256625+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67103",
-   "time": "2026-12-05T10:25:56.271060+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/zo1MH8BA5NG5uYHV/",
-   "time": "2026-12-05T10:26:11.204069+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67104",
-   "time": "2026-12-05T10:30:43.526499+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/l8PT0lJ59Zsya6UP/",
    "time": "2026-12-05T10:40:42.517726+00:00"
@@ -4779,10 +4765,13 @@
   {
    "url": "https://www.mzamin.com/article/69423",
    "time": "2026-12-12T10:21:09.826044+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/bC61KgYzGVu7kMqK/",
+   "time": "2026-12-12T10:30:53.226143+00:00"
   }
  ],
  "titles": [
-  "তারেক রহমানের বিরুদ্ধে মামলা করা আওয়ামী লীগ নেতা মনির ছেলেসহ গ্রেপ্তার - MZamin",
   "দুর্নীতি প্রতিরোধে আগে নিজেকে, পরিবার ও দপ্তরকে বদলাতে হবে - MZamin",
   "গুম ও বিচারবহির্ভূত হত্যার জন্য শেখ হাসিনা ও তার লোকজন দায়ী  ---স্পিকার",
   "কুমিল্লায় হিউম্যান রাইটস ফাউন্ডেশনের মানবাধিকার দিবসের র‌্যালি ও আলোচনা সভা",
@@ -5081,7 +5070,8 @@
   "শিক্ষার্থীদের অর্জিত জ্ঞানকে দারিদ্র্য, অজ্ঞতা ও অন্যায় প্রতিরোধে কাজে লাগানোর আহ্বান প্রেসিডেন্টের - MZamin",
   "পঞ্চগড়ে ট্রেনে কাটা পড়ে মানসিক ভারসাম্যহীন বৃদ্ধের মৃত্যু - MZamin",
   "অ্যাটর্নি জেনারেলের বক্তব্য যে কারণে বিশ্লেষণ করা জরুরি - MZamin",
-  "হাম উপসর্গে আরও ৫ মৃত্যু - MZamin"
+  "হাম উপসর্গে আরও ৫ মৃত্যু - MZamin",
+  "দক্ষিণ-পশ্চিমাঞ্চলে ‘বি কোম্পানি’ ও গ্রেনেড বাবুর আতঙ্ক, স্বাভাবিক মৃত্যুর নিশ্চয়তা চায় মানুষ"
  ],
  "seeded": [
   "dailysangram",
