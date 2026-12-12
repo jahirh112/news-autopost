@@ -2191,13 +2191,12 @@
   "https://www.mzamin.com/article/69416",
   "https://www.mzamin.com/article/69415",
   "https://www.mzamin.com/article/69417",
-  "https://dailysangram.com/bangladesh/politics/5L6KvGK0I2Sz/"
+  "https://dailysangram.com/bangladesh/politics/5L6KvGK0I2Sz/",
+  "https://www.mzamin.com/article/69418",
+  "https://dailysangram.com/bangladesh/country-news/NFuTooR4UvuZtKVe/",
+  "https://dailysangram.com/bangladesh/education-campus/1GgAJLsf8nOaRVEC/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67102",
-   "time": "2026-12-05T09:50:43.013804+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/TNjBvFtB0EC1vl4q/",
    "time": "2026-12-05T10:25:42.256625+00:00"
@@ -4737,12 +4736,21 @@
   {
    "url": "https://www.mzamin.com/article/69417",
    "time": "2026-12-12T09:30:52.635816+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69418",
+   "time": "2026-12-12T10:00:50.930946+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/NFuTooR4UvuZtKVe/",
+   "time": "2026-12-12T10:01:04.222479+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/1GgAJLsf8nOaRVEC/",
+   "time": "2026-12-12T10:01:15.753785+00:00"
   }
  ],
  "titles": [
-  "‘অজেয়’ আর্সেনালের কাছে প্রতিশোধ নিতে নামছে রিয়াল - MZamin",
-  "বর্জ্য থেকে ১৬৩ মেগাওয়াট বিদ্যুৎ উৎপাদন করার প্রক্রিয়া শুরু",
-  "শীতের আমেজে আসছে রমজান, রোজা শুরুর সম্ভাব্য তারিখ ঘোষণা আমিরাতের - MZamin",
   "খুলনায় অধিকার’র মানববন্ধনে মানবাধিকার লঙ্ঘনের বিরুদ্ধে ঐক্যবদ্ধ আন্দোলনের আহ্বান",
   "স্বাস্থ্যসেবায় ইতিবাচক পরিবর্তনে সরকার-গণমাধ্যমকে একসঙ্গে কাজ করতে হবে: ডা. জুবাইদা - MZamin",
   "গ্যাস ও প্রাকৃতিক সম্পদ থাকা সত্ত্বেও শিল্পায়নে পিছিয়ে সিলেট - MZamin",
@@ -5039,7 +5047,10 @@
   "খনি ঘিরে স্বপ্নভঙ্গ, বিপাকে পাকিস্তান - MZamin",
   "৫০ হাজার কোটি টাকার চুক্তিতে যুক্তরাষ্ট্রে দুই বিশ্বকাপের সম্প্রচার স্বত্ব নেটফ্লিক্সের - MZamin",
   "কেএনএফের হাতে জিম্মিদের উদ্ধারে আলোচনায় অগ্রগতি, মুক্তি দেয়ার মনোভাব ইতিবাচক - MZamin",
-  "টাঙ্গাইলে দুই বাসে অগ্নিসংযোগ, অল্পের জন্য প্রাণে রক্ষা চালক ও হেলপারের - MZamin"
+  "টাঙ্গাইলে দুই বাসে অগ্নিসংযোগ, অল্পের জন্য প্রাণে রক্ষা চালক ও হেলপারের - MZamin",
+  "সকল অরাজকতার বিরুদ্ধে বিএনপি নেতাকর্মীরা সব সময় সজাগ আছে : দুলু - MZamin",
+  "সুন্দরবনে শিকারীদের পাতা ৪৫টি ফাঁদ অপসারণ",
+  "চট্টগ্রামে জাতীয় বিশ্ববিদ্যালয়ের আন্তকলেজ ক্রীড়া প্রতিযোগিতা শুরু"
  ],
  "seeded": [
   "dailysangram",
