@@ -2291,89 +2291,23 @@
   "https://www.mzamin.com/article/69711",
   "https://www.mzamin.com/article/69705",
   "https://www.mzamin.com/article/69712",
-  "https://www.mzamin.com/article/69665"
+  "https://www.mzamin.com/article/69665",
+  "https://www.mzamin.com/article/69664",
+  "https://www.mzamin.com/article/69710",
+  "https://www.mzamin.com/article/69701",
+  "https://www.mzamin.com/article/69663",
+  "https://www.mzamin.com/article/69662",
+  "https://www.mzamin.com/article/69688",
+  "https://www.mzamin.com/article/69698",
+  "https://www.mzamin.com/article/69687",
+  "https://www.mzamin.com/article/69695",
+  "https://www.mzamin.com/article/69660",
+  "https://www.mzamin.com/article/69702",
+  "https://www.mzamin.com/article/69708",
+  "https://www.mzamin.com/article/69700",
+  "https://www.mzamin.com/article/69661"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67383",
-   "time": "2026-12-05T18:05:38.657032+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67186",
-   "time": "2026-12-05T18:05:51.779430+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67172",
-   "time": "2026-12-05T18:06:03.836451+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67185",
-   "time": "2026-12-05T18:06:15.484541+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67171",
-   "time": "2026-12-05T18:06:29.131594+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67184",
-   "time": "2026-12-05T18:06:41.827203+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67170",
-   "time": "2026-12-05T18:06:55.042137+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67183",
-   "time": "2026-12-05T18:07:07.137611+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67169",
-   "time": "2026-12-05T18:07:34.022337+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67182",
-   "time": "2026-12-05T18:07:46.651328+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67181",
-   "time": "2026-12-05T18:10:09.873723+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67180",
-   "time": "2026-12-05T18:10:19.249943+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67179",
-   "time": "2026-12-05T18:10:30.355952+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67178",
-   "time": "2026-12-05T18:10:41.577567+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67177",
-   "time": "2026-12-05T18:10:51.634167+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67176",
-   "time": "2026-12-05T18:11:01.593697+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67175",
-   "time": "2026-12-05T18:11:11.364718+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67173",
-   "time": "2026-12-05T18:11:21.249987+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67168",
-   "time": "2026-12-05T18:11:30.981967+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67167",
-   "time": "2026-12-05T18:11:43.517297+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67165",
    "time": "2026-12-05T18:15:47.785929+00:00"
@@ -4817,19 +4751,49 @@
   {
    "url": "https://www.mzamin.com/article/69711",
    "time": "2026-12-12T18:02:45.327453+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69664",
+   "time": "2026-12-12T18:10:42.086603+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69710",
+   "time": "2026-12-12T18:10:57.150887+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69701",
+   "time": "2026-12-12T18:11:09.796474+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69663",
+   "time": "2026-12-12T18:11:27.961341+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69662",
+   "time": "2026-12-12T18:11:41.363094+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69688",
+   "time": "2026-12-12T18:11:55.224911+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69698",
+   "time": "2026-12-12T18:12:06.928979+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69687",
+   "time": "2026-12-12T18:12:20.640039+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69695",
+   "time": "2026-12-12T18:12:31.500665+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69660",
+   "time": "2026-12-12T18:12:44.353988+00:00"
   }
  ],
  "titles": [
-  "প্রতিবন্ধী কিশোরী অন্তঃসত্ত্বার ঘটনায় মামলা - MZamin",
-  "জাবিপ্রবিতে দুই বিভাগের শিক্ষার্থীদের সংঘর্ষ, আহত ২ - MZamin",
-  "সিলেট সীমান্তে ফের অস্ত্র ও বিস্ফোরকের চালান আটক - MZamin",
-  "মেয়ের বাড়ি বেড়াতে এসে ভারতীয় নাগরিকের মৃত্যু - MZamin",
-  "ভৈরবে অবৈধ গ্যাস সংযোগ বিচ্ছিন্ন, ৩ জনের জরিমানা - MZamin",
-  "রংপুরে মেলার নামে হাউজি ও জুয়া বন্ধে স্মারকলিপি - MZamin",
-  "সড়ক দুর্ঘটনায় মোটরসাইকেল আরোহী নিহত - MZamin",
-  "ময়মনসিংহে ট্রাকের ধাক্কায় প্রাণ গেল আইনজীবী দম্পতির - MZamin",
-  "দিনাজপুর জেলা আইনজীবী সমিতিতে ডিজিটাল ওকালতনামা ও জামিননামা সেবার উদ্বোধন",
-  "দূষণের ঝুঁকিতে কাপ্তাই হ্রদ - MZamin",
   "নিউ ইয়র্কে সাবওয়েতে মারধরে খুনের আসামি দুই কিশোরের ভাগ্যে কী ঘটবে? - MZamin",
   "আইনজীবীকে ট্রাইব্যুনালের প্রশ্ন শাপলা চত্বর গণহত্যা মামলা",
   "রাজশাহী অঞ্চলে ধান কাটার উৎসব ॥ ভালো ফলনে খুশি কৃষক",
@@ -5119,7 +5083,17 @@
   "অর্থনীতির পাশাপাশি সংস্কৃতিকে সমৃদ্ধ করতে পারলে মানবিক দেশ গড়া সম্ভব: খাদ্যমন্ত্রী - MZamin",
   "গোলবন্যার ম্যাচে স্বস্তির জয় আবাহনীর - MZamin",
   "মেয়াদোত্তীর্ণ সনদে ভেন্ডরশিপ - MZamin",
-  "রাজধানীতে গাড়ির ধাক্কায় মাদ্রাসাছাত্র নিহত - MZamin"
+  "রাজধানীতে গাড়ির ধাক্কায় মাদ্রাসাছাত্র নিহত - MZamin",
+  "জোড়া গোল কাইকের টানা ষষ্ঠ জয় কিংসের - MZamin",
+  "৬৪ লাখ টাকার স্বর্ণসহ বিমানবন্দরে যাত্রী আটক - MZamin",
+  "ভোট চুরি করে ১৭ বছর ক্ষমতায় টিকে ছিল ফ্যাসিবাদী সরকার: শামা ওবায়েদ - MZamin",
+  "স্টেডিয়ামে অবৈধ দখলদারিত্ব ও মাদকের আখড়া দেখে ক্ষুব্ধ ক্রীড়া প্রতিমন্ত্রী - MZamin",
+  "অনূর্ধ্ব-১৮ ফাইভ এ সাইড হকি বিশ্বকাপে দশম বাংলাদেশ - MZamin",
+  "খুলনায় বিএনপি নেতার গাড়ি লক্ষ্য করে গুলি, অল্পের জন্য রক্ষা - MZamin",
+  "১৪ কেজি গাঁজাসহ দুই রোহিঙ্গা গ্রেপ্তার - MZamin",
+  "২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৩৫ জনসহ গ্রেপ্তার ৫২১ - MZamin",
+  "আশ্বাসের ছয় দশকেও খাসিয়ামারায় সেতু হয়নি - MZamin",
+  "ছোট পর্দায় আজকের খেলা - MZamin"
  ],
  "seeded": [
   "dailysangram",
