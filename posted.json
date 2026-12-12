@@ -2225,25 +2225,12 @@
   "https://www.mzamin.com/article/69435",
   "https://dailysangram.com/bangladesh/country-news/qmXn7m3b18OcuKeL/",
   "https://dailysangram.com/bangladesh/accidents/UPaxPMIQGCsnNYOB/",
-  "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/"
+  "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/",
+  "https://dailysangram.com/bangladesh/crime/dmNCo2iOACfOzTTb/",
+  "https://www.mzamin.com/article/69437",
+  "https://www.mzamin.com/article/69436"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/immigrants/MuF3V5PIEgDPcAtp/",
-   "time": "2026-12-05T12:35:40.677172+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/uUWDdc7Aono3QM2h/",
-   "time": "2026-12-05T12:40:39.658480+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67121",
-   "time": "2026-12-05T12:40:51.017850+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67119",
-   "time": "2026-12-05T12:41:01.740384+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67120",
    "time": "2026-12-05T12:41:11.563032+00:00"
@@ -4779,12 +4766,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/",
    "time": "2026-12-12T12:30:41.025455+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/dmNCo2iOACfOzTTb/",
+   "time": "2026-12-12T12:40:37.402793+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69437",
+   "time": "2026-12-12T12:40:48.214275+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69436",
+   "time": "2026-12-12T12:40:57.237231+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশের আকাশসীমায় ৯ ভারতীয় ড্রোনের অনুপ্রবেশ নিয়ে যা বললো জাতিসংঘ",
-  "ফিক্সিং কাণ্ডে অভিযুক্তদের দেশত্যাগে নিষেধাজ্ঞার উদ্যোগ - MZamin",
-  "কয়েকটি ট্রেনে ফিরছে কার্ডের টিকিট - MZamin",
   "আন্তর্জাতিক বিজ্ঞান অলিম্পিয়াডে অংশ নিতে ইন্দোনেশিয়ায় তা’মীরুল মিল্লাত টঙ্গীর তিন শিক্ষার্থী",
   "পতনের আগেই বড় ধাক্কা খেলেন নেতানিয়াহু - MZamin",
   "চক্রের হোতাদের ধরতে সিআইডি এনএসআইয়ের সহায়তা, নজরদারি বাড়বে স্টেডিয়ামেও - MZamin",
@@ -5081,7 +5077,10 @@
   "পুলিশ ও সাংবাদিক একই লক্ষ্য নিয়ে কাজ করে : ঢাকা রেঞ্জ ডিআইজি - MZamin",
   "দিনাজপুরে দেশব্যাপী সন্ত্রাস ও নৈরাজ্যের প্রতিবাদে শিক্ষক-কর্মচারী ঐক্যজোটের বিক্ষোভ সমাবেশ ও মিছিল",
   "আকস্মিক ভাঙনে তীব্র ঝুঁকিতে কাঁচকোল স্লুইস গেট, বাজার ও বসতবাড়ি",
-  "বিএনপির ভাইস চেয়ারম্যান রাবেয়া চৌধুরী ইন্তেকাল, বিএনপি-জামায়াত নেতৃবৃন্দের শোক"
+  "বিএনপির ভাইস চেয়ারম্যান রাবেয়া চৌধুরী ইন্তেকাল, বিএনপি-জামায়াত নেতৃবৃন্দের শোক",
+  "হাটহাজারীতে ৪১ শতক সরকারি জমি দখলের চেষ্টা, আইনগত ব্যবস্থার হুঁশিয়ারি ইউএনওর",
+  "দুদিনে নিহত ১৩, মায়ের মৃত্যুর পর জন্ম নিল নবজাতক - MZamin",
+  "আওয়ামী লীগ ছাড়া কেউ দিল্লির কাছে মাথা নত করে না: রিজভী - MZamin"
  ],
  "seeded": [
   "dailysangram",
