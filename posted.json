@@ -2205,13 +2205,10 @@
   "https://dailysangram.com/bangladesh/crime/bC61KgYzGVu7kMqK/",
   "https://www.mzamin.com/article/69425",
   "https://dailysangram.com/bangladesh/crime/4jmVwyDXyV58ygVQ/",
-  "https://dailysangram.com/bangladesh/country-news/lgFZ9v5SgY8CHjN0/"
+  "https://dailysangram.com/bangladesh/country-news/lgFZ9v5SgY8CHjN0/",
+  "https://www.mzamin.com/article/69426"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67106",
-   "time": "2026-12-05T10:45:40.845759+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/86WPv4K0pal3AKnq/",
    "time": "2026-12-05T10:55:38.061491+00:00"
@@ -4771,10 +4768,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/lgFZ9v5SgY8CHjN0/",
    "time": "2026-12-12T10:40:59.680350+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69426",
+   "time": "2026-12-12T10:50:38.051347+00:00"
   }
  ],
  "titles": [
-  "কুমিল্লায় হিউম্যান রাইটস ফাউন্ডেশনের মানবাধিকার দিবসের র‌্যালি ও আলোচনা সভা",
   "পুতিনের বিদায়, বিশ্ব অর্থনীতিতে ধস-২০২৭ নিয়ে বাবা ভাঙ্গার চাঞ্চল্যকর পূর্বাভাস - MZamin",
   "১২ নারীসহ বিলাসবহুল হোটেলে চেলসির দুই তারকা, পুলিশ ডাকল কর্তৃপক্ষ! - MZamin",
   "ঢামেকে অভিযান, ৩৫ দালাল আটক - MZamin",
@@ -5073,7 +5073,8 @@
   "হাম উপসর্গে আরও ৫ মৃত্যু - MZamin",
   "দক্ষিণ-পশ্চিমাঞ্চলে ‘বি কোম্পানি’ ও গ্রেনেড বাবুর আতঙ্ক, স্বাভাবিক মৃত্যুর নিশ্চয়তা চায় মানুষ",
   "গাজীপুরে যুবলীগের চার নেতাকর্মী গ্রেফতার",
-  "খুলনা-পাইকগাছা- কয়রা রুটে অনির্দিষ্টকালের পরিবহন ধর্মঘট, চরম ভোগান্তিতে যাত্রীরা"
+  "খুলনা-পাইকগাছা- কয়রা রুটে অনির্দিষ্টকালের পরিবহন ধর্মঘট, চরম ভোগান্তিতে যাত্রীরা",
+  "বাংলাদেশ-ভারত সম্পর্কে বড় উত্তেজনার শঙ্কা, সেতুবন্ধন গড়ার তাগিদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
