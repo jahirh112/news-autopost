@@ -2220,21 +2220,12 @@
   "https://dailysangram.com/bangladesh/politics/06snPNMB7iOWPhjO/",
   "https://dailysangram.com/bangladesh/capital/BfsJn1DFtMBFIDqL/",
   "https://dailysangram.com/bangladesh/politics/ZA0vBCqHa3ziFnNm/",
-  "https://dailysangram.com/bangladesh/politics/whKRbua7TA6zF5Pa/"
+  "https://dailysangram.com/bangladesh/politics/whKRbua7TA6zF5Pa/",
+  "https://dailysangram.com/bangladesh/education-campus/1a433h9Q1ltOgzH4/",
+  "https://www.mzamin.com/article/69435",
+  "https://dailysangram.com/bangladesh/country-news/qmXn7m3b18OcuKeL/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67116",
-   "time": "2026-12-05T12:01:01.600569+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67115",
-   "time": "2026-12-05T12:01:11.443870+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/J8AfJcHqEMRDW96j/",
-   "time": "2026-12-05T12:10:40.356714+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/6fRjzF2N27Mc0duW/",
    "time": "2026-12-05T12:15:35.869702+00:00"
@@ -4778,12 +4769,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/BfsJn1DFtMBFIDqL/",
    "time": "2026-12-12T12:00:51.412227+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/1a433h9Q1ltOgzH4/",
+   "time": "2026-12-12T12:10:40.326652+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69435",
+   "time": "2026-12-12T12:10:55.981736+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/qmXn7m3b18OcuKeL/",
+   "time": "2026-12-12T12:11:07.115752+00:00"
   }
  ],
  "titles": [
-  "ট্রাম্পকে পাশ কাটিয়ে ভারতের দ্বারস্থ কানাডা, মোদির শর্ত ১০০ বিলিয়ন ডলার - MZamin",
-  "ফিরতি আঘাত কতটা নিতে পারবেন - MZamin",
-  "ফুলপুরে ভারতীয় আধিপত্যবাদের বিরুদ্ধে মানববন্ধন - MZamin",
   "জাবিতে ক্যাম্পাস সংস্কারের ছয় দফা দাবিতে ছাত্রশক্তির মানববন্ধন",
   "বিপর্যস্ত আকাশপথ, জাপানজুড়ে একের পর এক ফ্লাইট বাতিল - MZamin",
   "বাংলাদেশের আকাশসীমায় ৯ ভারতীয় ড্রোনের অনুপ্রবেশ নিয়ে যা বললো জাতিসংঘ",
@@ -5080,7 +5080,10 @@
   "চট্টগ্রামে জাপানের অনারারি কনসাল ইসরাফিল খসরু’র সংবর্ধনা অনুষ্ঠিত - MZamin",
   "ইয়েমেনে হুতি পরিচালিত কারাগারে বিমান হামলায় নিহত বেড়ে ৪১ - MZamin",
   "ক্রিস্টাল প্যালেসের বিপক্ষে মাঠে ফিরতে পারেন রাশফোর্ড - MZamin",
-  "বিমানবন্দর থেকে ফিরিয়ে দেয়া হলো সালমান মুক্তাদিরকে"
+  "বিমানবন্দর থেকে ফিরিয়ে দেয়া হলো সালমান মুক্তাদিরকে",
+  "ক্লাসে না ফিরলে শিক্ষকদের বিরুদ্ধে আইনগত ব্যবস্থা: শিক্ষামন্ত্রী",
+  "পুলিশ ও সাংবাদিক একই লক্ষ্য নিয়ে কাজ করে : ঢাকা রেঞ্জ ডিআইজি - MZamin",
+  "দিনাজপুরে দেশব্যাপী সন্ত্রাস ও নৈরাজ্যের প্রতিবাদে শিক্ষক-কর্মচারী ঐক্যজোটের বিক্ষোভ সমাবেশ ও মিছিল"
  ],
  "seeded": [
   "dailysangram",
