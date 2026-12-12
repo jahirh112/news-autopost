@@ -2241,13 +2241,10 @@
   "https://www.mzamin.com/article/69445",
   "https://www.mzamin.com/article/69447",
   "https://www.mzamin.com/article/69454",
-  "https://dailysangram.com/bangladesh/politics/d2Rd4h3bzjApCtmg/"
+  "https://dailysangram.com/bangladesh/politics/d2Rd4h3bzjApCtmg/",
+  "https://www.mzamin.com/article/69458"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/mmPyKTIFec6paKit/",
-   "time": "2026-12-05T14:10:39.540296+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/MwEKxl7h60dFTNp2/",
    "time": "2026-12-05T14:25:38.095850+00:00"
@@ -4767,10 +4764,13 @@
   {
    "url": "https://www.mzamin.com/article/69454",
    "time": "2026-12-12T14:00:57.443682+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69458",
+   "time": "2026-12-12T14:10:49.894431+00:00"
   }
  ],
  "titles": [
-  "‘স্থানীয় সরকার নির্বাচন দলীয় প্রতীকে করবে না বিএনপি’ - MZamin",
   "ফরচুনের সব ম্যাচ ঢাকায় - MZamin",
   "সাতক্ষীরার আকাশসীমায় ড্রোন নয়, ফানুস: বিজিবি - MZamin",
   "চকরিয়ায় আশ্রয়ণের ঘর থেকে নারীর মরদেহ উদ্ধার - MZamin",
@@ -5069,7 +5069,8 @@
   "আল্লামা সাঈদীকে নিয়ে ধৃষ্টতা দেখানোর সাহস হয় কী করে নুরুল হক নুরের, প্রশ্ন এবি জুবায়েরের",
   "বাংলাদেশের আকাশসীমায় অজ্ঞাত উড়ন্ত বস্তু, সফলভাবে ভুপাতিত করেছে বিমান বাহিনী - MZamin",
   "শব্দ ছাড়াই ঠোঁট নাড়িয়ে মনের কথা লেখা যাবে যে হেডফোনে - MZamin",
-  "রাজধানীতে এনসিপির সন্ত্রাস ও আধিপত্যবাদবিরোধী মিছিল - MZamin"
+  "রাজধানীতে এনসিপির সন্ত্রাস ও আধিপত্যবাদবিরোধী মিছিল - MZamin",
+  "ভারত তাদের পদলেহনকারী সরকার বাংলাদেশে চায়: ডিএসসিসি প্রশাসক - MZamin"
  ],
  "seeded": [
   "dailysangram",
