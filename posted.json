@@ -2256,7 +2256,8 @@
   "https://dailysangram.com/bangladesh/politics/N4ZquF5LopOXjWQk/",
   "https://dailysangram.com/bangladesh/politics/fvgsbU5VVE6extby/",
   "https://www.mzamin.com/article/69697",
-  "https://www.mzamin.com/article/69696"
+  "https://www.mzamin.com/article/69696",
+  "https://dailysangram.com/bangladesh/education-campus/16SChKjohs4U/"
  ],
  "posts": [
   {
@@ -4754,10 +4755,13 @@
   {
    "url": "https://www.mzamin.com/article/69696",
    "time": "2026-12-12T16:00:53.134119+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/16SChKjohs4U/",
+   "time": "2026-12-12T16:10:41.471369+00:00"
   }
  ],
  "titles": [
-  "পানি যেন সংঘাতের উৎস না হয় - MZamin",
   "খুলনায় ঢালী হত্যা মামলায় শুটার রিপন গ্রেপ্তার - MZamin",
   "আরচারি ফেডারেশন নির্বাচনের ফল স্থগিত - MZamin",
   "গঙ্গা চুক্তি নবায়ন না হলে ক্ষতি ভারতেরও: শামা ওবায়েদ - MZamin",
@@ -5056,7 +5060,8 @@
   "গঙ্গা পানি বণ্টন চুক্তি নবায়নে কার্যকর উদ্যোগ গ্রহণের দাবি জানিয়েছেন বিরোধীদলীয় নেতা",
   "ঝিনাইদহে সোহেলের পিঠার দোকানে ভিড়",
   "পোশাকশিল্পের নতুন মজুরি কাঠামোর খসড়া প্রকাশ - MZamin",
-  "সদরপুরে ‘পাঁচ স্থানে’ বোমাসদৃশ বস্তু বিস্ফোরণ, শিশু নিহত - MZamin"
+  "সদরপুরে ‘পাঁচ স্থানে’ বোমাসদৃশ বস্তু বিস্ফোরণ, শিশু নিহত - MZamin",
+  "জাতীয় স্বার্থ ও দেশ বাঁচানোর মৌলিক প্রশ্নগুলোতে সংকীর্ণ দলীয় মানসিকতা পরিহার করতে হবে"
  ],
  "seeded": [
   "dailysangram",
