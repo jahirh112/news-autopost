@@ -2248,21 +2248,11 @@
   "https://dailysangram.com/bangladesh/politics/kPl1Pv5VmEV72YEp/",
   "https://dailysangram.com/bangladesh/national/nncZjlkSGpgFewMk/",
   "https://dailysangram.com/bangladesh/country-news/uSjbx0PSsX9kA1nt/",
-  "https://www.mzamin.com/article/69669"
+  "https://www.mzamin.com/article/69669",
+  "https://dailysangram.com/bangladesh/crime/UX66h0SbyxijFyvs/",
+  "https://dailysangram.com/bangladesh/politics/h0S0XpPUFRuSRES6/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67392",
-   "time": "2026-12-05T15:05:39.407474+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67391",
-   "time": "2026-12-05T15:05:52.815601+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67388",
-   "time": "2026-12-05T15:06:04.051942+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/PVSs2J1prW5Ram3r/",
    "time": "2026-12-05T15:30:42.868966+00:00"
@@ -4750,10 +4740,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/uSjbx0PSsX9kA1nt/",
    "time": "2026-12-12T15:00:59.851009+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/UX66h0SbyxijFyvs/",
+   "time": "2026-12-12T15:10:50.064834+00:00"
   }
  ],
  "titles": [
-  "বিচার বিভাগে বড় রদবদল: ১১৬ বিচারককে বদলি - MZamin",
   "মাগুরায় অনলাইন প্রতারণা চক্রের পাঁচ সদস্য গ্রেপ্তার - MZamin",
   "আমের খানসহ চারজনের দেশত্যাগে নিষেধাজ্ঞা - MZamin",
   "আলোচনার নামে বেশি সময়ক্ষেপণ করা হবে না - MZamin",
@@ -5052,7 +5045,8 @@
   "দেশ রক্ষায় তরুণরা অতন্দ্র প্রহরীর মতো জেগে থাকবেন, প্রত্যাশা আইনমন্ত্রীর - MZamin",
   "সরকার সৃজনশীল অর্থনীতিকে বিকশিত করতে অঙ্গীকারাবদ্ধ: প্রধানমন্ত্রী - MZamin",
   "শাহবাগে বিশ্বের নিকৃষ্টতম মব করে মৃত্যুদণ্ডের ব্যবস্থা করা হয়, তারাই খুনের উসকানিদাতা",
-  "যশোরের পুটখালী সীমান্তে নৈরাজ্য ও অগ্নিসন্ত্রাসের বিরুদ্ধে জামায়াতের বিশাল জনসভা"
+  "যশোরের পুটখালী সীমান্তে নৈরাজ্য ও অগ্নিসন্ত্রাসের বিরুদ্ধে জামায়াতের বিশাল জনসভা",
+  "অনিয়মের সংবাদ প্রকাশের পর সাংবাদিককে ফাঁসানোর অভিযোগ"
  ],
  "seeded": [
   "dailysangram",
