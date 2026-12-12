@@ -2170,13 +2170,12 @@
   "https://dailysangram.com/bangladesh/country-news/7poqCW2RE30q/",
   "https://www.mzamin.com/article/69402",
   "https://dailysangram.com/bangladesh/politics/UNWSmYVm8Abl/",
-  "https://www.mzamin.com/article/69403"
+  "https://www.mzamin.com/article/69403",
+  "https://dailysangram.com/bangladesh/court/N0SKhFlA7U0y/",
+  "https://www.mzamin.com/article/69404",
+  "https://dailysangram.com/bangladesh/politics/YUEzMhM6GveX/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/vi9AfMUG1MbS/",
-   "time": "2026-12-05T07:00:50.915416+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67090",
    "time": "2026-12-05T07:15:37.043624+00:00"
@@ -4700,11 +4699,17 @@
   {
    "url": "https://www.mzamin.com/article/69402",
    "time": "2026-12-12T06:50:39.340490+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/N0SKhFlA7U0y/",
+   "time": "2026-12-12T07:10:35.178149+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69404",
+   "time": "2026-12-12T07:10:48.278093+00:00"
   }
  ],
  "titles": [
-  "‘বাংলাদেশের সরকার নয়, জনগণের কথা ভাবুন’, গঙ্গা চুক্তি নিয়ে ভারতের সাবেক প্রধানমন্ত্রী - MZamin",
-  "ভারতের লাদাখের পার্বত্য পরিষদ নির্বাচনে বিজেপি’র শোচনীয় পরাজয়, বিপুলভাবে জয়ী কংগ্রেস - MZamin",
   "নোয়াখালীতে কিশোর গ্যাংবিরোধী অভিযানে আটক ২২ - MZamin",
   "নেতানিয়াহুকে অফিস ছাড়ার নির্দেশ ইসরাইলি পার্লামেন্টের - MZamin",
   "২৪শে ডিসেম্বর নতুন বই উৎসব, উদ্বোধন করবেন প্রধানমন্ত্রী - MZamin",
@@ -5002,7 +5007,9 @@
   "জিম্মিদের মুক্তিতে কেএনএফের সাথে আবারো যোগাযোগ বম কাউন্সিলের",
   "আবারো বড় ব্যবধানে হার বাংলাদেশের, সিরিজ নিউজিল্যান্ডের - MZamin",
   "পারিবারিক শাসনে অভিমান, গাজীপুর ছেড়ে রংপুরে তিন কিশোরী",
-  "সাউথইস্ট ইউনিভার্সিটির ৯ম সমাবর্তন অনুষ্ঠিত - MZamin"
+  "সাউথইস্ট ইউনিভার্সিটির ৯ম সমাবর্তন অনুষ্ঠিত - MZamin",
+  "হাদির হত্যাকারীদের ফেরাতে ভারতের জবাবের অপেক্ষায় বাংলাদেশ: আইনমন্ত্রী",
+  "কবীর চৌধুরী শিশুসাহিত্য পুরস্কার পেলেন মানবজমিন সম্পাদক মাহবুবা চৌধুরী - MZamin"
  ],
  "seeded": [
   "dailysangram",
