@@ -2261,7 +2261,11 @@
   "https://dailysangram.com/bangladesh/national/MNLpV01wN45NEyjK/",
   "https://dailysangram.com/bangladesh/capital/7Rg54Qyy26GnCAVg/",
   "https://dailysangram.com/bangladesh/national/MCppEMjz9KNAqQNa/",
-  "https://dailysangram.com/bangladesh/politics/8flPgmc2nS9ddWjL/"
+  "https://dailysangram.com/bangladesh/politics/8flPgmc2nS9ddWjL/",
+  "https://dailysangram.com/bangladesh/capital/1qmK5Oqog5XIbSAE/",
+  "https://dailysangram.com/bangladesh/capital/cG81TyhtNnZ03aYj/",
+  "https://dailysangram.com/bangladesh/politics/Kwm89SdPC4u5DDuV/",
+  "https://dailysangram.com/bangladesh/capital/NzZXIaQ5PigqU4Po/"
  ],
  "posts": [
   {
@@ -4763,11 +4767,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/7Rg54Qyy26GnCAVg/",
    "time": "2026-12-12T16:40:59.400126+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/1qmK5Oqog5XIbSAE/",
+   "time": "2026-12-12T16:50:40.721365+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/cG81TyhtNnZ03aYj/",
+   "time": "2026-12-12T16:50:52.787057+00:00"
   }
  ],
  "titles": [
-  "গঙ্গা চুক্তি নবায়ন না হলে ক্ষতি ভারতেরও: শামা ওবায়েদ - MZamin",
-  "দেশে পর্যাপ্ত সুযোগ নেই, এবার বিদেশের সুযোগ হারালো সাইক্লিস্টরা - MZamin",
   "ক্ষমতায় টিকে থাকতে গুমের পথ বেছে নিয়েছিলেন হাসিনা- রিজভী - MZamin",
   "সিরাজগঞ্জ কারাগারে আওয়ামী লীগ নেতার মৃত্যু - MZamin",
   "ফাইভ-এ-সাইড হকি বিশ্বকাপে চিলিকে হারালো বাংলাদেশ - MZamin",
@@ -5065,7 +5075,9 @@
   "সদরপুরে ‘পাঁচ স্থানে’ বোমাসদৃশ বস্তু বিস্ফোরণ, শিশু নিহত - MZamin",
   "জাতীয় স্বার্থ ও দেশ বাঁচানোর মৌলিক প্রশ্নগুলোতে সংকীর্ণ দলীয় মানসিকতা পরিহার করতে হবে",
   "সৃজনশীল খাতে ৫ লাখ কর্মসংস্থান সৃষ্টির লক্ষ্য সরকারের      --প্রধানমন্ত্রী",
-  "গঙ্গা চুক্তির হুবহু নবায়ন নয়, প্রয়োজন নতুন ও কার্যকর চুক্তি"
+  "গঙ্গা চুক্তির হুবহু নবায়ন নয়, প্রয়োজন নতুন ও কার্যকর চুক্তি",
+  "দৈনিক সংগ্রামে হামলার ৮ম বছর আজ",
+  "অপহৃতদের উদ্ধারে সামরিক কৌশল কাজে লাগানোর সুপারিশ"
  ],
  "seeded": [
   "dailysangram",
