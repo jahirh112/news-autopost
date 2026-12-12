@@ -2265,7 +2265,9 @@
   "https://dailysangram.com/bangladesh/capital/1qmK5Oqog5XIbSAE/",
   "https://dailysangram.com/bangladesh/capital/cG81TyhtNnZ03aYj/",
   "https://dailysangram.com/bangladesh/politics/Kwm89SdPC4u5DDuV/",
-  "https://dailysangram.com/bangladesh/capital/NzZXIaQ5PigqU4Po/"
+  "https://dailysangram.com/bangladesh/capital/NzZXIaQ5PigqU4Po/",
+  "https://dailysangram.com/bangladesh/national/lfefH2fmZzTXyTWW/",
+  "https://dailysangram.com/bangladesh/iGg2ThFBNF2xFbGQ/"
  ],
  "posts": [
   {
@@ -4775,11 +4777,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/cG81TyhtNnZ03aYj/",
    "time": "2026-12-12T16:50:52.787057+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/lfefH2fmZzTXyTWW/",
+   "time": "2026-12-12T17:00:48.213973+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/iGg2ThFBNF2xFbGQ/",
+   "time": "2026-12-12T17:00:58.683020+00:00"
   }
  ],
  "titles": [
-  "ক্ষমতায় টিকে থাকতে গুমের পথ বেছে নিয়েছিলেন হাসিনা- রিজভী - MZamin",
-  "সিরাজগঞ্জ কারাগারে আওয়ামী লীগ নেতার মৃত্যু - MZamin",
   "ফাইভ-এ-সাইড হকি বিশ্বকাপে চিলিকে হারালো বাংলাদেশ - MZamin",
   "সাবেক এমপিপুত্র রাজীবসহ ১২ জনের বিচার শুরুর আদেশ - MZamin",
   "২০২৭ সালে ব্যস্ত সূচি যুবাদের - MZamin",
@@ -5077,7 +5085,9 @@
   "সৃজনশীল খাতে ৫ লাখ কর্মসংস্থান সৃষ্টির লক্ষ্য সরকারের      --প্রধানমন্ত্রী",
   "গঙ্গা চুক্তির হুবহু নবায়ন নয়, প্রয়োজন নতুন ও কার্যকর চুক্তি",
   "দৈনিক সংগ্রামে হামলার ৮ম বছর আজ",
-  "অপহৃতদের উদ্ধারে সামরিক কৌশল কাজে লাগানোর সুপারিশ"
+  "অপহৃতদের উদ্ধারে সামরিক কৌশল কাজে লাগানোর সুপারিশ",
+  "শহীদ কাদের মোল্লাসহ নেতৃবৃন্দের আত্মত্যাগ বৃথা যেতে দেব না",
+  "নয়া দিগন্তের প্রকাশক শামসুল হুদার ইন্তিকাল"
  ],
  "seeded": [
   "dailysangram",
