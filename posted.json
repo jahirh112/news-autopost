@@ -2267,17 +2267,10 @@
   "https://dailysangram.com/bangladesh/politics/Kwm89SdPC4u5DDuV/",
   "https://dailysangram.com/bangladesh/capital/NzZXIaQ5PigqU4Po/",
   "https://dailysangram.com/bangladesh/national/lfefH2fmZzTXyTWW/",
-  "https://dailysangram.com/bangladesh/iGg2ThFBNF2xFbGQ/"
+  "https://dailysangram.com/bangladesh/iGg2ThFBNF2xFbGQ/",
+  "https://www.mzamin.com/article/69741"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/Ao2Aqhy4dqt9dt3q/",
-   "time": "2026-12-05T17:05:38.613948+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/NH8KLeIyx9nwcuwj/",
-   "time": "2026-12-05T17:10:40.170283+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/qbFUhPCXART98q9C/",
    "time": "2026-12-05T17:15:59.545261+00:00"
@@ -4785,10 +4778,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/iGg2ThFBNF2xFbGQ/",
    "time": "2026-12-12T17:00:58.683020+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69741",
+   "time": "2026-12-12T17:10:40.777249+00:00"
   }
  ],
  "titles": [
-  "ফাইভ-এ-সাইড হকি বিশ্বকাপে চিলিকে হারালো বাংলাদেশ - MZamin",
   "সাবেক এমপিপুত্র রাজীবসহ ১২ জনের বিচার শুরুর আদেশ - MZamin",
   "২০২৭ সালে ব্যস্ত সূচি যুবাদের - MZamin",
   "সিয়ামের বাঁচার লড়াই - MZamin",
@@ -5087,7 +5083,8 @@
   "দৈনিক সংগ্রামে হামলার ৮ম বছর আজ",
   "অপহৃতদের উদ্ধারে সামরিক কৌশল কাজে লাগানোর সুপারিশ",
   "শহীদ কাদের মোল্লাসহ নেতৃবৃন্দের আত্মত্যাগ বৃথা যেতে দেব না",
-  "নয়া দিগন্তের প্রকাশক শামসুল হুদার ইন্তিকাল"
+  "নয়া দিগন্তের প্রকাশক শামসুল হুদার ইন্তিকাল",
+  "পর পর তৃতীয় বারের মতো আবারও Best Brand Award পেল পোলার - MZamin"
  ],
  "seeded": [
   "dailysangram",
