@@ -2147,21 +2147,11 @@
   "https://www.mzamin.com/article/69393",
   "https://www.mzamin.com/article/69394",
   "https://www.mzamin.com/article/69395",
-  "https://dailysangram.com/international/GrtibYfW1OsH/"
+  "https://dailysangram.com/international/GrtibYfW1OsH/",
+  "https://dailysangram.com/bangladesh/country-news/xG8FckdZ7jeu/",
+  "https://dailysangram.com/bangladesh/country-news/aPhJi9Jvyxby/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67086",
-   "time": "2026-12-05T05:41:03.969122+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/xB3we2DAhLMH/",
-   "time": "2026-12-05T05:50:41.974557+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/hmvz7QXSy5zh/",
-   "time": "2026-12-05T05:50:55.294628+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/cd00rQgZMCjD/",
    "time": "2026-12-05T05:51:22.582236+00:00"
@@ -4633,11 +4623,17 @@
   {
    "url": "https://dailysangram.com/international/GrtibYfW1OsH/",
    "time": "2026-12-12T05:10:38.655101+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/xG8FckdZ7jeu/",
+   "time": "2026-12-12T05:50:42.332624+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/aPhJi9Jvyxby/",
+   "time": "2026-12-12T05:50:54.639647+00:00"
   }
  ],
  "titles": [
-  "স্বীকৃতি চায় টেপবল ক্রিকেট - MZamin",
-  "৫ দিনব্যাপী রিহ্যাব উইন্টার ফেয়ার শুরু হচ্ছে ২৪ ডিসেম্বর - MZamin",
   "সার্ককে কার্যকর করতে রাজনৈতিক সদিচ্ছা চান দক্ষিণ এশিয়ার সাংবাদিক নেতারা - MZamin",
   "এমএফএস ব্যবহারে গ্রামীণ পরিবারের আয় বাড়ে বছরে লাখ টাকা",
   "গোয়ালন্দে শ্রমিক দল নেতার বিরুদ্ধে চাঁদাবাজির অভিযোগ - MZamin",
@@ -4935,7 +4931,9 @@
   "শেখ হাসিনার রাজনীতি: ক্ষমতায় থেকেও অশান্তি, ক্ষমতার বাইরে থেকেও অস্থিরতা - MZamin",
   "একচ্ছত্র ক্ষমতার আড়ালে একা শি - MZamin",
   "‘বাতের আংটি’ দিয়ে শেষ হলো কোক স্টুডিও বাংলার চতুর্থ মৌসুম - MZamin",
-  "আইজেনকোটের প্রথম দিনেই গাজায় ইসরাইলি হামলায় নিহত ১০"
+  "আইজেনকোটের প্রথম দিনেই গাজায় ইসরাইলি হামলায় নিহত ১০",
+  "পবিপ্রবিতে দুটি ইন্টারেক্টিভ ক্লাসরুম উদ্বোধন",
+  "ভুয়া স্বাক্ষরে বোনকে মালি পদে নিয়োগ, প্রধান শিক্ষকের বিরুদ্ধে অর্থ আত্মসাতের অভিযোগ"
  ],
  "seeded": [
   "dailysangram",
