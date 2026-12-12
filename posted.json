@@ -2230,29 +2230,12 @@
   "https://www.mzamin.com/article/69437",
   "https://www.mzamin.com/article/69436",
   "https://dailysangram.com/bangladesh/national/J5L7vTjeJ7OK6sct/",
-  "https://www.mzamin.com/article/69438"
+  "https://www.mzamin.com/article/69438",
+  "https://dailysangram.com/bangladesh/national/LUqCqryJnZcCCGCZ/",
+  "https://www.mzamin.com/article/69440",
+  "https://www.mzamin.com/article/69439"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/87G3TtbZv0hmvR0A/",
-   "time": "2026-12-05T12:55:43.212805+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67123",
-   "time": "2026-12-05T12:55:56.874847+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/gIIcuHJVPSa8QMze/",
-   "time": "2026-12-05T13:00:49.750249+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/6qo1I1O0Pt7fbXkc/",
-   "time": "2026-12-05T13:01:02.141591+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67124",
-   "time": "2026-12-05T13:01:12.509757+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/AVCKS2a9AKPwMIUE/",
    "time": "2026-12-05T13:05:41.046029+00:00"
@@ -4780,12 +4763,21 @@
   {
    "url": "https://www.mzamin.com/article/69438",
    "time": "2026-12-12T12:50:57.110845+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/LUqCqryJnZcCCGCZ/",
+   "time": "2026-12-12T13:00:47.457822+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69440",
+   "time": "2026-12-12T13:01:01.181095+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69439",
+   "time": "2026-12-12T13:01:10.996465+00:00"
   }
  ],
  "titles": [
-  "চক্রের হোতাদের ধরতে সিআইডি এনএসআইয়ের সহায়তা, নজরদারি বাড়বে স্টেডিয়ামেও - MZamin",
-  "গাজীপুর থেকে বাসে রংপুরের পথে তিন কিশোরী ॥ খুঁজছে পুলিশ",
-  "পাকিস্তানে খনিতে হামলায় নিহত ৯",
   "ফটিকছড়িতে চারদিন পর নিখোঁজ ব্যক্তির লাশ উদ্ধার - MZamin",
   "পাস্তুরিত দুধের মান যাচাই করে প্রতিবেদন দিতে বিএসটিআইকে হাইকোর্টের নির্দেশ",
   "ইরানে সাধারণ ছুটি ঘোষণা - MZamin",
@@ -5082,7 +5074,10 @@
   "দুদিনে নিহত ১৩, মায়ের মৃত্যুর পর জন্ম নিল নবজাতক - MZamin",
   "আওয়ামী লীগ ছাড়া কেউ দিল্লির কাছে মাথা নত করে না: রিজভী - MZamin",
   "জিম্মিদের মুক্তির বিষয়ে আশার আলো দেখছেন মধ্যস্থতাকারীরা",
-  "আগামী ডিসেম্বরের মধ্যে সড়ক নিরাপত্তা আইন প্রণয়নের উদ্যোগ - MZamin"
+  "আগামী ডিসেম্বরের মধ্যে সড়ক নিরাপত্তা আইন প্রণয়নের উদ্যোগ - MZamin",
+  "শহীদ ওসমান হাদির ওপর গুলিবর্ষণের এক বছর: এই ক্ষত শুধু একজন মানুষের নয়, পুরো জাতির: সেলিম উদ্দিন",
+  "জাগপার ‘সুপার ফোর’ নির্বাচন ২রা জানুয়ারি, মনোনয়ন জমা দিলেন ১১ জন - MZamin",
+  "কেইপিজেডে ওয়াসার পানির এটিএম বুথ উদ্বোধন করলেন অর্থমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
