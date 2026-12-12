@@ -2160,25 +2160,13 @@
   "https://dailysangram.com/bangladesh/country-news/LFFcpwlj7o4z/",
   "https://dailysangram.com/bangladesh/country-news/1pGVSdD1dxEF/",
   "https://www.mzamin.com/article/69399",
-  "https://www.mzamin.com/article/69397"
+  "https://www.mzamin.com/article/69397",
+  "https://dailysangram.com/bangladesh/country-news/9l4Hbtxqdbn7/",
+  "https://dailysangram.com/bangladesh/country-news/A0svpB8LxTfd/",
+  "https://dailysangram.com/bangladesh/country-news/5DzDgUwmxOKp/",
+  "https://www.mzamin.com/article/69400"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/vRfw7V6ilXLP/",
-   "time": "2026-12-05T06:25:36.298233+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67087",
-   "time": "2026-12-05T06:25:46.680298+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67088",
-   "time": "2026-12-05T06:30:41.159152+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67089",
-   "time": "2026-12-05T06:30:51.972761+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/9qzDE9MRPJVe/",
    "time": "2026-12-05T06:45:48.501165+00:00"
@@ -4678,13 +4666,25 @@
   {
    "url": "https://www.mzamin.com/article/69397",
    "time": "2026-12-12T06:22:04.598241+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/9l4Hbtxqdbn7/",
+   "time": "2026-12-12T06:30:44.427035+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/A0svpB8LxTfd/",
+   "time": "2026-12-12T06:30:59.537600+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/5DzDgUwmxOKp/",
+   "time": "2026-12-12T06:31:11.488987+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69400",
+   "time": "2026-12-12T06:31:22.605962+00:00"
   }
  ],
  "titles": [
-  "সমাজের প্রতিটি স্তরে মানবাধিকারের চর্চা জরুরি: প্রধানমন্ত্রী",
-  "গঙ্গা চুক্তির মেয়াদ শেষের ক্ষণগণনা শুরু, নিজেদের স্বার্থকে অগ্রাধিকার দিচ্ছে দিল্লি - MZamin",
-  "র‌্যাঙ্কিংয়ে বড় লাফ জাকেরের - MZamin",
-  "এলডিসি উত্তরণের বর্ধিত বছরগুলো কৌশলগত প্রস্তুতির সুযোগ: বাণিজ্য সচিব - MZamin",
   "মুক্তিযুদ্ধের স্মৃতিস্তম্ভ ও ঐতিহাসিক নথি সংরক্ষণে হাইকোর্টে রিট - MZamin",
   "পদ হারাচ্ছেন ৬৭ বীমা কোম্পানির সিএফও, ডিসেম্বরের মধ্যে নতুন নিয়োগের নির্দেশ - MZamin",
   "জেনসেন হুয়াংয়ের বার্ষিক বেতন কমিয়ে ১ ডলার করল এনভিডিয়া, হতে পারে আরও শাস্তি - MZamin",
@@ -4980,7 +4980,11 @@
   "‘সার্বভৌমত্ব ও অখণ্ডতা রক্ষায় সকল চক্রান্ত-ষড়যন্ত্র মোকাবেলায় যুব সমাজকে অগ্রণী ভুমিকা রাখতে হবে’",
   "বেশির ভাগ সবজির দাম ১০০ টাকার ওপরে, মাছে নড়চড় নেই",
   "পানি অস্ত্র নয়, ন্যায্য বণ্টন ও ভৌগোলিক অখণ্ডতায় ঢাকা-দিল্লি সংলাপের আহ্বান জাতিসংঘের - MZamin",
-  "চাঁদপুর কারাগারে মায়ের সঙ্গে থাকা ৩ বছর বয়সী কন্যাশিশুর মৃত্যু - MZamin"
+  "চাঁদপুর কারাগারে মায়ের সঙ্গে থাকা ৩ বছর বয়সী কন্যাশিশুর মৃত্যু - MZamin",
+  "শীতের সবজি বাজারে অস্বস্তি, পকেটে টান সাধারণ মানুষের",
+  "চট্টগ্রাম মহানগর জামায়াতের বিক্ষোভ",
+  "ভূরুঙ্গামারীতে জামায়াতের সহযোগী ও কর্মী সম্মেলন",
+  "মারা গেছেন অভিনেতা ফাইয়াজ আহমেদ ববি - MZamin"
  ],
  "seeded": [
   "dailysangram",
