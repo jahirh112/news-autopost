@@ -2234,17 +2234,13 @@
   "https://dailysangram.com/bangladesh/national/LUqCqryJnZcCCGCZ/",
   "https://www.mzamin.com/article/69440",
   "https://www.mzamin.com/article/69439",
-  "https://dailysangram.com/bangladesh/politics/P6iPFXO3GNUNTIRw/"
+  "https://dailysangram.com/bangladesh/politics/P6iPFXO3GNUNTIRw/",
+  "https://dailysangram.com/bangladesh/national/kU9vGlnyekWfaUuq/",
+  "https://www.mzamin.com/article/69446",
+  "https://dailysangram.com/bangladesh/national/roaM8vbZHQv0raLB/",
+  "https://www.mzamin.com/article/69445"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/HmckWURiocGhEHwG/",
-   "time": "2026-12-05T13:15:40.802082+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/RVGM0llGS8IalnmX/",
-   "time": "2026-12-05T13:15:52.355296+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Q0MXddNF1tnVtHx6/",
    "time": "2026-12-05T13:25:38.027554+00:00"
@@ -4768,13 +4764,25 @@
   {
    "url": "https://www.mzamin.com/article/69439",
    "time": "2026-12-12T13:01:10.996465+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/kU9vGlnyekWfaUuq/",
+   "time": "2026-12-12T13:20:38.840558+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69446",
+   "time": "2026-12-12T13:20:52.571700+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/roaM8vbZHQv0raLB/",
+   "time": "2026-12-12T13:21:04.755152+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69445",
+   "time": "2026-12-12T13:22:17.541354+00:00"
   }
  ],
  "titles": [
-  "ফটিকছড়িতে চারদিন পর নিখোঁজ ব্যক্তির লাশ উদ্ধার - MZamin",
-  "পাস্তুরিত দুধের মান যাচাই করে প্রতিবেদন দিতে বিএসটিআইকে হাইকোর্টের নির্দেশ",
-  "ইরানে সাধারণ ছুটি ঘোষণা - MZamin",
-  "এক সপ্তাহে ৯ হাজার ৯৫৫ প্রবাসীকে ফেরত পাঠালো সৌদি আরব",
   "টালমাটাল ব্রাদার্সের বিপক্ষে আবাহনীর গোল উৎসব - MZamin",
   "গুম, খুন ও গায়েবি মামলার রাজনীতি বন্ধে সরকার বদ্ধপরিকর: আইনমন্ত্রী - MZamin",
   "‘স্থানীয় সরকার নির্বাচন দলীয় প্রতীকে করবে না বিএনপি’ - MZamin",
@@ -5070,7 +5078,11 @@
   "আগামী ডিসেম্বরের মধ্যে সড়ক নিরাপত্তা আইন প্রণয়নের উদ্যোগ - MZamin",
   "শহীদ ওসমান হাদির ওপর গুলিবর্ষণের এক বছর: এই ক্ষত শুধু একজন মানুষের নয়, পুরো জাতির: সেলিম উদ্দিন",
   "জাগপার ‘সুপার ফোর’ নির্বাচন ২রা জানুয়ারি, মনোনয়ন জমা দিলেন ১১ জন - MZamin",
-  "কেইপিজেডে ওয়াসার পানির এটিএম বুথ উদ্বোধন করলেন অর্থমন্ত্রী - MZamin"
+  "কেইপিজেডে ওয়াসার পানির এটিএম বুথ উদ্বোধন করলেন অর্থমন্ত্রী - MZamin",
+  "দেশের আকাশে অজ্ঞাত উড়ন্ত বস্তু, ভূপাতিত করলো বিমানবাহিনী",
+  "পুঠিয়ায় জিপিএ-৫ পাওয়া ১৯৩ শিক্ষার্থীকে সংবর্ধনা - MZamin",
+  "আল্লামা সাঈদীকে নিয়ে ধৃষ্টতা দেখানোর সাহস হয় কী করে নুরুল হক নুরের, প্রশ্ন এবি জুবায়েরের",
+  "বাংলাদেশের আকাশসীমায় অজ্ঞাত উড়ন্ত বস্তু, সফলভাবে ভুপাতিত করেছে বিমান বাহিনী - MZamin"
  ],
  "seeded": [
   "dailysangram",
