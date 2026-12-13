@@ -2487,7 +2487,11 @@
   "https://www.mzamin.com/article/69840",
   "https://www.mzamin.com/article/69842",
   "https://dailysangram.com/bangladesh/national/NZy0tkewmlEHzJ7F/",
-  "https://www.mzamin.com/article/69846"
+  "https://www.mzamin.com/article/69846",
+  "https://dailysangram.com/bangladesh/country-news/rk0tGEd0BIucDYdW/",
+  "https://dailysangram.com/bangladesh/country-news/ApWrJxg98CAtNiE5/",
+  "https://www.mzamin.com/article/69847",
+  "https://www.mzamin.com/article/69851"
  ],
  "posts": [
   {
@@ -4981,12 +4985,21 @@
   {
    "url": "https://www.mzamin.com/article/69846",
    "time": "2026-12-13T15:10:59.659359+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/rk0tGEd0BIucDYdW/",
+   "time": "2026-12-13T15:20:38.000861+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/ApWrJxg98CAtNiE5/",
+   "time": "2026-12-13T15:20:49.320236+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69847",
+   "time": "2026-12-13T15:20:59.622277+00:00"
   }
  ],
  "titles": [
-  "কাকে খোঁচা দিলেন প্রোটিয়া ক্রিকেটার - MZamin",
-  "যে কারণে আটকে রয়েছে একটি সৌরবিদ্যুৎ প্রকল্পের কাজ - MZamin",
-  "কর্ণফুলীতে পুলিশের ওপর হামলা এএসআইসহ আহত ৪ - MZamin",
   "স্বাধীনতার ৫৫ বছরেও অযত্নে শহীদের গণকবর - MZamin",
   "তৃণমূল পর্যায়ে সংগঠনকে শক্তিশালী করার আহ্বান ব্যারিস্টার খোকনের - MZamin",
   "পুরনো ঠিকানার বিপক্ষে নতুন পরীক্ষা মারেস্কার - MZamin",
@@ -5283,7 +5296,10 @@
   "আইনি প্রক্রিয়া সম্পন্ন শেষে নতুন সদর দপ্তর নির্মাণের পথে আনসার-ভিডিপি - MZamin",
   "ড. মোশাররফের শয্যাপাশে স্পিকার - MZamin",
   "ফিরে দেখা ইতিহাস: আব্দুল কাদের মোল্লার শাহাদাতকে কেন্দ্র করে পাঁচ দিনে ১১ শিবির কর্মীর শাহাদাত",
-  "২০২৭ সালে ব্যাংক ও আর্থিক প্রতিষ্ঠানে ছুটি ৩১ দিন - MZamin"
+  "২০২৭ সালে ব্যাংক ও আর্থিক প্রতিষ্ঠানে ছুটি ৩১ দিন - MZamin",
+  "তারেক রহমানের নেতৃত্বে সুন্দর রাজনীতির বিকাশ ঘটবে: শাহজাহান চৌধুরী",
+  "প্রেসক্লাব সাটুরিয়া’র নতুন সভাপতি দৈনিক সংগ্রামের শামীম, সেক্রেটারী দৈনিক জবাবদিহির সিদ্দিক",
+  "সর্বজনীন পেনশনে আসছে ৪ শরিয়াহসম্মত স্কিম - MZamin"
  ],
  "seeded": [
   "dailysangram",
