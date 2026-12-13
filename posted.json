@@ -2353,13 +2353,11 @@
   "https://www.mzamin.com/article/69747",
   "https://dailysangram.com/bangladesh/capital/npjp0unqLaNg/",
   "https://www.mzamin.com/article/69749",
-  "https://www.mzamin.com/article/69750"
+  "https://www.mzamin.com/article/69750",
+  "https://dailysangram.com/bangladesh/capital/xexTk88iI6Kq/",
+  "https://dailysangram.com/bangladesh/7f6Thn65wDfX/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67435",
-   "time": "2026-12-06T04:30:39.769338+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67437",
    "time": "2026-12-06T04:50:33.159191+00:00"
@@ -4867,10 +4865,13 @@
   {
    "url": "https://www.mzamin.com/article/69750",
    "time": "2026-12-13T04:21:12.738299+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/xexTk88iI6Kq/",
+   "time": "2026-12-13T04:30:48.428982+00:00"
   }
  ],
  "titles": [
-  "ঈশ্বরদীতে বালুর ব্যবসা নিয়ে সংঘর্ষ, যুবদল নেতা নিহত - MZamin",
   "ডনাল্ড ট্রাম্পকে সম্মানসূচক বিশেষ এজেন্ট বানাল এফবিআই - MZamin",
   "পাঠ্যবইয়ে ইতিহাস বর্ণনায় পরিবর্তন - MZamin",
   "নোবেল মঞ্চে গাজা গণহত্যার প্রতিবেদন তুলে ধরলেন নাভি পিল্লাই - MZamin",
@@ -5169,7 +5170,8 @@
   "চট্টগ্রামের পথে প্রধানমন্ত্রী - MZamin",
   "ঘন কুয়াশায় দৌলতদিয়া-পাটুরিয়া নৌরুটে ফেরি চলাচল বন্ধ",
   "পদত্যাগ করলেন বেলজিয়ামের প্রধানমন্ত্রী - MZamin",
-  "গাজীপুরে দাঁড়িয়ে থাকা বাসে আগুন - MZamin"
+  "গাজীপুরে দাঁড়িয়ে থাকা বাসে আগুন - MZamin",
+  "কুয়াশার চাদরে ঢাকা রাজধানী"
  ],
  "seeded": [
   "dailysangram",
