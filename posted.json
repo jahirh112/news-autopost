@@ -2379,25 +2379,11 @@
   "https://dailysangram.com/bangladesh/country-news/LrzCPLKWEHhE/",
   "https://dailysangram.com/bangladesh/national/CWfGLulfMUhb/",
   "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/",
-  "https://www.mzamin.com/article/69765"
+  "https://www.mzamin.com/article/69765",
+  "https://www.mzamin.com/article/69766",
+  "https://dailysangram.com/bangladesh/country-news/gYpIhcBIjV0x/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/OvQf8VblCUTt/",
-   "time": "2026-12-06T06:50:52.695416+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/pDzkzjmasfSr/",
-   "time": "2026-12-06T06:55:36.145802+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/l8AwH8mXBhMn/",
-   "time": "2026-12-06T06:55:47.907207+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/TSb0ngIgejfS/",
-   "time": "2026-12-06T06:55:59.507408+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/3v7UcCrCi0Oy/",
    "time": "2026-12-06T07:05:36.946330+00:00"
@@ -4881,11 +4867,17 @@
   {
    "url": "https://www.mzamin.com/article/69765",
    "time": "2026-12-13T06:50:44.812293+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69766",
+   "time": "2026-12-13T07:00:52.323957+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/gYpIhcBIjV0x/",
+   "time": "2026-12-13T07:01:03.027639+00:00"
   }
  ],
  "titles": [
-  "তানজিদের সেঞ্চুরির পরও হার, লিটনের চোখে ঘাটতি ১৫-২০ রান - MZamin",
-  "গাদি আইজেনকট: নেতানিয়াহুর পরিশোধিত সংস্করণ - MZamin",
   "সেঞ্চুরির জন্য ধীরে খেলার অভিযোগ অস্বীকার তানজিদের - MZamin",
   "অনূর্ধ্ব-১৭ বিশ্বকাপ প্রথমবার ফাইনালে ইতালি, সামনে স্পেন - MZamin",
   "বাংলাদেশ-ভারত সীমান্তে ১০টি ড্রোন জব্দ করল বিএসএফ, গ্রেপ্তার ১",
@@ -5183,7 +5175,9 @@
   "বাংলাদেশিদের ফেরত নিতে ইইউর চাপ, আলোচনায় ভিসা বিধিনিষেধ - MZamin",
   "রাষ্ট্রপতি কুচকাওয়াজ অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী",
   "ছয় সীমান্তবর্তী এলাকায় জামায়াতের প্রতিবাদ সমাবেশ",
-  "ইমাম-মুয়াজ্জিনদের সরকারি সম্মানী ও কিছু কথা - MZamin"
+  "ইমাম-মুয়াজ্জিনদের সরকারি সম্মানী ও কিছু কথা - MZamin",
+  "ভারতের সাথে বাণিজ্য চুক্তি চূড়ান্ত করল কানাডা - MZamin",
+  "‘ফ্যাসিবাদ ও আধিপত্যবাদ রুখতে সচেতন লেখনীর বিকল্প নেই’"
  ],
  "seeded": [
   "dailysangram",
