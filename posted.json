@@ -2361,13 +2361,11 @@
   "https://dailysangram.com/bangladesh/country-news/E9YidJUfqQOp/",
   "https://dailysangram.com/bangladesh/country-news/tlZsqF6F0HKg/",
   "https://www.mzamin.com/article/69752",
-  "https://dailysangram.com/bangladesh/country-news/lfs4FxAlGKyd/"
+  "https://dailysangram.com/bangladesh/country-news/lfs4FxAlGKyd/",
+  "https://www.mzamin.com/article/69754",
+  "https://www.mzamin.com/article/69753"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67439",
-   "time": "2026-12-06T05:00:43.229234+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67441",
    "time": "2026-12-06T05:10:36.915612+00:00"
@@ -4887,10 +4885,13 @@
   {
    "url": "https://www.mzamin.com/article/69752",
    "time": "2026-12-13T04:50:55.006177+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69754",
+   "time": "2026-12-13T05:00:41.165535+00:00"
   }
  ],
  "titles": [
-  "সুনামগঞ্জে সুরমা নদীতে বালুবাহী নৌকা ডুবি, নিখোঁজ ২ শ্রমিক - MZamin",
   "রামদিয়া স্লুইজ গেট খোলা",
   "পাহাড়ে নৈরাজ্য ও হত্যাকাণ্ডের প্রতিবাদে কুড়িগ্রামে মানববন্ধন",
   "কেন একটি দেশের সব নাগরিকদের ভ্রমণ ভিসা স্থগিত করল বৃটেন? - MZamin",
@@ -5189,7 +5190,8 @@
   "চিড়িয়াখানা থেকে পালানো মানুষখেকো বাঘ ৯ দিন পর জীবিত উদ্ধার - MZamin",
   "খুলনায় সন্ত্রাস, অস্ত্র ও মাদকের বিরুদ্ধে যৌথ অভিযান",
   "কালীগঞ্জে কয়েক ঘণ্টার ব্যবধানে সড়ক ও রেল দুর্ঘটনায় নিহত ২",
-  "ব্যাংক বাঁচানোর নামে লুটের দায় জনগণের ঘাড়ে কেন? - MZamin"
+  "ব্যাংক বাঁচানোর নামে লুটের দায় জনগণের ঘাড়ে কেন? - MZamin",
+  "সৌদি আরবে হুথিদের হামলায় দুই বাংলাদেশি নিহত, ঢাকার নিন্দা - MZamin"
  ],
  "seeded": [
   "dailysangram",
