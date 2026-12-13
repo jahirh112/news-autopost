@@ -2453,21 +2453,10 @@
   "https://www.mzamin.com/article/69805",
   "https://www.mzamin.com/article/69803",
   "https://www.mzamin.com/article/69807",
-  "https://www.mzamin.com/article/69806"
+  "https://www.mzamin.com/article/69806",
+  "https://www.mzamin.com/article/69808"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67498",
-   "time": "2026-12-06T12:45:54.273999+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67499",
-   "time": "2026-12-06T12:46:05.065320+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67500",
-   "time": "2026-12-06T12:50:44.197218+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/ttwQAMKFzxPjhcjw/",
    "time": "2026-12-06T12:55:44.599422+00:00"
@@ -4915,10 +4904,13 @@
   {
    "url": "https://www.mzamin.com/article/69806",
    "time": "2026-12-13T12:30:50.806890+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69808",
+   "time": "2026-12-13T12:50:43.724847+00:00"
   }
  ],
  "titles": [
-  "প্রয়োজনে আন্তর্জাতিক ফোরামে যাবে বাংলাদেশ",
   "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এখন কী করবে",
   "বিজয়ের মাস ডিসেম্বর",
   "ইসলামী ছাত্রীসংস্থার সভানেত্রী ডা. নাহিয়ান, সেক্রেটারী তামিমা",
@@ -5217,7 +5209,8 @@
   "ক্ষমতা হারিয়েই রাজপথে নেতানিয়াহু, হুঁশিয়ারি-‘লড়াই তো সবে শুরু’ - MZamin",
   "লক্ষ্মীপুরে ইটভাটায় চাঁদার দাবিতে হামলা ও ভাংচুরের অভিযোগ - MZamin",
   "কোহলির বিশ্বরেকর্ড, রোহিতের ‘বয়সজয়ী’ সেঞ্চুরি - MZamin",
-  "ফ্যাসিবাদের বিরুদ্ধে একটাই বার্তা ‘উই রিভোল্ট’: তারেক রহমান - MZamin"
+  "ফ্যাসিবাদের বিরুদ্ধে একটাই বার্তা ‘উই রিভোল্ট’: তারেক রহমান - MZamin",
+  "বাংলাদেশে ‘ভারত’কে আক্রমণের জন্য উস্কে দিচ্ছে আওয়ামী লীগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
