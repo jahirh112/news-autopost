@@ -2437,21 +2437,14 @@
   "https://dailysangram.com/bangladesh/national/hPHsXpDzyxAhsJ2K/",
   "https://dailysangram.com/bangladesh/health/ZJ53x2ME1ae5OMTD/",
   "https://dailysangram.com/bangladesh/country-news/IlKj0Rbiam0DP7NY/",
-  "https://dailysangram.com/bangladesh/politics/R1EI43KPC9TlXyf8/"
+  "https://dailysangram.com/bangladesh/politics/R1EI43KPC9TlXyf8/",
+  "https://dailysangram.com/bangladesh/country-news/SwVx8ZIiV6hWeWe5/",
+  "https://www.mzamin.com/article/69799",
+  "https://www.mzamin.com/article/69798",
+  "https://dailysangram.com/bangladesh/capital/SgT77afNMDvWaOkS/",
+  "https://www.mzamin.com/article/69797"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67478",
-   "time": "2026-12-06T11:06:13.244338+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67479",
-   "time": "2026-12-06T11:06:27.144236+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67480",
-   "time": "2026-12-06T11:06:57.914443+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/EGHqofWyFg2PxUOU/",
    "time": "2026-12-06T11:15:42.427475+00:00"
@@ -4967,12 +4960,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/IlKj0Rbiam0DP7NY/",
    "time": "2026-12-13T11:00:45.243379+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/SwVx8ZIiV6hWeWe5/",
+   "time": "2026-12-13T11:10:42.923450+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69799",
+   "time": "2026-12-13T11:10:54.460513+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69798",
+   "time": "2026-12-13T11:11:06.146856+00:00"
   }
  ],
  "titles": [
-  "আগামীকাল সর্বসাধারণের জিয়ারতের জন্য উন্মুক্ত থাকবে শহীদ ওসমান হাদির কবর",
-  "২৬শে ডিসেম্বর শিক্ষকরা পাবেন অবসরভাতা, ৪ দিন পর উপবৃত্তি কার্যক্রমের উদ্বোধন - MZamin",
-  "অবশেষে রংপুর থেকে উদ্ধার তিন কিশোরী, গাজীপুরে আনছে পুলিশ",
   "প্রধানমন্ত্রিত্ব হারিয়ে এবার কোন পথে নেতানিয়াহু? - MZamin",
   "শ্রমিকের অধিকার প্রতিষ্ঠায় মালিক-শ্রমিকের ন্যায্য সমন্বয় জরুরি: ডা. শফিকুর রহমান",
   "সম্পর্কে নাটকীয় মোড়, মোদিকে বরণে প্রস্তুত কানাডা - MZamin",
@@ -5269,7 +5271,10 @@
   "আজ থেকে খুলনা নগরীর ৩৬১টি প্রাথমিক বিদ্যালয়ে যাচ্ছে নতুন বই",
   "জিএমপি কমিশনারের পর এবার গাজীপুর সদর মেট্রো থানায় কালেমা তাইয়্যেবা",
   "আজ ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট, নৌ-পরিবহন ও প্রতিরক্ষা বিষয়ে সমঝোতা স্মারক সইয়ের সম্ভাবনা",
-  "ইউটিউবের ভিডিও দেখে চাষ, সাতক্ষীরায় প্যাশন ফলে স্বপ্ন বুনছেন গফফার"
+  "ইউটিউবের ভিডিও দেখে চাষ, সাতক্ষীরায় প্যাশন ফলে স্বপ্ন বুনছেন গফফার",
+  "মুন্সীগঞ্জে টোকিও এডুকেশন সেন্টারের যাত্রা শুরু",
+  "কাওরানবাজারে কার পার্কিংয়ের অনুমতি বাতিল করলো ডিএনসিসি - MZamin",
+  "‘যুক্তরাষ্ট্রের সব মুসলিমই এখন বিপদে’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
