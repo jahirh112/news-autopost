@@ -2393,29 +2393,14 @@
   "https://www.mzamin.com/article/69772",
   "https://dailysangram.com/bangladesh/national/BPBTXdYMYzZq/",
   "https://www.mzamin.com/article/69773",
-  "https://www.mzamin.com/article/69771"
+  "https://www.mzamin.com/article/69771",
+  "https://dailysangram.com/bangladesh/ksgsh3ONn6Tp/",
+  "https://www.mzamin.com/article/69774",
+  "https://www.mzamin.com/article/69775",
+  "https://dailysangram.com/bangladesh/country-news/3NREnvXExWqH/",
+  "https://dailysangram.com/bangladesh/country-news/mVmdbn8Zcx8P/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/yCU9v08J3zKO/",
-   "time": "2026-12-06T07:40:44.275544+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/QkIajoCopql9/",
-   "time": "2026-12-06T07:40:57.807515+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67458",
-   "time": "2026-12-06T07:41:08.733559+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67459",
-   "time": "2026-12-06T07:45:42.133490+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/5eB8l4HhpjNw/",
-   "time": "2026-12-06T07:45:54.183339+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67461",
    "time": "2026-12-06T08:00:53.644091+00:00"
@@ -4907,14 +4892,29 @@
   {
    "url": "https://www.mzamin.com/article/69773",
    "time": "2026-12-13T07:31:06.213100+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/ksgsh3ONn6Tp/",
+   "time": "2026-12-13T07:50:47.624514+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69774",
+   "time": "2026-12-13T07:50:59.559088+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69775",
+   "time": "2026-12-13T07:51:11.680737+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/3NREnvXExWqH/",
+   "time": "2026-12-13T07:51:23.627502+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mVmdbn8Zcx8P/",
+   "time": "2026-12-13T07:51:40.824726+00:00"
   }
  ],
  "titles": [
-  "নিরাপত্তাহীনতায় শ্রীপুর সেটেলমেন্ট অফিস, গুরুত্বপূর্ণ নথি হারানোর শঙ্কা",
-  "জুলাই সনদ ও গণভোট বাস্তবায়ন হলে জাতীয় ঐক্য স্বয়ংক্রিয়ভাবে হবে : জামায়াত আমীর - MZamin",
-  "৮ হাজার ফুট উচ্চতায় বিমানে দুই পাইলটের মারামারি",
-  "‘প্রেক্ষাপট বুঝতে হবে’, জোকোভিচের ২৫তম গ্র্যান্ড স্লাম নিয়ে মন্তব্যের ব্যাখ্যায় নাদাল - MZamin",
-  "ফ্যামিলি কার্ডের তথ্যে সব পরিবারকে সম্পৃক্ত করার নির্দেশ সমাজকল্যাণ মন্ত্রণালয়ের",
   "ম্যাক্রন, মোদিসহ বহু বিশ্বনেতার পাসপোর্ট-ভিসার নথি ফাঁস - MZamin",
   "ফ্যাসিস্টদের আর বাংলাদেশে আশ্রয়-প্রশ্রয় দেয়া হবে না: পানিসম্পদ প্রতিমন্ত্রী - MZamin",
   "কুড়িগ্রামে ২ কেজি গাঁজাসহ মাদক কারবারি গ্রেফতার",
@@ -5209,7 +5209,12 @@
   "মিছিল ও স্লোগানে মুখর চট্টগ্রামে প্রধানমন্ত্রীর জনসভাস্থল - MZamin",
   "ক্যাচ নিয়ে প্রশ্নে ক্ষুব্ধ নাসুম, স্বীকার করলেন ফিল্ডিং ব্যর্থতার দায় - MZamin",
   "যেকোনো মূল্যে স্বাধীনতা ও সার্বভৌমত্ব রক্ষা করতে হবে: প্রধানমন্ত্রী",
-  "৯৩ শতাংশ বাসিন্দার সন্তুষ্টিতে দেশের অন্যতম শীর্ষ সামাজিক সম্প্রীতিপূর্ণ জনপদ টাওয়ার হ্যামলেটস - MZamin"
+  "৯৩ শতাংশ বাসিন্দার সন্তুষ্টিতে দেশের অন্যতম শীর্ষ সামাজিক সম্প্রীতিপূর্ণ জনপদ টাওয়ার হ্যামলেটস - MZamin",
+  "পদ্মা সেতু হয়ে খুলনা থেকে ঢাকায় বাস চলাচল বন্ধ",
+  "ইসরাইলে নতুন সরকারের পক্ষে-বিপক্ষে পাল্টাপাল্টি সমাবেশ - MZamin",
+  "মালাগাকে গোলবন্যায় ভাসিয়ে ১৩৪ বছরের রেকর্ড ভাঙলো বার্সেলোনা - MZamin",
+  "চরমোনাই ইজতেমায় গিয়ে ১২ বছরের শিশু নিখোঁজ",
+  "‘২৩ ডিসেম্বর ভোমরা বন্দরে জামায়াতের উদ্যোগে বিশাল মানবপ্রাচীর গড়ে তোলা হবে’"
  ],
  "seeded": [
   "dailysangram",
