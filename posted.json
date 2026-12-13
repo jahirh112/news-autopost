@@ -2369,7 +2369,11 @@
   "https://dailysangram.com/bangladesh/country-news/lxxBt7avwxyS/",
   "https://www.mzamin.com/article/69757",
   "https://www.mzamin.com/article/69758",
-  "https://www.mzamin.com/article/69759"
+  "https://www.mzamin.com/article/69759",
+  "https://www.mzamin.com/article/69762",
+  "https://www.mzamin.com/article/69761",
+  "https://dailysangram.com/bangladesh/country-news/AhVtKvJpiDGY/",
+  "https://www.mzamin.com/article/69760"
  ],
  "posts": [
   {
@@ -4887,11 +4891,17 @@
   {
    "url": "https://www.mzamin.com/article/69759",
    "time": "2026-12-13T05:50:32.570174+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69762",
+   "time": "2026-12-13T06:00:54.793815+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69761",
+   "time": "2026-12-13T06:01:06.034450+00:00"
   }
  ],
  "titles": [
-  "বড় সুখবর পাচ্ছেন পুলিশ সদস্যরা",
-  "বান্দরবানের তিন উপজেলায় পর্যটক ভ্রমণে নিরুৎসাহিতকরণ",
   "অবকাঠামোগত জটিলতায় থমকে যাবে সুন্দরবনের পর্যটন?",
   "স্বাস্থ্যবিধি লঙ্ঘনের অভিযোগে বন্ধ শাহরুখপত্নীর রেস্তোরাঁ - MZamin",
   "বাংলাদেশের ভারতনীতি কি বদলের পথে? - MZamin",
@@ -5189,7 +5199,9 @@
   "এনসিপির মুকসুদপুর উপজেলা সদস্য সচিবকে তুলে নিয়ে হাতুড়িপেটা করেছে ছাত্রলীগ - MZamin",
   "৫০০ আবেদন করেও মেলেনি চাকরি, চীনের মেধাবী শিক্ষার্থীর জীবনসংগ্রাম - MZamin",
   "মাদারীপুরে আওয়ামী লীগ-বিএনপি সংঘর্ষ, দুই শতাধিক ককটেল বিস্ফোরণ, ঢাকা-বরিশাল মহাসড়ক বন্ধ - MZamin",
-  "গোপালগঞ্জ দিয়ে ১১ জেলার বাস চলাচল বন্ধ - MZamin"
+  "গোপালগঞ্জ দিয়ে ১১ জেলার বাস চলাচল বন্ধ - MZamin",
+  "পৃথিবী জ্বলছে, ধনকুবেরের বালতিতে টাকা! - MZamin",
+  "তিন দিনের রাষ্ট্রীয় সফরে আজ ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট - MZamin"
  ],
  "seeded": [
   "dailysangram",
