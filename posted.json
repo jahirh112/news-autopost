@@ -2376,17 +2376,11 @@
   "https://www.mzamin.com/article/69760",
   "https://www.mzamin.com/article/69763",
   "https://www.mzamin.com/article/69764",
-  "https://dailysangram.com/bangladesh/country-news/LrzCPLKWEHhE/"
+  "https://dailysangram.com/bangladesh/country-news/LrzCPLKWEHhE/",
+  "https://dailysangram.com/bangladesh/national/CWfGLulfMUhb/",
+  "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67450",
-   "time": "2026-12-06T06:40:39.088681+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67448",
-   "time": "2026-12-06T06:40:51.058596+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67449",
    "time": "2026-12-06T06:41:02.039671+00:00"
@@ -4906,11 +4900,17 @@
   {
    "url": "https://www.mzamin.com/article/69764",
    "time": "2026-12-13T06:30:46.303638+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/CWfGLulfMUhb/",
+   "time": "2026-12-13T06:40:39.895575+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/",
+   "time": "2026-12-13T06:40:52.900718+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশের ভারতনীতি কি বদলের পথে? - MZamin",
-  "১৫০ বছরের মধ্যে প্রথমবার মালদ্বীপে ঘূর্ণিঝড়ের আঘাত - MZamin",
   "সাতক্ষীরা সাংবাদিক কেন্দ্রের নির্বাচন: সামাদ সভাপতি, বিপ্লব সম্পাদক, হোসেন সাংগঠনিক সম্পাদক - MZamin",
   "তানজিদের সেঞ্চুরির পরও হার, লিটনের চোখে ঘাটতি ১৫-২০ রান - MZamin",
   "গাদি আইজেনকট: নেতানিয়াহুর পরিশোধিত সংস্করণ - MZamin",
@@ -5208,7 +5208,9 @@
   "পৃথিবী জ্বলছে, ধনকুবেরের বালতিতে টাকা! - MZamin",
   "তিন দিনের রাষ্ট্রীয় সফরে আজ ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট - MZamin",
   "চট্টগ্রাম সামরিক একাডেমিতে প্রেসিডেন্ট প্যারেড অনুষ্ঠানে প্রধানমন্ত্রী - MZamin",
-  "বাংলাদেশিদের ফেরত নিতে ইইউর চাপ, আলোচনায় ভিসা বিধিনিষেধ - MZamin"
+  "বাংলাদেশিদের ফেরত নিতে ইইউর চাপ, আলোচনায় ভিসা বিধিনিষেধ - MZamin",
+  "রাষ্ট্রপতি কুচকাওয়াজ অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী",
+  "ছয় সীমান্তবর্তী এলাকায় জামায়াতের প্রতিবাদ সমাবেশ"
  ],
  "seeded": [
   "dailysangram",
