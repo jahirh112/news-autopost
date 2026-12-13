@@ -2467,17 +2467,11 @@
   "https://dailysangram.com/bangladesh/country-news/01iCsT5R5NyAHgn7/",
   "https://www.mzamin.com/article/69814",
   "https://www.mzamin.com/article/69813",
-  "https://dailysangram.com/bangladesh/country-news/mGLVAmr9fcgVgoPe/"
+  "https://dailysangram.com/bangladesh/country-news/mGLVAmr9fcgVgoPe/",
+  "https://dailysangram.com/bangladesh/national/OHBxYQV9fzIUrOi3/",
+  "https://dailysangram.com/bangladesh/politics/AKY7UMnMwHyoeR4s/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67508",
-   "time": "2026-12-06T13:26:26.613532+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67507",
-   "time": "2026-12-06T13:26:40.396588+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67509",
    "time": "2026-12-06T13:35:39.633872+00:00"
@@ -4937,10 +4931,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mGLVAmr9fcgVgoPe/",
    "time": "2026-12-13T13:20:57.759537+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/OHBxYQV9fzIUrOi3/",
+   "time": "2026-12-13T13:30:46.821132+00:00"
   }
  ],
  "titles": [
-  "নোয়াখালী সদর সাব-রেজিস্ট্রি অফিসের বালাম বই উধাও - MZamin",
   "নিউ ইয়র্কে পাকিস্তানের বিপক্ষে প্রীতি ম্যাচ খেলতে পারেন হামজারা - MZamin",
   "জ্বালানি ও নিত্যপণ্যের মূল্যবৃদ্ধির প্রতিবাদে শ্রমজীবী সংঘের বিক্ষোভ - MZamin",
   "পতেঙ্গা-ইপিজেডের দুই গোডাউনে মিললো ১০ হাজার লিটার জ্বালানি - MZamin",
@@ -5239,7 +5236,8 @@
   "কেএমপিতে পাঁচ কর্মকর্তার পদায়ন, চার থানায় নতুন ওসি",
   "পঞ্চম ধাপে ৬ হাজার গ্রাহক পাবেন বীমা দাবির প্রায় ২৬ কোটি টাকা - MZamin",
   "এলডিসি উত্তরণের পর জলবায়ু তহবিল হারানোর শঙ্কায় দেশ: সিপিডি - MZamin",
-  "মাদক, মাটি লুট ও সন্ত্রাস দমনে কঠোর অভিযানের দাবি এমপি সালাউদ্দিন আইয়ুবীর"
+  "মাদক, মাটি লুট ও সন্ত্রাস দমনে কঠোর অভিযানের দাবি এমপি সালাউদ্দিন আইয়ুবীর",
+  "শহীদ বুদ্ধিজীবী দিবস ও বিজয় দিবস যথাযোগ্য মর্যাদায় পালনের আহ্বান বিরোধীদলীয় নেতার"
  ],
  "seeded": [
   "dailysangram",
