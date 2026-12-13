@@ -2366,17 +2366,10 @@
   "https://www.mzamin.com/article/69753",
   "https://www.mzamin.com/article/69756",
   "https://www.mzamin.com/article/69755",
-  "https://dailysangram.com/bangladesh/country-news/lxxBt7avwxyS/"
+  "https://dailysangram.com/bangladesh/country-news/lxxBt7avwxyS/",
+  "https://www.mzamin.com/article/69757"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67444",
-   "time": "2026-12-06T05:25:35.523338+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67445",
-   "time": "2026-12-06T05:30:37.586111+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67446",
    "time": "2026-12-06T05:35:32.260366+00:00"
@@ -4884,10 +4877,13 @@
   {
    "url": "https://www.mzamin.com/article/69755",
    "time": "2026-12-13T05:10:56.464256+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69757",
+   "time": "2026-12-13T05:30:48.128066+00:00"
   }
  ],
  "titles": [
-  "কেন একটি দেশের সব নাগরিকদের ভ্রমণ ভিসা স্থগিত করল বৃটেন? - MZamin",
   "বিশ্বদরবারে মাটির টালি, জিআই স্বীকৃতি ও নতুন সম্ভাবনার হাতছানি",
   "ভরিতে ৫২৪৯ টাকা কমলো স্বর্ণের দাম - MZamin",
   "বড় সুখবর পাচ্ছেন পুলিশ সদস্যরা",
@@ -5186,7 +5182,8 @@
   "ব্যাংক বাঁচানোর নামে লুটের দায় জনগণের ঘাড়ে কেন? - MZamin",
   "সৌদি আরবে হুথিদের হামলায় দুই বাংলাদেশি নিহত, ঢাকার নিন্দা - MZamin",
   "চলে গেলেন চিত্রগ্রাহক প্রবীণ ভাট - MZamin",
-  "এনসিপির মুকসুদপুর উপজেলা সদস্য সচিবকে তুলে নিয়ে হাতুড়িপেটা করেছে ছাত্রলীগ - MZamin"
+  "এনসিপির মুকসুদপুর উপজেলা সদস্য সচিবকে তুলে নিয়ে হাতুড়িপেটা করেছে ছাত্রলীগ - MZamin",
+  "৫০০ আবেদন করেও মেলেনি চাকরি, চীনের মেধাবী শিক্ষার্থীর জীবনসংগ্রাম - MZamin"
  ],
  "seeded": [
   "dailysangram",
