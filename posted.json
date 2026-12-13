@@ -2432,13 +2432,12 @@
   "https://dailysangram.com/bangladesh/national/w8AIBG1Cw5ErFVWz/",
   "https://dailysangram.com/bangladesh/country-news/FXZHnD1BgJM5aA7a/",
   "https://dailysangram.com/bangladesh/national/zmD8WqCIwicCTD0Z/",
-  "https://www.mzamin.com/article/69796"
+  "https://www.mzamin.com/article/69796",
+  "https://dailysangram.com/bangladesh/country-news/doLxJiqg1adsnwbB/",
+  "https://dailysangram.com/bangladesh/national/hPHsXpDzyxAhsJ2K/",
+  "https://dailysangram.com/bangladesh/health/ZJ53x2ME1ae5OMTD/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/AAC3YcLnXKk6bhgp/",
-   "time": "2026-12-06T10:45:40.234873+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67478",
    "time": "2026-12-06T11:06:13.244338+00:00"
@@ -4954,11 +4953,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/FXZHnD1BgJM5aA7a/",
    "time": "2026-12-13T10:40:53.924162+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/doLxJiqg1adsnwbB/",
+   "time": "2026-12-13T10:50:38.947284+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/hPHsXpDzyxAhsJ2K/",
+   "time": "2026-12-13T10:50:53.112241+00:00"
   }
  ],
  "titles": [
-  "যশোরের সীমান্তে পাহারায় বিজিবির পাশে থাকবে জামায়াত: আজীজুর রহমান এমপি",
-  "মানবাধিকার সুরক্ষায় তরুণদের উদ্যোগ রাষ্ট্রযন্ত্রের জন্য ‘ঘুম ভাঙানোর ডাক’: আইনমন্ত্রী - MZamin",
   "মানবজমিনের কর্মী দুলাল হাসান আর নেই - MZamin",
   "আগামীকাল সর্বসাধারণের জিয়ারতের জন্য উন্মুক্ত থাকবে শহীদ ওসমান হাদির কবর",
   "২৬শে ডিসেম্বর শিক্ষকরা পাবেন অবসরভাতা, ৪ দিন পর উপবৃত্তি কার্যক্রমের উদ্বোধন - MZamin",
@@ -5256,7 +5261,9 @@
   "আগামীর ঢাকা গড়তে তরুণদের চিন্তা, উদ্ভাবন ও পরিকল্পনাকে গুরুত্ব দিতে হবে: সেলিম উদ্দিন - MZamin",
   "ইসলামবিরোধী শক্তির বিরুদ্ধে সকলকে ঐক্যবদ্ধ থাকতে হবে: হুইপ দুলু - MZamin",
   "ষষ্ঠ থেকে স্নাতক পর্যন্ত উপবৃত্তি দেবে সরকার, ২০ ডিসেম্বর পর্যন্ত আবেদন",
-  "আজ থেকে খুলনা নগরীর ৩৬১টি প্রাথমিক বিদ্যালয়ে যাচ্ছে নতুন বই"
+  "আজ থেকে খুলনা নগরীর ৩৬১টি প্রাথমিক বিদ্যালয়ে যাচ্ছে নতুন বই",
+  "জিএমপি কমিশনারের পর এবার গাজীপুর সদর মেট্রো থানায় কালেমা তাইয়্যেবা",
+  "আজ ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট, নৌ-পরিবহন ও প্রতিরক্ষা বিষয়ে সমঝোতা স্মারক সইয়ের সম্ভাবনা"
  ],
  "seeded": [
   "dailysangram",
