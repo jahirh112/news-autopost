@@ -2398,13 +2398,11 @@
   "https://www.mzamin.com/article/69774",
   "https://www.mzamin.com/article/69775",
   "https://dailysangram.com/bangladesh/country-news/3NREnvXExWqH/",
-  "https://dailysangram.com/bangladesh/country-news/mVmdbn8Zcx8P/"
+  "https://dailysangram.com/bangladesh/country-news/mVmdbn8Zcx8P/",
+  "https://www.mzamin.com/article/69777",
+  "https://www.mzamin.com/article/69776"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67461",
-   "time": "2026-12-06T08:00:53.644091+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67462",
    "time": "2026-12-06T08:01:05.799054+00:00"
@@ -4912,11 +4910,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mVmdbn8Zcx8P/",
    "time": "2026-12-13T07:51:40.824726+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69777",
+   "time": "2026-12-13T08:00:45.767068+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69776",
+   "time": "2026-12-13T08:00:58.733986+00:00"
   }
  ],
  "titles": [
-  "ম্যাক্রন, মোদিসহ বহু বিশ্বনেতার পাসপোর্ট-ভিসার নথি ফাঁস - MZamin",
-  "ফ্যাসিস্টদের আর বাংলাদেশে আশ্রয়-প্রশ্রয় দেয়া হবে না: পানিসম্পদ প্রতিমন্ত্রী - MZamin",
   "কুড়িগ্রামে ২ কেজি গাঁজাসহ মাদক কারবারি গ্রেফতার",
   "মুক্তিযুদ্ধের মূল চেতনাকে দলীয় স্বার্থে বারবার বিকৃত করা হয়েছে",
   "জুমার নামাজ শেষে শিশু-কিশোরদের সঙ্গে সময় কাটালেন প্রধানমন্ত্রী - MZamin",
@@ -5214,7 +5218,9 @@
   "ইসরাইলে নতুন সরকারের পক্ষে-বিপক্ষে পাল্টাপাল্টি সমাবেশ - MZamin",
   "মালাগাকে গোলবন্যায় ভাসিয়ে ১৩৪ বছরের রেকর্ড ভাঙলো বার্সেলোনা - MZamin",
   "চরমোনাই ইজতেমায় গিয়ে ১২ বছরের শিশু নিখোঁজ",
-  "‘২৩ ডিসেম্বর ভোমরা বন্দরে জামায়াতের উদ্যোগে বিশাল মানবপ্রাচীর গড়ে তোলা হবে’"
+  "‘২৩ ডিসেম্বর ভোমরা বন্দরে জামায়াতের উদ্যোগে বিশাল মানবপ্রাচীর গড়ে তোলা হবে’",
+  "রাজধানীতে দিনভর সূর্যের দেখা নেই, যা আছে পূর্বাভাসে - MZamin",
+  "মঙ্গলবার থেকে বাড়তে পারে শীত, আজ সর্বনিম্ন তাপমাত্রা ১২.৫ ডিগ্রি সেলসিয়াস - MZamin"
  ],
  "seeded": [
   "dailysangram",
