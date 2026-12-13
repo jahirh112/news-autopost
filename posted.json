@@ -2378,41 +2378,10 @@
   "https://www.mzamin.com/article/69764",
   "https://dailysangram.com/bangladesh/country-news/LrzCPLKWEHhE/",
   "https://dailysangram.com/bangladesh/national/CWfGLulfMUhb/",
-  "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/"
+  "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/",
+  "https://www.mzamin.com/article/69765"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67449",
-   "time": "2026-12-06T06:41:02.039671+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/ZBJmnqd3ywQi/",
-   "time": "2026-12-06T06:41:11.127341+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/SgFfVW7eM4Ix/",
-   "time": "2026-12-06T06:41:23.713083+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/rjQLFBh74EEL/",
-   "time": "2026-12-06T06:45:38.943069+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/3jdS3l2kI2Hx/",
-   "time": "2026-12-06T06:45:48.840128+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67451",
-   "time": "2026-12-06T06:46:00.873544+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/OX1B3BSrt7DY/",
-   "time": "2026-12-06T06:50:35.463747+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/lSdegRrW0y1h/",
-   "time": "2026-12-06T06:50:43.598725+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/OvQf8VblCUTt/",
    "time": "2026-12-06T06:50:52.695416+00:00"
@@ -4908,10 +4877,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/",
    "time": "2026-12-13T06:40:52.900718+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69765",
+   "time": "2026-12-13T06:50:44.812293+00:00"
   }
  ],
  "titles": [
-  "সাতক্ষীরা সাংবাদিক কেন্দ্রের নির্বাচন: সামাদ সভাপতি, বিপ্লব সম্পাদক, হোসেন সাংগঠনিক সম্পাদক - MZamin",
   "তানজিদের সেঞ্চুরির পরও হার, লিটনের চোখে ঘাটতি ১৫-২০ রান - MZamin",
   "গাদি আইজেনকট: নেতানিয়াহুর পরিশোধিত সংস্করণ - MZamin",
   "সেঞ্চুরির জন্য ধীরে খেলার অভিযোগ অস্বীকার তানজিদের - MZamin",
@@ -5210,7 +5182,8 @@
   "চট্টগ্রাম সামরিক একাডেমিতে প্রেসিডেন্ট প্যারেড অনুষ্ঠানে প্রধানমন্ত্রী - MZamin",
   "বাংলাদেশিদের ফেরত নিতে ইইউর চাপ, আলোচনায় ভিসা বিধিনিষেধ - MZamin",
   "রাষ্ট্রপতি কুচকাওয়াজ অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী",
-  "ছয় সীমান্তবর্তী এলাকায় জামায়াতের প্রতিবাদ সমাবেশ"
+  "ছয় সীমান্তবর্তী এলাকায় জামায়াতের প্রতিবাদ সমাবেশ",
+  "ইমাম-মুয়াজ্জিনদের সরকারি সম্মানী ও কিছু কথা - MZamin"
  ],
  "seeded": [
   "dailysangram",
