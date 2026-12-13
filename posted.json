@@ -2444,17 +2444,10 @@
   "https://dailysangram.com/bangladesh/capital/SgT77afNMDvWaOkS/",
   "https://www.mzamin.com/article/69797",
   "https://dailysangram.com/bangladesh/politics/MzkKvsjmyDPe6jbg/",
-  "https://dailysangram.com/international/td7cLKu9c4iKZ5kB/"
+  "https://dailysangram.com/international/td7cLKu9c4iKZ5kB/",
+  "https://www.mzamin.com/article/69800"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/KucRfRTxdqrPM1qz/",
-   "time": "2026-12-06T11:20:42.531156+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67483",
-   "time": "2026-12-06T11:25:34.851697+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67484",
    "time": "2026-12-06T11:35:38.502803+00:00"
@@ -4970,10 +4963,13 @@
   {
    "url": "https://www.mzamin.com/article/69798",
    "time": "2026-12-13T11:11:06.146856+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69800",
+   "time": "2026-12-13T11:30:46.697253+00:00"
   }
  ],
  "titles": [
-  "প্রধানমন্ত্রিত্ব হারিয়ে এবার কোন পথে নেতানিয়াহু? - MZamin",
   "শ্রমিকের অধিকার প্রতিষ্ঠায় মালিক-শ্রমিকের ন্যায্য সমন্বয় জরুরি: ডা. শফিকুর রহমান",
   "সম্পর্কে নাটকীয় মোড়, মোদিকে বরণে প্রস্তুত কানাডা - MZamin",
   "ভিসির আকস্মিক পরিদর্শনে ধরা পড়ল নকল, বহিষ্কার ১৯ পরীক্ষার্থী",
@@ -5272,7 +5268,8 @@
   "ইউটিউবের ভিডিও দেখে চাষ, সাতক্ষীরায় প্যাশন ফলে স্বপ্ন বুনছেন গফফার",
   "মুন্সীগঞ্জে টোকিও এডুকেশন সেন্টারের যাত্রা শুরু",
   "কাওরানবাজারে কার পার্কিংয়ের অনুমতি বাতিল করলো ডিএনসিসি - MZamin",
-  "‘যুক্তরাষ্ট্রের সব মুসলিমই এখন বিপদে’ - MZamin"
+  "‘যুক্তরাষ্ট্রের সব মুসলিমই এখন বিপদে’ - MZamin",
+  "সার্বিয়ায় ভয়াবহ বিস্ফোরণ: ধ্বংসস্তূপে চলছে মরদেহের খোঁজ, নিহত বেড়ে ১৩ - MZamin"
  ],
  "seeded": [
   "dailysangram",
