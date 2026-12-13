@@ -2478,13 +2478,11 @@
   "https://www.mzamin.com/article/69818",
   "https://dailysangram.com/bangladesh/country-news/0jH83z26zHYscvra/",
   "https://www.mzamin.com/article/69828",
-  "https://www.mzamin.com/article/69829"
+  "https://www.mzamin.com/article/69829",
+  "https://www.mzamin.com/article/69830",
+  "https://dailysangram.com/bangladesh/politics/MqVaAdGhR0PoSMW4/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67512",
-   "time": "2026-12-06T14:01:44.555209+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67852",
    "time": "2026-12-07T12:26:46.014651+00:00"
@@ -4952,10 +4950,13 @@
   {
    "url": "https://www.mzamin.com/article/69829",
    "time": "2026-12-13T14:01:30.952278+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69830",
+   "time": "2026-12-13T14:10:43.561379+00:00"
   }
  ],
  "titles": [
-  "সুইজারল্যান্ডের কাছে হেরে নবম স্থান নির্ধারণীতে বাংলাদেশ - MZamin",
   "পার্বত্য অঞ্চলে সন্ত্রাসের প্রতিবাদে সিলেট মহানগর জামায়াতের মিছিল সমাবেশ - MZamin",
   "ভারতের পরাধীন হয়ে বেঁচে থাকার জন্য বাংলাদেশ স্বাধীন হয়নি’ - MZamin",
   "বিজয় দিবস সোতোকান কারাতে চ্যাম্পিয়নশিপ - MZamin",
@@ -5254,7 +5255,8 @@
   "শুধু রান্নায় বিদ্যুৎ ব্যবহার করলে এলপিজি আমদানি ব্যয় কমবে ২,৬৯০ কোটি টাকা - MZamin",
   "আড়াইবাড়ি দরবার শরীফের ৮৮তম মাহফিলের প্রস্তুতি সভা অনুষ্ঠিত",
   "হাজারো ছবিতে আফগানদের হত্যার আলামত? চাপে বৃটিশ অভিজাত বাহিনী - MZamin",
-  "ওয়ানডে বিশ্বকাপের টিকিট বিক্রি শুরু কাল - MZamin"
+  "ওয়ানডে বিশ্বকাপের টিকিট বিক্রি শুরু কাল - MZamin",
+  "সংশোধিত তামাক নিয়ন্ত্রণ আইনের পূর্ণ সুফল পেতে চাই দ্রুত বিধিমালা - MZamin"
  ],
  "seeded": [
   "dailysangram",
