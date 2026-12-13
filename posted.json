@@ -2448,17 +2448,12 @@
   "https://www.mzamin.com/article/69800",
   "https://dailysangram.com/international/bnQeJ4bOuOU5U8pX/",
   "https://www.mzamin.com/article/69801",
-  "https://www.mzamin.com/article/69802"
+  "https://www.mzamin.com/article/69802",
+  "https://www.mzamin.com/article/69804",
+  "https://www.mzamin.com/article/69805",
+  "https://www.mzamin.com/article/69803"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/WAWgwV2TvlCVw2cy/",
-   "time": "2026-12-06T12:20:40.877631+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67493",
-   "time": "2026-12-06T12:20:54.109240+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/FxcpYLICH45Bj9Tq/",
    "time": "2026-12-06T12:25:37.610696+00:00"
@@ -4926,12 +4921,21 @@
   {
    "url": "https://www.mzamin.com/article/69802",
    "time": "2026-12-13T12:10:54.507303+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69804",
+   "time": "2026-12-13T12:20:31.443788+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69805",
+   "time": "2026-12-13T12:20:42.582367+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69803",
+   "time": "2026-12-13T12:20:54.067355+00:00"
   }
  ],
  "titles": [
-  "দ্যা স্কলার্স ফোরাম ঢাকার সংবর্ধনা ও বৃত্তি প্রদান অনুষ্ঠান অনুষ্ঠিত",
-  "এমওইউর মেয়াদ বাড়াতে সম্মত মালয়েশিয়া ও বাংলাদেশ - MZamin",
-  "গোয়ালন্দে মেয়রপ্রার্থী জাহাঙ্গীর খানের শীতবস্ত্র বিতরণ - MZamin",
   "তিন দশক পর অ্যালামনাই অ্যাসোসিয়েশন পাচ্ছে ঢাবির থিয়েটার বিভাগ - MZamin",
   "অপহৃত তিনজনকে উদ্ধারে তৎপর যৌথবাহিনী",
   "প্রয়োজনে আন্তর্জাতিক ফোরামে যাবে বাংলাদেশ",
@@ -5228,7 +5232,10 @@
   "সার্বিয়ায় ভয়াবহ বিস্ফোরণ: ধ্বংসস্তূপে চলছে মরদেহের খোঁজ, নিহত বেড়ে ১৩ - MZamin",
   "‘মস্কোয় গিয়ে পুতিনের সঙ্গে সমঝোতা করো’",
   "ট্রাম্পকে পাশ কাটিয়ে মোদি-কার্নির বড় বাণিজ্যিক চাল - MZamin",
-  "নকলমুক্ত প্রসাধনীর নিশ্চয়তা নিয়ে দক্ষিণ বনশ্রীতে হারল্যান স্টোর - MZamin"
+  "নকলমুক্ত প্রসাধনীর নিশ্চয়তা নিয়ে দক্ষিণ বনশ্রীতে হারল্যান স্টোর - MZamin",
+  "দাউদকান্দিতে অগ্নিকাণ্ডে সাত দোকান পুড়ে ছাই - MZamin",
+  "ক্ষমতা হারিয়েই রাজপথে নেতানিয়াহু, হুঁশিয়ারি-‘লড়াই তো সবে শুরু’ - MZamin",
+  "লক্ষ্মীপুরে ইটভাটায় চাঁদার দাবিতে হামলা ও ভাংচুরের অভিযোগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
