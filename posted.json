@@ -2408,21 +2408,14 @@
   "https://dailysangram.com/bangladesh/country-news/ZwzViF9qKZJ3/",
   "https://dailysangram.com/bangladesh/country-news/qhKnj6xGzNcq/",
   "https://dailysangram.com/bangladesh/country-news/itpV29CfwgZB/",
-  "https://dailysangram.com/bangladesh/country-news/C2a2dCtpWHvI/"
+  "https://dailysangram.com/bangladesh/country-news/C2a2dCtpWHvI/",
+  "https://dailysangram.com/bangladesh/capital/1XI7BjxUPyUy/",
+  "https://www.mzamin.com/article/69783",
+  "https://www.mzamin.com/article/69782",
+  "https://www.mzamin.com/article/69781",
+  "https://www.mzamin.com/article/69780"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67464",
-   "time": "2026-12-06T08:45:37.642865+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67463",
-   "time": "2026-12-06T08:45:47.083264+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67465",
-   "time": "2026-12-06T08:50:36.259421+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67467",
    "time": "2026-12-06T09:05:32.703414+00:00"
@@ -4934,13 +4927,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/qhKnj6xGzNcq/",
    "time": "2026-12-13T08:40:55.748413+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/1XI7BjxUPyUy/",
+   "time": "2026-12-13T08:50:45.908026+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69783",
+   "time": "2026-12-13T08:50:56.992443+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69782",
+   "time": "2026-12-13T08:51:10.588995+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69781",
+   "time": "2026-12-13T08:51:20.309452+00:00"
   }
  ],
  "titles": [
-  "মোহামেডানের জয়ে ফেরার দিনে শীর্ষস্থান মজবুত পুলিশের - MZamin",
-  "আইজেনকটের উত্থানে যুক্তরাষ্ট্র ও বিশ্বরাজনীতিতে কী বদল আসছে? - MZamin",
-  "নিকোলসের শতকের পর ফিলিপস-ব্লান্ডেলের প্রতিরোধ, এগিয়ে নিউজিল্যান্ড - MZamin",
-  "ভবনের দেয়ালে রং করতে গিয়ে বিদ্যুৎস্পৃষ্টে তরুণের মৃত্যু",
   "ভারতের আধিপত্যবাদী প্রতিহত করার হুঁশিয়ারি রিজভীর - MZamin",
   "সাতক্ষীরায় এসআরবির অভিযানে মাদকসহ আটক ৬",
   "ডিসেম্বরেই কেন বড় পরীক্ষার মুখে ঢাকা-দিল্লি সম্পর্ক? - MZamin",
@@ -5236,7 +5241,11 @@
   "সচিবালয়ের ভেতরে ককটেল বিস্ফোরণ",
   "পুলিশের গাড়ি থেকে আওয়ামী লীগ নেতাকে ছিনিয়ে নেয়ার অভিযোগ বিএনপির নেতা-কর্মীদের বিরুদ্ধে - MZamin",
   "ডুয়েট-ঢাবির কনফুসিয়াস ইনস্টিটিউটের চুক্তি",
-  "নাটোর শহর শাখার নায়েবে আমমির আব্দুল হান্নান মারা গেছেন"
+  "নাটোর শহর শাখার নায়েবে আমমির আব্দুল হান্নান মারা গেছেন",
+  "রাজধানীতে মুষলধারে বৃষ্টি",
+  "ক্যারি-কামিন্সের অদম্য প্রতিরোধ, জয় হাতছাড়া নিউজিল্যান্ডের - MZamin",
+  "প্রেসিডেন্ট মুইজ্জুর ঢাকা সফর নিয়ে যা জানালো মালদ্বীপ - MZamin",
+  "তারেক রহমানকে দেখতে বরগুনা থেকে চট্টগ্রামে নুরু মিয়া - MZamin"
  ],
  "seeded": [
   "dailysangram",
