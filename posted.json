@@ -2480,7 +2480,9 @@
   "https://www.mzamin.com/article/69828",
   "https://www.mzamin.com/article/69829",
   "https://www.mzamin.com/article/69830",
-  "https://dailysangram.com/bangladesh/politics/MqVaAdGhR0PoSMW4/"
+  "https://dailysangram.com/bangladesh/politics/MqVaAdGhR0PoSMW4/",
+  "https://dailysangram.com/bangladesh/national/LOH7RgIqZbf9NLNy/",
+  "https://www.mzamin.com/article/69838"
  ],
  "posts": [
   {
@@ -4954,10 +4956,13 @@
   {
    "url": "https://www.mzamin.com/article/69830",
    "time": "2026-12-13T14:10:43.561379+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/LOH7RgIqZbf9NLNy/",
+   "time": "2026-12-13T14:30:45.230263+00:00"
   }
  ],
  "titles": [
-  "পার্বত্য অঞ্চলে সন্ত্রাসের প্রতিবাদে সিলেট মহানগর জামায়াতের মিছিল সমাবেশ - MZamin",
   "ভারতের পরাধীন হয়ে বেঁচে থাকার জন্য বাংলাদেশ স্বাধীন হয়নি’ - MZamin",
   "বিজয় দিবস সোতোকান কারাতে চ্যাম্পিয়নশিপ - MZamin",
   "স্পিকারের সিলেট সফর ও সিলেট মুক্ত দিবস উদ্যাপন উপলক্ষে প্রস্তুতিমূলক সভা - MZamin",
@@ -5256,7 +5261,8 @@
   "আড়াইবাড়ি দরবার শরীফের ৮৮তম মাহফিলের প্রস্তুতি সভা অনুষ্ঠিত",
   "হাজারো ছবিতে আফগানদের হত্যার আলামত? চাপে বৃটিশ অভিজাত বাহিনী - MZamin",
   "ওয়ানডে বিশ্বকাপের টিকিট বিক্রি শুরু কাল - MZamin",
-  "সংশোধিত তামাক নিয়ন্ত্রণ আইনের পূর্ণ সুফল পেতে চাই দ্রুত বিধিমালা - MZamin"
+  "সংশোধিত তামাক নিয়ন্ত্রণ আইনের পূর্ণ সুফল পেতে চাই দ্রুত বিধিমালা - MZamin",
+  "রাষ্ট্রাচারের অংশ হিসেবে আগামীকাল শহীদ বুদ্ধিজীবী স্মৃতিসৌধে যাবেন বিরোধীদলীয় নেতা"
  ],
  "seeded": [
   "dailysangram",
