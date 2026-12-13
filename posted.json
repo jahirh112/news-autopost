@@ -2404,13 +2404,13 @@
   "https://dailysangram.com/bangladesh/capital/7wkQ9L17O2sd/",
   "https://www.mzamin.com/article/69778",
   "https://www.mzamin.com/article/69779",
-  "https://dailysangram.com/bangladesh/politics/hpVr14moSLob/"
+  "https://dailysangram.com/bangladesh/politics/hpVr14moSLob/",
+  "https://dailysangram.com/bangladesh/country-news/ZwzViF9qKZJ3/",
+  "https://dailysangram.com/bangladesh/country-news/qhKnj6xGzNcq/",
+  "https://dailysangram.com/bangladesh/country-news/itpV29CfwgZB/",
+  "https://dailysangram.com/bangladesh/country-news/C2a2dCtpWHvI/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/OVFQUmIxj1GN/",
-   "time": "2026-12-06T08:40:38.438849+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67464",
    "time": "2026-12-06T08:45:37.642865+00:00"
@@ -4926,11 +4926,17 @@
   {
    "url": "https://www.mzamin.com/article/69779",
    "time": "2026-12-13T08:30:46.654447+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/ZwzViF9qKZJ3/",
+   "time": "2026-12-13T08:40:45.036066+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/qhKnj6xGzNcq/",
+   "time": "2026-12-13T08:40:55.748413+00:00"
   }
  ],
  "titles": [
-  "জুমার নামাজ শেষে শিশু-কিশোরদের সঙ্গে সময় কাটালেন প্রধানমন্ত্রী - MZamin",
-  "শহীদ আব্দুল কাদের মোল্লার শাহাদাতবার্ষিকী কাল, তাঁর স্বপ্ন বাস্তবায়নের আহ্বান বিরোধীদলীয় নেতার",
   "মোহামেডানের জয়ে ফেরার দিনে শীর্ষস্থান মজবুত পুলিশের - MZamin",
   "আইজেনকটের উত্থানে যুক্তরাষ্ট্র ও বিশ্বরাজনীতিতে কী বদল আসছে? - MZamin",
   "নিকোলসের শতকের পর ফিলিপস-ব্লান্ডেলের প্রতিরোধ, এগিয়ে নিউজিল্যান্ড - MZamin",
@@ -5228,7 +5234,9 @@
   "রাজধানীতে দিনভর সূর্যের দেখা নেই, যা আছে পূর্বাভাসে - MZamin",
   "মঙ্গলবার থেকে বাড়তে পারে শীত, আজ সর্বনিম্ন তাপমাত্রা ১২.৫ ডিগ্রি সেলসিয়াস - MZamin",
   "সচিবালয়ের ভেতরে ককটেল বিস্ফোরণ",
-  "পুলিশের গাড়ি থেকে আওয়ামী লীগ নেতাকে ছিনিয়ে নেয়ার অভিযোগ বিএনপির নেতা-কর্মীদের বিরুদ্ধে - MZamin"
+  "পুলিশের গাড়ি থেকে আওয়ামী লীগ নেতাকে ছিনিয়ে নেয়ার অভিযোগ বিএনপির নেতা-কর্মীদের বিরুদ্ধে - MZamin",
+  "ডুয়েট-ঢাবির কনফুসিয়াস ইনস্টিটিউটের চুক্তি",
+  "নাটোর শহর শাখার নায়েবে আমমির আব্দুল হান্নান মারা গেছেন"
  ],
  "seeded": [
   "dailysangram",
