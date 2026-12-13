@@ -2454,25 +2454,13 @@
   "https://www.mzamin.com/article/69803",
   "https://www.mzamin.com/article/69807",
   "https://www.mzamin.com/article/69806",
-  "https://www.mzamin.com/article/69808"
+  "https://www.mzamin.com/article/69808",
+  "https://www.mzamin.com/article/69809",
+  "https://dailysangram.com/bangladesh/country-news/8i8fcIrLkti1qUr9/",
+  "https://dailysangram.com/bangladesh/education-campus/zKl65UHiCiMEVoV8/",
+  "https://dailysangram.com/bangladesh/politics/egFasPcbFFzxdrzb/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/ttwQAMKFzxPjhcjw/",
-   "time": "2026-12-06T12:55:44.599422+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67503",
-   "time": "2026-12-06T12:56:04.009332+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67502",
-   "time": "2026-12-06T12:56:16.789776+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67504",
-   "time": "2026-12-06T13:00:46.186621+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/lAggDtwfMJXSZKwc/",
    "time": "2026-12-06T13:05:42.006071+00:00"
@@ -4908,12 +4896,21 @@
   {
    "url": "https://www.mzamin.com/article/69808",
    "time": "2026-12-13T12:50:43.724847+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69809",
+   "time": "2026-12-13T13:00:49.084842+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/8i8fcIrLkti1qUr9/",
+   "time": "2026-12-13T13:01:02.172600+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/zKl65UHiCiMEVoV8/",
+   "time": "2026-12-13T13:01:18.445088+00:00"
   }
  ],
  "titles": [
-  "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এখন কী করবে",
-  "বিজয়ের মাস ডিসেম্বর",
-  "ইসলামী ছাত্রীসংস্থার সভানেত্রী ডা. নাহিয়ান, সেক্রেটারী তামিমা",
   "শীতের সবজিতে বাজার সয়লাব তবুও কমছে না দাম",
   "ঈশ্বরদীতে জামায়াত নেতাদের ১০ ঘরে আগুন, আটক ১",
   "বন্ধ হচ্ছে আবাসিক গ্যাস লাইনের সিঙ্গেল বার্নার",
@@ -5210,7 +5207,10 @@
   "লক্ষ্মীপুরে ইটভাটায় চাঁদার দাবিতে হামলা ও ভাংচুরের অভিযোগ - MZamin",
   "কোহলির বিশ্বরেকর্ড, রোহিতের ‘বয়সজয়ী’ সেঞ্চুরি - MZamin",
   "ফ্যাসিবাদের বিরুদ্ধে একটাই বার্তা ‘উই রিভোল্ট’: তারেক রহমান - MZamin",
-  "বাংলাদেশে ‘ভারত’কে আক্রমণের জন্য উস্কে দিচ্ছে আওয়ামী লীগ - MZamin"
+  "বাংলাদেশে ‘ভারত’কে আক্রমণের জন্য উস্কে দিচ্ছে আওয়ামী লীগ - MZamin",
+  "সান্ত্বনার জয়ের খুঁজে বাংলাদেশ - MZamin",
+  "ঝিনাইদহে ফুটেছে ফুল, চাষিদের চোখ এখন বিজয় দিবসের বাজারে",
+  "শিল্পকলায় ১৫ ডিসেম্বর বসছে ‘আর্ট অব ফেইথ’-এর দ্বিতীয় আসর"
  ],
  "seeded": [
   "dailysangram",
