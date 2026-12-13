@@ -2400,13 +2400,11 @@
   "https://dailysangram.com/bangladesh/country-news/3NREnvXExWqH/",
   "https://dailysangram.com/bangladesh/country-news/mVmdbn8Zcx8P/",
   "https://www.mzamin.com/article/69777",
-  "https://www.mzamin.com/article/69776"
+  "https://www.mzamin.com/article/69776",
+  "https://dailysangram.com/bangladesh/capital/7wkQ9L17O2sd/",
+  "https://www.mzamin.com/article/69778"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67462",
-   "time": "2026-12-06T08:01:05.799054+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/OVFQUmIxj1GN/",
    "time": "2026-12-06T08:40:38.438849+00:00"
@@ -4918,10 +4916,13 @@
   {
    "url": "https://www.mzamin.com/article/69776",
    "time": "2026-12-13T08:00:58.733986+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/7wkQ9L17O2sd/",
+   "time": "2026-12-13T08:10:40.585332+00:00"
   }
  ],
  "titles": [
-  "কুড়িগ্রামে ২ কেজি গাঁজাসহ মাদক কারবারি গ্রেফতার",
   "মুক্তিযুদ্ধের মূল চেতনাকে দলীয় স্বার্থে বারবার বিকৃত করা হয়েছে",
   "জুমার নামাজ শেষে শিশু-কিশোরদের সঙ্গে সময় কাটালেন প্রধানমন্ত্রী - MZamin",
   "শহীদ আব্দুল কাদের মোল্লার শাহাদাতবার্ষিকী কাল, তাঁর স্বপ্ন বাস্তবায়নের আহ্বান বিরোধীদলীয় নেতার",
@@ -5220,7 +5221,8 @@
   "চরমোনাই ইজতেমায় গিয়ে ১২ বছরের শিশু নিখোঁজ",
   "‘২৩ ডিসেম্বর ভোমরা বন্দরে জামায়াতের উদ্যোগে বিশাল মানবপ্রাচীর গড়ে তোলা হবে’",
   "রাজধানীতে দিনভর সূর্যের দেখা নেই, যা আছে পূর্বাভাসে - MZamin",
-  "মঙ্গলবার থেকে বাড়তে পারে শীত, আজ সর্বনিম্ন তাপমাত্রা ১২.৫ ডিগ্রি সেলসিয়াস - MZamin"
+  "মঙ্গলবার থেকে বাড়তে পারে শীত, আজ সর্বনিম্ন তাপমাত্রা ১২.৫ ডিগ্রি সেলসিয়াস - MZamin",
+  "সচিবালয়ের ভেতরে ককটেল বিস্ফোরণ"
  ],
  "seeded": [
   "dailysangram",
