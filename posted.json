@@ -2359,13 +2359,11 @@
   "https://www.mzamin.com/article/69751",
   "https://dailysangram.com/bangladesh/country-news/moQEUIVEUPKa/",
   "https://dailysangram.com/bangladesh/country-news/E9YidJUfqQOp/",
-  "https://dailysangram.com/bangladesh/country-news/tlZsqF6F0HKg/"
+  "https://dailysangram.com/bangladesh/country-news/tlZsqF6F0HKg/",
+  "https://www.mzamin.com/article/69752",
+  "https://dailysangram.com/bangladesh/country-news/lfs4FxAlGKyd/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67437",
-   "time": "2026-12-06T04:50:33.159191+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67439",
    "time": "2026-12-06T05:00:43.229234+00:00"
@@ -4885,10 +4883,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/E9YidJUfqQOp/",
    "time": "2026-12-13T04:41:05.753836+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69752",
+   "time": "2026-12-13T04:50:55.006177+00:00"
   }
  ],
  "titles": [
-  "বিদেশি গোয়েন্দা সংস্থা চালু করছে কানাডা - MZamin",
   "সুনামগঞ্জে সুরমা নদীতে বালুবাহী নৌকা ডুবি, নিখোঁজ ২ শ্রমিক - MZamin",
   "রামদিয়া স্লুইজ গেট খোলা",
   "পাহাড়ে নৈরাজ্য ও হত্যাকাণ্ডের প্রতিবাদে কুড়িগ্রামে মানববন্ধন",
@@ -5187,7 +5188,8 @@
   "কুয়াশার চাদরে ঢাকা রাজধানী",
   "চিড়িয়াখানা থেকে পালানো মানুষখেকো বাঘ ৯ দিন পর জীবিত উদ্ধার - MZamin",
   "খুলনায় সন্ত্রাস, অস্ত্র ও মাদকের বিরুদ্ধে যৌথ অভিযান",
-  "কালীগঞ্জে কয়েক ঘণ্টার ব্যবধানে সড়ক ও রেল দুর্ঘটনায় নিহত ২"
+  "কালীগঞ্জে কয়েক ঘণ্টার ব্যবধানে সড়ক ও রেল দুর্ঘটনায় নিহত ২",
+  "ব্যাংক বাঁচানোর নামে লুটের দায় জনগণের ঘাড়ে কেন? - MZamin"
  ],
  "seeded": [
   "dailysangram",
