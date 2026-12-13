@@ -2435,7 +2435,9 @@
   "https://www.mzamin.com/article/69796",
   "https://dailysangram.com/bangladesh/country-news/doLxJiqg1adsnwbB/",
   "https://dailysangram.com/bangladesh/national/hPHsXpDzyxAhsJ2K/",
-  "https://dailysangram.com/bangladesh/health/ZJ53x2ME1ae5OMTD/"
+  "https://dailysangram.com/bangladesh/health/ZJ53x2ME1ae5OMTD/",
+  "https://dailysangram.com/bangladesh/country-news/IlKj0Rbiam0DP7NY/",
+  "https://dailysangram.com/bangladesh/politics/R1EI43KPC9TlXyf8/"
  ],
  "posts": [
   {
@@ -4961,10 +4963,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/hPHsXpDzyxAhsJ2K/",
    "time": "2026-12-13T10:50:53.112241+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/IlKj0Rbiam0DP7NY/",
+   "time": "2026-12-13T11:00:45.243379+00:00"
   }
  ],
  "titles": [
-  "মানবজমিনের কর্মী দুলাল হাসান আর নেই - MZamin",
   "আগামীকাল সর্বসাধারণের জিয়ারতের জন্য উন্মুক্ত থাকবে শহীদ ওসমান হাদির কবর",
   "২৬শে ডিসেম্বর শিক্ষকরা পাবেন অবসরভাতা, ৪ দিন পর উপবৃত্তি কার্যক্রমের উদ্বোধন - MZamin",
   "অবশেষে রংপুর থেকে উদ্ধার তিন কিশোরী, গাজীপুরে আনছে পুলিশ",
@@ -5263,7 +5268,8 @@
   "ষষ্ঠ থেকে স্নাতক পর্যন্ত উপবৃত্তি দেবে সরকার, ২০ ডিসেম্বর পর্যন্ত আবেদন",
   "আজ থেকে খুলনা নগরীর ৩৬১টি প্রাথমিক বিদ্যালয়ে যাচ্ছে নতুন বই",
   "জিএমপি কমিশনারের পর এবার গাজীপুর সদর মেট্রো থানায় কালেমা তাইয়্যেবা",
-  "আজ ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট, নৌ-পরিবহন ও প্রতিরক্ষা বিষয়ে সমঝোতা স্মারক সইয়ের সম্ভাবনা"
+  "আজ ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট, নৌ-পরিবহন ও প্রতিরক্ষা বিষয়ে সমঝোতা স্মারক সইয়ের সম্ভাবনা",
+  "ইউটিউবের ভিডিও দেখে চাষ, সাতক্ষীরায় প্যাশন ফলে স্বপ্ন বুনছেন গফফার"
  ],
  "seeded": [
   "dailysangram",
