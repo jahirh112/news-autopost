@@ -2428,17 +2428,13 @@
   "https://www.mzamin.com/article/69792",
   "https://dailysangram.com/bangladesh/national/iMjQkaUfTB2J6XMT/",
   "https://www.mzamin.com/article/69794",
-  "https://www.mzamin.com/article/69795"
+  "https://www.mzamin.com/article/69795",
+  "https://dailysangram.com/bangladesh/national/w8AIBG1Cw5ErFVWz/",
+  "https://dailysangram.com/bangladesh/country-news/FXZHnD1BgJM5aA7a/",
+  "https://dailysangram.com/bangladesh/national/zmD8WqCIwicCTD0Z/",
+  "https://www.mzamin.com/article/69796"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/court/LLwqQ5cGdRLBf3Ba/",
-   "time": "2026-12-06T10:35:42.298841+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67477",
-   "time": "2026-12-06T10:40:42.522349+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/AAC3YcLnXKk6bhgp/",
    "time": "2026-12-06T10:45:40.234873+00:00"
@@ -4950,11 +4946,17 @@
   {
    "url": "https://www.mzamin.com/article/69793",
    "time": "2026-12-13T10:10:35.799581+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/w8AIBG1Cw5ErFVWz/",
+   "time": "2026-12-13T10:40:41.492177+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/FXZHnD1BgJM5aA7a/",
+   "time": "2026-12-13T10:40:53.924162+00:00"
   }
  ],
  "titles": [
-  "এমপিওভুক্ত শিক্ষকদের নবম বেতন স্কেলে অন্তর্ভুক্তিসহ চার দাবি আদর্শ শিক্ষক ফেডারেশনের",
-  "নকশায় ভুল হলে প্রকৌশলীদের বিরুদ্ধে ফৌজদারি মামলা: রাজউক চেয়ারম্যান - MZamin",
   "যশোরের সীমান্তে পাহারায় বিজিবির পাশে থাকবে জামায়াত: আজীজুর রহমান এমপি",
   "মানবাধিকার সুরক্ষায় তরুণদের উদ্যোগ রাষ্ট্রযন্ত্রের জন্য ‘ঘুম ভাঙানোর ডাক’: আইনমন্ত্রী - MZamin",
   "মানবজমিনের কর্মী দুলাল হাসান আর নেই - MZamin",
@@ -5252,7 +5254,9 @@
   "২৫ বছর ধরে জলাবদ্ধ বিদ্যালয়ের মাঠ, খেলাধুলা থেকে বঞ্চিত তিন শতাধিক শিক্ষার্থী",
   "বাংলাদেশ নারী ফুটবল দলের কোচ পিটার বাটলার আর নেই - MZamin",
   "আগামীর ঢাকা গড়তে তরুণদের চিন্তা, উদ্ভাবন ও পরিকল্পনাকে গুরুত্ব দিতে হবে: সেলিম উদ্দিন - MZamin",
-  "ইসলামবিরোধী শক্তির বিরুদ্ধে সকলকে ঐক্যবদ্ধ থাকতে হবে: হুইপ দুলু - MZamin"
+  "ইসলামবিরোধী শক্তির বিরুদ্ধে সকলকে ঐক্যবদ্ধ থাকতে হবে: হুইপ দুলু - MZamin",
+  "ষষ্ঠ থেকে স্নাতক পর্যন্ত উপবৃত্তি দেবে সরকার, ২০ ডিসেম্বর পর্যন্ত আবেদন",
+  "আজ থেকে খুলনা নগরীর ৩৬১টি প্রাথমিক বিদ্যালয়ে যাচ্ছে নতুন বই"
  ],
  "seeded": [
   "dailysangram",
