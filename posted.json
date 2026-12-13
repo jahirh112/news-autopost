@@ -2475,21 +2475,12 @@
   "https://www.mzamin.com/article/69815",
   "https://dailysangram.com/bangladesh/education-campus/sfW0jXdXY1PusBCA/",
   "https://www.mzamin.com/article/69819",
-  "https://www.mzamin.com/article/69818"
+  "https://www.mzamin.com/article/69818",
+  "https://dailysangram.com/bangladesh/country-news/0jH83z26zHYscvra/",
+  "https://www.mzamin.com/article/69828",
+  "https://www.mzamin.com/article/69829"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/90ICmzJHpB2qcmtj/",
-   "time": "2026-12-06T13:55:38.036335+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/health/xnvkddBjdviX10eJ/",
-   "time": "2026-12-06T14:00:52.492426+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67513",
-   "time": "2026-12-06T14:01:31.681379+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67512",
    "time": "2026-12-06T14:01:44.555209+00:00"
@@ -4949,12 +4940,21 @@
   {
    "url": "https://www.mzamin.com/article/69818",
    "time": "2026-12-13T13:51:06.174888+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/0jH83z26zHYscvra/",
+   "time": "2026-12-13T14:00:55.301511+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69828",
+   "time": "2026-12-13T14:01:14.880250+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69829",
+   "time": "2026-12-13T14:01:30.952278+00:00"
   }
  ],
  "titles": [
-  "আবাহনী-বসুন্ধরা ম্যাচের তিন অফিসিয়ালের শাস্তি - MZamin",
-  "কার্যক্রম নিষিদ্ধ দলের কেউ কি প্রার্থী হতে পারবেন? আইন কী বলে - MZamin",
-  "মাদারীপুরে মাদক সেবনের প্রতিবাদ করায় ভ্যানচালককে পিটিয়ে আহত - MZamin",
   "সুইজারল্যান্ডের কাছে হেরে নবম স্থান নির্ধারণীতে বাংলাদেশ - MZamin",
   "পার্বত্য অঞ্চলে সন্ত্রাসের প্রতিবাদে সিলেট মহানগর জামায়াতের মিছিল সমাবেশ - MZamin",
   "ভারতের পরাধীন হয়ে বেঁচে থাকার জন্য বাংলাদেশ স্বাধীন হয়নি’ - MZamin",
@@ -5251,7 +5251,10 @@
   "দক্ষিণ বনশ্রীতে হারল্যান স্টোরের যাত্রা শুরু, উদ্বোধন করলেন দীঘি - MZamin",
   "ডিপফেক ও অপতথ্য রুখতে ইবিতে পিআইবির ৩ দিনব্যাপী কর্মশালা শুরু",
   "ষড়যন্ত্রের সব কার্ড ব্যর্থ, আওয়ামী লীগ এখন সাতটি ককটেল: স্বরাষ্ট্রমন্ত্রী - MZamin",
-  "শুধু রান্নায় বিদ্যুৎ ব্যবহার করলে এলপিজি আমদানি ব্যয় কমবে ২,৬৯০ কোটি টাকা - MZamin"
+  "শুধু রান্নায় বিদ্যুৎ ব্যবহার করলে এলপিজি আমদানি ব্যয় কমবে ২,৬৯০ কোটি টাকা - MZamin",
+  "আড়াইবাড়ি দরবার শরীফের ৮৮তম মাহফিলের প্রস্তুতি সভা অনুষ্ঠিত",
+  "হাজারো ছবিতে আফগানদের হত্যার আলামত? চাপে বৃটিশ অভিজাত বাহিনী - MZamin",
+  "ওয়ানডে বিশ্বকাপের টিকিট বিক্রি শুরু কাল - MZamin"
  ],
  "seeded": [
   "dailysangram",
