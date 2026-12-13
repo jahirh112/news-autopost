@@ -2374,7 +2374,9 @@
   "https://www.mzamin.com/article/69761",
   "https://dailysangram.com/bangladesh/country-news/AhVtKvJpiDGY/",
   "https://www.mzamin.com/article/69760",
-  "https://www.mzamin.com/article/69763"
+  "https://www.mzamin.com/article/69763",
+  "https://www.mzamin.com/article/69764",
+  "https://dailysangram.com/bangladesh/country-news/LrzCPLKWEHhE/"
  ],
  "posts": [
   {
@@ -4900,10 +4902,13 @@
   {
    "url": "https://www.mzamin.com/article/69763",
    "time": "2026-12-13T06:20:37.264307+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69764",
+   "time": "2026-12-13T06:30:46.303638+00:00"
   }
  ],
  "titles": [
-  "স্বাস্থ্যবিধি লঙ্ঘনের অভিযোগে বন্ধ শাহরুখপত্নীর রেস্তোরাঁ - MZamin",
   "বাংলাদেশের ভারতনীতি কি বদলের পথে? - MZamin",
   "১৫০ বছরের মধ্যে প্রথমবার মালদ্বীপে ঘূর্ণিঝড়ের আঘাত - MZamin",
   "সাতক্ষীরা সাংবাদিক কেন্দ্রের নির্বাচন: সামাদ সভাপতি, বিপ্লব সম্পাদক, হোসেন সাংগঠনিক সম্পাদক - MZamin",
@@ -5202,7 +5207,8 @@
   "গোপালগঞ্জ দিয়ে ১১ জেলার বাস চলাচল বন্ধ - MZamin",
   "পৃথিবী জ্বলছে, ধনকুবেরের বালতিতে টাকা! - MZamin",
   "তিন দিনের রাষ্ট্রীয় সফরে আজ ঢাকায় আসছেন মালদ্বীপের প্রেসিডেন্ট - MZamin",
-  "চট্টগ্রাম সামরিক একাডেমিতে প্রেসিডেন্ট প্যারেড অনুষ্ঠানে প্রধানমন্ত্রী - MZamin"
+  "চট্টগ্রাম সামরিক একাডেমিতে প্রেসিডেন্ট প্যারেড অনুষ্ঠানে প্রধানমন্ত্রী - MZamin",
+  "বাংলাদেশিদের ফেরত নিতে ইইউর চাপ, আলোচনায় ভিসা বিধিনিষেধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
