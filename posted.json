@@ -2445,33 +2445,10 @@
   "https://www.mzamin.com/article/69797",
   "https://dailysangram.com/bangladesh/politics/MzkKvsjmyDPe6jbg/",
   "https://dailysangram.com/international/td7cLKu9c4iKZ5kB/",
-  "https://www.mzamin.com/article/69800"
+  "https://www.mzamin.com/article/69800",
+  "https://dailysangram.com/international/bnQeJ4bOuOU5U8pX/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/N1kaRPTmVaQWCGNF/",
-   "time": "2026-12-06T11:50:43.561756+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67487",
-   "time": "2026-12-06T11:50:56.091042+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/sZYGX1oSb47858Vg/",
-   "time": "2026-12-06T11:51:11.569137+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67489",
-   "time": "2026-12-06T11:55:33.688979+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67488",
-   "time": "2026-12-06T11:55:43.995114+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67490",
-   "time": "2026-12-06T12:00:52.833844+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/UauAqQleirWvwpgU/",
    "time": "2026-12-06T12:01:23.298132+00:00"
@@ -4951,10 +4928,13 @@
   {
    "url": "https://www.mzamin.com/article/69800",
    "time": "2026-12-13T11:30:46.697253+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/bnQeJ4bOuOU5U8pX/",
+   "time": "2026-12-13T12:00:53.652012+00:00"
   }
  ],
  "titles": [
-  "শ্রমিকের অধিকার প্রতিষ্ঠায় মালিক-শ্রমিকের ন্যায্য সমন্বয় জরুরি: ডা. শফিকুর রহমান",
   "সম্পর্কে নাটকীয় মোড়, মোদিকে বরণে প্রস্তুত কানাডা - MZamin",
   "ভিসির আকস্মিক পরিদর্শনে ধরা পড়ল নকল, বহিষ্কার ১৯ পরীক্ষার্থী",
   "দ্যা স্কলার্স ফোরাম ঢাকার সংবর্ধনা ও বৃত্তি প্রদান অনুষ্ঠান অনুষ্ঠিত",
@@ -5253,7 +5233,8 @@
   "মুন্সীগঞ্জে টোকিও এডুকেশন সেন্টারের যাত্রা শুরু",
   "কাওরানবাজারে কার পার্কিংয়ের অনুমতি বাতিল করলো ডিএনসিসি - MZamin",
   "‘যুক্তরাষ্ট্রের সব মুসলিমই এখন বিপদে’ - MZamin",
-  "সার্বিয়ায় ভয়াবহ বিস্ফোরণ: ধ্বংসস্তূপে চলছে মরদেহের খোঁজ, নিহত বেড়ে ১৩ - MZamin"
+  "সার্বিয়ায় ভয়াবহ বিস্ফোরণ: ধ্বংসস্তূপে চলছে মরদেহের খোঁজ, নিহত বেড়ে ১৩ - MZamin",
+  "‘মস্কোয় গিয়ে পুতিনের সঙ্গে সমঝোতা করো’"
  ],
  "seeded": [
   "dailysangram",
