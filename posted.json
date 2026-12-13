@@ -2464,17 +2464,12 @@
   "https://dailysangram.com/bangladesh/national/HFSrZS71dYhcNJcR/",
   "https://www.mzamin.com/article/69810",
   "https://www.mzamin.com/article/69811",
-  "https://dailysangram.com/bangladesh/country-news/01iCsT5R5NyAHgn7/"
+  "https://dailysangram.com/bangladesh/country-news/01iCsT5R5NyAHgn7/",
+  "https://www.mzamin.com/article/69814",
+  "https://www.mzamin.com/article/69813",
+  "https://dailysangram.com/bangladesh/country-news/mGLVAmr9fcgVgoPe/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/J52OvqzLUHQrVec3/",
-   "time": "2026-12-06T13:15:38.729421+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67506",
-   "time": "2026-12-06T13:15:54.311297+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67508",
    "time": "2026-12-06T13:26:26.613532+00:00"
@@ -4930,12 +4925,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/01iCsT5R5NyAHgn7/",
    "time": "2026-12-13T13:11:59.667620+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69814",
+   "time": "2026-12-13T13:20:34.800362+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69813",
+   "time": "2026-12-13T13:20:46.019218+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mGLVAmr9fcgVgoPe/",
+   "time": "2026-12-13T13:20:57.759537+00:00"
   }
  ],
  "titles": [
-  "বেনোনিতে ‘সোনার হরিণের’ খোঁজে লিটনরা - MZamin",
-  "৮ কোটি ৮০ লাখ ডলার বিক্রি করলো বাংলাদেশ ব্যাংক - MZamin",
-  "সড়কের মাঝখানে মরণফাঁদ - MZamin",
   "নোয়াখালী সদর সাব-রেজিস্ট্রি অফিসের বালাম বই উধাও - MZamin",
   "নিউ ইয়র্কে পাকিস্তানের বিপক্ষে প্রীতি ম্যাচ খেলতে পারেন হামজারা - MZamin",
   "জ্বালানি ও নিত্যপণ্যের মূল্যবৃদ্ধির প্রতিবাদে শ্রমজীবী সংঘের বিক্ষোভ - MZamin",
@@ -5232,7 +5236,10 @@
   "দেশের মানুষ আর নিশি রাতের নির্বাচনের রাজনীতি চায় না: প্রধানমন্ত্রী",
   "এলডিসি উত্তরণে দক্ষ মানবসম্পদ গড়ার তাগিদ ডিসিসিআই সভাপতির - MZamin",
   "‘হ্যাকপোক্যালিপসে’ অচল হতে পারে ডিজিটাল বিশ্ব, বাঁচবেন যেভাবে - MZamin",
-  "কেএমপিতে পাঁচ কর্মকর্তার পদায়ন, চার থানায় নতুন ওসি"
+  "কেএমপিতে পাঁচ কর্মকর্তার পদায়ন, চার থানায় নতুন ওসি",
+  "পঞ্চম ধাপে ৬ হাজার গ্রাহক পাবেন বীমা দাবির প্রায় ২৬ কোটি টাকা - MZamin",
+  "এলডিসি উত্তরণের পর জলবায়ু তহবিল হারানোর শঙ্কায় দেশ: সিপিডি - MZamin",
+  "মাদক, মাটি লুট ও সন্ত্রাস দমনে কঠোর অভিযানের দাবি এমপি সালাউদ্দিন আইয়ুবীর"
  ],
  "seeded": [
   "dailysangram",
