@@ -2498,7 +2498,10 @@
   "https://dailysangram.com/bangladesh/capital/2oygEU5ALW9lH9DQ/",
   "https://dailysangram.com/bangladesh/national/qTlY57xF8dkocCpT/",
   "https://dailysangram.com/bangladesh/capital/GrtxcdfM7J0a8sR2/",
-  "https://dailysangram.com/bangladesh/capital/oFH4yIg6NaLgBwTp/"
+  "https://dailysangram.com/bangladesh/capital/oFH4yIg6NaLgBwTp/",
+  "https://dailysangram.com/economy/power-energy/teSui9BsS9AdrAQF/",
+  "https://dailysangram.com/bangladesh/capital/mUdzB7I3NdiLMyop/",
+  "https://dailysangram.com/bangladesh/capital/wNVDEbWchCHoTrhL/"
  ],
  "posts": [
   {
@@ -5020,12 +5023,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/2oygEU5ALW9lH9DQ/",
    "time": "2026-12-13T16:10:45.110780+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/power-energy/teSui9BsS9AdrAQF/",
+   "time": "2026-12-13T16:20:42.058620+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/mUdzB7I3NdiLMyop/",
+   "time": "2026-12-13T16:20:55.632098+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/wNVDEbWchCHoTrhL/",
+   "time": "2026-12-13T16:21:07.192229+00:00"
   }
  ],
  "titles": [
-  "আইন বিষয়ে চর্চার পরিধি বাড়িয়ে ন্যায়বিচার প্রতিষ্ঠার পথ সুগম করতে হবে - MZamin",
-  "পাহাড়ে সেনা-বিজিবি হত্যাসহ সন্ত্রাসের প্রতিবাদে রাজশাহীতে জামায়াতের বিক্ষোভ - MZamin",
-  "জামালপুরের সাবেক উপজেলা চেয়ারম্যান ঢাকায় গ্রেপ্তার - MZamin",
   "আমাদের দায়িত্ব হলো আগামী প্রজন্মের জন্য একটি সুন্দর পৃথিবী রেখে যাওয়া- কৃষিমন্ত্রী - MZamin",
   "খুলনায় ১১ দোকানে অগ্নিকাণ্ড কয়েক কোটি টাকার ক্ষতি - MZamin",
   "চাঁদপুরে মোটরসাইকেল গাছের সঙ্গে ধাক্কা, প্রাণ গেল যুবকের - MZamin",
@@ -5322,7 +5334,10 @@
   "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে সীরাতুন্নবী (সা.) উপলক্ষ্যে আলোচনা সভা অনুষ্ঠিত - MZamin",
   "বজ্রমেঘে দিনের আলো ম্লান ঢাকায় বৃষ্টি ও ঠান্ডা বাতাস",
   "মালদ্বীপের প্রেসিডেন্টের সঙ্গে ভারপ্রাপ্ত পররাষ্ট্রমন্ত্রীর সাক্ষাৎ - MZamin",
-  "৭৬ বন্দীর মুক্তির বিনিময়ে তিনজনকে ছাড়ার প্রস্তাব কেএনএফ সন্ত্রাসীদের"
+  "৭৬ বন্দীর মুক্তির বিনিময়ে তিনজনকে ছাড়ার প্রস্তাব কেএনএফ সন্ত্রাসীদের",
+  "জ্বলছে না চুলা, অসহনীয় ভোগান্তিতে গৃহিণীরা",
+  "বিধিমালা না মানলে বাতিল হবে প্রার্থিতা",
+  "বিজয়ের মাস ডিসেম্বর"
  ],
  "seeded": [
   "dailysangram",
