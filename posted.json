@@ -2451,25 +2451,11 @@
   "https://www.mzamin.com/article/69802",
   "https://www.mzamin.com/article/69804",
   "https://www.mzamin.com/article/69805",
-  "https://www.mzamin.com/article/69803"
+  "https://www.mzamin.com/article/69803",
+  "https://www.mzamin.com/article/69807",
+  "https://www.mzamin.com/article/69806"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/FxcpYLICH45Bj9Tq/",
-   "time": "2026-12-06T12:25:37.610696+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67495",
-   "time": "2026-12-06T12:25:48.114826+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/accidents/MG5my5FMP4sQ1ySc/",
-   "time": "2026-12-06T12:30:43.083502+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67496",
-   "time": "2026-12-06T12:30:54.070507+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67497",
    "time": "2026-12-06T12:31:05.071642+00:00"
@@ -4933,11 +4919,17 @@
   {
    "url": "https://www.mzamin.com/article/69803",
    "time": "2026-12-13T12:20:54.067355+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69807",
+   "time": "2026-12-13T12:30:38.078887+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69806",
+   "time": "2026-12-13T12:30:50.806890+00:00"
   }
  ],
  "titles": [
-  "তিন দশক পর অ্যালামনাই অ্যাসোসিয়েশন পাচ্ছে ঢাবির থিয়েটার বিভাগ - MZamin",
-  "অপহৃত তিনজনকে উদ্ধারে তৎপর যৌথবাহিনী",
   "প্রয়োজনে আন্তর্জাতিক ফোরামে যাবে বাংলাদেশ",
   "কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এখন কী করবে",
   "বিজয়ের মাস ডিসেম্বর",
@@ -5235,7 +5227,9 @@
   "নকলমুক্ত প্রসাধনীর নিশ্চয়তা নিয়ে দক্ষিণ বনশ্রীতে হারল্যান স্টোর - MZamin",
   "দাউদকান্দিতে অগ্নিকাণ্ডে সাত দোকান পুড়ে ছাই - MZamin",
   "ক্ষমতা হারিয়েই রাজপথে নেতানিয়াহু, হুঁশিয়ারি-‘লড়াই তো সবে শুরু’ - MZamin",
-  "লক্ষ্মীপুরে ইটভাটায় চাঁদার দাবিতে হামলা ও ভাংচুরের অভিযোগ - MZamin"
+  "লক্ষ্মীপুরে ইটভাটায় চাঁদার দাবিতে হামলা ও ভাংচুরের অভিযোগ - MZamin",
+  "কোহলির বিশ্বরেকর্ড, রোহিতের ‘বয়সজয়ী’ সেঞ্চুরি - MZamin",
+  "ফ্যাসিবাদের বিরুদ্ধে একটাই বার্তা ‘উই রিভোল্ট’: তারেক রহমান - MZamin"
  ],
  "seeded": [
   "dailysangram",
