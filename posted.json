@@ -2381,25 +2381,12 @@
   "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/",
   "https://www.mzamin.com/article/69765",
   "https://www.mzamin.com/article/69766",
-  "https://dailysangram.com/bangladesh/country-news/gYpIhcBIjV0x/"
+  "https://dailysangram.com/bangladesh/country-news/gYpIhcBIjV0x/",
+  "https://dailysangram.com/bangladesh/country-news/EB77kmbRPpDF/",
+  "https://dailysangram.com/bangladesh/country-news/dAs3qXNujKlU/",
+  "https://www.mzamin.com/article/69767"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/3v7UcCrCi0Oy/",
-   "time": "2026-12-06T07:05:36.946330+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67453",
-   "time": "2026-12-06T07:05:46.888634+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67452",
-   "time": "2026-12-06T07:05:56.498943+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67454",
-   "time": "2026-12-06T07:10:34.020339+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/67456",
    "time": "2026-12-06T07:20:30.498570+00:00"
@@ -4875,12 +4862,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/gYpIhcBIjV0x/",
    "time": "2026-12-13T07:01:03.027639+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/EB77kmbRPpDF/",
+   "time": "2026-12-13T07:10:46.804856+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/dAs3qXNujKlU/",
+   "time": "2026-12-13T07:10:57.485446+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69767",
+   "time": "2026-12-13T07:11:08.389611+00:00"
   }
  ],
  "titles": [
-  "সেঞ্চুরির জন্য ধীরে খেলার অভিযোগ অস্বীকার তানজিদের - MZamin",
-  "অনূর্ধ্ব-১৭ বিশ্বকাপ প্রথমবার ফাইনালে ইতালি, সামনে স্পেন - MZamin",
-  "বাংলাদেশ-ভারত সীমান্তে ১০টি ড্রোন জব্দ করল বিএসএফ, গ্রেপ্তার ১",
   "বান্দরবানের কয়েকটি পর্যটনকেন্দ্র ভ্রমণে নিরুৎসাহিত করল জেলা প্রশাসন - MZamin",
   "শীতকালেও সবজির বাজারে অস্থিরতা",
   "মরুভূমির গুবরে পোকা ‘টকটকি’, গবেষকদের দেখাচ্ছে পানি সংগ্রহের পথ - MZamin",
@@ -5177,7 +5173,10 @@
   "ছয় সীমান্তবর্তী এলাকায় জামায়াতের প্রতিবাদ সমাবেশ",
   "ইমাম-মুয়াজ্জিনদের সরকারি সম্মানী ও কিছু কথা - MZamin",
   "ভারতের সাথে বাণিজ্য চুক্তি চূড়ান্ত করল কানাডা - MZamin",
-  "‘ফ্যাসিবাদ ও আধিপত্যবাদ রুখতে সচেতন লেখনীর বিকল্প নেই’"
+  "‘ফ্যাসিবাদ ও আধিপত্যবাদ রুখতে সচেতন লেখনীর বিকল্প নেই’",
+  "যশোরে ট্রাক-মোটরসাইকেলের মুখোমুখি সংঘর্ষ, নিহত ৩",
+  "ঝিনাইদহে পরিবার পরিকল্পনা সেবা সপ্তাহের উদ্বোধন, চলবে ২০ ডিসেম্বর পর্যন্ত",
+  "এআই দিয়ে সাইবার হামলা, দিল্লির আর্থিক প্রতিষ্ঠানের ২৬ কোটি রুপি লুট - MZamin"
  ],
  "seeded": [
   "dailysangram",
