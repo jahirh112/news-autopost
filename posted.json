@@ -2491,7 +2491,10 @@
   "https://dailysangram.com/bangladesh/country-news/rk0tGEd0BIucDYdW/",
   "https://dailysangram.com/bangladesh/country-news/ApWrJxg98CAtNiE5/",
   "https://www.mzamin.com/article/69847",
-  "https://www.mzamin.com/article/69851"
+  "https://www.mzamin.com/article/69851",
+  "https://www.mzamin.com/article/70104",
+  "https://dailysangram.com/bangladesh/capital/ve1bqWiCzl2e65rZ/",
+  "https://www.mzamin.com/article/70105"
  ],
  "posts": [
   {
@@ -4997,12 +5000,21 @@
   {
    "url": "https://www.mzamin.com/article/69847",
    "time": "2026-12-13T15:20:59.622277+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70104",
+   "time": "2026-12-13T16:00:50.635720+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/ve1bqWiCzl2e65rZ/",
+   "time": "2026-12-13T16:01:03.512920+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70105",
+   "time": "2026-12-13T16:01:16.800394+00:00"
   }
  ],
  "titles": [
-  "স্বাধীনতার ৫৫ বছরেও অযত্নে শহীদের গণকবর - MZamin",
-  "তৃণমূল পর্যায়ে সংগঠনকে শক্তিশালী করার আহ্বান ব্যারিস্টার খোকনের - MZamin",
-  "পুরনো ঠিকানার বিপক্ষে নতুন পরীক্ষা মারেস্কার - MZamin",
   "উপার্জনের সম্বল হারিয়ে সংসার সামলানোই দায় সাইফুলের - MZamin",
   "আইন বিষয়ে চর্চার পরিধি বাড়িয়ে ন্যায়বিচার প্রতিষ্ঠার পথ সুগম করতে হবে - MZamin",
   "পাহাড়ে সেনা-বিজিবি হত্যাসহ সন্ত্রাসের প্রতিবাদে রাজশাহীতে জামায়াতের বিক্ষোভ - MZamin",
@@ -5299,7 +5311,10 @@
   "২০২৭ সালে ব্যাংক ও আর্থিক প্রতিষ্ঠানে ছুটি ৩১ দিন - MZamin",
   "তারেক রহমানের নেতৃত্বে সুন্দর রাজনীতির বিকাশ ঘটবে: শাহজাহান চৌধুরী",
   "প্রেসক্লাব সাটুরিয়া’র নতুন সভাপতি দৈনিক সংগ্রামের শামীম, সেক্রেটারী দৈনিক জবাবদিহির সিদ্দিক",
-  "সর্বজনীন পেনশনে আসছে ৪ শরিয়াহসম্মত স্কিম - MZamin"
+  "সর্বজনীন পেনশনে আসছে ৪ শরিয়াহসম্মত স্কিম - MZamin",
+  "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে সীরাতুন্নবী (সা.) উপলক্ষ্যে আলোচনা সভা অনুষ্ঠিত - MZamin",
+  "বজ্রমেঘে দিনের আলো ম্লান ঢাকায় বৃষ্টি ও ঠান্ডা বাতাস",
+  "মালদ্বীপের প্রেসিডেন্টের সঙ্গে ভারপ্রাপ্ত পররাষ্ট্রমন্ত্রীর সাক্ষাৎ - MZamin"
  ],
  "seeded": [
   "dailysangram",
