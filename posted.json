@@ -2355,7 +2355,11 @@
   "https://www.mzamin.com/article/69749",
   "https://www.mzamin.com/article/69750",
   "https://dailysangram.com/bangladesh/capital/xexTk88iI6Kq/",
-  "https://dailysangram.com/bangladesh/7f6Thn65wDfX/"
+  "https://dailysangram.com/bangladesh/7f6Thn65wDfX/",
+  "https://www.mzamin.com/article/69751",
+  "https://dailysangram.com/bangladesh/country-news/moQEUIVEUPKa/",
+  "https://dailysangram.com/bangladesh/country-news/E9YidJUfqQOp/",
+  "https://dailysangram.com/bangladesh/country-news/tlZsqF6F0HKg/"
  ],
  "posts": [
   {
@@ -4869,12 +4873,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/xexTk88iI6Kq/",
    "time": "2026-12-13T04:30:48.428982+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/69751",
+   "time": "2026-12-13T04:40:44.180070+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/moQEUIVEUPKa/",
+   "time": "2026-12-13T04:40:54.870379+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/E9YidJUfqQOp/",
+   "time": "2026-12-13T04:41:05.753836+00:00"
   }
  ],
  "titles": [
-  "ডনাল্ড ট্রাম্পকে সম্মানসূচক বিশেষ এজেন্ট বানাল এফবিআই - MZamin",
-  "পাঠ্যবইয়ে ইতিহাস বর্ণনায় পরিবর্তন - MZamin",
-  "নোবেল মঞ্চে গাজা গণহত্যার প্রতিবেদন তুলে ধরলেন নাভি পিল্লাই - MZamin",
   "বিদেশি গোয়েন্দা সংস্থা চালু করছে কানাডা - MZamin",
   "সুনামগঞ্জে সুরমা নদীতে বালুবাহী নৌকা ডুবি, নিখোঁজ ২ শ্রমিক - MZamin",
   "রামদিয়া স্লুইজ গেট খোলা",
@@ -5171,7 +5184,10 @@
   "ঘন কুয়াশায় দৌলতদিয়া-পাটুরিয়া নৌরুটে ফেরি চলাচল বন্ধ",
   "পদত্যাগ করলেন বেলজিয়ামের প্রধানমন্ত্রী - MZamin",
   "গাজীপুরে দাঁড়িয়ে থাকা বাসে আগুন - MZamin",
-  "কুয়াশার চাদরে ঢাকা রাজধানী"
+  "কুয়াশার চাদরে ঢাকা রাজধানী",
+  "চিড়িয়াখানা থেকে পালানো মানুষখেকো বাঘ ৯ দিন পর জীবিত উদ্ধার - MZamin",
+  "খুলনায় সন্ত্রাস, অস্ত্র ও মাদকের বিরুদ্ধে যৌথ অভিযান",
+  "কালীগঞ্জে কয়েক ঘণ্টার ব্যবধানে সড়ক ও রেল দুর্ঘটনায় নিহত ২"
  ],
  "seeded": [
   "dailysangram",
