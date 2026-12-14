@@ -2606,7 +2606,10 @@
   "https://dailysangram.com/bangladesh/country-news/mI5ObPH7pb4y/",
   "https://dailysangram.com/bangladesh/country-news/mvg25gnZOehZ/",
   "https://dailysangram.com/bangladesh/country-news/sF9pDEcNeQyd/",
-  "https://www.mzamin.com/article/70146"
+  "https://www.mzamin.com/article/70146",
+  "https://www.mzamin.com/article/70148",
+  "https://dailysangram.com/bangladesh/country-news/gHcUURN9PCEs/",
+  "https://www.mzamin.com/article/70147"
  ],
  "posts": [
   {
@@ -5436,11 +5439,17 @@
   {
    "url": "https://www.mzamin.com/article/70146",
    "time": "2026-12-14T07:21:25.898834+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70148",
+   "time": "2026-12-14T07:30:47.513836+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/gHcUURN9PCEs/",
+   "time": "2026-12-14T07:30:59.558829+00:00"
   }
  ],
  "titles": [
-  "হাম উপসর্গে আরও ৫ মৃত্যু - MZamin",
-  "দক্ষিণ-পশ্চিমাঞ্চলে ‘বি কোম্পানি’ ও গ্রেনেড বাবুর আতঙ্ক, স্বাভাবিক মৃত্যুর নিশ্চয়তা চায় মানুষ",
   "গাজীপুরে যুবলীগের চার নেতাকর্মী গ্রেফতার",
   "খুলনা-পাইকগাছা- কয়রা রুটে অনির্দিষ্টকালের পরিবহন ধর্মঘট, চরম ভোগান্তিতে যাত্রীরা",
   "বাংলাদেশ-ভারত সম্পর্কে বড় উত্তেজনার শঙ্কা, সেতুবন্ধন গড়ার তাগিদ - MZamin",
@@ -5738,7 +5747,9 @@
   "‘এদেশকে মেধাশূন্য করার লক্ষ্যেই শহীদ বুদ্ধিজীবীদের হত্যা করা হয়েছিল’",
   "টঙ্গীতে সন্ত্রাসবিরোধী আইনে আ.লীগ নেতা ইয়াকুব আলী গ্রেপ্তার",
   "খুলনা মাদক সম্রাজ্ঞী ও নিষিদ্ধ যুব মহিলা লীগ নেত্রী তানিয়া গ্রেপ্তার",
-  "রাউজানে বিএনপি’র এমপি গিয়াস উদ্দিন কাদের চৌধুরীর বাড়িতে গুলিবর্ষণ - MZamin"
+  "রাউজানে বিএনপি’র এমপি গিয়াস উদ্দিন কাদের চৌধুরীর বাড়িতে গুলিবর্ষণ - MZamin",
+  "ট্রাম্পের ব্যক্তিগত রিসোর্টে জি-২০ সম্মেলন, কী পরিকল্পনা করছেন তিনি? - MZamin",
+  "শহীদ বুদ্ধিজীবী দিবসে কেডিএ’র শ্রদ্ধা"
  ],
  "seeded": [
   "dailysangram",
