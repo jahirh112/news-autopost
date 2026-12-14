@@ -2685,7 +2685,10 @@
   "https://www.mzamin.com/article/70217",
   "https://dailysangram.com/bangladesh/politics/9lRSPdrYYbT8HXyz/",
   "https://www.mzamin.com/article/70220",
-  "https://www.mzamin.com/article/70219"
+  "https://www.mzamin.com/article/70219",
+  "https://www.mzamin.com/article/70227",
+  "https://dailysangram.com/bangladesh/politics/OKh1aK8RPyTivLB5/",
+  "https://dailysangram.com/bangladesh/country-news/4Bv3ryLVNLdTDC47/"
  ],
  "posts": [
   {
@@ -5747,10 +5750,13 @@
   {
    "url": "https://www.mzamin.com/article/70217",
    "time": "2026-12-14T15:01:32.242251+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70227",
+   "time": "2026-12-14T15:10:51.398672+00:00"
   }
  ],
  "titles": [
-  "অর্থনীতির পাশাপাশি সংস্কৃতিকে সমৃদ্ধ করতে পারলে মানবিক দেশ গড়া সম্ভব: খাদ্যমন্ত্রী - MZamin",
   "গোলবন্যার ম্যাচে স্বস্তির জয় আবাহনীর - MZamin",
   "মেয়াদোত্তীর্ণ সনদে ভেন্ডরশিপ - MZamin",
   "রাজধানীতে গাড়ির ধাক্কায় মাদ্রাসাছাত্র নিহত - MZamin",
@@ -6049,7 +6055,8 @@
   "খাগড়াছড়িতে সন্ত্রাসীদের গুলিতে জেএসএস সমর্থক নিহত - MZamin",
   "সাতারকুলে বিশেষ চাহিদাসম্পন্ন শিশুদের জন্য ফ্রি মেডিকেল ক্যাম্প ও শীতবস্ত্র বিতরণ - MZamin",
   "বিনিয়োগকারীদের সেবা সহজ করতে সরকারি সংস্থাগুলোর সমন্বয়ের উদ্যোগ - MZamin",
-  "রপ্তানি সম্প্রসারণে চীনা ভাষা ও এআই প্রশিক্ষণে গুরুত্ব দিচ্ছে ইপিবি - MZamin"
+  "রপ্তানি সম্প্রসারণে চীনা ভাষা ও এআই প্রশিক্ষণে গুরুত্ব দিচ্ছে ইপিবি - MZamin",
+  "গিয়াস কাদেরের বাড়িতে হামলা ঘটনায় ১১ এমপির প্রতিবাদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
