@@ -2620,7 +2620,10 @@
   "https://www.mzamin.com/article/70153",
   "https://dailysangram.com/bangladesh/country-news/R8VxBYI4YBfT/",
   "https://dailysangram.com/bangladesh/country-news/v6G5v7p1M4Ll/",
-  "https://dailysangram.com/international/EmzNLMaR3R9j/"
+  "https://dailysangram.com/international/EmzNLMaR3R9j/",
+  "https://www.mzamin.com/article/70154",
+  "https://dailysangram.com/bangladesh/country-news/Gv4e6MFHw0EC/",
+  "https://dailysangram.com/bangladesh/country-news/L6VR98OQO7yU/"
  ],
  "posts": [
   {
@@ -5490,12 +5493,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/v6G5v7p1M4Ll/",
    "time": "2026-12-14T08:31:09.584849+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70154",
+   "time": "2026-12-14T08:40:39.061784+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Gv4e6MFHw0EC/",
+   "time": "2026-12-14T08:40:49.161419+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/L6VR98OQO7yU/",
+   "time": "2026-12-14T08:40:59.511240+00:00"
   }
  ],
  "titles": [
-  "চট্টগ্রামে জাপানের অনারারি কনসাল ইসরাফিল খসরু’র সংবর্ধনা অনুষ্ঠিত - MZamin",
-  "ইয়েমেনে হুতি পরিচালিত কারাগারে বিমান হামলায় নিহত বেড়ে ৪১ - MZamin",
-  "ক্রিস্টাল প্যালেসের বিপক্ষে মাঠে ফিরতে পারেন রাশফোর্ড - MZamin",
   "বিমানবন্দর থেকে ফিরিয়ে দেয়া হলো সালমান মুক্তাদিরকে",
   "ক্লাসে না ফিরলে শিক্ষকদের বিরুদ্ধে আইনগত ব্যবস্থা: শিক্ষামন্ত্রী",
   "পুলিশ ও সাংবাদিক একই লক্ষ্য নিয়ে কাজ করে : ঢাকা রেঞ্জ ডিআইজি - MZamin",
@@ -5792,7 +5804,10 @@
   "রাউজানে এমপি গিয়াস কাদেরের বাড়ি লক্ষ্য করে গুলি",
   "আমি রাসেল ব্র্যান্ডের মুখপাত্র নই - MZamin",
   "গাজীপুরের শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা",
-  "মুক্তিযুদ্ধের সঠিক ইতিহাস নতুন প্রজন্মের কাছে পৌঁছে দিতে হবে: গাকৃবি ভিসি"
+  "মুক্তিযুদ্ধের সঠিক ইতিহাস নতুন প্রজন্মের কাছে পৌঁছে দিতে হবে: গাকৃবি ভিসি",
+  "রক্ষণে চরম বিপর্যয়, গোলের সুযোগ নষ্ট— ইউনাইটেডের অবনমন আতঙ্ক - MZamin",
+  "বাউবিতে শহিদ বুদ্ধিজীবী দিবস পালিত",
+  "শহিদ বুদ্ধিজীবীদের স্মৃতির প্রতি জাতীয় বিশ্ববিদ্যালয় ভিসির শ্রদ্ধা"
  ],
  "seeded": [
   "dailysangram",
