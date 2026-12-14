@@ -2680,7 +2680,12 @@
   "https://www.mzamin.com/article/70206",
   "https://www.mzamin.com/article/70216",
   "https://www.mzamin.com/article/70213",
-  "https://dailysangram.com/bangladesh/politics/SCcizXeFmiqOBY0L/"
+  "https://dailysangram.com/bangladesh/politics/SCcizXeFmiqOBY0L/",
+  "https://www.mzamin.com/article/70218",
+  "https://www.mzamin.com/article/70217",
+  "https://dailysangram.com/bangladesh/politics/9lRSPdrYYbT8HXyz/",
+  "https://www.mzamin.com/article/70220",
+  "https://www.mzamin.com/article/70219"
  ],
  "posts": [
   {
@@ -5734,11 +5739,17 @@
   {
    "url": "https://www.mzamin.com/article/70213",
    "time": "2026-12-14T14:50:53.540125+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70218",
+   "time": "2026-12-14T15:01:21.860071+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70217",
+   "time": "2026-12-14T15:01:32.242251+00:00"
   }
  ],
  "titles": [
-  "যুব ফুটবলে বিদেশি চার দল আনছে বাফুফে - MZamin",
-  "ডেঙ্গুতে মৃত্যু ১ হাসপাতালে ৫৩২ - MZamin",
   "অর্থনীতির পাশাপাশি সংস্কৃতিকে সমৃদ্ধ করতে পারলে মানবিক দেশ গড়া সম্ভব: খাদ্যমন্ত্রী - MZamin",
   "গোলবন্যার ম্যাচে স্বস্তির জয় আবাহনীর - MZamin",
   "মেয়াদোত্তীর্ণ সনদে ভেন্ডরশিপ - MZamin",
@@ -6036,7 +6047,9 @@
   "নতুন মজুরি: পোশাকের ক্রয়মূল্য বাড়াতে রাজি ইউরোপের ৬ ব্র্যান্ড - MZamin",
   "ইউএপিতে রোবোটিক্স চ্যালেঞ্জ, বিশ্বরেকর্ডের পথে দুই দল - MZamin",
   "খাগড়াছড়িতে সন্ত্রাসীদের গুলিতে জেএসএস সমর্থক নিহত - MZamin",
-  "সাতারকুলে বিশেষ চাহিদাসম্পন্ন শিশুদের জন্য ফ্রি মেডিকেল ক্যাম্প ও শীতবস্ত্র বিতরণ - MZamin"
+  "সাতারকুলে বিশেষ চাহিদাসম্পন্ন শিশুদের জন্য ফ্রি মেডিকেল ক্যাম্প ও শীতবস্ত্র বিতরণ - MZamin",
+  "বিনিয়োগকারীদের সেবা সহজ করতে সরকারি সংস্থাগুলোর সমন্বয়ের উদ্যোগ - MZamin",
+  "রপ্তানি সম্প্রসারণে চীনা ভাষা ও এআই প্রশিক্ষণে গুরুত্ব দিচ্ছে ইপিবি - MZamin"
  ],
  "seeded": [
   "dailysangram",
