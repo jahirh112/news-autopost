@@ -2602,7 +2602,11 @@
   "https://dailysangram.com/bangladesh/country-news/dc3Aqc3mratB/",
   "https://dailysangram.com/bangladesh/court/Hi17EOf8yvzI/",
   "https://www.mzamin.com/article/70145",
-  "https://dailysangram.com/bangladesh/crime/OioiIZAuZoHG/"
+  "https://dailysangram.com/bangladesh/crime/OioiIZAuZoHG/",
+  "https://dailysangram.com/bangladesh/country-news/mI5ObPH7pb4y/",
+  "https://dailysangram.com/bangladesh/country-news/mvg25gnZOehZ/",
+  "https://dailysangram.com/bangladesh/country-news/sF9pDEcNeQyd/",
+  "https://www.mzamin.com/article/70146"
  ],
  "posts": [
   {
@@ -5416,13 +5420,25 @@
   {
    "url": "https://www.mzamin.com/article/70145",
    "time": "2026-12-14T07:11:21.008772+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mI5ObPH7pb4y/",
+   "time": "2026-12-14T07:20:42.814339+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mvg25gnZOehZ/",
+   "time": "2026-12-14T07:21:03.251035+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/sF9pDEcNeQyd/",
+   "time": "2026-12-14T07:21:13.091132+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70146",
+   "time": "2026-12-14T07:21:25.898834+00:00"
   }
  ],
  "titles": [
-  "রমজানকে সামনে রেখে দেশে নিত্যপ্রয়োজনীয় পণ্যের পর্যাপ্ত মজুত ও সরবরাহ রয়েছে - MZamin",
-  "শিক্ষার্থীদের অর্জিত জ্ঞানকে দারিদ্র্য, অজ্ঞতা ও অন্যায় প্রতিরোধে কাজে লাগানোর আহ্বান প্রেসিডেন্টের - MZamin",
-  "পঞ্চগড়ে ট্রেনে কাটা পড়ে মানসিক ভারসাম্যহীন বৃদ্ধের মৃত্যু - MZamin",
-  "অ্যাটর্নি জেনারেলের বক্তব্য যে কারণে বিশ্লেষণ করা জরুরি - MZamin",
   "হাম উপসর্গে আরও ৫ মৃত্যু - MZamin",
   "দক্ষিণ-পশ্চিমাঞ্চলে ‘বি কোম্পানি’ ও গ্রেনেড বাবুর আতঙ্ক, স্বাভাবিক মৃত্যুর নিশ্চয়তা চায় মানুষ",
   "গাজীপুরে যুবলীগের চার নেতাকর্মী গ্রেফতার",
@@ -5718,7 +5734,11 @@
   "জনসংখ্যাকে জনশক্তিতে রূপান্তর করতে পরিবার অগ্রাধিকার দিতে হবে --- রাষ্ট্রপতি",
   "রূপপুরে ৯ বছরে ৫১ রুশ নাগরিকের মৃত্যু",
   "আইনশৃঙ্খলা রক্ষায় ৯ জেলায় বিজিবি মোতায়েন, ঢাকায় ৪৯১ জন গ্রেফতার",
-  "তারেক রহমান ও মোহাম্মদ মুইজ্জুর উপস্থিতিতে ১১টি সমঝোতা স্মারক বিনিময় - MZamin"
+  "তারেক রহমান ও মোহাম্মদ মুইজ্জুর উপস্থিতিতে ১১টি সমঝোতা স্মারক বিনিময় - MZamin",
+  "‘এদেশকে মেধাশূন্য করার লক্ষ্যেই শহীদ বুদ্ধিজীবীদের হত্যা করা হয়েছিল’",
+  "টঙ্গীতে সন্ত্রাসবিরোধী আইনে আ.লীগ নেতা ইয়াকুব আলী গ্রেপ্তার",
+  "খুলনা মাদক সম্রাজ্ঞী ও নিষিদ্ধ যুব মহিলা লীগ নেত্রী তানিয়া গ্রেপ্তার",
+  "রাউজানে বিএনপি’র এমপি গিয়াস উদ্দিন কাদের চৌধুরীর বাড়িতে গুলিবর্ষণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
