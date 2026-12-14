@@ -2631,7 +2631,8 @@
   "https://www.mzamin.com/article/70159",
   "https://www.mzamin.com/article/70160",
   "https://www.mzamin.com/article/70161",
-  "https://dailysangram.com/bangladesh/politics/KDZsGye0ArscH8WO/"
+  "https://dailysangram.com/bangladesh/politics/KDZsGye0ArscH8WO/",
+  "https://www.mzamin.com/article/70162"
  ],
  "posts": [
   {
@@ -5541,10 +5542,13 @@
   {
    "url": "https://www.mzamin.com/article/70161",
    "time": "2026-12-14T10:10:42.518444+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70162",
+   "time": "2026-12-14T11:10:37.873412+00:00"
   }
  ],
  "titles": [
-  "দুদিনে নিহত ১৩, মায়ের মৃত্যুর পর জন্ম নিল নবজাতক - MZamin",
   "আওয়ামী লীগ ছাড়া কেউ দিল্লির কাছে মাথা নত করে না: রিজভী - MZamin",
   "জিম্মিদের মুক্তির বিষয়ে আশার আলো দেখছেন মধ্যস্থতাকারীরা",
   "আগামী ডিসেম্বরের মধ্যে সড়ক নিরাপত্তা আইন প্রণয়নের উদ্যোগ - MZamin",
@@ -5843,7 +5847,8 @@
   "যশোরে মানবতাবিরোধী অপরাধের গণশুনানি ২৭ ডিসেম্বর - MZamin",
   "স্থানীয় সরকার নির্বাচন নির্দলীয়-প্রতীকহীন হবে : মীর শাহে আলম - MZamin",
   "বাংলাদেশে ভারতের খেলাসহ আরও যত শঙ্কা নাকভির - MZamin",
-  "মুক্তিযুদ্ধের কথা বলে আওয়ামী লীগ পুনর্বাসনের রাজনীতি চলছে: নাহিদ ইসলাম - MZamin"
+  "মুক্তিযুদ্ধের কথা বলে আওয়ামী লীগ পুনর্বাসনের রাজনীতি চলছে: নাহিদ ইসলাম - MZamin",
+  "ঢাকায় শীর্ষ কূটনীতিকদের নিয়ে জাতিসংঘের প্রাতঃরাশ বৈঠক - MZamin"
  ],
  "seeded": [
   "dailysangram",
