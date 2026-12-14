@@ -2704,7 +2704,9 @@
   "https://dailysangram.com/bangladesh/national/5PWM1GPZBR6KSVTh/",
   "https://dailysangram.com/bangladesh/capital/IKxGYRwjCEXRH3wb/",
   "https://dailysangram.com/bangladesh/national/i27llN6RR1fnQtdd/",
-  "https://dailysangram.com/bangladesh/capital/LeLYbSTyCknxUGks/"
+  "https://dailysangram.com/bangladesh/capital/LeLYbSTyCknxUGks/",
+  "https://www.mzamin.com/article/70471",
+  "https://dailysangram.com/bangladesh/court/YHJs3Ggf5s9TTT5g/"
  ],
  "posts": [
   {
@@ -5810,10 +5812,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/IKxGYRwjCEXRH3wb/",
    "time": "2026-12-14T16:41:38.123832+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70471",
+   "time": "2026-12-14T16:50:50.742765+00:00"
   }
  ],
  "titles": [
-  "২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৩৫ জনসহ গ্রেপ্তার ৫২১ - MZamin",
   "আশ্বাসের ছয় দশকেও খাসিয়ামারায় সেতু হয়নি - MZamin",
   "ছোট পর্দায় আজকের খেলা - MZamin",
   "আওয়ামী লীগের নেতারা সীমান্তে ইঁদুর ইঁদুর খেলছে - MZamin",
@@ -6112,7 +6117,8 @@
   "চীনে ভোররাতের ভূমিকম্পে নিহতের সংখ্যা বেড়ে ৬১",
   "গঙ্গার পানিবণ্টন নিয়ে দিল্লীতে বৈঠক আজ বাংলাদেশের হিস্যা অনিশ্চিত",
   "মালদ্বীপের সঙ্গে বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর",
-  "গঙ্গা চুক্তি না করলে ভারতও বিপদে পড়বে  --পানিসম্পদমন্ত্রী"
+  "গঙ্গা চুক্তি না করলে ভারতও বিপদে পড়বে  --পানিসম্পদমন্ত্রী",
+  "কেএনএফের হাতে জিম্মি ৩ বাংলাদেশির মুক্তি চেয়েছে রেডক্রস - MZamin"
  ],
  "seeded": [
   "dailysangram",
