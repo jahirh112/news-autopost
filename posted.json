@@ -2655,33 +2655,11 @@
   "https://www.mzamin.com/article/70182",
   "https://www.mzamin.com/article/70183",
   "https://www.mzamin.com/article/70181",
-  "https://www.mzamin.com/article/70178"
+  "https://www.mzamin.com/article/70178",
+  "https://www.mzamin.com/article/70184",
+  "https://dailysangram.com/bangladesh/country-news/rapYo4Ea4c4AhwEP/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67852",
-   "time": "2026-12-07T12:26:46.014651+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/mRkgKgEIEh1G/",
-   "time": "2026-12-07T12:27:04.405265+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67854",
-   "time": "2026-12-07T12:27:54.751264+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/asia/middle-east/Wb6JRBlerYKr/",
-   "time": "2026-12-07T12:29:30.717295+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67859",
-   "time": "2026-12-07T12:30:06.521194+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67840",
-   "time": "2026-12-07T12:30:21.595327+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/f3D9b23cVKXKq9zT/",
    "time": "2026-12-10T14:31:11.531705+00:00"
@@ -5657,11 +5635,17 @@
   {
    "url": "https://www.mzamin.com/article/70178",
    "time": "2026-12-14T12:21:46.256181+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70184",
+   "time": "2026-12-14T12:30:51.218017+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/rapYo4Ea4c4AhwEP/",
+   "time": "2026-12-14T12:31:04.807955+00:00"
   }
  ],
  "titles": [
-  "জাতীয় স্বার্থ ও দেশ বাঁচানোর মৌলিক প্রশ্নগুলোতে সংকীর্ণ দলীয় মানসিকতা পরিহার করতে হবে",
-  "সৃজনশীল খাতে ৫ লাখ কর্মসংস্থান সৃষ্টির লক্ষ্য সরকারের      --প্রধানমন্ত্রী",
   "গঙ্গা চুক্তির হুবহু নবায়ন নয়, প্রয়োজন নতুন ও কার্যকর চুক্তি",
   "দৈনিক সংগ্রামে হামলার ৮ম বছর আজ",
   "অপহৃতদের উদ্ধারে সামরিক কৌশল কাজে লাগানোর সুপারিশ",
@@ -5959,7 +5943,9 @@
   "চীনসংক্রান্ত বাক্যাংশ নিয়ে সোনিয়া গান্ধীর স্মৃতিকথা প্রকাশের চুক্তি ভেঙে যায়: পেঙ্গুইন - MZamin",
   "গঙ্গা চুক্তি না হলে ভারতও ক্ষতিগ্রস্ত: পানিসম্পদ মন্ত্রী - MZamin",
   "হাম উপসর্গে আরও ৪ শিশুর প্রাণহানি - MZamin",
-  "সিঙ্গাপুরে হাসপাতালে চিকিৎসকদের নিবিড় পর্যবেক্ষণে খন্দকার মোশাররফ - MZamin"
+  "সিঙ্গাপুরে হাসপাতালে চিকিৎসকদের নিবিড় পর্যবেক্ষণে খন্দকার মোশাররফ - MZamin",
+  "অনূর্ধ্ব-১৯ এশিয়া কাপে নেপালকে হারালো মেয়েরা - MZamin",
+  "মেধাবীদের হত্যা ও দমনের ষড়যন্ত্র এখনো থামেনি---খায়রুল হাসান"
  ],
  "seeded": [
   "dailysangram",
