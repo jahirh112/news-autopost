@@ -2597,7 +2597,12 @@
   "https://www.mzamin.com/article/70143",
   "https://dailysangram.com/bangladesh/national/kkmtCTk2kk1g/",
   "https://dailysangram.com/bangladesh/politics/a4t0m2AZV7Bi/",
-  "https://www.mzamin.com/article/70144"
+  "https://www.mzamin.com/article/70144",
+  "https://dailysangram.com/bangladesh/national/UMFWNbr6Hegd/",
+  "https://dailysangram.com/bangladesh/country-news/dc3Aqc3mratB/",
+  "https://dailysangram.com/bangladesh/court/Hi17EOf8yvzI/",
+  "https://www.mzamin.com/article/70145",
+  "https://dailysangram.com/bangladesh/crime/OioiIZAuZoHG/"
  ],
  "posts": [
   {
@@ -5395,13 +5400,25 @@
   {
    "url": "https://www.mzamin.com/article/70140",
    "time": "2026-12-14T05:41:11.046438+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/UMFWNbr6Hegd/",
+   "time": "2026-12-14T07:10:46.712488+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/dc3Aqc3mratB/",
+   "time": "2026-12-14T07:10:57.658637+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/Hi17EOf8yvzI/",
+   "time": "2026-12-14T07:11:10.159916+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70145",
+   "time": "2026-12-14T07:11:21.008772+00:00"
   }
  ],
  "titles": [
-  "সকল অরাজকতার বিরুদ্ধে বিএনপি নেতাকর্মীরা সব সময় সজাগ আছে : দুলু - MZamin",
-  "সুন্দরবনে শিকারীদের পাতা ৪৫টি ফাঁদ অপসারণ",
-  "চট্টগ্রামে জাতীয় বিশ্ববিদ্যালয়ের আন্তকলেজ ক্রীড়া প্রতিযোগিতা শুরু",
-  "নিষিদ্ধ আ’লীগের ৩০ দিনের নাশকতায় ক্ষতি ৩ হাজার ৭৮০ কোটি টাকা: দ্য পলিসি ইনস্টিটিউট",
   "রমজানকে সামনে রেখে দেশে নিত্যপ্রয়োজনীয় পণ্যের পর্যাপ্ত মজুত ও সরবরাহ রয়েছে - MZamin",
   "শিক্ষার্থীদের অর্জিত জ্ঞানকে দারিদ্র্য, অজ্ঞতা ও অন্যায় প্রতিরোধে কাজে লাগানোর আহ্বান প্রেসিডেন্টের - MZamin",
   "পঞ্চগড়ে ট্রেনে কাটা পড়ে মানসিক ভারসাম্যহীন বৃদ্ধের মৃত্যু - MZamin",
@@ -5697,7 +5714,11 @@
   "শাহজাহান চৌধুরীর বক্তব্য ব্যক্তিগত, সাংগঠনিক ব্যবস্থা নেয়ার সিদ্ধান্ত জামায়াতের - MZamin",
   "মালদ্বীপের প্রেসিডেন্টকে উষ্ণ অভ্যর্থনা জানালেন প্রধানমন্ত্রী",
   "জাতিসংঘে মার্কিন রাষ্ট্রদূত হিসেবে মেয়ের নাম প্রস্তাব ট্রাম্পের, মুহূর্তেই প্রত্যাখ্যান ইভাঙ্কার - MZamin",
-  "ইরানের বিরুদ্ধে আক্রমণাত্মক অবস্থানে গিয়ে সব শেষ করে দিতে পারি: ট্রাম্প - MZamin"
+  "ইরানের বিরুদ্ধে আক্রমণাত্মক অবস্থানে গিয়ে সব শেষ করে দিতে পারি: ট্রাম্প - MZamin",
+  "জনসংখ্যাকে জনশক্তিতে রূপান্তর করতে পরিবার অগ্রাধিকার দিতে হবে --- রাষ্ট্রপতি",
+  "রূপপুরে ৯ বছরে ৫১ রুশ নাগরিকের মৃত্যু",
+  "আইনশৃঙ্খলা রক্ষায় ৯ জেলায় বিজিবি মোতায়েন, ঢাকায় ৪৯১ জন গ্রেফতার",
+  "তারেক রহমান ও মোহাম্মদ মুইজ্জুর উপস্থিতিতে ১১টি সমঝোতা স্মারক বিনিময় - MZamin"
  ],
  "seeded": [
   "dailysangram",
