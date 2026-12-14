@@ -2585,7 +2585,9 @@
   "https://dailysangram.com/bangladesh/country-news/BxZq1XT9HZHK/",
   "https://dailysangram.com/bangladesh/capital/ha2lXG8noDZV/",
   "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
-  "https://www.mzamin.com/article/70136"
+  "https://www.mzamin.com/article/70136",
+  "https://dailysangram.com/bangladesh/national/QsmIhIqsHxzE/",
+  "https://www.mzamin.com/article/70137"
  ],
  "posts": [
   {
@@ -5363,11 +5365,17 @@
   {
    "url": "https://www.mzamin.com/article/70136",
    "time": "2026-12-14T05:11:03.811812+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/QsmIhIqsHxzE/",
+   "time": "2026-12-14T05:21:07.504096+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70137",
+   "time": "2026-12-14T05:21:33.481415+00:00"
   }
  ],
  "titles": [
-  "ক্ষমতাসীন দলকে যারা ‘ওন’ করেন, তাদের সরকারি প্রতিষ্ঠানে দায়িত্ব দেওয়া উচিত: শাহে আলম - MZamin",
-  "খনি ঘিরে স্বপ্নভঙ্গ, বিপাকে পাকিস্তান - MZamin",
   "৫০ হাজার কোটি টাকার চুক্তিতে যুক্তরাষ্ট্রে দুই বিশ্বকাপের সম্প্রচার স্বত্ব নেটফ্লিক্সের - MZamin",
   "কেএনএফের হাতে জিম্মিদের উদ্ধারে আলোচনায় অগ্রগতি, মুক্তি দেয়ার মনোভাব ইতিবাচক - MZamin",
   "টাঙ্গাইলে দুই বাসে অগ্নিসংযোগ, অল্পের জন্য প্রাণে রক্ষা চালক ও হেলপারের - MZamin",
@@ -5665,7 +5673,9 @@
   "জলবায়ু পরিবর্তন বাংলাদেশের উন্নয়নের বড় চ্যালেঞ্জ: সিপিডি",
   "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণে নিহত ২, আটকে অর্ধশতাধিক শ্রমিক - MZamin",
   "শীত ও বৃষ্টি নিয়ে যে বার্তা দিল আবহাওয়া অফিস",
-  "ইন্ডিগোর ২৬০ ফ্লাইট বাতিল, ভোগান্তিতে হাজারো যাত্রী - MZamin"
+  "ইন্ডিগোর ২৬০ ফ্লাইট বাতিল, ভোগান্তিতে হাজারো যাত্রী - MZamin",
+  "প্রধানমন্ত্রীর কার্যালয়ে মালদ্বীপের রাষ্ট্রপতি",
+  "শাহজাহান চৌধুরীর বক্তব্য ব্যক্তিগত, সাংগঠনিক ব্যবস্থা নেয়ার সিদ্ধান্ত জামায়াতের - MZamin"
  ],
  "seeded": [
   "dailysangram",
