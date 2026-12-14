@@ -2669,7 +2669,8 @@
   "https://www.mzamin.com/article/70187",
   "https://dailysangram.com/bangladesh/country-news/UVNAB1D1nSKH6iic/",
   "https://dailysangram.com/bangladesh/national/7wfBM6YMPFePsFJX/",
-  "https://www.mzamin.com/article/70189"
+  "https://www.mzamin.com/article/70189",
+  "https://dailysangram.com/bangladesh/capital/mX1Vd0p6sP9vKMdw/"
  ],
  "posts": [
   {
@@ -5687,10 +5688,13 @@
   {
    "url": "https://www.mzamin.com/article/70189",
    "time": "2026-12-14T13:31:01.253465+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/mX1Vd0p6sP9vKMdw/",
+   "time": "2026-12-14T13:50:45.227293+00:00"
   }
  ],
  "titles": [
-  "শীতে শিশুদের রোগসংক্রমণ বাড়ছে",
   "২৪তম বিসিএস প্রশাসন অ্যাসোসিয়েশনের সভাপতি শাহীনুর, সম্পাদক সাইফুল - MZamin",
   "চট্টগ্রামে প্রধানমন্ত্রীর জনসভা আজ",
   "সখিপুরে আজহারীর মাহফিলে লাখো জনতার ঢল",
@@ -5989,7 +5993,8 @@
   "নাগরপুরে জামায়াতের বিক্ষোভ মিছিল",
   "হোপ ফাউন্ডেশন ফর উইমেন অ্যান্ড চিলড্রেন অফ বাংলাদেশ পোপের ‘গ্লোবাল অ্যালায়েন্স ফর হেলথ অ্যান্ড হিউম্যানিটারিয়ান কেয়ার অফ চিলড্রেন’-এ যোগদান - MZamin",
   "কেএনএফের সঙ্গে আলোচনায় বসে বৈধতা দেওয়ার পক্ষে নয় সরকার: পররাষ্ট্র প্রতিমন্ত্রী",
-  "ইতিহাস বিকৃতি ও সাম্প্রদায়িকতার বিরুদ্ধে সোচ্চার হতে হবে: ঢাবি ভিসি - MZamin"
+  "ইতিহাস বিকৃতি ও সাম্প্রদায়িকতার বিরুদ্ধে সোচ্চার হতে হবে: ঢাবি ভিসি - MZamin",
+  "জুলাই জাদুঘর পরিদর্শন করলেন মালদ্বীপের প্রেসিডেন্ট"
  ],
  "seeded": [
   "dailysangram",
