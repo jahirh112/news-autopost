@@ -2567,7 +2567,11 @@
   "https://dailysangram.com/bangladesh/national/eQKR3kvpdAzV/",
   "https://www.mzamin.com/article/70125",
   "https://www.mzamin.com/article/70124",
-  "https://dailysangram.com/international/dsGAXVMe1X1K/"
+  "https://dailysangram.com/international/dsGAXVMe1X1K/",
+  "https://dailysangram.com/bangladesh/country-news/rK5A5scMh3vW/",
+  "https://www.mzamin.com/article/70126",
+  "https://www.mzamin.com/article/70128",
+  "https://www.mzamin.com/article/70127"
  ],
  "posts": [
   {
@@ -5285,13 +5289,25 @@
   {
    "url": "https://dailysangram.com/international/dsGAXVMe1X1K/",
    "time": "2026-12-14T03:30:41.959662+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/rK5A5scMh3vW/",
+   "time": "2026-12-14T03:40:43.690262+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70126",
+   "time": "2026-12-14T03:40:56.583463+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70128",
+   "time": "2026-12-14T03:41:08.544151+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70127",
+   "time": "2026-12-14T03:41:25.174528+00:00"
   }
  ],
  "titles": [
-  "পারিবারিক শাসনে অভিমান, গাজীপুর ছেড়ে রংপুরে তিন কিশোরী",
-  "সাউথইস্ট ইউনিভার্সিটির ৯ম সমাবর্তন অনুষ্ঠিত - MZamin",
-  "হাদির হত্যাকারীদের ফেরাতে ভারতের জবাবের অপেক্ষায় বাংলাদেশ: আইনমন্ত্রী",
-  "কবীর চৌধুরী শিশুসাহিত্য পুরস্কার পেলেন মানবজমিন সম্পাদক মাহবুবা চৌধুরী - MZamin",
   "বিস্ফোরণে কেঁপে উঠল সার্বিয়া, শত শত মানুষ হাসপাতালে - MZamin",
   "ব্রাজিল-নিউজিল্যান্ডের ম্যাচ দিয়ে পর্দা উঠবে, আর্জেন্টিনার সামনে কারা - MZamin",
   "ওসমান হাদির খুনিদেরকে দেশে ফিরিয়ে আনতে সরকারের আন্তরিকতা আছে - MZamin",
@@ -5587,7 +5603,11 @@
   "শহীদ বুদ্ধিজীবীদের প্রতি বিরোধীদলীয় নেতার শ্রদ্ধা নিবেদন ও দোয়া",
   "প্রথমবারের মতো সার্জিক্যাল রোবট চালু করল মালয়েশিয়া - MZamin",
   "শহীদ বুদ্ধিজীবীদের সমাধিতে প্রেসিডেন্ট ও প্রধানমন্ত্রীর শ্রদ্ধা - MZamin",
-  "চীনে শক্তিশালী ভূমিকম্পের আঘাত, নিহত ৩৯"
+  "চীনে শক্তিশালী ভূমিকম্পের আঘাত, নিহত ৩৯",
+  "সীমান্তে থার্মাল ড্রোনসহ আধুনিক  প্রযুক্তিতে বিজিবির নজরদারি",
+  "চীনের শক্তিশালী ভূমিকম্পে নিহত অন্তত ৩৯ - MZamin",
+  "সাড়া দিচ্ছে না কেএনএফ, হাল ছাড়েননি বম নেতারা - MZamin",
+  "কাজিরাঙ্গায় দেখা মিলল বিরল সোনালি বাঘের - MZamin"
  ],
  "seeded": [
   "dailysangram",
