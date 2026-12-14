@@ -2696,7 +2696,9 @@
   "https://www.mzamin.com/article/70434",
   "https://www.mzamin.com/article/70452",
   "https://dailysangram.com/bangladesh/politics/lQk5zc0De1mdqvYm/",
-  "https://dailysangram.com/bangladesh/education-campus/rqwPpAkYFn2wzS1m/"
+  "https://dailysangram.com/bangladesh/education-campus/rqwPpAkYFn2wzS1m/",
+  "https://dailysangram.com/bangladesh/capital/Bf92uEIMYPIbrFP5/",
+  "https://dailysangram.com/bangladesh/national/u8y1qMSLv8RDa6rc/"
  ],
  "posts": [
   {
@@ -5782,10 +5784,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/rqwPpAkYFn2wzS1m/",
    "time": "2026-12-14T16:20:49.724558+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/Bf92uEIMYPIbrFP5/",
+   "time": "2026-12-14T16:30:51.492400+00:00"
   }
  ],
  "titles": [
-  "ভোট চুরি করে ১৭ বছর ক্ষমতায় টিকে ছিল ফ্যাসিবাদী সরকার: শামা ওবায়েদ - MZamin",
   "স্টেডিয়ামে অবৈধ দখলদারিত্ব ও মাদকের আখড়া দেখে ক্ষুব্ধ ক্রীড়া প্রতিমন্ত্রী - MZamin",
   "অনূর্ধ্ব-১৮ ফাইভ এ সাইড হকি বিশ্বকাপে দশম বাংলাদেশ - MZamin",
   "খুলনায় বিএনপি নেতার গাড়ি লক্ষ্য করে গুলি, অল্পের জন্য রক্ষা - MZamin",
@@ -6084,7 +6089,8 @@
   "ঝিনাইদহে ঝুঁকিপূর্ণ ভবনে আতঙ্ক নিয়ে পাঠদান, মৃত্যুঝুঁকিতে ১৫৫ শিশু",
   "ঝিনাইদহে ৪ কোটি ৭৫ লাখ টাকার ইয়াবা তৈরির কাঁচামালসহ আটক ২",
   "চীনের বিশ্ববিদ্যালয়ের সঙ্গে শান্ত-মারিয়ামের সমঝোতা স্মারক - MZamin",
-  "‘চাঁদার টাকা ফেরত নিতে গিয়ে’ জবি ছাত্রদল নেতাদের মারধরে রক্তাক্ত বিহঙ্গ বাসের স্টাফ, হাসপাতালে ভর্তি"
+  "‘চাঁদার টাকা ফেরত নিতে গিয়ে’ জবি ছাত্রদল নেতাদের মারধরে রক্তাক্ত বিহঙ্গ বাসের স্টাফ, হাসপাতালে ভর্তি",
+  "অপহৃতদের উদ্ধারে কেএনএফ’র সঙ্গে বম কাউন্সিলের যোগাযোগ অব্যাহত"
  ],
  "seeded": [
   "dailysangram",
