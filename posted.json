@@ -2673,7 +2673,11 @@
   "https://dailysangram.com/bangladesh/capital/mX1Vd0p6sP9vKMdw/",
   "https://dailysangram.com/bangladesh/capital/FNPe7U5q4TF58LYS/",
   "https://dailysangram.com/bangladesh/national/Cf0GztVeWzHxDIzS/",
-  "https://www.mzamin.com/article/70204"
+  "https://www.mzamin.com/article/70204",
+  "https://www.mzamin.com/article/70208",
+  "https://www.mzamin.com/article/70205",
+  "https://www.mzamin.com/article/70207",
+  "https://www.mzamin.com/article/70206"
  ],
  "posts": [
   {
@@ -5707,12 +5711,21 @@
   {
    "url": "https://www.mzamin.com/article/70204",
    "time": "2026-12-14T14:20:41.088061+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70208",
+   "time": "2026-12-14T14:30:42.369823+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70205",
+   "time": "2026-12-14T14:30:56.018658+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70207",
+   "time": "2026-12-14T14:31:09.099219+00:00"
   }
  ],
  "titles": [
-  "সার্বিয়ায় সামরিক কারখানায় বিস্ফোরণ, নিহত ১১ আহত ১৬৪২",
-  "একদিনের সফরে আজ চট্টগ্রামে যাচ্ছেন প্রধানমন্ত্রী - MZamin",
-  "শেখ হাসিনা দেশে আসবে এটা গুজব: বিদ্যুৎমন্ত্রী - MZamin",
   "‘সাকিবেরই তো চলে আসা উচিত ছিল’ - MZamin",
   "শহীদ ওসমান হাদির খুনিদের ফিরিয়ে আনতে সরকার সর্বোচ্চ তৎপর: আইনমন্ত্রী - MZamin",
   "যুব ফুটবলে বিদেশি চার দল আনছে বাফুফে - MZamin",
@@ -6009,7 +6022,10 @@
   "জুলাই জাদুঘর পরিদর্শন করলেন মালদ্বীপের প্রেসিডেন্ট",
   "জাতীয় সংসদ ভবনে মালদ্বীপের প্রেসিডেন্ট, স্পিকারের সঙ্গে বৈঠক",
   "আমজনতার তারেকের দুরভিসন্ধিমূলক কর্মকাণ্ডে সরকারের যোগসাজশের আশঙ্কা জামায়াতের",
-  "মুজাহিদের ছবি ছেঁড়া ও পোড়ানোয় জামায়াতের নিন্দা - MZamin"
+  "মুজাহিদের ছবি ছেঁড়া ও পোড়ানোয় জামায়াতের নিন্দা - MZamin",
+  "এশিয়ান রোইং ফেডারেশনের প্যারা-রোইং কমিটিতে শোয়েব - MZamin",
+  "নতুন মজুরি: পোশাকের ক্রয়মূল্য বাড়াতে রাজি ইউরোপের ৬ ব্র্যান্ড - MZamin",
+  "ইউএপিতে রোবোটিক্স চ্যালেঞ্জ, বিশ্বরেকর্ডের পথে দুই দল - MZamin"
  ],
  "seeded": [
   "dailysangram",
