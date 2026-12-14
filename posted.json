@@ -2613,7 +2613,10 @@
   "https://www.mzamin.com/article/70150",
   "https://www.mzamin.com/article/70149",
   "https://dailysangram.com/bangladesh/politics/Pmjl7W0cgTox/",
-  "https://www.mzamin.com/article/70151"
+  "https://www.mzamin.com/article/70151",
+  "https://www.mzamin.com/article/70152",
+  "https://dailysangram.com/bangladesh/country-news/tnPa7RslJzTh/",
+  "https://dailysangram.com/bangladesh/national/qyZc2v6nzmMS/"
  ],
  "posts": [
   {
@@ -5463,11 +5466,17 @@
   {
    "url": "https://www.mzamin.com/article/70151",
    "time": "2026-12-14T08:10:40.483580+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70152",
+   "time": "2026-12-14T08:20:33.649942+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/tnPa7RslJzTh/",
+   "time": "2026-12-14T08:20:45.114525+00:00"
   }
  ],
  "titles": [
-  "ঢাকা এয়ারলাইন ক্লাবের প্রেসিডেন্ট জাভেদ ও জেনারেল সেক্রেটারি সোহেল মজিদ - MZamin",
-  "ব্লান্ডেলের সেঞ্চুরি, ও’রুর্কের আগুনে বোলিংয়ে জয়ের স্বপ্ন দেখছে নিউজিল্যান্ড - MZamin",
   "কৃষক বাঁচলে বাংলাদেশ বাঁচবে: দুলু - MZamin",
   "আইজেনকোটকে হোয়াইট হাউসে আমন্ত্রণ ট্রাম্পের - MZamin",
   "গঙ্গা চুক্তি: শেখ মুজিবের ৪১ দিন আর হাসিনার ৩০ বছর, দুটোই দিল্লির স্বার্থে: রাশেদ প্রধান - MZamin",
@@ -5765,7 +5774,9 @@
   "শহীদ বুদ্ধিজীবী দিবসে কেডিএ’র শ্রদ্ধা",
   "ভারতের ব্যাংকে রাখা টাকা কি নিরাপদ, চিন্তায় গ্রাহকরা! - MZamin",
   "জিয়াউর রহমান ও খালেদা জিয়ার সমাধিতে মালদ্বীপের প্রেসিডেন্টের শ্রদ্ধা নিবেদন - MZamin",
-  "মুছে ফেলা হচ্ছে বামপন্থী মতাদর্শ ও দার্শনিক, চিন্তাবিদদের নাম - MZamin"
+  "মুছে ফেলা হচ্ছে বামপন্থী মতাদর্শ ও দার্শনিক, চিন্তাবিদদের নাম - MZamin",
+  "‘ফিল্ডিং দলকে পিছিয়ে দিয়েছে’, লিটনের স্বীকারোক্তি - MZamin",
+  "রাউজানে এমপি গিয়াস কাদেরের বাড়ি লক্ষ্য করে গুলি"
  ],
  "seeded": [
   "dailysangram",
