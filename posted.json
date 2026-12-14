@@ -2690,7 +2690,10 @@
   "https://dailysangram.com/bangladesh/politics/OKh1aK8RPyTivLB5/",
   "https://dailysangram.com/bangladesh/country-news/4Bv3ryLVNLdTDC47/",
   "https://dailysangram.com/bangladesh/country-news/o5Mi9gjbR5La6Vmm/",
-  "https://dailysangram.com/bangladesh/country-news/gLcg4DhLuCrO5EVy/"
+  "https://dailysangram.com/bangladesh/country-news/gLcg4DhLuCrO5EVy/",
+  "https://dailysangram.com/bangladesh/country-news/BjfeX2ruykO2MtDO/",
+  "https://dailysangram.com/bangladesh/country-news/Fzg7hNIeODScx7Aq/",
+  "https://www.mzamin.com/article/70434"
  ],
  "posts": [
   {
@@ -5760,11 +5763,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/o5Mi9gjbR5La6Vmm/",
    "time": "2026-12-14T15:20:45.388604+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/BjfeX2ruykO2MtDO/",
+   "time": "2026-12-14T15:30:50.962547+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Fzg7hNIeODScx7Aq/",
+   "time": "2026-12-14T15:31:05.824244+00:00"
   }
  ],
  "titles": [
-  "মেয়াদোত্তীর্ণ সনদে ভেন্ডরশিপ - MZamin",
-  "রাজধানীতে গাড়ির ধাক্কায় মাদ্রাসাছাত্র নিহত - MZamin",
   "জোড়া গোল কাইকের টানা ষষ্ঠ জয় কিংসের - MZamin",
   "৬৪ লাখ টাকার স্বর্ণসহ বিমানবন্দরে যাত্রী আটক - MZamin",
   "ভোট চুরি করে ১৭ বছর ক্ষমতায় টিকে ছিল ফ্যাসিবাদী সরকার: শামা ওবায়েদ - MZamin",
@@ -6062,7 +6071,9 @@
   "বিনিয়োগকারীদের সেবা সহজ করতে সরকারি সংস্থাগুলোর সমন্বয়ের উদ্যোগ - MZamin",
   "রপ্তানি সম্প্রসারণে চীনা ভাষা ও এআই প্রশিক্ষণে গুরুত্ব দিচ্ছে ইপিবি - MZamin",
   "গিয়াস কাদেরের বাড়িতে হামলা ঘটনায় ১১ এমপির প্রতিবাদ - MZamin",
-  "নৈরাজ্য-নাশকতা ঠেকাতে রাজপথে থাকার ঘোষণা শওকত সরকারের"
+  "নৈরাজ্য-নাশকতা ঠেকাতে রাজপথে থাকার ঘোষণা শওকত সরকারের",
+  "ঝিনাইদহে ঝুঁকিপূর্ণ ভবনে আতঙ্ক নিয়ে পাঠদান, মৃত্যুঝুঁকিতে ১৫৫ শিশু",
+  "ঝিনাইদহে ৪ কোটি ৭৫ লাখ টাকার ইয়াবা তৈরির কাঁচামালসহ আটক ২"
  ],
  "seeded": [
   "dailysangram",
