@@ -2583,7 +2583,9 @@
   "https://dailysangram.com/bangladesh/capital/O4tF6o84isns/",
   "https://www.mzamin.com/article/70134",
   "https://dailysangram.com/bangladesh/country-news/BxZq1XT9HZHK/",
-  "https://dailysangram.com/bangladesh/capital/ha2lXG8noDZV/"
+  "https://dailysangram.com/bangladesh/capital/ha2lXG8noDZV/",
+  "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
+  "https://www.mzamin.com/article/70136"
  ],
  "posts": [
   {
@@ -5353,11 +5355,17 @@
   {
    "url": "https://www.mzamin.com/article/70134",
    "time": "2026-12-14T05:02:29.117057+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
+   "time": "2026-12-14T05:10:42.120166+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70136",
+   "time": "2026-12-14T05:11:03.811812+00:00"
   }
  ],
  "titles": [
-  "ভয়াবহ বিস্ফোরণে তছনছ সার্বিয়ার জনপদ, আহত ৭০০, নিহত কয়েকজন - MZamin",
-  "গণভোটের রায় উপেক্ষা করলে সরকারকে পরিণতি ভোগ করতে হবে - MZamin",
   "ক্ষমতাসীন দলকে যারা ‘ওন’ করেন, তাদের সরকারি প্রতিষ্ঠানে দায়িত্ব দেওয়া উচিত: শাহে আলম - MZamin",
   "খনি ঘিরে স্বপ্নভঙ্গ, বিপাকে পাকিস্তান - MZamin",
   "৫০ হাজার কোটি টাকার চুক্তিতে যুক্তরাষ্ট্রে দুই বিশ্বকাপের সম্প্রচার স্বত্ব নেটফ্লিক্সের - MZamin",
@@ -5655,7 +5663,9 @@
   "নতুন বইয়ের সুঘ্রাণ পাচ্ছে খুলনার ৭৫ হাজার শিক্ষার্থী",
   "ফরিদপুরে বিস্ফোরিত বোমা সদৃশ বস্তু সম্পর্কে কী জানা যাচ্ছে?",
   "জলবায়ু পরিবর্তন বাংলাদেশের উন্নয়নের বড় চ্যালেঞ্জ: সিপিডি",
-  "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণে নিহত ২, আটকে অর্ধশতাধিক শ্রমিক - MZamin"
+  "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণে নিহত ২, আটকে অর্ধশতাধিক শ্রমিক - MZamin",
+  "শীত ও বৃষ্টি নিয়ে যে বার্তা দিল আবহাওয়া অফিস",
+  "ইন্ডিগোর ২৬০ ফ্লাইট বাতিল, ভোগান্তিতে হাজারো যাত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
