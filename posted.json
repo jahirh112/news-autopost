@@ -2708,7 +2708,11 @@
   "https://www.mzamin.com/article/70471",
   "https://dailysangram.com/bangladesh/court/YHJs3Ggf5s9TTT5g/",
   "https://dailysangram.com/bangladesh/politics/z6fClMya4PSYmzha/",
-  "https://dailysangram.com/bangladesh/crime/ROdSXoWew4CQENrW/"
+  "https://dailysangram.com/bangladesh/crime/ROdSXoWew4CQENrW/",
+  "https://dailysangram.com/bangladesh/country-news/oqVt6567tIsrLl00/",
+  "https://dailysangram.com/bangladesh/politics/qMi7gchFMd3D1rRP/",
+  "https://dailysangram.com/bangladesh/capital/yraJT6fOsXVw4Kao/",
+  "https://dailysangram.com/bangladesh/capital/csBASxRfejB1ZFsF/"
  ],
  "posts": [
   {
@@ -5818,10 +5822,13 @@
   {
    "url": "https://www.mzamin.com/article/70471",
    "time": "2026-12-14T16:50:50.742765+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/oqVt6567tIsrLl00/",
+   "time": "2026-12-14T17:20:42.942742+00:00"
   }
  ],
  "titles": [
-  "আশ্বাসের ছয় দশকেও খাসিয়ামারায় সেতু হয়নি - MZamin",
   "ছোট পর্দায় আজকের খেলা - MZamin",
   "আওয়ামী লীগের নেতারা সীমান্তে ইঁদুর ইঁদুর খেলছে - MZamin",
   "পার্থ টেস্টে চাপে অস্ট্রেলিয়া - MZamin",
@@ -6120,7 +6127,8 @@
   "গঙ্গার পানিবণ্টন নিয়ে দিল্লীতে বৈঠক আজ বাংলাদেশের হিস্যা অনিশ্চিত",
   "মালদ্বীপের সঙ্গে বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর",
   "গঙ্গা চুক্তি না করলে ভারতও বিপদে পড়বে  --পানিসম্পদমন্ত্রী",
-  "কেএনএফের হাতে জিম্মি ৩ বাংলাদেশির মুক্তি চেয়েছে রেডক্রস - MZamin"
+  "কেএনএফের হাতে জিম্মি ৩ বাংলাদেশির মুক্তি চেয়েছে রেডক্রস - MZamin",
+  "ধ্বংসস্তূপ থেকে ঘুরে দাঁড়াতে পারেনি  বাংলাদেশ বেতার খুলনা কেন্দ্র"
  ],
  "seeded": [
   "dailysangram",
