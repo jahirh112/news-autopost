@@ -2566,7 +2566,8 @@
   "https://dailysangram.com/bangladesh/national/3iyfJ5Rmy8Fz/",
   "https://dailysangram.com/bangladesh/national/eQKR3kvpdAzV/",
   "https://www.mzamin.com/article/70125",
-  "https://www.mzamin.com/article/70124"
+  "https://www.mzamin.com/article/70124",
+  "https://dailysangram.com/international/dsGAXVMe1X1K/"
  ],
  "posts": [
   {
@@ -5280,10 +5281,13 @@
   {
    "url": "https://www.mzamin.com/article/70124",
    "time": "2026-12-14T03:10:49.336026+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/dsGAXVMe1X1K/",
+   "time": "2026-12-14T03:30:41.959662+00:00"
   }
  ],
  "titles": [
-  "আবারো বড় ব্যবধানে হার বাংলাদেশের, সিরিজ নিউজিল্যান্ডের - MZamin",
   "পারিবারিক শাসনে অভিমান, গাজীপুর ছেড়ে রংপুরে তিন কিশোরী",
   "সাউথইস্ট ইউনিভার্সিটির ৯ম সমাবর্তন অনুষ্ঠিত - MZamin",
   "হাদির হত্যাকারীদের ফেরাতে ভারতের জবাবের অপেক্ষায় বাংলাদেশ: আইনমন্ত্রী",
@@ -5582,7 +5586,8 @@
   "পাহাড়ের সমস্যা কি আন্তর্জাতিকীকরণের পথে? - MZamin",
   "শহীদ বুদ্ধিজীবীদের প্রতি বিরোধীদলীয় নেতার শ্রদ্ধা নিবেদন ও দোয়া",
   "প্রথমবারের মতো সার্জিক্যাল রোবট চালু করল মালয়েশিয়া - MZamin",
-  "শহীদ বুদ্ধিজীবীদের সমাধিতে প্রেসিডেন্ট ও প্রধানমন্ত্রীর শ্রদ্ধা - MZamin"
+  "শহীদ বুদ্ধিজীবীদের সমাধিতে প্রেসিডেন্ট ও প্রধানমন্ত্রীর শ্রদ্ধা - MZamin",
+  "চীনে শক্তিশালী ভূমিকম্পের আঘাত, নিহত ৩৯"
  ],
  "seeded": [
   "dailysangram",
