@@ -2712,7 +2712,10 @@
   "https://dailysangram.com/bangladesh/country-news/oqVt6567tIsrLl00/",
   "https://dailysangram.com/bangladesh/politics/qMi7gchFMd3D1rRP/",
   "https://dailysangram.com/bangladesh/capital/yraJT6fOsXVw4Kao/",
-  "https://dailysangram.com/bangladesh/capital/csBASxRfejB1ZFsF/"
+  "https://dailysangram.com/bangladesh/capital/csBASxRfejB1ZFsF/",
+  "https://dailysangram.com/bangladesh/court/wcIxtRROZZIQrGmB/",
+  "https://dailysangram.com/bangladesh/crime/Cbgk5k9mepMqUMGJ/",
+  "https://dailysangram.com/bangladesh/politics/DjpBkxVIYVJ4X5LP/"
  ],
  "posts": [
   {
@@ -5826,11 +5829,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/oqVt6567tIsrLl00/",
    "time": "2026-12-14T17:20:42.942742+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/wcIxtRROZZIQrGmB/",
+   "time": "2026-12-14T17:30:49.386938+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/Cbgk5k9mepMqUMGJ/",
+   "time": "2026-12-14T17:31:00.695864+00:00"
   }
  ],
  "titles": [
-  "ছোট পর্দায় আজকের খেলা - MZamin",
-  "আওয়ামী লীগের নেতারা সীমান্তে ইঁদুর ইঁদুর খেলছে - MZamin",
   "পার্থ টেস্টে চাপে অস্ট্রেলিয়া - MZamin",
   "নদীর বালুতে ফাউন্ড্রি বাঁচানোর উদ্যোগ আইএমএমএম বিজ্ঞানীদের - MZamin",
   "সাবেক সংসদ সদস্য রাবেয়া চৌধুরী মারা গেছেন - MZamin",
@@ -6128,7 +6137,9 @@
   "মালদ্বীপের সঙ্গে বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর",
   "গঙ্গা চুক্তি না করলে ভারতও বিপদে পড়বে  --পানিসম্পদমন্ত্রী",
   "কেএনএফের হাতে জিম্মি ৩ বাংলাদেশির মুক্তি চেয়েছে রেডক্রস - MZamin",
-  "ধ্বংসস্তূপ থেকে ঘুরে দাঁড়াতে পারেনি  বাংলাদেশ বেতার খুলনা কেন্দ্র"
+  "ধ্বংসস্তূপ থেকে ঘুরে দাঁড়াতে পারেনি  বাংলাদেশ বেতার খুলনা কেন্দ্র",
+  "জামিন আবেদন ৩০২ ধারা না থাকায় বিচারকসহ ৪ জনকে ব্যাখ্যা দেয়ার নির্দেশ হাইকোর্টের",
+  "চট্টগ্রাম কাস্টমসে ধরা পড়ল ৩.৩৯ কোটি টাকার রাজস্ব ফাঁকির চেষ্টা"
  ],
  "seeded": [
   "dailysangram",
