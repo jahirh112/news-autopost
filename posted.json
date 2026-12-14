@@ -2616,7 +2616,11 @@
   "https://www.mzamin.com/article/70151",
   "https://www.mzamin.com/article/70152",
   "https://dailysangram.com/bangladesh/country-news/tnPa7RslJzTh/",
-  "https://dailysangram.com/bangladesh/national/qyZc2v6nzmMS/"
+  "https://dailysangram.com/bangladesh/national/qyZc2v6nzmMS/",
+  "https://www.mzamin.com/article/70153",
+  "https://dailysangram.com/bangladesh/country-news/R8VxBYI4YBfT/",
+  "https://dailysangram.com/bangladesh/country-news/v6G5v7p1M4Ll/",
+  "https://dailysangram.com/international/EmzNLMaR3R9j/"
  ],
  "posts": [
   {
@@ -5474,12 +5478,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/tnPa7RslJzTh/",
    "time": "2026-12-14T08:20:45.114525+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70153",
+   "time": "2026-12-14T08:30:46.450521+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/R8VxBYI4YBfT/",
+   "time": "2026-12-14T08:30:59.961903+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/v6G5v7p1M4Ll/",
+   "time": "2026-12-14T08:31:09.584849+00:00"
   }
  ],
  "titles": [
-  "কৃষক বাঁচলে বাংলাদেশ বাঁচবে: দুলু - MZamin",
-  "আইজেনকোটকে হোয়াইট হাউসে আমন্ত্রণ ট্রাম্পের - MZamin",
-  "গঙ্গা চুক্তি: শেখ মুজিবের ৪১ দিন আর হাসিনার ৩০ বছর, দুটোই দিল্লির স্বার্থে: রাশেদ প্রধান - MZamin",
   "চট্টগ্রামে জাপানের অনারারি কনসাল ইসরাফিল খসরু’র সংবর্ধনা অনুষ্ঠিত - MZamin",
   "ইয়েমেনে হুতি পরিচালিত কারাগারে বিমান হামলায় নিহত বেড়ে ৪১ - MZamin",
   "ক্রিস্টাল প্যালেসের বিপক্ষে মাঠে ফিরতে পারেন রাশফোর্ড - MZamin",
@@ -5776,7 +5789,10 @@
   "জিয়াউর রহমান ও খালেদা জিয়ার সমাধিতে মালদ্বীপের প্রেসিডেন্টের শ্রদ্ধা নিবেদন - MZamin",
   "মুছে ফেলা হচ্ছে বামপন্থী মতাদর্শ ও দার্শনিক, চিন্তাবিদদের নাম - MZamin",
   "‘ফিল্ডিং দলকে পিছিয়ে দিয়েছে’, লিটনের স্বীকারোক্তি - MZamin",
-  "রাউজানে এমপি গিয়াস কাদেরের বাড়ি লক্ষ্য করে গুলি"
+  "রাউজানে এমপি গিয়াস কাদেরের বাড়ি লক্ষ্য করে গুলি",
+  "আমি রাসেল ব্র্যান্ডের মুখপাত্র নই - MZamin",
+  "গাজীপুরের শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা",
+  "মুক্তিযুদ্ধের সঠিক ইতিহাস নতুন প্রজন্মের কাছে পৌঁছে দিতে হবে: গাকৃবি ভিসি"
  ],
  "seeded": [
   "dailysangram",
