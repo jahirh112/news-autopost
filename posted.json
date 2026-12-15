@@ -2898,7 +2898,9 @@
   "https://www.mzamin.com/article/70558",
   "https://www.mzamin.com/article/70556",
   "https://dailysangram.com/bangladesh/country-news/xPp5SnriTG9ooHOl/",
-  "https://www.mzamin.com/article/70562"
+  "https://www.mzamin.com/article/70562",
+  "https://dailysangram.com/bangladesh/national/cTFxsIeSo0twMe4n/",
+  "https://dailysangram.com/bangladesh/crime/SIM01qELyqeJdDJS/"
  ],
  "posts": [
   {
@@ -6632,11 +6634,17 @@
   {
    "url": "https://www.mzamin.com/article/70562",
    "time": "2026-12-15T14:01:12.232693+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/cTFxsIeSo0twMe4n/",
+   "time": "2026-12-15T14:20:42.280725+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/SIM01qELyqeJdDJS/",
+   "time": "2026-12-15T14:20:55.682991+00:00"
   }
  ],
  "titles": [
-  "বক্তব্য প্রদানে পরিচালকদের সতর্ক থাকার পরামর্শ বিসিবি’র - MZamin",
-  "এনসিপি নেতাকে তুলে নিয়ে হাতুড়িপেটা, ১২ লাখ টাকা মুক্তিপণ আদায়ের অভিযোগ - MZamin",
   "থানা পোড়ানোর ২২ দিন পর টুঙ্গিপাড়ার ওসি বদলি - MZamin",
   "বাড়বকুণ্ড ইউপি চেয়ারম্যান পদে বিএনপি’র সমর্থন প্রত্যাশী যুবদল নেতা রাজু - MZamin",
   "রংপুর রেঞ্জের ৮ জেলায় বিশেষ অভিযান, ২৪ ঘণ্টায় গ্রেপ্তার ১৬ - MZamin",
@@ -6934,7 +6942,9 @@
   "বান্দরবানে ফের কেএনএফের গুলি, গুলিবিদ্ধ বিজিবি সদস্য হাসপাতালে - MZamin",
   "মালদ্বীপের প্রেসিডেন্টের সঙ্গে বিরোধীদলীয় নেতার বৈঠক - MZamin",
   "বিদ্যুৎ-পানির সংকটে অসহায় পরিবারের পাশে জামায়াতের এমপি",
-  "ইসরাইলে প্রথম রাষ্ট্রদূত নিয়োগ দিল মরক্কো - MZamin"
+  "ইসরাইলে প্রথম রাষ্ট্রদূত নিয়োগ দিল মরক্কো - MZamin",
+  "নেতাকর্মীদের সংযত থাকার আহ্বান প্রধানমন্ত্রীর",
+  "খুলনায় ছুরিকাঘাতে ফার্মেসি মালিক নিহত"
  ],
  "seeded": [
   "dailysangram",
