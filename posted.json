@@ -2890,7 +2890,10 @@
   "https://www.mzamin.com/article/70552",
   "https://www.mzamin.com/article/70553",
   "https://dailysangram.com/bangladesh/country-news/hNDLHV8BvpD9LUVN/",
-  "https://www.mzamin.com/article/70554"
+  "https://www.mzamin.com/article/70554",
+  "https://dailysangram.com/bangladesh/national/2KfT1n4xuFiekbdX/",
+  "https://www.mzamin.com/article/70555",
+  "https://dailysangram.com/bangladesh/politics/qngZVRhiHm3fIA0M/"
  ],
  "posts": [
   {
@@ -6596,11 +6599,17 @@
   {
    "url": "https://www.mzamin.com/article/70554",
    "time": "2026-12-15T13:20:46.347406+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/2KfT1n4xuFiekbdX/",
+   "time": "2026-12-15T13:30:50.603641+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70555",
+   "time": "2026-12-15T13:31:03.333671+00:00"
   }
  ],
  "titles": [
-  "বিজয়ের মাস ডিসেম্বর",
-  "৩২রানে নেই ৫ উইকেট, বাংলাদেশের ব্যাটিং বিপর্যয়ের পর বজ্রপাতের বাধা - MZamin",
   "ইউপিতে মানতে হবে যেসব নিয়মকানুন, কারা হতে পারবেন প্রার্থী - MZamin",
   "রংপুরে বিশ্ববিদ্যালয় শিক্ষার্থী ও ব্যবসায়ীদের সংঘর্ষে আহত ১০ - MZamin",
   "ইউপিতে ভোট দেবেন ১২ কোটি ৯২ লাখ ভোটার - MZamin",
@@ -6898,7 +6907,9 @@
   "আওয়ামী লীগ ক্ষমতায় থাকলে ফ্যাসিবাদী, বাইরে থাকলে সন্ত্রাসবাদী: আখতার - MZamin",
   "হয়তো বিজয় ভাই স্লেজিং নিতে পারেননি: রবিন - MZamin",
   "মিরপুরের অনুশীলন যেন ‘মাছের বাজার’ - MZamin",
-  "মানবাধিকার সুরক্ষা ও ফ্যাসিবাদের বিচারে ঐক্যবদ্ধ হওয়ার আহ্বান আইনমন্ত্রীর - MZamin"
+  "মানবাধিকার সুরক্ষা ও ফ্যাসিবাদের বিচারে ঐক্যবদ্ধ হওয়ার আহ্বান আইনমন্ত্রীর - MZamin",
+  "ফরিদপুরে হেলিকপ্টার থেকে বোমাসদৃশ বস্তু পড়ার তথ্য সরকারের হাতে নেই",
+  "ষড়যন্ত্রের বিরুদ্ধে রুখে দাঁড়ানোর আহ্বান - MZamin"
  ],
  "seeded": [
   "dailysangram",
