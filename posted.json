@@ -2819,7 +2819,9 @@
   "https://dailysangram.com/bangladesh/education-campus/BobSAjikMTFl/",
   "https://dailysangram.com/bangladesh/court/yYvIPP4GKqrf/",
   "https://dailysangram.com/bangladesh/education-campus/vLnIEyfzX3wg/",
-  "https://dailysangram.com/bangladesh/country-news/TVH0ajfa3LfM/"
+  "https://dailysangram.com/bangladesh/country-news/TVH0ajfa3LfM/",
+  "https://www.mzamin.com/article/70502",
+  "https://www.mzamin.com/article/70503"
  ],
  "posts": [
   {
@@ -6277,11 +6279,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/vLnIEyfzX3wg/",
    "time": "2026-12-15T07:10:43.846564+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70502",
+   "time": "2026-12-15T07:30:46.165758+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70503",
+   "time": "2026-12-15T07:30:58.770817+00:00"
   }
  ],
  "titles": [
-  "তিন পণবন্দির মুন্ক্তির বিষয়ে নতুন শর্ত জুড়ে দিল কেএনএফ",
-  "গোপালগঞ্জে ১০ লাখের বেশি গ্রাহকের বিকাশ-নগদ-রকেট সেবা বন্ধ, সচলের নির্দেশনা চেয়ে করা রিট খারিজ - MZamin",
   "ছক্কায় উধাও বলের পর বল, সঠিক হিসাব নেই ফেরেইরার কাছে! - MZamin",
   "২৫ বছর ধরে জলাবদ্ধ বিদ্যালয়ের মাঠ, খেলাধুলা থেকে বঞ্চিত তিন শতাধিক শিক্ষার্থী",
   "বাংলাদেশ নারী ফুটবল দলের কোচ পিটার বাটলার আর নেই - MZamin",
@@ -6579,7 +6587,9 @@
   "জাতীয় ক্রিকেট দলের হেড কোচের পদত্যাগ",
   "‘ফ্যাসিবাদী শক্তির পুনর্বাসন এবং আধিপত্যবাদী শক্তির ষড়যন্ত্র ও ধ্বংসাত্মক কর্মকাণ্ডের বিরুদ্ধে প্রতিরোধ গড়ে তুলতে হবে’",
   "ঢাবি সমাবর্তনে প্রক্টরকে থাপড়াতে চাইলেন বিএনপি নেতা",
-  "মালদ্বীপের রাষ্ট্রপতিকে ওসমান হাদির স্মারক তুলে দিলেন সাদিক কায়েম"
+  "মালদ্বীপের রাষ্ট্রপতিকে ওসমান হাদির স্মারক তুলে দিলেন সাদিক কায়েম",
+  "আইজেনকট সরকারের অধীনে লেবাননে প্রথম হামলা চালালো ইসরাইল - MZamin",
+  "বাংলাদেশ-জার্মান চলচ্চিত্র উৎসবের জুরি হলেন জীবন শাহাদাৎ - MZamin"
  ],
  "seeded": [
   "dailysangram",
