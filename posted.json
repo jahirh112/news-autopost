@@ -2927,7 +2927,10 @@
   "https://www.mzamin.com/article/70621",
   "https://dailysangram.com/bangladesh/national/h8OrP76rZJvsvyil/",
   "https://dailysangram.com/bangladesh/national/6iOX4RtTqVbWo8na/",
-  "https://dailysangram.com/bangladesh/capital/as3y4ko73RZ0lnrw/"
+  "https://dailysangram.com/bangladesh/capital/as3y4ko73RZ0lnrw/",
+  "https://dailysangram.com/bangladesh/national/7jNB4JwoK1XhqeD8/",
+  "https://dailysangram.com/bangladesh/capital/lO3kNFJ3IssUUdrQ/",
+  "https://dailysangram.com/bangladesh/politics/Kg1ZCZe5A5AEOMIX/"
  ],
  "posts": [
   {
@@ -6749,11 +6752,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/h8OrP76rZJvsvyil/",
    "time": "2026-12-15T16:40:47.874232+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/7jNB4JwoK1XhqeD8/",
+   "time": "2026-12-15T16:50:45.758423+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/lO3kNFJ3IssUUdrQ/",
+   "time": "2026-12-15T16:50:59.466086+00:00"
   }
  ],
  "titles": [
-  "ইত্তিহাদে রোমাঞ্চকর ড্রয়ে আলোচনায় চেলসির রজার্স-পালমার - MZamin",
-  "মৌলভীবাজারে ভাসানীর ১৪৬তম জন্মবার্ষিকী পালিত - MZamin",
   "শাহরাস্তিতে জামায়াতের কার্যালয়ে আগুন - MZamin",
   "রাবেয়া আলী কলেজে সংবর্ধিত হলেন এমপি মানসুরা - MZamin",
   "সাগরে ট্রলিং জাহাজের ধাক্কায় নৌকাডুবি একজনের লাশ উদ্ধার, নিখোঁজ ১০ - MZamin",
@@ -7051,7 +7060,9 @@
   "হাসিনার ফেরা নিয়ে বয়ান ও পাল্টা বয়ানের লড়াই নিরাপত্তার অজুহাত, নাকি নেপথ্যে ভিন্ন রাজনৈতিক হিসাব? - MZamin",
   "ইফার ১১ ফিল্ড অফিসারের চাকরিচ্যুতির বৈধতা বিষয়ে হাইকোর্টের রুল - MZamin",
   "ফিরে দেখা: হজ নিয়ে বড়ো সংকট নিরসনে মুজাহিদের ওপর ভরসা খালেদা জিয়ার, সমাধানে কৃতজ্ঞতা",
-  "রুমায় সেনা অভিযানে কেএনএফ সদস্য নিহত: আইএসপিআর"
+  "রুমায় সেনা অভিযানে কেএনএফ সদস্য নিহত: আইএসপিআর",
+  "সরকারের বিরুদ্ধে ষড়যন্ত্র ঐক্যবদ্ধভাবে রুখে দিতে হবে                --প্রধানমন্ত্রী",
+  "রাঙ্গামাটিতে সেনাবাহিনী বিজিবির সঙ্গে কেএনএফের গোলাগুলী"
  ],
  "seeded": [
   "dailysangram",
