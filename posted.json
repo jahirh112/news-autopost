@@ -2882,7 +2882,9 @@
   "https://dailysangram.com/bangladesh/crime/CR6Bs2EWj8U2r4Ym/",
   "https://www.mzamin.com/article/70546",
   "https://dailysangram.com/bangladesh/education-campus/kaSXlG11tAERcutp/",
-  "https://www.mzamin.com/article/70547"
+  "https://www.mzamin.com/article/70547",
+  "https://dailysangram.com/bangladesh/country-news/pP78rfYbo3SoSFEr/",
+  "https://dailysangram.com/bangladesh/country-news/Iiny3UYZnNyVDTTd/"
  ],
  "posts": [
   {
@@ -6564,11 +6566,17 @@
   {
    "url": "https://www.mzamin.com/article/70547",
    "time": "2026-12-15T12:31:26.631941+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/pP78rfYbo3SoSFEr/",
+   "time": "2026-12-15T12:40:38.450771+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Iiny3UYZnNyVDTTd/",
+   "time": "2026-12-15T12:40:58.427084+00:00"
   }
  ],
  "titles": [
-  "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে সীরাতুন্নবী (সা.) উপলক্ষ্যে আলোচনা সভা অনুষ্ঠিত - MZamin",
-  "বজ্রমেঘে দিনের আলো ম্লান ঢাকায় বৃষ্টি ও ঠান্ডা বাতাস",
   "মালদ্বীপের প্রেসিডেন্টের সঙ্গে ভারপ্রাপ্ত পররাষ্ট্রমন্ত্রীর সাক্ষাৎ - MZamin",
   "৭৬ বন্দীর মুক্তির বিনিময়ে তিনজনকে ছাড়ার প্রস্তাব কেএনএফ সন্ত্রাসীদের",
   "জ্বলছে না চুলা, অসহনীয় ভোগান্তিতে গৃহিণীরা",
@@ -6866,7 +6874,9 @@
   "খুলনায় মুখোশধারীদের ফাঁকা গুলি, আতঙ্কে এলাকাবাসী",
   "আইসিসি র‌্যাঙ্কিংয়ে এগোলেন জ্যোতি-নাহিদা - MZamin",
   "কৃষির টেকসই পুনরুদ্ধারে গাকৃবির উদ্যোগে চাঁপাইনবাবগঞ্জে সেমিনার",
-  "মহান মুক্তিযুদ্ধ:বিদেশি অকৃত্রিম বন্ধুদের অবদান - MZamin"
+  "মহান মুক্তিযুদ্ধ:বিদেশি অকৃত্রিম বন্ধুদের অবদান - MZamin",
+  "মহান বিজয় দিবস উপলক্ষে টাঙ্গাইলে জামায়াতের আলোচনা সভা অনুষ্ঠিত",
+  "খুলনার ১৮ ডিসেম্বরের বিজয় কনসার্ট স্থগিত"
  ],
  "seeded": [
   "dailysangram",
