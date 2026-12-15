@@ -2872,7 +2872,10 @@
   "https://www.mzamin.com/article/70538",
   "https://www.mzamin.com/article/70536",
   "https://dailysangram.com/bangladesh/national/fagiZkSxk66a0It9/",
-  "https://www.mzamin.com/article/70542"
+  "https://www.mzamin.com/article/70542",
+  "https://dailysangram.com/bangladesh/national/4Kx3UYXVssbnTm8I/",
+  "https://www.mzamin.com/article/70543",
+  "https://dailysangram.com/bangladesh/national/8MDF1sM7xXscHSE7/"
  ],
  "posts": [
   {
@@ -6518,11 +6521,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/fagiZkSxk66a0It9/",
    "time": "2026-12-15T12:00:50.235436+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/4Kx3UYXVssbnTm8I/",
+   "time": "2026-12-15T12:10:42.699860+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70543",
+   "time": "2026-12-15T12:10:55.926264+00:00"
   }
  ],
  "titles": [
-  "সংশোধিত তামাক নিয়ন্ত্রণ আইনের পূর্ণ সুফল পেতে চাই দ্রুত বিধিমালা - MZamin",
-  "রাষ্ট্রাচারের অংশ হিসেবে আগামীকাল শহীদ বুদ্ধিজীবী স্মৃতিসৌধে যাবেন বিরোধীদলীয় নেতা",
   "আইনি প্রক্রিয়া সম্পন্ন শেষে নতুন সদর দপ্তর নির্মাণের পথে আনসার-ভিডিপি - MZamin",
   "ড. মোশাররফের শয্যাপাশে স্পিকার - MZamin",
   "ফিরে দেখা ইতিহাস: আব্দুল কাদের মোল্লার শাহাদাতকে কেন্দ্র করে পাঁচ দিনে ১১ শিবির কর্মীর শাহাদাত",
@@ -6820,7 +6829,9 @@
   "ওয়ান্ডারার্সকে গোলবন্যায় ভাসিয়ে পুলিশের প্রথম জয় - MZamin",
   "একাত্তরে দেশ শত্রুমুক্ত হলেও চক্রান্তকারীদের নীলনকশা এখনো চলমান: প্রধানমন্ত্রী - MZamin",
   "রাজশাহী মেডিকেল কলেজ হাসপাতালে দায়িত্ব পালনে বাধা ও আনসার সদস্যদের ওপর হামলা - MZamin",
-  "বিজয় দিবসে দর্শনার্থীদের জন্য উন্মুক্ত থাকবে নৌবাহিনীর ৬ জাহাজ"
+  "বিজয় দিবসে দর্শনার্থীদের জন্য উন্মুক্ত থাকবে নৌবাহিনীর ৬ জাহাজ",
+  "আগামীকাল সকালে বিজয়নগরে জামায়াতের বিজয় র‌্যালি ও সমাবেশ, প্রধান অতিথি বিরোধীদলীয় নেতা",
+  "`গর্বের সঙ্গে মনে রাখবো' - MZamin"
  ],
  "seeded": [
   "dailysangram",
