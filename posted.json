@@ -2924,7 +2924,10 @@
   "https://www.mzamin.com/article/70609",
   "https://dailysangram.com/bangladesh/national/BQaYAgjQ15xmyvSn/",
   "https://dailysangram.com/bangladesh/national/9n7e96h9WNO7wljE/",
-  "https://www.mzamin.com/article/70621"
+  "https://www.mzamin.com/article/70621",
+  "https://dailysangram.com/bangladesh/national/h8OrP76rZJvsvyil/",
+  "https://dailysangram.com/bangladesh/national/6iOX4RtTqVbWo8na/",
+  "https://dailysangram.com/bangladesh/capital/as3y4ko73RZ0lnrw/"
  ],
  "posts": [
   {
@@ -6742,10 +6745,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/BQaYAgjQ15xmyvSn/",
    "time": "2026-12-15T16:30:54.444312+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/h8OrP76rZJvsvyil/",
+   "time": "2026-12-15T16:40:47.874232+00:00"
   }
  ],
  "titles": [
-  "প্রধানমন্ত্রী তারেক রহমান নির্বাচনী ওয়াদা রেখেছেন: ধর্মমন্ত্রী - MZamin",
   "ইত্তিহাদে রোমাঞ্চকর ড্রয়ে আলোচনায় চেলসির রজার্স-পালমার - MZamin",
   "মৌলভীবাজারে ভাসানীর ১৪৬তম জন্মবার্ষিকী পালিত - MZamin",
   "শাহরাস্তিতে জামায়াতের কার্যালয়ে আগুন - MZamin",
@@ -7044,7 +7050,8 @@
   "শ্রমিকের রক্তের বিনিময়ে স্বাধীনতা অর্জিত হলেও শ্রমিক অধিকার কেও প্রতিষ্ঠা করেনি",
   "হাসিনার ফেরা নিয়ে বয়ান ও পাল্টা বয়ানের লড়াই নিরাপত্তার অজুহাত, নাকি নেপথ্যে ভিন্ন রাজনৈতিক হিসাব? - MZamin",
   "ইফার ১১ ফিল্ড অফিসারের চাকরিচ্যুতির বৈধতা বিষয়ে হাইকোর্টের রুল - MZamin",
-  "ফিরে দেখা: হজ নিয়ে বড়ো সংকট নিরসনে মুজাহিদের ওপর ভরসা খালেদা জিয়ার, সমাধানে কৃতজ্ঞতা"
+  "ফিরে দেখা: হজ নিয়ে বড়ো সংকট নিরসনে মুজাহিদের ওপর ভরসা খালেদা জিয়ার, সমাধানে কৃতজ্ঞতা",
+  "রুমায় সেনা অভিযানে কেএনএফ সদস্য নিহত: আইএসপিআর"
  ],
  "seeded": [
   "dailysangram",
