@@ -2896,7 +2896,9 @@
   "https://dailysangram.com/bangladesh/politics/qngZVRhiHm3fIA0M/",
   "https://www.mzamin.com/article/70557",
   "https://www.mzamin.com/article/70558",
-  "https://www.mzamin.com/article/70556"
+  "https://www.mzamin.com/article/70556",
+  "https://dailysangram.com/bangladesh/country-news/xPp5SnriTG9ooHOl/",
+  "https://www.mzamin.com/article/70562"
  ],
  "posts": [
   {
@@ -6622,11 +6624,17 @@
   {
    "url": "https://www.mzamin.com/article/70556",
    "time": "2026-12-15T13:41:00.234050+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/xPp5SnriTG9ooHOl/",
+   "time": "2026-12-15T14:00:57.092362+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70562",
+   "time": "2026-12-15T14:01:12.232693+00:00"
   }
  ],
  "titles": [
-  "কমলনগরে প্রতিনিয়ত ধরা পড়ছে রাসেলস ভাইপার, আতঙ্কে স্থানীয়রা - MZamin",
-  "শ্রদ্ধা-ভালোবাসায় রাবেয়া চৌধুরীর দাফন সম্পন্ন - MZamin",
   "বক্তব্য প্রদানে পরিচালকদের সতর্ক থাকার পরামর্শ বিসিবি’র - MZamin",
   "এনসিপি নেতাকে তুলে নিয়ে হাতুড়িপেটা, ১২ লাখ টাকা মুক্তিপণ আদায়ের অভিযোগ - MZamin",
   "থানা পোড়ানোর ২২ দিন পর টুঙ্গিপাড়ার ওসি বদলি - MZamin",
@@ -6924,7 +6932,9 @@
   "ষড়যন্ত্রের বিরুদ্ধে রুখে দাঁড়ানোর আহ্বান - MZamin",
   "পশ্চিম তীরে বসতি স্থাপনকারীদের সহিংসতা ‘আমাদের লজ্জায় ফেলে’: ইসরাইলের পররাষ্ট্রমন্ত্রী - MZamin",
   "বান্দরবানে ফের কেএনএফের গুলি, গুলিবিদ্ধ বিজিবি সদস্য হাসপাতালে - MZamin",
-  "মালদ্বীপের প্রেসিডেন্টের সঙ্গে বিরোধীদলীয় নেতার বৈঠক - MZamin"
+  "মালদ্বীপের প্রেসিডেন্টের সঙ্গে বিরোধীদলীয় নেতার বৈঠক - MZamin",
+  "বিদ্যুৎ-পানির সংকটে অসহায় পরিবারের পাশে জামায়াতের এমপি",
+  "ইসরাইলে প্রথম রাষ্ট্রদূত নিয়োগ দিল মরক্কো - MZamin"
  ],
  "seeded": [
   "dailysangram",
