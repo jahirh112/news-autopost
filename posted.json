@@ -2889,7 +2889,8 @@
   "https://www.mzamin.com/article/70551",
   "https://www.mzamin.com/article/70552",
   "https://www.mzamin.com/article/70553",
-  "https://dailysangram.com/bangladesh/country-news/hNDLHV8BvpD9LUVN/"
+  "https://dailysangram.com/bangladesh/country-news/hNDLHV8BvpD9LUVN/",
+  "https://www.mzamin.com/article/70554"
  ],
  "posts": [
   {
@@ -6591,10 +6592,13 @@
   {
    "url": "https://www.mzamin.com/article/70553",
    "time": "2026-12-15T13:10:43.896582+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70554",
+   "time": "2026-12-15T13:20:46.347406+00:00"
   }
  ],
  "titles": [
-  "বিধিমালা না মানলে বাতিল হবে প্রার্থিতা",
   "বিজয়ের মাস ডিসেম্বর",
   "৩২রানে নেই ৫ উইকেট, বাংলাদেশের ব্যাটিং বিপর্যয়ের পর বজ্রপাতের বাধা - MZamin",
   "ইউপিতে মানতে হবে যেসব নিয়মকানুন, কারা হতে পারবেন প্রার্থী - MZamin",
@@ -6893,7 +6897,8 @@
   "খুলনার ১৮ ডিসেম্বরের বিজয় কনসার্ট স্থগিত",
   "আওয়ামী লীগ ক্ষমতায় থাকলে ফ্যাসিবাদী, বাইরে থাকলে সন্ত্রাসবাদী: আখতার - MZamin",
   "হয়তো বিজয় ভাই স্লেজিং নিতে পারেননি: রবিন - MZamin",
-  "মিরপুরের অনুশীলন যেন ‘মাছের বাজার’ - MZamin"
+  "মিরপুরের অনুশীলন যেন ‘মাছের বাজার’ - MZamin",
+  "মানবাধিকার সুরক্ষা ও ফ্যাসিবাদের বিচারে ঐক্যবদ্ধ হওয়ার আহ্বান আইনমন্ত্রীর - MZamin"
  ],
  "seeded": [
   "dailysangram",
