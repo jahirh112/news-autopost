@@ -2912,7 +2912,11 @@
   "https://www.mzamin.com/article/70575",
   "https://dailysangram.com/bangladesh/country-news/imjt45FmARl4kh7e/",
   "https://www.mzamin.com/article/70574",
-  "https://dailysangram.com/bangladesh/country-news/pJ10VjS5TUIif16o/"
+  "https://dailysangram.com/bangladesh/country-news/pJ10VjS5TUIif16o/",
+  "https://dailysangram.com/bangladesh/immigrants/cUykAmkYIiw4EgT0/",
+  "https://www.mzamin.com/article/70578",
+  "https://www.mzamin.com/article/70577",
+  "https://www.mzamin.com/article/70579"
  ],
  "posts": [
   {
@@ -6698,13 +6702,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/pJ10VjS5TUIif16o/",
    "time": "2026-12-15T14:52:15.820420+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/immigrants/cUykAmkYIiw4EgT0/",
+   "time": "2026-12-15T15:01:29.543831+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70578",
+   "time": "2026-12-15T15:02:13.939090+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70577",
+   "time": "2026-12-15T15:02:25.153563+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70579",
+   "time": "2026-12-15T15:03:05.885734+00:00"
   }
  ],
  "titles": [
-  "মাঠে গড়ালো ‘ইমামুল কবীর শান্ত স্মৃতি ফুটবল’ - MZamin",
-  "মৌলভীবাজারে চা শ্রমিক নেতাদের সংবর্ধনা - MZamin",
-  "রায় স্থগিত, দায়িত্ব পালনে বাধা নেই আরচারির নতুন কমিটির - MZamin",
-  "তালতলী প্রেস ক্লাবের সভাপতি খাইরুল, সম্পাদক আবু বকর - MZamin",
   "১২ দল নিয়ে বিজয় দিবস ভলিবল - MZamin",
   "বিজিবি’র বাধায় ফেরত নিলো বিএসএফ - MZamin",
   "সিলেটের সাংবাদিকদের সঙ্গে জেলা পরিষদের প্রশাসকের মতবিনিময় - MZamin",
@@ -7000,7 +7016,11 @@
   "বিনিয়োগকারীদের সেবা দিতে ‘ওয়ান টিম অ্যাপ্রোচ’ চায় ইনভেস্ট বাংলাদেশ - MZamin",
   "নাগরপুরে শীতার্ত মানুষের পাশে ডা. এম. এ. মান্নান, তিন দিনব্যাপী শীতবস্ত্র বিতরণ",
   "বৈদেশিক মুদ্রা লেনদেনে চালু হচ্ছে সেন্ট্রালাইজড প্রসেসিং সেন্টার - MZamin",
-  "জিএমপির অপরাধ দমনে কঠোর নির্দেশনা কমিশনারের"
+  "জিএমপির অপরাধ দমনে কঠোর নির্দেশনা কমিশনারের",
+  "প্রবাসীদের নাগরিক ও মানবিক অধিকার হরণকারী সংবিধানের ৬৬(২)(গ)  অনুচ্ছেদ বাতিলের দাবী",
+  "পঞ্চম ধাপে ৬ হাজার গ্রাহক পেলেন ২৫ কোটি টাকার বিমা দাবি - MZamin",
+  "ডিসেম্বরের ১৪ দিনে কমলো রেমিট্যান্স - MZamin",
+  "ব্যাংক বাঁচলে বিনিয়োগ বাঁচবে, বিনিয়োগ বাঁচলে অর্থনীতি - MZamin"
  ],
  "seeded": [
   "dailysangram",
