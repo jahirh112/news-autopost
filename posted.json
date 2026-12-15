@@ -2878,7 +2878,11 @@
   "https://dailysangram.com/bangladesh/national/8MDF1sM7xXscHSE7/",
   "https://dailysangram.com/bangladesh/country-news/dKoZt95zLbF7zjoi/",
   "https://www.mzamin.com/article/70545",
-  "https://www.mzamin.com/article/70544"
+  "https://www.mzamin.com/article/70544",
+  "https://dailysangram.com/bangladesh/crime/CR6Bs2EWj8U2r4Ym/",
+  "https://www.mzamin.com/article/70546",
+  "https://dailysangram.com/bangladesh/education-campus/kaSXlG11tAERcutp/",
+  "https://www.mzamin.com/article/70547"
  ],
  "posts": [
   {
@@ -6544,13 +6548,25 @@
   {
    "url": "https://www.mzamin.com/article/70544",
    "time": "2026-12-15T12:21:06.464049+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/CR6Bs2EWj8U2r4Ym/",
+   "time": "2026-12-15T12:30:51.230570+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70546",
+   "time": "2026-12-15T12:31:01.863505+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/kaSXlG11tAERcutp/",
+   "time": "2026-12-15T12:31:13.368949+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70547",
+   "time": "2026-12-15T12:31:26.631941+00:00"
   }
  ],
  "titles": [
-  "২০২৭ সালে ব্যাংক ও আর্থিক প্রতিষ্ঠানে ছুটি ৩১ দিন - MZamin",
-  "তারেক রহমানের নেতৃত্বে সুন্দর রাজনীতির বিকাশ ঘটবে: শাহজাহান চৌধুরী",
-  "প্রেসক্লাব সাটুরিয়া’র নতুন সভাপতি দৈনিক সংগ্রামের শামীম, সেক্রেটারী দৈনিক জবাবদিহির সিদ্দিক",
-  "সর্বজনীন পেনশনে আসছে ৪ শরিয়াহসম্মত স্কিম - MZamin",
   "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে সীরাতুন্নবী (সা.) উপলক্ষ্যে আলোচনা সভা অনুষ্ঠিত - MZamin",
   "বজ্রমেঘে দিনের আলো ম্লান ঢাকায় বৃষ্টি ও ঠান্ডা বাতাস",
   "মালদ্বীপের প্রেসিডেন্টের সঙ্গে ভারপ্রাপ্ত পররাষ্ট্রমন্ত্রীর সাক্ষাৎ - MZamin",
@@ -6846,7 +6862,11 @@
   "`গর্বের সঙ্গে মনে রাখবো' - MZamin",
   "আমুয়াকান্দি সরকারি প্রাথমিক বিদ্যালয়ের প্রতিষ্ঠাতা প্রধান শিক্ষক মাওলানা জহিরুল ইসলামের ৭ম মৃত্যুবার্ষিকী আজ",
   "মনোনয়নপত্র প্রত্যাহার তাসমিয়ার, নতুন সভাপতি পেতে যাচ্ছে জাগপা - MZamin",
-  "সংসদের পঞ্চম অধিবেশন বসছে ৪ঠা জানুয়ারি - MZamin"
+  "সংসদের পঞ্চম অধিবেশন বসছে ৪ঠা জানুয়ারি - MZamin",
+  "খুলনায় মুখোশধারীদের ফাঁকা গুলি, আতঙ্কে এলাকাবাসী",
+  "আইসিসি র‌্যাঙ্কিংয়ে এগোলেন জ্যোতি-নাহিদা - MZamin",
+  "কৃষির টেকসই পুনরুদ্ধারে গাকৃবির উদ্যোগে চাঁপাইনবাবগঞ্জে সেমিনার",
+  "মহান মুক্তিযুদ্ধ:বিদেশি অকৃত্রিম বন্ধুদের অবদান - MZamin"
  ],
  "seeded": [
   "dailysangram",
