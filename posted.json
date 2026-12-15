@@ -2843,7 +2843,10 @@
   "https://www.mzamin.com/article/70518",
   "https://dailysangram.com/bangladesh/national/2LnFy9vXYoxfjT9j/",
   "https://www.mzamin.com/article/70520",
-  "https://www.mzamin.com/article/70519"
+  "https://www.mzamin.com/article/70519",
+  "https://dailysangram.com/economy/banking-insurance/6GGyZiAlHxHAqLLd/",
+  "https://www.mzamin.com/article/70522",
+  "https://www.mzamin.com/article/70521"
  ],
  "posts": [
   {
@@ -6389,11 +6392,17 @@
   {
    "url": "https://www.mzamin.com/article/70519",
    "time": "2026-12-15T09:51:06.197327+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/6GGyZiAlHxHAqLLd/",
+   "time": "2026-12-15T10:00:57.483257+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70522",
+   "time": "2026-12-15T10:01:07.570667+00:00"
   }
  ],
  "titles": [
-  "কোহলির বিশ্বরেকর্ড, রোহিতের ‘বয়সজয়ী’ সেঞ্চুরি - MZamin",
-  "ফ্যাসিবাদের বিরুদ্ধে একটাই বার্তা ‘উই রিভোল্ট’: তারেক রহমান - MZamin",
   "বাংলাদেশে ‘ভারত’কে আক্রমণের জন্য উস্কে দিচ্ছে আওয়ামী লীগ - MZamin",
   "সান্ত্বনার জয়ের খুঁজে বাংলাদেশ - MZamin",
   "ঝিনাইদহে ফুটেছে ফুল, চাষিদের চোখ এখন বিজয় দিবসের বাজারে",
@@ -6691,7 +6700,9 @@
   "আইপিএল নিলামে নাটকীয় মোড়, সুযোগ পাচ্ছেন টাইগাররা! - MZamin",
   "একনেকে ৭২৭৪৫ কোটি টাকার ৮ প্রকল্প অনুমোদন, মালদ্বীপের সঙ্গে ১১ সমঝোতা স্মারক",
   "জিয়াউর রহমানের নেতৃত্বে সিলেটের শেষ যুদ্ধ হয়েছে এমসি কলেজে - MZamin",
-  "বিএনপি বহুদলীয় গণতন্ত্রে বিশ্বাসী, তবে আওয়ামী লীগকে নিষিদ্ধ করা ছাড়া উপায় ছিল না - MZamin"
+  "বিএনপি বহুদলীয় গণতন্ত্রে বিশ্বাসী, তবে আওয়ামী লীগকে নিষিদ্ধ করা ছাড়া উপায় ছিল না - MZamin",
+  "রাষ্ট্রায়ত্ত ৪ ব্যাংকের ঋণ বিতরণে শর্ত শিথিল",
+  "উত্তরায় রাজউকের ৪৪ কাঠা জমিতে খেলার মাঠ উন্মুক্ত করার আইনি বাধা অপসারণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
