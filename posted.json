@@ -2799,7 +2799,8 @@
   "https://dailysangram.com/bangladesh/rH8zsTvsW8Rz/",
   "https://dailysangram.com/bangladesh/country-news/tlgzZ0l91xXK/",
   "https://dailysangram.com/bangladesh/country-news/ukjGOSNnquzV/",
-  "https://www.mzamin.com/article/70493"
+  "https://www.mzamin.com/article/70493",
+  "https://www.mzamin.com/article/70494"
  ],
  "posts": [
   {
@@ -6197,10 +6198,13 @@
   {
    "url": "https://www.mzamin.com/article/70493",
    "time": "2026-12-15T05:50:38.851593+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70494",
+   "time": "2026-12-15T06:00:48.999601+00:00"
   }
  ],
  "titles": [
-  "চরমোনাই ইজতেমায় গিয়ে ১২ বছরের শিশু নিখোঁজ",
   "‘২৩ ডিসেম্বর ভোমরা বন্দরে জামায়াতের উদ্যোগে বিশাল মানবপ্রাচীর গড়ে তোলা হবে’",
   "রাজধানীতে দিনভর সূর্যের দেখা নেই, যা আছে পূর্বাভাসে - MZamin",
   "মঙ্গলবার থেকে বাড়তে পারে শীত, আজ সর্বনিম্ন তাপমাত্রা ১২.৫ ডিগ্রি সেলসিয়াস - MZamin",
@@ -6499,7 +6503,8 @@
   "কেএনএফের আস্তানা বদল, কোথায় আছেন তিন পনবন্দী?",
   "গাজীপুরে বাসে আগুন",
   "সিরাজদীখানে দুই গ্রুপের সংঘর্ষ, আহত ১০",
-  "মিরাজ শেখকে ১৪ জানুয়ারি হাজিরের নির্দেশ হাইকোর্টের - MZamin"
+  "মিরাজ শেখকে ১৪ জানুয়ারি হাজিরের নির্দেশ হাইকোর্টের - MZamin",
+  "কীভাবে আরো সুখী হতে পারে মানুষ? যা বলছে গবেষণা - MZamin"
  ],
  "seeded": [
   "dailysangram",
