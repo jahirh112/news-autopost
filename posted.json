@@ -2930,7 +2930,9 @@
   "https://dailysangram.com/bangladesh/capital/as3y4ko73RZ0lnrw/",
   "https://dailysangram.com/bangladesh/national/7jNB4JwoK1XhqeD8/",
   "https://dailysangram.com/bangladesh/capital/lO3kNFJ3IssUUdrQ/",
-  "https://dailysangram.com/bangladesh/politics/Kg1ZCZe5A5AEOMIX/"
+  "https://dailysangram.com/bangladesh/politics/Kg1ZCZe5A5AEOMIX/",
+  "https://www.mzamin.com/article/70624",
+  "https://www.mzamin.com/article/70623"
  ],
  "posts": [
   {
@@ -6760,11 +6762,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/lO3kNFJ3IssUUdrQ/",
    "time": "2026-12-15T16:50:59.466086+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70624",
+   "time": "2026-12-15T17:30:54.039503+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70623",
+   "time": "2026-12-15T17:31:05.080248+00:00"
   }
  ],
  "titles": [
-  "শাহরাস্তিতে জামায়াতের কার্যালয়ে আগুন - MZamin",
-  "রাবেয়া আলী কলেজে সংবর্ধিত হলেন এমপি মানসুরা - MZamin",
   "সাগরে ট্রলিং জাহাজের ধাক্কায় নৌকাডুবি একজনের লাশ উদ্ধার, নিখোঁজ ১০ - MZamin",
   "খুলনায় খুন-চাঁদাবাজি বন্ধসহ ১০ দফা দাবিতে জামায়াতের ৩ দিনের কর্মসূচি - MZamin",
   "ঈশ্বরদী থানায় ৩৬ জনের বিরুদ্ধে হত্যা মামলা - MZamin",
@@ -7062,7 +7070,9 @@
   "ফিরে দেখা: হজ নিয়ে বড়ো সংকট নিরসনে মুজাহিদের ওপর ভরসা খালেদা জিয়ার, সমাধানে কৃতজ্ঞতা",
   "রুমায় সেনা অভিযানে কেএনএফ সদস্য নিহত: আইএসপিআর",
   "সরকারের বিরুদ্ধে ষড়যন্ত্র ঐক্যবদ্ধভাবে রুখে দিতে হবে                --প্রধানমন্ত্রী",
-  "রাঙ্গামাটিতে সেনাবাহিনী বিজিবির সঙ্গে কেএনএফের গোলাগুলী"
+  "রাঙ্গামাটিতে সেনাবাহিনী বিজিবির সঙ্গে কেএনএফের গোলাগুলী",
+  "ঢাকায় হাঙ্গেরির কনস্যুলার অফিস বন্ধ হচ্ছে - MZamin",
+  "কুমিল্লায় ডিবির ওপর হামলা চালিয়ে ‘হুন্ডি সুমন’কে ছিনিয়ে নিল যুবদল নেতা - MZamin"
  ],
  "seeded": [
   "dailysangram",
