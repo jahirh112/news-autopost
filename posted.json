@@ -2794,7 +2794,9 @@
   "https://www.mzamin.com/article/70490",
   "https://www.mzamin.com/article/70492",
   "https://www.mzamin.com/article/70491",
-  "https://dailysangram.com/international/asia/QZwd5RbbNWhI/"
+  "https://dailysangram.com/international/asia/QZwd5RbbNWhI/",
+  "https://dailysangram.com/bangladesh/country-news/JY23BHCaBoqZ/",
+  "https://dailysangram.com/bangladesh/rH8zsTvsW8Rz/"
  ],
  "posts": [
   {
@@ -6172,11 +6174,17 @@
   {
    "url": "https://dailysangram.com/international/asia/QZwd5RbbNWhI/",
    "time": "2026-12-15T05:20:40.695748+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/JY23BHCaBoqZ/",
+   "time": "2026-12-15T05:30:44.952707+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/rH8zsTvsW8Rz/",
+   "time": "2026-12-15T05:30:59.595150+00:00"
   }
  ],
  "titles": [
-  "যেকোনো মূল্যে স্বাধীনতা ও সার্বভৌমত্ব রক্ষা করতে হবে: প্রধানমন্ত্রী",
-  "৯৩ শতাংশ বাসিন্দার সন্তুষ্টিতে দেশের অন্যতম শীর্ষ সামাজিক সম্প্রীতিপূর্ণ জনপদ টাওয়ার হ্যামলেটস - MZamin",
   "পদ্মা সেতু হয়ে খুলনা থেকে ঢাকায় বাস চলাচল বন্ধ",
   "ইসরাইলে নতুন সরকারের পক্ষে-বিপক্ষে পাল্টাপাল্টি সমাবেশ - MZamin",
   "মালাগাকে গোলবন্যায় ভাসিয়ে ১৩৪ বছরের রেকর্ড ভাঙলো বার্সেলোনা - MZamin",
@@ -6474,7 +6482,9 @@
   "নিউইয়র্কে নীলফামারী অ্যাসোসিয়েশনের গণসংবর্ধনা - MZamin",
   "নতুন পারমাণবিক লক্ষ্য নির্ধারণ উত্তর কোরিয়ার - MZamin",
   "এমপি রফিকুল ইসলাম বাচ্চুর বাসভবনে পেট্রোল বোমা নিক্ষেপ - MZamin",
-  "বাংলাদেশ সীমান্তে পরিখা খনন করছে ভারত"
+  "বাংলাদেশ সীমান্তে পরিখা খনন করছে ভারত",
+  "শ্রীপুরে এমপির বাড়িতে বোমা নিক্ষেপ",
+  "কেএনএফের আস্তানা বদল, কোথায় আছেন তিন পনবন্দী?"
  ],
  "seeded": [
   "dailysangram",
