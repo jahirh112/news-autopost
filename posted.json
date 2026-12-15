@@ -2810,7 +2810,9 @@
   "https://dailysangram.com/bangladesh/country-news/c3WRzAevJ0nW/",
   "https://dailysangram.com/bangladesh/country-news/GQLraITRPOOA/",
   "https://dailysangram.com/bangladesh/politics/jq2LfQvOS630/",
-  "https://www.mzamin.com/article/70499"
+  "https://www.mzamin.com/article/70499",
+  "https://www.mzamin.com/article/70501",
+  "https://www.mzamin.com/article/70500"
  ],
  "posts": [
   {
@@ -6244,10 +6246,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/GQLraITRPOOA/",
    "time": "2026-12-15T06:21:25.607613+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70501",
+   "time": "2026-12-15T06:40:31.460673+00:00"
   }
  ],
  "titles": [
-  "ক্যারি-কামিন্সের অদম্য প্রতিরোধ, জয় হাতছাড়া নিউজিল্যান্ডের - MZamin",
   "প্রেসিডেন্ট মুইজ্জুর ঢাকা সফর নিয়ে যা জানালো মালদ্বীপ - MZamin",
   "তারেক রহমানকে দেখতে বরগুনা থেকে চট্টগ্রামে নুরু মিয়া - MZamin",
   "২৭ ডিসেম্বর সিজেএফবি পারফরম্যান্স অ্যাওয়ার্ড - MZamin",
@@ -6546,7 +6551,8 @@
   "পাইকগাছায় তরুণীর ইসলাম ধর্ম গ্রহণ",
   "হাসিনার দেশে ফেরার ঘোষণায় বাংলাদেশে অস্থিরতা, ভারতের সঙ্গে সম্পর্কে টানাপোড়েন - MZamin",
   "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষের কার্যালয়ে আগুন",
-  "খুলনায় যুবদল নেতা তুহিন হত্যায় সন্দেহভাজন আটক ১"
+  "খুলনায় যুবদল নেতা তুহিন হত্যায় সন্দেহভাজন আটক ১",
+  "সিমন্সেরসঙ্গে সম্পর্ক ছিন্ন করলো বিসিবি - MZamin"
  ],
  "seeded": [
   "dailysangram",
