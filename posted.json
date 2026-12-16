@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/economy-interview/N9KJUP0avqGI/",
-  "https://dailysangram.com/bangladesh/national/HH4rAzKNOsaP/",
   "https://dailysangram.com/international/asia/south-asia/Sz5vuNElm2tl/",
   "https://dailysangram.com/sports/football/NTV6CCOAGRuz/",
   "https://dailysangram.com/economy/stock-market/ZgfjNx8CiqRQ/",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70660",
   "https://www.mzamin.com/article/70659",
   "https://dailysangram.com/sports/cricket/IiB7ytYZfRSp/",
-  "https://dailysangram.com/economy/economy-interview/0FMl7tfD9dbY/"
+  "https://dailysangram.com/economy/economy-interview/0FMl7tfD9dbY/",
+  "https://dailysangram.com/international/asia/south-asia/LHd0G8RA0dmt/",
+  "https://dailysangram.com/sports/cricket/sh4HMk4OUzpB/"
  ],
  "posts": [
   {
@@ -7189,10 +7189,13 @@
   {
    "url": "https://dailysangram.com/economy/economy-interview/0FMl7tfD9dbY/",
    "time": "2026-12-16T08:50:50.431495+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/asia/south-asia/LHd0G8RA0dmt/",
+   "time": "2026-12-16T09:00:49.228484+00:00"
   }
  ],
  "titles": [
-  "ধানের উৎপাদন বাড়াতে আধুনিক প্রযুক্তি মাঠপর্যায়ে ছড়িয়ে দেওয়ার আহ্বান কৃষি সচিবের",
   "২৪ ডিসেম্বর শুরু হচ্ছে রিহ্যাব ফেয়ার, স্থবিরতা কাটানোর প্রত্যাশা - MZamin",
   "গাজীপুরে বিএনপি নেতা সোহরাব উদ্দিনের চতুর্থ মৃত্যুবার্ষিকী পালিত",
   "নাগরপুরে জামায়াতের বিক্ষোভ মিছিল",
@@ -7491,7 +7494,8 @@
   "আমিরাতকে বিদায় করে সেমিতে বাংলাদেশ - MZamin",
   "বুদ্ধিজীবী হত্যাকাণ্ডের নির্দেশ দিয়েছিল কারা: ইন্টারন্যাশনাল জ্যুরিস্টস কমিশনের তদন্ত কী বলে ? - MZamin",
   "হ্যাটট্রিক করে ইতিহাস গড়লেন হাসান মাহমুদ",
-  "বাংলাদেশে বিনিয়োগ ও বাণিজ্য আরো বাড়াতে চায় সিঙ্গাপুর"
+  "বাংলাদেশে বিনিয়োগ ও বাণিজ্য আরো বাড়াতে চায় সিঙ্গাপুর",
+  "ইরানের ইউরেনিয়াম মজুত নিয়ে সহায়তার প্রস্তাব পুতিনের"
  ],
  "seeded": [
   "dailysangram",
