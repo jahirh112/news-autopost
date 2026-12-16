@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/asia/south-asia/LHd0G8RA0dmt/",
-  "https://dailysangram.com/sports/cricket/sh4HMk4OUzpB/",
   "https://dailysangram.com/economy/economy-interview/N9KJUP0avqGI/",
   "https://dailysangram.com/bangladesh/national/HH4rAzKNOsaP/",
   "https://dailysangram.com/international/asia/south-asia/Sz5vuNElm2tl/",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70657",
   "https://www.mzamin.com/article/70658",
   "https://www.mzamin.com/article/70660",
-  "https://www.mzamin.com/article/70659"
+  "https://www.mzamin.com/article/70659",
+  "https://dailysangram.com/sports/cricket/IiB7ytYZfRSp/",
+  "https://dailysangram.com/economy/economy-interview/0FMl7tfD9dbY/"
  ],
  "posts": [
   {
@@ -7181,11 +7181,17 @@
   {
    "url": "https://www.mzamin.com/article/70659",
    "time": "2026-12-16T08:41:01.297659+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/cricket/IiB7ytYZfRSp/",
+   "time": "2026-12-16T08:50:39.433809+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/economy-interview/0FMl7tfD9dbY/",
+   "time": "2026-12-16T08:50:50.431495+00:00"
   }
  ],
  "titles": [
-  "মেধাবীদের হত্যা ও দমনের ষড়যন্ত্র এখনো থামেনি---খায়রুল হাসান",
-  "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে চালিকাশক্তি হবে এভিয়েশন খাত: অর্থমন্ত্রী - MZamin",
   "ধানের উৎপাদন বাড়াতে আধুনিক প্রযুক্তি মাঠপর্যায়ে ছড়িয়ে দেওয়ার আহ্বান কৃষি সচিবের",
   "২৪ ডিসেম্বর শুরু হচ্ছে রিহ্যাব ফেয়ার, স্থবিরতা কাটানোর প্রত্যাশা - MZamin",
   "গাজীপুরে বিএনপি নেতা সোহরাব উদ্দিনের চতুর্থ মৃত্যুবার্ষিকী পালিত",
@@ -7483,7 +7489,9 @@
   "শীতের আমেজে জমজমাট উইন্টার ফিয়েস্তা - MZamin",
   "ফেনীতে চলন্ত ট্রেনে নাশকতার চেষ্টা, পেট্রলবোমা-ককটেল উদ্ধার - MZamin",
   "আমিরাতকে বিদায় করে সেমিতে বাংলাদেশ - MZamin",
-  "বুদ্ধিজীবী হত্যাকাণ্ডের নির্দেশ দিয়েছিল কারা: ইন্টারন্যাশনাল জ্যুরিস্টস কমিশনের তদন্ত কী বলে ? - MZamin"
+  "বুদ্ধিজীবী হত্যাকাণ্ডের নির্দেশ দিয়েছিল কারা: ইন্টারন্যাশনাল জ্যুরিস্টস কমিশনের তদন্ত কী বলে ? - MZamin",
+  "হ্যাটট্রিক করে ইতিহাস গড়লেন হাসান মাহমুদ",
+  "বাংলাদেশে বিনিয়োগ ও বাণিজ্য আরো বাড়াতে চায় সিঙ্গাপুর"
  ],
  "seeded": [
   "dailysangram",
