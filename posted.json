@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/international-business/nD95II6uJrkb/",
-  "https://dailysangram.com/bangladesh/education-campus/JQ5jcwwlxgHe/",
-  "https://dailysangram.com/international/tvGoJWKWniic/",
-  "https://dailysangram.com/economy/international-business/eRvZbQEPbJZz/",
-  "https://dailysangram.com/bangladesh/court/6xRbms48Z15n/",
   "https://dailysangram.com/international/fWlIbQSip70K/",
   "https://dailysangram.com/economy/international-business/W6sUF9eNVZR6/",
   "https://dailysangram.com/bangladesh/court/Ak6dEo22MoP0/",
@@ -2999,7 +2994,12 @@
   "https://dailysangram.com/sports/XYr94LWvUQYu/",
   "https://dailysangram.com/sports/wpYKoqNMlpiv/",
   "https://dailysangram.com/bangladesh/politics/pXnCD3ywoYr0Xz3e/",
-  "https://dailysangram.com/bangladesh/education-campus/fUfnQbF9qEdz1iju/"
+  "https://dailysangram.com/bangladesh/education-campus/fUfnQbF9qEdz1iju/",
+  "https://dailysangram.com/bangladesh/environment/s1w5cBEe9yq1qkuI/",
+  "https://dailysangram.com/bangladesh/country-news/8SXp0YLuB4Cq0Rds/",
+  "https://dailysangram.com/bangladesh/country-news/xRhzkPtVrn0Lmxz3/",
+  "https://dailysangram.com/sports/Pvc3M7kfxg5x/",
+  "https://dailysangram.com/economy/international-business/KBj9Am6Mru0V/"
  ],
  "posts": [
   {
@@ -7501,14 +7501,29 @@
   {
    "url": "https://dailysangram.com/sports/wpYKoqNMlpiv/",
    "time": "2026-12-16T12:22:37.070349+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/environment/s1w5cBEe9yq1qkuI/",
+   "time": "2026-12-16T12:30:46.798724+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/8SXp0YLuB4Cq0Rds/",
+   "time": "2026-12-16T12:31:06.598264+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/xRhzkPtVrn0Lmxz3/",
+   "time": "2026-12-16T12:31:18.436197+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/Pvc3M7kfxg5x/",
+   "time": "2026-12-16T12:31:39.990931+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/international-business/KBj9Am6Mru0V/",
+   "time": "2026-12-16T12:31:51.582590+00:00"
   }
  ],
  "titles": [
-  "সিলেটে ফুলেল শ্রদ্ধায় বুদ্ধিজীবীদের স্মরণ - MZamin",
-  "ধানুয়া-কামালপুর স্থলবন্দরে পাথর আমদানি শুরু - MZamin",
-  "কালাইয়ে বৃষ্টিতে আলু ও রবিশস্যে ক্ষতির শঙ্কা - MZamin",
-  "‘সবার আগে বাংলাদেশ’ চেতনায় ঐক্যবদ্ধ হতে হবে: প্রতিমন্ত্রী - MZamin",
-  "উঠানের কোর্টে ফিরবে না শিশু ইয়ামিন - MZamin",
   "যুক্তরাষ্ট্রের মিশিগানে স্থাপিত হচ্ছে স্থায়ী কনস্যুলেট - MZamin",
   "জাজিরায় ককটেল বিস্ফোরণ, দলীয় কার্যালয়ের তালা ভেঙে টানানো হলো মুজিব-হাসিনার ছবি - MZamin",
   "ইউক্রেন যুদ্ধ কোনো আগ্রাসন নয়: জি-২০ সম্মেলনে পুতিন - MZamin",
@@ -7803,7 +7818,12 @@
   "ভয়াবহ খাদ্য সংকটে জর্জরিত সুদান",
   "ট্রাম্পের বৈশ্বিক শুল্ক অবৈধ",
   "বগুড়ায় সাংবাদিক ইউনিয়নের মিডিয়া কাপ ক্রিকেট টুর্নামেন্টে চ্যাম্পিয়ন যমুনা একাদশ",
-  "চীনে ফুটবল বিশ্বকাপে অংশ নিতে যাচ্ছে সিরাজদীখানের তানভীর ও মাহিম"
+  "চীনে ফুটবল বিশ্বকাপে অংশ নিতে যাচ্ছে সিরাজদীখানের তানভীর ও মাহিম",
+  "১০ জেলায় বইছে শৈত্যপ্রবাহ, সর্বনিম্ন ৭ ডিগ্রি তাপমাত্রা পঞ্চগড়ে",
+  "ঝিনাইদহে লাল-সবুজের রঙে রাঙা শিশুরা, বিজয়ের আনন্দে মুখর",
+  "ফ্যাসিবাদমুক্ত বাংলাদেশ গড়াই হোক বিজয় দিবসের অঙ্গীকার: আব্দুল হালিম  ‎",
+  "বিদায় মেসি",
+  "এক মাসে জ্বালানি তেলের দাম ১৪ শতাংশ কমেছে"
  ],
  "seeded": [
   "dailysangram",
