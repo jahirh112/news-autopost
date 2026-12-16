@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/court/GHeJQVLj2tLI/",
-  "https://dailysangram.com/international/8h7E3cI4hyq9/",
-  "https://dailysangram.com/economy/f1DjbCXWwF9r/",
-  "https://dailysangram.com/bangladesh/crime/ZCO1zaHgC1AkvuLj/",
   "https://dailysangram.com/international/z0FOjVy1p8bk/",
   "https://dailysangram.com/economy/51vyOuIMGOOV/",
   "https://dailysangram.com/bangladesh/crime/u1VuGSQjSEHh/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/economy/international-business/eRvZbQEPbJZz/",
   "https://dailysangram.com/bangladesh/country-news/nyQwwgK1sNELXQOI/",
   "https://dailysangram.com/bangladesh/politics/uSYsKgv7SQBgwqXE/",
-  "https://dailysangram.com/economy/international-business/nD95II6uJrkb/"
+  "https://dailysangram.com/economy/international-business/nD95II6uJrkb/",
+  "https://dailysangram.com/bangladesh/accidents/kIj8dudrN7uROkNR/",
+  "https://dailysangram.com/bangladesh/education-campus/tVe2wOXzmrvZougo/",
+  "https://dailysangram.com/bangladesh/country-news/P0NRmet53NawbczG/",
+  "https://www.mzamin.com/article/70676"
  ],
  "posts": [
   {
@@ -7541,12 +7541,21 @@
   {
    "url": "https://dailysangram.com/economy/international-business/eRvZbQEPbJZz/",
    "time": "2026-12-16T12:41:48.385345+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/kIj8dudrN7uROkNR/",
+   "time": "2026-12-16T12:50:44.480203+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/tVe2wOXzmrvZougo/",
+   "time": "2026-12-16T12:51:00.255810+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/P0NRmet53NawbczG/",
+   "time": "2026-12-16T12:51:12.864159+00:00"
   }
  ],
  "titles": [
-  "কমছে ঋণপ্রবাহ, চাপে কৃষক ও ক্ষুদ্র উদ্যোক্তা, বাজারে কমেছে বেচাকেনা - MZamin",
-  "ভারতের সঙ্গে অন্তর্বর্তী বাণিজ্য চুক্তি সই যুক্তরাষ্ট্রের - MZamin",
-  "পশ্চিমবঙ্গে খনিতে বিস্ফোরণ, আটকে পড়া শ্রমিকদের স্বজনদের উদ্বেগ-আহাজারি - MZamin",
   "নাশকতা ও চোরাগোপ্তা হামলা বরদাশত করা হবে না: আইজিপি",
   "টানা ৪ দিন ছুটির সুযোগ পাচ্ছেন যারা",
   "নিউইয়র্কে নীলফামারী অ্যাসোসিয়েশনের গণসংবর্ধনা - MZamin",
@@ -7843,7 +7852,10 @@
   "ভারতে কয়লাখনিতে বিস্ফোরণ, নিহত বেড়ে ১৮",
   "জাতীয় বিশ্ববিদ্যালয়ের প্রথম নারী প্রো-ভিসি ড. নাসরিন সুলতানার যোগদান",
   "বীর শহিদদের আত্মত্যাগের চেতনায় মানবিক বাংলাদেশ গড়ার আহ্বান গাকৃবি ভিসির",
-  "ইউরোপের বাজারে বাংলাদেশি পণ্য বাড়াতে প্যারিসে বৈঠক"
+  "ইউরোপের বাজারে বাংলাদেশি পণ্য বাড়াতে প্যারিসে বৈঠক",
+  "খুলনায় বস্তিতে আগুনে পাঁচ ঘর পুড়ে ছাই, ক্ষতি ১০ লাখ টাকা",
+  "বাউবিতে মহান বিজয় দিবস উদযাপনজাতীয় স্মৃতিসৌধে নবনিযুক্ত ভিসির শ্রদ্ধা নিবেদন",
+  "যথাযোগ্য মর্যাদায় কুড়িগ্রামে পালিত হলো বিজয় দিবস"
  ],
  "seeded": [
   "dailysangram",
