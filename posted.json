@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/sports/4AttIrbwkrOF/",
-  "https://dailysangram.com/economy/27GDfnvtNN4b/",
-  "https://dailysangram.com/bangladesh/country-news/Yi1ymxkIrn52/",
   "https://dailysangram.com/international/asia/CquvmcnYF9d2/",
   "https://dailysangram.com/sports/cricket/0s0HjEgXTbon/",
   "https://dailysangram.com/economy/banking-insurance/YWsDXcwrGfvY/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/70653",
   "https://dailysangram.com/sports/Bo1inPggjAEA/",
   "https://dailysangram.com/bangladesh/country-news/1Fn3qxIGuUsn/",
-  "https://dailysangram.com/bangladesh/country-news/Kb0J0cpf0sig/"
+  "https://dailysangram.com/bangladesh/country-news/Kb0J0cpf0sig/",
+  "https://www.mzamin.com/article/70655",
+  "https://dailysangram.com/bangladesh/country-news/OV5WsN7M3Nld/",
+  "https://www.mzamin.com/article/70654"
  ],
  "posts": [
   {
@@ -7145,11 +7145,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/1Fn3qxIGuUsn/",
    "time": "2026-12-16T07:50:58.030895+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70655",
+   "time": "2026-12-16T08:00:58.022821+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/OV5WsN7M3Nld/",
+   "time": "2026-12-16T08:01:13.901820+00:00"
   }
  ],
  "titles": [
-  "জিম্মিদের সুস্থভাবে ফেরত না দিলে কেএনএফকে চড়া মূল্য দিতে হবে: হুমায়ুন কবির - MZamin",
-  "এলপিজির মূল্য নির্ধারণ কমিটির কার্যক্রম চলবে: হাইকোর্টের আদেশ স্থগিত করলেন চেম্বার আদালত - MZamin",
   "সেন্টারপয়েন্টে মিনিসোর মার্ভেল কালেকশন উদ্বোধন - MZamin",
   "পার্বত্য চট্টগ্রামকে ভালোভাবে বুঝতে হবে: মাহমুদুর রহমান মান্না",
   "চীনসংক্রান্ত বাক্যাংশ নিয়ে সোনিয়া গান্ধীর স্মৃতিকথা প্রকাশের চুক্তি ভেঙে যায়: পেঙ্গুইন - MZamin",
@@ -7447,7 +7453,9 @@
   "আমীর বললেন, ‘অনেকের অনেক ক্ষমা চাইতে হবে’ - MZamin",
   "গোর্খাল্যান্ডের দাবিতে দার্জিলিংয়ে পালিত হচ্ছে অনির্দিষ্টকালের বন্ধ - MZamin",
   "বগুড়ায় ছাত্রশিবিরের ফুটবল টুর্নামেন্টের ফাইনাল, চ্যাম্পিয়ন শেখপাড়া",
-  "ময়মনসিংহ মহানগর জামায়াতের উদ্যোগে মহান বিজয় দিবসের র‍্যালি"
+  "ময়মনসিংহ মহানগর জামায়াতের উদ্যোগে মহান বিজয় দিবসের র‍্যালি",
+  "আইসিসির আয় কমার শঙ্কা, চাপে পড়তে পারে বিসিবির বাজেট - MZamin",
+  "ঠাকুরগাঁওয়ে একাত্তরে শহীদদের কবর জিয়ারত করল জামায়াত"
  ],
  "seeded": [
   "dailysangram",
