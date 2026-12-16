@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/yCizeyIcSOlv/",
-  "https://dailysangram.com/bangladesh/health/DBahFFLjTzSE/",
-  "https://dailysangram.com/international/670yJiECfWNv/",
-  "https://dailysangram.com/sports/VtpseQB2vfTz/",
-  "https://dailysangram.com/economy/industry-commerce/ZenWQ4XMD9Rf/",
   "https://dailysangram.com/bangladesh/crime/sgg1allqCP0M/",
   "https://dailysangram.com/international/asia/IDI4onQrvnXj/",
   "https://dailysangram.com/sports/Bo1inPggjAEA/",
@@ -2999,7 +2994,12 @@
   "https://dailysangram.com/sports/cricket/QlOUvdoLTLAb/",
   "https://www.mzamin.com/article/70649",
   "https://dailysangram.com/bangladesh/country-news/UPrk79kVd02c/",
-  "https://dailysangram.com/bangladesh/country-news/36xqTyzyqKCN/"
+  "https://dailysangram.com/bangladesh/country-news/36xqTyzyqKCN/",
+  "https://www.mzamin.com/article/70651",
+  "https://www.mzamin.com/article/70650",
+  "https://dailysangram.com/sports/football/x0MDODXaCogn/",
+  "https://dailysangram.com/bangladesh/country-news/1RwSMs5aoLPZ/",
+  "https://dailysangram.com/bangladesh/country-news/sNgEsrvUMyz8/"
  ],
  "posts": [
   {
@@ -7105,14 +7105,29 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/UPrk79kVd02c/",
    "time": "2026-12-16T07:10:41.801033+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70651",
+   "time": "2026-12-16T07:20:46.613960+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70650",
+   "time": "2026-12-16T07:20:56.965782+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/x0MDODXaCogn/",
+   "time": "2026-12-16T07:21:10.601033+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/1RwSMs5aoLPZ/",
+   "time": "2026-12-16T07:21:21.422653+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/sNgEsrvUMyz8/",
+   "time": "2026-12-16T07:21:33.283618+00:00"
   }
  ],
  "titles": [
-  "কুমিল্লায় ৯ দিন ধরে নিখোঁজ দুই বোন - MZamin",
-  "আকাশপথ ও পর্যটন খাতে বাংলাদেশ-মালদ্বীপের সমঝোতা - MZamin",
-  "জামায়াত নয়, বুদ্ধিজীবী হত্যাকাণ্ডে ভারত ও তাদের অনুগত বাহিনী দায়ী: তাহের - MZamin",
-  "সড়ক নিরাপত্তায় চালককে এককভাবে দায়ী না করে পুরো ব্যবস্থার উন্নয়ন প্রয়োজন - MZamin",
-  "অস্ত্র নিষেধাজ্ঞা ও বয়কটের চাপ এড়াতে ভারতসহ ১৮ দেশে অস্ত্র কারখানা গড়ছে ইসরায়েল",
   "সংসদ ভবন ঘুরে দেখলেন প্রেসিডেন্ট মুইজ্জু - MZamin",
   "কোহিনূর কেমিক্যাল কোম্পানী (বাংলাদেশ) পিএলসির বিশেষ সাধারণ সভা (ইজিএম) অনুষ্ঠিত - MZamin",
   "পশুর চ্যানেলে কয়লাবোঝাই কার্গো জাহাজডুবি, ৯ নাবিক উদ্ধার",
@@ -7407,7 +7422,12 @@
   "ফেসবুকে ‘অখণ্ড বাংলার’ মানচিত্র পোস্ট পাটওয়ারী-হাসনাতের - MZamin",
   "মিনি ফুটবল টুর্নামেন্টের ফাইনাল ও পুরস্কার বিতরণে এমপি আরমান",
   "হৃদয়ের অপরাজিত ২৪২ রানে ৩০ রানের লিড বাংলাদেশের",
-  "টাঙ্গাইলে জামায়াতের বর্ণাঢ্য বিজয় র‍্যালি"
+  "টাঙ্গাইলে জামায়াতের বর্ণাঢ্য বিজয় র‍্যালি",
+  "বাংলাদেশের সঙ্গে ভবিষ্যৎমুখী ও গঠনমূলক সম্পর্ক এগিয়ে নিতে প্রতিশ্রুতিবদ্ধ ভারত - MZamin",
+  "ইতিহাস গড়ে রেকর্ড ২৮ কোটি রুপিতে মুম্বাইয়ে পাথিরানা - MZamin",
+  "ইব্রাহিমের গোলে ভুটানকে হারিয়ে শুভসূচনা বাংলাদেশের",
+  "ঝুঁকিপূর্ণ ব্রিজ দিয়েই চলছে ভারী যানবাহন",
+  "যশোরে ছাত্রশিবিরের বিজয় র‍্যালি"
  ],
  "seeded": [
   "dailysangram",
