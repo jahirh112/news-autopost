@@ -2995,7 +2995,9 @@
   "https://dailysangram.com/bangladesh/country-news/B3ZmY9mG3YfP/",
   "https://dailysangram.com/bangladesh/country-news/QP47KFNzPhAv/",
   "https://dailysangram.com/bangladesh/country-news/nQ0L9CXsaPUC/",
-  "https://dailysangram.com/bangladesh/country-news/khw5g37f93FL/"
+  "https://dailysangram.com/bangladesh/country-news/khw5g37f93FL/",
+  "https://www.mzamin.com/article/70638",
+  "https://www.mzamin.com/article/70639"
  ],
  "posts": [
   {
@@ -7021,10 +7023,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/C7Tjop4YRW9J/",
    "time": "2026-12-16T05:10:55.606686+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70638",
+   "time": "2026-12-16T05:20:41.931468+00:00"
   }
  ],
  "titles": [
-  "‘ফিল্ডিং দলকে পিছিয়ে দিয়েছে’, লিটনের স্বীকারোক্তি - MZamin",
   "রাউজানে এমপি গিয়াস কাদেরের বাড়ি লক্ষ্য করে গুলি",
   "আমি রাসেল ব্র্যান্ডের মুখপাত্র নই - MZamin",
   "গাজীপুরের শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভা",
@@ -7323,7 +7328,8 @@
   "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন হত্যা মামলায় রিমান্ডে",
   "কুমারখালীতে বেনাপোল এক্সপ্রেসের ধাক্কায় কৃষক নিহত",
   "মসজিদে হামলার পর ইসলামবিদ্বেষ, যুক্তরাষ্ট্রে আইনপ্রণেতাদের প্রতিবাদ, বিচার দাবি - MZamin",
-  "পটুয়াখালীতে জেলা প্রশাসনের মহান বিজয় দিবস উদযাপন"
+  "পটুয়াখালীতে জেলা প্রশাসনের মহান বিজয় দিবস উদযাপন",
+  "শুধু অস্ত্র নয়, জ্ঞান-বিজ্ঞানই হবে দেশের সক্ষমতার অন্যতম প্রধান ভিত্তি: প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
