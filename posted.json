@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/banking-insurance/YWsDXcwrGfvY/",
   "https://dailysangram.com/bangladesh/national/PicS13PMRrH5/",
   "https://dailysangram.com/international/asia/NcBDujJvDdVd/",
   "https://dailysangram.com/sports/cricket/IiB7ytYZfRSp/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/OV5WsN7M3Nld/",
   "https://www.mzamin.com/article/70654",
   "https://dailysangram.com/sports/4AttIrbwkrOF/",
-  "https://dailysangram.com/bangladesh/country-news/dCFGF9zoEvD6/"
+  "https://dailysangram.com/bangladesh/country-news/dCFGF9zoEvD6/",
+  "https://dailysangram.com/sports/cricket/0s0HjEgXTbon/"
  ],
  "posts": [
   {
@@ -7157,10 +7157,13 @@
   {
    "url": "https://dailysangram.com/sports/4AttIrbwkrOF/",
    "time": "2026-12-16T08:10:46.852724+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/cricket/0s0HjEgXTbon/",
+   "time": "2026-12-16T08:20:46.317137+00:00"
   }
  ],
  "titles": [
-  "পার্বত্য চট্টগ্রামকে ভালোভাবে বুঝতে হবে: মাহমুদুর রহমান মান্না",
   "চীনসংক্রান্ত বাক্যাংশ নিয়ে সোনিয়া গান্ধীর স্মৃতিকথা প্রকাশের চুক্তি ভেঙে যায়: পেঙ্গুইন - MZamin",
   "গঙ্গা চুক্তি না হলে ভারতও ক্ষতিগ্রস্ত: পানিসম্পদ মন্ত্রী - MZamin",
   "হাম উপসর্গে আরও ৪ শিশুর প্রাণহানি - MZamin",
@@ -7459,7 +7462,8 @@
   "ময়মনসিংহ মহানগর জামায়াতের উদ্যোগে মহান বিজয় দিবসের র‍্যালি",
   "আইসিসির আয় কমার শঙ্কা, চাপে পড়তে পারে বিসিবির বাজেট - MZamin",
   "ঠাকুরগাঁওয়ে একাত্তরে শহীদদের কবর জিয়ারত করল জামায়াত",
-  "আন্তঃবিশ্ববিদ্যালয় ক্রীড়ায় ছাত্রী ফুটবলে চ্যাম্পিয়ন জাতীয় বিশ্ববিদ্যালয়"
+  "আন্তঃবিশ্ববিদ্যালয় ক্রীড়ায় ছাত্রী ফুটবলে চ্যাম্পিয়ন জাতীয় বিশ্ববিদ্যালয়",
+  "এশিয়া কাপের সেমিফাইনালে বাংলাদেশ"
  ],
  "seeded": [
   "dailysangram",
