@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/sports/cricket/IiB7ytYZfRSp/",
-  "https://dailysangram.com/economy/economy-interview/0FMl7tfD9dbY/",
-  "https://dailysangram.com/bangladesh/education-campus/aSsUTp6UozcG/",
   "https://dailysangram.com/international/asia/south-asia/LHd0G8RA0dmt/",
   "https://dailysangram.com/sports/cricket/sh4HMk4OUzpB/",
   "https://dailysangram.com/economy/economy-interview/N9KJUP0avqGI/",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/bangladesh/country-news/dCFGF9zoEvD6/",
   "https://dailysangram.com/sports/cricket/0s0HjEgXTbon/",
   "https://www.mzamin.com/article/70656",
-  "https://www.mzamin.com/article/70657"
+  "https://www.mzamin.com/article/70657",
+  "https://www.mzamin.com/article/70658",
+  "https://www.mzamin.com/article/70660",
+  "https://www.mzamin.com/article/70659"
  ],
  "posts": [
   {
@@ -7169,12 +7169,21 @@
   {
    "url": "https://www.mzamin.com/article/70657",
    "time": "2026-12-16T08:30:54.553860+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70658",
+   "time": "2026-12-16T08:40:38.982872+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70660",
+   "time": "2026-12-16T08:40:50.726556+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70659",
+   "time": "2026-12-16T08:41:01.297659+00:00"
   }
  ],
  "titles": [
-  "হাম উপসর্গে আরও ৪ শিশুর প্রাণহানি - MZamin",
-  "সিঙ্গাপুরে হাসপাতালে চিকিৎসকদের নিবিড় পর্যবেক্ষণে খন্দকার মোশাররফ - MZamin",
-  "অনূর্ধ্ব-১৯ এশিয়া কাপে নেপালকে হারালো মেয়েরা - MZamin",
   "মেধাবীদের হত্যা ও দমনের ষড়যন্ত্র এখনো থামেনি---খায়রুল হাসান",
   "ট্রিলিয়ন ডলারের অর্থনীতি গড়তে চালিকাশক্তি হবে এভিয়েশন খাত: অর্থমন্ত্রী - MZamin",
   "ধানের উৎপাদন বাড়াতে আধুনিক প্রযুক্তি মাঠপর্যায়ে ছড়িয়ে দেওয়ার আহ্বান কৃষি সচিবের",
@@ -7471,7 +7480,10 @@
   "আন্তঃবিশ্ববিদ্যালয় ক্রীড়ায় ছাত্রী ফুটবলে চ্যাম্পিয়ন জাতীয় বিশ্ববিদ্যালয়",
   "এশিয়া কাপের সেমিফাইনালে বাংলাদেশ",
   "বাসে হামলার ধাক্কা সামলে শেষ ষোলোয় বার্সেলোনা - MZamin",
-  "শীতের আমেজে জমজমাট উইন্টার ফিয়েস্তা - MZamin"
+  "শীতের আমেজে জমজমাট উইন্টার ফিয়েস্তা - MZamin",
+  "ফেনীতে চলন্ত ট্রেনে নাশকতার চেষ্টা, পেট্রলবোমা-ককটেল উদ্ধার - MZamin",
+  "আমিরাতকে বিদায় করে সেমিতে বাংলাদেশ - MZamin",
+  "বুদ্ধিজীবী হত্যাকাণ্ডের নির্দেশ দিয়েছিল কারা: ইন্টারন্যাশনাল জ্যুরিস্টস কমিশনের তদন্ত কী বলে ? - MZamin"
  ],
  "seeded": [
   "dailysangram",
