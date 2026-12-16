@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/z0FOjVy1p8bk/",
-  "https://dailysangram.com/economy/51vyOuIMGOOV/",
-  "https://dailysangram.com/bangladesh/crime/u1VuGSQjSEHh/",
   "https://dailysangram.com/economy/industry-commerce/LOXUIIIdkZTh/",
   "https://dailysangram.com/bangladesh/crime/gUnVOeLtfwLX/",
   "https://dailysangram.com/bangladesh/crime/lklmofxcBq6A/",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/bangladesh/accidents/kIj8dudrN7uROkNR/",
   "https://dailysangram.com/bangladesh/education-campus/tVe2wOXzmrvZougo/",
   "https://dailysangram.com/bangladesh/country-news/P0NRmet53NawbczG/",
-  "https://www.mzamin.com/article/70676"
+  "https://www.mzamin.com/article/70676",
+  "https://dailysangram.com/bangladesh/country-news/4hEbZcNrKSrc3lxC/",
+  "https://dailysangram.com/bangladesh/accidents/KIYvP2iP6FhQQMD5/",
+  "https://dailysangram.com/bangladesh/national/T6z5yDiX1vRBMY3Q/"
  ],
  "posts": [
   {
@@ -7553,12 +7553,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/P0NRmet53NawbczG/",
    "time": "2026-12-16T12:51:12.864159+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/4hEbZcNrKSrc3lxC/",
+   "time": "2026-12-16T13:00:55.318397+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/KIYvP2iP6FhQQMD5/",
+   "time": "2026-12-16T13:01:08.291075+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/T6z5yDiX1vRBMY3Q/",
+   "time": "2026-12-16T13:01:19.475023+00:00"
   }
  ],
  "titles": [
-  "নাশকতা ও চোরাগোপ্তা হামলা বরদাশত করা হবে না: আইজিপি",
-  "টানা ৪ দিন ছুটির সুযোগ পাচ্ছেন যারা",
-  "নিউইয়র্কে নীলফামারী অ্যাসোসিয়েশনের গণসংবর্ধনা - MZamin",
   "নতুন পারমাণবিক লক্ষ্য নির্ধারণ উত্তর কোরিয়ার - MZamin",
   "এমপি রফিকুল ইসলাম বাচ্চুর বাসভবনে পেট্রোল বোমা নিক্ষেপ - MZamin",
   "বাংলাদেশ সীমান্তে পরিখা খনন করছে ভারত",
@@ -7855,7 +7864,10 @@
   "ইউরোপের বাজারে বাংলাদেশি পণ্য বাড়াতে প্যারিসে বৈঠক",
   "খুলনায় বস্তিতে আগুনে পাঁচ ঘর পুড়ে ছাই, ক্ষতি ১০ লাখ টাকা",
   "বাউবিতে মহান বিজয় দিবস উদযাপনজাতীয় স্মৃতিসৌধে নবনিযুক্ত ভিসির শ্রদ্ধা নিবেদন",
-  "যথাযোগ্য মর্যাদায় কুড়িগ্রামে পালিত হলো বিজয় দিবস"
+  "যথাযোগ্য মর্যাদায় কুড়িগ্রামে পালিত হলো বিজয় দিবস",
+  "মাঝি মামুনকে আটকের প্রতিবাদে জেলখানা ঘাটে ট্রলার চলাচল বন্ধ, মানববন্ধন",
+  "কুয়াশায় দুই দফা সংঘর্ষের কবলে লঞ্চ, ২৫ যাত্রী আহত",
+  "বাংলা সালতানাত পুনঃপ্রতিষ্ঠা ও ভারতীয় আধিপত্যবাদ প্রতিরোধের অঙ্গীকার বিপ্লবী পরিষদের"
  ],
  "seeded": [
   "dailysangram",
