@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/stock-market/VmcFucKUcM8e/",
-  "https://dailysangram.com/bangladesh/national/NrQRQdycehBq/",
-  "https://dailysangram.com/international/asia/middle-east/g6DY4awbsn5Q/",
-  "https://dailysangram.com/sports/football/ORIeZ8N64COz/",
-  "https://dailysangram.com/economy/stock-market/z1qqfHFX6k9I/",
   "https://dailysangram.com/bangladesh/national/z9NUulrXPROB/",
   "https://dailysangram.com/international/asia/middle-east/cEi4f2VP7goI/",
   "https://dailysangram.com/sports/football/EpVeANpnJjMe/",
@@ -2999,7 +2994,12 @@
   "https://dailysangram.com/sports/football/NTV6CCOAGRuz/",
   "https://dailysangram.com/economy/stock-market/ZgfjNx8CiqRQ/",
   "https://www.mzamin.com/article/70664",
-  "https://www.mzamin.com/article/70663"
+  "https://www.mzamin.com/article/70663",
+  "https://dailysangram.com/international/asia/south-asia/DgYrWNdrHkZH/",
+  "https://dailysangram.com/international/asia/south-asia/pbRM0zNR1v3E/",
+  "https://dailysangram.com/sports/football/aJQKq0DsAq4U/",
+  "https://dailysangram.com/sports/football/WG5Yxu4XpsEi/",
+  "https://dailysangram.com/economy/stock-market/bSPzmjikYc79/"
  ],
  "posts": [
   {
@@ -7233,14 +7233,29 @@
   {
    "url": "https://www.mzamin.com/article/70663",
    "time": "2026-12-16T09:31:53.950940+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/asia/south-asia/DgYrWNdrHkZH/",
+   "time": "2026-12-16T09:40:39.584755+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/asia/south-asia/pbRM0zNR1v3E/",
+   "time": "2026-12-16T09:40:52.452463+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/aJQKq0DsAq4U/",
+   "time": "2026-12-16T09:41:03.748746+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/WG5Yxu4XpsEi/",
+   "time": "2026-12-16T09:41:15.682800+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/stock-market/bSPzmjikYc79/",
+   "time": "2026-12-16T09:41:27.064117+00:00"
   }
  ],
  "titles": [
-  "এশিয়ান রোইং ফেডারেশনের প্যারা-রোইং কমিটিতে শোয়েব - MZamin",
-  "নতুন মজুরি: পোশাকের ক্রয়মূল্য বাড়াতে রাজি ইউরোপের ৬ ব্র্যান্ড - MZamin",
-  "ইউএপিতে রোবোটিক্স চ্যালেঞ্জ, বিশ্বরেকর্ডের পথে দুই দল - MZamin",
-  "খাগড়াছড়িতে সন্ত্রাসীদের গুলিতে জেএসএস সমর্থক নিহত - MZamin",
-  "সাতারকুলে বিশেষ চাহিদাসম্পন্ন শিশুদের জন্য ফ্রি মেডিকেল ক্যাম্প ও শীতবস্ত্র বিতরণ - MZamin",
   "বিনিয়োগকারীদের সেবা সহজ করতে সরকারি সংস্থাগুলোর সমন্বয়ের উদ্যোগ - MZamin",
   "রপ্তানি সম্প্রসারণে চীনা ভাষা ও এআই প্রশিক্ষণে গুরুত্ব দিচ্ছে ইপিবি - MZamin",
   "গিয়াস কাদেরের বাড়িতে হামলা ঘটনায় ১১ এমপির প্রতিবাদ - MZamin",
@@ -7535,7 +7550,12 @@
   "বিশ্বকাপ ফাইনালে মারামারি, ফিফার বিবৃতি",
   "ডিএসইর বাজার মূলধন কমলো ৫ হাজার কোটি টাকা",
   "চলন্ত মাইক্রোবাসে আগুন, নারীসহ দু’জনের মৃত্যু - MZamin",
-  "কলকাতায় বাংলাদেশ উপ হাইকমিশনে বিজয় দিবস উপলক্ষে আলোকচিত্র প্রদর্শনী - MZamin"
+  "কলকাতায় বাংলাদেশ উপ হাইকমিশনে বিজয় দিবস উপলক্ষে আলোকচিত্র প্রদর্শনী - MZamin",
+  "ইরান যুদ্ধের জ্বালানি ঘাটতি মেটাতে সহায়তা করতে চায় রাশিয়া",
+  "একাকী বাসিন্দাদের জন্য ঘণ্টায় ৪ ডলারের কাজের সহায়তাকর্মী দিচ্ছে দক্ষিণ কোরিয়া",
+  "তারুণ্যের উচ্ছ্বাস : মাদ্রিদে বিশ্বসেরারা",
+  "আর্জেন্টিনার আচরণ ছিল জঘন্য: জো হার্ট",
+  "শেয়ারবাজারে ব্যাপক দরপতন"
  ],
  "seeded": [
   "dailysangram",
