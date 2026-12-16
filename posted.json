@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/media/6wY8VcLrJraJ/",
-  "https://dailysangram.com/bangladesh/media/AMAVkLRmZOoJ/",
   "https://dailysangram.com/bangladesh/environment/qUI8UpAv6cFD/",
   "https://dailysangram.com/bangladesh/environment/4HYSv2BUu3uD/",
   "https://dailysangram.com/bangladesh/environment/JvbzX2Mu8Qvd/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/KhuvGRSCU1TVKUUT/",
   "https://www.mzamin.com/article/70905",
   "https://dailysangram.com/bangladesh/media/zGDHbECrDimc/",
-  "https://dailysangram.com/bangladesh/media/I0txHUYsJG3K/"
+  "https://dailysangram.com/bangladesh/media/I0txHUYsJG3K/",
+  "https://www.mzamin.com/article/70938",
+  "https://dailysangram.com/bangladesh/media/PFro9box27GH/"
  ],
  "posts": [
   {
@@ -7609,11 +7609,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/media/I0txHUYsJG3K/",
    "time": "2026-12-16T16:00:55.974632+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70938",
+   "time": "2026-12-16T16:10:43.663871+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/media/PFro9box27GH/",
+   "time": "2026-12-16T16:10:57.213213+00:00"
   }
  ],
  "titles": [
-  "রূপালী ব্যাংকের শরিয়াহ সুপারভাইজরি কমিটির ৮ম সভা অনুষ্ঠিত - MZamin",
-  "ই-ওয়ারেন্টি চালুর প্রক্রিয়া হালনাগাদ করল হায়ার, এখন ছয় ধাপেই রেজিস্ট্রেশন - MZamin",
   "পাইকগাছায় তরুণীর ইসলাম ধর্ম গ্রহণ",
   "হাসিনার দেশে ফেরার ঘোষণায় বাংলাদেশে অস্থিরতা, ভারতের সঙ্গে সম্পর্কে টানাপোড়েন - MZamin",
   "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষের কার্যালয়ে আগুন",
@@ -7911,7 +7917,9 @@
   "মোদির বিজয় দিবসের শুভেচ্ছায় নেই বাংলাদেশের নাম",
   "এক হাজার করে বন্দি বিনিময় করল রাশিয়া-ইউক্রেন - MZamin",
   "পাকিস্তানের ডিজি আইএসপিআর-এর সঙ্গে বাংলাদেশি সাংবাদিক প্রতিনিধিদলের সাক্ষাৎ",
-  "বর্ষসেরা রিপোর্টের খোঁজে ডিআরইউ"
+  "বর্ষসেরা রিপোর্টের খোঁজে ডিআরইউ",
+  "বাংলাদেশের কারাগারগুলোতে ভয়াবহ পরিবেশ, ঝুঁকিতে বন্দিরা: এইচআরডব্লিউ - MZamin",
+  "প্রতিমন্ত্রীর অন্তরঙ্গ মুহূর্তের ছবি/ভিডিও এআই সৃষ্ট নয়; মিডিয়ায় তথ্য অসত্য"
  ],
  "seeded": [
   "dailysangram",
