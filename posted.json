@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/TfZjyW2L6gGRAgXm/",
-  "https://dailysangram.com/bangladesh/national/KQKL2FmgK0mSLm3o/",
-  "https://dailysangram.com/bangladesh/national/BqZ5ARBvYaaitZjK/",
-  "https://dailysangram.com/bangladesh/politics/8eeTjkUBnZPQ/",
-  "https://dailysangram.com/bangladesh/politics/x7ifzwFWooTG/",
-  "https://dailysangram.com/bangladesh/politics/khNRoDvt1cDRNbjz/",
   "https://dailysangram.com/bangladesh/politics/dsf0JwphUFa1aTGb/",
   "https://dailysangram.com/bangladesh/politics/hrHvc4Bb65gUcCuH/",
   "https://dailysangram.com/bangladesh/politics/67hC37e8HOSsYq5L/",
@@ -2999,7 +2993,13 @@
   "https://dailysangram.com/economy/power-energy/qk0Rf9o99Lop62Us/",
   "https://www.mzamin.com/article/70899",
   "https://www.mzamin.com/article/70903",
-  "https://www.mzamin.com/article/70902"
+  "https://www.mzamin.com/article/70902",
+  "https://dailysangram.com/economy/international-business/QubqZQt5MGmsRyY4/",
+  "https://www.mzamin.com/article/70898",
+  "https://www.mzamin.com/article/70897",
+  "https://dailysangram.com/bangladesh/capital/AYUT5THoj2AUA0k3/",
+  "https://www.mzamin.com/article/70959",
+  "https://www.mzamin.com/article/70958"
  ],
  "posts": [
   {
@@ -7833,15 +7833,33 @@
   {
    "url": "https://www.mzamin.com/article/70899",
    "time": "2026-12-16T18:32:30.260458+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/international-business/QubqZQt5MGmsRyY4/",
+   "time": "2026-12-16T18:40:37.069784+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70898",
+   "time": "2026-12-16T18:40:50.432092+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70897",
+   "time": "2026-12-16T18:41:03.543181+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/AYUT5THoj2AUA0k3/",
+   "time": "2026-12-16T18:41:15.931526+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70959",
+   "time": "2026-12-16T18:41:26.986612+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70958",
+   "time": "2026-12-16T18:41:51.618668+00:00"
   }
  ],
  "titles": [
-  "একাত্তরে দেশ শত্রুমুক্ত হলেও চক্রান্তকারীদের নীলনকশা এখনো চলমান: প্রধানমন্ত্রী - MZamin",
-  "রাজশাহী মেডিকেল কলেজ হাসপাতালে দায়িত্ব পালনে বাধা ও আনসার সদস্যদের ওপর হামলা - MZamin",
-  "বিজয় দিবসে দর্শনার্থীদের জন্য উন্মুক্ত থাকবে নৌবাহিনীর ৬ জাহাজ",
-  "আগামীকাল সকালে বিজয়নগরে জামায়াতের বিজয় র‌্যালি ও সমাবেশ, প্রধান অতিথি বিরোধীদলীয় নেতা",
-  "`গর্বের সঙ্গে মনে রাখবো' - MZamin",
-  "আমুয়াকান্দি সরকারি প্রাথমিক বিদ্যালয়ের প্রতিষ্ঠাতা প্রধান শিক্ষক মাওলানা জহিরুল ইসলামের ৭ম মৃত্যুবার্ষিকী আজ",
   "মনোনয়নপত্র প্রত্যাহার তাসমিয়ার, নতুন সভাপতি পেতে যাচ্ছে জাগপা - MZamin",
   "সংসদের পঞ্চম অধিবেশন বসছে ৪ঠা জানুয়ারি - MZamin",
   "খুলনায় মুখোশধারীদের ফাঁকা গুলি, আতঙ্কে এলাকাবাসী",
@@ -8135,7 +8153,13 @@
   "নান্দনিক স্থাপনায় নতুন রূপে চট্টগ্রাম - MZamin",
   "ছত্তিশগড়ের বিধানসভা আদিবাসীদের দখলে",
   "কয়লাভিত্তিক বিদ্যুৎকেন্দ্রের অব্যবহৃত জমিতে ৫৪৬১ মেগাওয়াট সৌরবিদ্যুৎ উৎপাদন সম্ভব",
-  "দেশের স্বার্থে এক ইঞ্চিও ছাড় নয় - MZamin"
+  "দেশের স্বার্থে এক ইঞ্চিও ছাড় নয় - MZamin",
+  "বিশ্ববাজারে স্বর্ণ ও রূপার দামে বড় উত্থান",
+  "সিলেট নগর জামায়াতের বিজয় শোভাযাত্রা - MZamin",
+  "পঞ্চগড়ে তাপমাত্রা ৭ দশমিক ২ - MZamin",
+  "স্বাধীনতা-সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ থাকার আহ্বান ছাত্রশিবিরের",
+  "ঋণ, চাপ আর ক্ষোভ থেকেই পিয়াসকে হত্যা করে সাজ্জাদ: তদন্ত কর্মকর্তা - MZamin",
+  "যে কারণে বাড়ছে কোটিপতি অ্যাকাউন্টের সংখ্যা - MZamin"
  ],
  "seeded": [
   "dailysangram",
