@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/6S0opAeQi0kY/",
-  "https://dailysangram.com/sports/cricket/QlOUvdoLTLAb/",
   "https://dailysangram.com/economy/XIMERxXxKt4W/",
   "https://dailysangram.com/bangladesh/health/5LxjVSQJF30h/",
   "https://dailysangram.com/international/XUXVIHsKdKyo/",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70648",
   "https://www.mzamin.com/article/70646",
   "https://dailysangram.com/sports/97buTPXt8J0P/",
-  "https://www.mzamin.com/article/70647"
+  "https://www.mzamin.com/article/70647",
+  "https://dailysangram.com/sports/oRHPea9MDKd8/",
+  "https://dailysangram.com/bangladesh/politics/FJROLSmx9GL3/"
  ],
  "posts": [
   {
@@ -7093,10 +7093,13 @@
   {
    "url": "https://www.mzamin.com/article/70647",
    "time": "2026-12-16T06:42:17.282646+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/oRHPea9MDKd8/",
+   "time": "2026-12-16T06:50:51.270861+00:00"
   }
  ],
  "titles": [
-  "জোড়া গোলে ফের ইতিহাস গড়লেন সুলিভান - MZamin",
   "বুদ্ধিজীবী হত্যা ও জহির রায়হান অন্তর্ধানে ভারতের ভূমিকা উন্মোচন করতে হবে: রাশেদ প্রধান - MZamin",
   "লক্ষ্মীপুরে মাঠে বিএনপির একাধিক প্রার্থী, জামায়াতের একক - MZamin",
   "কুমিল্লায় ৯ দিন ধরে নিখোঁজ দুই বোন - MZamin",
@@ -7395,7 +7398,8 @@
   "মুন্সীগঞ্জ সাহিত্য পরিষদের গুণীজন সম্মাননা ও কবিতা পাঠ ২৬ ডিসেম্বর - MZamin",
   "অধিকারের লড়াই: যুক্তরাষ্ট্রের আদালতে ফিরছেন ফিলিস্তিনি অধিকারকর্মী - MZamin",
   "এক গোলে হেরে সাফের সেমিফাইনাল থেকে বিদায় বাংলাদেশের",
-  "ফেসবুকে ‘অখণ্ড বাংলার’ মানচিত্র পোস্ট পাটওয়ারী-হাসনাতের - MZamin"
+  "ফেসবুকে ‘অখণ্ড বাংলার’ মানচিত্র পোস্ট পাটওয়ারী-হাসনাতের - MZamin",
+  "মিনি ফুটবল টুর্নামেন্টের ফাইনাল ও পুরস্কার বিতরণে এমপি আরমান"
  ],
  "seeded": [
   "dailysangram",
