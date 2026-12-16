@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/asia/middle-east/HIsXAxIehT0l/",
-  "https://dailysangram.com/sports/football/EB4uInxFl82u/",
-  "https://dailysangram.com/economy/markets/ZVDnFKTdd6Gh/",
   "https://dailysangram.com/bangladesh/national/WF93hdIPXZOn/",
   "https://dailysangram.com/international/asia/middle-east/5kXlh9TWGnCO/",
   "https://dailysangram.com/sports/football/50Ak2cOLdbTC/",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/international/asia/middle-east/g6DY4awbsn5Q/",
   "https://dailysangram.com/economy/stock-market/VmcFucKUcM8e/",
   "https://dailysangram.com/economy/stock-market/z1qqfHFX6k9I/",
-  "https://dailysangram.com/bangladesh/politics/UT2jVuhTNFucrL4C/"
+  "https://dailysangram.com/bangladesh/politics/UT2jVuhTNFucrL4C/",
+  "https://dailysangram.com/sports/football/EpVeANpnJjMe/",
+  "https://dailysangram.com/international/asia/middle-east/cEi4f2VP7goI/",
+  "https://www.mzamin.com/article/70666"
  ],
  "posts": [
   {
@@ -7269,12 +7269,21 @@
   {
    "url": "https://dailysangram.com/economy/stock-market/z1qqfHFX6k9I/",
    "time": "2026-12-16T09:51:23.537373+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/EpVeANpnJjMe/",
+   "time": "2026-12-16T10:00:55.902800+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/asia/middle-east/cEi4f2VP7goI/",
+   "time": "2026-12-16T10:01:13.656065+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70666",
+   "time": "2026-12-16T10:01:25.735856+00:00"
   }
  ],
  "titles": [
-  "ঝিনাইদহে ঝুঁকিপূর্ণ ভবনে আতঙ্ক নিয়ে পাঠদান, মৃত্যুঝুঁকিতে ১৫৫ শিশু",
-  "ঝিনাইদহে ৪ কোটি ৭৫ লাখ টাকার ইয়াবা তৈরির কাঁচামালসহ আটক ২",
-  "চীনের বিশ্ববিদ্যালয়ের সঙ্গে শান্ত-মারিয়ামের সমঝোতা স্মারক - MZamin",
   "‘চাঁদার টাকা ফেরত নিতে গিয়ে’ জবি ছাত্রদল নেতাদের মারধরে রক্তাক্ত বিহঙ্গ বাসের স্টাফ, হাসপাতালে ভর্তি",
   "অপহৃতদের উদ্ধারে কেএনএফ’র সঙ্গে বম কাউন্সিলের যোগাযোগ অব্যাহত",
   "চীনে ভোররাতের ভূমিকম্পে নিহতের সংখ্যা বেড়ে ৬১",
@@ -7571,7 +7580,10 @@
   "৩০ সালের বিশ্বকাপ কোথায়, সরাসরি কয়টি দেশ খেলবে?",
   "রিয়াদকে লক্ষ্য করে একের পর এক ক্ষেপণাস্ত্র-ড্রোন নিক্ষেপ",
   "শেয়ারবাজারে বড় উত্থান",
-  "দর বাড়লেও পুঁজিবাজারে পতন অব্যাহত"
+  "দর বাড়লেও পুঁজিবাজারে পতন অব্যাহত",
+  "লামিন ইয়ামাল কি মুসলিম, ধর্ম নিয়ে যা জানা গেল",
+  "‘রেড অ্যালার্ট’ জারি করল আমিরাত",
+  "পরাজিত শক্তি নানা ধরনের নাশকতা সৃষ্টি করে আবার ফিরে আসার স্বপ্ন দেখছে - MZamin"
  ],
  "seeded": [
   "dailysangram",
