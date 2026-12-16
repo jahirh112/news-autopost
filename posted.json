@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/6sU4QJjE6myb3CBJ/",
-  "https://dailysangram.com/international/europe/EtzEmxQoidGm/",
   "https://dailysangram.com/sports/football/E05fVQwSC0sw/",
   "https://dailysangram.com/economy/banking-insurance/6Yz6BgzByQc6/",
   "https://dailysangram.com/bangladesh/politics/WohOD0VPqOYm/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/country-news/DvEWlgjGsB7Rk7qr/",
   "https://dailysangram.com/bangladesh/politics/wVzVt9AtEmMJ9MvF/",
   "https://www.mzamin.com/article/70668",
-  "https://dailysangram.com/international/europe/xHG28B9eXK0P/"
+  "https://dailysangram.com/international/europe/xHG28B9eXK0P/",
+  "https://dailysangram.com/sports/football/DSoZcZwFfuSe/",
+  "https://www.mzamin.com/article/70669"
  ],
  "posts": [
   {
@@ -7305,11 +7305,17 @@
   {
    "url": "https://dailysangram.com/international/europe/xHG28B9eXK0P/",
    "time": "2026-12-16T10:50:57.274050+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/DSoZcZwFfuSe/",
+   "time": "2026-12-16T11:01:03.187026+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70669",
+   "time": "2026-12-16T11:01:19.061062+00:00"
   }
  ],
  "titles": [
-  "কেএনএফের হাতে জিম্মি ৩ বাংলাদেশির মুক্তি চেয়েছে রেডক্রস - MZamin",
-  "ধ্বংসস্তূপ থেকে ঘুরে দাঁড়াতে পারেনি  বাংলাদেশ বেতার খুলনা কেন্দ্র",
   "জামিন আবেদন ৩০২ ধারা না থাকায় বিচারকসহ ৪ জনকে ব্যাখ্যা দেয়ার নির্দেশ হাইকোর্টের",
   "চট্টগ্রাম কাস্টমসে ধরা পড়ল ৩.৩৯ কোটি টাকার রাজস্ব ফাঁকির চেষ্টা",
   "মইজ্জারটেক-কালারপোলে অর্ধশতাধিক অবৈধ স্থাপনা উচ্ছেদ - MZamin",
@@ -7607,7 +7613,9 @@
   "২১ বছরের অপেক্ষা ভাঙার মিশনে গোলশূন্য প্রথমার্ধ",
   "শ্রীপুরে জামায়াতে ইসলামীর বিজয় দিবসের র‍্যালি ও সমাবেশ অনুষ্ঠিত",
   "নরসিংদীতে সরকারী খাল দখলের অভিযোগ নিয়ে বিতর্ক - MZamin",
-  "কপ-৩১ সম্মেলনে বিশ্বনেতাদের সঙ্গে প্রধানমন্ত্রী তারেক রহমানের শুভেচ্ছা বিনিময়"
+  "কপ-৩১ সম্মেলনে বিশ্বনেতাদের সঙ্গে প্রধানমন্ত্রী তারেক রহমানের শুভেচ্ছা বিনিময়",
+  "পর্তুগাল দল থেকে ‘নিষিদ্ধ’ রোনালদো",
+  "একাত্তরের বিজয় মুক্তিযোদ্ধাদের রক্তে কেনা, ভারতের দান নয়: রাশেদ প্রধান - MZamin"
  ],
  "seeded": [
   "dailysangram",
