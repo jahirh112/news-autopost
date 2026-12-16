@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/sports/tennis/YKHcC0nJi13U/",
-  "https://dailysangram.com/economy/services/0FDzJH92osum/",
-  "https://dailysangram.com/bangladesh/politics/mVLlt9x0JHwV/",
-  "https://dailysangram.com/international/america/HYZFtyYtLwdk/",
-  "https://dailysangram.com/sports/tennis/Mxdc76U54N6T/",
-  "https://dailysangram.com/economy/services/DwzcSK3x4gxf/",
-  "https://dailysangram.com/bangladesh/country-news/uPl1Bbatf4pIchdo/",
-  "https://dailysangram.com/international/america/9RrYyPQQcnAl/",
-  "https://dailysangram.com/sports/tennis/uWvGmeCoE6TQ/",
-  "https://dailysangram.com/economy/corporate/KMnFTLc3dqEb/",
   "https://dailysangram.com/bangladesh/country-news/J9DKwAIGQGTL/",
   "https://dailysangram.com/international/america/mfTb8d98yfg4/",
   "https://dailysangram.com/sports/tennis/VJapabNDVgYr/",
@@ -2999,7 +2989,17 @@
   "https://dailysangram.com/sports/football/2uCtS03cfJ9P/",
   "https://dailysangram.com/bangladesh/country-news/UxjM5fA23jOMstnm/",
   "https://dailysangram.com/bangladesh/politics/Z5779A8MqpzPYjET/",
-  "https://dailysangram.com/bangladesh/politics/VhEH2CdodsIZLg3H/"
+  "https://dailysangram.com/bangladesh/politics/VhEH2CdodsIZLg3H/",
+  "https://dailysangram.com/international/america/p3zKqFlb3ZTt/",
+  "https://dailysangram.com/sports/football/kSjHOlrXCdZ5/",
+  "https://dailysangram.com/economy/services/EZYAgRLigShi/",
+  "https://dailysangram.com/international/america/g43tA6ur54mQ/",
+  "https://dailysangram.com/sports/tennis/CViWC3cZ3qoM/",
+  "https://dailysangram.com/economy/services/1awhzI29d6oi/",
+  "https://dailysangram.com/bangladesh/politics/qSv3LA45skBEMH1R/",
+  "https://dailysangram.com/bangladesh/politics/5dIQi0NtSxKw50Ls/",
+  "https://dailysangram.com/bangladesh/politics/oazHMOFRPajgubJW/",
+  "https://dailysangram.com/bangladesh/politics/ySXuISNExY90FRjF/"
  ],
  "posts": [
   {
@@ -7369,15 +7369,33 @@
   {
    "url": "https://dailysangram.com/sports/football/2uCtS03cfJ9P/",
    "time": "2026-12-16T11:41:40.337568+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/america/p3zKqFlb3ZTt/",
+   "time": "2026-12-16T11:50:43.049098+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/kSjHOlrXCdZ5/",
+   "time": "2026-12-16T11:51:01.307195+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/services/EZYAgRLigShi/",
+   "time": "2026-12-16T11:51:15.364450+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/america/g43tA6ur54mQ/",
+   "time": "2026-12-16T11:51:32.055604+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/tennis/CViWC3cZ3qoM/",
+   "time": "2026-12-16T11:51:46.154107+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/services/1awhzI29d6oi/",
+   "time": "2026-12-16T11:52:08.378228+00:00"
   }
  ],
  "titles": [
-  "রংপুরে নকল ব্যান্ডরোল উদ্ধারের ঘটনায় দুইজনের ১৪ বছরের কারাদণ্ড - MZamin",
-  "ডি-থ্রি ট্রফির টি-টোয়েন্টিতে নেই বিজয় ও মোসাদ্দেক - MZamin",
-  "প্রিমিয়ার লীগে টিকবে তো ইউনাইটেড! - MZamin",
-  "‘হুরাইন’ অরিজিনাল পাকিস্তানি পোশাকের নির্ভরযোগ্য ঠিকানা - MZamin",
-  "কানাইঘাটে জমি দখলের চেষ্টায় হামলার অভিযোগ - MZamin",
-  "ছোট পর্দায় আজকের খেলা - MZamin",
   "প্রথমবার ‘বিশ্ব জয়’ আজ্জুরি যুবাদের - MZamin",
   "নড়াইলে ট্রিপল মার্ডারের প্রধান আসামি গ্রেপ্তার - MZamin",
   "১৩১ ম্যাচে ১০০ জয়েও অসন্তুষ্ট মরিনহো - MZamin",
@@ -7671,7 +7689,13 @@
   "নবগঠিত চন্দ্রগঞ্জ উপজেলায় প্রথম বিজয় দিবস পালিত - MZamin",
   "চার বছরে তাপপ্রবাহে ইউরোপে ২ লাখের বেশি মৃত্যু",
   "ইউরোপে ২০২৬ সালে অবৈধ অভিবাসন কমেছে ৪০ শতাংশ",
-  "৩ পাতার চিঠিতে মেসি কী লিখলেন?"
+  "৩ পাতার চিঠিতে মেসি কী লিখলেন?",
+  "কুরআন ছুঁয়ে শপথ নেবেন প্রথম মুসলিম মার্কিন সিনেটর সাইয়েদ",
+  "আর্জেন্টিনা জাতীয় দল থেকে অবসর নিলেন মেসি",
+  "ফ্র্যাঞ্চাইজি মডেলে ঝুঁকছে ডাক বিভাগ",
+  "যুক্তরাষ্ট্রে বিভিন্ন স্তরে ১০০ মুসলিম প্রার্থীর জয়লাভ",
+  "চারদিনব্যাপী টেবিল টেনিস খেলোয়াড় বাছাই",
+  "হজ কার্যক্রমের অনুমতি পেল আরও ৩৮ এজেন্সি"
  ],
  "seeded": [
   "dailysangram",
