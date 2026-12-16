@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/media/I0txHUYsJG3K/",
   "https://dailysangram.com/bangladesh/media/PFro9box27GH/",
   "https://dailysangram.com/bangladesh/media/6wY8VcLrJraJ/",
   "https://dailysangram.com/bangladesh/media/AMAVkLRmZOoJ/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/international/Bp2zRR3k9BqPr9k7/",
   "https://dailysangram.com/bangladesh/politics/Nb0s1MvZRl3Bo4LW/",
   "https://dailysangram.com/bangladesh/politics/KhuvGRSCU1TVKUUT/",
-  "https://www.mzamin.com/article/70905"
+  "https://www.mzamin.com/article/70905",
+  "https://dailysangram.com/bangladesh/media/zGDHbECrDimc/"
  ],
  "posts": [
   {
@@ -7601,10 +7601,13 @@
   {
    "url": "https://www.mzamin.com/article/70905",
    "time": "2026-12-16T15:40:49.823572+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/media/zGDHbECrDimc/",
+   "time": "2026-12-16T15:50:48.532410+00:00"
   }
  ],
  "titles": [
-  "মালদ্বীপের প্রেসিডেন্টকে ‘ডক্টর অব লজ’ উপাধি দিল ঢাবি",
   "ঢাকা দখল কিংবা আলাদা রাষ্ট্র গঠনের নামে গুজব ছড়ানো হচ্ছে: আইজিপি - MZamin",
   "রূপালী ব্যাংকের শরিয়াহ সুপারভাইজরি কমিটির ৮ম সভা অনুষ্ঠিত - MZamin",
   "ই-ওয়ারেন্টি চালুর প্রক্রিয়া হালনাগাদ করল হায়ার, এখন ছয় ধাপেই রেজিস্ট্রেশন - MZamin",
@@ -7903,7 +7906,8 @@
   "গাজীপুরে বিজয় দিবসে ন্যাশনাল ডক্টরস ফোরামের আলোচনা সভা ও দোয়া মাহফিল",
   "বালিয়াডাঙ্গীতে বিজয় র‌্যালিতে শিক্ষার্থীদের ঢল - MZamin",
   "মোদির বিজয় দিবসের শুভেচ্ছায় নেই বাংলাদেশের নাম",
-  "এক হাজার করে বন্দি বিনিময় করল রাশিয়া-ইউক্রেন - MZamin"
+  "এক হাজার করে বন্দি বিনিময় করল রাশিয়া-ইউক্রেন - MZamin",
+  "পাকিস্তানের ডিজি আইএসপিআর-এর সঙ্গে বাংলাদেশি সাংবাদিক প্রতিনিধিদলের সাক্ষাৎ"
  ],
  "seeded": [
   "dailysangram",
