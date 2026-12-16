@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/sgg1allqCP0M/",
-  "https://dailysangram.com/international/asia/IDI4onQrvnXj/",
   "https://dailysangram.com/sports/Bo1inPggjAEA/",
   "https://dailysangram.com/economy/8rh3qeu0aQZG/",
   "https://dailysangram.com/bangladesh/country-news/SAHTuGAIKv1W/",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70650",
   "https://dailysangram.com/sports/football/x0MDODXaCogn/",
   "https://dailysangram.com/bangladesh/country-news/1RwSMs5aoLPZ/",
-  "https://dailysangram.com/bangladesh/country-news/sNgEsrvUMyz8/"
+  "https://dailysangram.com/bangladesh/country-news/sNgEsrvUMyz8/",
+  "https://dailysangram.com/sports/VtpseQB2vfTz/",
+  "https://www.mzamin.com/article/70652"
  ],
  "posts": [
   {
@@ -7125,11 +7125,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/sNgEsrvUMyz8/",
    "time": "2026-12-16T07:21:33.283618+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/VtpseQB2vfTz/",
+   "time": "2026-12-16T07:30:41.209257+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70652",
+   "time": "2026-12-16T07:30:52.703573+00:00"
   }
  ],
  "titles": [
-  "সংসদ ভবন ঘুরে দেখলেন প্রেসিডেন্ট মুইজ্জু - MZamin",
-  "কোহিনূর কেমিক্যাল কোম্পানী (বাংলাদেশ) পিএলসির বিশেষ সাধারণ সভা (ইজিএম) অনুষ্ঠিত - MZamin",
   "পশুর চ্যানেলে কয়লাবোঝাই কার্গো জাহাজডুবি, ৯ নাবিক উদ্ধার",
   "২৩ লাখ রুপির চাকরি পেয়েও বিপাকে আইআইটির শিক্ষার্থীরা, শেষ মুহূর্তে নিয়োগ বাতিল - MZamin",
   "জনসংখ্যার সুবিধা নিতে হলে তরুণদের এআই দক্ষতা বাড়াতে হবে - MZamin",
@@ -7427,7 +7433,9 @@
   "ইতিহাস গড়ে রেকর্ড ২৮ কোটি রুপিতে মুম্বাইয়ে পাথিরানা - MZamin",
   "ইব্রাহিমের গোলে ভুটানকে হারিয়ে শুভসূচনা বাংলাদেশের",
   "ঝুঁকিপূর্ণ ব্রিজ দিয়েই চলছে ভারী যানবাহন",
-  "যশোরে ছাত্রশিবিরের বিজয় র‍্যালি"
+  "যশোরে ছাত্রশিবিরের বিজয় র‍্যালি",
+  "রাজশাহীকে হারিয়ে পয়েন্ট টেবিলের চারে রংপুর",
+  "আমীর বললেন, ‘অনেকের অনেক ক্ষমা চাইতে হবে’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
