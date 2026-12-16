@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/sports/football/kSjHOlrXCdZ5/",
-  "https://dailysangram.com/economy/services/EZYAgRLigShi/",
-  "https://dailysangram.com/bangladesh/politics/ggrRHxYRa9DC/",
-  "https://dailysangram.com/international/america/p3zKqFlb3ZTt/",
-  "https://dailysangram.com/sports/tennis/CViWC3cZ3qoM/",
-  "https://dailysangram.com/economy/services/1awhzI29d6oi/",
-  "https://dailysangram.com/bangladesh/politics/iFMdyhrJtHZh/",
-  "https://dailysangram.com/international/america/g43tA6ur54mQ/",
   "https://dailysangram.com/sports/tennis/YKHcC0nJi13U/",
   "https://dailysangram.com/economy/services/0FDzJH92osum/",
   "https://dailysangram.com/bangladesh/politics/mVLlt9x0JHwV/",
@@ -2999,7 +2991,15 @@
   "https://dailysangram.com/international/europe/6YtWa0SR1BFG/",
   "https://dailysangram.com/sports/football/eF9xVTM6QKsr/",
   "https://dailysangram.com/bangladesh/politics/HMXlMVhO5VmLoXdL/",
-  "https://www.mzamin.com/article/70672"
+  "https://www.mzamin.com/article/70672",
+  "https://dailysangram.com/bangladesh/country-news/HLhs674uhDHa9OWO/",
+  "https://www.mzamin.com/article/70673",
+  "https://dailysangram.com/international/europe/dnyJC5pDjitH/",
+  "https://dailysangram.com/international/europe/cTcwfrNrRcwV/",
+  "https://dailysangram.com/sports/football/2uCtS03cfJ9P/",
+  "https://dailysangram.com/bangladesh/country-news/UxjM5fA23jOMstnm/",
+  "https://dailysangram.com/bangladesh/politics/Z5779A8MqpzPYjET/",
+  "https://dailysangram.com/bangladesh/politics/VhEH2CdodsIZLg3H/"
  ],
  "posts": [
   {
@@ -7349,14 +7349,29 @@
   {
    "url": "https://dailysangram.com/sports/football/eF9xVTM6QKsr/",
    "time": "2026-12-16T11:31:09.548533+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/HLhs674uhDHa9OWO/",
+   "time": "2026-12-16T11:40:40.803303+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70673",
+   "time": "2026-12-16T11:40:58.165085+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/europe/dnyJC5pDjitH/",
+   "time": "2026-12-16T11:41:10.193609+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/europe/cTcwfrNrRcwV/",
+   "time": "2026-12-16T11:41:27.103374+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/2uCtS03cfJ9P/",
+   "time": "2026-12-16T11:41:40.337568+00:00"
   }
  ],
  "titles": [
-  "বিদেশি দলের সঙ্গে পরাজিত দলের অনুষ্ঠান কি স্বাধীনতাবিরোধী চক্রান্ত নয়: রিজভী - MZamin",
-  "স্বল্প প্রস্তুতিতেও ভালোর প্রত্যাশা বাংলাদেশের - MZamin",
-  "ট্রেনের ধাক্কায় শ্রমিকের মৃত্যু - MZamin",
-  "বাংলাদেশে এশিয়া কাপের আগে মেঘ ঘনীভূত - MZamin",
-  "শাহজালালে যাত্রীর মানিব্যাগে মিললো ৬৫১টি হীরা, ভারতীয় নাগরিক আটক - MZamin",
   "রংপুরে নকল ব্যান্ডরোল উদ্ধারের ঘটনায় দুইজনের ১৪ বছরের কারাদণ্ড - MZamin",
   "ডি-থ্রি ট্রফির টি-টোয়েন্টিতে নেই বিজয় ও মোসাদ্দেক - MZamin",
   "প্রিমিয়ার লীগে টিকবে তো ইউনাইটেড! - MZamin",
@@ -7651,7 +7666,12 @@
   "নেপালের মঞ্চে আলো ছড়াচ্ছে বাংলাদেশের ‘স্টুডিও জেড’ - MZamin",
   "বিভাজন ভুলে জাতি হিসেবে ঐক্যবদ্ধ হওয়ার সময় এসেছে: আনিসুল ইসলাম মাহমুদ - MZamin",
   "ফ্রান্সজুড়ে শিক্ষার্থীদের বিক্ষোভ, গ্রেপ্তার ৫০০",
-  "না ফেরার দেশে ইতালি ও ইন্টারের কিংবদন্তি ফুটবলার"
+  "না ফেরার দেশে ইতালি ও ইন্টারের কিংবদন্তি ফুটবলার",
+  "রহনপুর পুনর্ভবা মহানন্দা আইডিয়াল কলেজে বিজয় দিবস ও বার্ষিক ক্রীড়া-সাংস্কৃতিক অনুষ্ঠান",
+  "নবগঠিত চন্দ্রগঞ্জ উপজেলায় প্রথম বিজয় দিবস পালিত - MZamin",
+  "চার বছরে তাপপ্রবাহে ইউরোপে ২ লাখের বেশি মৃত্যু",
+  "ইউরোপে ২০২৬ সালে অবৈধ অভিবাসন কমেছে ৪০ শতাংশ",
+  "৩ পাতার চিঠিতে মেসি কী লিখলেন?"
  ],
  "seeded": [
   "dailysangram",
