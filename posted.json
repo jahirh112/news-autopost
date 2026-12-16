@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/XUXVIHsKdKyo/",
-  "https://dailysangram.com/sports/football/x0MDODXaCogn/",
   "https://dailysangram.com/economy/yCizeyIcSOlv/",
   "https://dailysangram.com/bangladesh/health/DBahFFLjTzSE/",
   "https://dailysangram.com/international/670yJiECfWNv/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/sports/oRHPea9MDKd8/",
   "https://dailysangram.com/bangladesh/politics/FJROLSmx9GL3/",
   "https://dailysangram.com/sports/cricket/QlOUvdoLTLAb/",
-  "https://www.mzamin.com/article/70649"
+  "https://www.mzamin.com/article/70649",
+  "https://dailysangram.com/bangladesh/country-news/UPrk79kVd02c/",
+  "https://dailysangram.com/bangladesh/country-news/36xqTyzyqKCN/"
  ],
  "posts": [
   {
@@ -7101,10 +7101,13 @@
   {
    "url": "https://dailysangram.com/sports/cricket/QlOUvdoLTLAb/",
    "time": "2026-12-16T07:00:50.719410+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/UPrk79kVd02c/",
+   "time": "2026-12-16T07:10:41.801033+00:00"
   }
  ],
  "titles": [
-  "লক্ষ্মীপুরে মাঠে বিএনপির একাধিক প্রার্থী, জামায়াতের একক - MZamin",
   "কুমিল্লায় ৯ দিন ধরে নিখোঁজ দুই বোন - MZamin",
   "আকাশপথ ও পর্যটন খাতে বাংলাদেশ-মালদ্বীপের সমঝোতা - MZamin",
   "জামায়াত নয়, বুদ্ধিজীবী হত্যাকাণ্ডে ভারত ও তাদের অনুগত বাহিনী দায়ী: তাহের - MZamin",
@@ -7403,7 +7406,8 @@
   "এক গোলে হেরে সাফের সেমিফাইনাল থেকে বিদায় বাংলাদেশের",
   "ফেসবুকে ‘অখণ্ড বাংলার’ মানচিত্র পোস্ট পাটওয়ারী-হাসনাতের - MZamin",
   "মিনি ফুটবল টুর্নামেন্টের ফাইনাল ও পুরস্কার বিতরণে এমপি আরমান",
-  "হৃদয়ের অপরাজিত ২৪২ রানে ৩০ রানের লিড বাংলাদেশের"
+  "হৃদয়ের অপরাজিত ২৪২ রানে ৩০ রানের লিড বাংলাদেশের",
+  "টাঙ্গাইলে জামায়াতের বর্ণাঢ্য বিজয় র‍্যালি"
  ],
  "seeded": [
   "dailysangram",
