@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/WF93hdIPXZOn/",
-  "https://dailysangram.com/international/asia/middle-east/5kXlh9TWGnCO/",
   "https://dailysangram.com/sports/football/50Ak2cOLdbTC/",
   "https://dailysangram.com/economy/markets/lY07sv9dz48C/",
   "https://dailysangram.com/bangladesh/national/kzLhVoUelGfL/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/UT2jVuhTNFucrL4C/",
   "https://dailysangram.com/sports/football/EpVeANpnJjMe/",
   "https://dailysangram.com/international/asia/middle-east/cEi4f2VP7goI/",
-  "https://www.mzamin.com/article/70666"
+  "https://www.mzamin.com/article/70666",
+  "https://www.mzamin.com/article/70667",
+  "https://dailysangram.com/sports/football/EB4uInxFl82u/"
  ],
  "posts": [
   {
@@ -7281,11 +7281,17 @@
   {
    "url": "https://www.mzamin.com/article/70666",
    "time": "2026-12-16T10:01:25.735856+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70667",
+   "time": "2026-12-16T10:10:46.966375+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/EB4uInxFl82u/",
+   "time": "2026-12-16T10:10:59.959195+00:00"
   }
  ],
  "titles": [
-  "‘চাঁদার টাকা ফেরত নিতে গিয়ে’ জবি ছাত্রদল নেতাদের মারধরে রক্তাক্ত বিহঙ্গ বাসের স্টাফ, হাসপাতালে ভর্তি",
-  "অপহৃতদের উদ্ধারে কেএনএফ’র সঙ্গে বম কাউন্সিলের যোগাযোগ অব্যাহত",
   "চীনে ভোররাতের ভূমিকম্পে নিহতের সংখ্যা বেড়ে ৬১",
   "গঙ্গার পানিবণ্টন নিয়ে দিল্লীতে বৈঠক আজ বাংলাদেশের হিস্যা অনিশ্চিত",
   "মালদ্বীপের সঙ্গে বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর",
@@ -7583,7 +7589,9 @@
   "দর বাড়লেও পুঁজিবাজারে পতন অব্যাহত",
   "লামিন ইয়ামাল কি মুসলিম, ধর্ম নিয়ে যা জানা গেল",
   "‘রেড অ্যালার্ট’ জারি করল আমিরাত",
-  "পরাজিত শক্তি নানা ধরনের নাশকতা সৃষ্টি করে আবার ফিরে আসার স্বপ্ন দেখছে - MZamin"
+  "পরাজিত শক্তি নানা ধরনের নাশকতা সৃষ্টি করে আবার ফিরে আসার স্বপ্ন দেখছে - MZamin",
+  "ইতিহাস গড়ে টানা তৃতীয়বার বর্ষসেরা মেসি - MZamin",
+  "আর্জেন্টিনার হারের শোক সইতে না পেরে দুজনের মৃত্যু"
  ],
  "seeded": [
   "dailysangram",
