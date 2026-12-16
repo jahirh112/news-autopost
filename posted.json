@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/PicS13PMRrH5/",
-  "https://dailysangram.com/international/asia/NcBDujJvDdVd/",
   "https://dailysangram.com/sports/cricket/IiB7ytYZfRSp/",
   "https://dailysangram.com/economy/economy-interview/0FMl7tfD9dbY/",
   "https://dailysangram.com/bangladesh/education-campus/aSsUTp6UozcG/",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70654",
   "https://dailysangram.com/sports/4AttIrbwkrOF/",
   "https://dailysangram.com/bangladesh/country-news/dCFGF9zoEvD6/",
-  "https://dailysangram.com/sports/cricket/0s0HjEgXTbon/"
+  "https://dailysangram.com/sports/cricket/0s0HjEgXTbon/",
+  "https://www.mzamin.com/article/70656",
+  "https://www.mzamin.com/article/70657"
  ],
  "posts": [
   {
@@ -7161,11 +7161,17 @@
   {
    "url": "https://dailysangram.com/sports/cricket/0s0HjEgXTbon/",
    "time": "2026-12-16T08:20:46.317137+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70656",
+   "time": "2026-12-16T08:30:44.130941+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70657",
+   "time": "2026-12-16T08:30:54.553860+00:00"
   }
  ],
  "titles": [
-  "চীনসংক্রান্ত বাক্যাংশ নিয়ে সোনিয়া গান্ধীর স্মৃতিকথা প্রকাশের চুক্তি ভেঙে যায়: পেঙ্গুইন - MZamin",
-  "গঙ্গা চুক্তি না হলে ভারতও ক্ষতিগ্রস্ত: পানিসম্পদ মন্ত্রী - MZamin",
   "হাম উপসর্গে আরও ৪ শিশুর প্রাণহানি - MZamin",
   "সিঙ্গাপুরে হাসপাতালে চিকিৎসকদের নিবিড় পর্যবেক্ষণে খন্দকার মোশাররফ - MZamin",
   "অনূর্ধ্ব-১৯ এশিয়া কাপে নেপালকে হারালো মেয়েরা - MZamin",
@@ -7463,7 +7469,9 @@
   "আইসিসির আয় কমার শঙ্কা, চাপে পড়তে পারে বিসিবির বাজেট - MZamin",
   "ঠাকুরগাঁওয়ে একাত্তরে শহীদদের কবর জিয়ারত করল জামায়াত",
   "আন্তঃবিশ্ববিদ্যালয় ক্রীড়ায় ছাত্রী ফুটবলে চ্যাম্পিয়ন জাতীয় বিশ্ববিদ্যালয়",
-  "এশিয়া কাপের সেমিফাইনালে বাংলাদেশ"
+  "এশিয়া কাপের সেমিফাইনালে বাংলাদেশ",
+  "বাসে হামলার ধাক্কা সামলে শেষ ষোলোয় বার্সেলোনা - MZamin",
+  "শীতের আমেজে জমজমাট উইন্টার ফিয়েস্তা - MZamin"
  ],
  "seeded": [
   "dailysangram",
