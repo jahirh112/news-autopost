@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/environment/ihW6blMfTQJu/",
-  "https://dailysangram.com/bangladesh/immigrants/1nMPJJrZH1Ydkqxt/",
-  "https://dailysangram.com/bangladesh/immigrants/wdQkdTIhXTQE/",
-  "https://dailysangram.com/bangladesh/immigrants/remmGlbySXLT/",
   "https://dailysangram.com/bangladesh/immigrants/S3YAc8v01WiB/",
   "https://dailysangram.com/bangladesh/immigrants/q9ohVbb7SvxD/",
   "https://dailysangram.com/bangladesh/jobs/vC4bqcAYorgb/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/media/6wY8VcLrJraJ/",
   "https://www.mzamin.com/article/70957",
   "https://dailysangram.com/bangladesh/environment/qUI8UpAv6cFD/",
-  "https://dailysangram.com/bangladesh/environment/4HYSv2BUu3uD/"
+  "https://dailysangram.com/bangladesh/environment/4HYSv2BUu3uD/",
+  "https://dailysangram.com/bangladesh/national/NpfU2PugeteI0OgH/",
+  "https://dailysangram.com/bangladesh/capital/XjFTxcrqSFNxmVTs/",
+  "https://dailysangram.com/bangladesh/politics/wtpY4uXApMDqioen/",
+  "https://dailysangram.com/bangladesh/capital/RLdzd5qLY4mN9EoY/"
  ],
  "posts": [
   {
@@ -7629,11 +7629,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/environment/4HYSv2BUu3uD/",
    "time": "2026-12-16T16:30:55.321362+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/NpfU2PugeteI0OgH/",
+   "time": "2026-12-16T16:40:52.084647+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/XjFTxcrqSFNxmVTs/",
+   "time": "2026-12-16T16:41:04.677625+00:00"
   }
  ],
  "titles": [
-  "খুলনায় যুবদল নেতা তুহিন হত্যায় সন্দেহভাজন আটক ১",
-  "সিমন্সেরসঙ্গে সম্পর্ক ছিন্ন করলো বিসিবি - MZamin",
   "থার্ড টার্মিনাল উদ্বোধন বুধবার, সব ফ্লাইট চালু হতে লাগবে ১৪ মাস",
   "জাতীয় ক্রিকেট দলের হেড কোচের পদত্যাগ",
   "‘ফ্যাসিবাদী শক্তির পুনর্বাসন এবং আধিপত্যবাদী শক্তির ষড়যন্ত্র ও ধ্বংসাত্মক কর্মকাণ্ডের বিরুদ্ধে প্রতিরোধ গড়ে তুলতে হবে’",
@@ -7931,7 +7937,9 @@
   "প্রতিমন্ত্রীর অন্তরঙ্গ মুহূর্তের ছবি/ভিডিও এআই সৃষ্ট নয়; মিডিয়ায় তথ্য অসত্য",
   "ভারতের আন্দোলনে প্রকাশ্যে দেখা মিলছেনা সাংবাদিক ময়ূখ রঞ্জনের",
   "দেশের ১৪ জেলার জন্য বড় দুঃসংবাদ, নদীবন্দরে সতর্কতা",
-  "আজই ঘূর্ণিঝড়ে রূপ নিতে পারে"
+  "আজই ঘূর্ণিঝড়ে রূপ নিতে পারে",
+  "বাংলাদেশকে বসবাসের প্রথম পছন্দের দেশ হিসেবে গড়তে চাই      --প্রধানমন্ত্রী",
+  "কেএনএফ’র হাতে অপহৃত বিজিবি সদস্যের দ্রুত উদ্ধারের আকুতি"
  ],
  "seeded": [
   "dailysangram",
