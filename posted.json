@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/jobs/WG6IrXaq0vkY/",
-  "https://dailysangram.com/bangladesh/jobs/e45zBVHKoZZP/",
-  "https://dailysangram.com/bangladesh/country-news/v2EViLsT7L2GHv6g/",
-  "https://dailysangram.com/international/duwMyTfePqAXUp38/",
   "https://dailysangram.com/bangladesh/politics/A05Lx0bgrfTyFL78/",
   "https://dailysangram.com/economy/international-business/QubqZQt5MGmsRyY4/",
   "https://dailysangram.com/bangladesh/politics/pYWzl4LdPNoAs8QE/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/capital/B5RMQLksG9euykOt/",
   "https://dailysangram.com/bangladesh/immigrants/1nMPJJrZH1Ydkqxt/",
   "https://dailysangram.com/bangladesh/immigrants/wdQkdTIhXTQE/",
-  "https://dailysangram.com/bangladesh/immigrants/remmGlbySXLT/"
+  "https://dailysangram.com/bangladesh/immigrants/remmGlbySXLT/",
+  "https://dailysangram.com/bangladesh/jobs/vC4bqcAYorgb/",
+  "https://dailysangram.com/bangladesh/jobs/D84VhTB5u3WI/",
+  "https://dailysangram.com/bangladesh/jobs/7QxD8MW5CZPn/",
+  "https://dailysangram.com/bangladesh/politics/xHgBX274jdKihJDm/"
  ],
  "posts": [
   {
@@ -7657,12 +7657,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/immigrants/remmGlbySXLT/",
    "time": "2026-12-16T16:51:43.742827+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/jobs/vC4bqcAYorgb/",
+   "time": "2026-12-16T17:00:57.394332+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/jobs/D84VhTB5u3WI/",
+   "time": "2026-12-16T17:01:16.301973+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/jobs/7QxD8MW5CZPn/",
+   "time": "2026-12-16T17:01:27.938840+00:00"
   }
  ],
  "titles": [
-  "আইজেনকট সরকারের অধীনে লেবাননে প্রথম হামলা চালালো ইসরাইল - MZamin",
-  "বাংলাদেশ-জার্মান চলচ্চিত্র উৎসবের জুরি হলেন জীবন শাহাদাৎ - MZamin",
-  "জি-২০ সম্মেলনের কেন্দ্রে ট্রাম্প ও শি - MZamin",
   "অনন্ত জলিলের বিরুদ্ধে মামলা, তদন্তে পিবিআই - MZamin",
   "ভিকটিম পরিবারগুলোকে যোগাযোগের আহ্বান চিফ প্রসিকিউটরের - MZamin",
   "৫৫ বছর পার হলেও দেশের মানুষ স্বাধীনতার প্রকৃত স্বাদ পায়নি: জামায়াত আমীর - MZamin",
@@ -7959,7 +7968,10 @@
   "প্রথম ফ্লাইটে মালয়েশিয়া গেলেন ২৫৫ যাত্রী",
   "পাকিস্তান জামায়াতের কেন্দ্রীয় কার্যালয় পরিদর্শন করলেন এমপি নাজিব মোমেন",
   "আল্লামা ইকবালের কবর জেয়ারত, ফাতেহা পাঠ ও দর্শনার্থী বইয়ে মন্তব্য লিখলেন স্পিকার",
-  "মাওলানা মওদুদীর ঐতিহাসিক চেয়ার-টেবিল দেখে আবেগঘন স্মৃতিচারণ এমপি মোমেনের"
+  "মাওলানা মওদুদীর ঐতিহাসিক চেয়ার-টেবিল দেখে আবেগঘন স্মৃতিচারণ এমপি মোমেনের",
+  "পিএসসি সংস্কার ও নিয়োগে স্বচ্ছতা নিশ্চিতসহ ১৩ দফা দাবি",
+  "অনেক সরকারি কর্মকর্তা-কর্মচারী ১ নভেম্বর বাড়তি বেতন পাবেন না",
+  "সুইজারল্যান্ডের চিকিৎসক সংকট বাংলাদেশের জন্য খুলছে নতুন সম্ভাবনা"
  ],
  "seeded": [
   "dailysangram",
