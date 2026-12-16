@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/FKLPLGdA7Zsrp88S/",
-  "https://dailysangram.com/international/ydZ9SnHaf805/",
-  "https://dailysangram.com/sports/football/B93GlBn2RpyN/",
-  "https://dailysangram.com/economy/industry-commerce/sGPWP2WAShMU/",
-  "https://dailysangram.com/bangladesh/country-news/Q9gMy5OtYdnnKuXJ/",
   "https://dailysangram.com/international/RLKleBkiDyQ7/",
   "https://dailysangram.com/sports/97buTPXt8J0P/",
   "https://dailysangram.com/economy/industry-commerce/rttmUpRIIjZb/",
@@ -2999,7 +2994,12 @@
   "https://www.mzamin.com/article/70641",
   "https://dailysangram.com/bangladesh/country-news/8XvYUsoZMyzA/",
   "https://dailysangram.com/bangladesh/politics/pEsMUAIwQAUK/",
-  "https://www.mzamin.com/article/70643"
+  "https://www.mzamin.com/article/70643",
+  "https://dailysangram.com/bangladesh/national/j4n7dPJlkUm8/",
+  "https://dailysangram.com/sports/cricket/dAScenMY4OKg/",
+  "https://dailysangram.com/bangladesh/country-news/bIUtAp8mDvnz/",
+  "https://www.mzamin.com/article/70644",
+  "https://dailysangram.com/economy/entrepreneurs/"
  ],
  "posts": [
   {
@@ -7045,13 +7045,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/8XvYUsoZMyzA/",
    "time": "2026-12-16T06:10:51.423182+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/j4n7dPJlkUm8/",
+   "time": "2026-12-16T06:20:43.594361+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/cricket/dAScenMY4OKg/",
+   "time": "2026-12-16T06:21:01.356312+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/bIUtAp8mDvnz/",
+   "time": "2026-12-16T06:21:13.052024+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70644",
+   "time": "2026-12-16T06:21:25.244580+00:00"
   }
  ],
  "titles": [
-  "রক্ষণে চরম বিপর্যয়, গোলের সুযোগ নষ্ট— ইউনাইটেডের অবনমন আতঙ্ক - MZamin",
-  "বাউবিতে শহিদ বুদ্ধিজীবী দিবস পালিত",
-  "শহিদ বুদ্ধিজীবীদের স্মৃতির প্রতি জাতীয় বিশ্ববিদ্যালয় ভিসির শ্রদ্ধা",
-  "শহীদ ওসমান হাদি হত্যা মামলায় ৩০২ ধারা উল্লেখ না থাকায় বিচারক ও আইনজীবীদের ব্যাখ্যা তলব - MZamin",
   "১০০তম জয়, তবু অসন্তুষ্ট রিয়াল বস - MZamin",
   "চিফ প্রসিকিউটরের কার্যালয়ে পবিত্র কালেমা তাইয়্যেবা স্থাপন - MZamin",
   "যশোরে মানবতাবিরোধী অপরাধের গণশুনানি ২৭ ডিসেম্বর - MZamin",
@@ -7347,7 +7359,11 @@
   "বিজয় দিবসের কনসার্টে কারা গাইছেন, কোথায় কখন? - MZamin",
   "জবির প্রধান ফটকে গোলাম আজমের ব্যঙ্গচিত্র ও পাকিস্তানের পতাকা আঁকলেন শিক্ষার্থীরা - MZamin",
   "বিজয়ের আনন্দ ছড়িয়ে পড়ুক সবখানে - MZamin",
-  "মহান বিজয় দিবসে খুলনা মহানগরী জামায়াতের র‌্যালি"
+  "মহান বিজয় দিবসে খুলনা মহানগরী জামায়াতের র‌্যালি",
+  "শহীদের প্রত্যাশা ও আকাঙ্ক্ষা অনুযায়ী বৈষম্যহীন বাংলাদেশ বিনির্মাণ করতে হবে: স্বরাষ্ট্রমন্ত্রী",
+  "নিউজিল্যান্ডের বিপক্ষে লায়ন বাদ, অস্ট্রেলিয়ায় নতুন ২ মুখ",
+  "‘৭১ ও ২৪-এর চেতনায় বৈষম্যহীন রাষ্ট্র গড়তে চায় জামায়াত’",
+  "বান্দরবানে অস্ত্রধারী সন্ত্রাসীদের হামলায় আহত ১৫ শ্রমিক, বন্ধ সড়কের কাজ - MZamin"
  ],
  "seeded": [
   "dailysangram",
