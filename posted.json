@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/accidents/3ousBWlLXgE6/",
-  "https://dailysangram.com/bangladesh/capital/ZjS1CnK0PCS8/",
-  "https://dailysangram.com/bangladesh/capital/YnuYlE0SRI5m/",
   "https://dailysangram.com/bangladesh/capital/wUq16VRzRXYE/",
   "https://dailysangram.com/bangladesh/capital/CR1LBpJPiAVY/",
   "https://dailysangram.com/bangladesh/capital/OdG7OnKC97Df/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/70677",
   "https://dailysangram.com/bangladesh/country-news/yQOQffTDZXciasts/",
   "https://www.mzamin.com/article/70688",
-  "https://www.mzamin.com/article/70687"
+  "https://www.mzamin.com/article/70687",
+  "https://dailysangram.com/bangladesh/crime/itDYZnK9vDjGqxg2/",
+  "https://dailysangram.com/bangladesh/country-news/3c94R6bV13qfoeuO/",
+  "https://dailysangram.com/bangladesh/country-news/OCFKAWwEVcieicWk/"
  ],
  "posts": [
   {
@@ -7581,11 +7581,17 @@
   {
    "url": "https://www.mzamin.com/article/70687",
    "time": "2026-12-16T13:50:54.324677+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/itDYZnK9vDjGqxg2/",
+   "time": "2026-12-16T14:01:06.596230+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/3c94R6bV13qfoeuO/",
+   "time": "2026-12-16T14:01:21.667695+00:00"
   }
  ],
  "titles": [
-  "কেএনএফের আস্তানা বদল, কোথায় আছেন তিন পনবন্দী?",
-  "গাজীপুরে বাসে আগুন",
   "সিরাজদীখানে দুই গ্রুপের সংঘর্ষ, আহত ১০",
   "মিরাজ শেখকে ১৪ জানুয়ারি হাজিরের নির্দেশ হাইকোর্টের - MZamin",
   "কীভাবে আরো সুখী হতে পারে মানুষ? যা বলছে গবেষণা - MZamin",
@@ -7883,7 +7889,9 @@
   "মহান বিজয় দিবসে বঙ্গভবনে রাষ্ট্রীয় সংবর্ধনায় সুনামগঞ্জের শ্রেষ্ঠ প্রধান শিক্ষক আব্দুল মালিক",
   "‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলেই মঞ্চে বিএনপি নেতা, সামাজিক যোগাযোগমাধ্যমে সমালোচনা",
   "ক্ষমতাচ্যুত বাবা, প্রধানমন্ত্রী হলেন পুত্র - MZamin",
-  "তৃতীয় টার্মিনাল উদ্বোধন করলেন প্রেসিডেন্ট - MZamin"
+  "তৃতীয় টার্মিনাল উদ্বোধন করলেন প্রেসিডেন্ট - MZamin",
+  "খোকসায় জামায়াতের বিজয় র‍্যালিতে অটোরিকশা প্রবেশ নিয়ে উত্তেজনা, আহত ৩",
+  "গাজীপুরে বিজয় দিবসে ন্যাশনাল ডক্টরস ফোরামের আলোচনা সভা ও দোয়া মাহফিল"
  ],
  "seeded": [
   "dailysangram",
