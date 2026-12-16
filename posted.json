@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/environment/JvbzX2Mu8Qvd/",
-  "https://dailysangram.com/bangladesh/environment/SNF0vuiNue8V/",
   "https://dailysangram.com/bangladesh/environment/ihW6blMfTQJu/",
   "https://dailysangram.com/bangladesh/immigrants/1nMPJJrZH1Ydkqxt/",
   "https://dailysangram.com/bangladesh/immigrants/wdQkdTIhXTQE/",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70938",
   "https://dailysangram.com/bangladesh/media/PFro9box27GH/",
   "https://dailysangram.com/bangladesh/media/6wY8VcLrJraJ/",
-  "https://www.mzamin.com/article/70957"
+  "https://www.mzamin.com/article/70957",
+  "https://dailysangram.com/bangladesh/environment/qUI8UpAv6cFD/",
+  "https://dailysangram.com/bangladesh/environment/4HYSv2BUu3uD/"
  ],
  "posts": [
   {
@@ -7621,11 +7621,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/media/6wY8VcLrJraJ/",
    "time": "2026-12-16T16:21:36.064581+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/environment/qUI8UpAv6cFD/",
+   "time": "2026-12-16T16:30:43.499756+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/environment/4HYSv2BUu3uD/",
+   "time": "2026-12-16T16:30:55.321362+00:00"
   }
  ],
  "titles": [
-  "হাসিনার দেশে ফেরার ঘোষণায় বাংলাদেশে অস্থিরতা, ভারতের সঙ্গে সম্পর্কে টানাপোড়েন - MZamin",
-  "খুলনায় জাতীয় গৃহায়ন কর্তৃপক্ষের কার্যালয়ে আগুন",
   "খুলনায় যুবদল নেতা তুহিন হত্যায় সন্দেহভাজন আটক ১",
   "সিমন্সেরসঙ্গে সম্পর্ক ছিন্ন করলো বিসিবি - MZamin",
   "থার্ড টার্মিনাল উদ্বোধন বুধবার, সব ফ্লাইট চালু হতে লাগবে ১৪ মাস",
@@ -7923,7 +7929,9 @@
   "বর্ষসেরা রিপোর্টের খোঁজে ডিআরইউ",
   "বাংলাদেশের কারাগারগুলোতে ভয়াবহ পরিবেশ, ঝুঁকিতে বন্দিরা: এইচআরডব্লিউ - MZamin",
   "প্রতিমন্ত্রীর অন্তরঙ্গ মুহূর্তের ছবি/ভিডিও এআই সৃষ্ট নয়; মিডিয়ায় তথ্য অসত্য",
-  "ভারতের আন্দোলনে প্রকাশ্যে দেখা মিলছেনা সাংবাদিক ময়ূখ রঞ্জনের"
+  "ভারতের আন্দোলনে প্রকাশ্যে দেখা মিলছেনা সাংবাদিক ময়ূখ রঞ্জনের",
+  "দেশের ১৪ জেলার জন্য বড় দুঃসংবাদ, নদীবন্দরে সতর্কতা",
+  "আজই ঘূর্ণিঝড়ে রূপ নিতে পারে"
  ],
  "seeded": [
   "dailysangram",
