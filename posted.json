@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/A05Lx0bgrfTyFL78/",
   "https://dailysangram.com/economy/international-business/QubqZQt5MGmsRyY4/",
   "https://dailysangram.com/bangladesh/politics/pYWzl4LdPNoAs8QE/",
   "https://dailysangram.com/bangladesh/national/87GvQ0P96TwjIZOt/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/jobs/vC4bqcAYorgb/",
   "https://dailysangram.com/bangladesh/jobs/D84VhTB5u3WI/",
   "https://dailysangram.com/bangladesh/jobs/7QxD8MW5CZPn/",
-  "https://dailysangram.com/bangladesh/politics/xHgBX274jdKihJDm/"
+  "https://dailysangram.com/bangladesh/politics/xHgBX274jdKihJDm/",
+  "https://dailysangram.com/bangladesh/jobs/WG6IrXaq0vkY/"
  ],
  "posts": [
   {
@@ -7669,10 +7669,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/jobs/7QxD8MW5CZPn/",
    "time": "2026-12-16T17:01:27.938840+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/jobs/WG6IrXaq0vkY/",
+   "time": "2026-12-16T17:10:48.291918+00:00"
   }
  ],
  "titles": [
-  "অনন্ত জলিলের বিরুদ্ধে মামলা, তদন্তে পিবিআই - MZamin",
   "ভিকটিম পরিবারগুলোকে যোগাযোগের আহ্বান চিফ প্রসিকিউটরের - MZamin",
   "৫৫ বছর পার হলেও দেশের মানুষ স্বাধীনতার প্রকৃত স্বাদ পায়নি: জামায়াত আমীর - MZamin",
   "পাহাড়ে ফের কেএনএফের হামলা, গুলিবিদ্ধ বিজিবির ল্যান্স নায়েক",
@@ -7971,7 +7974,8 @@
   "মাওলানা মওদুদীর ঐতিহাসিক চেয়ার-টেবিল দেখে আবেগঘন স্মৃতিচারণ এমপি মোমেনের",
   "পিএসসি সংস্কার ও নিয়োগে স্বচ্ছতা নিশ্চিতসহ ১৩ দফা দাবি",
   "অনেক সরকারি কর্মকর্তা-কর্মচারী ১ নভেম্বর বাড়তি বেতন পাবেন না",
-  "সুইজারল্যান্ডের চিকিৎসক সংকট বাংলাদেশের জন্য খুলছে নতুন সম্ভাবনা"
+  "সুইজারল্যান্ডের চিকিৎসক সংকট বাংলাদেশের জন্য খুলছে নতুন সম্ভাবনা",
+  "আগামী ১ এপ্রিল থেকে জাপানে বাংলাদেশি কর্মী নিয়োগ শুরু"
  ],
  "seeded": [
   "dailysangram",
