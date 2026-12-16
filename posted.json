@@ -1,16 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/J9DKwAIGQGTL/",
-  "https://dailysangram.com/international/america/mfTb8d98yfg4/",
-  "https://dailysangram.com/sports/tennis/VJapabNDVgYr/",
-  "https://dailysangram.com/economy/corporate/69jstpP1JmdT/",
-  "https://dailysangram.com/bangladesh/country-news/TV3tDLLsQZIt/",
-  "https://dailysangram.com/international/africa/hkJABFRVo6jv/",
-  "https://dailysangram.com/sports/ywJ6jqcRpHKR/",
-  "https://dailysangram.com/economy/corporate/vEQ70L92ox5a/",
-  "https://dailysangram.com/bangladesh/country-news/ZoRtaEotUJ28/",
-  "https://dailysangram.com/international/africa/uIae5H5J8W0t/",
-  "https://dailysangram.com/bangladesh/country-news/yYSNxsOOeXXd/",
   "https://dailysangram.com/economy/corporate/9wIu419YLnIQ/",
   "https://dailysangram.com/bangladesh/country-news/1z950hg1V6SO/",
   "https://dailysangram.com/international/africa/lVnlQCjVT6WO/",
@@ -2999,7 +2988,18 @@
   "https://dailysangram.com/bangladesh/politics/qSv3LA45skBEMH1R/",
   "https://dailysangram.com/bangladesh/politics/5dIQi0NtSxKw50Ls/",
   "https://dailysangram.com/bangladesh/politics/oazHMOFRPajgubJW/",
-  "https://dailysangram.com/bangladesh/politics/ySXuISNExY90FRjF/"
+  "https://dailysangram.com/bangladesh/politics/ySXuISNExY90FRjF/",
+  "https://dailysangram.com/bangladesh/health/eS08Tpvju7KyM3Rm/",
+  "https://dailysangram.com/international/america/HYZFtyYtLwdk/",
+  "https://dailysangram.com/sports/tennis/YKHcC0nJi13U/",
+  "https://dailysangram.com/economy/services/0FDzJH92osum/",
+  "https://dailysangram.com/international/america/9RrYyPQQcnAl/",
+  "https://dailysangram.com/sports/tennis/Mxdc76U54N6T/",
+  "https://dailysangram.com/economy/services/DwzcSK3x4gxf/",
+  "https://dailysangram.com/sports/tennis/uWvGmeCoE6TQ/",
+  "https://dailysangram.com/economy/corporate/KMnFTLc3dqEb/",
+  "https://dailysangram.com/bangladesh/national/4k2BKASnXe6C3tSX/",
+  "https://www.mzamin.com/article/70674"
  ],
  "posts": [
   {
@@ -7393,18 +7393,45 @@
   {
    "url": "https://dailysangram.com/economy/services/1awhzI29d6oi/",
    "time": "2026-12-16T11:52:08.378228+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/health/eS08Tpvju7KyM3Rm/",
+   "time": "2026-12-16T12:00:58.800044+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/america/HYZFtyYtLwdk/",
+   "time": "2026-12-16T12:01:09.897337+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/tennis/YKHcC0nJi13U/",
+   "time": "2026-12-16T12:01:22.099635+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/services/0FDzJH92osum/",
+   "time": "2026-12-16T12:01:36.471789+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/america/9RrYyPQQcnAl/",
+   "time": "2026-12-16T12:01:47.991444+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/tennis/Mxdc76U54N6T/",
+   "time": "2026-12-16T12:01:58.589551+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/services/DwzcSK3x4gxf/",
+   "time": "2026-12-16T12:02:09.321414+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/tennis/uWvGmeCoE6TQ/",
+   "time": "2026-12-16T12:02:19.822376+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/corporate/KMnFTLc3dqEb/",
+   "time": "2026-12-16T12:02:32.824703+00:00"
   }
  ],
  "titles": [
-  "প্রথমবার ‘বিশ্ব জয়’ আজ্জুরি যুবাদের - MZamin",
-  "নড়াইলে ট্রিপল মার্ডারের প্রধান আসামি গ্রেপ্তার - MZamin",
-  "১৩১ ম্যাচে ১০০ জয়েও অসন্তুষ্ট মরিনহো - MZamin",
-  "শেখ হাসিনাকে দেশে ফেরার আমন্ত্রণ জানালেন জামায়াত নেতা শাহজাহান - MZamin",
-  "সিলেটে বরখাস্ত ট্রাফিক সার্জেন্ট - MZamin",
-  "উখিয়ায় চার লাখ টাকা মুক্তিপণ দাবি, রাতেই উদ্ধার ৩ রোহিঙ্গা - MZamin",
-  "ভ্যানচালক বিজয় হত্যা এখনো উদ্ঘাটন হয়নি রহস্য - MZamin",
-  "মেহেরপুরে নদী থেকে যুবকের লাশ উদ্ধার - MZamin",
-  "চট্টগ্রাম বিমানবন্দরে প্রায় ৫ কোটি টাকার স্বর্ণ জব্দ, আটক ২ - MZamin",
   "ডুমুরিয়ায় গুলি করে যুবককে অপহরণের অভিযোগ - MZamin",
   "রাতের আঁধারে আগুনে দগ্ধ হয়ে বৃদ্ধের মৃত্যু - MZamin",
   "মাদারীপুর কারাগারে হাজতির মৃত্যু - MZamin",
@@ -7695,7 +7722,16 @@
   "ফ্র্যাঞ্চাইজি মডেলে ঝুঁকছে ডাক বিভাগ",
   "যুক্তরাষ্ট্রে বিভিন্ন স্তরে ১০০ মুসলিম প্রার্থীর জয়লাভ",
   "চারদিনব্যাপী টেবিল টেনিস খেলোয়াড় বাছাই",
-  "হজ কার্যক্রমের অনুমতি পেল আরও ৩৮ এজেন্সি"
+  "হজ কার্যক্রমের অনুমতি পেল আরও ৩৮ এজেন্সি",
+  "বিজয় দিবসে বগুড়ায় ৯’শ রোগীকে ফ্রি স্বাস্থ্যসেবা দিল ইবনে সিনা",
+  "সমঝোতা নাকি যুদ্ধ, কোন পথে হাঁটবেন ‘পরাজিত’ ট্রাম্প",
+  "টিটির নতুন কোচ ইউতাকা নাকানো ঢাকায়",
+  "আদ্-দ্বীন হাসপাতাল পুরোদমে চালু হলো",
+  "ডেমোক্রাটদের জয়জয়কার",
+  "সাউথ এশিয়ান টিটিতে স্বর্ণসহ বাংলাদেশের ৮ পদক",
+  "মানুষের সেবায় জামায়াতের কার্যক্রম অব্যাহত থাকবে",
+  "ভারত গেল বাংলাদেশ যুব টেবিল টেনিস দল",
+  "জহির উদ্দিন স্বপনের সঙ্গে বায়োফার্মার এমডির সাক্ষাৎ"
  ],
  "seeded": [
   "dailysangram",
