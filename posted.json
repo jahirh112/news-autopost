@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/court/3urfD38poPy5rXEk/",
-  "https://dailysangram.com/sports/cricket/dAScenMY4OKg/",
-  "https://dailysangram.com/economy/entrepreneurs/",
   "https://dailysangram.com/bangladesh/politics/FKLPLGdA7Zsrp88S/",
   "https://dailysangram.com/international/ydZ9SnHaf805/",
   "https://dailysangram.com/sports/football/B93GlBn2RpyN/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/70639",
   "https://www.mzamin.com/article/70640",
   "https://www.mzamin.com/article/70642",
-  "https://www.mzamin.com/article/70641"
+  "https://www.mzamin.com/article/70641",
+  "https://dailysangram.com/bangladesh/country-news/8XvYUsoZMyzA/",
+  "https://dailysangram.com/bangladesh/politics/pEsMUAIwQAUK/",
+  "https://www.mzamin.com/article/70643"
  ],
  "posts": [
   {
@@ -7041,10 +7041,13 @@
   {
    "url": "https://www.mzamin.com/article/70641",
    "time": "2026-12-16T06:01:00.993606+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/8XvYUsoZMyzA/",
+   "time": "2026-12-16T06:10:51.423182+00:00"
   }
  ],
  "titles": [
-  "মুক্তিযুদ্ধের সঠিক ইতিহাস নতুন প্রজন্মের কাছে পৌঁছে দিতে হবে: গাকৃবি ভিসি",
   "রক্ষণে চরম বিপর্যয়, গোলের সুযোগ নষ্ট— ইউনাইটেডের অবনমন আতঙ্ক - MZamin",
   "বাউবিতে শহিদ বুদ্ধিজীবী দিবস পালিত",
   "শহিদ বুদ্ধিজীবীদের স্মৃতির প্রতি জাতীয় বিশ্ববিদ্যালয় ভিসির শ্রদ্ধা",
@@ -7343,7 +7346,8 @@
   "শুধু অস্ত্র নয়, জ্ঞান-বিজ্ঞানই হবে দেশের সক্ষমতার অন্যতম প্রধান ভিত্তি: প্রধানমন্ত্রী - MZamin",
   "বিজয় দিবসের কনসার্টে কারা গাইছেন, কোথায় কখন? - MZamin",
   "জবির প্রধান ফটকে গোলাম আজমের ব্যঙ্গচিত্র ও পাকিস্তানের পতাকা আঁকলেন শিক্ষার্থীরা - MZamin",
-  "বিজয়ের আনন্দ ছড়িয়ে পড়ুক সবখানে - MZamin"
+  "বিজয়ের আনন্দ ছড়িয়ে পড়ুক সবখানে - MZamin",
+  "মহান বিজয় দিবসে খুলনা মহানগরী জামায়াতের র‌্যালি"
  ],
  "seeded": [
   "dailysangram",
