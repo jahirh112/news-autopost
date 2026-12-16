@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/z9NUulrXPROB/",
-  "https://dailysangram.com/international/asia/middle-east/cEi4f2VP7goI/",
-  "https://dailysangram.com/sports/football/EpVeANpnJjMe/",
-  "https://dailysangram.com/economy/markets/L0ZBgDR4PjCX/",
-  "https://dailysangram.com/bangladesh/national/E8eC1JdXsS5l/",
   "https://dailysangram.com/international/asia/middle-east/HIsXAxIehT0l/",
   "https://dailysangram.com/sports/football/EB4uInxFl82u/",
   "https://dailysangram.com/economy/markets/ZVDnFKTdd6Gh/",
@@ -2999,7 +2994,12 @@
   "https://dailysangram.com/international/asia/south-asia/pbRM0zNR1v3E/",
   "https://dailysangram.com/sports/football/aJQKq0DsAq4U/",
   "https://dailysangram.com/sports/football/WG5Yxu4XpsEi/",
-  "https://dailysangram.com/economy/stock-market/bSPzmjikYc79/"
+  "https://dailysangram.com/economy/stock-market/bSPzmjikYc79/",
+  "https://dailysangram.com/sports/football/ORIeZ8N64COz/",
+  "https://dailysangram.com/international/asia/middle-east/g6DY4awbsn5Q/",
+  "https://dailysangram.com/economy/stock-market/VmcFucKUcM8e/",
+  "https://dailysangram.com/economy/stock-market/z1qqfHFX6k9I/",
+  "https://dailysangram.com/bangladesh/politics/UT2jVuhTNFucrL4C/"
  ],
  "posts": [
   {
@@ -7253,13 +7253,25 @@
   {
    "url": "https://dailysangram.com/economy/stock-market/bSPzmjikYc79/",
    "time": "2026-12-16T09:41:27.064117+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/ORIeZ8N64COz/",
+   "time": "2026-12-16T09:50:46.262847+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/asia/middle-east/g6DY4awbsn5Q/",
+   "time": "2026-12-16T09:51:00.536971+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/stock-market/VmcFucKUcM8e/",
+   "time": "2026-12-16T09:51:12.290554+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/stock-market/z1qqfHFX6k9I/",
+   "time": "2026-12-16T09:51:23.537373+00:00"
   }
  ],
  "titles": [
-  "বিনিয়োগকারীদের সেবা সহজ করতে সরকারি সংস্থাগুলোর সমন্বয়ের উদ্যোগ - MZamin",
-  "রপ্তানি সম্প্রসারণে চীনা ভাষা ও এআই প্রশিক্ষণে গুরুত্ব দিচ্ছে ইপিবি - MZamin",
-  "গিয়াস কাদেরের বাড়িতে হামলা ঘটনায় ১১ এমপির প্রতিবাদ - MZamin",
-  "নৈরাজ্য-নাশকতা ঠেকাতে রাজপথে থাকার ঘোষণা শওকত সরকারের",
   "ঝিনাইদহে ঝুঁকিপূর্ণ ভবনে আতঙ্ক নিয়ে পাঠদান, মৃত্যুঝুঁকিতে ১৫৫ শিশু",
   "ঝিনাইদহে ৪ কোটি ৭৫ লাখ টাকার ইয়াবা তৈরির কাঁচামালসহ আটক ২",
   "চীনের বিশ্ববিদ্যালয়ের সঙ্গে শান্ত-মারিয়ামের সমঝোতা স্মারক - MZamin",
@@ -7555,7 +7567,11 @@
   "একাকী বাসিন্দাদের জন্য ঘণ্টায় ৪ ডলারের কাজের সহায়তাকর্মী দিচ্ছে দক্ষিণ কোরিয়া",
   "তারুণ্যের উচ্ছ্বাস : মাদ্রিদে বিশ্বসেরারা",
   "আর্জেন্টিনার আচরণ ছিল জঘন্য: জো হার্ট",
-  "শেয়ারবাজারে ব্যাপক দরপতন"
+  "শেয়ারবাজারে ব্যাপক দরপতন",
+  "৩০ সালের বিশ্বকাপ কোথায়, সরাসরি কয়টি দেশ খেলবে?",
+  "রিয়াদকে লক্ষ্য করে একের পর এক ক্ষেপণাস্ত্র-ড্রোন নিক্ষেপ",
+  "শেয়ারবাজারে বড় উত্থান",
+  "দর বাড়লেও পুঁজিবাজারে পতন অব্যাহত"
  ],
  "seeded": [
   "dailysangram",
