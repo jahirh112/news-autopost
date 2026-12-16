@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/WohOD0VPqOYm/",
-  "https://dailysangram.com/international/europe/6YtWa0SR1BFG/",
-  "https://dailysangram.com/sports/football/eF9xVTM6QKsr/",
-  "https://dailysangram.com/economy/banking-insurance/ssk3rQn2GbJU/",
-  "https://dailysangram.com/bangladesh/politics/ClZSk6IFrIx1/",
   "https://dailysangram.com/international/europe/dnyJC5pDjitH/",
   "https://dailysangram.com/sports/football/2uCtS03cfJ9P/",
   "https://dailysangram.com/economy/banking-insurance/1xnHYmNwSHyV/",
@@ -2999,7 +2994,12 @@
   "https://dailysangram.com/sports/football/DSoZcZwFfuSe/",
   "https://www.mzamin.com/article/70669",
   "https://dailysangram.com/international/europe/EtzEmxQoidGm/",
-  "https://dailysangram.com/bangladesh/country-news/TTkWLr3jMfCAEIof/"
+  "https://dailysangram.com/bangladesh/country-news/TTkWLr3jMfCAEIof/",
+  "https://dailysangram.com/bangladesh/crime/NJgZG97MfpMnEvLM/",
+  "https://dailysangram.com/bangladesh/country-news/sbQm0DkW1KK4GTUF/",
+  "https://dailysangram.com/sports/football/E05fVQwSC0sw/",
+  "https://www.mzamin.com/article/70670",
+  "https://dailysangram.com/bangladesh/education-campus/RJNcrNiITWRvsaL6/"
  ],
  "posts": [
   {
@@ -7321,13 +7321,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/TTkWLr3jMfCAEIof/",
    "time": "2026-12-16T11:11:13.452743+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/NJgZG97MfpMnEvLM/",
+   "time": "2026-12-16T11:20:39.980757+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/sbQm0DkW1KK4GTUF/",
+   "time": "2026-12-16T11:20:57.538813+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/E05fVQwSC0sw/",
+   "time": "2026-12-16T11:21:09.919951+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70670",
+   "time": "2026-12-16T11:21:20.839459+00:00"
   }
  ],
  "titles": [
-  "মইজ্জারটেক-কালারপোলে অর্ধশতাধিক অবৈধ স্থাপনা উচ্ছেদ - MZamin",
-  "‘দক্ষিণ আফ্রিকা বিপর্যয়’ নেপথ্যে কী! - MZamin",
-  "যশোরের কিশোর সন্ত্রাসীদের গ্যাং লিডার অনিন্দ্য আটক - MZamin",
-  "প্রতিপক্ষ জানতে অপেক্ষা বাড়লো বাংলাদেশের - MZamin",
   "আন্তর্জাতিক যোগাযোগে সহযোগিতা বাড়াতে ৪ প্রসিকিউটরকে নতুন দায়িত্ব - MZamin",
   "সোনাদিয়ায় সমুদ্রে নিখোঁজ বিশ্ববিদ্যালয় শিক্ষার্থীর লাশ উদ্ধার - MZamin",
   "শোক পালন করবে বাফুফেও - MZamin",
@@ -7623,7 +7635,11 @@
   "পর্তুগাল দল থেকে ‘নিষিদ্ধ’ রোনালদো",
   "একাত্তরের বিজয় মুক্তিযোদ্ধাদের রক্তে কেনা, ভারতের দান নয়: রাশেদ প্রধান - MZamin",
   "ফ্রান্সজুড়ে বিক্ষোভ স্কুল বন্ধের নির্দেশ",
-  "দিনাজপুরে জেলা প্রশাসন আয়োজিত বিজয় দিবসের অনুষ্ঠানে বিশৃংখলা"
+  "দিনাজপুরে জেলা প্রশাসন আয়োজিত বিজয় দিবসের অনুষ্ঠানে বিশৃংখলা",
+  "খোকসা জামায়াতের বিজয় র‍্যালিতে বিএনপি নেতার বিরুদ্ধে বিশৃঙ্খলার অভিযোগ",
+  "ঝিনাইদহে কৃষকদের ছায়ার ঠিকানা ৩০ টাকার সেই আমগাছ",
+  "বিদায়ী ভাষণে আবেগাপ্লুত মেসি",
+  "নেপালের মঞ্চে আলো ছড়াচ্ছে বাংলাদেশের ‘স্টুডিও জেড’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
