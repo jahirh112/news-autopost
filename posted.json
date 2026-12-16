@@ -2985,7 +2985,11 @@
   "https://www.mzamin.com/article/70634",
   "https://www.mzamin.com/article/70633",
   "https://www.mzamin.com/article/70636",
-  "https://www.mzamin.com/article/70635"
+  "https://www.mzamin.com/article/70635",
+  "https://dailysangram.com/bangladesh/country-news/NokLsPOp7i4k/",
+  "https://dailysangram.com/bangladesh/country-news/AWFQLfLcQ8n6/",
+  "https://dailysangram.com/bangladesh/country-news/HI1Aj14wguMg/",
+  "https://dailysangram.com/bangladesh/country-news/0m7smP65UnKF/"
  ],
  "posts": [
   {
@@ -6987,13 +6991,25 @@
   {
    "url": "https://www.mzamin.com/article/70636",
    "time": "2026-12-16T04:40:32.466937+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/NokLsPOp7i4k/",
+   "time": "2026-12-16T05:00:52.101918+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/AWFQLfLcQ8n6/",
+   "time": "2026-12-16T05:01:07.575588+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/HI1Aj14wguMg/",
+   "time": "2026-12-16T05:01:21.501014+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/0m7smP65UnKF/",
+   "time": "2026-12-16T05:01:34.152185+00:00"
   }
  ],
  "titles": [
-  "রাউজানে বিএনপি’র এমপি গিয়াস উদ্দিন কাদের চৌধুরীর বাড়িতে গুলিবর্ষণ - MZamin",
-  "ট্রাম্পের ব্যক্তিগত রিসোর্টে জি-২০ সম্মেলন, কী পরিকল্পনা করছেন তিনি? - MZamin",
-  "শহীদ বুদ্ধিজীবী দিবসে কেডিএ’র শ্রদ্ধা",
-  "ভারতের ব্যাংকে রাখা টাকা কি নিরাপদ, চিন্তায় গ্রাহকরা! - MZamin",
   "জিয়াউর রহমান ও খালেদা জিয়ার সমাধিতে মালদ্বীপের প্রেসিডেন্টের শ্রদ্ধা নিবেদন - MZamin",
   "মুছে ফেলা হচ্ছে বামপন্থী মতাদর্শ ও দার্শনিক, চিন্তাবিদদের নাম - MZamin",
   "‘ফিল্ডিং দলকে পিছিয়ে দিয়েছে’, লিটনের স্বীকারোক্তি - MZamin",
@@ -7289,7 +7305,11 @@
   "জিম্মিদের নিঃশর্ত মুক্তি না দিলে পরিণতি হবে ভয়াবহ: স্বরাষ্ট্রমন্ত্রী - MZamin",
   "বেলুচিস্তানে রক্তক্ষয়ী সংঘর্ষ, বেসামরিক নাগরিকসহ নিহত ১১",
   "বিজয় দিবসে মোদির বিনম্র শ্রদ্ধা - MZamin",
-  "দেশপ্রেম মানে শুধু বড় বড় কথা বলা কিংবা স্লোগান দেওয়া নয় - MZamin"
+  "দেশপ্রেম মানে শুধু বড় বড় কথা বলা কিংবা স্লোগান দেওয়া নয় - MZamin",
+  "কালিয়াকৈরে তিন দিনে তিন বাসে আগুন",
+  "খুলনায় মাদক বিরোধে কলেজছাত্র গুলিবিদ্ধ",
+  "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন হত্যা মামলায় রিমান্ডে",
+  "কুমারখালীতে বেনাপোল এক্সপ্রেসের ধাক্কায় কৃষক নিহত"
  ],
  "seeded": [
   "dailysangram",
