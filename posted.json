@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/sports/football/DSoZcZwFfuSe/",
-  "https://dailysangram.com/economy/markets/PqAbEZR2dVeI/",
   "https://dailysangram.com/bangladesh/politics/6sU4QJjE6myb3CBJ/",
   "https://dailysangram.com/international/europe/EtzEmxQoidGm/",
   "https://dailysangram.com/sports/football/E05fVQwSC0sw/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/country-news/K5enTvOVOx3oNY0p/",
   "https://dailysangram.com/sports/football/50Ak2cOLdbTC/",
   "https://dailysangram.com/bangladesh/country-news/DvEWlgjGsB7Rk7qr/",
-  "https://dailysangram.com/bangladesh/politics/wVzVt9AtEmMJ9MvF/"
+  "https://dailysangram.com/bangladesh/politics/wVzVt9AtEmMJ9MvF/",
+  "https://www.mzamin.com/article/70668",
+  "https://dailysangram.com/international/europe/xHG28B9eXK0P/"
  ],
  "posts": [
   {
@@ -7297,11 +7297,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/DvEWlgjGsB7Rk7qr/",
    "time": "2026-12-16T10:41:03.619736+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70668",
+   "time": "2026-12-16T10:50:38.260009+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/europe/xHG28B9eXK0P/",
+   "time": "2026-12-16T10:50:57.274050+00:00"
   }
  ],
  "titles": [
-  "মালদ্বীপের সঙ্গে বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর",
-  "গঙ্গা চুক্তি না করলে ভারতও বিপদে পড়বে  --পানিসম্পদমন্ত্রী",
   "কেএনএফের হাতে জিম্মি ৩ বাংলাদেশির মুক্তি চেয়েছে রেডক্রস - MZamin",
   "ধ্বংসস্তূপ থেকে ঘুরে দাঁড়াতে পারেনি  বাংলাদেশ বেতার খুলনা কেন্দ্র",
   "জামিন আবেদন ৩০২ ধারা না থাকায় বিচারকসহ ৪ জনকে ব্যাখ্যা দেয়ার নির্দেশ হাইকোর্টের",
@@ -7599,7 +7605,9 @@
   "ইতিহাস গড়ে টানা তৃতীয়বার বর্ষসেরা মেসি - MZamin",
   "আর্জেন্টিনার হারের শোক সইতে না পেরে দুজনের মৃত্যু",
   "২১ বছরের অপেক্ষা ভাঙার মিশনে গোলশূন্য প্রথমার্ধ",
-  "শ্রীপুরে জামায়াতে ইসলামীর বিজয় দিবসের র‍্যালি ও সমাবেশ অনুষ্ঠিত"
+  "শ্রীপুরে জামায়াতে ইসলামীর বিজয় দিবসের র‍্যালি ও সমাবেশ অনুষ্ঠিত",
+  "নরসিংদীতে সরকারী খাল দখলের অভিযোগ নিয়ে বিতর্ক - MZamin",
+  "কপ-৩১ সম্মেলনে বিশ্বনেতাদের সঙ্গে প্রধানমন্ত্রী তারেক রহমানের শুভেচ্ছা বিনিময়"
  ],
  "seeded": [
   "dailysangram",
