@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/ldtAAFytBfxq/",
-  "https://dailysangram.com/bangladesh/country-news/vFzmu7K35jhh/",
   "https://www.mzamin.com/article/65319",
   "https://www.mzamin.com/article/65312",
   "https://www.mzamin.com/article/65323",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70974",
   "https://dailysangram.com/international/XzHKDOProzgEw5qQ/",
   "https://www.mzamin.com/article/70975",
-  "https://www.mzamin.com/article/70976"
+  "https://www.mzamin.com/article/70976",
+  "https://dailysangram.com/bangladesh/country-news/McCDs16p8any1eRJ/",
+  "https://www.mzamin.com/article/70977"
  ],
  "posts": [
   {
@@ -7925,10 +7925,13 @@
   {
    "url": "https://www.mzamin.com/article/70976",
    "time": "2026-12-17T06:10:55.157070+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/McCDs16p8any1eRJ/",
+   "time": "2026-12-17T06:20:50.789072+00:00"
   }
  ],
  "titles": [
-  "বিদ্যুৎ-পানির সংকটে অসহায় পরিবারের পাশে জামায়াতের এমপি",
   "ইসরাইলে প্রথম রাষ্ট্রদূত নিয়োগ দিল মরক্কো - MZamin",
   "নেতাকর্মীদের সংযত থাকার আহ্বান প্রধানমন্ত্রীর",
   "খুলনায় ছুরিকাঘাতে ফার্মেসি মালিক নিহত",
@@ -8227,7 +8230,8 @@
   "বেনাপোল চেকপোস্টে বাড়ানো হচ্ছে নিরাপত্তা, সতর্ক অবস্থানে বিজিবি - MZamin",
   "হরমুজ প্রণালিতে তেলবাহী ৪ ট্যাংকারে আগুন",
   "দুর্নীতিমুক্ত ও জনআস্থার বিচার ব্যবস্থা গড়ে তোলার আহ্বান আইনমন্ত্রীর - MZamin",
-  "সৌদির বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত, ইরান যুদ্ধের অবসান চায় চীন - MZamin"
+  "সৌদির বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত, ইরান যুদ্ধের অবসান চায় চীন - MZamin",
+  "গুরুদাসপুরে এমপির ভাইয়ের স্কুলকে প্রথম ঘোষণা, শিক্ষার্থীদের ‘ভুয়া ভুয়া’ স্লোগান"
  ],
  "seeded": [
   "dailysangram",
