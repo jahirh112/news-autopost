@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65226",
-  "https://www.mzamin.com/article/65235",
-  "https://www.mzamin.com/article/65279",
-  "https://www.mzamin.com/article/65202",
   "https://www.mzamin.com/article/63559",
   "https://www.mzamin.com/article/65224",
   "https://www.mzamin.com/article/65223",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/71009",
   "https://dailysangram.com/bangladesh/national/0L1s2b8ZzFIMfPlx/",
   "https://dailysangram.com/bangladesh/country-news/9nIXLHcw7sgPXGZl/",
-  "https://dailysangram.com/bangladesh/country-news/vhOOLFosFa9hj1Hb/"
+  "https://dailysangram.com/bangladesh/country-news/vhOOLFosFa9hj1Hb/",
+  "https://dailysangram.com/bangladesh/country-news/5oNo6oPSqVuuJhkz/",
+  "https://www.mzamin.com/article/71014",
+  "https://www.mzamin.com/article/71016",
+  "https://www.mzamin.com/article/71015"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/f3D9b23cVKXKq9zT/",
-   "time": "2026-12-10T14:31:11.531705+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/JuLmANtHGGBH2G3e/",
    "time": "2026-12-10T14:31:58.704215+00:00"
@@ -8145,13 +8141,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/vhOOLFosFa9hj1Hb/",
    "time": "2026-12-17T14:21:01.079718+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/5oNo6oPSqVuuJhkz/",
+   "time": "2026-12-17T14:30:49.673514+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71014",
+   "time": "2026-12-17T14:30:58.934868+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71016",
+   "time": "2026-12-17T14:31:10.411029+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71015",
+   "time": "2026-12-17T14:31:21.782331+00:00"
   }
  ],
  "titles": [
-  "নতুন বছরের শুরুতেই হতে পারে জিয়াউলের গুম-খুনের মামলার রায়",
-  "পঞ্চগড়ে এনসিপি নেতা সারজিস আলমের বাড়িতে আগুন",
-  "বিজয়ের ৫৫ আক্ষেপ ঘুচিয়ে অর্জনের হাতছানি - MZamin",
-  "উষ্ণ সম্পর্কের বার্তা দিয়ে গেলেন মুইজ্জু - MZamin",
   "শেষ সময়ে চূড়ান্ত তালিকায় ৪ টাইগার ক্রিকেটার - MZamin",
   "জাতীয় স্মৃতিসৌধে প্রেসিডেন্ট ও প্রধানমন্ত্রীর শ্রদ্ধা - MZamin",
   "মুক্তিযোদ্ধা হিসেবে স্বীকৃতি পেতে নতুন আবেদন ২৫ হাজার - MZamin",
@@ -8447,7 +8455,11 @@
   "মালদ্বীপের সঙ্গে রাজনৈতিক বিষয়ে গুরুত্বপূর্ণ সিদ্ধান্ত হয়েছে: হুমায়ুন কবির - MZamin",
   "৮ লাখ টাকার পুরস্কার নিয়ে আগামীকাল ফার্মগেটে শুরু ছাত্রশিবিরের ‘আল-বিরুনি সায়েন্স ফেস্ট’",
   "খোকসার সাবেক কাউন্সিলর ইমরান ডিবি পুলিশের হাতে গ্রেপ্তার",
-  "কাগজের স্তূপের আড়ালে ২০২৭ সালের পাঠ্যবই, শ্রীপুরে পেপার মিলে জব্দ"
+  "কাগজের স্তূপের আড়ালে ২০২৭ সালের পাঠ্যবই, শ্রীপুরে পেপার মিলে জব্দ",
+  "টাঙ্গাইলের দেলদুয়ারে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ, প্রতিবাদে মিছিল-সমাবেশ",
+  "ইআরএফ বেস্ট রিপোর্টিং অ্যাওয়ার্ড পেলেন গিয়াস উদ্দিন - MZamin",
+  "বিজিবির আপত্তিতে ভরাট - MZamin",
+  "নিউ ইয়র্কে যুক্তরাষ্ট্র বিএনপির উদ্যোগে বিজয় দিবস উদযাপন - MZamin"
  ],
  "seeded": [
   "dailysangram",
