@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/hrHvc4Bb65gUcCuH/",
   "https://dailysangram.com/bangladesh/politics/67hC37e8HOSsYq5L/",
   "https://dailysangram.com/bangladesh/politics/dM5TDjKGrxMDlFdj/",
   "https://dailysangram.com/bangladesh/country-news/qtePNY9VrVkH/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/capital/AYUT5THoj2AUA0k3/",
   "https://www.mzamin.com/article/70959",
   "https://www.mzamin.com/article/70958",
-  "https://www.mzamin.com/article/70960"
+  "https://www.mzamin.com/article/70960",
+  "https://www.mzamin.com/article/70961"
  ],
  "posts": [
   {
@@ -7857,10 +7857,13 @@
   {
    "url": "https://www.mzamin.com/article/70958",
    "time": "2026-12-16T18:41:51.618668+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70961",
+   "time": "2026-12-17T03:10:30.698038+00:00"
   }
  ],
  "titles": [
-  "মনোনয়নপত্র প্রত্যাহার তাসমিয়ার, নতুন সভাপতি পেতে যাচ্ছে জাগপা - MZamin",
   "সংসদের পঞ্চম অধিবেশন বসছে ৪ঠা জানুয়ারি - MZamin",
   "খুলনায় মুখোশধারীদের ফাঁকা গুলি, আতঙ্কে এলাকাবাসী",
   "আইসিসি র‌্যাঙ্কিংয়ে এগোলেন জ্যোতি-নাহিদা - MZamin",
@@ -8159,7 +8162,8 @@
   "পঞ্চগড়ে তাপমাত্রা ৭ দশমিক ২ - MZamin",
   "স্বাধীনতা-সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ থাকার আহ্বান ছাত্রশিবিরের",
   "ঋণ, চাপ আর ক্ষোভ থেকেই পিয়াসকে হত্যা করে সাজ্জাদ: তদন্ত কর্মকর্তা - MZamin",
-  "যে কারণে বাড়ছে কোটিপতি অ্যাকাউন্টের সংখ্যা - MZamin"
+  "যে কারণে বাড়ছে কোটিপতি অ্যাকাউন্টের সংখ্যা - MZamin",
+  "কেএনএফের বিরুদ্ধে ৩০ মামলা, তদন্ত শেষ মাত্র চারটির - MZamin"
  ],
  "seeded": [
   "dailysangram",
