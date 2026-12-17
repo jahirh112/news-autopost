@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65231",
   "https://www.mzamin.com/article/65242",
   "https://www.mzamin.com/article/65295",
   "https://www.mzamin.com/article/65206",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/national/z1v0qp8RLauwtcnY/",
   "https://dailysangram.com/bangladesh/politics/LsJyX0Jxhgj4fOoz/",
   "https://dailysangram.com/bangladesh/crime/hIpgDVzd0AgsueQ2/",
-  "https://www.mzamin.com/article/71000"
+  "https://www.mzamin.com/article/71000",
+  "https://www.mzamin.com/article/71001"
  ],
  "posts": [
   {
@@ -8077,10 +8077,13 @@
   {
    "url": "https://www.mzamin.com/article/71000",
    "time": "2026-12-17T12:20:57.782080+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71001",
+   "time": "2026-12-17T12:30:43.895706+00:00"
   }
  ],
  "titles": [
-  "নবীগঞ্জে দু’পক্ষের সংঘর্ষের ঘটনায় নিহতের সংখ্যা ২ - MZamin",
   "ওয়ান্ডারার্সের জালে পুলিশের গোল উৎসব - MZamin",
   "সীতাকুণ্ডে রাস্তা নিয়ে বিরোধ হামলায় নারী ও শিশুসহ আহত ১১ - MZamin",
   "কিশোরগঞ্জে হাসপাতাল থেকে নবজাতক চুরি - MZamin",
@@ -8379,7 +8382,8 @@
   "‘জাল বিছানো আছে, দ্রুত বোয়াল ধরা পড়বে’ - MZamin",
   "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ",
   "নাটোর জেলা নির্বাচন অফিসে ‘জয় বাংলা’ স্লোগান দিয়ে অগ্নিসংযোগ করেছে পৌর স্বেচ্ছাসেবক লীগ",
-  "রিশাদের ১ উইকেটের দিন পারলো না হোবার্ট - MZamin"
+  "রিশাদের ১ উইকেটের দিন পারলো না হোবার্ট - MZamin",
+  "একদিনে ডেঙ্গুতে আরও ৩ মৃত্যু - MZamin"
  ],
  "seeded": [
   "dailysangram",
