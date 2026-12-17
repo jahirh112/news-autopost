@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64996",
-  "https://www.mzamin.com/article/65265",
-  "https://www.mzamin.com/article/65249",
   "https://www.mzamin.com/article/65318",
   "https://www.mzamin.com/article/65314",
   "https://www.mzamin.com/article/64878",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/70982",
   "https://www.mzamin.com/article/70983",
   "https://dailysangram.com/bangladesh/country-news/KKMr8CFDGDe6iDqz/",
-  "https://dailysangram.com/international/B3CiAEbCabcsqSPy/"
+  "https://dailysangram.com/international/B3CiAEbCabcsqSPy/",
+  "https://dailysangram.com/bangladesh/country-news/RjpQpTIh4iuZSydg/",
+  "https://www.mzamin.com/article/70984",
+  "https://dailysangram.com/bangladesh/country-news/h9MY4QoRPjIOE2yG/"
  ],
  "posts": [
   {
@@ -7957,11 +7957,17 @@
   {
    "url": "https://dailysangram.com/international/B3CiAEbCabcsqSPy/",
    "time": "2026-12-17T08:00:48.764892+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/RjpQpTIh4iuZSydg/",
+   "time": "2026-12-17T08:10:43.184171+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70984",
+   "time": "2026-12-17T08:11:00.717235+00:00"
   }
  ],
  "titles": [
-  "বাউবির নতুন ভিসি অধ্যাপক মেজবাহ্-উল-ইসলাম",
-  "পরিবেশবান্ধব ক্যাম্পাস গড়তে এআইইউবি ও এনভোলিডের সমঝোতা স্মারক স্বাক্ষর - MZamin",
   "রাজনৈতিক উত্তাপ গায়ে লাগাতে চাই না: সিইসি",
   "বিনিয়োগকারীদের সেবা দিতে ‘ওয়ান টিম অ্যাপ্রোচ’ চায় ইনভেস্ট বাংলাদেশ - MZamin",
   "নাগরপুরে শীতার্ত মানুষের পাশে ডা. এম. এ. মান্নান, তিন দিনব্যাপী শীতবস্ত্র বিতরণ",
@@ -8259,7 +8265,9 @@
   "সমন্বিত পল্লী উন্নয়নকে দেশের উন্নয়ন কার্যক্রমের কেন্দ্রবিন্দুতে রাখতে হবে: প্রেসিডেন্ট - MZamin",
   "নাহিদ রানার জন্য রেকর্ড দাম হাঁকানোর কারণ জানালেন রাজস্থান কোচ - MZamin",
   "সুখবরের’ মাইকিং আর রাতভর পিকনিকের গান বাজনায় অতিষ্ঠ ভূরুঙ্গামারীর মানুষ",
-  "১০০ কোটি ডলার জরিমানা দিয়ে মামলা নিষ্পত্তি করছে গুগল"
+  "১০০ কোটি ডলার জরিমানা দিয়ে মামলা নিষ্পত্তি করছে গুগল",
+  "ঝিনাইদহে বিজয়ের গান নিয়ে পথে পথে মেসেজ কালচারাল একাডেমি",
+  "দীর্ঘ অপেক্ষার পর সিরাজের উইকেট, স্বস্তি ভারতীয় শিবিরে - MZamin"
  ],
  "seeded": [
   "dailysangram",
