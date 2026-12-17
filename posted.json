@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65212",
-  "https://www.mzamin.com/article/64253",
   "https://www.mzamin.com/article/65234",
   "https://www.mzamin.com/article/65244",
   "https://www.mzamin.com/article/65299",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/b4OZQXbvKKcNbA37/",
   "https://dailysangram.com/bangladesh/country-news/YIpqe7qBs5I3HXrq/",
   "https://www.mzamin.com/article/70996",
-  "https://dailysangram.com/bangladesh/country-news/g4aIyVsjjx1NJKgN/"
+  "https://dailysangram.com/bangladesh/country-news/g4aIyVsjjx1NJKgN/",
+  "https://dailysangram.com/bangladesh/national/3xJpQuRDQ6wURvo9/",
+  "https://www.mzamin.com/article/70997"
  ],
  "posts": [
   {
@@ -8033,11 +8033,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/g4aIyVsjjx1NJKgN/",
    "time": "2026-12-17T11:11:01.935557+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/3xJpQuRDQ6wURvo9/",
+   "time": "2026-12-17T11:20:37.620461+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70997",
+   "time": "2026-12-17T11:20:48.674996+00:00"
   }
  ],
  "titles": [
-  "কুমিল্লায় ডিবির ওপর হামলা চালিয়ে ‘হুন্ডি সুমন’কে ছিনিয়ে নিল যুবদল নেতা - MZamin",
-  "মেজর জিয়াউর রহমানের নেতৃত্বে সিলেট বিজয়ের গল্প শোনালেন স্পিকার - MZamin",
   "নোয়াখালীতে অপহৃত বিএনপি নেতার রক্ত মাখা শার্ট-প্যান্ট উদ্ধার - MZamin",
   "ট্রটের সামনে ‘একই’ চ্যালেঞ্জ রেখে সিমন্সের বিদায় - MZamin",
   "আইসিসি’র মাসসেরা হৃদয় - MZamin",
@@ -8335,7 +8341,9 @@
   "ঝিনাইদহে বেতনা নদী দখল করে পুকুর, ব্যক্তির নামে রেকর্ড ৩০ কিলোমিটার নদীর জমি!",
   "ঝিনাইদহে নাশকতা মামলায় গ্রেপ্তার সাবেক আওয়ামী লীগ নেতা নিলু এখন বিএনপির চেয়ারম্যান প্রার্থী",
   "ইনফান্তিনোর চতুর্থ মেয়াদে ব্রাজিলের সমর্থন - MZamin",
-  "বীর পুলিশ মুক্তিযোদ্ধা ও পরিবারের সদস্যদের সংবর্ধনা দিল জিএমপি"
+  "বীর পুলিশ মুক্তিযোদ্ধা ও পরিবারের সদস্যদের সংবর্ধনা দিল জিএমপি",
+  "মজুরি কাঠামোর অসংগতি সংশোধনসহ ৬ দফা দাবি গার্মেন্টস শ্রমিক উন্নয়ন মঞ্চের",
+  "শেষ মূহুর্তে কেন এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে ভেটো দিলেন ট্রাম্প? - MZamin"
  ],
  "seeded": [
   "dailysangram",
