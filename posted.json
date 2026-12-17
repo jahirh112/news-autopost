@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65220",
-  "https://www.mzamin.com/article/64958",
-  "https://www.mzamin.com/article/65007",
-  "https://www.mzamin.com/article/63218",
   "https://www.mzamin.com/article/65215",
   "https://www.mzamin.com/article/65214",
   "https://www.mzamin.com/article/64950",
@@ -2999,29 +2995,13 @@
   "https://www.mzamin.com/article/71290",
   "https://dailysangram.com/bangladesh/capital/oIZDd9MPkx6F2YC4/",
   "https://www.mzamin.com/article/71299",
-  "https://dailysangram.com/economy/tWRIxgkgVSepBjdK/"
+  "https://dailysangram.com/economy/tWRIxgkgVSepBjdK/",
+  "https://dailysangram.com/bangladesh/country-news/zjeaDsvqiltig54p/",
+  "https://dailysangram.com/bangladesh/capital/IIaZIfdNQIKsPVFL/",
+  "https://www.mzamin.com/article/71302",
+  "https://dailysangram.com/bangladesh/court/ksfjQABUH0dXVjB1/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69005",
-   "time": "2026-12-10T16:22:16.734688+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68708",
-   "time": "2026-12-10T16:23:00.805303+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68662",
-   "time": "2026-12-10T16:25:15.950378+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68705",
-   "time": "2026-12-10T16:26:12.627744+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67925",
-   "time": "2026-12-10T16:31:22.938586+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/68661",
    "time": "2026-12-10T16:32:12.552952+00:00"
@@ -7925,12 +7905,21 @@
   {
    "url": "https://www.mzamin.com/article/71299",
    "time": "2026-12-17T16:21:06.094540+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/zjeaDsvqiltig54p/",
+   "time": "2026-12-17T16:30:57.277235+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/IIaZIfdNQIKsPVFL/",
+   "time": "2026-12-17T16:31:12.394299+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71302",
+   "time": "2026-12-17T16:31:24.345954+00:00"
   }
  ],
  "titles": [
-  "কুমারখালীতে বেনাপোল এক্সপ্রেসের ধাক্কায় কৃষক নিহত",
-  "মসজিদে হামলার পর ইসলামবিদ্বেষ, যুক্তরাষ্ট্রে আইনপ্রণেতাদের প্রতিবাদ, বিচার দাবি - MZamin",
-  "পটুয়াখালীতে জেলা প্রশাসনের মহান বিজয় দিবস উদযাপন",
   "শুধু অস্ত্র নয়, জ্ঞান-বিজ্ঞানই হবে দেশের সক্ষমতার অন্যতম প্রধান ভিত্তি: প্রধানমন্ত্রী - MZamin",
   "বিজয় দিবসের কনসার্টে কারা গাইছেন, কোথায় কখন? - MZamin",
   "জবির প্রধান ফটকে গোলাম আজমের ব্যঙ্গচিত্র ও পাকিস্তানের পতাকা আঁকলেন শিক্ষার্থীরা - MZamin",
@@ -8227,7 +8216,10 @@
   "জাজিরায় থানা ঘেরাও কর্মসূচি ঘিরে যৌথবাহিনীর সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গুলিবর্ষণ - MZamin",
   "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে বিজয় দিবস উদযাপন, ছায়ানটের ব্যতিক্রমী আয়োজন - MZamin",
   "ঢাকার পরিচ্ছন্নতায় ৮ নির্দেশনা প্রধানমন্ত্রীর",
-  "মৃত্যুদণ্ড কার্যকর হওয়া দুই বাংলাদেশির দাফন সম্পন্ন করেছে সৌদি কর্তৃপক্ষ - MZamin"
+  "মৃত্যুদণ্ড কার্যকর হওয়া দুই বাংলাদেশির দাফন সম্পন্ন করেছে সৌদি কর্তৃপক্ষ - MZamin",
+  "নীলফামারী সীমান্তে খনন করা খাল ভরাট করল বিএসএফ",
+  "স্থানীয় সরকার নির্বাচন দলীয় প্রভাবমুক্ত না হলে রাজনৈতিক মেরুকরণ আরও তীব্র হবে",
+  "ঢাকেশ্বরী মন্দিরসহ তিন স্থানে পেট্রলবোমা হামলার চেষ্টা, পাত্তি হৃদয় গ্রেপ্তার - MZamin"
  ],
  "seeded": [
   "dailysangram",
