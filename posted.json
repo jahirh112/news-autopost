@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65228",
   "https://www.mzamin.com/article/65238",
   "https://www.mzamin.com/article/65285",
   "https://www.mzamin.com/article/65204",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/71003",
   "https://dailysangram.com/bangladesh/country-news/nGKOZ0asLtQAvffp/",
   "https://dailysangram.com/bangladesh/education-campus/se3PpBLMfEkNOW7i/",
-  "https://www.mzamin.com/article/71005"
+  "https://www.mzamin.com/article/71005",
+  "https://dailysangram.com/bangladesh/national/WLNhpQIjTLPGagPT/"
  ],
  "posts": [
   {
@@ -8109,10 +8109,13 @@
   {
    "url": "https://www.mzamin.com/article/71005",
    "time": "2026-12-17T13:11:22.467125+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/WLNhpQIjTLPGagPT/",
+   "time": "2026-12-17T13:20:41.020226+00:00"
   }
  ],
  "titles": [
-  "হেফাজত আমীরকে দেখতে হাসপাতালে ধর্মমন্ত্রী - MZamin",
   "কিশোরগঞ্জে ৫ দিনব্যাপী ‘নিওলিথ বইমেলা’ উদ্বোধন - MZamin",
   "সিলেট এমসি ও সরকারি কলেজের ৯০ জন কৃতী শিক্ষার্থীকে বৃত্তি প্রদান - MZamin",
   "সিলেট জেলা আইনজীবী সমিতির নির্বাচনে ৪৪ প্রার্থীর মনোনয়ন বৈধ - MZamin",
@@ -8411,7 +8414,8 @@
   "পশ্চিমবঙ্গে খনিতে বিস্ফোরণ, ৮৪ ঘন্টা পর আরও ১৫টি মরদেহের খোঁজ, মোট মৃতের সংখ্যা ৩৩ - MZamin",
   "ঝিনাইদহে কৃষকনেতা মণিপীরের মৃত্যুবার্ষিকী পালিত",
   "১০ লাখ শিক্ষককে হুট করে জাতীয়করণ সম্ভব নয়: শিক্ষামন্ত্রী",
-  "শেখ হাসিনা না ফিরলেও সম্পত্তি বাজেয়াপ্তের আদেশ কার্যকরে বাধা নেই: চিফ প্রসিকিউটর - MZamin"
+  "শেখ হাসিনা না ফিরলেও সম্পত্তি বাজেয়াপ্তের আদেশ কার্যকরে বাধা নেই: চিফ প্রসিকিউটর - MZamin",
+  "বামপন্থীরা বাংলাদেশে শ্রমিক আন্দোলনকে শ্রমিকের মুক্তির জন্য গ্রহণ করেনি: গোলাম পরওয়ার"
  ],
  "seeded": [
   "dailysangram",
