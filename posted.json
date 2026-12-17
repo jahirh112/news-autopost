@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65243",
-  "https://www.mzamin.com/article/65296",
   "https://www.mzamin.com/article/65208",
   "https://www.mzamin.com/article/63901",
   "https://www.mzamin.com/article/65231",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70998",
   "https://dailysangram.com/bangladesh/education-campus/jnDzttcI3qR6i1Df/",
   "https://dailysangram.com/bangladesh/country-news/MMVBlt1oPWaF6BOW/",
-  "https://www.mzamin.com/article/70999"
+  "https://www.mzamin.com/article/70999",
+  "https://dailysangram.com/bangladesh/national/z1v0qp8RLauwtcnY/",
+  "https://dailysangram.com/bangladesh/politics/LsJyX0Jxhgj4fOoz/"
  ],
  "posts": [
   {
@@ -8065,10 +8065,13 @@
   {
    "url": "https://www.mzamin.com/article/70999",
    "time": "2026-12-17T12:01:08.284487+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/z1v0qp8RLauwtcnY/",
+   "time": "2026-12-17T12:10:46.373908+00:00"
   }
  ],
  "titles": [
-  "কুমিল্লায় ‘বিজয় কনসার্ট’ বন্ধের দাবি হেফাজত ও ৬ ইসলামী দলের - MZamin",
   "বিজয়-মোসাদ্দেককে নিয়ে ধোঁয়াশা - MZamin",
   "মুকসুদপুরে ককটেল বিস্ফোরণে দগ্ধ লালন কাজীর মৃত্যু - MZamin",
   "নবীগঞ্জে দু’পক্ষের সংঘর্ষের ঘটনায় নিহতের সংখ্যা ২ - MZamin",
@@ -8367,7 +8370,8 @@
   "৬৫ বছর পর অন্তর্বর্তী মহাসচিব নিয়োগের পথে জাতিসংঘ - MZamin",
   "নৈতিকতার উন্নয়ন হলেই রাষ্ট্রের উন্নয়ন সম্ভব: নিবরাস মাদরাসায় মাদরাসা শিক্ষা বোর্ডের রেজিস্ট্রার",
   "ভোলায় সাম্প্রদায়িক সম্প্রীতি রক্ষায় আলেম-ওলামা সমাবেশ",
-  "‘জাল বিছানো আছে, দ্রুত বোয়াল ধরা পড়বে’ - MZamin"
+  "‘জাল বিছানো আছে, দ্রুত বোয়াল ধরা পড়বে’ - MZamin",
+  "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ"
  ],
  "seeded": [
   "dailysangram",
