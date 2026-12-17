@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/education-campus/Ybo3MN377rjI2ffZ/",
-  "https://dailysangram.com/bangladesh/court/DuiFRrKAmt4EKUUR/",
   "https://dailysangram.com/bangladesh/crime/2q6W0F2MWUYKt5qn/",
   "https://dailysangram.com/bangladesh/crime/cfhDyLmmgBi6V9TV/",
   "https://dailysangram.com/bangladesh/accidents/tDqIWGDE98WeKqEi/",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70968",
   "https://www.mzamin.com/article/70971",
   "https://dailysangram.com/bangladesh/country-news/hMDBDbq9ZLFRIOlX/",
-  "https://www.mzamin.com/article/70970"
+  "https://www.mzamin.com/article/70970",
+  "https://dailysangram.com/bangladesh/country-news/R5PmyWAxf6YTAvhk/",
+  "https://dailysangram.com/bangladesh/country-news/GcvLK3uB1aRx1Hep/"
  ],
  "posts": [
   {
@@ -7897,10 +7897,13 @@
   {
    "url": "https://www.mzamin.com/article/70970",
    "time": "2026-12-17T05:01:06.494944+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/R5PmyWAxf6YTAvhk/",
+   "time": "2026-12-17T05:10:54.812628+00:00"
   }
  ],
  "titles": [
-  "মিরপুরের অনুশীলন যেন ‘মাছের বাজার’ - MZamin",
   "মানবাধিকার সুরক্ষা ও ফ্যাসিবাদের বিচারে ঐক্যবদ্ধ হওয়ার আহ্বান আইনমন্ত্রীর - MZamin",
   "ফরিদপুরে হেলিকপ্টার থেকে বোমাসদৃশ বস্তু পড়ার তথ্য সরকারের হাতে নেই",
   "ষড়যন্ত্রের বিরুদ্ধে রুখে দাঁড়ানোর আহ্বান - MZamin",
@@ -8199,7 +8202,8 @@
   "ঘনিষ্ঠ বন্ধুত্বের তথ্য গোপন, কানাডার প্রধানমন্ত্রীকে ১০০ ডলার জরিমানা - MZamin",
   "যুক্তরাষ্ট্রে ২০ কোটি ডলারের চুরি করা এনভিডিয়া চিপসহ দুই ভারতীয় গ্রেপ্তার - MZamin",
   "সাতক্ষীরা সীমান্তে নিরাপত্তায় থার্মাল ড্রোন ও সার্চলাইটে নিশ্ছিদ্র নজরদারি",
-  "ভারতের আসানসোলে খনি দুর্ঘটনায় প্রাণহানিতে শোক জানিয়ে হুমায়ুন কবিরের চিঠি - MZamin"
+  "ভারতের আসানসোলে খনি দুর্ঘটনায় প্রাণহানিতে শোক জানিয়ে হুমায়ুন কবিরের চিঠি - MZamin",
+  "গাজীপুরে যাত্রা শুরু করল গাজীপুর স্পেশালাইজড হাসপাতাল"
  ],
  "seeded": [
   "dailysangram",
