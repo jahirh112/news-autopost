@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64910",
-  "https://www.mzamin.com/article/64938",
-  "https://www.mzamin.com/article/62738",
-  "https://www.mzamin.com/article/64871",
-  "https://www.mzamin.com/article/65005",
-  "https://www.mzamin.com/article/64887",
-  "https://www.mzamin.com/article/64861",
-  "https://www.mzamin.com/article/62723",
-  "https://www.mzamin.com/article/64870",
-  "https://www.mzamin.com/article/65004",
-  "https://www.mzamin.com/article/64649",
-  "https://www.mzamin.com/article/64860",
   "https://www.mzamin.com/article/62475",
   "https://www.mzamin.com/article/64868",
   "https://www.mzamin.com/article/65003",
@@ -2999,53 +2987,21 @@
   "https://www.mzamin.com/article/71267",
   "https://www.mzamin.com/article/71266",
   "https://www.mzamin.com/article/71011",
-  "https://www.mzamin.com/article/71264"
+  "https://www.mzamin.com/article/71264",
+  "https://www.mzamin.com/article/71049",
+  "https://www.mzamin.com/article/71048",
+  "https://www.mzamin.com/article/71045",
+  "https://www.mzamin.com/article/71044",
+  "https://www.mzamin.com/article/71043",
+  "https://www.mzamin.com/article/71042",
+  "https://www.mzamin.com/article/71041",
+  "https://www.mzamin.com/article/71040",
+  "https://www.mzamin.com/article/71039",
+  "https://www.mzamin.com/article/71038",
+  "https://www.mzamin.com/article/71047",
+  "https://www.mzamin.com/article/71046"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/68976",
-   "time": "2026-12-10T18:23:53.160324+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68777",
-   "time": "2026-12-10T18:24:15.956713+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68975",
-   "time": "2026-12-10T18:26:02.928677+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69017",
-   "time": "2026-12-10T18:26:41.430521+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68787",
-   "time": "2026-12-10T18:27:20.891901+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69016",
-   "time": "2026-12-10T18:27:59.558964+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68786",
-   "time": "2026-12-10T18:30:42.603263+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69015",
-   "time": "2026-12-10T18:30:52.283503+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69014",
-   "time": "2026-12-10T18:31:03.387689+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69013",
-   "time": "2026-12-10T18:31:44.488194+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69012",
-   "time": "2026-12-10T18:32:26.010600+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69011",
    "time": "2026-12-10T18:33:08.151947+00:00"
@@ -7737,19 +7693,49 @@
   {
    "url": "https://www.mzamin.com/article/71050",
    "time": "2026-12-17T18:23:05.492508+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71049",
+   "time": "2026-12-17T18:30:39.838881+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71048",
+   "time": "2026-12-17T18:30:54.740127+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71045",
+   "time": "2026-12-17T18:31:06.530355+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71044",
+   "time": "2026-12-17T18:31:18.817400+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71043",
+   "time": "2026-12-17T18:31:30.972810+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71042",
+   "time": "2026-12-17T18:31:42.402995+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71041",
+   "time": "2026-12-17T18:31:58.041594+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71040",
+   "time": "2026-12-17T18:32:10.951767+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71039",
+   "time": "2026-12-17T18:32:26.573308+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71038",
+   "time": "2026-12-17T18:32:38.785257+00:00"
   }
  ],
  "titles": [
-  "ঠাকুরগাঁওয়ে একাত্তরে শহীদদের কবর জিয়ারত করল জামায়াত",
-  "আন্তঃবিশ্ববিদ্যালয় ক্রীড়ায় ছাত্রী ফুটবলে চ্যাম্পিয়ন জাতীয় বিশ্ববিদ্যালয়",
-  "এশিয়া কাপের সেমিফাইনালে বাংলাদেশ",
-  "বাসে হামলার ধাক্কা সামলে শেষ ষোলোয় বার্সেলোনা - MZamin",
-  "শীতের আমেজে জমজমাট উইন্টার ফিয়েস্তা - MZamin",
-  "ফেনীতে চলন্ত ট্রেনে নাশকতার চেষ্টা, পেট্রলবোমা-ককটেল উদ্ধার - MZamin",
-  "আমিরাতকে বিদায় করে সেমিতে বাংলাদেশ - MZamin",
-  "বুদ্ধিজীবী হত্যাকাণ্ডের নির্দেশ দিয়েছিল কারা: ইন্টারন্যাশনাল জ্যুরিস্টস কমিশনের তদন্ত কী বলে ? - MZamin",
-  "হ্যাটট্রিক করে ইতিহাস গড়লেন হাসান মাহমুদ",
-  "বাংলাদেশে বিনিয়োগ ও বাণিজ্য আরো বাড়াতে চায় সিঙ্গাপুর",
   "ইরানের ইউরেনিয়াম মজুত নিয়ে সহায়তার প্রস্তাব পুতিনের",
   "তারুণ্যের রাজনৈতিক দল এখন সময়ের দাবি --- সামান্তা শারমিন",
   "১৬ই ডিসেম্বর ভারতের কাছে আত্মসমর্পণ করে পাকিস্তান: শুভেন্দু অধিকারী - MZamin",
@@ -8039,7 +8025,17 @@
   "নেছারাবাদে ধর্ষণ মামলা ঘিরে নতুন উত্তাপ - MZamin",
   "শহীদদের ফুল দিয়ে জামায়াত ডাবল অপরাধ করেছে: ফজলুর রহমান - MZamin",
   "বন্ধুর মৃত্যুতে শোকবার্তা দিয়ে ফেসবুকে পোস্ট, ৭ ঘণ্টা পর সড়কে প্রাণ গেল তারও - MZamin",
-  "চিলাহাটি সীমান্তে বাঙ্কার খনন নিয়ে উত্তেজনা, বিজিবি’র বাধায় ভরাট - MZamin"
+  "চিলাহাটি সীমান্তে বাঙ্কার খনন নিয়ে উত্তেজনা, বিজিবি’র বাধায় ভরাট - MZamin",
+  "বারৈয়ঢালা ইউনিয়ন জামায়াতের চেয়ারম্যান প্রার্থী পরিবর্তন - MZamin",
+  "রাবিতে ‘বিজয় ফিস্টের’ খাবার খেয়ে অসুস্থ শতাধিক শিক্ষার্থী - MZamin",
+  "মুক্তিযোদ্ধা ও শহীদদের নির্ভুল তালিকা প্রণয়ন করতে হবে- বাণিজ্যমন্ত্রী - MZamin",
+  "চরের ৫০০ একর জমিতে বিএনপি নেতার ‘থাবা’ - MZamin",
+  "ঘন কুয়াশায় নিয়ন্ত্রণ হারিয়ে অপর গাড়িকে ধাক্কা, ঘটনাস্থলেই ২ জনের মৃত্যু - MZamin",
+  "নলডাঙ্গার ৫ ইউনিয়নে বিএনপি’র চেয়ারম্যান প্রার্থীদের নাম ঘোষণা - MZamin",
+  "বাস মেরামতের সময় চাকায় পিষ্ট হয়ে মেকানিকের মৃত্যু - MZamin",
+  "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়লো ১০ দোকান - MZamin",
+  "অপেক্ষায় আকবর - MZamin",
+  "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে আটককৃতদের নিজ এলাকায় ফেরত - MZamin"
  ],
  "seeded": [
   "dailysangram",
