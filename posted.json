@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65238",
-  "https://www.mzamin.com/article/65285",
-  "https://www.mzamin.com/article/65204",
-  "https://www.mzamin.com/article/63889",
   "https://www.mzamin.com/article/65227",
   "https://www.mzamin.com/article/65236",
   "https://www.mzamin.com/article/65282",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/country-news/nGKOZ0asLtQAvffp/",
   "https://dailysangram.com/bangladesh/education-campus/se3PpBLMfEkNOW7i/",
   "https://www.mzamin.com/article/71005",
-  "https://dailysangram.com/bangladesh/national/WLNhpQIjTLPGagPT/"
+  "https://dailysangram.com/bangladesh/national/WLNhpQIjTLPGagPT/",
+  "https://www.mzamin.com/article/71008",
+  "https://www.mzamin.com/article/71007",
+  "https://www.mzamin.com/article/71006",
+  "https://dailysangram.com/bangladesh/politics/uIRWbdKbTCdo2jNv/"
  ],
  "posts": [
   {
@@ -8113,12 +8113,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/WLNhpQIjTLPGagPT/",
    "time": "2026-12-17T13:20:41.020226+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71008",
+   "time": "2026-12-17T13:30:44.071429+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71007",
+   "time": "2026-12-17T13:30:54.456523+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71006",
+   "time": "2026-12-17T13:31:03.436866+00:00"
   }
  ],
  "titles": [
-  "কিশোরগঞ্জে ৫ দিনব্যাপী ‘নিওলিথ বইমেলা’ উদ্বোধন - MZamin",
-  "সিলেট এমসি ও সরকারি কলেজের ৯০ জন কৃতী শিক্ষার্থীকে বৃত্তি প্রদান - MZamin",
-  "সিলেট জেলা আইনজীবী সমিতির নির্বাচনে ৪৪ প্রার্থীর মনোনয়ন বৈধ - MZamin",
   "নালিতাবাড়ীতে নিষিদ্ধ সংগঠনের নেতা ইউপি চেয়ারম্যান আসাদ গ্রেপ্তার - MZamin",
   "বিজয় দিবসকে ঘিরে সৌন্দর্যবর্ধনে রং-বেরংয়ের গ্রাফিতিতে রাঙছে রংপুর - MZamin",
   "চট্টগ্রাম বন্দরে কন্টেইনার বিল পরিশোধে চালু হলো ‘অটো-পুল’ - MZamin",
@@ -8415,7 +8424,10 @@
   "ঝিনাইদহে কৃষকনেতা মণিপীরের মৃত্যুবার্ষিকী পালিত",
   "১০ লাখ শিক্ষককে হুট করে জাতীয়করণ সম্ভব নয়: শিক্ষামন্ত্রী",
   "শেখ হাসিনা না ফিরলেও সম্পত্তি বাজেয়াপ্তের আদেশ কার্যকরে বাধা নেই: চিফ প্রসিকিউটর - MZamin",
-  "বামপন্থীরা বাংলাদেশে শ্রমিক আন্দোলনকে শ্রমিকের মুক্তির জন্য গ্রহণ করেনি: গোলাম পরওয়ার"
+  "বামপন্থীরা বাংলাদেশে শ্রমিক আন্দোলনকে শ্রমিকের মুক্তির জন্য গ্রহণ করেনি: গোলাম পরওয়ার",
+  "সারা দুতার্তে অভিশংসিত, আর কোনদিন নির্বাচন করতে পারবেন না - MZamin",
+  "চুক্তি সই, চার প্রকল্পে প্রায় ৮৫ কোটি ডলার অনুদান দিচ্ছে এডিবি - MZamin",
+  "স্পট মার্কেট থেকে তেল কেনার সময় হৃদয়ে রক্তক্ষরণ হয়: অর্থমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
