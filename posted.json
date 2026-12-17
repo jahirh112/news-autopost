@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/63558",
-  "https://www.mzamin.com/article/65219",
   "https://www.mzamin.com/article/65222",
   "https://www.mzamin.com/article/65275",
   "https://www.mzamin.com/article/65009",
@@ -2999,49 +2997,11 @@
   "https://dailysangram.com/bangladesh/immigrants/fjgxL3LXfbcmHP7E/",
   "https://www.mzamin.com/article/71035",
   "https://dailysangram.com/bangladesh/country-news/38qcDQ5EeHIFkHk5/",
-  "https://www.mzamin.com/article/71051"
+  "https://www.mzamin.com/article/71051",
+  "https://dailysangram.com/bangladesh/crime/ICeZRzljlJOaThAQ/",
+  "https://www.mzamin.com/article/71052"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/68789",
-   "time": "2026-12-10T15:31:15.586893+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68738",
-   "time": "2026-12-10T15:32:00.520086+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/5q4ODFV54C87FEhe/",
-   "time": "2026-12-10T15:32:40.489242+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68725",
-   "time": "2026-12-10T15:33:38.298075+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68299",
-   "time": "2026-12-10T15:34:29.633675+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/ZTtI9GgKwWmoBo5j/",
-   "time": "2026-12-10T15:35:28.513611+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68737",
-   "time": "2026-12-10T15:36:12.121981+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68630",
-   "time": "2026-12-10T15:36:57.550839+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68292",
-   "time": "2026-12-10T15:37:45.125210+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68671",
-   "time": "2026-12-10T15:38:58.775448+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/68730",
    "time": "2026-12-10T15:41:30.903029+00:00"
@@ -8045,11 +8005,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/38qcDQ5EeHIFkHk5/",
    "time": "2026-12-17T15:11:07.981602+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/ICeZRzljlJOaThAQ/",
+   "time": "2026-12-17T15:40:43.831923+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71052",
+   "time": "2026-12-17T15:40:54.668993+00:00"
   }
  ],
  "titles": [
-  "পুতিন শান্তি চান, জেলেনস্কি চান কিনা সন্দেহ ট্রাম্পের - MZamin",
-  "ভারতসমর্থিত সন্ত্রাসীদের হামলা, পাকিস্তানে সেনাসহ নিহত ১১, ৬ হামলাকারীকে হত্যা - MZamin",
   "জিম্মিদের নিঃশর্ত মুক্তি না দিলে পরিণতি হবে ভয়াবহ: স্বরাষ্ট্রমন্ত্রী - MZamin",
   "বেলুচিস্তানে রক্তক্ষয়ী সংঘর্ষ, বেসামরিক নাগরিকসহ নিহত ১১",
   "বিজয় দিবসে মোদির বিনম্র শ্রদ্ধা - MZamin",
@@ -8347,7 +8313,9 @@
   "কৃষক-ভোক্তার সংযোগ তৈরিতে গণমাধ্যমের ভূমিকা গুরুত্বপূর্ণ: বেলার আলোচনা সভা",
   "লন্ডনে বাংলাদেশ হাইকমিশনের বিজয় দিবসের অনুষ্ঠানে জামায়াতের প্রতিনিধিদলের অংশগ্রহণ",
   "যুক্তরাষ্ট্র ও ইরানের গোপন আলোচনায় মধ্যস্থতা করছেন এক ভারতীয় বংশোদ্ভূত ব্যবসায়ী - MZamin",
-  "খোকসায় নতুন কুঁড়ি স্পোর্টসের শুভ উদ্বোধন"
+  "খোকসায় নতুন কুঁড়ি স্পোর্টসের শুভ উদ্বোধন",
+  "জাজিরায় থানায় নিষিদ্ধ আ’লীগের গুলি ও বোমাবর্ষণ, যৌথবাহিনীর ধাওয়ায় পলায়ন",
+  "১০০ কোটি টাকা পর্যন্ত ঋণ পাবেন ক্ষুদ্র ও মাঝারি উদ্যোক্তারা - MZamin"
  ],
  "seeded": [
   "dailysangram",
