@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/M5WdLvqn5dsYxMvX/",
   "https://dailysangram.com/bangladesh/capital/TqEgot3U4ZJJ68uW/",
   "https://dailysangram.com/bangladesh/capital/vxjSdQhz2ZpDRcM9/",
   "https://dailysangram.com/bangladesh/health/zdCXidtW54l2loIo/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/GcvLK3uB1aRx1Hep/",
   "https://dailysangram.com/bangladesh/crime/3L418c6IB17SjNxq/",
   "https://www.mzamin.com/article/70972",
-  "https://www.mzamin.com/article/70973"
+  "https://www.mzamin.com/article/70973",
+  "https://www.mzamin.com/article/70974"
  ],
  "posts": [
   {
@@ -7909,10 +7909,13 @@
   {
    "url": "https://www.mzamin.com/article/70972",
    "time": "2026-12-17T05:31:07.436481+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70974",
+   "time": "2026-12-17T05:40:40.588182+00:00"
   }
  ],
  "titles": [
-  "ষড়যন্ত্রের বিরুদ্ধে রুখে দাঁড়ানোর আহ্বান - MZamin",
   "পশ্চিম তীরে বসতি স্থাপনকারীদের সহিংসতা ‘আমাদের লজ্জায় ফেলে’: ইসরাইলের পররাষ্ট্রমন্ত্রী - MZamin",
   "বান্দরবানে ফের কেএনএফের গুলি, গুলিবিদ্ধ বিজিবি সদস্য হাসপাতালে - MZamin",
   "মালদ্বীপের প্রেসিডেন্টের সঙ্গে বিরোধীদলীয় নেতার বৈঠক - MZamin",
@@ -8211,7 +8214,8 @@
   "ভারতের আসানসোলে খনি দুর্ঘটনায় প্রাণহানিতে শোক জানিয়ে হুমায়ুন কবিরের চিঠি - MZamin",
   "গাজীপুরে যাত্রা শুরু করল গাজীপুর স্পেশালাইজড হাসপাতাল",
   "শীর্ষ সন্ত্রাসী ও যুবলীগ নেতা ছোট হান্নান আটক",
-  "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে দুই পরিবহনের সংর্ঘষে নিহত ২, আহত ৫ - MZamin"
+  "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে দুই পরিবহনের সংর্ঘষে নিহত ২, আহত ৫ - MZamin",
+  "বেনাপোল চেকপোস্টে বাড়ানো হচ্ছে নিরাপত্তা, সতর্ক অবস্থানে বিজিবি - MZamin"
  ],
  "seeded": [
   "dailysangram",
