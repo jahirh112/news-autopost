@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65222",
   "https://www.mzamin.com/article/65275",
   "https://www.mzamin.com/article/65009",
   "https://www.mzamin.com/article/63548",
@@ -2999,41 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/38qcDQ5EeHIFkHk5/",
   "https://www.mzamin.com/article/71051",
   "https://dailysangram.com/bangladesh/crime/ICeZRzljlJOaThAQ/",
-  "https://www.mzamin.com/article/71052"
+  "https://www.mzamin.com/article/71052",
+  "https://dailysangram.com/bangladesh/country-news/QN4Xd79joVMmaTnu/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/67866",
-   "time": "2026-12-10T15:52:38.162360+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68212",
-   "time": "2026-12-10T15:53:27.230792+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/industry-commerce/uSJavjciOncLvNgl/",
-   "time": "2026-12-10T15:54:08.520989+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68665",
-   "time": "2026-12-10T15:54:49.483727+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/bGsMK5Qq8024GOGn/",
-   "time": "2026-12-10T15:55:30.150340+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68711",
-   "time": "2026-12-10T15:56:09.423625+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68623",
-   "time": "2026-12-10T15:56:51.225302+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67865",
-   "time": "2026-12-10T15:57:32.738462+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/9f3aZJp26YKMUY3M/",
    "time": "2026-12-10T16:01:25.720585+00:00"
@@ -7965,10 +7933,13 @@
   {
    "url": "https://www.mzamin.com/article/71052",
    "time": "2026-12-17T15:40:54.668993+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/QN4Xd79joVMmaTnu/",
+   "time": "2026-12-17T16:00:56.711664+00:00"
   }
  ],
  "titles": [
-  "জিম্মিদের নিঃশর্ত মুক্তি না দিলে পরিণতি হবে ভয়াবহ: স্বরাষ্ট্রমন্ত্রী - MZamin",
   "বেলুচিস্তানে রক্তক্ষয়ী সংঘর্ষ, বেসামরিক নাগরিকসহ নিহত ১১",
   "বিজয় দিবসে মোদির বিনম্র শ্রদ্ধা - MZamin",
   "দেশপ্রেম মানে শুধু বড় বড় কথা বলা কিংবা স্লোগান দেওয়া নয় - MZamin",
@@ -8267,7 +8238,8 @@
   "যুক্তরাষ্ট্র ও ইরানের গোপন আলোচনায় মধ্যস্থতা করছেন এক ভারতীয় বংশোদ্ভূত ব্যবসায়ী - MZamin",
   "খোকসায় নতুন কুঁড়ি স্পোর্টসের শুভ উদ্বোধন",
   "জাজিরায় থানায় নিষিদ্ধ আ’লীগের গুলি ও বোমাবর্ষণ, যৌথবাহিনীর ধাওয়ায় পলায়ন",
-  "১০০ কোটি টাকা পর্যন্ত ঋণ পাবেন ক্ষুদ্র ও মাঝারি উদ্যোক্তারা - MZamin"
+  "১০০ কোটি টাকা পর্যন্ত ঋণ পাবেন ক্ষুদ্র ও মাঝারি উদ্যোক্তারা - MZamin",
+  "খোকসার শিমুলিয়ায় বিভিন্ন মসজিদে কার্পেট বিতরণ"
  ],
  "seeded": [
   "dailysangram",
