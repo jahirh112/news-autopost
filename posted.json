@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65311",
-  "https://www.mzamin.com/article/64654",
   "https://www.mzamin.com/article/65252",
   "https://www.mzamin.com/article/65247",
   "https://www.mzamin.com/article/65310",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70985",
   "https://www.mzamin.com/article/70986",
   "https://www.mzamin.com/article/70987",
-  "https://www.mzamin.com/article/70988"
+  "https://www.mzamin.com/article/70988",
+  "https://www.mzamin.com/article/70989",
+  "https://www.mzamin.com/article/70990"
  ],
  "posts": [
   {
@@ -7985,10 +7985,13 @@
   {
    "url": "https://www.mzamin.com/article/70987",
    "time": "2026-12-17T08:50:51.937365+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70989",
+   "time": "2026-12-17T09:20:48.747924+00:00"
   }
  ],
  "titles": [
-  "প্রবাসীদের নাগরিক ও মানবিক অধিকার হরণকারী সংবিধানের ৬৬(২)(গ)  অনুচ্ছেদ বাতিলের দাবী",
   "পঞ্চম ধাপে ৬ হাজার গ্রাহক পেলেন ২৫ কোটি টাকার বিমা দাবি - MZamin",
   "ডিসেম্বরের ১৪ দিনে কমলো রেমিট্যান্স - MZamin",
   "ব্যাংক বাঁচলে বিনিয়োগ বাঁচবে, বিনিয়োগ বাঁচলে অর্থনীতি - MZamin",
@@ -8287,7 +8290,8 @@
   "টাঙ্গাইলে ইউপি চেয়ারম্যান প্রার্থীর বাড়িতে অগ্নিসংযোগ, দোষীদের দ্রুত গ্রেপ্তারের দাবি",
   "চীনে বিশ্বের সর্বোচ্চ বাঁধের পূর্ণ সক্ষমতায় বিদ্যুৎ উৎপাদন শুরু - MZamin",
   "আর ৯ গোলের অপেক্ষা রোনালদোর, হেডের রেকর্ডেও নতুন ইতিহাসের হাতছানি - MZamin",
-  "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গা চুক্তি নিয়ে আলোচনা চলছে: হুমায়ুন কবির - MZamin"
+  "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গা চুক্তি নিয়ে আলোচনা চলছে: হুমায়ুন কবির - MZamin",
+  "আইসিজের রায় রোহিঙ্গা প্রত্যাবাসনে শক্ত ভিত্তি দিয়েছে: হুমায়ুন কবির - MZamin"
  ],
  "seeded": [
   "dailysangram",
