@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65275",
-  "https://www.mzamin.com/article/65009",
-  "https://www.mzamin.com/article/63548",
-  "https://www.mzamin.com/article/65217",
-  "https://www.mzamin.com/article/65221",
   "https://www.mzamin.com/article/64960",
   "https://www.mzamin.com/article/65008",
   "https://www.mzamin.com/article/63235",
@@ -2999,45 +2994,14 @@
   "https://www.mzamin.com/article/71051",
   "https://dailysangram.com/bangladesh/crime/ICeZRzljlJOaThAQ/",
   "https://www.mzamin.com/article/71052",
-  "https://dailysangram.com/bangladesh/country-news/QN4Xd79joVMmaTnu/"
+  "https://dailysangram.com/bangladesh/country-news/QN4Xd79joVMmaTnu/",
+  "https://dailysangram.com/bangladesh/capital/AdLkNVDwF6V6Eu1o/",
+  "https://dailysangram.com/bangladesh/capital/K3g12oEAhOxXLHfI/",
+  "https://www.mzamin.com/article/71279",
+  "https://dailysangram.com/bangladesh/politics/K9mNax4Mt8WL1ThX/",
+  "https://dailysangram.com/bangladesh/politics/0ryn6LgBigSjcDcE/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/9f3aZJp26YKMUY3M/",
-   "time": "2026-12-10T16:01:25.720585+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68664",
-   "time": "2026-12-10T16:02:10.309456+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68622",
-   "time": "2026-12-10T16:04:04.498129+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67864",
-   "time": "2026-12-10T16:04:19.700352+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/HbQ56TGSscTRuxlx/",
-   "time": "2026-12-10T16:05:12.337655+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68706",
-   "time": "2026-12-10T16:07:53.459412+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68621",
-   "time": "2026-12-10T16:08:43.908624+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67860",
-   "time": "2026-12-10T16:09:39.803089+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67927",
-   "time": "2026-12-10T16:10:21.588224+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69005",
    "time": "2026-12-10T16:22:16.734688+00:00"
@@ -7937,12 +7901,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/QN4Xd79joVMmaTnu/",
    "time": "2026-12-17T16:00:56.711664+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/AdLkNVDwF6V6Eu1o/",
+   "time": "2026-12-17T16:10:49.504536+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/K3g12oEAhOxXLHfI/",
+   "time": "2026-12-17T16:11:04.912293+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71279",
+   "time": "2026-12-17T16:11:30.806544+00:00"
   }
  ],
  "titles": [
-  "বেলুচিস্তানে রক্তক্ষয়ী সংঘর্ষ, বেসামরিক নাগরিকসহ নিহত ১১",
-  "বিজয় দিবসে মোদির বিনম্র শ্রদ্ধা - MZamin",
-  "দেশপ্রেম মানে শুধু বড় বড় কথা বলা কিংবা স্লোগান দেওয়া নয় - MZamin",
   "কালিয়াকৈরে তিন দিনে তিন বাসে আগুন",
   "খুলনায় মাদক বিরোধে কলেজছাত্র গুলিবিদ্ধ",
   "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন হত্যা মামলায় রিমান্ডে",
@@ -8239,7 +8212,10 @@
   "খোকসায় নতুন কুঁড়ি স্পোর্টসের শুভ উদ্বোধন",
   "জাজিরায় থানায় নিষিদ্ধ আ’লীগের গুলি ও বোমাবর্ষণ, যৌথবাহিনীর ধাওয়ায় পলায়ন",
   "১০০ কোটি টাকা পর্যন্ত ঋণ পাবেন ক্ষুদ্র ও মাঝারি উদ্যোক্তারা - MZamin",
-  "খোকসার শিমুলিয়ায় বিভিন্ন মসজিদে কার্পেট বিতরণ"
+  "খোকসার শিমুলিয়ায় বিভিন্ন মসজিদে কার্পেট বিতরণ",
+  "শহীদ ওসমান হাদীর প্রথম শাহাদাত বার্ষিকী আজ",
+  "এখনো উদ্ধার হয়নি পণবন্দী বিজিবি সদস্যসহ তিনজন",
+  "জাজিরায় থানা ঘেরাও কর্মসূচি ঘিরে যৌথবাহিনীর সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গুলিবর্ষণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
