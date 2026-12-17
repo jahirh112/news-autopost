@@ -1,18 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64897",
-  "https://www.mzamin.com/article/65207",
-  "https://www.mzamin.com/article/64926",
-  "https://www.mzamin.com/article/64971",
-  "https://www.mzamin.com/article/63210",
-  "https://www.mzamin.com/article/64896",
-  "https://www.mzamin.com/article/65022",
-  "https://www.mzamin.com/article/64923",
-  "https://www.mzamin.com/article/64968",
-  "https://www.mzamin.com/article/63208",
-  "https://www.mzamin.com/article/64876",
-  "https://www.mzamin.com/article/65021",
-  "https://www.mzamin.com/article/64921",
   "https://www.mzamin.com/article/64963",
   "https://www.mzamin.com/article/63206",
   "https://www.mzamin.com/article/64875",
@@ -2999,29 +2986,22 @@
   "https://www.mzamin.com/article/71278",
   "https://www.mzamin.com/article/71276",
   "https://www.mzamin.com/article/71254",
-  "https://www.mzamin.com/article/71246"
+  "https://www.mzamin.com/article/71246",
+  "https://www.mzamin.com/article/71053",
+  "https://www.mzamin.com/article/71251",
+  "https://www.mzamin.com/article/71272",
+  "https://www.mzamin.com/article/71250",
+  "https://www.mzamin.com/article/71271",
+  "https://www.mzamin.com/article/71249",
+  "https://www.mzamin.com/article/71270",
+  "https://www.mzamin.com/article/71269",
+  "https://www.mzamin.com/article/71268",
+  "https://www.mzamin.com/article/71013",
+  "https://www.mzamin.com/article/71273",
+  "https://www.mzamin.com/article/71247",
+  "https://www.mzamin.com/article/71245"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69032",
-   "time": "2026-12-10T18:03:30.839931+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69034",
-   "time": "2026-12-10T18:04:13.662163+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68985",
-   "time": "2026-12-10T18:05:03.865742+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69031",
-   "time": "2026-12-10T18:11:23.579453+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69033",
-   "time": "2026-12-10T18:12:03.194909+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/68982",
    "time": "2026-12-10T18:12:49.028562+00:00"
@@ -7725,19 +7705,49 @@
   {
    "url": "https://www.mzamin.com/article/71252",
    "time": "2026-12-17T18:02:53.981074+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71053",
+   "time": "2026-12-17T18:10:33.697829+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71251",
+   "time": "2026-12-17T18:10:45.339465+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71272",
+   "time": "2026-12-17T18:10:57.348362+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71250",
+   "time": "2026-12-17T18:11:11.108006+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71271",
+   "time": "2026-12-17T18:11:21.789031+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71249",
+   "time": "2026-12-17T18:11:32.484518+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71270",
+   "time": "2026-12-17T18:11:43.079741+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71269",
+   "time": "2026-12-17T18:12:19.204815+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71268",
+   "time": "2026-12-17T18:12:30.222431+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71013",
+   "time": "2026-12-17T18:12:42.960156+00:00"
   }
  ],
  "titles": [
-  "জাবিতে নাসির উদ্দিন পাটোয়ারী; বের করে দেওয়ার আল্টিমেটাম ছাত্রদলের",
-  "একতা কাপুরের অফিসে গুলি, দায় স্বীকার বিশ্নোই গ্যাংয়ের! - MZamin",
-  "মুন্সীগঞ্জ সাহিত্য পরিষদের গুণীজন সম্মাননা ও কবিতা পাঠ ২৬ ডিসেম্বর - MZamin",
-  "অধিকারের লড়াই: যুক্তরাষ্ট্রের আদালতে ফিরছেন ফিলিস্তিনি অধিকারকর্মী - MZamin",
-  "এক গোলে হেরে সাফের সেমিফাইনাল থেকে বিদায় বাংলাদেশের",
-  "ফেসবুকে ‘অখণ্ড বাংলার’ মানচিত্র পোস্ট পাটওয়ারী-হাসনাতের - MZamin",
-  "মিনি ফুটবল টুর্নামেন্টের ফাইনাল ও পুরস্কার বিতরণে এমপি আরমান",
-  "হৃদয়ের অপরাজিত ২৪২ রানে ৩০ রানের লিড বাংলাদেশের",
-  "টাঙ্গাইলে জামায়াতের বর্ণাঢ্য বিজয় র‍্যালি",
-  "বাংলাদেশের সঙ্গে ভবিষ্যৎমুখী ও গঠনমূলক সম্পর্ক এগিয়ে নিতে প্রতিশ্রুতিবদ্ধ ভারত - MZamin",
   "ইতিহাস গড়ে রেকর্ড ২৮ কোটি রুপিতে মুম্বাইয়ে পাথিরানা - MZamin",
   "ইব্রাহিমের গোলে ভুটানকে হারিয়ে শুভসূচনা বাংলাদেশের",
   "ঝুঁকিপূর্ণ ব্রিজ দিয়েই চলছে ভারী যানবাহন",
@@ -8027,7 +8037,17 @@
   "সোনাতলার হরিখালী উচ্চ বিদ্যালয়ের ৭৫ বছর পূর্তি - MZamin",
   "ডি থ্রি ট্রফি উন্মোচন, ফিরলেন মোসাদ্দেক - MZamin",
   "বুড়িচংয়ে যুবলীগের মিছিলের প্রস্তুতিকালে আটক ১৭ মাইক্রোবাস-অস্ত্র জব্দ - MZamin",
-  "কম্বোডিয়ায় ব্রোঞ্জ পদক জয় নুসরাতের - MZamin"
+  "কম্বোডিয়ায় ব্রোঞ্জ পদক জয় নুসরাতের - MZamin",
+  "কলকাতায় বহুতল ভবনে আগুন, মৃত ১ - MZamin",
+  "ফিক্সিংয়ের প্রমাণ মিললে কঠোর ব্যবস্থা - MZamin",
+  "ভৈরবে চলন্ত বাসে পেট্রোল বোমা হামলা মামলায় গ্রেপ্তার ২ - MZamin",
+  "মৌলভীবাজারে শহীদ জিয়া স্মৃতি ফুটবল - MZamin",
+  "শিক্ষা সফর শেষে ফেরার পথে দুর্ঘটনায় বাসচালক নিহত, শিক্ষক-শিক্ষার্থীসহ আহত ১৫ - MZamin",
+  "ভারত গেল ফেন্সিং দল - MZamin",
+  "জীবননগরে কৃষকের মাঝে ধানের বীজ ও সার বিতরণ - MZamin",
+  "শায়েস্তাগঞ্জে ব্যস্ত লেপ-তোষক কারিগররা - MZamin",
+  "উল্লাপাড়া সরিষা মাঠে মধু সংগ্রহে বসেছে ১৬ হাজার মৌবক্স - MZamin",
+  "হাজার গোলের আরও কাছে রোনালদো, হেডের রেকর্ড - MZamin"
  ],
  "seeded": [
   "dailysangram",
