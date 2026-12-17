@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65237",
-  "https://www.mzamin.com/article/65245",
-  "https://www.mzamin.com/article/65304",
   "https://www.mzamin.com/article/65212",
   "https://www.mzamin.com/article/64253",
   "https://www.mzamin.com/article/65234",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/70995",
   "https://dailysangram.com/bangladesh/crime/3dcJiMwQLUDp7CQ3/",
   "https://dailysangram.com/bangladesh/country-news/Tl1mIXqIFQG08oWN/",
-  "https://dailysangram.com/bangladesh/politics/b4OZQXbvKKcNbA37/"
+  "https://dailysangram.com/bangladesh/politics/b4OZQXbvKKcNbA37/",
+  "https://dailysangram.com/bangladesh/country-news/YIpqe7qBs5I3HXrq/",
+  "https://www.mzamin.com/article/70996",
+  "https://dailysangram.com/bangladesh/country-news/g4aIyVsjjx1NJKgN/"
  ],
  "posts": [
   {
@@ -8021,12 +8021,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Tl1mIXqIFQG08oWN/",
    "time": "2026-12-17T11:01:08.414425+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/YIpqe7qBs5I3HXrq/",
+   "time": "2026-12-17T11:10:40.045099+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70996",
+   "time": "2026-12-17T11:10:50.855748+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/g4aIyVsjjx1NJKgN/",
+   "time": "2026-12-17T11:11:01.935557+00:00"
   }
  ],
  "titles": [
-  "সরকারের বিরুদ্ধে ষড়যন্ত্র ঐক্যবদ্ধভাবে রুখে দিতে হবে                --প্রধানমন্ত্রী",
-  "রাঙ্গামাটিতে সেনাবাহিনী বিজিবির সঙ্গে কেএনএফের গোলাগুলী",
-  "ঢাকায় হাঙ্গেরির কনস্যুলার অফিস বন্ধ হচ্ছে - MZamin",
   "কুমিল্লায় ডিবির ওপর হামলা চালিয়ে ‘হুন্ডি সুমন’কে ছিনিয়ে নিল যুবদল নেতা - MZamin",
   "মেজর জিয়াউর রহমানের নেতৃত্বে সিলেট বিজয়ের গল্প শোনালেন স্পিকার - MZamin",
   "নোয়াখালীতে অপহৃত বিএনপি নেতার রক্ত মাখা শার্ট-প্যান্ট উদ্ধার - MZamin",
@@ -8323,7 +8332,10 @@
   "উলিপুরে বিজয় দিবসের অনুষ্ঠান চলাকালীন মোটরসাইকেল চুরি",
   "কুমিল্লায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ১৭ জন আটক, দেশীয় অস্ত্র উদ্ধার - MZamin",
   "কালীগঞ্জে সড়কের পাশ থেকে অটোরিকশাচালকের ক্ষতবিক্ষত লাশ উদ্ধার, গ্রেপ্তার ১",
-  "ঝিনাইদহে বেতনা নদী দখল করে পুকুর, ব্যক্তির নামে রেকর্ড ৩০ কিলোমিটার নদীর জমি!"
+  "ঝিনাইদহে বেতনা নদী দখল করে পুকুর, ব্যক্তির নামে রেকর্ড ৩০ কিলোমিটার নদীর জমি!",
+  "ঝিনাইদহে নাশকতা মামলায় গ্রেপ্তার সাবেক আওয়ামী লীগ নেতা নিলু এখন বিএনপির চেয়ারম্যান প্রার্থী",
+  "ইনফান্তিনোর চতুর্থ মেয়াদে ব্রাজিলের সমর্থন - MZamin",
+  "বীর পুলিশ মুক্তিযোদ্ধা ও পরিবারের সদস্যদের সংবর্ধনা দিল জিএমপি"
  ],
  "seeded": [
   "dailysangram",
