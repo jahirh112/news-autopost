@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65244",
-  "https://www.mzamin.com/article/65299",
-  "https://www.mzamin.com/article/65210",
   "https://www.mzamin.com/article/64129",
   "https://www.mzamin.com/article/65232",
   "https://www.mzamin.com/article/65243",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/bangladesh/country-news/g4aIyVsjjx1NJKgN/",
   "https://dailysangram.com/bangladesh/national/3xJpQuRDQ6wURvo9/",
   "https://www.mzamin.com/article/70997",
-  "https://dailysangram.com/bangladesh/country-news/DT4PvpM3xSzhKTit/"
+  "https://dailysangram.com/bangladesh/country-news/DT4PvpM3xSzhKTit/",
+  "https://dailysangram.com/bangladesh/education-campus/TppbQeyvgFstKqvu/",
+  "https://www.mzamin.com/article/70998",
+  "https://dailysangram.com/bangladesh/education-campus/jnDzttcI3qR6i1Df/"
  ],
  "posts": [
   {
@@ -8045,12 +8045,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/DT4PvpM3xSzhKTit/",
    "time": "2026-12-17T11:30:45.486909+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/TppbQeyvgFstKqvu/",
+   "time": "2026-12-17T11:40:44.364851+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70998",
+   "time": "2026-12-17T11:40:58.465587+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/jnDzttcI3qR6i1Df/",
+   "time": "2026-12-17T11:41:10.868383+00:00"
   }
  ],
  "titles": [
-  "ট্রটের সামনে ‘একই’ চ্যালেঞ্জ রেখে সিমন্সের বিদায় - MZamin",
-  "আইসিসি’র মাসসেরা হৃদয় - MZamin",
-  "আগামীর নিরাপদ বাংলাদেশ গড়ে উঠবে জ্ঞান, দক্ষতা ও সাহসী নেতৃত্বের হাত ধরে- প্রতিরক্ষা উপদেষ্টা - MZamin",
   "ফুডপান্ডা ছাড়ছেন চট্টগ্রামের ১২০ রেস্তরাঁ মালিক - MZamin",
   "নারী ফুটবল লীগ থেকে কেন সরে যায় চ্যাম্পিয়নরা - MZamin",
   "কুমিল্লায় ‘বিজয় কনসার্ট’ বন্ধের দাবি হেফাজত ও ৬ ইসলামী দলের - MZamin",
@@ -8347,7 +8356,10 @@
   "বীর পুলিশ মুক্তিযোদ্ধা ও পরিবারের সদস্যদের সংবর্ধনা দিল জিএমপি",
   "মজুরি কাঠামোর অসংগতি সংশোধনসহ ৬ দফা দাবি গার্মেন্টস শ্রমিক উন্নয়ন মঞ্চের",
   "শেষ মূহুর্তে কেন এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে ভেটো দিলেন ট্রাম্প? - MZamin",
-  "বগুড়ার সোনাতলায় দিনব্যাপী বিনামূল্যে চক্ষু শিবির অনুষ্ঠিত"
+  "বগুড়ার সোনাতলায় দিনব্যাপী বিনামূল্যে চক্ষু শিবির অনুষ্ঠিত",
+  "ডেমরায় আল-জীবরান দারুল কোরআন একাডেমির ৮ম কোরআন উৎসব ও সাংস্কৃতিক অনুষ্ঠান",
+  "৬৫ বছর পর অন্তর্বর্তী মহাসচিব নিয়োগের পথে জাতিসংঘ - MZamin",
+  "নৈতিকতার উন্নয়ন হলেই রাষ্ট্রের উন্নয়ন সম্ভব: নিবরাস মাদরাসায় মাদরাসা শিক্ষা বোর্ডের রেজিস্ট্রার"
  ],
  "seeded": [
   "dailysangram",
