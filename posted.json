@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65282",
   "https://www.mzamin.com/article/65203",
   "https://www.mzamin.com/article/63560",
   "https://www.mzamin.com/article/65226",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/71006",
   "https://dailysangram.com/bangladesh/politics/uIRWbdKbTCdo2jNv/",
   "https://www.mzamin.com/article/71010",
-  "https://www.mzamin.com/article/71009"
+  "https://www.mzamin.com/article/71009",
+  "https://dailysangram.com/bangladesh/national/0L1s2b8ZzFIMfPlx/"
  ],
  "posts": [
   {
@@ -8133,10 +8133,13 @@
   {
    "url": "https://www.mzamin.com/article/71009",
    "time": "2026-12-17T13:40:51.527701+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/0L1s2b8ZzFIMfPlx/",
+   "time": "2026-12-17T14:00:51.341094+00:00"
   }
  ],
  "titles": [
-  "চট্টগ্রাম বন্দরে কন্টেইনার বিল পরিশোধে চালু হলো ‘অটো-পুল’ - MZamin",
   "চট্টগ্রামে ১১৫ বীর মুক্তিযোদ্ধাকে সংবর্ধনা দিলো চসিক - MZamin",
   "প্রেমিকার বাবাসহ ৩ জনের মৃত্যুদণ্ড, ৭ জনের যাবজ্জীবন - MZamin",
   "নতুন বছরের শুরুতেই হতে পারে জিয়াউলের গুম-খুনের মামলার রায়",
@@ -8435,7 +8438,8 @@
   "চুক্তি সই, চার প্রকল্পে প্রায় ৮৫ কোটি ডলার অনুদান দিচ্ছে এডিবি - MZamin",
   "স্পট মার্কেট থেকে তেল কেনার সময় হৃদয়ে রক্তক্ষরণ হয়: অর্থমন্ত্রী - MZamin",
   "‘ভয়েস অব পিপল’ সম্মাননা পেলেন আতিকুর রহমান রুমন - MZamin",
-  "মালদ্বীপের সঙ্গে রাজনৈতিক বিষয়ে গুরুত্বপূর্ণ সিদ্ধান্ত হয়েছে: হুমায়ুন কবির - MZamin"
+  "মালদ্বীপের সঙ্গে রাজনৈতিক বিষয়ে গুরুত্বপূর্ণ সিদ্ধান্ত হয়েছে: হুমায়ুন কবির - MZamin",
+  "৮ লাখ টাকার পুরস্কার নিয়ে আগামীকাল ফার্মগেটে শুরু ছাত্রশিবিরের ‘আল-বিরুনি সায়েন্স ফেস্ট’"
  ],
  "seeded": [
   "dailysangram",
