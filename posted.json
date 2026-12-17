@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64960",
-  "https://www.mzamin.com/article/65008",
-  "https://www.mzamin.com/article/63235",
-  "https://www.mzamin.com/article/65216",
   "https://www.mzamin.com/article/65220",
   "https://www.mzamin.com/article/64958",
   "https://www.mzamin.com/article/65007",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/capital/K3g12oEAhOxXLHfI/",
   "https://www.mzamin.com/article/71279",
   "https://dailysangram.com/bangladesh/politics/K9mNax4Mt8WL1ThX/",
-  "https://dailysangram.com/bangladesh/politics/0ryn6LgBigSjcDcE/"
+  "https://dailysangram.com/bangladesh/politics/0ryn6LgBigSjcDcE/",
+  "https://www.mzamin.com/article/71290",
+  "https://dailysangram.com/bangladesh/capital/oIZDd9MPkx6F2YC4/",
+  "https://www.mzamin.com/article/71299",
+  "https://dailysangram.com/economy/tWRIxgkgVSepBjdK/"
  ],
  "posts": [
   {
@@ -7913,12 +7913,21 @@
   {
    "url": "https://www.mzamin.com/article/71279",
    "time": "2026-12-17T16:11:30.806544+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71290",
+   "time": "2026-12-17T16:20:39.443490+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/oIZDd9MPkx6F2YC4/",
+   "time": "2026-12-17T16:20:52.871386+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71299",
+   "time": "2026-12-17T16:21:06.094540+00:00"
   }
  ],
  "titles": [
-  "কালিয়াকৈরে তিন দিনে তিন বাসে আগুন",
-  "খুলনায় মাদক বিরোধে কলেজছাত্র গুলিবিদ্ধ",
-  "খুলনা জেলা যুবদলের সাধারণ সম্পাদক তুহিন হত্যা মামলায় রিমান্ডে",
   "কুমারখালীতে বেনাপোল এক্সপ্রেসের ধাক্কায় কৃষক নিহত",
   "মসজিদে হামলার পর ইসলামবিদ্বেষ, যুক্তরাষ্ট্রে আইনপ্রণেতাদের প্রতিবাদ, বিচার দাবি - MZamin",
   "পটুয়াখালীতে জেলা প্রশাসনের মহান বিজয় দিবস উদযাপন",
@@ -8215,7 +8224,10 @@
   "খোকসার শিমুলিয়ায় বিভিন্ন মসজিদে কার্পেট বিতরণ",
   "শহীদ ওসমান হাদীর প্রথম শাহাদাত বার্ষিকী আজ",
   "এখনো উদ্ধার হয়নি পণবন্দী বিজিবি সদস্যসহ তিনজন",
-  "জাজিরায় থানা ঘেরাও কর্মসূচি ঘিরে যৌথবাহিনীর সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গুলিবর্ষণ - MZamin"
+  "জাজিরায় থানা ঘেরাও কর্মসূচি ঘিরে যৌথবাহিনীর সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গুলিবর্ষণ - MZamin",
+  "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে বিজয় দিবস উদযাপন, ছায়ানটের ব্যতিক্রমী আয়োজন - MZamin",
+  "ঢাকার পরিচ্ছন্নতায় ৮ নির্দেশনা প্রধানমন্ত্রীর",
+  "মৃত্যুদণ্ড কার্যকর হওয়া দুই বাংলাদেশির দাফন সম্পন্ন করেছে সৌদি কর্তৃপক্ষ - MZamin"
  ],
  "seeded": [
   "dailysangram",
