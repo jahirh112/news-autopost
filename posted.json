@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65277",
   "https://www.mzamin.com/article/65201",
   "https://www.mzamin.com/article/63558",
   "https://www.mzamin.com/article/65219",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/71015",
   "https://dailysangram.com/bangladesh/country-news/muNYSn9vhtlWVCqE/",
   "https://dailysangram.com/bangladesh/immigrants/fjgxL3LXfbcmHP7E/",
-  "https://www.mzamin.com/article/71035"
+  "https://www.mzamin.com/article/71035",
+  "https://dailysangram.com/bangladesh/country-news/38qcDQ5EeHIFkHk5/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/TXvGkrwMYrpEuoft/",
-   "time": "2026-12-10T15:01:30.261865+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/68778",
    "time": "2026-12-10T15:11:42.030149+00:00"
@@ -8125,10 +8121,13 @@
   {
    "url": "https://www.mzamin.com/article/71035",
    "time": "2026-12-17T14:50:55.425466+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/38qcDQ5EeHIFkHk5/",
+   "time": "2026-12-17T15:11:07.981602+00:00"
   }
  ],
  "titles": [
-  "অর্থের পাহাড় গড়েও মানুষ অসুখী কেন? - MZamin",
   "পুতিন শান্তি চান, জেলেনস্কি চান কিনা সন্দেহ ট্রাম্পের - MZamin",
   "ভারতসমর্থিত সন্ত্রাসীদের হামলা, পাকিস্তানে সেনাসহ নিহত ১১, ৬ হামলাকারীকে হত্যা - MZamin",
   "জিম্মিদের নিঃশর্ত মুক্তি না দিলে পরিণতি হবে ভয়াবহ: স্বরাষ্ট্রমন্ত্রী - MZamin",
@@ -8427,7 +8426,8 @@
   "নিউ ইয়র্কে যুক্তরাষ্ট্র বিএনপির উদ্যোগে বিজয় দিবস উদযাপন - MZamin",
   "কৃষক-ভোক্তার সংযোগ তৈরিতে গণমাধ্যমের ভূমিকা গুরুত্বপূর্ণ: বেলার আলোচনা সভা",
   "লন্ডনে বাংলাদেশ হাইকমিশনের বিজয় দিবসের অনুষ্ঠানে জামায়াতের প্রতিনিধিদলের অংশগ্রহণ",
-  "যুক্তরাষ্ট্র ও ইরানের গোপন আলোচনায় মধ্যস্থতা করছেন এক ভারতীয় বংশোদ্ভূত ব্যবসায়ী - MZamin"
+  "যুক্তরাষ্ট্র ও ইরানের গোপন আলোচনায় মধ্যস্থতা করছেন এক ভারতীয় বংশোদ্ভূত ব্যবসায়ী - MZamin",
+  "খোকসায় নতুন কুঁড়ি স্পোর্টসের শুভ উদ্বোধন"
  ],
  "seeded": [
   "dailysangram",
