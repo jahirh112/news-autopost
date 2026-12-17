@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/63559",
   "https://www.mzamin.com/article/65224",
   "https://www.mzamin.com/article/65223",
   "https://www.mzamin.com/article/65277",
@@ -2999,45 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/5oNo6oPSqVuuJhkz/",
   "https://www.mzamin.com/article/71014",
   "https://www.mzamin.com/article/71016",
-  "https://www.mzamin.com/article/71015"
+  "https://www.mzamin.com/article/71015",
+  "https://dailysangram.com/bangladesh/country-news/muNYSn9vhtlWVCqE/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/JuLmANtHGGBH2G3e/",
-   "time": "2026-12-10T14:31:58.704215+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68751",
-   "time": "2026-12-10T14:32:39.614538+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68744",
-   "time": "2026-12-10T14:33:22.576539+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/6Zj2AUBIGgnaC1d4/",
-   "time": "2026-12-10T14:34:09.253690+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68377",
-   "time": "2026-12-10T14:34:50.478408+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/2IlX6UOBuz5UE9Xx/",
-   "time": "2026-12-10T14:35:47.918135+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68628",
-   "time": "2026-12-10T14:36:33.569570+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68695",
-   "time": "2026-12-10T14:37:41.464583+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/bWbYBFtT4CPARELY/",
-   "time": "2026-12-10T14:38:25.861816+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/s3hnJGZa9NiGv2KU/",
    "time": "2026-12-10T14:56:11.706553+00:00"
@@ -8157,10 +8121,13 @@
   {
    "url": "https://www.mzamin.com/article/71015",
    "time": "2026-12-17T14:31:21.782331+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/muNYSn9vhtlWVCqE/",
+   "time": "2026-12-17T14:40:44.431401+00:00"
   }
  ],
  "titles": [
-  "শেষ সময়ে চূড়ান্ত তালিকায় ৪ টাইগার ক্রিকেটার - MZamin",
   "জাতীয় স্মৃতিসৌধে প্রেসিডেন্ট ও প্রধানমন্ত্রীর শ্রদ্ধা - MZamin",
   "মুক্তিযোদ্ধা হিসেবে স্বীকৃতি পেতে নতুন আবেদন ২৫ হাজার - MZamin",
   "অর্থের পাহাড় গড়েও মানুষ অসুখী কেন? - MZamin",
@@ -8459,7 +8426,8 @@
   "টাঙ্গাইলের দেলদুয়ারে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ, প্রতিবাদে মিছিল-সমাবেশ",
   "ইআরএফ বেস্ট রিপোর্টিং অ্যাওয়ার্ড পেলেন গিয়াস উদ্দিন - MZamin",
   "বিজিবির আপত্তিতে ভরাট - MZamin",
-  "নিউ ইয়র্কে যুক্তরাষ্ট্র বিএনপির উদ্যোগে বিজয় দিবস উদযাপন - MZamin"
+  "নিউ ইয়র্কে যুক্তরাষ্ট্র বিএনপির উদ্যোগে বিজয় দিবস উদযাপন - MZamin",
+  "কৃষক-ভোক্তার সংযোগ তৈরিতে গণমাধ্যমের ভূমিকা গুরুত্বপূর্ণ: বেলার আলোচনা সভা"
  ],
  "seeded": [
   "dailysangram",
