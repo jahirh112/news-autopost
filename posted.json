@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/2q6W0F2MWUYKt5qn/",
-  "https://dailysangram.com/bangladesh/crime/cfhDyLmmgBi6V9TV/",
-  "https://dailysangram.com/bangladesh/accidents/tDqIWGDE98WeKqEi/",
   "https://dailysangram.com/bangladesh/capital/M5WdLvqn5dsYxMvX/",
   "https://dailysangram.com/bangladesh/capital/TqEgot3U4ZJJ68uW/",
   "https://dailysangram.com/bangladesh/capital/vxjSdQhz2ZpDRcM9/",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/bangladesh/country-news/hMDBDbq9ZLFRIOlX/",
   "https://www.mzamin.com/article/70970",
   "https://dailysangram.com/bangladesh/country-news/R5PmyWAxf6YTAvhk/",
-  "https://dailysangram.com/bangladesh/country-news/GcvLK3uB1aRx1Hep/"
+  "https://dailysangram.com/bangladesh/country-news/GcvLK3uB1aRx1Hep/",
+  "https://dailysangram.com/bangladesh/crime/3L418c6IB17SjNxq/",
+  "https://www.mzamin.com/article/70972",
+  "https://www.mzamin.com/article/70973"
  ],
  "posts": [
   {
@@ -7901,11 +7901,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/R5PmyWAxf6YTAvhk/",
    "time": "2026-12-17T05:10:54.812628+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/3L418c6IB17SjNxq/",
+   "time": "2026-12-17T05:30:55.026367+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70972",
+   "time": "2026-12-17T05:31:07.436481+00:00"
   }
  ],
  "titles": [
-  "মানবাধিকার সুরক্ষা ও ফ্যাসিবাদের বিচারে ঐক্যবদ্ধ হওয়ার আহ্বান আইনমন্ত্রীর - MZamin",
-  "ফরিদপুরে হেলিকপ্টার থেকে বোমাসদৃশ বস্তু পড়ার তথ্য সরকারের হাতে নেই",
   "ষড়যন্ত্রের বিরুদ্ধে রুখে দাঁড়ানোর আহ্বান - MZamin",
   "পশ্চিম তীরে বসতি স্থাপনকারীদের সহিংসতা ‘আমাদের লজ্জায় ফেলে’: ইসরাইলের পররাষ্ট্রমন্ত্রী - MZamin",
   "বান্দরবানে ফের কেএনএফের গুলি, গুলিবিদ্ধ বিজিবি সদস্য হাসপাতালে - MZamin",
@@ -8203,7 +8209,9 @@
   "যুক্তরাষ্ট্রে ২০ কোটি ডলারের চুরি করা এনভিডিয়া চিপসহ দুই ভারতীয় গ্রেপ্তার - MZamin",
   "সাতক্ষীরা সীমান্তে নিরাপত্তায় থার্মাল ড্রোন ও সার্চলাইটে নিশ্ছিদ্র নজরদারি",
   "ভারতের আসানসোলে খনি দুর্ঘটনায় প্রাণহানিতে শোক জানিয়ে হুমায়ুন কবিরের চিঠি - MZamin",
-  "গাজীপুরে যাত্রা শুরু করল গাজীপুর স্পেশালাইজড হাসপাতাল"
+  "গাজীপুরে যাত্রা শুরু করল গাজীপুর স্পেশালাইজড হাসপাতাল",
+  "শীর্ষ সন্ত্রাসী ও যুবলীগ নেতা ছোট হান্নান আটক",
+  "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে দুই পরিবহনের সংর্ঘষে নিহত ২, আহত ৫ - MZamin"
  ],
  "seeded": [
   "dailysangram",
