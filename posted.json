@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64878",
   "https://www.mzamin.com/article/65253",
   "https://www.mzamin.com/article/65248",
   "https://www.mzamin.com/article/65317",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/70984",
   "https://dailysangram.com/bangladesh/country-news/h9MY4QoRPjIOE2yG/",
   "https://dailysangram.com/bangladesh/country-news/yJmh6nyMBeoWL3kT/",
-  "https://dailysangram.com/bangladesh/country-news/B8jEKzFEzMiDFX1K/"
+  "https://dailysangram.com/bangladesh/country-news/B8jEKzFEzMiDFX1K/",
+  "https://www.mzamin.com/article/70985"
  ],
  "posts": [
   {
@@ -7973,10 +7973,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/B8jEKzFEzMiDFX1K/",
    "time": "2026-12-17T08:30:55.436774+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70985",
+   "time": "2026-12-17T08:40:41.679070+00:00"
   }
  ],
  "titles": [
-  "নাগরপুরে শীতার্ত মানুষের পাশে ডা. এম. এ. মান্নান, তিন দিনব্যাপী শীতবস্ত্র বিতরণ",
   "বৈদেশিক মুদ্রা লেনদেনে চালু হচ্ছে সেন্ট্রালাইজড প্রসেসিং সেন্টার - MZamin",
   "জিএমপির অপরাধ দমনে কঠোর নির্দেশনা কমিশনারের",
   "প্রবাসীদের নাগরিক ও মানবিক অধিকার হরণকারী সংবিধানের ৬৬(২)(গ)  অনুচ্ছেদ বাতিলের দাবী",
@@ -8275,7 +8278,8 @@
   "ঝিনাইদহে বিজয়ের গান নিয়ে পথে পথে মেসেজ কালচারাল একাডেমি",
   "দীর্ঘ অপেক্ষার পর সিরাজের উইকেট, স্বস্তি ভারতীয় শিবিরে - MZamin",
   "কু‌ড়িগ্রামের তাপমাত্রা ৯ ডিগ্রিতে, কনকনে ঠান্ডায় শীতের দাপট বাড়ছে",
-  "টাঙ্গাইলে ইউপি চেয়ারম্যান প্রার্থীর বাড়িতে অগ্নিসংযোগ, দোষীদের দ্রুত গ্রেপ্তারের দাবি"
+  "টাঙ্গাইলে ইউপি চেয়ারম্যান প্রার্থীর বাড়িতে অগ্নিসংযোগ, দোষীদের দ্রুত গ্রেপ্তারের দাবি",
+  "চীনে বিশ্বের সর্বোচ্চ বাঁধের পূর্ণ সক্ষমতায় বিদ্যুৎ উৎপাদন শুরু - MZamin"
  ],
  "seeded": [
   "dailysangram",
