@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65024",
-  "https://www.mzamin.com/article/65268",
   "https://www.mzamin.com/article/65250",
   "https://www.mzamin.com/article/65322",
   "https://www.mzamin.com/article/65320",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70978",
   "https://www.mzamin.com/article/70980",
   "https://www.mzamin.com/article/70979",
-  "https://dailysangram.com/international/tlqGf2AABgDlEhQb/"
+  "https://dailysangram.com/international/tlqGf2AABgDlEhQb/",
+  "https://www.mzamin.com/article/70981",
+  "https://www.mzamin.com/article/70982"
  ],
  "posts": [
   {
@@ -7941,10 +7941,13 @@
   {
    "url": "https://www.mzamin.com/article/70979",
    "time": "2026-12-17T06:41:44.248313+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70981",
+   "time": "2026-12-17T07:40:47.757389+00:00"
   }
  ],
  "titles": [
-  "সীমান্তে ড্রোন, হেফাজতে নিয়েছে বিজিবি",
   "টানা দ্বিতীয়বার সিআইপি মনোনীত হলেন মনোহরগঞ্জের জসিম উদ্দিন - MZamin",
   "ভূরুঙ্গামারীতে পূবালী ব্যাংকের ৫২৩তম শাখা উদ্বোধন",
   "মাদকবিরোধী বক্তব্যের জেরে হামলার অভিযোগ, সাংবাদিক ও বাবাকে কুপিয়ে জখম",
@@ -8243,7 +8246,8 @@
   "গুরুদাসপুরে এমপির ভাইয়ের স্কুলকে প্রথম ঘোষণা, শিক্ষার্থীদের ‘ভুয়া ভুয়া’ স্লোগান",
   "ওয়ালটনের প্রতিষ্ঠাতা চেয়ারম্যান এস এম নজরুল ইসলামের ৯ম মৃত্যুবার্ষিকী আজ - MZamin",
   "ঢাকাসহ বিভিন্ন জেলায় ১৩৬ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৮১ - MZamin",
-  "জাতিসংঘের নতুন আবাসিক সমন্বয়কারী হয়ে ঢাকায় ফিরছেন পাওলিন তামেসিস - MZamin"
+  "জাতিসংঘের নতুন আবাসিক সমন্বয়কারী হয়ে ঢাকায় ফিরছেন পাওলিন তামেসিস - MZamin",
+  "সমন্বিত পল্লী উন্নয়নকে দেশের উন্নয়ন কার্যক্রমের কেন্দ্রবিন্দুতে রাখতে হবে: প্রেসিডেন্ট - MZamin"
  ],
  "seeded": [
   "dailysangram",
