@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65289",
-  "https://www.mzamin.com/article/65205",
-  "https://www.mzamin.com/article/63890",
   "https://www.mzamin.com/article/65228",
   "https://www.mzamin.com/article/65238",
   "https://www.mzamin.com/article/65285",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/71002",
   "https://dailysangram.com/bangladesh/national/Wdsl3ex2mUD4OXd2/",
   "https://www.mzamin.com/article/71004",
-  "https://www.mzamin.com/article/71003"
+  "https://www.mzamin.com/article/71003",
+  "https://dailysangram.com/bangladesh/country-news/nGKOZ0asLtQAvffp/",
+  "https://dailysangram.com/bangladesh/education-campus/se3PpBLMfEkNOW7i/",
+  "https://www.mzamin.com/article/71005"
  ],
  "posts": [
   {
@@ -8097,12 +8097,21 @@
   {
    "url": "https://www.mzamin.com/article/71003",
    "time": "2026-12-17T13:01:11.166596+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/nGKOZ0asLtQAvffp/",
+   "time": "2026-12-17T13:10:56.884585+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/se3PpBLMfEkNOW7i/",
+   "time": "2026-12-17T13:11:09.957294+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71005",
+   "time": "2026-12-17T13:11:22.467125+00:00"
   }
  ],
  "titles": [
-  "খুলনায় ওষুধ ব্যবসায়ীকে ছুরিকাঘাতে হত্যা - MZamin",
-  "কেন আইপিএলের প্রতি আগ্রহ হারাচ্ছেন তারকারা - MZamin",
-  "৩ দিনেও খোঁজ মেলেনি ৬ জেলের অপেক্ষায় কুতুবদিয়ার স্বজনরা - MZamin",
   "হেফাজত আমীরকে দেখতে হাসপাতালে ধর্মমন্ত্রী - MZamin",
   "কিশোরগঞ্জে ৫ দিনব্যাপী ‘নিওলিথ বইমেলা’ উদ্বোধন - MZamin",
   "সিলেট এমসি ও সরকারি কলেজের ৯০ জন কৃতী শিক্ষার্থীকে বৃত্তি প্রদান - MZamin",
@@ -8399,7 +8408,10 @@
   "বাউবির উন্নয়নে ১৮০ দিনের কর্মপরিকল্পনা নবনিযুক্ত ভিসির",
   "উন্নত চিকিৎসার জন্য ঢাকা এভারকেয়ার হাসপাতালে নেওয়া হলো আল্লামা মুহিব্বুল্লাহ বাবুনগরীকে",
   "নির্বাচিত সদস্য নিয়ে সিনেট গঠনের ঘোষণা বৃটিশ প্রধানমন্ত্রীর - MZamin",
-  "পশ্চিমবঙ্গে খনিতে বিস্ফোরণ, ৮৪ ঘন্টা পর আরও ১৫টি মরদেহের খোঁজ, মোট মৃতের সংখ্যা ৩৩ - MZamin"
+  "পশ্চিমবঙ্গে খনিতে বিস্ফোরণ, ৮৪ ঘন্টা পর আরও ১৫টি মরদেহের খোঁজ, মোট মৃতের সংখ্যা ৩৩ - MZamin",
+  "ঝিনাইদহে কৃষকনেতা মণিপীরের মৃত্যুবার্ষিকী পালিত",
+  "১০ লাখ শিক্ষককে হুট করে জাতীয়করণ সম্ভব নয়: শিক্ষামন্ত্রী",
+  "শেখ হাসিনা না ফিরলেও সম্পত্তি বাজেয়াপ্তের আদেশ কার্যকরে বাধা নেই: চিফ প্রসিকিউটর - MZamin"
  ],
  "seeded": [
   "dailysangram",
