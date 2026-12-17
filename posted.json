@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65224",
-  "https://www.mzamin.com/article/65223",
   "https://www.mzamin.com/article/65277",
   "https://www.mzamin.com/article/65201",
   "https://www.mzamin.com/article/63558",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/71014",
   "https://www.mzamin.com/article/71016",
   "https://www.mzamin.com/article/71015",
-  "https://dailysangram.com/bangladesh/country-news/muNYSn9vhtlWVCqE/"
+  "https://dailysangram.com/bangladesh/country-news/muNYSn9vhtlWVCqE/",
+  "https://dailysangram.com/bangladesh/immigrants/fjgxL3LXfbcmHP7E/",
+  "https://www.mzamin.com/article/71035"
  ],
  "posts": [
   {
@@ -8125,11 +8125,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/muNYSn9vhtlWVCqE/",
    "time": "2026-12-17T14:40:44.431401+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/immigrants/fjgxL3LXfbcmHP7E/",
+   "time": "2026-12-17T14:50:43.552812+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71035",
+   "time": "2026-12-17T14:50:55.425466+00:00"
   }
  ],
  "titles": [
-  "জাতীয় স্মৃতিসৌধে প্রেসিডেন্ট ও প্রধানমন্ত্রীর শ্রদ্ধা - MZamin",
-  "মুক্তিযোদ্ধা হিসেবে স্বীকৃতি পেতে নতুন আবেদন ২৫ হাজার - MZamin",
   "অর্থের পাহাড় গড়েও মানুষ অসুখী কেন? - MZamin",
   "পুতিন শান্তি চান, জেলেনস্কি চান কিনা সন্দেহ ট্রাম্পের - MZamin",
   "ভারতসমর্থিত সন্ত্রাসীদের হামলা, পাকিস্তানে সেনাসহ নিহত ১১, ৬ হামলাকারীকে হত্যা - MZamin",
@@ -8427,7 +8433,9 @@
   "ইআরএফ বেস্ট রিপোর্টিং অ্যাওয়ার্ড পেলেন গিয়াস উদ্দিন - MZamin",
   "বিজিবির আপত্তিতে ভরাট - MZamin",
   "নিউ ইয়র্কে যুক্তরাষ্ট্র বিএনপির উদ্যোগে বিজয় দিবস উদযাপন - MZamin",
-  "কৃষক-ভোক্তার সংযোগ তৈরিতে গণমাধ্যমের ভূমিকা গুরুত্বপূর্ণ: বেলার আলোচনা সভা"
+  "কৃষক-ভোক্তার সংযোগ তৈরিতে গণমাধ্যমের ভূমিকা গুরুত্বপূর্ণ: বেলার আলোচনা সভা",
+  "লন্ডনে বাংলাদেশ হাইকমিশনের বিজয় দিবসের অনুষ্ঠানে জামায়াতের প্রতিনিধিদলের অংশগ্রহণ",
+  "যুক্তরাষ্ট্র ও ইরানের গোপন আলোচনায় মধ্যস্থতা করছেন এক ভারতীয় বংশোদ্ভূত ব্যবসায়ী - MZamin"
  ],
  "seeded": [
   "dailysangram",
