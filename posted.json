@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65320",
   "https://www.mzamin.com/article/64996",
   "https://www.mzamin.com/article/65265",
   "https://www.mzamin.com/article/65249",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/70981",
   "https://www.mzamin.com/article/70982",
   "https://www.mzamin.com/article/70983",
-  "https://dailysangram.com/bangladesh/country-news/KKMr8CFDGDe6iDqz/"
+  "https://dailysangram.com/bangladesh/country-news/KKMr8CFDGDe6iDqz/",
+  "https://dailysangram.com/international/B3CiAEbCabcsqSPy/"
  ],
  "posts": [
   {
@@ -7953,10 +7953,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/KKMr8CFDGDe6iDqz/",
    "time": "2026-12-17T07:51:00.472996+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/B3CiAEbCabcsqSPy/",
+   "time": "2026-12-17T08:00:48.764892+00:00"
   }
  ],
  "titles": [
-  "মাদকবিরোধী বক্তব্যের জেরে হামলার অভিযোগ, সাংবাদিক ও বাবাকে কুপিয়ে জখম",
   "বাউবির নতুন ভিসি অধ্যাপক মেজবাহ্-উল-ইসলাম",
   "পরিবেশবান্ধব ক্যাম্পাস গড়তে এআইইউবি ও এনভোলিডের সমঝোতা স্মারক স্বাক্ষর - MZamin",
   "রাজনৈতিক উত্তাপ গায়ে লাগাতে চাই না: সিইসি",
@@ -8255,7 +8258,8 @@
   "জাতিসংঘের নতুন আবাসিক সমন্বয়কারী হয়ে ঢাকায় ফিরছেন পাওলিন তামেসিস - MZamin",
   "সমন্বিত পল্লী উন্নয়নকে দেশের উন্নয়ন কার্যক্রমের কেন্দ্রবিন্দুতে রাখতে হবে: প্রেসিডেন্ট - MZamin",
   "নাহিদ রানার জন্য রেকর্ড দাম হাঁকানোর কারণ জানালেন রাজস্থান কোচ - MZamin",
-  "সুখবরের’ মাইকিং আর রাতভর পিকনিকের গান বাজনায় অতিষ্ঠ ভূরুঙ্গামারীর মানুষ"
+  "সুখবরের’ মাইকিং আর রাতভর পিকনিকের গান বাজনায় অতিষ্ঠ ভূরুঙ্গামারীর মানুষ",
+  "১০০ কোটি ডলার জরিমানা দিয়ে মামলা নিষ্পত্তি করছে গুগল"
  ],
  "seeded": [
   "dailysangram",
