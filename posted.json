@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/health/zdCXidtW54l2loIo/",
   "https://dailysangram.com/bangladesh/country-news/ldtAAFytBfxq/",
   "https://dailysangram.com/bangladesh/country-news/vFzmu7K35jhh/",
   "https://www.mzamin.com/article/65319",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/70973",
   "https://www.mzamin.com/article/70974",
   "https://dailysangram.com/international/XzHKDOProzgEw5qQ/",
-  "https://www.mzamin.com/article/70975"
+  "https://www.mzamin.com/article/70975",
+  "https://www.mzamin.com/article/70976"
  ],
  "posts": [
   {
@@ -7921,10 +7921,13 @@
   {
    "url": "https://www.mzamin.com/article/70975",
    "time": "2026-12-17T06:00:52.356880+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70976",
+   "time": "2026-12-17T06:10:55.157070+00:00"
   }
  ],
  "titles": [
-  "মালদ্বীপের প্রেসিডেন্টের সঙ্গে বিরোধীদলীয় নেতার বৈঠক - MZamin",
   "বিদ্যুৎ-পানির সংকটে অসহায় পরিবারের পাশে জামায়াতের এমপি",
   "ইসরাইলে প্রথম রাষ্ট্রদূত নিয়োগ দিল মরক্কো - MZamin",
   "নেতাকর্মীদের সংযত থাকার আহ্বান প্রধানমন্ত্রীর",
@@ -8223,7 +8226,8 @@
   "ঢাকা-ভাঙ্গা এক্সপ্রেসওয়েতে দুই পরিবহনের সংর্ঘষে নিহত ২, আহত ৫ - MZamin",
   "বেনাপোল চেকপোস্টে বাড়ানো হচ্ছে নিরাপত্তা, সতর্ক অবস্থানে বিজিবি - MZamin",
   "হরমুজ প্রণালিতে তেলবাহী ৪ ট্যাংকারে আগুন",
-  "দুর্নীতিমুক্ত ও জনআস্থার বিচার ব্যবস্থা গড়ে তোলার আহ্বান আইনমন্ত্রীর - MZamin"
+  "দুর্নীতিমুক্ত ও জনআস্থার বিচার ব্যবস্থা গড়ে তোলার আহ্বান আইনমন্ত্রীর - MZamin",
+  "সৌদির বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত, ইরান যুদ্ধের অবসান চায় চীন - MZamin"
  ],
  "seeded": [
   "dailysangram",
