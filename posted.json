@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/dM5TDjKGrxMDlFdj/",
   "https://dailysangram.com/bangladesh/country-news/qtePNY9VrVkH/",
   "https://dailysangram.com/bangladesh/country-news/IuZexVXfj3bc/",
   "https://dailysangram.com/bangladesh/country-news/DJ30UdMq5LM8/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/70958",
   "https://www.mzamin.com/article/70960",
   "https://www.mzamin.com/article/70961",
-  "https://www.mzamin.com/article/70962"
+  "https://www.mzamin.com/article/70962",
+  "https://www.mzamin.com/article/70963"
  ],
  "posts": [
   {
@@ -7865,10 +7865,13 @@
   {
    "url": "https://www.mzamin.com/article/70962",
    "time": "2026-12-17T03:20:41.754525+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70963",
+   "time": "2026-12-17T03:40:36.848893+00:00"
   }
  ],
  "titles": [
-  "খুলনায় মুখোশধারীদের ফাঁকা গুলি, আতঙ্কে এলাকাবাসী",
   "আইসিসি র‌্যাঙ্কিংয়ে এগোলেন জ্যোতি-নাহিদা - MZamin",
   "কৃষির টেকসই পুনরুদ্ধারে গাকৃবির উদ্যোগে চাঁপাইনবাবগঞ্জে সেমিনার",
   "মহান মুক্তিযুদ্ধ:বিদেশি অকৃত্রিম বন্ধুদের অবদান - MZamin",
@@ -8167,7 +8170,8 @@
   "ঋণ, চাপ আর ক্ষোভ থেকেই পিয়াসকে হত্যা করে সাজ্জাদ: তদন্ত কর্মকর্তা - MZamin",
   "যে কারণে বাড়ছে কোটিপতি অ্যাকাউন্টের সংখ্যা - MZamin",
   "কেএনএফের বিরুদ্ধে ৩০ মামলা, তদন্ত শেষ মাত্র চারটির - MZamin",
-  "রাডার প্রযুক্তি ব্যবহার করে মালয়েশিয়ায় ২৫৫ অবৈধ অভিবাসী আটক, রয়েছেন ৩০ বাংলাদেশি - MZamin"
+  "রাডার প্রযুক্তি ব্যবহার করে মালয়েশিয়ায় ২৫৫ অবৈধ অভিবাসী আটক, রয়েছেন ৩০ বাংলাদেশি - MZamin",
+  "ইসরাইলি গোলার আঘাতে জাতিসংঘের ৪ শান্তিরক্ষী নিহত, তীব্র নিন্দা, ‘জঘন্য হামলা’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
