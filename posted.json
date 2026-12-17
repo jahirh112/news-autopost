@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65312",
-  "https://www.mzamin.com/article/65323",
-  "https://www.mzamin.com/article/65325",
   "https://www.mzamin.com/article/65024",
   "https://www.mzamin.com/article/65268",
   "https://www.mzamin.com/article/65250",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/70976",
   "https://dailysangram.com/bangladesh/country-news/McCDs16p8any1eRJ/",
   "https://www.mzamin.com/article/70977",
-  "https://www.mzamin.com/article/70978"
+  "https://www.mzamin.com/article/70978",
+  "https://www.mzamin.com/article/70980",
+  "https://www.mzamin.com/article/70979",
+  "https://dailysangram.com/international/tlqGf2AABgDlEhQb/"
  ],
  "posts": [
   {
@@ -7933,11 +7933,17 @@
   {
    "url": "https://www.mzamin.com/article/70978",
    "time": "2026-12-17T06:30:43.808722+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70980",
+   "time": "2026-12-17T06:41:29.615787+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70979",
+   "time": "2026-12-17T06:41:44.248313+00:00"
   }
  ],
  "titles": [
-  "নেতাকর্মীদের সংযত থাকার আহ্বান প্রধানমন্ত্রীর",
-  "খুলনায় ছুরিকাঘাতে ফার্মেসি মালিক নিহত",
   "সীমান্তে ড্রোন, হেফাজতে নিয়েছে বিজিবি",
   "টানা দ্বিতীয়বার সিআইপি মনোনীত হলেন মনোহরগঞ্জের জসিম উদ্দিন - MZamin",
   "ভূরুঙ্গামারীতে পূবালী ব্যাংকের ৫২৩তম শাখা উদ্বোধন",
@@ -8235,7 +8241,9 @@
   "দুর্নীতিমুক্ত ও জনআস্থার বিচার ব্যবস্থা গড়ে তোলার আহ্বান আইনমন্ত্রীর - MZamin",
   "সৌদির বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত, ইরান যুদ্ধের অবসান চায় চীন - MZamin",
   "গুরুদাসপুরে এমপির ভাইয়ের স্কুলকে প্রথম ঘোষণা, শিক্ষার্থীদের ‘ভুয়া ভুয়া’ স্লোগান",
-  "ওয়ালটনের প্রতিষ্ঠাতা চেয়ারম্যান এস এম নজরুল ইসলামের ৯ম মৃত্যুবার্ষিকী আজ - MZamin"
+  "ওয়ালটনের প্রতিষ্ঠাতা চেয়ারম্যান এস এম নজরুল ইসলামের ৯ম মৃত্যুবার্ষিকী আজ - MZamin",
+  "ঢাকাসহ বিভিন্ন জেলায় ১৩৬ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৮১ - MZamin",
+  "জাতিসংঘের নতুন আবাসিক সমন্বয়কারী হয়ে ঢাকায় ফিরছেন পাওলিন তামেসিস - MZamin"
  ],
  "seeded": [
   "dailysangram",
