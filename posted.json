@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65203",
-  "https://www.mzamin.com/article/63560",
   "https://www.mzamin.com/article/65226",
   "https://www.mzamin.com/article/65235",
   "https://www.mzamin.com/article/65279",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/uIRWbdKbTCdo2jNv/",
   "https://www.mzamin.com/article/71010",
   "https://www.mzamin.com/article/71009",
-  "https://dailysangram.com/bangladesh/national/0L1s2b8ZzFIMfPlx/"
+  "https://dailysangram.com/bangladesh/national/0L1s2b8ZzFIMfPlx/",
+  "https://dailysangram.com/bangladesh/country-news/9nIXLHcw7sgPXGZl/",
+  "https://dailysangram.com/bangladesh/country-news/vhOOLFosFa9hj1Hb/"
  ],
  "posts": [
   {
@@ -8137,11 +8137,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/0L1s2b8ZzFIMfPlx/",
    "time": "2026-12-17T14:00:51.341094+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/9nIXLHcw7sgPXGZl/",
+   "time": "2026-12-17T14:20:49.366886+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/vhOOLFosFa9hj1Hb/",
+   "time": "2026-12-17T14:21:01.079718+00:00"
   }
  ],
  "titles": [
-  "চট্টগ্রামে ১১৫ বীর মুক্তিযোদ্ধাকে সংবর্ধনা দিলো চসিক - MZamin",
-  "প্রেমিকার বাবাসহ ৩ জনের মৃত্যুদণ্ড, ৭ জনের যাবজ্জীবন - MZamin",
   "নতুন বছরের শুরুতেই হতে পারে জিয়াউলের গুম-খুনের মামলার রায়",
   "পঞ্চগড়ে এনসিপি নেতা সারজিস আলমের বাড়িতে আগুন",
   "বিজয়ের ৫৫ আক্ষেপ ঘুচিয়ে অর্জনের হাতছানি - MZamin",
@@ -8439,7 +8445,9 @@
   "স্পট মার্কেট থেকে তেল কেনার সময় হৃদয়ে রক্তক্ষরণ হয়: অর্থমন্ত্রী - MZamin",
   "‘ভয়েস অব পিপল’ সম্মাননা পেলেন আতিকুর রহমান রুমন - MZamin",
   "মালদ্বীপের সঙ্গে রাজনৈতিক বিষয়ে গুরুত্বপূর্ণ সিদ্ধান্ত হয়েছে: হুমায়ুন কবির - MZamin",
-  "৮ লাখ টাকার পুরস্কার নিয়ে আগামীকাল ফার্মগেটে শুরু ছাত্রশিবিরের ‘আল-বিরুনি সায়েন্স ফেস্ট’"
+  "৮ লাখ টাকার পুরস্কার নিয়ে আগামীকাল ফার্মগেটে শুরু ছাত্রশিবিরের ‘আল-বিরুনি সায়েন্স ফেস্ট’",
+  "খোকসার সাবেক কাউন্সিলর ইমরান ডিবি পুলিশের হাতে গ্রেপ্তার",
+  "কাগজের স্তূপের আড়ালে ২০২৭ সালের পাঠ্যবই, শ্রীপুরে পেপার মিলে জব্দ"
  ],
  "seeded": [
   "dailysangram",
