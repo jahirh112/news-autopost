@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64606",
-  "https://www.mzamin.com/article/65239",
-  "https://www.mzamin.com/article/65246",
   "https://www.mzamin.com/article/65307",
   "https://www.mzamin.com/article/65213",
   "https://www.mzamin.com/article/64599",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/70991",
   "https://www.mzamin.com/article/70992",
   "https://www.mzamin.com/article/70994",
-  "https://www.mzamin.com/article/70993"
+  "https://www.mzamin.com/article/70993",
+  "https://dailysangram.com/bangladesh/country-news/R6AiimfRm2slfnsd/",
+  "https://dailysangram.com/bangladesh/crime/FHyUOOwyyCU4ETpO/",
+  "https://www.mzamin.com/article/70995"
  ],
  "posts": [
   {
@@ -8001,12 +8001,21 @@
   {
    "url": "https://www.mzamin.com/article/70993",
    "time": "2026-12-17T10:40:42.517542+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/R6AiimfRm2slfnsd/",
+   "time": "2026-12-17T10:50:43.457056+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/FHyUOOwyyCU4ETpO/",
+   "time": "2026-12-17T10:50:54.989768+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70995",
+   "time": "2026-12-17T10:51:06.223531+00:00"
   }
  ],
  "titles": [
-  "শ্রমিকের রক্তের বিনিময়ে স্বাধীনতা অর্জিত হলেও শ্রমিক অধিকার কেও প্রতিষ্ঠা করেনি",
-  "হাসিনার ফেরা নিয়ে বয়ান ও পাল্টা বয়ানের লড়াই নিরাপত্তার অজুহাত, নাকি নেপথ্যে ভিন্ন রাজনৈতিক হিসাব? - MZamin",
-  "ইফার ১১ ফিল্ড অফিসারের চাকরিচ্যুতির বৈধতা বিষয়ে হাইকোর্টের রুল - MZamin",
   "ফিরে দেখা: হজ নিয়ে বড়ো সংকট নিরসনে মুজাহিদের ওপর ভরসা খালেদা জিয়ার, সমাধানে কৃতজ্ঞতা",
   "রুমায় সেনা অভিযানে কেএনএফ সদস্য নিহত: আইএসপিআর",
   "সরকারের বিরুদ্ধে ষড়যন্ত্র ঐক্যবদ্ধভাবে রুখে দিতে হবে                --প্রধানমন্ত্রী",
@@ -8303,7 +8312,10 @@
   "আইসিজের রায় রোহিঙ্গা প্রত্যাবাসনে শক্ত ভিত্তি দিয়েছে: হুমায়ুন কবির - MZamin",
   "পার্থের উইকেটে ঐতিহ্যের ছাপ ছিল না, স্বীকার করলেন ক্রিকেট অস্ট্রেলিয়ার প্রধান - MZamin",
   "১৭ বছরের দুর্নীতি ১৭ মাসে কাটিয়ে ওঠা সম্ভব নয়: পানি সম্পদমন্ত্রী - MZamin",
-  "ইউপি নির্বাচনে দলীয় ‘সমর্থন ও মনোনয়ন’ দেওয়া হচ্ছে, এটা বন্ধ হওয়া দরকার - MZamin"
+  "ইউপি নির্বাচনে দলীয় ‘সমর্থন ও মনোনয়ন’ দেওয়া হচ্ছে, এটা বন্ধ হওয়া দরকার - MZamin",
+  "আজগর আলী সানা বাঁচতে চান, জরুরি অপারেশনে প্রয়োজন মানবিক সহায়তা",
+  "উলিপুরে বিজয় দিবসের অনুষ্ঠান চলাকালীন মোটরসাইকেল চুরি",
+  "কুমিল্লায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ১৭ জন আটক, দেশীয় অস্ত্র উদ্ধার - MZamin"
  ],
  "seeded": [
   "dailysangram",
