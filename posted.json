@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65250",
-  "https://www.mzamin.com/article/65322",
   "https://www.mzamin.com/article/65320",
   "https://www.mzamin.com/article/64996",
   "https://www.mzamin.com/article/65265",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/70979",
   "https://dailysangram.com/international/tlqGf2AABgDlEhQb/",
   "https://www.mzamin.com/article/70981",
-  "https://www.mzamin.com/article/70982"
+  "https://www.mzamin.com/article/70982",
+  "https://www.mzamin.com/article/70983",
+  "https://dailysangram.com/bangladesh/country-news/KKMr8CFDGDe6iDqz/"
  ],
  "posts": [
   {
@@ -7945,11 +7945,17 @@
   {
    "url": "https://www.mzamin.com/article/70981",
    "time": "2026-12-17T07:40:47.757389+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70983",
+   "time": "2026-12-17T07:50:48.904396+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/KKMr8CFDGDe6iDqz/",
+   "time": "2026-12-17T07:51:00.472996+00:00"
   }
  ],
  "titles": [
-  "টানা দ্বিতীয়বার সিআইপি মনোনীত হলেন মনোহরগঞ্জের জসিম উদ্দিন - MZamin",
-  "ভূরুঙ্গামারীতে পূবালী ব্যাংকের ৫২৩তম শাখা উদ্বোধন",
   "মাদকবিরোধী বক্তব্যের জেরে হামলার অভিযোগ, সাংবাদিক ও বাবাকে কুপিয়ে জখম",
   "বাউবির নতুন ভিসি অধ্যাপক মেজবাহ্-উল-ইসলাম",
   "পরিবেশবান্ধব ক্যাম্পাস গড়তে এআইইউবি ও এনভোলিডের সমঝোতা স্মারক স্বাক্ষর - MZamin",
@@ -8247,7 +8253,9 @@
   "ওয়ালটনের প্রতিষ্ঠাতা চেয়ারম্যান এস এম নজরুল ইসলামের ৯ম মৃত্যুবার্ষিকী আজ - MZamin",
   "ঢাকাসহ বিভিন্ন জেলায় ১৩৬ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৮১ - MZamin",
   "জাতিসংঘের নতুন আবাসিক সমন্বয়কারী হয়ে ঢাকায় ফিরছেন পাওলিন তামেসিস - MZamin",
-  "সমন্বিত পল্লী উন্নয়নকে দেশের উন্নয়ন কার্যক্রমের কেন্দ্রবিন্দুতে রাখতে হবে: প্রেসিডেন্ট - MZamin"
+  "সমন্বিত পল্লী উন্নয়নকে দেশের উন্নয়ন কার্যক্রমের কেন্দ্রবিন্দুতে রাখতে হবে: প্রেসিডেন্ট - MZamin",
+  "নাহিদ রানার জন্য রেকর্ড দাম হাঁকানোর কারণ জানালেন রাজস্থান কোচ - MZamin",
+  "সুখবরের’ মাইকিং আর রাতভর পিকনিকের গান বাজনায় অতিষ্ঠ ভূরুঙ্গামারীর মানুষ"
  ],
  "seeded": [
   "dailysangram",
