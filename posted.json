@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/67hC37e8HOSsYq5L/",
   "https://dailysangram.com/bangladesh/politics/dM5TDjKGrxMDlFdj/",
   "https://dailysangram.com/bangladesh/country-news/qtePNY9VrVkH/",
   "https://dailysangram.com/bangladesh/country-news/IuZexVXfj3bc/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/70959",
   "https://www.mzamin.com/article/70958",
   "https://www.mzamin.com/article/70960",
-  "https://www.mzamin.com/article/70961"
+  "https://www.mzamin.com/article/70961",
+  "https://www.mzamin.com/article/70962"
  ],
  "posts": [
   {
@@ -7861,10 +7861,13 @@
   {
    "url": "https://www.mzamin.com/article/70961",
    "time": "2026-12-17T03:10:30.698038+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/70962",
+   "time": "2026-12-17T03:20:41.754525+00:00"
   }
  ],
  "titles": [
-  "সংসদের পঞ্চম অধিবেশন বসছে ৪ঠা জানুয়ারি - MZamin",
   "খুলনায় মুখোশধারীদের ফাঁকা গুলি, আতঙ্কে এলাকাবাসী",
   "আইসিসি র‌্যাঙ্কিংয়ে এগোলেন জ্যোতি-নাহিদা - MZamin",
   "কৃষির টেকসই পুনরুদ্ধারে গাকৃবির উদ্যোগে চাঁপাইনবাবগঞ্জে সেমিনার",
@@ -8163,7 +8166,8 @@
   "স্বাধীনতা-সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ থাকার আহ্বান ছাত্রশিবিরের",
   "ঋণ, চাপ আর ক্ষোভ থেকেই পিয়াসকে হত্যা করে সাজ্জাদ: তদন্ত কর্মকর্তা - MZamin",
   "যে কারণে বাড়ছে কোটিপতি অ্যাকাউন্টের সংখ্যা - MZamin",
-  "কেএনএফের বিরুদ্ধে ৩০ মামলা, তদন্ত শেষ মাত্র চারটির - MZamin"
+  "কেএনএফের বিরুদ্ধে ৩০ মামলা, তদন্ত শেষ মাত্র চারটির - MZamin",
+  "রাডার প্রযুক্তি ব্যবহার করে মালয়েশিয়ায় ২৫৫ অবৈধ অভিবাসী আটক, রয়েছেন ৩০ বাংলাদেশি - MZamin"
  ],
  "seeded": [
   "dailysangram",
