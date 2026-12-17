@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/63894",
-  "https://www.mzamin.com/article/65229",
-  "https://www.mzamin.com/article/65241",
   "https://www.mzamin.com/article/65289",
   "https://www.mzamin.com/article/65205",
   "https://www.mzamin.com/article/63890",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/71001",
   "https://dailysangram.com/bangladesh/education-campus/r3SHPZRhborDf24w/",
   "https://dailysangram.com/bangladesh/politics/y5j4UAZdnjGJyBBI/",
-  "https://www.mzamin.com/article/71002"
+  "https://www.mzamin.com/article/71002",
+  "https://dailysangram.com/bangladesh/national/Wdsl3ex2mUD4OXd2/",
+  "https://www.mzamin.com/article/71004",
+  "https://www.mzamin.com/article/71003"
  ],
  "posts": [
   {
@@ -8085,12 +8085,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/r3SHPZRhborDf24w/",
    "time": "2026-12-17T12:40:42.171676+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/Wdsl3ex2mUD4OXd2/",
+   "time": "2026-12-17T13:00:49.883014+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71004",
+   "time": "2026-12-17T13:01:00.336052+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71003",
+   "time": "2026-12-17T13:01:11.166596+00:00"
   }
  ],
  "titles": [
-  "সীতাকুণ্ডে রাস্তা নিয়ে বিরোধ হামলায় নারী ও শিশুসহ আহত ১১ - MZamin",
-  "কিশোরগঞ্জে হাসপাতাল থেকে নবজাতক চুরি - MZamin",
-  "র‌্যাঙ্কিং রাউন্ডে মাঠে নামছেন ১৪ আরচার - MZamin",
   "খুলনায় ওষুধ ব্যবসায়ীকে ছুরিকাঘাতে হত্যা - MZamin",
   "কেন আইপিএলের প্রতি আগ্রহ হারাচ্ছেন তারকারা - MZamin",
   "৩ দিনেও খোঁজ মেলেনি ৬ জেলের অপেক্ষায় কুতুবদিয়ার স্বজনরা - MZamin",
@@ -8387,7 +8396,10 @@
   "নাটোর জেলা নির্বাচন অফিসে ‘জয় বাংলা’ স্লোগান দিয়ে অগ্নিসংযোগ করেছে পৌর স্বেচ্ছাসেবক লীগ",
   "রিশাদের ১ উইকেটের দিন পারলো না হোবার্ট - MZamin",
   "একদিনে ডেঙ্গুতে আরও ৩ মৃত্যু - MZamin",
-  "বাউবির উন্নয়নে ১৮০ দিনের কর্মপরিকল্পনা নবনিযুক্ত ভিসির"
+  "বাউবির উন্নয়নে ১৮০ দিনের কর্মপরিকল্পনা নবনিযুক্ত ভিসির",
+  "উন্নত চিকিৎসার জন্য ঢাকা এভারকেয়ার হাসপাতালে নেওয়া হলো আল্লামা মুহিব্বুল্লাহ বাবুনগরীকে",
+  "নির্বাচিত সদস্য নিয়ে সিনেট গঠনের ঘোষণা বৃটিশ প্রধানমন্ত্রীর - MZamin",
+  "পশ্চিমবঙ্গে খনিতে বিস্ফোরণ, ৮৪ ঘন্টা পর আরও ১৫টি মরদেহের খোঁজ, মোট মৃতের সংখ্যা ৩৩ - MZamin"
  ],
  "seeded": [
   "dailysangram",
