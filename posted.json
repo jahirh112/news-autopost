@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65215",
   "https://www.mzamin.com/article/65214",
   "https://www.mzamin.com/article/64950",
   "https://www.mzamin.com/article/64981",
@@ -2999,49 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/zjeaDsvqiltig54p/",
   "https://dailysangram.com/bangladesh/capital/IIaZIfdNQIKsPVFL/",
   "https://www.mzamin.com/article/71302",
-  "https://dailysangram.com/bangladesh/court/ksfjQABUH0dXVjB1/"
+  "https://dailysangram.com/bangladesh/court/ksfjQABUH0dXVjB1/",
+  "https://dailysangram.com/bangladesh/national/7dH288iAuFsdCNnf/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/jikmqiuQCafwMNjj/",
-   "time": "2026-12-10T17:31:17.075692+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68650",
-   "time": "2026-12-10T17:32:11.190716+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68373",
-   "time": "2026-12-10T17:32:52.351384+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68310",
-   "time": "2026-12-10T17:35:00.569524+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68649",
-   "time": "2026-12-10T17:35:39.301085+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/sWoPb4tBR1ULtYMl/",
-   "time": "2026-12-10T17:36:26.778015+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68370",
-   "time": "2026-12-10T17:37:07.365248+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/L7jVuDXv3s8JAbor/",
-   "time": "2026-12-10T17:37:58.336197+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/68298",
-   "time": "2026-12-10T17:38:44.413881+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/67730",
-   "time": "2026-12-10T17:40:15.175281+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/8CRKg2IfwTUq7Sky/",
    "time": "2026-12-10T17:51:19.933803+00:00"
@@ -7773,10 +7733,13 @@
   {
    "url": "https://www.mzamin.com/article/71302",
    "time": "2026-12-17T16:31:24.345954+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/7dH288iAuFsdCNnf/",
+   "time": "2026-12-17T17:41:24.897485+00:00"
   }
  ],
  "titles": [
-  "শুধু অস্ত্র নয়, জ্ঞান-বিজ্ঞানই হবে দেশের সক্ষমতার অন্যতম প্রধান ভিত্তি: প্রধানমন্ত্রী - MZamin",
   "বিজয় দিবসের কনসার্টে কারা গাইছেন, কোথায় কখন? - MZamin",
   "জবির প্রধান ফটকে গোলাম আজমের ব্যঙ্গচিত্র ও পাকিস্তানের পতাকা আঁকলেন শিক্ষার্থীরা - MZamin",
   "বিজয়ের আনন্দ ছড়িয়ে পড়ুক সবখানে - MZamin",
@@ -8075,7 +8038,8 @@
   "মৃত্যুদণ্ড কার্যকর হওয়া দুই বাংলাদেশির দাফন সম্পন্ন করেছে সৌদি কর্তৃপক্ষ - MZamin",
   "নীলফামারী সীমান্তে খনন করা খাল ভরাট করল বিএসএফ",
   "স্থানীয় সরকার নির্বাচন দলীয় প্রভাবমুক্ত না হলে রাজনৈতিক মেরুকরণ আরও তীব্র হবে",
-  "ঢাকেশ্বরী মন্দিরসহ তিন স্থানে পেট্রলবোমা হামলার চেষ্টা, পাত্তি হৃদয় গ্রেপ্তার - MZamin"
+  "ঢাকেশ্বরী মন্দিরসহ তিন স্থানে পেট্রলবোমা হামলার চেষ্টা, পাত্তি হৃদয় গ্রেপ্তার - MZamin",
+  "শাহজালালের তৃতীয় টার্মিনালে ৩৮৮ যাত্রীকে রজনীগন্ধা ফুল দিয়ে উষ্ণ অভ্যর্থনা"
  ],
  "seeded": [
   "dailysangram",
