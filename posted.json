@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64648",
-  "https://www.mzamin.com/article/64859",
-  "https://www.mzamin.com/article/62474",
   "https://www.mzamin.com/article/64672",
   "https://www.mzamin.com/article/65002",
   "https://www.mzamin.com/article/64611",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/71046",
   "https://www.mzamin.com/article/71298",
   "https://dailysangram.com/bangladesh/national/T0rxFHl38f4uYY8B/",
-  "https://dailysangram.com/economy/power-energy/QNhCNXcHs6KCav5N/"
+  "https://dailysangram.com/economy/power-energy/QNhCNXcHs6KCav5N/",
+  "https://dailysangram.com/bangladesh/court/fkgrXWUVumX9kRCE/",
+  "https://dailysangram.com/bangladesh/health/4R7FQrLIeUwWFKlE/",
+  "https://dailysangram.com/bangladesh/environment/zIJofe4qLc258g3v/"
  ],
  "posts": [
   {
@@ -7549,12 +7549,21 @@
   {
    "url": "https://dailysangram.com/economy/power-energy/QNhCNXcHs6KCav5N/",
    "time": "2026-12-18T00:40:54.186743+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/fkgrXWUVumX9kRCE/",
+   "time": "2026-12-18T00:50:47.148940+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/health/4R7FQrLIeUwWFKlE/",
+   "time": "2026-12-18T00:50:57.731146+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/environment/zIJofe4qLc258g3v/",
+   "time": "2026-12-18T00:51:09.884067+00:00"
   }
  ],
  "titles": [
-  "১৬ই ডিসেম্বর ভারতের কাছে আত্মসমর্পণ করে পাকিস্তান: শুভেন্দু অধিকারী - MZamin",
-  "যুদ্ধ বন্ধে ইরানের তিন ধাপের প্রস্তাব",
-  "গঙ্গার পানিবণ্টন চুক্তির আলোচনায় নতুন সূচনা চাইছে ভারত - MZamin",
   "সন্ধ্যায় চালু হচ্ছে হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের থার্ড টার্মিনাল",
   "পরাধীনতা ও আধিপত্যবাদের বিরুদ্ধে ৭১এর মতো আরেকটা যুদ্ধ করতে হবে - MZamin",
   "বিশ্বকাপ ফাইনালে মারামারি, ফিফার বিবৃতি",
@@ -7851,7 +7860,10 @@
   "অপেক্ষায় আকবর - MZamin",
   "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে আটককৃতদের নিজ এলাকায় ফেরত - MZamin",
   "গ্রামীণ জনপদকে সম্ভাবনাময় অর্থনৈতিক অঞ্চলে পরিণত করতে হবে  --- রাষ্ট্রপতি",
-  "চট্টগ্রামের অচল ও ব্যয়বহুল তিন বিদ্যুৎকেন্দ্র বন্ধের দাবি"
+  "চট্টগ্রামের অচল ও ব্যয়বহুল তিন বিদ্যুৎকেন্দ্র বন্ধের দাবি",
+  "ওষুধের অবৈধ মূল্যবৃদ্ধির সিদ্ধান্ত বাতিল করতে লিগ্যাল নোটিশ",
+  "হাম ও ডেঙ্গুতে ছয়জনের মৃত্যু",
+  "চুয়াডাঙ্গা ও কুড়িগ্রামে জেঁকে বসেছে শীত"
  ],
  "seeded": [
   "dailysangram",
