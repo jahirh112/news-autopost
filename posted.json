@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65326",
-  "https://www.mzamin.com/article/65324",
   "https://www.mzamin.com/article/65613",
   "https://dailysangram.com/international/IUD7Y8z4PJN4/",
   "https://www.mzamin.com/article/65601",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/71318",
   "https://dailysangram.com/bangladesh/country-news/7sdmUSAyAsMQ/",
   "https://www.mzamin.com/article/71319",
-  "https://www.mzamin.com/article/71320"
+  "https://www.mzamin.com/article/71320",
+  "https://dailysangram.com/bangladesh/country-news/nE6A4OAjGCgp/",
+  "https://www.mzamin.com/article/71321"
  ],
  "posts": [
   {
@@ -7545,11 +7545,17 @@
   {
    "url": "https://www.mzamin.com/article/71320",
    "time": "2026-12-18T08:10:43.049641+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/nE6A4OAjGCgp/",
+   "time": "2026-12-18T08:17:39.726232+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71321",
+   "time": "2026-12-18T08:17:51.156203+00:00"
   }
  ],
  "titles": [
-  "পর্তুগাল দল থেকে ‘নিষিদ্ধ’ রোনালদো",
-  "একাত্তরের বিজয় মুক্তিযোদ্ধাদের রক্তে কেনা, ভারতের দান নয়: রাশেদ প্রধান - MZamin",
   "ফ্রান্সজুড়ে বিক্ষোভ স্কুল বন্ধের নির্দেশ",
   "দিনাজপুরে জেলা প্রশাসন আয়োজিত বিজয় দিবসের অনুষ্ঠানে বিশৃংখলা",
   "খোকসা জামায়াতের বিজয় র‍্যালিতে বিএনপি নেতার বিরুদ্ধে বিশৃঙ্খলার অভিযোগ",
@@ -7847,7 +7853,9 @@
   "রিয়াল ছাড়তে চান এনদ্রিক, মরিনহো বললেন ‘থাকতে হবে’ - MZamin",
   "অশান্ত জাজিরায় ২৫ প্লাটুন বিজিবি",
   "স্বর্ণা-আফিয়ার রেকর্ড জুটিও বাঁচাতে পারলো না বাংলাদেশকে - MZamin",
-  "যুক্তরাষ্ট্রে ২০৩০ ও ২০৩৪ বিশ্বকাপ সম্প্রচারের স্বত্ব নেটফ্লিক্সের - MZamin"
+  "যুক্তরাষ্ট্রে ২০৩০ ও ২০৩৪ বিশ্বকাপ সম্প্রচারের স্বত্ব নেটফ্লিক্সের - MZamin",
+  "টানা তৃতীয়বার কুষ্টিয়ার সেরা রেমিট্যান্স যোদ্ধা খোকসার আনোয়ার খান",
+  "শুধু এমপি বা মন্ত্রিত্ব নয়, দেশও ছাড়তে চেয়েছিলেন ইশরাক - MZamin"
  ],
  "seeded": [
   "dailysangram",
