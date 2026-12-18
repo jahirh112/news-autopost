@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65585",
-  "https://www.mzamin.com/article/65568",
-  "https://dailysangram.com/bangladesh/national/DrDbZJumb89BkB4C/",
-  "https://www.mzamin.com/article/65584",
   "https://dailysangram.com/bangladesh/national/xoSg2RrUfeMlOmn4/",
   "https://www.mzamin.com/article/65564",
   "https://www.mzamin.com/article/65581",
@@ -2999,13 +2995,13 @@
   "https://dailysangram.com/bangladesh/politics/XQggZHVcMjuw7hUj/",
   "https://dailysangram.com/bangladesh/politics/MiTX5JEDeVWyOuvv/",
   "https://www.mzamin.com/article/71394",
-  "https://www.mzamin.com/article/71396"
+  "https://www.mzamin.com/article/71396",
+  "https://dailysangram.com/bangladesh/capital/nkTMWTtLDQ6PQIzt/",
+  "https://dailysangram.com/bangladesh/politics/Ye53x4Hv8O3fc8Ze/",
+  "https://dailysangram.com/bangladesh/politics/N0xxkNNYNH8vx8B1/",
+  "https://dailysangram.com/bangladesh/capital/yZJbQXr1atmsBAVW/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69373",
-   "time": "2026-12-11T16:01:50.176238+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/UEsNwp6foiOvMvcn/",
    "time": "2026-12-11T16:31:15.781517+00:00"
@@ -7589,10 +7585,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/lsDZ38uddrqYEbyV/",
    "time": "2026-12-18T15:21:12.344867+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/nkTMWTtLDQ6PQIzt/",
+   "time": "2026-12-18T16:10:45.723225+00:00"
   }
  ],
  "titles": [
-  "বীর শহিদদের আত্মত্যাগের চেতনায় মানবিক বাংলাদেশ গড়ার আহ্বান গাকৃবি ভিসির",
   "ইউরোপের বাজারে বাংলাদেশি পণ্য বাড়াতে প্যারিসে বৈঠক",
   "খুলনায় বস্তিতে আগুনে পাঁচ ঘর পুড়ে ছাই, ক্ষতি ১০ লাখ টাকা",
   "বাউবিতে মহান বিজয় দিবস উদযাপনজাতীয় স্মৃতিসৌধে নবনিযুক্ত ভিসির শ্রদ্ধা নিবেদন",
@@ -7891,7 +7890,8 @@
   "১৪০০ মানুষকে হত্যা করেও তাদের রক্ত পিপাসা মিটেনি: আইজিপি - MZamin",
   "চরপাথরঘাটায় বিজয় মেলার উদ্বোধন - MZamin",
   "যুক্তরাষ্ট্রের জনসংখ্যা বৃদ্ধির হার ইতিহাসে সর্বনিম্ন - MZamin",
-  "ইনকিলাব মঞ্চের ‘শহীদি সমাবেশে’ দল-মত নির্বিশেষে ঐক্যবদ্ধ বাংলাদেশ"
+  "ইনকিলাব মঞ্চের ‘শহীদি সমাবেশে’ দল-মত নির্বিশেষে ঐক্যবদ্ধ বাংলাদেশ",
+  "জনগণের ন্যায়বিচার প্রতিষ্ঠা নিশ্চিত করতে হবে   --- প্রধান বিচারপতি"
  ],
  "seeded": [
   "dailysangram",
