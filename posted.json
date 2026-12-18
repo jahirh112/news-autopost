@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65327",
   "https://www.mzamin.com/article/65326",
   "https://www.mzamin.com/article/65324",
   "https://www.mzamin.com/article/65613",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/economy/markets/74zBu2PvtADQ/",
   "https://www.mzamin.com/article/71318",
   "https://dailysangram.com/bangladesh/country-news/7sdmUSAyAsMQ/",
-  "https://www.mzamin.com/article/71319"
+  "https://www.mzamin.com/article/71319",
+  "https://www.mzamin.com/article/71320"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/markets/tCCnuame1tey/",
-   "time": "2026-12-11T08:10:40.543793+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69070",
    "time": "2026-12-11T08:20:41.851380+00:00"
@@ -7545,10 +7541,13 @@
   {
    "url": "https://www.mzamin.com/article/71319",
    "time": "2026-12-18T08:00:58.358531+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71320",
+   "time": "2026-12-18T08:10:43.049641+00:00"
   }
  ],
  "titles": [
-  "কপ-৩১ সম্মেলনে বিশ্বনেতাদের সঙ্গে প্রধানমন্ত্রী তারেক রহমানের শুভেচ্ছা বিনিময়",
   "পর্তুগাল দল থেকে ‘নিষিদ্ধ’ রোনালদো",
   "একাত্তরের বিজয় মুক্তিযোদ্ধাদের রক্তে কেনা, ভারতের দান নয়: রাশেদ প্রধান - MZamin",
   "ফ্রান্সজুড়ে বিক্ষোভ স্কুল বন্ধের নির্দেশ",
@@ -7847,7 +7846,8 @@
   "সবজির দামে সেঞ্চুরি, কাটছে না বাজারের অস্থিরতা",
   "রিয়াল ছাড়তে চান এনদ্রিক, মরিনহো বললেন ‘থাকতে হবে’ - MZamin",
   "অশান্ত জাজিরায় ২৫ প্লাটুন বিজিবি",
-  "স্বর্ণা-আফিয়ার রেকর্ড জুটিও বাঁচাতে পারলো না বাংলাদেশকে - MZamin"
+  "স্বর্ণা-আফিয়ার রেকর্ড জুটিও বাঁচাতে পারলো না বাংলাদেশকে - MZamin",
+  "যুক্তরাষ্ট্রে ২০৩০ ও ২০৩৪ বিশ্বকাপ সম্প্রচারের স্বত্ব নেটফ্লিক্সের - MZamin"
  ],
  "seeded": [
   "dailysangram",
