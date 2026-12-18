@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65352",
   "https://www.mzamin.com/article/65591",
   "https://www.mzamin.com/article/65597",
   "https://www.mzamin.com/article/65670",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/education-campus/4PhdfWioNlsCxvM2/",
   "https://dailysangram.com/bangladesh/accidents/AKLaKhx1C8kqGSP0/",
   "https://dailysangram.com/bangladesh/crime/AiXIGwniJTZUYJYi/",
-  "https://dailysangram.com/bangladesh/country-news/PV6h05Y98PMxcBm1/"
+  "https://dailysangram.com/bangladesh/country-news/PV6h05Y98PMxcBm1/",
+  "https://dailysangram.com/bangladesh/national/EyrfOjdxhgcbVqPd/"
  ],
  "posts": [
   {
@@ -7593,10 +7593,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/PV6h05Y98PMxcBm1/",
    "time": "2026-12-18T10:51:51.693634+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/EyrfOjdxhgcbVqPd/",
+   "time": "2026-12-18T11:00:56.017855+00:00"
   }
  ],
  "titles": [
-  "মানুষের সেবায় জামায়াতের কার্যক্রম অব্যাহত থাকবে",
   "ভারত গেল বাংলাদেশ যুব টেবিল টেনিস দল",
   "জহির উদ্দিন স্বপনের সঙ্গে বায়োফার্মার এমডির সাক্ষাৎ",
   "শিশু-কিশোরদের মেধা, জ্ঞান ও প্রযুক্তিতে পারদর্শী হতে হবে : তারেক রহমান",
@@ -7895,7 +7898,8 @@
   "বাউবির অগ্রযাত্রায় প্রত্যেককে দায়িত্বশীল ভূমিকা রাখতে হবে: ভিসি",
   "ডুমুরিয়ায় বাস উল্টে বেতারশিল্পী নিহত, আহত ৮",
   "খুলনায় এসআরবি’র অভিযানে অস্ত্রসহ ২ সন্ত্রাসী গ্রেফতার",
-  "ঝিনাইদহে শুরু হলো ব্র্যাক ব্যাংক অপরাজেয় আলো নারী হকি প্রতিযোগিতা"
+  "ঝিনাইদহে শুরু হলো ব্র্যাক ব্যাংক অপরাজেয় আলো নারী হকি প্রতিযোগিতা",
+  "হাদির খুনি দিল্লির হেফাজতে, মন্ত্রী খুঁজছেন ইন্টারপোলে: রাশেদ প্রধান"
  ],
  "seeded": [
   "dailysangram",
