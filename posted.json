@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64669",
-  "https://www.mzamin.com/article/64999",
   "https://www.mzamin.com/article/64600",
   "https://www.mzamin.com/article/64851",
   "https://www.mzamin.com/article/62347",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/Q2jmns2tSGRS/",
   "https://dailysangram.com/bangladesh/national/6AVZWwhOiA80/",
   "https://www.mzamin.com/article/71308",
-  "https://www.mzamin.com/article/71309"
+  "https://www.mzamin.com/article/71309",
+  "https://www.mzamin.com/article/71311",
+  "https://www.mzamin.com/article/71310"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69051",
-   "time": "2026-12-11T04:20:32.144842+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69053",
    "time": "2026-12-11T04:30:50.281115+00:00"
@@ -7589,11 +7585,17 @@
   {
    "url": "https://www.mzamin.com/article/71309",
    "time": "2026-12-18T04:10:39.869307+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71311",
+   "time": "2026-12-18T04:20:37.695768+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71310",
+   "time": "2026-12-18T04:20:47.685643+00:00"
   }
  ],
  "titles": [
-  "রিয়াদকে লক্ষ্য করে একের পর এক ক্ষেপণাস্ত্র-ড্রোন নিক্ষেপ",
-  "শেয়ারবাজারে বড় উত্থান",
   "দর বাড়লেও পুঁজিবাজারে পতন অব্যাহত",
   "লামিন ইয়ামাল কি মুসলিম, ধর্ম নিয়ে যা জানা গেল",
   "‘রেড অ্যালার্ট’ জারি করল আমিরাত",
@@ -7891,7 +7893,9 @@
   "বাংলাদেশিদের আশ্রয় পাওয়ার হার ১১.৮ শতাংশ - MZamin",
   "পদোন্নতি ছাড়াই ৮ বছরে উচ্চতর গ্রেড পাবেন যেসব সরকারি কর্মচারী",
   "ঢাকায় তাপমাত্রা আরও কমেছে, আজ কেমন থাকবে আবহাওয়া - MZamin",
-  "এপস্টেইন বিল নিয়ে ট্রাম্পের ভেটো, বাতিল করল মার্কিন কংগ্রেস - MZamin"
+  "এপস্টেইন বিল নিয়ে ট্রাম্পের ভেটো, বাতিল করল মার্কিন কংগ্রেস - MZamin",
+  "শ্যামপুরে স্টিল মিলে মেশিন বিস্ফোরণে দগ্ধ ৫ - MZamin",
+  "ওয়াশিংটন ডিসির বাংলাদেশ দূতাবাসে বিজয় দিবস উদযাপন - MZamin"
  ],
  "seeded": [
   "dailysangram",
