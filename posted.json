@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/xoSg2RrUfeMlOmn4/",
-  "https://www.mzamin.com/article/65564",
-  "https://www.mzamin.com/article/65581",
-  "https://www.mzamin.com/article/65562",
   "https://dailysangram.com/bangladesh/country-news/bPbxGU3pCTljYXL2/",
   "https://dailysangram.com/bangladesh/country-news/yGp1sbYGAnQw/",
   "https://dailysangram.com/bangladesh/country-news/kpAbtZMRnjld/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/capital/nkTMWTtLDQ6PQIzt/",
   "https://dailysangram.com/bangladesh/politics/Ye53x4Hv8O3fc8Ze/",
   "https://dailysangram.com/bangladesh/politics/N0xxkNNYNH8vx8B1/",
-  "https://dailysangram.com/bangladesh/capital/yZJbQXr1atmsBAVW/"
+  "https://dailysangram.com/bangladesh/capital/yZJbQXr1atmsBAVW/",
+  "https://dailysangram.com/economy/markets/b7jFVP4fvXZji2EK/",
+  "https://dailysangram.com/bangladesh/country-news/gvqRTqoUfCz2glbL/",
+  "https://dailysangram.com/bangladesh/politics/GgHoOG1Es8HtoK2c/",
+  "https://dailysangram.com/bangladesh/country-news/oGqn39BZExqrQHfW/"
  ],
  "posts": [
   {
@@ -7589,11 +7589,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/nkTMWTtLDQ6PQIzt/",
    "time": "2026-12-18T16:10:45.723225+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/markets/b7jFVP4fvXZji2EK/",
+   "time": "2026-12-18T16:20:43.833422+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/gvqRTqoUfCz2glbL/",
+   "time": "2026-12-18T16:21:58.180683+00:00"
   }
  ],
  "titles": [
-  "ইউরোপের বাজারে বাংলাদেশি পণ্য বাড়াতে প্যারিসে বৈঠক",
-  "খুলনায় বস্তিতে আগুনে পাঁচ ঘর পুড়ে ছাই, ক্ষতি ১০ লাখ টাকা",
   "বাউবিতে মহান বিজয় দিবস উদযাপনজাতীয় স্মৃতিসৌধে নবনিযুক্ত ভিসির শ্রদ্ধা নিবেদন",
   "যথাযোগ্য মর্যাদায় কুড়িগ্রামে পালিত হলো বিজয় দিবস",
   "মাঝি মামুনকে আটকের প্রতিবাদে জেলখানা ঘাটে ট্রলার চলাচল বন্ধ, মানববন্ধন",
@@ -7891,7 +7897,9 @@
   "চরপাথরঘাটায় বিজয় মেলার উদ্বোধন - MZamin",
   "যুক্তরাষ্ট্রের জনসংখ্যা বৃদ্ধির হার ইতিহাসে সর্বনিম্ন - MZamin",
   "ইনকিলাব মঞ্চের ‘শহীদি সমাবেশে’ দল-মত নির্বিশেষে ঐক্যবদ্ধ বাংলাদেশ",
-  "জনগণের ন্যায়বিচার প্রতিষ্ঠা নিশ্চিত করতে হবে   --- প্রধান বিচারপতি"
+  "জনগণের ন্যায়বিচার প্রতিষ্ঠা নিশ্চিত করতে হবে   --- প্রধান বিচারপতি",
+  "শীতের সবজি উঠলেও কমেনি দামের উত্তাপ",
+  "যান্ত্রিক ত্রুটিতে শুরু হলো না কেরুর আখ মাড়াই, অনিশ্চয়তায় চাষি ও শ্রমিক"
  ],
  "seeded": [
   "dailysangram",
