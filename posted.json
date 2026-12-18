@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/z0MGKnxmefWC/",
-  "https://dailysangram.com/bangladesh/crime/Fyc7KOSrZYVMiF7q/",
   "https://dailysangram.com/international/AuVd14tnqOzK2xSq/",
   "https://www.mzamin.com/article/65688",
   "https://www.mzamin.com/article/65689",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/national/dDUARvUMFGOixq7I/",
   "https://dailysangram.com/bangladesh/crime/7fGrVcA978R8I2tC/",
   "https://www.mzamin.com/article/71328",
-  "https://dailysangram.com/bangladesh/politics/HrRXchIiNzCPSrua/"
+  "https://dailysangram.com/bangladesh/politics/HrRXchIiNzCPSrua/",
+  "https://dailysangram.com/bangladesh/national/02NMIJbHxMFux21w/",
+  "https://dailysangram.com/bangladesh/politics/PHdlvuGUURmd2r63/"
  ],
  "posts": [
   {
@@ -7557,10 +7557,13 @@
   {
    "url": "https://www.mzamin.com/article/71328",
    "time": "2026-12-18T09:40:53.370818+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/02NMIJbHxMFux21w/",
+   "time": "2026-12-18T09:50:42.027606+00:00"
   }
  ],
  "titles": [
-  "নবগঠিত চন্দ্রগঞ্জ উপজেলায় প্রথম বিজয় দিবস পালিত - MZamin",
   "চার বছরে তাপপ্রবাহে ইউরোপে ২ লাখের বেশি মৃত্যু",
   "ইউরোপে ২০২৬ সালে অবৈধ অভিবাসন কমেছে ৪০ শতাংশ",
   "৩ পাতার চিঠিতে মেসি কী লিখলেন?",
@@ -7859,7 +7862,8 @@
   "‘ঢাকা মহানগর দক্ষিণের কোথাও ঘাঁটি গড়লে আমার নেটওয়ার্কে ধরা পড়বেন’ - MZamin",
   "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী",
   "ঝিনাইদহে শহীদ মিনার চত্বরে ফ্রি মেডিকেল ক্যাম্প, সেবা পেলেন সহস্রাধিক মানুষ",
-  "নাটোরে গ্রামীণ ব্যাংক ও জনস্বাস্থ্য প্রকৌশল অফিসে পেট্রোল ঢেলে আগুন - MZamin"
+  "নাটোরে গ্রামীণ ব্যাংক ও জনস্বাস্থ্য প্রকৌশল অফিসে পেট্রোল ঢেলে আগুন - MZamin",
+  "হাদি হত্যার বিচার না হলে সরকারের ক্ষমতায় থাকার দরকার নেই: ভিপি সাদিক কায়েম"
  ],
  "seeded": [
   "dailysangram",
