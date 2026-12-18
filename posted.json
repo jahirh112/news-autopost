@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/62378",
   "https://www.mzamin.com/article/64670",
   "https://www.mzamin.com/article/65000",
   "https://www.mzamin.com/article/64602",
@@ -2999,17 +2998,10 @@
   "https://dailysangram.com/bangladesh/health/x6ZqtdLO7egM4Uhf/",
   "https://www.mzamin.com/article/71303",
   "https://www.mzamin.com/article/71304",
-  "https://www.mzamin.com/article/71305"
+  "https://www.mzamin.com/article/71305",
+  "https://www.mzamin.com/article/71306"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69048",
-   "time": "2026-12-11T03:11:16.611685+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69047",
-   "time": "2026-12-11T03:11:39.979440+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69049",
    "time": "2026-12-11T03:51:03.016116+00:00"
@@ -7585,10 +7577,13 @@
   {
    "url": "https://www.mzamin.com/article/71305",
    "time": "2026-12-18T03:10:33.160695+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71306",
+   "time": "2026-12-18T03:20:31.531494+00:00"
   }
  ],
  "titles": [
-  "একাকী বাসিন্দাদের জন্য ঘণ্টায় ৪ ডলারের কাজের সহায়তাকর্মী দিচ্ছে দক্ষিণ কোরিয়া",
   "তারুণ্যের উচ্ছ্বাস : মাদ্রিদে বিশ্বসেরারা",
   "আর্জেন্টিনার আচরণ ছিল জঘন্য: জো হার্ট",
   "শেয়ারবাজারে ব্যাপক দরপতন",
@@ -7887,7 +7882,8 @@
   "বিএনপি-জামায়াতের পাল্টা মিছিল",
   "সাবেক সচিব আবু আলম শহীদ খান আটক - MZamin",
   "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - MZamin",
-  "দক্ষ কর্মী যাওয়া বেড়েছে, কমেছে কর্মসংস্থান - MZamin"
+  "দক্ষ কর্মী যাওয়া বেড়েছে, কমেছে কর্মসংস্থান - MZamin",
+  "সাবেক সংসদ সদস্য তুহিন গ্রেপ্তার - MZamin"
  ],
  "seeded": [
   "dailysangram",
