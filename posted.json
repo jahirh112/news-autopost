@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/62344",
-  "https://www.mzamin.com/article/65328",
   "https://www.mzamin.com/article/65327",
   "https://www.mzamin.com/article/65326",
   "https://www.mzamin.com/article/65324",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/71317",
   "https://dailysangram.com/bangladesh/education-campus/an7cbSMU4bkY/",
   "https://dailysangram.com/economy/markets/74zBu2PvtADQ/",
-  "https://www.mzamin.com/article/71318"
+  "https://www.mzamin.com/article/71318",
+  "https://dailysangram.com/bangladesh/country-news/7sdmUSAyAsMQ/",
+  "https://www.mzamin.com/article/71319"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/YvId3gz7waeR/",
-   "time": "2026-12-11T07:51:12.973428+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69069",
-   "time": "2026-12-11T07:51:51.487072+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/markets/tCCnuame1tey/",
    "time": "2026-12-11T08:10:40.543793+00:00"
@@ -7545,11 +7537,17 @@
   {
    "url": "https://www.mzamin.com/article/71318",
    "time": "2026-12-18T07:50:43.403655+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/7sdmUSAyAsMQ/",
+   "time": "2026-12-18T08:00:48.156605+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71319",
+   "time": "2026-12-18T08:00:58.358531+00:00"
   }
  ],
  "titles": [
-  "শ্রীপুরে জামায়াতে ইসলামীর বিজয় দিবসের র‍্যালি ও সমাবেশ অনুষ্ঠিত",
-  "নরসিংদীতে সরকারী খাল দখলের অভিযোগ নিয়ে বিতর্ক - MZamin",
   "কপ-৩১ সম্মেলনে বিশ্বনেতাদের সঙ্গে প্রধানমন্ত্রী তারেক রহমানের শুভেচ্ছা বিনিময়",
   "পর্তুগাল দল থেকে ‘নিষিদ্ধ’ রোনালদো",
   "একাত্তরের বিজয় মুক্তিযোদ্ধাদের রক্তে কেনা, ভারতের দান নয়: রাশেদ প্রধান - MZamin",
@@ -7847,7 +7845,9 @@
   "এবার পাঞ্জাবি গায়ক গুরু রানধাওয়ার বাড়ির সামনে গুলি - MZamin",
   "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষায় প্রতি আসনে লড়ছেন ১৬ জন",
   "সবজির দামে সেঞ্চুরি, কাটছে না বাজারের অস্থিরতা",
-  "রিয়াল ছাড়তে চান এনদ্রিক, মরিনহো বললেন ‘থাকতে হবে’ - MZamin"
+  "রিয়াল ছাড়তে চান এনদ্রিক, মরিনহো বললেন ‘থাকতে হবে’ - MZamin",
+  "অশান্ত জাজিরায় ২৫ প্লাটুন বিজিবি",
+  "স্বর্ণা-আফিয়ার রেকর্ড জুটিও বাঁচাতে পারলো না বাংলাদেশকে - MZamin"
  ],
  "seeded": [
   "dailysangram",
