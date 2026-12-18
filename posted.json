@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65571",
   "https://dailysangram.com/bangladesh/national/8aKfm8Z3uWPz3aul/",
   "https://dailysangram.com/bangladesh/crime/h3va3NrQyYUSHZOj/",
   "https://www.mzamin.com/article/65692",
@@ -2999,17 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/6RWVJAwdCnjgvEgw/",
   "https://dailysangram.com/bangladesh/education-campus/OvUTzjb7hiDSTDNt/",
   "https://dailysangram.com/bangladesh/crime/LIsEnYiOhb3f6ZVi/",
-  "https://dailysangram.com/bangladesh/politics/y88u7b1RHZGqDuyC/"
+  "https://dailysangram.com/bangladesh/politics/y88u7b1RHZGqDuyC/",
+  "https://www.mzamin.com/article/71377"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69109",
-   "time": "2026-12-11T14:20:50.673113+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69108",
-   "time": "2026-12-11T14:21:07.794695+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/R0zB5ZgSPk1VLTUN/",
    "time": "2026-12-11T14:40:45.734832+00:00"
@@ -7621,10 +7613,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/OvUTzjb7hiDSTDNt/",
    "time": "2026-12-18T14:11:54.549130+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71377",
+   "time": "2026-12-18T14:30:50.176463+00:00"
   }
  ],
  "titles": [
-  "এক মাসে জ্বালানি তেলের দাম ১৪ শতাংশ কমেছে",
   "বিজয় দিবসে রানীগঞ্জে ছাত্রশিবিরের ফুটবল প্রীতি ম্যাচ, ১-০ গোলে জয়ী ‘শহীদ আবরার ফাহাদ’ দল",
   "ভারতে কয়লাখনিতে বিস্ফোরণ, নিহত বেড়ে ১৮",
   "জাতীয় বিশ্ববিদ্যালয়ের প্রথম নারী প্রো-ভিসি ড. নাসরিন সুলতানার যোগদান",
@@ -7923,7 +7918,8 @@
   "জাজিরায় যৌথবাহিনী ও নিষিদ্ধ আওয়ামী লীগের সংঘর্ষে পুলিশ-বিজিবিসহ আহত ৪০, সতর্ক অবস্থানে যৌথবাহিনী",
   "বেনাপোল সীমান্তে এবার বিজিবি’র কাঁটাতারের ব্যারিকেড - MZamin",
   "ভূরুঙ্গামারীর সোনাহাট সেতুর কাজ দ্রুত শেষ করার দাবিতে মানববন্ধন অনুষ্ঠিত",
-  "চবি শিবিরের অর্ধশতাব্দীর পথচলা, সংগ্রাম ও অর্জন নতুন প্রজন্মের জন্য অনুপ্রেরণা: হামিদুর রহমান আযাদ"
+  "চবি শিবিরের অর্ধশতাব্দীর পথচলা, সংগ্রাম ও অর্জন নতুন প্রজন্মের জন্য অনুপ্রেরণা: হামিদুর রহমান আযাদ",
+  "১৪০০ মানুষকে হত্যা করেও তাদের রক্ত পিপাসা মিটেনি: আইজিপি - MZamin"
  ],
  "seeded": [
   "dailysangram",
