@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65702",
-  "https://www.mzamin.com/article/65703",
-  "https://dailysangram.com/bangladesh/politics/KAxn46gk9NQiZJPi/",
-  "https://dailysangram.com/bangladesh/accidents/UD03lVCgSfGO5shU/",
-  "https://www.mzamin.com/article/65704",
-  "https://www.mzamin.com/article/65705",
-  "https://dailysangram.com/bangladesh/country-news/ruFPO6iqzs788alX/",
-  "https://www.mzamin.com/article/65707",
   "https://www.mzamin.com/article/65706",
   "https://www.mzamin.com/article/65708",
   "https://www.mzamin.com/article/65907",
@@ -2999,33 +2991,17 @@
   "https://www.mzamin.com/article/71404",
   "https://www.mzamin.com/article/71371",
   "https://www.mzamin.com/article/71619",
-  "https://www.mzamin.com/article/71407"
+  "https://www.mzamin.com/article/71407",
+  "https://www.mzamin.com/article/71402",
+  "https://www.mzamin.com/article/71398",
+  "https://www.mzamin.com/article/71397",
+  "https://www.mzamin.com/article/71393",
+  "https://www.mzamin.com/article/71392",
+  "https://www.mzamin.com/article/71652",
+  "https://www.mzamin.com/article/71401",
+  "https://www.mzamin.com/article/71400"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69334",
-   "time": "2026-12-11T18:40:41.222725+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69326",
-   "time": "2026-12-11T18:40:51.322582+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69325",
-   "time": "2026-12-11T18:41:02.525160+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69320",
-   "time": "2026-12-11T18:41:17.659556+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69387",
-   "time": "2026-12-11T18:41:30.867029+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69384",
-   "time": "2026-12-11T18:41:42.517767+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69383",
    "time": "2026-12-11T18:41:52.769466+00:00"
@@ -7585,15 +7561,33 @@
   {
    "url": "https://www.mzamin.com/article/71404",
    "time": "2026-12-18T18:32:46.781084+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71402",
+   "time": "2026-12-18T18:40:43.570528+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71398",
+   "time": "2026-12-18T18:40:55.156799+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71397",
+   "time": "2026-12-18T18:41:05.432040+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71393",
+   "time": "2026-12-18T18:41:14.537704+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71392",
+   "time": "2026-12-18T18:41:28.374360+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71652",
+   "time": "2026-12-18T18:41:37.807842+00:00"
   }
  ],
  "titles": [
-  "শেষ ষোলো নিশ্চিতের আগে বার্সেলোনার টিম বাসে হামলা - MZamin",
-  "আমাদের মুক্তিযুদ্ধের আশা পূরণ হয়নি: ফজলুর রহমান এমপি - MZamin",
-  "বীরশ্রেষ্ঠদের পরিবারের দেখভাল সরকার ও রাষ্ট্রের দায়িত্ব --রাষ্ট্রপতি",
-  "অ্যাডিলেডে মুখোমুখি চোটে ঘায়েল অজি-কিউরা - MZamin",
-  "জাপানে কর্মজীবী পরিবারকে বছরে সর্বোচ্চ ২ লাখ ৭০ হাজার ইয়েন ভাতা দেয়ার পরিকল্পনা - MZamin",
-  "বঙ্গবন্ধুর ভাষণ বাজানোকে কেন্দ্র করে ব্যবসায়ী গ্রেপ্তার - MZamin",
   "আইপিএল ছেড়ে গেলে ভারতে কোচিং ও ধারাভাষ্যও দিতে পারবেন না ক্রিকেটাররা! - MZamin",
   "ফেনীতে বিএনপি’র দু’গ্রুপের সংঘর্ষে আহত ১৫ - MZamin",
   "‘বিতর্কে না গিয়ে মুক্তিযুদ্ধের প্রকৃত ইতিহাস তুলে ধরতে হবে’ - MZamin",
@@ -7887,7 +7881,13 @@
   "পলাতক, ফ্যাসিস্ট, খুনি বাহিনী প্রতিদিন গুজব ছড়াচ্ছে: আইজিপি - MZamin",
   "সৈয়দপুরে তৈরি ঝাড়ু বিদেশে রপ্তানির প্রত্যাশা - MZamin",
   "খুলনার সন্ত্রাসী মমি অস্ত্রসহ গ্রেপ্তার - MZamin",
-  "কানাইঘাটে মামলায় আসামি ২ শতাধিক - MZamin"
+  "কানাইঘাটে মামলায় আসামি ২ শতাধিক - MZamin",
+  "নোয়াখালীতে নিখোঁজ বিএনপি নেতার সন্ধানে নদীতে তল্লাশি - MZamin",
+  "কিশোরগঞ্জে প্রবাসী কর্মীর মেধাবী সন্তানদের শিক্ষাবৃত্তি - MZamin",
+  "চুনারুঘাটে জমি নিয়ে সংঘর্ষে নিহত ১ - MZamin",
+  "সড়ক দুর্ঘটনার আড়ালে নির্যাতনের ঘটনা তদন্তে বেরিয়ে এলো মৃত্যুর কারণ - MZamin",
+  "বিএনপি নেতার স্ত্রী হওয়ায় ১২ বছর বেতন-ভাতা বঞ্চিত - MZamin",
+  "থমথমে জাজিরা - MZamin"
  ],
  "seeded": [
   "dailysangram",
