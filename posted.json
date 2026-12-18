@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/5lKScylWMxHXTUXg/",
   "https://www.mzamin.com/article/65592",
   "https://www.mzamin.com/article/65598",
   "https://www.mzamin.com/article/65672",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/71333",
   "https://www.mzamin.com/article/71332",
   "https://dailysangram.com/bangladesh/country-news/HJYaQZTYeMIzUV5I/",
-  "https://www.mzamin.com/article/71334"
+  "https://www.mzamin.com/article/71334",
+  "https://www.mzamin.com/article/71335"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/yA25UGS17QvhmjtC/",
-   "time": "2026-12-11T10:31:34.436261+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69079",
    "time": "2026-12-11T10:51:14.176979+00:00"
@@ -7581,10 +7577,13 @@
   {
    "url": "https://www.mzamin.com/article/71334",
    "time": "2026-12-18T10:31:14.309075+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71335",
+   "time": "2026-12-18T10:40:39.407585+00:00"
   }
  ],
  "titles": [
-  "সমঝোতা নাকি যুদ্ধ, কোন পথে হাঁটবেন ‘পরাজিত’ ট্রাম্প",
   "টিটির নতুন কোচ ইউতাকা নাকানো ঢাকায়",
   "আদ্-দ্বীন হাসপাতাল পুরোদমে চালু হলো",
   "ডেমোক্রাটদের জয়জয়কার",
@@ -7883,7 +7882,8 @@
   "বৃটেনে সপ্তাহে শতাধিক সাইবার হামলা - MZamin",
   "বিয়ের অনুষ্ঠানে গাড়িচাপায় বৃটিশ বর নিহত - MZamin",
   "পাইকগাছায় ননদ-বৌদিকে কুপিয়ে হত্যায় দৃষ্টান্তমূলক শাস্তির নির্দেশ এমপি আবুল কালাম আজাদের",
-  "গণতান্ত্রিক সংস্কৃতি গড়ে তোলার কথা বলতেন হাদি: আখতার হোসেন - MZamin"
+  "গণতান্ত্রিক সংস্কৃতি গড়ে তোলার কথা বলতেন হাদি: আখতার হোসেন - MZamin",
+  "মিশরের সঙ্গে ট্রাম্পের ‘বোর্ড অব পিসের’ চুক্তি - MZamin"
  ],
  "seeded": [
   "dailysangram",
