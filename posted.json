@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/oKKsBsz6FwT0h7tG/",
   "https://dailysangram.com/international/JH3WXuGoBYXT/",
   "https://www.mzamin.com/article/65669",
   "https://www.mzamin.com/article/65346",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/national/EyrfOjdxhgcbVqPd/",
   "https://dailysangram.com/international/uhS2ZDxRmMYH3B1E/",
   "https://www.mzamin.com/article/71337",
-  "https://www.mzamin.com/article/71336"
+  "https://www.mzamin.com/article/71336",
+  "https://www.mzamin.com/article/71338"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69082",
-   "time": "2026-12-11T11:31:07.872394+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/accidents/O09C5AUghctXZL5B/",
    "time": "2026-12-11T11:41:21.251006+00:00"
@@ -7593,10 +7589,13 @@
   {
    "url": "https://www.mzamin.com/article/71337",
    "time": "2026-12-18T11:30:48.747472+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71338",
+   "time": "2026-12-18T11:40:37.434347+00:00"
   }
  ],
  "titles": [
-  "শিশু-কিশোরদের মেধা, জ্ঞান ও প্রযুক্তিতে পারদর্শী হতে হবে : তারেক রহমান",
   "দেলদুয়ারে জামায়াতের চেয়ারম্যান প্রার্থী আরিফুলের বাড়িতে অগ্নিসংযোগ, জেলা আমিরের নিন্দা ও প্রতিবাদ",
   "এবার টানতে পারে  যুদ্ধের লাগাম",
   "অ্যাঙ্গোলায় সোনার খনি ধসে নিহত ২৮",
@@ -7895,7 +7894,8 @@
   "ঝিনাইদহে শুরু হলো ব্র্যাক ব্যাংক অপরাজেয় আলো নারী হকি প্রতিযোগিতা",
   "হাদির খুনি দিল্লির হেফাজতে, মন্ত্রী খুঁজছেন ইন্টারপোলে: রাশেদ প্রধান",
   "রাশিয়ার সঙ্গে সংযুক্ত ক্রিমিয়া সেতুতে ইউক্রেনের হামলা : রুশ কর্মকর্তা",
-  "আইইউবিএটিতে চলছে আন্তর্জাতিক প্রোগ্রামিং প্রতিযোগিতা - MZamin"
+  "আইইউবিএটিতে চলছে আন্তর্জাতিক প্রোগ্রামিং প্রতিযোগিতা - MZamin",
+  "সন্তানদের শিক্ষা থেকে বাড়িভাড়া— ফিফার অর্থে সবই চেয়েছিলেন ইনফান্তিনো! - MZamin"
  ],
  "seeded": [
   "dailysangram",
