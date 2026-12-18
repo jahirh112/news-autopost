@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/o4uWy11ebH9H5hfa/",
-  "https://dailysangram.com/bangladesh/politics/r8iaRZqXLdWa/",
-  "https://dailysangram.com/bangladesh/politics/EL57ENcp1aDE/",
   "https://dailysangram.com/bangladesh/politics/z0MGKnxmefWC/",
   "https://dailysangram.com/bangladesh/crime/Fyc7KOSrZYVMiF7q/",
   "https://dailysangram.com/international/AuVd14tnqOzK2xSq/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/71327",
   "https://www.mzamin.com/article/71325",
   "https://www.mzamin.com/article/71326",
-  "https://dailysangram.com/bangladesh/national/dDUARvUMFGOixq7I/"
+  "https://dailysangram.com/bangladesh/national/dDUARvUMFGOixq7I/",
+  "https://dailysangram.com/bangladesh/crime/7fGrVcA978R8I2tC/",
+  "https://www.mzamin.com/article/71328",
+  "https://dailysangram.com/bangladesh/politics/HrRXchIiNzCPSrua/"
  ],
  "posts": [
   {
@@ -7549,11 +7549,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/dDUARvUMFGOixq7I/",
    "time": "2026-12-18T09:30:49.210720+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/7fGrVcA978R8I2tC/",
+   "time": "2026-12-18T09:40:45.378995+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71328",
+   "time": "2026-12-18T09:40:53.370818+00:00"
   }
  ],
  "titles": [
-  "না ফেরার দেশে ইতালি ও ইন্টারের কিংবদন্তি ফুটবলার",
-  "রহনপুর পুনর্ভবা মহানন্দা আইডিয়াল কলেজে বিজয় দিবস ও বার্ষিক ক্রীড়া-সাংস্কৃতিক অনুষ্ঠান",
   "নবগঠিত চন্দ্রগঞ্জ উপজেলায় প্রথম বিজয় দিবস পালিত - MZamin",
   "চার বছরে তাপপ্রবাহে ইউরোপে ২ লাখের বেশি মৃত্যু",
   "ইউরোপে ২০২৬ সালে অবৈধ অভিবাসন কমেছে ৪০ শতাংশ",
@@ -7851,7 +7857,9 @@
   "প্রবাসীদের স্বার্থ সুরক্ষা ও অভিবাসন ব্যয় কমাতে কার্যকর পদক্ষেপের আহ্বান রাষ্ট্রপতির - MZamin",
   "পুরোনো চুক্তির বিশেষ বিধান বাতিলে সংসদের অনুমোদন - MZamin",
   "‘ঢাকা মহানগর দক্ষিণের কোথাও ঘাঁটি গড়লে আমার নেটওয়ার্কে ধরা পড়বেন’ - MZamin",
-  "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী"
+  "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী",
+  "ঝিনাইদহে শহীদ মিনার চত্বরে ফ্রি মেডিকেল ক্যাম্প, সেবা পেলেন সহস্রাধিক মানুষ",
+  "নাটোরে গ্রামীণ ব্যাংক ও জনস্বাস্থ্য প্রকৌশল অফিসে পেট্রোল ঢেলে আগুন - MZamin"
  ],
  "seeded": [
   "dailysangram",
