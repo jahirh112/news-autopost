@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/62347",
-  "https://www.mzamin.com/article/64666",
-  "https://www.mzamin.com/article/64998",
   "https://www.mzamin.com/article/64598",
   "https://www.mzamin.com/article/64849",
   "https://www.mzamin.com/article/62345",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/71311",
   "https://www.mzamin.com/article/71310",
   "https://www.mzamin.com/article/71312",
-  "https://dailysangram.com/bangladesh/country-news/QX3lPpCtErDg/"
+  "https://dailysangram.com/bangladesh/country-news/QX3lPpCtErDg/",
+  "https://www.mzamin.com/article/71313",
+  "https://dailysangram.com/bangladesh/country-news/bUDvooshCTgU/",
+  "https://www.mzamin.com/article/71314"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69055",
-   "time": "2026-12-11T04:51:06.911190+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69056",
    "time": "2026-12-11T05:10:57.454451+00:00"
@@ -7593,10 +7589,13 @@
   {
    "url": "https://www.mzamin.com/article/71312",
    "time": "2026-12-18T04:50:53.535075+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71313",
+   "time": "2026-12-18T05:00:42.893521+00:00"
   }
  ],
  "titles": [
-  "লামিন ইয়ামাল কি মুসলিম, ধর্ম নিয়ে যা জানা গেল",
   "‘রেড অ্যালার্ট’ জারি করল আমিরাত",
   "পরাজিত শক্তি নানা ধরনের নাশকতা সৃষ্টি করে আবার ফিরে আসার স্বপ্ন দেখছে - MZamin",
   "ইতিহাস গড়ে টানা তৃতীয়বার বর্ষসেরা মেসি - MZamin",
@@ -7895,7 +7894,8 @@
   "এপস্টেইন বিল নিয়ে ট্রাম্পের ভেটো, বাতিল করল মার্কিন কংগ্রেস - MZamin",
   "শ্যামপুরে স্টিল মিলে মেশিন বিস্ফোরণে দগ্ধ ৫ - MZamin",
   "ওয়াশিংটন ডিসির বাংলাদেশ দূতাবাসে বিজয় দিবস উদযাপন - MZamin",
-  "হাঙ্গেরির দাবাড়ু যুবতীর সঙ্গে গুকেশের ছবি ঘিরে তোলপাড় - MZamin"
+  "হাঙ্গেরির দাবাড়ু যুবতীর সঙ্গে গুকেশের ছবি ঘিরে তোলপাড় - MZamin",
+  "রাজধানীতে ২৪ ঘণ্টায় গ্রেপ্তার ৪৭৭ - MZamin"
  ],
  "seeded": [
   "dailysangram",
