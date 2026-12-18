@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/bPbxGU3pCTljYXL2/",
-  "https://dailysangram.com/bangladesh/country-news/yGp1sbYGAnQw/",
-  "https://dailysangram.com/bangladesh/country-news/kpAbtZMRnjld/",
-  "https://dailysangram.com/bangladesh/country-news/ORNX8i1DpeJ4/",
   "https://www.mzamin.com/article/65574",
   "https://dailysangram.com/bangladesh/country-news/FZGOWGY5otFM/",
   "https://dailysangram.com/bangladesh/country-news/Sg2pD1Zud8s9/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/economy/markets/b7jFVP4fvXZji2EK/",
   "https://dailysangram.com/bangladesh/country-news/gvqRTqoUfCz2glbL/",
   "https://dailysangram.com/bangladesh/politics/GgHoOG1Es8HtoK2c/",
-  "https://dailysangram.com/bangladesh/country-news/oGqn39BZExqrQHfW/"
+  "https://dailysangram.com/bangladesh/country-news/oGqn39BZExqrQHfW/",
+  "https://dailysangram.com/bangladesh/capital/ugfbqf7AfcR0owly/",
+  "https://dailysangram.com/sports/cricket/ATaLdr8GTXcHZpDT/",
+  "https://dailysangram.com/bangladesh/politics/B9HLYbtlKawpYnPH/",
+  "https://dailysangram.com/bangladesh/country-news/saqU1U7VJCGrjbxx/"
  ],
  "posts": [
   {
@@ -7597,10 +7597,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/gvqRTqoUfCz2glbL/",
    "time": "2026-12-18T16:21:58.180683+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/ugfbqf7AfcR0owly/",
+   "time": "2026-12-18T16:31:05.225180+00:00"
   }
  ],
  "titles": [
-  "বাউবিতে মহান বিজয় দিবস উদযাপনজাতীয় স্মৃতিসৌধে নবনিযুক্ত ভিসির শ্রদ্ধা নিবেদন",
   "যথাযোগ্য মর্যাদায় কুড়িগ্রামে পালিত হলো বিজয় দিবস",
   "মাঝি মামুনকে আটকের প্রতিবাদে জেলখানা ঘাটে ট্রলার চলাচল বন্ধ, মানববন্ধন",
   "কুয়াশায় দুই দফা সংঘর্ষের কবলে লঞ্চ, ২৫ যাত্রী আহত",
@@ -7899,7 +7902,8 @@
   "ইনকিলাব মঞ্চের ‘শহীদি সমাবেশে’ দল-মত নির্বিশেষে ঐক্যবদ্ধ বাংলাদেশ",
   "জনগণের ন্যায়বিচার প্রতিষ্ঠা নিশ্চিত করতে হবে   --- প্রধান বিচারপতি",
   "শীতের সবজি উঠলেও কমেনি দামের উত্তাপ",
-  "যান্ত্রিক ত্রুটিতে শুরু হলো না কেরুর আখ মাড়াই, অনিশ্চয়তায় চাষি ও শ্রমিক"
+  "যান্ত্রিক ত্রুটিতে শুরু হলো না কেরুর আখ মাড়াই, অনিশ্চয়তায় চাষি ও শ্রমিক",
+  "পণবন্দী তিনজনকে নিয়ে ভিডিও করার স্থান শনাক্ত"
  ],
  "seeded": [
   "dailysangram",
