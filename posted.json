@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65662",
-  "https://www.mzamin.com/article/65594",
-  "https://dailysangram.com/bangladesh/country-news/iCbN7CZw6SAF6xtm/",
   "https://www.mzamin.com/article/65660",
   "https://dailysangram.com/bangladesh/national/kXBulsat0xdnRA8U/",
   "https://www.mzamin.com/article/65593",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/71343",
   "https://www.mzamin.com/article/71355",
   "https://dailysangram.com/bangladesh/national/SytzV9ps9FdEBDPJ/",
-  "https://www.mzamin.com/article/71356"
+  "https://www.mzamin.com/article/71356",
+  "https://dailysangram.com/bangladesh/country-news/MInLdXkp1oWOp32T/",
+  "https://www.mzamin.com/article/71358",
+  "https://www.mzamin.com/article/71357"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69087",
-   "time": "2026-12-11T12:50:48.544076+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69088",
    "time": "2026-12-11T13:00:50.823175+00:00"
@@ -7605,12 +7601,21 @@
   {
    "url": "https://www.mzamin.com/article/71356",
    "time": "2026-12-18T12:40:53.585881+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/MInLdXkp1oWOp32T/",
+   "time": "2026-12-18T12:51:02.357486+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71358",
+   "time": "2026-12-18T12:51:13.469520+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71357",
+   "time": "2026-12-18T12:51:23.873110+00:00"
   }
  ],
  "titles": [
-  "ঝিনাইদহে ধান বিক্রি করে লোকসান, বৃষ্টিতে পচেছে বিচালি, দিশেহারা কৃষক",
-  "ঝিনাইদহ সীমান্তে ভারত থেকে অনুপ্রবেশকালে ২ নারী আটক",
-  "কঙ্গো-উগান্ডায় ইবোলা প্রকোপ",
   "ভয়াবহ খাদ্য সংকটে জর্জরিত সুদান",
   "ট্রাম্পের বৈশ্বিক শুল্ক অবৈধ",
   "বগুড়ায় সাংবাদিক ইউনিয়নের মিডিয়া কাপ ক্রিকেট টুর্নামেন্টে চ্যাম্পিয়ন যমুনা একাদশ",
@@ -7907,7 +7912,10 @@
   "২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান, মোদির কাছে প্রস্তাব পাঠাল ঢাকা - MZamin",
   "আসাফউদ্দৌল্লাহ আর নেই - MZamin",
   "নভেম্বর মাসে সীমান্তে বিজিবির অভিযানে ২০০ কোটি টাকার পণ্য জব্দ",
-  "প্রেসিডেন্টের হাত থেকে সিআইপি সম্মাননা নিলেন ব্যবসায়ী সাহেদ - MZamin"
+  "প্রেসিডেন্টের হাত থেকে সিআইপি সম্মাননা নিলেন ব্যবসায়ী সাহেদ - MZamin",
+  "৬১ কোটি টাকা লোকসানের বোঝা নিয়ে জয়পুরহাট চিনিকলে আখ মাড়াই শুরু",
+  "নতুন জলবায়ু তহবিলের ৮ কোটি ৩৬ লাখ ডলার পাবে কোন পাঁচ দেশ - MZamin",
+  "ভারতের কাছে হেরে বিদায় নিলো বাংলাদেশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
