@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/OypS0a5CxMz1dkyg/",
-  "https://www.mzamin.com/article/65589",
   "https://www.mzamin.com/article/65647",
   "https://www.mzamin.com/article/65646",
   "https://www.mzamin.com/article/65642",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/71359",
   "https://dailysangram.com/bangladesh/country-news/qmkwUYVGt4upU67S/",
   "https://dailysangram.com/bangladesh/crime/9T14W557Cp3GKuIQ/",
-  "https://dailysangram.com/bangladesh/politics/Iv7dapoINhV0u4Zr/"
+  "https://dailysangram.com/bangladesh/politics/Iv7dapoINhV0u4Zr/",
+  "https://dailysangram.com/bangladesh/country-news/FOokTBLb5VGOhsXI/",
+  "https://dailysangram.com/bangladesh/politics/ImS6h8P1Tdd38B5e/"
  ],
  "posts": [
   {
@@ -7613,10 +7613,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/9T14W557Cp3GKuIQ/",
    "time": "2026-12-18T13:10:55.144597+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/FOokTBLb5VGOhsXI/",
+   "time": "2026-12-18T13:20:57.128562+00:00"
   }
  ],
  "titles": [
-  "বগুড়ায় সাংবাদিক ইউনিয়নের মিডিয়া কাপ ক্রিকেট টুর্নামেন্টে চ্যাম্পিয়ন যমুনা একাদশ",
   "চীনে ফুটবল বিশ্বকাপে অংশ নিতে যাচ্ছে সিরাজদীখানের তানভীর ও মাহিম",
   "১০ জেলায় বইছে শৈত্যপ্রবাহ, সর্বনিম্ন ৭ ডিগ্রি তাপমাত্রা পঞ্চগড়ে",
   "ঝিনাইদহে লাল-সবুজের রঙে রাঙা শিশুরা, বিজয়ের আনন্দে মুখর",
@@ -7915,7 +7918,8 @@
   "নতুন জলবায়ু তহবিলের ৮ কোটি ৩৬ লাখ ডলার পাবে কোন পাঁচ দেশ - MZamin",
   "ভারতের কাছে হেরে বিদায় নিলো বাংলাদেশ - MZamin",
   "‌‌মতলব উত্তরে ৩ নং সাদুল্লাপুর ইউনিয়নের চেয়ারম্যান পদপ্রার্থী ডা. নাজমুলের উদ্যোগে কম্বল বিতরণ",
-  "পিয়াসের হত‍্যাকারীদের ফাঁসির দাবিতে ভূরুঙ্গামারীতে মানববন্ধন অনুষ্ঠিত"
+  "পিয়াসের হত‍্যাকারীদের ফাঁসির দাবিতে ভূরুঙ্গামারীতে মানববন্ধন অনুষ্ঠিত",
+  "নৌ-পুলিশ ফাঁড়ি ও বিজিবির হয়রানির প্রতিবাদে শ্যামনগরে মানববন্ধন"
  ],
  "seeded": [
   "dailysangram",
