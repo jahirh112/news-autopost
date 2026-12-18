@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65599",
   "https://dailysangram.com/bangladesh/politics/o4uWy11ebH9H5hfa/",
   "https://dailysangram.com/bangladesh/politics/r8iaRZqXLdWa/",
   "https://dailysangram.com/bangladesh/politics/EL57ENcp1aDE/",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/71324",
   "https://www.mzamin.com/article/71327",
   "https://www.mzamin.com/article/71325",
-  "https://www.mzamin.com/article/71326"
+  "https://www.mzamin.com/article/71326",
+  "https://dailysangram.com/bangladesh/national/dDUARvUMFGOixq7I/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/Wk8u04bHYWHO/",
-   "time": "2026-12-11T09:20:49.758675+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69075",
    "time": "2026-12-11T09:51:21.750645+00:00"
@@ -7549,10 +7545,13 @@
   {
    "url": "https://www.mzamin.com/article/71325",
    "time": "2026-12-18T09:10:52.941667+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/dDUARvUMFGOixq7I/",
+   "time": "2026-12-18T09:30:49.210720+00:00"
   }
  ],
  "titles": [
-  "ফ্রান্সজুড়ে শিক্ষার্থীদের বিক্ষোভ, গ্রেপ্তার ৫০০",
   "না ফেরার দেশে ইতালি ও ইন্টারের কিংবদন্তি ফুটবলার",
   "রহনপুর পুনর্ভবা মহানন্দা আইডিয়াল কলেজে বিজয় দিবস ও বার্ষিক ক্রীড়া-সাংস্কৃতিক অনুষ্ঠান",
   "নবগঠিত চন্দ্রগঞ্জ উপজেলায় প্রথম বিজয় দিবস পালিত - MZamin",
@@ -7851,7 +7850,8 @@
   "হাদি হত্যার প্রতিবাদ সমাবেশে শাহবাগে মানুষের ঢল",
   "প্রবাসীদের স্বার্থ সুরক্ষা ও অভিবাসন ব্যয় কমাতে কার্যকর পদক্ষেপের আহ্বান রাষ্ট্রপতির - MZamin",
   "পুরোনো চুক্তির বিশেষ বিধান বাতিলে সংসদের অনুমোদন - MZamin",
-  "‘ঢাকা মহানগর দক্ষিণের কোথাও ঘাঁটি গড়লে আমার নেটওয়ার্কে ধরা পড়বেন’ - MZamin"
+  "‘ঢাকা মহানগর দক্ষিণের কোথাও ঘাঁটি গড়লে আমার নেটওয়ার্কে ধরা পড়বেন’ - MZamin",
+  "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী"
  ],
  "seeded": [
   "dailysangram",
