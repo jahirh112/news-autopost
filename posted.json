@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64858",
-  "https://www.mzamin.com/article/62473",
   "https://www.mzamin.com/article/64671",
   "https://www.mzamin.com/article/65001",
   "https://www.mzamin.com/article/64608",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/environment/zIJofe4qLc258g3v/",
   "https://dailysangram.com/bangladesh/capital/AzMGJIf1QNOpX4Wg/",
   "https://dailysangram.com/economy/agriculture/3ugfJA3Z8Xd4q96w/",
-  "https://dailysangram.com/bangladesh/capital/F9MDxc6XfVnIWldC/"
+  "https://dailysangram.com/bangladesh/capital/F9MDxc6XfVnIWldC/",
+  "https://dailysangram.com/bangladesh/country-news/kFrRsKuVtHwV472b/",
+  "https://dailysangram.com/bangladesh/country-news/jjolq6kksEISStnv/"
  ],
  "posts": [
   {
@@ -7569,11 +7569,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/F9MDxc6XfVnIWldC/",
    "time": "2026-12-18T01:11:00.573107+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/kFrRsKuVtHwV472b/",
+   "time": "2026-12-18T01:20:53.469371+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/jjolq6kksEISStnv/",
+   "time": "2026-12-18T01:21:05.229401+00:00"
   }
  ],
  "titles": [
-  "বিশ্বকাপ ফাইনালে মারামারি, ফিফার বিবৃতি",
-  "ডিএসইর বাজার মূলধন কমলো ৫ হাজার কোটি টাকা",
   "চলন্ত মাইক্রোবাসে আগুন, নারীসহ দু’জনের মৃত্যু - MZamin",
   "কলকাতায় বাংলাদেশ উপ হাইকমিশনে বিজয় দিবস উপলক্ষে আলোকচিত্র প্রদর্শনী - MZamin",
   "ইরান যুদ্ধের জ্বালানি ঘাটতি মেটাতে সহায়তা করতে চায় রাশিয়া",
@@ -7871,7 +7877,9 @@
   "হাম ও ডেঙ্গুতে ছয়জনের মৃত্যু",
   "চুয়াডাঙ্গা ও কুড়িগ্রামে জেঁকে বসেছে শীত",
   "পাতাবাহার নয়, লাল পান",
-  "শ্রমিকের অধিকার প্রতিষ্ঠায়  ঐক্যবদ্ধ হওয়ার আহ্বান"
+  "শ্রমিকের অধিকার প্রতিষ্ঠায়  ঐক্যবদ্ধ হওয়ার আহ্বান",
+  "এসে গেছে পরিযায়ী পাখিরা",
+  "বিএনপি-জামায়াতের পাল্টা মিছিল"
  ],
  "seeded": [
   "dailysangram",
