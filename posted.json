@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/8aKfm8Z3uWPz3aul/",
-  "https://dailysangram.com/bangladesh/crime/h3va3NrQyYUSHZOj/",
-  "https://www.mzamin.com/article/65692",
-  "https://www.mzamin.com/article/65691",
-  "https://www.mzamin.com/article/65586",
-  "https://www.mzamin.com/article/65570",
-  "https://dailysangram.com/bangladesh/national/rtpqtzKdGdR3/",
   "https://www.mzamin.com/article/65585",
   "https://www.mzamin.com/article/65568",
   "https://dailysangram.com/bangladesh/national/DrDbZJumb89BkB4C/",
@@ -2999,21 +2992,16 @@
   "https://dailysangram.com/bangladesh/education-campus/OvUTzjb7hiDSTDNt/",
   "https://dailysangram.com/bangladesh/crime/LIsEnYiOhb3f6ZVi/",
   "https://dailysangram.com/bangladesh/politics/y88u7b1RHZGqDuyC/",
-  "https://www.mzamin.com/article/71377"
+  "https://www.mzamin.com/article/71377",
+  "https://www.mzamin.com/article/71403",
+  "https://www.mzamin.com/article/71395",
+  "https://dailysangram.com/bangladesh/national/lsDZ38uddrqYEbyV/",
+  "https://dailysangram.com/bangladesh/politics/XQggZHVcMjuw7hUj/",
+  "https://dailysangram.com/bangladesh/politics/MiTX5JEDeVWyOuvv/",
+  "https://www.mzamin.com/article/71394",
+  "https://www.mzamin.com/article/71396"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/frk4IMvFasR27zZh/",
-   "time": "2026-12-11T15:10:49.243846+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/DWkkeH0t9yq0lOHL/",
-   "time": "2026-12-11T15:11:08.526784+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69329",
-   "time": "2026-12-11T15:20:43.885399+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69361",
    "time": "2026-12-11T15:40:43.026410+00:00"
@@ -7593,12 +7581,21 @@
   {
    "url": "https://www.mzamin.com/article/71377",
    "time": "2026-12-18T14:30:50.176463+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71403",
+   "time": "2026-12-18T15:20:49.907248+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71395",
+   "time": "2026-12-18T15:20:59.874459+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/lsDZ38uddrqYEbyV/",
+   "time": "2026-12-18T15:21:12.344867+00:00"
   }
  ],
  "titles": [
-  "বিজয় দিবসে রানীগঞ্জে ছাত্রশিবিরের ফুটবল প্রীতি ম্যাচ, ১-০ গোলে জয়ী ‘শহীদ আবরার ফাহাদ’ দল",
-  "ভারতে কয়লাখনিতে বিস্ফোরণ, নিহত বেড়ে ১৮",
-  "জাতীয় বিশ্ববিদ্যালয়ের প্রথম নারী প্রো-ভিসি ড. নাসরিন সুলতানার যোগদান",
   "বীর শহিদদের আত্মত্যাগের চেতনায় মানবিক বাংলাদেশ গড়ার আহ্বান গাকৃবি ভিসির",
   "ইউরোপের বাজারে বাংলাদেশি পণ্য বাড়াতে প্যারিসে বৈঠক",
   "খুলনায় বস্তিতে আগুনে পাঁচ ঘর পুড়ে ছাই, ক্ষতি ১০ লাখ টাকা",
@@ -7895,7 +7892,10 @@
   "বেনাপোল সীমান্তে এবার বিজিবি’র কাঁটাতারের ব্যারিকেড - MZamin",
   "ভূরুঙ্গামারীর সোনাহাট সেতুর কাজ দ্রুত শেষ করার দাবিতে মানববন্ধন অনুষ্ঠিত",
   "চবি শিবিরের অর্ধশতাব্দীর পথচলা, সংগ্রাম ও অর্জন নতুন প্রজন্মের জন্য অনুপ্রেরণা: হামিদুর রহমান আযাদ",
-  "১৪০০ মানুষকে হত্যা করেও তাদের রক্ত পিপাসা মিটেনি: আইজিপি - MZamin"
+  "১৪০০ মানুষকে হত্যা করেও তাদের রক্ত পিপাসা মিটেনি: আইজিপি - MZamin",
+  "চরপাথরঘাটায় বিজয় মেলার উদ্বোধন - MZamin",
+  "যুক্তরাষ্ট্রের জনসংখ্যা বৃদ্ধির হার ইতিহাসে সর্বনিম্ন - MZamin",
+  "ইনকিলাব মঞ্চের ‘শহীদি সমাবেশে’ দল-মত নির্বিশেষে ঐক্যবদ্ধ বাংলাদেশ"
  ],
  "seeded": [
   "dailysangram",
