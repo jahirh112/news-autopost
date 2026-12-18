@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65642",
-  "https://www.mzamin.com/article/65588",
   "https://www.mzamin.com/article/65640",
   "https://dailysangram.com/bangladesh/national/mO9vC8owOSYy9hEC/",
   "https://www.mzamin.com/article/65572",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/FOokTBLb5VGOhsXI/",
   "https://dailysangram.com/bangladesh/politics/ImS6h8P1Tdd38B5e/",
   "https://dailysangram.com/bangladesh/country-news/XY2EGdsYn2L9mxoT/",
-  "https://dailysangram.com/bangladesh/politics/nB1Zl2bePbPcTBFZ/"
+  "https://dailysangram.com/bangladesh/politics/nB1Zl2bePbPcTBFZ/",
+  "https://dailysangram.com/bangladesh/crime/OwVFD7NJFy2udUFV/",
+  "https://www.mzamin.com/article/71360"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69091",
-   "time": "2026-12-11T13:40:40.137115+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/QExFZygBR9Md8Owu/",
    "time": "2026-12-11T14:01:04.397689+00:00"
@@ -7621,11 +7617,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/XY2EGdsYn2L9mxoT/",
    "time": "2026-12-18T13:30:44.629963+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/OwVFD7NJFy2udUFV/",
+   "time": "2026-12-18T13:50:53.980242+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71360",
+   "time": "2026-12-18T13:51:05.294628+00:00"
   }
  ],
  "titles": [
-  "১০ জেলায় বইছে শৈত্যপ্রবাহ, সর্বনিম্ন ৭ ডিগ্রি তাপমাত্রা পঞ্চগড়ে",
-  "ঝিনাইদহে লাল-সবুজের রঙে রাঙা শিশুরা, বিজয়ের আনন্দে মুখর",
   "ফ্যাসিবাদমুক্ত বাংলাদেশ গড়াই হোক বিজয় দিবসের অঙ্গীকার: আব্দুল হালিম  ‎",
   "বিদায় মেসি",
   "এক মাসে জ্বালানি তেলের দাম ১৪ শতাংশ কমেছে",
@@ -7923,7 +7925,9 @@
   "‌‌মতলব উত্তরে ৩ নং সাদুল্লাপুর ইউনিয়নের চেয়ারম্যান পদপ্রার্থী ডা. নাজমুলের উদ্যোগে কম্বল বিতরণ",
   "পিয়াসের হত‍্যাকারীদের ফাঁসির দাবিতে ভূরুঙ্গামারীতে মানববন্ধন অনুষ্ঠিত",
   "নৌ-পুলিশ ফাঁড়ি ও বিজিবির হয়রানির প্রতিবাদে শ্যামনগরে মানববন্ধন",
-  "ঝিনাইদহে আখের দাম বাড়ায় চাষে ফিরছেন কৃষক"
+  "ঝিনাইদহে আখের দাম বাড়ায় চাষে ফিরছেন কৃষক",
+  "জাজিরায় যৌথবাহিনী ও নিষিদ্ধ আওয়ামী লীগের সংঘর্ষে পুলিশ-বিজিবিসহ আহত ৪০, সতর্ক অবস্থানে যৌথবাহিনী",
+  "বেনাপোল সীমান্তে এবার বিজিবি’র কাঁটাতারের ব্যারিকেড - MZamin"
  ],
  "seeded": [
   "dailysangram",
