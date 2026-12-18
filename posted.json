@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64855",
   "https://www.mzamin.com/article/62378",
   "https://www.mzamin.com/article/64670",
   "https://www.mzamin.com/article/65000",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/jjolq6kksEISStnv/",
   "https://dailysangram.com/bangladesh/health/x6ZqtdLO7egM4Uhf/",
   "https://www.mzamin.com/article/71303",
-  "https://www.mzamin.com/article/71304"
+  "https://www.mzamin.com/article/71304",
+  "https://www.mzamin.com/article/71305"
  ],
  "posts": [
   {
@@ -7581,10 +7581,13 @@
   {
    "url": "https://www.mzamin.com/article/71304",
    "time": "2026-12-18T02:50:36.176199+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71305",
+   "time": "2026-12-18T03:10:33.160695+00:00"
   }
  ],
  "titles": [
-  "ইরান যুদ্ধের জ্বালানি ঘাটতি মেটাতে সহায়তা করতে চায় রাশিয়া",
   "একাকী বাসিন্দাদের জন্য ঘণ্টায় ৪ ডলারের কাজের সহায়তাকর্মী দিচ্ছে দক্ষিণ কোরিয়া",
   "তারুণ্যের উচ্ছ্বাস : মাদ্রিদে বিশ্বসেরারা",
   "আর্জেন্টিনার আচরণ ছিল জঘন্য: জো হার্ট",
@@ -7883,7 +7886,8 @@
   "এসে গেছে পরিযায়ী পাখিরা",
   "বিএনপি-জামায়াতের পাল্টা মিছিল",
   "সাবেক সচিব আবু আলম শহীদ খান আটক - MZamin",
-  "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - MZamin"
+  "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - MZamin",
+  "দক্ষ কর্মী যাওয়া বেড়েছে, কমেছে কর্মসংস্থান - MZamin"
  ],
  "seeded": [
   "dailysangram",
