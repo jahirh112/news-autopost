@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65346",
-  "https://dailysangram.com/bangladesh/country-news/Le6HNR95G6ANQV0d/",
-  "https://www.mzamin.com/article/65353",
-  "https://www.mzamin.com/article/65596",
-  "https://www.mzamin.com/article/65653",
   "https://www.mzamin.com/article/65664",
   "https://dailysangram.com/bangladesh/national/2cpBscv6bsy7YU1G/",
   "https://www.mzamin.com/article/65333",
@@ -2999,17 +2994,14 @@
   "https://www.mzamin.com/article/71336",
   "https://www.mzamin.com/article/71338",
   "https://dailysangram.com/bangladesh/national/02KlDgd96jVZgf9c/",
-  "https://www.mzamin.com/article/71339"
+  "https://www.mzamin.com/article/71339",
+  "https://www.mzamin.com/article/71340",
+  "https://dailysangram.com/bangladesh/country-news/zTNYIdVsLu9UbvRJ/",
+  "https://dailysangram.com/bangladesh/country-news/VQsiKCddx3m9ZJN0/",
+  "https://www.mzamin.com/article/71341",
+  "https://dailysangram.com/bangladesh/politics/dsZRm32kMgvnUt0y/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69085",
-   "time": "2026-12-11T12:01:34.740813+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/DyAoF98HUmcdv3CN/",
-   "time": "2026-12-11T12:11:04.329798+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/H12tmMvRJaY3sC9S/",
    "time": "2026-12-11T12:21:12.760626+00:00"
@@ -7589,13 +7581,25 @@
   {
    "url": "https://www.mzamin.com/article/71339",
    "time": "2026-12-18T12:01:05.926344+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71340",
+   "time": "2026-12-18T12:10:45.579496+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/zTNYIdVsLu9UbvRJ/",
+   "time": "2026-12-18T12:10:58.147413+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/VQsiKCddx3m9ZJN0/",
+   "time": "2026-12-18T12:11:12.890543+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71341",
+   "time": "2026-12-18T12:11:24.780893+00:00"
   }
  ],
  "titles": [
-  "অ্যাঙ্গোলায় সোনার খনি ধসে নিহত ২৮",
-  "প্রাথমিক ক্যাম্পে ডাক পেলেন ৩২ টিটি খেলোয়াড়",
-  "৪ মোবাইল অপারেটরকে ৮ কোটি ৬৮ লাখ টাকা জরিমানা",
-  "গণতান্ত্রিক প্রজাতন্ত্র কঙ্গোয় ইবোলায় কমপক্ষে ১১৮ জনের মৃত্যু",
   "বিওএ কর্মকর্তার অনাকাক্সিক্ষত অনুরোধ, স্যার পদত্যাগ করুন",
   "ঈদে ওয়ালটন ফ্রিজ কিনে মিলিয়নিয়ার হলেন ভালুকার খোকন মিয়া",
   "ঢাবিকে হারিয়ে ফাইনালে জাতীয় বিশ্ববিদ্যালয়",
@@ -7891,7 +7895,11 @@
   "আইইউবিএটিতে চলছে আন্তর্জাতিক প্রোগ্রামিং প্রতিযোগিতা - MZamin",
   "সন্তানদের শিক্ষা থেকে বাড়িভাড়া— ফিফার অর্থে সবই চেয়েছিলেন ইনফান্তিনো! - MZamin",
   "এই সরকার হাদি হত্যার বিচার না করলে জনগণ সরকারের বিচার করবে: বিরোধীদলীয় নেতা",
-  "স্বাধীনতার ৫৫ বছরেও বদলায়নি প্রবাসীদের ভাগ্য - MZamin"
+  "স্বাধীনতার ৫৫ বছরেও বদলায়নি প্রবাসীদের ভাগ্য - MZamin",
+  "এবিজি মিডিয়া কাপের প্রথম শিরোপা চ্যানেল আইয়ের - MZamin",
+  "মুক্তাগাছায় সাবিকুন্নাহার মুন্নী এমপির  দুটি রাস্তার সংস্কার ও উন্নয়নকাজ উদ্বোধন",
+  "রোটারি ক্লাব অব ভাওয়ালের ১৪তম চার্টার ডে ও ৫০০তম সভা উদ্‌যাপন",
+  "৪২ মরদেহের খোঁজ মিলেছে, এখনও নিখোঁজ অনেকে - MZamin"
  ],
  "seeded": [
   "dailysangram",
