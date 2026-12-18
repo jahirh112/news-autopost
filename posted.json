@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64600",
-  "https://www.mzamin.com/article/64851",
   "https://www.mzamin.com/article/62347",
   "https://www.mzamin.com/article/64666",
   "https://www.mzamin.com/article/64998",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/71308",
   "https://www.mzamin.com/article/71309",
   "https://www.mzamin.com/article/71311",
-  "https://www.mzamin.com/article/71310"
+  "https://www.mzamin.com/article/71310",
+  "https://www.mzamin.com/article/71312",
+  "https://dailysangram.com/bangladesh/country-news/QX3lPpCtErDg/"
  ],
  "posts": [
   {
@@ -7589,10 +7589,13 @@
   {
    "url": "https://www.mzamin.com/article/71310",
    "time": "2026-12-18T04:20:47.685643+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71312",
+   "time": "2026-12-18T04:50:53.535075+00:00"
   }
  ],
  "titles": [
-  "দর বাড়লেও পুঁজিবাজারে পতন অব্যাহত",
   "লামিন ইয়ামাল কি মুসলিম, ধর্ম নিয়ে যা জানা গেল",
   "‘রেড অ্যালার্ট’ জারি করল আমিরাত",
   "পরাজিত শক্তি নানা ধরনের নাশকতা সৃষ্টি করে আবার ফিরে আসার স্বপ্ন দেখছে - MZamin",
@@ -7891,7 +7894,8 @@
   "ঢাকায় তাপমাত্রা আরও কমেছে, আজ কেমন থাকবে আবহাওয়া - MZamin",
   "এপস্টেইন বিল নিয়ে ট্রাম্পের ভেটো, বাতিল করল মার্কিন কংগ্রেস - MZamin",
   "শ্যামপুরে স্টিল মিলে মেশিন বিস্ফোরণে দগ্ধ ৫ - MZamin",
-  "ওয়াশিংটন ডিসির বাংলাদেশ দূতাবাসে বিজয় দিবস উদযাপন - MZamin"
+  "ওয়াশিংটন ডিসির বাংলাদেশ দূতাবাসে বিজয় দিবস উদযাপন - MZamin",
+  "হাঙ্গেরির দাবাড়ু যুবতীর সঙ্গে গুকেশের ছবি ঘিরে তোলপাড় - MZamin"
  ],
  "seeded": [
   "dailysangram",
