@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/kXBulsat0xdnRA8U/",
-  "https://www.mzamin.com/article/65593",
-  "https://www.mzamin.com/article/65658",
   "https://dailysangram.com/bangladesh/country-news/OypS0a5CxMz1dkyg/",
   "https://www.mzamin.com/article/65589",
   "https://www.mzamin.com/article/65647",
@@ -2999,17 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/MInLdXkp1oWOp32T/",
   "https://www.mzamin.com/article/71358",
   "https://www.mzamin.com/article/71357",
-  "https://www.mzamin.com/article/71359"
+  "https://www.mzamin.com/article/71359",
+  "https://dailysangram.com/bangladesh/country-news/qmkwUYVGt4upU67S/",
+  "https://dailysangram.com/bangladesh/crime/9T14W557Cp3GKuIQ/",
+  "https://dailysangram.com/bangladesh/politics/Iv7dapoINhV0u4Zr/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69088",
-   "time": "2026-12-11T13:00:50.823175+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69089",
-   "time": "2026-12-11T13:10:40.347833+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69091",
    "time": "2026-12-11T13:40:40.137115+00:00"
@@ -7613,11 +7605,17 @@
   {
    "url": "https://www.mzamin.com/article/71357",
    "time": "2026-12-18T12:51:23.873110+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/qmkwUYVGt4upU67S/",
+   "time": "2026-12-18T13:10:43.604516+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/9T14W557Cp3GKuIQ/",
+   "time": "2026-12-18T13:10:55.144597+00:00"
   }
  ],
  "titles": [
-  "ভয়াবহ খাদ্য সংকটে জর্জরিত সুদান",
-  "ট্রাম্পের বৈশ্বিক শুল্ক অবৈধ",
   "বগুড়ায় সাংবাদিক ইউনিয়নের মিডিয়া কাপ ক্রিকেট টুর্নামেন্টে চ্যাম্পিয়ন যমুনা একাদশ",
   "চীনে ফুটবল বিশ্বকাপে অংশ নিতে যাচ্ছে সিরাজদীখানের তানভীর ও মাহিম",
   "১০ জেলায় বইছে শৈত্যপ্রবাহ, সর্বনিম্ন ৭ ডিগ্রি তাপমাত্রা পঞ্চগড়ে",
@@ -7915,7 +7913,9 @@
   "প্রেসিডেন্টের হাত থেকে সিআইপি সম্মাননা নিলেন ব্যবসায়ী সাহেদ - MZamin",
   "৬১ কোটি টাকা লোকসানের বোঝা নিয়ে জয়পুরহাট চিনিকলে আখ মাড়াই শুরু",
   "নতুন জলবায়ু তহবিলের ৮ কোটি ৩৬ লাখ ডলার পাবে কোন পাঁচ দেশ - MZamin",
-  "ভারতের কাছে হেরে বিদায় নিলো বাংলাদেশ - MZamin"
+  "ভারতের কাছে হেরে বিদায় নিলো বাংলাদেশ - MZamin",
+  "‌‌মতলব উত্তরে ৩ নং সাদুল্লাপুর ইউনিয়নের চেয়ারম্যান পদপ্রার্থী ডা. নাজমুলের উদ্যোগে কম্বল বিতরণ",
+  "পিয়াসের হত‍্যাকারীদের ফাঁসির দাবিতে ভূরুঙ্গামারীতে মানববন্ধন অনুষ্ঠিত"
  ],
  "seeded": [
   "dailysangram",
