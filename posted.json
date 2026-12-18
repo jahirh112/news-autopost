@@ -1,18 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65383",
-  "https://www.mzamin.com/article/65381",
-  "https://www.mzamin.com/article/65370",
-  "https://www.mzamin.com/article/65369",
-  "https://dailysangram.com/bangladesh/capital/sKQttHSS6Abzvtnv/",
-  "https://www.mzamin.com/article/65367",
-  "https://www.mzamin.com/article/65690",
-  "https://www.mzamin.com/article/65693",
-  "https://www.mzamin.com/article/65382",
-  "https://dailysangram.com/bangladesh/crime/SFR2FUqU5jL5UcxO/",
-  "https://dailysangram.com/bangladesh/capital/dSnHzQKnmPxX/",
-  "https://www.mzamin.com/article/65368",
-  "https://dailysangram.com/bangladesh/capital/1ijQIv9GqUQANhds/",
   "https://dailysangram.com/bangladesh/capital/2RarBMO9yc7KzArC/",
   "https://dailysangram.com/bangladesh/capital/5wu3D38beS20EBEL/",
   "https://dailysangram.com/bangladesh/education-campus/0TQrmBAs65RKBBuu/",
@@ -2999,49 +2986,22 @@
   "https://www.mzamin.com/article/71604",
   "https://www.mzamin.com/article/71617",
   "https://www.mzamin.com/article/71649",
-  "https://www.mzamin.com/article/71610"
+  "https://www.mzamin.com/article/71610",
+  "https://www.mzamin.com/article/71631",
+  "https://www.mzamin.com/article/71630",
+  "https://www.mzamin.com/article/71376",
+  "https://www.mzamin.com/article/71628",
+  "https://www.mzamin.com/article/71375",
+  "https://www.mzamin.com/article/71627",
+  "https://www.mzamin.com/article/71374",
+  "https://www.mzamin.com/article/71623",
+  "https://www.mzamin.com/article/71372",
+  "https://www.mzamin.com/article/71622",
+  "https://www.mzamin.com/article/71602",
+  "https://www.mzamin.com/article/71624",
+  "https://www.mzamin.com/article/71373"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69304",
-   "time": "2026-12-11T18:12:28.187102+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69327",
-   "time": "2026-12-11T18:12:39.355297+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69368",
-   "time": "2026-12-11T18:20:37.060491+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69303",
-   "time": "2026-12-11T18:20:48.031385+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69317",
-   "time": "2026-12-11T18:20:59.379260+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69367",
-   "time": "2026-12-11T18:21:10.744917+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69316",
-   "time": "2026-12-11T18:21:22.070579+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69366",
-   "time": "2026-12-11T18:21:34.783678+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69115",
-   "time": "2026-12-11T18:21:48.657364+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69315",
-   "time": "2026-12-11T18:22:28.083704+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69365",
    "time": "2026-12-11T18:22:41.391945+00:00"
@@ -7593,19 +7553,49 @@
   {
    "url": "https://www.mzamin.com/article/71604",
    "time": "2026-12-18T18:12:16.690401+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71631",
+   "time": "2026-12-18T18:20:39.957766+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71630",
+   "time": "2026-12-18T18:20:50.077211+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71376",
+   "time": "2026-12-18T18:21:01.251381+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71628",
+   "time": "2026-12-18T18:21:10.744227+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71375",
+   "time": "2026-12-18T18:21:20.309111+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71627",
+   "time": "2026-12-18T18:21:30.210225+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71374",
+   "time": "2026-12-18T18:21:44.391216+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71623",
+   "time": "2026-12-18T18:21:58.605628+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71372",
+   "time": "2026-12-18T18:22:11.966455+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71622",
+   "time": "2026-12-18T18:22:32.397301+00:00"
   }
  ],
  "titles": [
-  "আল্লামা ইকবালের কবর জেয়ারত, ফাতেহা পাঠ ও দর্শনার্থী বইয়ে মন্তব্য লিখলেন স্পিকার",
-  "মাওলানা মওদুদীর ঐতিহাসিক চেয়ার-টেবিল দেখে আবেগঘন স্মৃতিচারণ এমপি মোমেনের",
-  "পিএসসি সংস্কার ও নিয়োগে স্বচ্ছতা নিশ্চিতসহ ১৩ দফা দাবি",
-  "অনেক সরকারি কর্মকর্তা-কর্মচারী ১ নভেম্বর বাড়তি বেতন পাবেন না",
-  "সুইজারল্যান্ডের চিকিৎসক সংকট বাংলাদেশের জন্য খুলছে নতুন সম্ভাবনা",
-  "আগামী ১ এপ্রিল থেকে জাপানে বাংলাদেশি কর্মী নিয়োগ শুরু",
-  "রাজধানীতে বিএনপি’র বিজয় র‌্যালি আজ - MZamin",
-  "আইসিসিতে কমতে পারে বাংলাদেশের রাজস্ব ভাগ - MZamin",
-  "বঙ্গভবনে প্রেসিডেন্টের সংবর্ধনায় মিলনমেলা - MZamin",
-  "শহীদ মুশতাক একাদশের জয় - MZamin",
   "এশিয়া কাপের সেমিতে ভারতকে পেলো সাদিয়ারা - MZamin",
   "হাসিনার দেশে ফেরাকে কেন্দ্র করে বেনাপোলে বাঙ্কার নির্মাণ - MZamin",
   "এশিয়ান ইয়ুথ আরচারির বাছাইয়ে তৃতীয় আলিফ পঞ্চম কুলসুম - MZamin",
@@ -7895,7 +7885,17 @@
   "অপহরণের ১৪ দিন পর গর্ত থেকে শিশু উদ্ধার - MZamin",
   "বাংলাদেশ সফরে আসবে ভারত জানালেন বিসিসিআই সচিব - MZamin",
   "শান্তিগঞ্জে সড়ক মেরামতকাজের ভিত্তিপ্রস্তর স্থাপন - MZamin",
-  "ঢাকায় আবাহনী মোহামেডান দ্বৈরথ আজ - MZamin"
+  "ঢাকায় আবাহনী মোহামেডান দ্বৈরথ আজ - MZamin",
+  "নথিপত্র তছনছ, টাকা লুটের অভিযোগ - MZamin",
+  "নড়াইলে নিষিদ্ধ ঘোষিত ছাত্রলীগ নেতা গ্রেপ্তার - MZamin",
+  "গোলের চেয়ে বড় প্রশ্ন, সুযোগ কাজে লাগাবে কে - MZamin",
+  "ওসমানী বিমানবন্দরে প্রবাসী লাউঞ্জ উদ্বোধন - MZamin",
+  "কোহলির ১০০ সেঞ্চুরি দেখতে চান শোয়েব আখতার - MZamin",
+  "টেকনাফে ২৫ কোটি টাকার ক্রিস্টাল মেথ উদ্ধার - MZamin",
+  "ফিফার অর্থে বাড়ি গাড়ির পরিকল্পনা ছিল ইনফান্তিনোর - MZamin",
+  "লক্ষ্মীছড়ি জোনের সাঁড়াশি অভিযানে গাঁজার সাম্রাজ্য ধ্বংস - MZamin",
+  "যুক্তরাষ্ট্রে ঘরে বসেও টাকা খরচ করে দেখতে হবে বিশ্বকাপ - MZamin",
+  "মানবজমিন প্রতিনিধির মা পরলোকে - MZamin"
  ],
  "seeded": [
   "dailysangram",
