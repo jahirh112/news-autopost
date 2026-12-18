@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/AuVd14tnqOzK2xSq/",
-  "https://www.mzamin.com/article/65688",
-  "https://www.mzamin.com/article/65689",
-  "https://dailysangram.com/bangladesh/country-news/spZjfhbH9hIYrlfc/",
-  "https://dailysangram.com/economy/banking-insurance/IY4gjEfc70l6WEh3/",
   "https://www.mzamin.com/article/65686",
   "https://dailysangram.com/bangladesh/health/lexlzmFR4Q5RxvcI/",
   "https://www.mzamin.com/article/65685",
@@ -2999,17 +2994,14 @@
   "https://www.mzamin.com/article/71328",
   "https://dailysangram.com/bangladesh/politics/HrRXchIiNzCPSrua/",
   "https://dailysangram.com/bangladesh/national/02NMIJbHxMFux21w/",
-  "https://dailysangram.com/bangladesh/politics/PHdlvuGUURmd2r63/"
+  "https://dailysangram.com/bangladesh/politics/PHdlvuGUURmd2r63/",
+  "https://dailysangram.com/bangladesh/country-news/bYS53QLYPsWrdIB7/",
+  "https://www.mzamin.com/article/71329",
+  "https://dailysangram.com/bangladesh/country-news/vmYpz9BUyjcdxN4m/",
+  "https://dailysangram.com/bangladesh/national/TtWGPuvafuJpCv3Z/",
+  "https://dailysangram.com/bangladesh/politics/WXwBMPa5mOyft6B6/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69075",
-   "time": "2026-12-11T09:51:21.750645+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/HiiVghawtfsnzrVV/",
-   "time": "2026-12-11T10:01:34.583666+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69076",
    "time": "2026-12-11T10:11:27.396066+00:00"
@@ -7561,13 +7553,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/02NMIJbHxMFux21w/",
    "time": "2026-12-18T09:50:42.027606+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/bYS53QLYPsWrdIB7/",
+   "time": "2026-12-18T10:01:14.142141+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71329",
+   "time": "2026-12-18T10:01:40.950311+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/vmYpz9BUyjcdxN4m/",
+   "time": "2026-12-18T10:01:51.986959+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/TtWGPuvafuJpCv3Z/",
+   "time": "2026-12-18T10:02:05.895122+00:00"
   }
  ],
  "titles": [
-  "চার বছরে তাপপ্রবাহে ইউরোপে ২ লাখের বেশি মৃত্যু",
-  "ইউরোপে ২০২৬ সালে অবৈধ অভিবাসন কমেছে ৪০ শতাংশ",
-  "৩ পাতার চিঠিতে মেসি কী লিখলেন?",
-  "কুরআন ছুঁয়ে শপথ নেবেন প্রথম মুসলিম মার্কিন সিনেটর সাইয়েদ",
   "আর্জেন্টিনা জাতীয় দল থেকে অবসর নিলেন মেসি",
   "ফ্র্যাঞ্চাইজি মডেলে ঝুঁকছে ডাক বিভাগ",
   "যুক্তরাষ্ট্রে বিভিন্ন স্তরে ১০০ মুসলিম প্রার্থীর জয়লাভ",
@@ -7863,7 +7867,11 @@
   "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী",
   "ঝিনাইদহে শহীদ মিনার চত্বরে ফ্রি মেডিকেল ক্যাম্প, সেবা পেলেন সহস্রাধিক মানুষ",
   "নাটোরে গ্রামীণ ব্যাংক ও জনস্বাস্থ্য প্রকৌশল অফিসে পেট্রোল ঢেলে আগুন - MZamin",
-  "হাদি হত্যার বিচার না হলে সরকারের ক্ষমতায় থাকার দরকার নেই: ভিপি সাদিক কায়েম"
+  "হাদি হত্যার বিচার না হলে সরকারের ক্ষমতায় থাকার দরকার নেই: ভিপি সাদিক কায়েম",
+  "গজারিয়া উপজেলা কিন্ডারগার্টেন এসোসিয়েশনের বৃত্তি পরীক্ষা অনুষ্ঠিত",
+  "সাকিবকে বিদেশি ফ্র্যাঞ্চাইজি লীগে এনওসি না দেয়ার নির্দেশ সরকারের - MZamin",
+  "ঝিনাইদহে আন্তর্জাতিক অভিবাসী ও জাতীয় প্রবাসী দিবস উদযাপন",
+  "শহীদ শরিফ ওসমান বিন হাদির কবর জিয়ারত করলেন জামায়াত নেতৃবৃন্দ"
  ],
  "seeded": [
   "dailysangram",
