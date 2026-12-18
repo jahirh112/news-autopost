@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64602",
-  "https://www.mzamin.com/article/64853",
   "https://www.mzamin.com/article/62377",
   "https://www.mzamin.com/article/64669",
   "https://www.mzamin.com/article/64999",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/71305",
   "https://www.mzamin.com/article/71306",
   "https://www.mzamin.com/article/71307",
-  "https://dailysangram.com/bangladesh/Q2jmns2tSGRS/"
+  "https://dailysangram.com/bangladesh/Q2jmns2tSGRS/",
+  "https://dailysangram.com/bangladesh/national/6AVZWwhOiA80/",
+  "https://www.mzamin.com/article/71308"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69049",
-   "time": "2026-12-11T03:51:03.016116+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69050",
    "time": "2026-12-11T04:00:44.793754+00:00"
@@ -7585,11 +7581,17 @@
   {
    "url": "https://www.mzamin.com/article/71307",
    "time": "2026-12-18T03:30:44.743191+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/6AVZWwhOiA80/",
+   "time": "2026-12-18T03:50:52.828944+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71308",
+   "time": "2026-12-18T03:51:05.100905+00:00"
   }
  ],
  "titles": [
-  "আর্জেন্টিনার আচরণ ছিল জঘন্য: জো হার্ট",
-  "শেয়ারবাজারে ব্যাপক দরপতন",
   "৩০ সালের বিশ্বকাপ কোথায়, সরাসরি কয়টি দেশ খেলবে?",
   "রিয়াদকে লক্ষ্য করে একের পর এক ক্ষেপণাস্ত্র-ড্রোন নিক্ষেপ",
   "শেয়ারবাজারে বড় উত্থান",
@@ -7887,7 +7889,9 @@
   "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - MZamin",
   "দক্ষ কর্মী যাওয়া বেড়েছে, কমেছে কর্মসংস্থান - MZamin",
   "সাবেক সংসদ সদস্য তুহিন গ্রেপ্তার - MZamin",
-  "বাংলাদেশিদের আশ্রয় পাওয়ার হার ১১.৮ শতাংশ - MZamin"
+  "বাংলাদেশিদের আশ্রয় পাওয়ার হার ১১.৮ শতাংশ - MZamin",
+  "পদোন্নতি ছাড়াই ৮ বছরে উচ্চতর গ্রেড পাবেন যেসব সরকারি কর্মচারী",
+  "ঢাকায় তাপমাত্রা আরও কমেছে, আজ কেমন থাকবে আবহাওয়া - MZamin"
  ],
  "seeded": [
   "dailysangram",
