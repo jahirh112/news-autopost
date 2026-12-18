@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64596",
   "https://www.mzamin.com/article/64847",
   "https://www.mzamin.com/article/62344",
   "https://www.mzamin.com/article/65328",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/education-campus/74eDaAemu8mc/",
   "https://www.mzamin.com/article/71316",
   "https://www.mzamin.com/article/71317",
-  "https://dailysangram.com/bangladesh/education-campus/an7cbSMU4bkY/"
+  "https://dailysangram.com/bangladesh/education-campus/an7cbSMU4bkY/",
+  "https://dailysangram.com/economy/markets/74zBu2PvtADQ/"
  ],
  "posts": [
   {
@@ -7557,10 +7557,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/an7cbSMU4bkY/",
    "time": "2026-12-18T06:10:37.475069+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/markets/74zBu2PvtADQ/",
+   "time": "2026-12-18T07:00:52.699172+00:00"
   }
  ],
  "titles": [
-  "আর্জেন্টিনার হারের শোক সইতে না পেরে দুজনের মৃত্যু",
   "২১ বছরের অপেক্ষা ভাঙার মিশনে গোলশূন্য প্রথমার্ধ",
   "শ্রীপুরে জামায়াতে ইসলামীর বিজয় দিবসের র‍্যালি ও সমাবেশ অনুষ্ঠিত",
   "নরসিংদীতে সরকারী খাল দখলের অভিযোগ নিয়ে বিতর্ক - MZamin",
@@ -7859,7 +7862,8 @@
   "রাজধানীতে ২৪ ঘণ্টায় গ্রেপ্তার ৪৭৭ - MZamin",
   "বাংলাদেশ-ভারত সম্পর্ক স্বাভাবিক করতে দুই দেশের তৎপরতা - MZamin",
   "এবার পাঞ্জাবি গায়ক গুরু রানধাওয়ার বাড়ির সামনে গুলি - MZamin",
-  "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষায় প্রতি আসনে লড়ছেন ১৬ জন"
+  "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষায় প্রতি আসনে লড়ছেন ১৬ জন",
+  "সবজির দামে সেঞ্চুরি, কাটছে না বাজারের অস্থিরতা"
  ],
  "seeded": [
   "dailysangram",
