@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65358",
-  "https://dailysangram.com/international/3TBPXi6iHtE9/",
-  "https://www.mzamin.com/article/65612",
   "https://www.mzamin.com/article/65599",
   "https://dailysangram.com/bangladesh/politics/o4uWy11ebH9H5hfa/",
   "https://dailysangram.com/bangladesh/politics/r8iaRZqXLdWa/",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/BcMBB2AK3rOO/",
   "https://dailysangram.com/bangladesh/country-news/vIvMR5LcwVyY/",
   "https://dailysangram.com/bangladesh/capital/aCFhYhHOQcxb/",
-  "https://www.mzamin.com/article/71324"
+  "https://www.mzamin.com/article/71324",
+  "https://www.mzamin.com/article/71327",
+  "https://www.mzamin.com/article/71325",
+  "https://www.mzamin.com/article/71326"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69073",
-   "time": "2026-12-11T09:00:49.552815+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Ommg2on48OXg/",
    "time": "2026-12-11T09:11:42.474984+00:00"
@@ -7561,11 +7557,17 @@
   {
    "url": "https://www.mzamin.com/article/71324",
    "time": "2026-12-18T08:51:09.813020+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71327",
+   "time": "2026-12-18T09:10:42.178967+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71325",
+   "time": "2026-12-18T09:10:52.941667+00:00"
   }
  ],
  "titles": [
-  "নেপালের মঞ্চে আলো ছড়াচ্ছে বাংলাদেশের ‘স্টুডিও জেড’ - MZamin",
-  "বিভাজন ভুলে জাতি হিসেবে ঐক্যবদ্ধ হওয়ার সময় এসেছে: আনিসুল ইসলাম মাহমুদ - MZamin",
   "ফ্রান্সজুড়ে শিক্ষার্থীদের বিক্ষোভ, গ্রেপ্তার ৫০০",
   "না ফেরার দেশে ইতালি ও ইন্টারের কিংবদন্তি ফুটবলার",
   "রহনপুর পুনর্ভবা মহানন্দা আইডিয়াল কলেজে বিজয় দিবস ও বার্ষিক ক্রীড়া-সাংস্কৃতিক অনুষ্ঠান",
@@ -7863,7 +7865,9 @@
   "‘সুযোগটা হাতছাড়া করবেন না’, কোহলিকে কী অনুরোধ জানালেন শোয়েব - MZamin",
   "গাজীপুর মহানগর জামায়াতের বার্ষিক পরিকল্পনা বাস্তবায়নে ওরিয়েন্টেশন",
   "হাদি হত্যার প্রতিবাদ সমাবেশে শাহবাগে মানুষের ঢল",
-  "প্রবাসীদের স্বার্থ সুরক্ষা ও অভিবাসন ব্যয় কমাতে কার্যকর পদক্ষেপের আহ্বান রাষ্ট্রপতির - MZamin"
+  "প্রবাসীদের স্বার্থ সুরক্ষা ও অভিবাসন ব্যয় কমাতে কার্যকর পদক্ষেপের আহ্বান রাষ্ট্রপতির - MZamin",
+  "পুরোনো চুক্তির বিশেষ বিধান বাতিলে সংসদের অনুমোদন - MZamin",
+  "‘ঢাকা মহানগর দক্ষিণের কোথাও ঘাঁটি গড়লে আমার নেটওয়ার্কে ধরা পড়বেন’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
