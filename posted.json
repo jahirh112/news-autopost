@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65625",
   "https://www.mzamin.com/article/65582",
   "https://www.mzamin.com/article/65349",
   "https://www.mzamin.com/article/65563",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/capital/7wUbXLIAfTJFdXmE/",
   "https://dailysangram.com/bangladesh/capital/WhMkuauaDMqPBhD6/",
   "https://dailysangram.com/bangladesh/capital/8v2sdmNC2S1zD2My/",
-  "https://dailysangram.com/bangladesh/national/VVsja22rCLBqGj1Q/"
+  "https://dailysangram.com/bangladesh/national/VVsja22rCLBqGj1Q/",
+  "https://dailysangram.com/bangladesh/capital/iJxtPrNNuaUB0brC/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/EOQn3N1Y6y4dCbVW/",
-   "time": "2026-12-11T16:50:40.789178+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/4eag9PraqlxQ48as/",
    "time": "2026-12-11T16:50:52.308173+00:00"
@@ -7605,10 +7601,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/8v2sdmNC2S1zD2My/",
    "time": "2026-12-18T16:41:42.339200+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/iJxtPrNNuaUB0brC/",
+   "time": "2026-12-18T16:50:46.096577+00:00"
   }
  ],
  "titles": [
-  "মহান বিজয় দিবসে বঙ্গভবনে রাষ্ট্রীয় সংবর্ধনায় সুনামগঞ্জের শ্রেষ্ঠ প্রধান শিক্ষক আব্দুল মালিক",
   "‘আমি এমপির প্রতিনিধি, আমিই প্রধান অতিথি’ বলেই মঞ্চে বিএনপি নেতা, সামাজিক যোগাযোগমাধ্যমে সমালোচনা",
   "ক্ষমতাচ্যুত বাবা, প্রধানমন্ত্রী হলেন পুত্র - MZamin",
   "তৃতীয় টার্মিনাল উদ্বোধন করলেন প্রেসিডেন্ট - MZamin",
@@ -7907,7 +7906,8 @@
   "সৌর বিদ্যুৎ উৎপাদনে অস্থিতিশীলতা প্রকট",
   "হাসিনার মৃত্যুদণ্ডের রায় পরিবর্তনের এখতিয়ার জাতিসংঘের নেই — আইনমন্ত্রী",
   "হাসিনার দেশে ফেরা তিন সমীকরণের ওপর নির্ভরশীল",
-  "শহীদ জাকিরের মেয়ের  বিয়েতে উপহার পাঠালেন প্রধানমন্ত্রী"
+  "শহীদ জাকিরের মেয়ের  বিয়েতে উপহার পাঠালেন প্রধানমন্ত্রী",
+  "শীতের তীব্রতা ও ঘন কুয়াশায় ফেরি নৌপথ সড়কে দুর্ঘটনার ঝুঁকি"
  ],
  "seeded": [
   "dailysangram",
