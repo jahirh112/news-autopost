@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/IUD7Y8z4PJN4/",
-  "https://www.mzamin.com/article/65601",
-  "https://www.mzamin.com/article/65629",
   "https://www.mzamin.com/article/65573",
   "https://dailysangram.com/bangladesh/court/hOf5fELAdAGK/",
   "https://www.mzamin.com/article/65358",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/71320",
   "https://dailysangram.com/bangladesh/country-news/nE6A4OAjGCgp/",
   "https://www.mzamin.com/article/71321",
-  "https://dailysangram.com/bangladesh/country-news/FuwBoCbZZZrR/"
+  "https://dailysangram.com/bangladesh/country-news/FuwBoCbZZZrR/",
+  "https://www.mzamin.com/article/71322",
+  "https://dailysangram.com/bangladesh/country-news/BcMBB2AK3rOO/",
+  "https://dailysangram.com/bangladesh/country-news/vIvMR5LcwVyY/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69071",
-   "time": "2026-12-11T08:30:42.044874+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/W7LqKW8QZJzf/",
    "time": "2026-12-11T08:50:51.114122+00:00"
@@ -7553,11 +7549,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/FuwBoCbZZZrR/",
    "time": "2026-12-18T08:20:46.825747+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71322",
+   "time": "2026-12-18T08:30:59.025716+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/BcMBB2AK3rOO/",
+   "time": "2026-12-18T08:31:10.393867+00:00"
   }
  ],
  "titles": [
-  "দিনাজপুরে জেলা প্রশাসন আয়োজিত বিজয় দিবসের অনুষ্ঠানে বিশৃংখলা",
-  "খোকসা জামায়াতের বিজয় র‍্যালিতে বিএনপি নেতার বিরুদ্ধে বিশৃঙ্খলার অভিযোগ",
   "ঝিনাইদহে কৃষকদের ছায়ার ঠিকানা ৩০ টাকার সেই আমগাছ",
   "বিদায়ী ভাষণে আবেগাপ্লুত মেসি",
   "নেপালের মঞ্চে আলো ছড়াচ্ছে বাংলাদেশের ‘স্টুডিও জেড’ - MZamin",
@@ -7855,7 +7857,9 @@
   "যুক্তরাষ্ট্রে ২০৩০ ও ২০৩৪ বিশ্বকাপ সম্প্রচারের স্বত্ব নেটফ্লিক্সের - MZamin",
   "টানা তৃতীয়বার কুষ্টিয়ার সেরা রেমিট্যান্স যোদ্ধা খোকসার আনোয়ার খান",
   "শুধু এমপি বা মন্ত্রিত্ব নয়, দেশও ছাড়তে চেয়েছিলেন ইশরাক - MZamin",
-  "কুষ্টিয়ায় বিএটির গুদামে পেট্রল বোমা নিক্ষেপ"
+  "কুষ্টিয়ায় বিএটির গুদামে পেট্রল বোমা নিক্ষেপ",
+  "‘সুযোগটা হাতছাড়া করবেন না’, কোহলিকে কী অনুরোধ জানালেন শোয়েব - MZamin",
+  "গাজীপুর মহানগর জামায়াতের বার্ষিক পরিকল্পনা বাস্তবায়নে ওরিয়েন্টেশন"
  ],
  "seeded": [
   "dailysangram",
