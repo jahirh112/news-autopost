@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/2cpBscv6bsy7YU1G/",
-  "https://www.mzamin.com/article/65333",
   "https://www.mzamin.com/article/65595",
   "https://www.mzamin.com/article/65651",
   "https://www.mzamin.com/article/65662",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/VQsiKCddx3m9ZJN0/",
   "https://www.mzamin.com/article/71341",
   "https://dailysangram.com/bangladesh/politics/dsZRm32kMgvnUt0y/",
-  "https://www.mzamin.com/article/71342"
+  "https://www.mzamin.com/article/71342",
+  "https://www.mzamin.com/article/71343",
+  "https://www.mzamin.com/article/71355"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/H12tmMvRJaY3sC9S/",
-   "time": "2026-12-11T12:21:12.760626+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69086",
-   "time": "2026-12-11T12:22:23.810635+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69087",
    "time": "2026-12-11T12:50:48.544076+00:00"
@@ -7601,10 +7593,13 @@
   {
    "url": "https://www.mzamin.com/article/71342",
    "time": "2026-12-18T12:20:43.500891+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71343",
+   "time": "2026-12-18T12:30:48.732234+00:00"
   }
  ],
  "titles": [
-  "ঈদে ওয়ালটন ফ্রিজ কিনে মিলিয়নিয়ার হলেন ভালুকার খোকন মিয়া",
   "ঢাবিকে হারিয়ে ফাইনালে জাতীয় বিশ্ববিদ্যালয়",
   "যথাযোগ্য মর্যাদায় নানা আয়োজনে গাজীপুরে বিজয় দিবস উদ্‌যাপন",
   "ঝিনাইদহে ধান বিক্রি করে লোকসান, বৃষ্টিতে পচেছে বিচালি, দিশেহারা কৃষক",
@@ -7903,7 +7898,8 @@
   "মুক্তাগাছায় সাবিকুন্নাহার মুন্নী এমপির  দুটি রাস্তার সংস্কার ও উন্নয়নকাজ উদ্বোধন",
   "রোটারি ক্লাব অব ভাওয়ালের ১৪তম চার্টার ডে ও ৫০০তম সভা উদ্‌যাপন",
   "৪২ মরদেহের খোঁজ মিলেছে, এখনও নিখোঁজ অনেকে - MZamin",
-  "২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান, মোদির কাছে প্রস্তাব পাঠাল ঢাকা - MZamin"
+  "২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান, মোদির কাছে প্রস্তাব পাঠাল ঢাকা - MZamin",
+  "আসাফউদ্দৌল্লাহ আর নেই - MZamin"
  ],
  "seeded": [
   "dailysangram",
