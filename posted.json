@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/62377",
   "https://www.mzamin.com/article/64669",
   "https://www.mzamin.com/article/64999",
   "https://www.mzamin.com/article/64600",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/71307",
   "https://dailysangram.com/bangladesh/Q2jmns2tSGRS/",
   "https://dailysangram.com/bangladesh/national/6AVZWwhOiA80/",
-  "https://www.mzamin.com/article/71308"
+  "https://www.mzamin.com/article/71308",
+  "https://www.mzamin.com/article/71309"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69050",
-   "time": "2026-12-11T04:00:44.793754+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69051",
    "time": "2026-12-11T04:20:32.144842+00:00"
@@ -7589,10 +7585,13 @@
   {
    "url": "https://www.mzamin.com/article/71308",
    "time": "2026-12-18T03:51:05.100905+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71309",
+   "time": "2026-12-18T04:10:39.869307+00:00"
   }
  ],
  "titles": [
-  "৩০ সালের বিশ্বকাপ কোথায়, সরাসরি কয়টি দেশ খেলবে?",
   "রিয়াদকে লক্ষ্য করে একের পর এক ক্ষেপণাস্ত্র-ড্রোন নিক্ষেপ",
   "শেয়ারবাজারে বড় উত্থান",
   "দর বাড়লেও পুঁজিবাজারে পতন অব্যাহত",
@@ -7891,7 +7890,8 @@
   "সাবেক সংসদ সদস্য তুহিন গ্রেপ্তার - MZamin",
   "বাংলাদেশিদের আশ্রয় পাওয়ার হার ১১.৮ শতাংশ - MZamin",
   "পদোন্নতি ছাড়াই ৮ বছরে উচ্চতর গ্রেড পাবেন যেসব সরকারি কর্মচারী",
-  "ঢাকায় তাপমাত্রা আরও কমেছে, আজ কেমন থাকবে আবহাওয়া - MZamin"
+  "ঢাকায় তাপমাত্রা আরও কমেছে, আজ কেমন থাকবে আবহাওয়া - MZamin",
+  "এপস্টেইন বিল নিয়ে ট্রাম্পের ভেটো, বাতিল করল মার্কিন কংগ্রেস - MZamin"
  ],
  "seeded": [
   "dailysangram",
