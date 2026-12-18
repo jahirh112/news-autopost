@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64580",
   "https://www.mzamin.com/article/64997",
   "https://www.mzamin.com/article/64596",
   "https://www.mzamin.com/article/64847",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/71314",
   "https://www.mzamin.com/article/71315",
   "https://dailysangram.com/bangladesh/education-campus/74eDaAemu8mc/",
-  "https://www.mzamin.com/article/71316"
+  "https://www.mzamin.com/article/71316",
+  "https://www.mzamin.com/article/71317"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Ll3oxYp1XJDr/",
-   "time": "2026-12-11T05:51:40.619721+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69060",
    "time": "2026-12-11T06:01:18.877876+00:00"
@@ -7565,10 +7561,13 @@
   {
    "url": "https://www.mzamin.com/article/71315",
    "time": "2026-12-18T05:10:48.031668+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71317",
+   "time": "2026-12-18T06:00:49.082870+00:00"
   }
  ],
  "titles": [
-  "পরাজিত শক্তি নানা ধরনের নাশকতা সৃষ্টি করে আবার ফিরে আসার স্বপ্ন দেখছে - MZamin",
   "ইতিহাস গড়ে টানা তৃতীয়বার বর্ষসেরা মেসি - MZamin",
   "আর্জেন্টিনার হারের শোক সইতে না পেরে দুজনের মৃত্যু",
   "২১ বছরের অপেক্ষা ভাঙার মিশনে গোলশূন্য প্রথমার্ধ",
@@ -7867,7 +7866,8 @@
   "ওয়াশিংটন ডিসির বাংলাদেশ দূতাবাসে বিজয় দিবস উদযাপন - MZamin",
   "হাঙ্গেরির দাবাড়ু যুবতীর সঙ্গে গুকেশের ছবি ঘিরে তোলপাড় - MZamin",
   "রাজধানীতে ২৪ ঘণ্টায় গ্রেপ্তার ৪৭৭ - MZamin",
-  "বাংলাদেশ-ভারত সম্পর্ক স্বাভাবিক করতে দুই দেশের তৎপরতা - MZamin"
+  "বাংলাদেশ-ভারত সম্পর্ক স্বাভাবিক করতে দুই দেশের তৎপরতা - MZamin",
+  "এবার পাঞ্জাবি গায়ক গুরু রানধাওয়ার বাড়ির সামনে গুলি - MZamin"
  ],
  "seeded": [
   "dailysangram",
