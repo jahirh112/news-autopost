@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65664",
   "https://dailysangram.com/bangladesh/national/2cpBscv6bsy7YU1G/",
   "https://www.mzamin.com/article/65333",
   "https://www.mzamin.com/article/65595",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/zTNYIdVsLu9UbvRJ/",
   "https://dailysangram.com/bangladesh/country-news/VQsiKCddx3m9ZJN0/",
   "https://www.mzamin.com/article/71341",
-  "https://dailysangram.com/bangladesh/politics/dsZRm32kMgvnUt0y/"
+  "https://dailysangram.com/bangladesh/politics/dsZRm32kMgvnUt0y/",
+  "https://www.mzamin.com/article/71342"
  ],
  "posts": [
   {
@@ -7597,10 +7597,13 @@
   {
    "url": "https://www.mzamin.com/article/71341",
    "time": "2026-12-18T12:11:24.780893+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71342",
+   "time": "2026-12-18T12:20:43.500891+00:00"
   }
  ],
  "titles": [
-  "বিওএ কর্মকর্তার অনাকাক্সিক্ষত অনুরোধ, স্যার পদত্যাগ করুন",
   "ঈদে ওয়ালটন ফ্রিজ কিনে মিলিয়নিয়ার হলেন ভালুকার খোকন মিয়া",
   "ঢাবিকে হারিয়ে ফাইনালে জাতীয় বিশ্ববিদ্যালয়",
   "যথাযোগ্য মর্যাদায় নানা আয়োজনে গাজীপুরে বিজয় দিবস উদ্‌যাপন",
@@ -7899,7 +7902,8 @@
   "এবিজি মিডিয়া কাপের প্রথম শিরোপা চ্যানেল আইয়ের - MZamin",
   "মুক্তাগাছায় সাবিকুন্নাহার মুন্নী এমপির  দুটি রাস্তার সংস্কার ও উন্নয়নকাজ উদ্বোধন",
   "রোটারি ক্লাব অব ভাওয়ালের ১৪তম চার্টার ডে ও ৫০০তম সভা উদ্‌যাপন",
-  "৪২ মরদেহের খোঁজ মিলেছে, এখনও নিখোঁজ অনেকে - MZamin"
+  "৪২ মরদেহের খোঁজ মিলেছে, এখনও নিখোঁজ অনেকে - MZamin",
+  "২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান, মোদির কাছে প্রস্তাব পাঠাল ঢাকা - MZamin"
  ],
  "seeded": [
   "dailysangram",
