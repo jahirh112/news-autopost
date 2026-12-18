@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65685",
-  "https://www.mzamin.com/article/65356",
   "https://dailysangram.com/bangladesh/politics/4d99gXRNDfaRvgqG/",
   "https://dailysangram.com/bangladesh/country-news/ZxTwzY1X8Qd3dgYm/",
   "https://dailysangram.com/economy/5lKScylWMxHXTUXg/",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/national/TtWGPuvafuJpCv3Z/",
   "https://dailysangram.com/bangladesh/politics/WXwBMPa5mOyft6B6/",
   "https://www.mzamin.com/article/71330",
-  "https://www.mzamin.com/article/71331"
+  "https://www.mzamin.com/article/71331",
+  "https://www.mzamin.com/article/71333",
+  "https://www.mzamin.com/article/71332"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69076",
-   "time": "2026-12-11T10:11:27.396066+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69077",
-   "time": "2026-12-11T10:12:08.332210+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/OulMlEHlHqZXnONx/",
    "time": "2026-12-11T10:21:04.473498+00:00"
@@ -7577,11 +7569,17 @@
   {
    "url": "https://www.mzamin.com/article/71331",
    "time": "2026-12-18T10:11:01.904995+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71333",
+   "time": "2026-12-18T10:20:46.293387+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71332",
+   "time": "2026-12-18T10:20:56.399515+00:00"
   }
  ],
  "titles": [
-  "যুক্তরাষ্ট্রে বিভিন্ন স্তরে ১০০ মুসলিম প্রার্থীর জয়লাভ",
-  "চারদিনব্যাপী টেবিল টেনিস খেলোয়াড় বাছাই",
   "হজ কার্যক্রমের অনুমতি পেল আরও ৩৮ এজেন্সি",
   "বিজয় দিবসে বগুড়ায় ৯’শ রোগীকে ফ্রি স্বাস্থ্যসেবা দিল ইবনে সিনা",
   "সমঝোতা নাকি যুদ্ধ, কোন পথে হাঁটবেন ‘পরাজিত’ ট্রাম্প",
@@ -7879,7 +7877,9 @@
   "ঝিনাইদহে আন্তর্জাতিক অভিবাসী ও জাতীয় প্রবাসী দিবস উদযাপন",
   "শহীদ শরিফ ওসমান বিন হাদির কবর জিয়ারত করলেন জামায়াত নেতৃবৃন্দ",
   "ফুলপুরে বৃদ্ধকে মারধরের ঘটনায় ইজারাদার গ্রেফতার - MZamin",
-  "সিটির মুখোমুখি এভারটন, লিভারপুলের প্রতিপক্ষ প্যালেস - MZamin"
+  "সিটির মুখোমুখি এভারটন, লিভারপুলের প্রতিপক্ষ প্যালেস - MZamin",
+  "বৃটেনে সপ্তাহে শতাধিক সাইবার হামলা - MZamin",
+  "বিয়ের অনুষ্ঠানে গাড়িচাপায় বৃটিশ বর নিহত - MZamin"
  ],
  "seeded": [
   "dailysangram",
