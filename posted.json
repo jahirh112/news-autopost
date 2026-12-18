@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64598",
-  "https://www.mzamin.com/article/64849",
   "https://www.mzamin.com/article/62345",
   "https://www.mzamin.com/article/64580",
   "https://www.mzamin.com/article/64997",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/country-news/QX3lPpCtErDg/",
   "https://www.mzamin.com/article/71313",
   "https://dailysangram.com/bangladesh/country-news/bUDvooshCTgU/",
-  "https://www.mzamin.com/article/71314"
+  "https://www.mzamin.com/article/71314",
+  "https://www.mzamin.com/article/71315",
+  "https://dailysangram.com/bangladesh/education-campus/74eDaAemu8mc/"
  ],
  "posts": [
   {
@@ -7593,10 +7593,13 @@
   {
    "url": "https://www.mzamin.com/article/71313",
    "time": "2026-12-18T05:00:42.893521+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71315",
+   "time": "2026-12-18T05:10:48.031668+00:00"
   }
  ],
  "titles": [
-  "‘রেড অ্যালার্ট’ জারি করল আমিরাত",
   "পরাজিত শক্তি নানা ধরনের নাশকতা সৃষ্টি করে আবার ফিরে আসার স্বপ্ন দেখছে - MZamin",
   "ইতিহাস গড়ে টানা তৃতীয়বার বর্ষসেরা মেসি - MZamin",
   "আর্জেন্টিনার হারের শোক সইতে না পেরে দুজনের মৃত্যু",
@@ -7895,7 +7898,8 @@
   "শ্যামপুরে স্টিল মিলে মেশিন বিস্ফোরণে দগ্ধ ৫ - MZamin",
   "ওয়াশিংটন ডিসির বাংলাদেশ দূতাবাসে বিজয় দিবস উদযাপন - MZamin",
   "হাঙ্গেরির দাবাড়ু যুবতীর সঙ্গে গুকেশের ছবি ঘিরে তোলপাড় - MZamin",
-  "রাজধানীতে ২৪ ঘণ্টায় গ্রেপ্তার ৪৭৭ - MZamin"
+  "রাজধানীতে ২৪ ঘণ্টায় গ্রেপ্তার ৪৭৭ - MZamin",
+  "বাংলাদেশ-ভারত সম্পর্ক স্বাভাবিক করতে দুই দেশের তৎপরতা - MZamin"
  ],
  "seeded": [
   "dailysangram",
