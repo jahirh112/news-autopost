@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/64868",
-  "https://www.mzamin.com/article/65003",
   "https://www.mzamin.com/article/64648",
   "https://www.mzamin.com/article/64859",
   "https://www.mzamin.com/article/62474",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/71038",
   "https://www.mzamin.com/article/71047",
   "https://www.mzamin.com/article/71046",
-  "https://www.mzamin.com/article/71298"
+  "https://www.mzamin.com/article/71298",
+  "https://dailysangram.com/bangladesh/national/T0rxFHl38f4uYY8B/",
+  "https://dailysangram.com/economy/power-energy/QNhCNXcHs6KCav5N/"
  ],
  "posts": [
   {
@@ -7541,11 +7541,17 @@
   {
    "url": "https://www.mzamin.com/article/71038",
    "time": "2026-12-17T18:32:38.785257+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/T0rxFHl38f4uYY8B/",
+   "time": "2026-12-18T00:40:42.446592+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/power-energy/QNhCNXcHs6KCav5N/",
+   "time": "2026-12-18T00:40:54.186743+00:00"
   }
  ],
  "titles": [
-  "ইরানের ইউরেনিয়াম মজুত নিয়ে সহায়তার প্রস্তাব পুতিনের",
-  "তারুণ্যের রাজনৈতিক দল এখন সময়ের দাবি --- সামান্তা শারমিন",
   "১৬ই ডিসেম্বর ভারতের কাছে আত্মসমর্পণ করে পাকিস্তান: শুভেন্দু অধিকারী - MZamin",
   "যুদ্ধ বন্ধে ইরানের তিন ধাপের প্রস্তাব",
   "গঙ্গার পানিবণ্টন চুক্তির আলোচনায় নতুন সূচনা চাইছে ভারত - MZamin",
@@ -7843,7 +7849,9 @@
   "বাস মেরামতের সময় চাকায় পিষ্ট হয়ে মেকানিকের মৃত্যু - MZamin",
   "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়লো ১০ দোকান - MZamin",
   "অপেক্ষায় আকবর - MZamin",
-  "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে আটককৃতদের নিজ এলাকায় ফেরত - MZamin"
+  "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে আটককৃতদের নিজ এলাকায় ফেরত - MZamin",
+  "গ্রামীণ জনপদকে সম্ভাবনাময় অর্থনৈতিক অঞ্চলে পরিণত করতে হবে  --- রাষ্ট্রপতি",
+  "চট্টগ্রামের অচল ও ব্যয়বহুল তিন বিদ্যুৎকেন্দ্র বন্ধের দাবি"
  ],
  "seeded": [
   "dailysangram",
