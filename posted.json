@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65572",
-  "https://www.mzamin.com/article/65587",
-  "https://dailysangram.com/bangladesh/national/aOVwCTarKzVauauD/",
-  "https://www.mzamin.com/article/65635",
   "https://www.mzamin.com/article/65571",
   "https://dailysangram.com/bangladesh/national/8aKfm8Z3uWPz3aul/",
   "https://dailysangram.com/bangladesh/crime/h3va3NrQyYUSHZOj/",
@@ -2999,21 +2995,13 @@
   "https://dailysangram.com/bangladesh/crime/OwVFD7NJFy2udUFV/",
   "https://www.mzamin.com/article/71360",
   "https://dailysangram.com/bangladesh/national/eXdEyIbhw0P5ej3P/",
-  "https://www.mzamin.com/article/71370"
+  "https://www.mzamin.com/article/71370",
+  "https://dailysangram.com/bangladesh/country-news/6RWVJAwdCnjgvEgw/",
+  "https://dailysangram.com/bangladesh/education-campus/OvUTzjb7hiDSTDNt/",
+  "https://dailysangram.com/bangladesh/crime/LIsEnYiOhb3f6ZVi/",
+  "https://dailysangram.com/bangladesh/politics/y88u7b1RHZGqDuyC/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/QExFZygBR9Md8Owu/",
-   "time": "2026-12-11T14:01:04.397689+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69092",
-   "time": "2026-12-11T14:01:20.249262+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Bv36tRrkFQWQYTXC/",
-   "time": "2026-12-11T14:10:39.288524+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69109",
    "time": "2026-12-11T14:20:50.673113+00:00"
@@ -7625,11 +7613,17 @@
   {
    "url": "https://www.mzamin.com/article/71360",
    "time": "2026-12-18T13:51:05.294628+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/6RWVJAwdCnjgvEgw/",
+   "time": "2026-12-18T14:11:43.863123+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/OvUTzjb7hiDSTDNt/",
+   "time": "2026-12-18T14:11:54.549130+00:00"
   }
  ],
  "titles": [
-  "ফ্যাসিবাদমুক্ত বাংলাদেশ গড়াই হোক বিজয় দিবসের অঙ্গীকার: আব্দুল হালিম  ‎",
-  "বিদায় মেসি",
   "এক মাসে জ্বালানি তেলের দাম ১৪ শতাংশ কমেছে",
   "বিজয় দিবসে রানীগঞ্জে ছাত্রশিবিরের ফুটবল প্রীতি ম্যাচ, ১-০ গোলে জয়ী ‘শহীদ আবরার ফাহাদ’ দল",
   "ভারতে কয়লাখনিতে বিস্ফোরণ, নিহত বেড়ে ১৮",
@@ -7927,7 +7921,9 @@
   "নৌ-পুলিশ ফাঁড়ি ও বিজিবির হয়রানির প্রতিবাদে শ্যামনগরে মানববন্ধন",
   "ঝিনাইদহে আখের দাম বাড়ায় চাষে ফিরছেন কৃষক",
   "জাজিরায় যৌথবাহিনী ও নিষিদ্ধ আওয়ামী লীগের সংঘর্ষে পুলিশ-বিজিবিসহ আহত ৪০, সতর্ক অবস্থানে যৌথবাহিনী",
-  "বেনাপোল সীমান্তে এবার বিজিবি’র কাঁটাতারের ব্যারিকেড - MZamin"
+  "বেনাপোল সীমান্তে এবার বিজিবি’র কাঁটাতারের ব্যারিকেড - MZamin",
+  "ভূরুঙ্গামারীর সোনাহাট সেতুর কাজ দ্রুত শেষ করার দাবিতে মানববন্ধন অনুষ্ঠিত",
+  "চবি শিবিরের অর্ধশতাব্দীর পথচলা, সংগ্রাম ও অর্জন নতুন প্রজন্মের জন্য অনুপ্রেরণা: হামিদুর রহমান আযাদ"
  ],
  "seeded": [
   "dailysangram",
