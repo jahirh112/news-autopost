@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65595",
-  "https://www.mzamin.com/article/65651",
   "https://www.mzamin.com/article/65662",
   "https://www.mzamin.com/article/65594",
   "https://dailysangram.com/bangladesh/country-news/iCbN7CZw6SAF6xtm/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/dsZRm32kMgvnUt0y/",
   "https://www.mzamin.com/article/71342",
   "https://www.mzamin.com/article/71343",
-  "https://www.mzamin.com/article/71355"
+  "https://www.mzamin.com/article/71355",
+  "https://dailysangram.com/bangladesh/national/SytzV9ps9FdEBDPJ/",
+  "https://www.mzamin.com/article/71356"
  ],
  "posts": [
   {
@@ -7597,11 +7597,17 @@
   {
    "url": "https://www.mzamin.com/article/71343",
    "time": "2026-12-18T12:30:48.732234+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/SytzV9ps9FdEBDPJ/",
+   "time": "2026-12-18T12:40:42.368427+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71356",
+   "time": "2026-12-18T12:40:53.585881+00:00"
   }
  ],
  "titles": [
-  "ঢাবিকে হারিয়ে ফাইনালে জাতীয় বিশ্ববিদ্যালয়",
-  "যথাযোগ্য মর্যাদায় নানা আয়োজনে গাজীপুরে বিজয় দিবস উদ্‌যাপন",
   "ঝিনাইদহে ধান বিক্রি করে লোকসান, বৃষ্টিতে পচেছে বিচালি, দিশেহারা কৃষক",
   "ঝিনাইদহ সীমান্তে ভারত থেকে অনুপ্রবেশকালে ২ নারী আটক",
   "কঙ্গো-উগান্ডায় ইবোলা প্রকোপ",
@@ -7899,7 +7905,9 @@
   "রোটারি ক্লাব অব ভাওয়ালের ১৪তম চার্টার ডে ও ৫০০তম সভা উদ্‌যাপন",
   "৪২ মরদেহের খোঁজ মিলেছে, এখনও নিখোঁজ অনেকে - MZamin",
   "২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান, মোদির কাছে প্রস্তাব পাঠাল ঢাকা - MZamin",
-  "আসাফউদ্দৌল্লাহ আর নেই - MZamin"
+  "আসাফউদ্দৌল্লাহ আর নেই - MZamin",
+  "নভেম্বর মাসে সীমান্তে বিজিবির অভিযানে ২০০ কোটি টাকার পণ্য জব্দ",
+  "প্রেসিডেন্টের হাত থেকে সিআইপি সম্মাননা নিলেন ব্যবসায়ী সাহেদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
