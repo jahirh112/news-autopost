@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/MrC4lz78WlDlFF86/",
   "https://dailysangram.com/bangladesh/country-news/txEqoG9Pfb7DMT2S/",
   "https://dailysangram.com/bangladesh/capital/hx3DJHaZi2krtspC/",
   "https://dailysangram.com/bangladesh/capital/nsBbaUv46CFxsamb/",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/international/y5veoKy91M7D/",
   "https://www.mzamin.com/article/71657",
   "https://www.mzamin.com/article/71658",
-  "https://www.mzamin.com/article/71659"
+  "https://www.mzamin.com/article/71659",
+  "https://www.mzamin.com/article/71660"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69392",
-   "time": "2026-12-12T04:00:48.471291+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69393",
    "time": "2026-12-12T04:10:37.697389+00:00"
@@ -7581,10 +7577,13 @@
   {
    "url": "https://www.mzamin.com/article/71659",
    "time": "2026-12-19T03:50:52.836047+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71660",
+   "time": "2026-12-19T04:00:59.962386+00:00"
   }
  ],
  "titles": [
-  "দেড় ফুট পানির খালে ৯ ফুটের কুমির - MZamin",
   "ব্যাংকের ঋণের নিম্ন প্রবৃদ্ধি অভ্যন্তরীণ বিনিয়োগকে বাধাগ্রস্ত করছে",
   "শহীদ জিয়ার নাম মানুষ কেয়ামত পর্যন্ত মনে রাখবে - MZamin",
   "জাতীয় স্বার্থে আধিপত্যবাদের বিরুদ্ধে ঐক্যবদ্ধভাবে লড়াই করতে হবে: ডা. তাহের",
@@ -7883,7 +7882,8 @@
   "গাজায় দীর্ঘ সময় সেনা মোতায়েন রাখার ঘোষণা দিলেন আইজেনকোট",
   "কৃত্রিম বুদ্ধিমত্তা কীভাবে গ্লোবাল সাউথে শোষণের নতুন দুয়ার খুলছে - MZamin",
   "কিউবায় সামরিক অভিযানের পরিকল্পনা যুক্তরাষ্ট্রের, পেন্টাগনের গোপন বৈঠক - MZamin",
-  "প্রধানমন্ত্রী কি জানেন, সোহেলরা আজ কোথায়? - MZamin"
+  "প্রধানমন্ত্রী কি জানেন, সোহেলরা আজ কোথায়? - MZamin",
+  "‘আদালতপাড়ায় ঘোরে ভুয়া আইনজীবী, প্রতারিত মানুষ - MZamin"
  ],
  "seeded": [
   "dailysangram",
