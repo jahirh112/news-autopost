@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/EzqBWdM2YYKE/",
-  "https://dailysangram.com/bangladesh/country-news/EelnBgrTgQhg/",
-  "https://www.mzamin.com/article/65998",
   "https://dailysangram.com/bangladesh/court/fTEtGXA0q9Ai/",
   "https://www.mzamin.com/article/65999",
   "https://dailysangram.com/bangladesh/capital/Iv6irMt2cHg6/",
@@ -2999,17 +2996,12 @@
   "https://dailysangram.com/bangladesh/education-campus/TusHLVSY91r6Qjs1/",
   "https://dailysangram.com/bangladesh/politics/Txvj7sDxFMoWhpX4/",
   "https://dailysangram.com/bangladesh/media/2mGNBLax2NmS/",
-  "https://dailysangram.com/bangladesh/country-news/ClfEsoy4I6XU7YOd/"
+  "https://dailysangram.com/bangladesh/country-news/ClfEsoy4I6XU7YOd/",
+  "https://dailysangram.com/bangladesh/crime/F85JusFUaJd1QvS7/",
+  "https://www.mzamin.com/article/71935",
+  "https://dailysangram.com/bangladesh/accidents/LIV8SUjIWpy9QCiC/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/nncZjlkSGpgFewMk/",
-   "time": "2026-12-12T15:00:44.187422+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/uSjbx0PSsX9kA1nt/",
-   "time": "2026-12-12T15:00:59.851009+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/UX66h0SbyxijFyvs/",
    "time": "2026-12-12T15:10:50.064834+00:00"
@@ -7597,11 +7589,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/ClfEsoy4I6XU7YOd/",
    "time": "2026-12-19T14:50:51.319680+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/F85JusFUaJd1QvS7/",
+   "time": "2026-12-19T15:00:58.120493+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71935",
+   "time": "2026-12-19T15:01:09.797059+00:00"
   }
  ],
  "titles": [
-  "টাঙ্গাইলের দেলদুয়ারে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ, প্রতিবাদে মিছিল-সমাবেশ",
-  "ইআরএফ বেস্ট রিপোর্টিং অ্যাওয়ার্ড পেলেন গিয়াস উদ্দিন - MZamin",
   "বিজিবির আপত্তিতে ভরাট - MZamin",
   "নিউ ইয়র্কে যুক্তরাষ্ট্র বিএনপির উদ্যোগে বিজয় দিবস উদযাপন - MZamin",
   "কৃষক-ভোক্তার সংযোগ তৈরিতে গণমাধ্যমের ভূমিকা গুরুত্বপূর্ণ: বেলার আলোচনা সভা",
@@ -7899,7 +7897,9 @@
   "কুড়িগ্রামে শ্রমিককল্যাণ ফেডারেশনের দ্বি-বার্ষিক সম্মেলন অনুষ্ঠিত",
   "নূরানী বোর্ডের সমাপনী পরীক্ষায় পাসের হার ৮৯.৮২ শতাংশ",
   "পরিচয় মিলল যুবকের মাথায় আগুন ধরিয়ে দেওয়া ব্যক্তির",
-  "দীর্ঘদিনের দুর্ভোগ ঘুচাতে খোকসায় তিন রাস্তা করে দিলেন আনোয়ার খান"
+  "দীর্ঘদিনের দুর্ভোগ ঘুচাতে খোকসায় তিন রাস্তা করে দিলেন আনোয়ার খান",
+  "পাটকেলঘাটায় কনসার্ট ঘিরে বিএনপি-ছাত্রদলের দুই পক্ষের তিন দফা সংঘর্ষ, আহত ১৫",
+  "রেসকোর্স মসজিদের ঐতিহ্যবাহী মর্যাদা বাতিল করতে পারবে কেন্দ্র, তবে আদালতের নজরদারিতে: হাইকোর্ট - MZamin"
  ],
  "seeded": [
   "dailysangram",
