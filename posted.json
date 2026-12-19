@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65710",
-  "https://www.mzamin.com/article/65967",
-  "https://dailysangram.com/bangladesh/education-campus/oEPy8Y33qa0glP6O/",
   "https://www.mzamin.com/article/65712",
   "https://www.mzamin.com/article/65711",
   "https://www.mzamin.com/article/65709",
@@ -2999,21 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/2WdX7TU4uvTB7ooT/",
   "https://www.mzamin.com/article/71692",
   "https://dailysangram.com/bangladesh/education-campus/PW7Rs6g2fGS3QjiW/",
-  "https://dailysangram.com/bangladesh/politics/1vq0MCQasJMBCCcx/"
+  "https://dailysangram.com/bangladesh/politics/1vq0MCQasJMBCCcx/",
+  "https://dailysangram.com/bangladesh/court/JNZzIT9ENyZZjSIp/",
+  "https://www.mzamin.com/article/71693",
+  "https://www.mzamin.com/article/71694"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/4jmVwyDXyV58ygVQ/",
-   "time": "2026-12-12T10:40:45.512797+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/lgFZ9v5SgY8CHjN0/",
-   "time": "2026-12-12T10:40:59.680350+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69426",
-   "time": "2026-12-12T10:50:38.051347+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69427",
    "time": "2026-12-12T11:00:54.579964+00:00"
@@ -7577,12 +7565,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/PW7Rs6g2fGS3QjiW/",
    "time": "2026-12-19T10:31:19.376995+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/JNZzIT9ENyZZjSIp/",
+   "time": "2026-12-19T10:50:51.337487+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71693",
+   "time": "2026-12-19T10:51:03.563691+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71694",
+   "time": "2026-12-19T10:51:19.025422+00:00"
   }
  ],
  "titles": [
-  "পার্থের উইকেটে ঐতিহ্যের ছাপ ছিল না, স্বীকার করলেন ক্রিকেট অস্ট্রেলিয়ার প্রধান - MZamin",
-  "১৭ বছরের দুর্নীতি ১৭ মাসে কাটিয়ে ওঠা সম্ভব নয়: পানি সম্পদমন্ত্রী - MZamin",
-  "ইউপি নির্বাচনে দলীয় ‘সমর্থন ও মনোনয়ন’ দেওয়া হচ্ছে, এটা বন্ধ হওয়া দরকার - MZamin",
   "আজগর আলী সানা বাঁচতে চান, জরুরি অপারেশনে প্রয়োজন মানবিক সহায়তা",
   "উলিপুরে বিজয় দিবসের অনুষ্ঠান চলাকালীন মোটরসাইকেল চুরি",
   "কুমিল্লায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ১৭ জন আটক, দেশীয় অস্ত্র উদ্ধার - MZamin",
@@ -7879,7 +7876,10 @@
   "ব্যক্তিগত নলকূপে খুলনা ওয়াসার চড়া ফি, গ্রাহকরা ক্ষুব্ধ",
   "ভূরুঙ্গামারী থেকে নিখোঁজ হওয়া দুই বোনকে জামালপুর থেকে উদ্ধার, গ্রেফতার-১",
   "ভোটার তালিকা মামলায় সোনিয়া গান্ধীর বিরুদ্ধে এফআইআর করার নির্দেশ দিল্লি আদালতের - MZamin",
-  "এলএলবি পরীক্ষায় অব্যবস্থাপনা, সেন্ট্রাল উইমেন কলেজ কেন্দ্রে ১৮ পরীক্ষার্থী বহিষ্কার"
+  "এলএলবি পরীক্ষায় অব্যবস্থাপনা, সেন্ট্রাল উইমেন কলেজ কেন্দ্রে ১৮ পরীক্ষার্থী বহিষ্কার",
+  "কেবল আইনের শাসন নয়, ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার : প্রধানমন্ত্রী",
+  "জামালপুরে পরীক্ষা ছাড়াই জরিমানা-কাঁচামাল ধ্বংস, ভোক্তা অধিদপ্তরের বিরুদ্ধে হাইকোর্টের রুল - MZamin",
+  "বাঙালিরা স্বাধীনতার জন্য উদ্‌গ্রীব না থাকলে ভারত কী করতে পারত: সাখাওয়াত হোসেন - MZamin"
  ],
  "seeded": [
   "dailysangram",
