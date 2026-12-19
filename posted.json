@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/odmxIDpOxRjO/",
-  "https://www.mzamin.com/article/65992",
   "https://www.mzamin.com/article/65993",
   "https://dailysangram.com/bangladesh/national/yNWsIhGTqRpW/",
   "https://www.mzamin.com/article/65995",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/71721",
   "https://www.mzamin.com/article/71720",
   "https://www.mzamin.com/article/71722",
-  "https://dailysangram.com/bangladesh/accidents/V6U9xIAr2RwImf27/"
+  "https://dailysangram.com/bangladesh/accidents/V6U9xIAr2RwImf27/",
+  "https://dailysangram.com/bangladesh/national/5dbUV1tVOipTgOf1/",
+  "https://dailysangram.com/bangladesh/politics/DdOefmhw0pNQsylC/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69454",
-   "time": "2026-12-12T14:00:57.443682+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69458",
    "time": "2026-12-12T14:10:49.894431+00:00"
@@ -7581,10 +7577,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/accidents/V6U9xIAr2RwImf27/",
    "time": "2026-12-19T13:38:15.891700+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/5dbUV1tVOipTgOf1/",
+   "time": "2026-12-19T14:10:41.624937+00:00"
   }
  ],
  "titles": [
-  "সারা দুতার্তে অভিশংসিত, আর কোনদিন নির্বাচন করতে পারবেন না - MZamin",
   "চুক্তি সই, চার প্রকল্পে প্রায় ৮৫ কোটি ডলার অনুদান দিচ্ছে এডিবি - MZamin",
   "স্পট মার্কেট থেকে তেল কেনার সময় হৃদয়ে রক্তক্ষরণ হয়: অর্থমন্ত্রী - MZamin",
   "‘ভয়েস অব পিপল’ সম্মাননা পেলেন আতিকুর রহমান রুমন - MZamin",
@@ -7883,7 +7882,8 @@
   "বিচার বিভাগের স্বাধীনতা, অতীতের ‘ঐতিহাসিক ভুল’ ও ৫ আগস্ট কেন্দ্রিক মামলার বিচারে আইনমন্ত্রীর খোলামেলা বক্তব্য - MZamin",
   "শায়রুল কবির খানের বাবা আর নেই - MZamin",
   "জনগনের নিরাপত্তা বজায় রাখতে যা প্রয়োজন আইনশৃঙ্খলা বাহিনী তাই করবে: স্বরাষ্ট্রমন্ত্রী - MZamin",
-  "১০ টনের সেতুতে ৩০ টনের ট্রাক, ভেঙে গেছে সোনাহাট সেতু, যান চলাচল বন্ধ"
+  "১০ টনের সেতুতে ৩০ টনের ট্রাক, ভেঙে গেছে সোনাহাট সেতু, যান চলাচল বন্ধ",
+  "আমাদের শিশু ও তরুণ-তরুণীদের প্রতিভা দেখে আমরা অভিভূত: ছাত্রশিবিরের সায়েন্স ফেস্টে বিরোধীদলীয় নেতা"
  ],
  "seeded": [
   "dailysangram",
