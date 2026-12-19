@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65900",
-  "https://www.mzamin.com/article/65715",
-  "https://www.mzamin.com/article/65714",
-  "https://www.mzamin.com/article/65713",
   "https://www.mzamin.com/article/65710",
   "https://www.mzamin.com/article/65967",
   "https://dailysangram.com/bangladesh/education-campus/oEPy8Y33qa0glP6O/",
@@ -2999,13 +2995,13 @@
   "https://dailysangram.com/bangladesh/national/wGLasMt8sTTkMP9P/",
   "https://dailysangram.com/bangladesh/country-news/Uj1suSF3tRyl3RR2/",
   "https://dailysangram.com/bangladesh/education-campus/xBObmNXdhHFTieFI/",
-  "https://dailysangram.com/bangladesh/country-news/7XYHpAvcSDXUPEw0/"
+  "https://dailysangram.com/bangladesh/country-news/7XYHpAvcSDXUPEw0/",
+  "https://dailysangram.com/bangladesh/country-news/2WdX7TU4uvTB7ooT/",
+  "https://www.mzamin.com/article/71692",
+  "https://dailysangram.com/bangladesh/education-campus/PW7Rs6g2fGS3QjiW/",
+  "https://dailysangram.com/bangladesh/politics/1vq0MCQasJMBCCcx/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/bC61KgYzGVu7kMqK/",
-   "time": "2026-12-12T10:30:53.226143+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/4jmVwyDXyV58ygVQ/",
    "time": "2026-12-12T10:40:45.512797+00:00"
@@ -7569,12 +7565,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/7XYHpAvcSDXUPEw0/",
    "time": "2026-12-19T10:21:10.900902+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/2WdX7TU4uvTB7ooT/",
+   "time": "2026-12-19T10:30:54.854808+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71692",
+   "time": "2026-12-19T10:31:06.865020+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/PW7Rs6g2fGS3QjiW/",
+   "time": "2026-12-19T10:31:19.376995+00:00"
   }
  ],
  "titles": [
-  "আর ৯ গোলের অপেক্ষা রোনালদোর, হেডের রেকর্ডেও নতুন ইতিহাসের হাতছানি - MZamin",
-  "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গা চুক্তি নিয়ে আলোচনা চলছে: হুমায়ুন কবির - MZamin",
-  "আইসিজের রায় রোহিঙ্গা প্রত্যাবাসনে শক্ত ভিত্তি দিয়েছে: হুমায়ুন কবির - MZamin",
   "পার্থের উইকেটে ঐতিহ্যের ছাপ ছিল না, স্বীকার করলেন ক্রিকেট অস্ট্রেলিয়ার প্রধান - MZamin",
   "১৭ বছরের দুর্নীতি ১৭ মাসে কাটিয়ে ওঠা সম্ভব নয়: পানি সম্পদমন্ত্রী - MZamin",
   "ইউপি নির্বাচনে দলীয় ‘সমর্থন ও মনোনয়ন’ দেওয়া হচ্ছে, এটা বন্ধ হওয়া দরকার - MZamin",
@@ -7871,7 +7876,10 @@
   "৭০ সালের ভুলের পুনরাবৃত্তি হচ্ছে, গণভোটের রায় অগ্রাহ্য করার পরিণতি ভালো হবে না: বিরোধীদলীয় নেতা",
   "খুলনায় রবীন্দ্রনাথের গ্রাফিতিতে তৃতীয়বার কালি লেপন",
   "ঢাবির এক আসনের জন্য লড়ছেন ৩৪ শিক্ষার্থী",
-  "ব্যক্তিগত নলকূপে খুলনা ওয়াসার চড়া ফি, গ্রাহকরা ক্ষুব্ধ"
+  "ব্যক্তিগত নলকূপে খুলনা ওয়াসার চড়া ফি, গ্রাহকরা ক্ষুব্ধ",
+  "ভূরুঙ্গামারী থেকে নিখোঁজ হওয়া দুই বোনকে জামালপুর থেকে উদ্ধার, গ্রেফতার-১",
+  "ভোটার তালিকা মামলায় সোনিয়া গান্ধীর বিরুদ্ধে এফআইআর করার নির্দেশ দিল্লি আদালতের - MZamin",
+  "এলএলবি পরীক্ষায় অব্যবস্থাপনা, সেন্ট্রাল উইমেন কলেজ কেন্দ্রে ১৮ পরীক্ষার্থী বহিষ্কার"
  ],
  "seeded": [
   "dailysangram",
