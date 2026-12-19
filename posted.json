@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65973",
-  "https://www.mzamin.com/article/65974",
-  "https://dailysangram.com/international/Tt3fMowlA4db/",
   "https://www.mzamin.com/article/65975",
   "https://www.mzamin.com/article/65976",
   "https://www.mzamin.com/article/65977",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/national/vboqnMHXgUALLkEY/",
   "https://dailysangram.com/bangladesh/court/BXX1BN0BaTioVD4W/",
   "https://www.mzamin.com/article/71697",
-  "https://www.mzamin.com/article/71696"
+  "https://www.mzamin.com/article/71696",
+  "https://dailysangram.com/bangladesh/national/QosHGx3Myd6xe7cm/",
+  "https://www.mzamin.com/article/71700",
+  "https://www.mzamin.com/article/71699"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69429",
-   "time": "2026-12-12T11:10:38.424503+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69431",
    "time": "2026-12-12T11:20:36.322553+00:00"
@@ -7593,11 +7589,17 @@
   {
    "url": "https://www.mzamin.com/article/71697",
    "time": "2026-12-19T11:01:50.331132+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/QosHGx3Myd6xe7cm/",
+   "time": "2026-12-19T11:10:49.017137+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71700",
+   "time": "2026-12-19T11:10:57.799337+00:00"
   }
  ],
  "titles": [
-  "ইনফান্তিনোর চতুর্থ মেয়াদে ব্রাজিলের সমর্থন - MZamin",
-  "বীর পুলিশ মুক্তিযোদ্ধা ও পরিবারের সদস্যদের সংবর্ধনা দিল জিএমপি",
   "মজুরি কাঠামোর অসংগতি সংশোধনসহ ৬ দফা দাবি গার্মেন্টস শ্রমিক উন্নয়ন মঞ্চের",
   "শেষ মূহুর্তে কেন এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে ভেটো দিলেন ট্রাম্প? - MZamin",
   "বগুড়ার সোনাতলায় দিনব্যাপী বিনামূল্যে চক্ষু শিবির অনুষ্ঠিত",
@@ -7895,7 +7897,9 @@
   "কেমন ছিল মোস্তাফিজের আইএলটি-টোয়েন্টি অভিযান - MZamin",
   "প্রায় ১ কোটি শিক্ষার্থীকে উপবৃত্তি দিচ্ছে সরকার, উদ্বোধন ৩০ ডিসেম্বর",
   "৫ আগস্ট কেন্দ্রিক মামলায় ন্যায়বিচার নিশ্চিতের তাগিদ আইনমন্ত্রীর",
-  "গুপ্তচর আটক ও নাশকতা পরস্পর সম্পূরক: রিজভী - MZamin"
+  "গুপ্তচর আটক ও নাশকতা পরস্পর সম্পূরক: রিজভী - MZamin",
+  "সামরিক বাহিনীকে দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ থাকার আহ্বান স্পিকারের",
+  "দুইবার এগিয়েও জয় অধরা, শেষ মুহূর্তে আবাহনীকে রুখে দিলো মোহামেডান - MZamin"
  ],
  "seeded": [
   "dailysangram",
