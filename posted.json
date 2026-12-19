@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65712",
-  "https://www.mzamin.com/article/65711",
-  "https://www.mzamin.com/article/65709",
-  "https://www.mzamin.com/article/65972",
-  "https://www.mzamin.com/article/65971",
-  "https://www.mzamin.com/article/65970",
-  "https://www.mzamin.com/article/65969",
   "https://www.mzamin.com/article/65973",
   "https://www.mzamin.com/article/65974",
   "https://dailysangram.com/international/Tt3fMowlA4db/",
@@ -2999,17 +2992,16 @@
   "https://dailysangram.com/bangladesh/politics/1vq0MCQasJMBCCcx/",
   "https://dailysangram.com/bangladesh/court/JNZzIT9ENyZZjSIp/",
   "https://www.mzamin.com/article/71693",
-  "https://www.mzamin.com/article/71694"
+  "https://www.mzamin.com/article/71694",
+  "https://dailysangram.com/bangladesh/national/f3jrtz83YkKVtN8T/",
+  "https://www.mzamin.com/article/71698",
+  "https://www.mzamin.com/article/71695",
+  "https://dailysangram.com/bangladesh/national/vboqnMHXgUALLkEY/",
+  "https://dailysangram.com/bangladesh/court/BXX1BN0BaTioVD4W/",
+  "https://www.mzamin.com/article/71697",
+  "https://www.mzamin.com/article/71696"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69427",
-   "time": "2026-12-12T11:00:54.579964+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69428",
-   "time": "2026-12-12T11:01:09.346179+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69429",
    "time": "2026-12-12T11:10:38.424503+00:00"
@@ -7577,15 +7569,33 @@
   {
    "url": "https://www.mzamin.com/article/71694",
    "time": "2026-12-19T10:51:19.025422+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/f3jrtz83YkKVtN8T/",
+   "time": "2026-12-19T11:00:57.278803+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71698",
+   "time": "2026-12-19T11:01:08.377139+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71695",
+   "time": "2026-12-19T11:01:18.495901+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/vboqnMHXgUALLkEY/",
+   "time": "2026-12-19T11:01:29.401809+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/BXX1BN0BaTioVD4W/",
+   "time": "2026-12-19T11:01:41.461631+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71697",
+   "time": "2026-12-19T11:01:50.331132+00:00"
   }
  ],
  "titles": [
-  "আজগর আলী সানা বাঁচতে চান, জরুরি অপারেশনে প্রয়োজন মানবিক সহায়তা",
-  "উলিপুরে বিজয় দিবসের অনুষ্ঠান চলাকালীন মোটরসাইকেল চুরি",
-  "কুমিল্লায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে ১৭ জন আটক, দেশীয় অস্ত্র উদ্ধার - MZamin",
-  "কালীগঞ্জে সড়কের পাশ থেকে অটোরিকশাচালকের ক্ষতবিক্ষত লাশ উদ্ধার, গ্রেপ্তার ১",
-  "ঝিনাইদহে বেতনা নদী দখল করে পুকুর, ব্যক্তির নামে রেকর্ড ৩০ কিলোমিটার নদীর জমি!",
-  "ঝিনাইদহে নাশকতা মামলায় গ্রেপ্তার সাবেক আওয়ামী লীগ নেতা নিলু এখন বিএনপির চেয়ারম্যান প্রার্থী",
   "ইনফান্তিনোর চতুর্থ মেয়াদে ব্রাজিলের সমর্থন - MZamin",
   "বীর পুলিশ মুক্তিযোদ্ধা ও পরিবারের সদস্যদের সংবর্ধনা দিল জিএমপি",
   "মজুরি কাঠামোর অসংগতি সংশোধনসহ ৬ দফা দাবি গার্মেন্টস শ্রমিক উন্নয়ন মঞ্চের",
@@ -7879,7 +7889,13 @@
   "এলএলবি পরীক্ষায় অব্যবস্থাপনা, সেন্ট্রাল উইমেন কলেজ কেন্দ্রে ১৮ পরীক্ষার্থী বহিষ্কার",
   "কেবল আইনের শাসন নয়, ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার : প্রধানমন্ত্রী",
   "জামালপুরে পরীক্ষা ছাড়াই জরিমানা-কাঁচামাল ধ্বংস, ভোক্তা অধিদপ্তরের বিরুদ্ধে হাইকোর্টের রুল - MZamin",
-  "বাঙালিরা স্বাধীনতার জন্য উদ্‌গ্রীব না থাকলে ভারত কী করতে পারত: সাখাওয়াত হোসেন - MZamin"
+  "বাঙালিরা স্বাধীনতার জন্য উদ্‌গ্রীব না থাকলে ভারত কী করতে পারত: সাখাওয়াত হোসেন - MZamin",
+  "শহর ও পৌর এলাকায় নিরাপদ পানি সরবরাহে এডিবির ১৪৫ মিলিয়ন ডলার ঋণ",
+  "দেশের যেকোনো সংকটে শিক্ষার্থীরাই পথ দেখিয়েছে: দুলু - MZamin",
+  "কেমন ছিল মোস্তাফিজের আইএলটি-টোয়েন্টি অভিযান - MZamin",
+  "প্রায় ১ কোটি শিক্ষার্থীকে উপবৃত্তি দিচ্ছে সরকার, উদ্বোধন ৩০ ডিসেম্বর",
+  "৫ আগস্ট কেন্দ্রিক মামলায় ন্যায়বিচার নিশ্চিতের তাগিদ আইনমন্ত্রীর",
+  "গুপ্তচর আটক ও নাশকতা পরস্পর সম্পূরক: রিজভী - MZamin"
  ],
  "seeded": [
   "dailysangram",
