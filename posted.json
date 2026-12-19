@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/3ARmtdix2NmB/",
-  "https://www.mzamin.com/article/65986",
   "https://dailysangram.com/bangladesh/DRNNB5SJRc13/",
   "https://dailysangram.com/bangladesh/national/uBIBPa6vEhoG/",
   "https://dailysangram.com/bangladesh/country-news/gzyvWIAq7LJi/",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/international/TOT1wD9aaudWc7yy/",
   "https://www.mzamin.com/article/71706",
   "https://dailysangram.com/bangladesh/country-news/suczcsJ2uvR0WHwZ/",
-  "https://dailysangram.com/bangladesh/politics/Z0df2fRAbEuWz2QF/"
+  "https://dailysangram.com/bangladesh/politics/Z0df2fRAbEuWz2QF/",
+  "https://www.mzamin.com/article/71708",
+  "https://www.mzamin.com/article/71707"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/dmNCo2iOACfOzTTb/",
-   "time": "2026-12-12T12:40:37.402793+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69437",
    "time": "2026-12-12T12:40:48.214275+00:00"
@@ -7597,10 +7593,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/suczcsJ2uvR0WHwZ/",
    "time": "2026-12-19T12:30:46.370703+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71708",
+   "time": "2026-12-19T12:40:35.488101+00:00"
   }
  ],
  "titles": [
-  "একদিনে ডেঙ্গুতে আরও ৩ মৃত্যু - MZamin",
   "বাউবির উন্নয়নে ১৮০ দিনের কর্মপরিকল্পনা নবনিযুক্ত ভিসির",
   "উন্নত চিকিৎসার জন্য ঢাকা এভারকেয়ার হাসপাতালে নেওয়া হলো আল্লামা মুহিব্বুল্লাহ বাবুনগরীকে",
   "নির্বাচিত সদস্য নিয়ে সিনেট গঠনের ঘোষণা বৃটিশ প্রধানমন্ত্রীর - MZamin",
@@ -7899,7 +7898,8 @@
   "জেলা পর্যায়ে চালু হবে এআই ও ফ্রিল্যান্সিং প্রশিক্ষণ, বাধ্যতামূলক হচ্ছে ভাষা কোর্স: ক্রীড়া প্রতিমন্ত্রী",
   "হাজারো সোমালি শরণার্থীকে বহিষ্কারের উদ্যোগ ট্রাম্প প্রশাসনের",
   "আইপিএলে আজীবনের আয়ের চেয়ে কোহলিকে পিএসএলে দ্বিগুণ দেবে কিংসম্যান! - MZamin",
-  "খুলনায় নির্যাতন প্রতিরোধ, ভুক্তভোগীদের সুরক্ষা ও ন্যায়বিচার নিশ্চিতকরণে অধিকারের সংলাপ"
+  "খুলনায় নির্যাতন প্রতিরোধ, ভুক্তভোগীদের সুরক্ষা ও ন্যায়বিচার নিশ্চিতকরণে অধিকারের সংলাপ",
+  "কোন উগ্রবাদী, জঙ্গীবাদীরা দেশে বসবাস করতে পারবে না - MZamin"
  ],
  "seeded": [
   "dailysangram",
