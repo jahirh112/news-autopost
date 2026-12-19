@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65990",
   "https://www.mzamin.com/article/65991",
   "https://dailysangram.com/bangladesh/odmxIDpOxRjO/",
   "https://www.mzamin.com/article/65992",
@@ -2999,21 +2998,10 @@
   "https://dailysangram.com/international/WibVdsyUSox94fxr/",
   "https://dailysangram.com/bangladesh/country-news/tPXZCTLhMWmhhqgV/",
   "https://www.mzamin.com/article/71721",
-  "https://www.mzamin.com/article/71720"
+  "https://www.mzamin.com/article/71720",
+  "https://www.mzamin.com/article/71722"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/roaM8vbZHQv0raLB/",
-   "time": "2026-12-12T13:21:04.755152+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69445",
-   "time": "2026-12-12T13:22:17.541354+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69447",
-   "time": "2026-12-12T13:30:44.965867+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69454",
    "time": "2026-12-12T14:00:57.443682+00:00"
@@ -7585,10 +7573,13 @@
   {
    "url": "https://www.mzamin.com/article/71720",
    "time": "2026-12-19T13:20:47.764514+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71722",
+   "time": "2026-12-19T13:30:41.492530+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনা না ফিরলেও সম্পত্তি বাজেয়াপ্তের আদেশ কার্যকরে বাধা নেই: চিফ প্রসিকিউটর - MZamin",
   "বামপন্থীরা বাংলাদেশে শ্রমিক আন্দোলনকে শ্রমিকের মুক্তির জন্য গ্রহণ করেনি: গোলাম পরওয়ার",
   "সারা দুতার্তে অভিশংসিত, আর কোনদিন নির্বাচন করতে পারবেন না - MZamin",
   "চুক্তি সই, চার প্রকল্পে প্রায় ৮৫ কোটি ডলার অনুদান দিচ্ছে এডিবি - MZamin",
@@ -7887,7 +7878,8 @@
   "ভারতে খাদ্য নিরাপত্তার সংকট: জনস্বাস্থ্যের জন্য ক্রমবর্ধমান হুমকি",
   "হারানো শিশুকে মায়ের কোলে ফেরাল আনসার-ভিডিপি",
   "বিচার বিভাগের স্বাধীনতা, অতীতের ‘ঐতিহাসিক ভুল’ ও ৫ আগস্ট কেন্দ্রিক মামলার বিচারে আইনমন্ত্রীর খোলামেলা বক্তব্য - MZamin",
-  "শায়রুল কবির খানের বাবা আর নেই - MZamin"
+  "শায়রুল কবির খানের বাবা আর নেই - MZamin",
+  "জনগনের নিরাপত্তা বজায় রাখতে যা প্রয়োজন আইনশৃঙ্খলা বাহিনী তাই করবে: স্বরাষ্ট্রমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
