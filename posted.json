@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/VaKUHxYVSNXWSHjE/",
   "https://dailysangram.com/bangladesh/politics/gZax8saxhKVm8g33/",
   "https://dailysangram.com/bangladesh/national/IeHhkSLpj9vihGqw/",
   "https://dailysangram.com/bangladesh/crime/Umq6VnhnAD1JqHQM/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/dCCPDOhC8EIQ/",
   "https://dailysangram.com/bangladesh/country-news/OBVuVTKBvzEb/",
   "https://dailysangram.com/bangladesh/country-news/y5Xf8ZYgvBF7/",
-  "https://www.mzamin.com/article/71665"
+  "https://www.mzamin.com/article/71665",
+  "https://dailysangram.com/bangladesh/education-campus/kC4XfVOUzPli/"
  ],
  "posts": [
   {
@@ -7605,10 +7605,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/OBVuVTKBvzEb/",
    "time": "2026-12-19T04:40:57.092341+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/kC4XfVOUzPli/",
+   "time": "2026-12-19T04:50:35.005453+00:00"
   }
  ],
  "titles": [
-  "মুক্তিযুদ্ধ কোনো একক দলের নয়, এটি ছিল জনযুদ্ধ: বিদ্যুৎমন্ত্রী - MZamin",
   "সিলেটে যথাযথ মর্যাদায় বিজয় দিবস পালন - MZamin",
   "নান্দনিক স্থাপনায় নতুন রূপে চট্টগ্রাম - MZamin",
   "ছত্তিশগড়ের বিধানসভা আদিবাসীদের দখলে",
@@ -7907,7 +7910,8 @@
   "ময়মনসিংহে ‘জয় বাংলা’ স্লোগান দিয়ে পুলিশের গাড়িতে অগ্নিসংযোগ - MZamin",
   "প্যারিসে মহান বিজয় দিবস উপলক্ষে বাংলাদেশী নাগরিক পরিষদ–ফ্রান্সের আলোচনা সভা",
   "খুলনায় ওষুধ ব্যবসায়ীদের ওপর একের পর গুলি",
-  "সুন্দরবনে ডুবে যাওয়া লাইটার জাহাজ এখনো উদ্ধার হয়নি"
+  "সুন্দরবনে ডুবে যাওয়া লাইটার জাহাজ এখনো উদ্ধার হয়নি",
+  "প্রাইভেট ইউনিভার্সিটি পূর্বের শাখা শিবিরের উদ্যোগে সিলিকন ইন্টেলিজেন্স সেমিনার অনুষ্ঠিত"
  ],
  "seeded": [
   "dailysangram",
