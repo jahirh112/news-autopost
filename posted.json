@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/tu4JxlHA7axM7F1O/",
   "https://www.mzamin.com/article/65937",
   "https://dailysangram.com/bangladesh/politics/QgPwyGn6ylVX9GYY/",
   "https://dailysangram.com/bangladesh/capital/MrC4lz78WlDlFF86/",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/71400",
   "https://www.mzamin.com/article/71655",
   "https://www.mzamin.com/article/71656",
-  "https://dailysangram.com/international/y5veoKy91M7D/"
+  "https://dailysangram.com/international/y5veoKy91M7D/",
+  "https://www.mzamin.com/article/71657"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69389",
-   "time": "2026-12-12T03:20:58.674472+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/FsGwU0aDk4P4/",
    "time": "2026-12-12T03:31:31.922910+00:00"
@@ -7585,10 +7581,13 @@
   {
    "url": "https://dailysangram.com/international/y5veoKy91M7D/",
    "time": "2026-12-19T03:20:46.665281+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71657",
+   "time": "2026-12-19T03:30:42.470944+00:00"
   }
  ],
  "titles": [
-  "ছোট পর্দায় আজকের খেলা - MZamin",
   "স্বাধীনতার গৌরব কখনোই ম্লান হবে না: বাণিজ্যমন্ত্রী - MZamin",
   "‘ভয়ে দেশ ত্যাগ করলে রাজনীতিতে আর ফেরা যায় না’ - MZamin",
   "দেড় ফুট পানির খালে ৯ ফুটের কুমির - MZamin",
@@ -7887,7 +7886,8 @@
   "থমথমে জাজিরা - MZamin",
   "ইন্দিরা গান্ধীকে যে প্রশ্ন করেছিলেন আসাফ্উদ্দৌল্লাহ্ - MZamin",
   "পাকিস্তান, তুরস্ক, মিশর ও সৌদি আরবের শান্তি ও স্থিতিশীলতার জন্য অব্যাহত সংলাপের ওপর গুরুত্বারোপ - MZamin",
-  "গাজায় দীর্ঘ সময় সেনা মোতায়েন রাখার ঘোষণা দিলেন আইজেনকোট"
+  "গাজায় দীর্ঘ সময় সেনা মোতায়েন রাখার ঘোষণা দিলেন আইজেনকোট",
+  "কৃত্রিম বুদ্ধিমত্তা কীভাবে গ্লোবাল সাউথে শোষণের নতুন দুয়ার খুলছে - MZamin"
  ],
  "seeded": [
   "dailysangram",
