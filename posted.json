@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/nsBbaUv46CFxsamb/",
   "https://dailysangram.com/bangladesh/capital/fORN6il3qp7KSCq3/",
   "https://dailysangram.com/bangladesh/country-news/LTrWlie0bUCL9IEM/",
   "https://dailysangram.com/bangladesh/court/zmQpRW4AHk07zyaY/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/71659",
   "https://www.mzamin.com/article/71660",
   "https://www.mzamin.com/article/71662",
-  "https://www.mzamin.com/article/71661"
+  "https://www.mzamin.com/article/71661",
+  "https://www.mzamin.com/article/71663"
  ],
  "posts": [
   {
@@ -7581,10 +7581,13 @@
   {
    "url": "https://www.mzamin.com/article/71662",
    "time": "2026-12-19T04:10:46.789157+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71663",
+   "time": "2026-12-19T04:20:54.687589+00:00"
   }
  ],
  "titles": [
-  "শহীদ জিয়ার নাম মানুষ কেয়ামত পর্যন্ত মনে রাখবে - MZamin",
   "জাতীয় স্বার্থে আধিপত্যবাদের বিরুদ্ধে ঐক্যবদ্ধভাবে লড়াই করতে হবে: ডা. তাহের",
   "ফের স্বর্ণের দামে বড় লাফ",
   "আশরাফ সভাপতি, সম্পাদক আল আমিন - MZamin",
@@ -7883,7 +7886,8 @@
   "কিউবায় সামরিক অভিযানের পরিকল্পনা যুক্তরাষ্ট্রের, পেন্টাগনের গোপন বৈঠক - MZamin",
   "প্রধানমন্ত্রী কি জানেন, সোহেলরা আজ কোথায়? - MZamin",
   "‘আদালতপাড়ায় ঘোরে ভুয়া আইনজীবী, প্রতারিত মানুষ - MZamin",
-  "মানিকগঞ্জে বাসে অগ্নিসংযোগ, রাতে একের পর এক ককটেল বিস্ফোরণ-মশাল মিছিল - MZamin"
+  "মানিকগঞ্জে বাসে অগ্নিসংযোগ, রাতে একের পর এক ককটেল বিস্ফোরণ-মশাল মিছিল - MZamin",
+  "মাস্ক পরে মোটরসাইকেলে এসে কক্সবাজার ডিসি কার্যালয় ও নির্বাচন অফিসে ককটেল বিস্ফোরণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
