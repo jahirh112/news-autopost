@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/IG3Hf9sQCvf9umCV/",
-  "https://www.mzamin.com/article/65939",
-  "https://www.mzamin.com/article/65912",
-  "https://www.mzamin.com/article/65924",
   "https://www.mzamin.com/article/65898",
   "https://www.mzamin.com/article/65923",
   "https://www.mzamin.com/article/65922",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/71682",
   "https://dailysangram.com/bangladesh/country-news/4gkExbUs9HR9/",
   "https://dailysangram.com/bangladesh/country-news/PWAMdDHZhv0r/",
-  "https://www.mzamin.com/article/71683"
+  "https://www.mzamin.com/article/71683",
+  "https://www.mzamin.com/article/71684",
+  "https://www.mzamin.com/article/71685",
+  "https://www.mzamin.com/article/71686",
+  "https://www.mzamin.com/article/71687"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69414",
-   "time": "2026-12-12T09:10:40.484329+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69416",
    "time": "2026-12-12T09:20:38.943201+00:00"
@@ -7565,12 +7561,21 @@
   {
    "url": "https://www.mzamin.com/article/71683",
    "time": "2026-12-19T08:40:44.515585+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71684",
+   "time": "2026-12-19T09:10:42.443090+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71685",
+   "time": "2026-12-19T09:10:53.614455+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71686",
+   "time": "2026-12-19T09:11:05.074912+00:00"
   }
  ],
  "titles": [
-  "সৌদির বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত, ইরান যুদ্ধের অবসান চায় চীন - MZamin",
-  "গুরুদাসপুরে এমপির ভাইয়ের স্কুলকে প্রথম ঘোষণা, শিক্ষার্থীদের ‘ভুয়া ভুয়া’ স্লোগান",
-  "ওয়ালটনের প্রতিষ্ঠাতা চেয়ারম্যান এস এম নজরুল ইসলামের ৯ম মৃত্যুবার্ষিকী আজ - MZamin",
   "ঢাকাসহ বিভিন্ন জেলায় ১৩৬ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৮১ - MZamin",
   "জাতিসংঘের নতুন আবাসিক সমন্বয়কারী হয়ে ঢাকায় ফিরছেন পাওলিন তামেসিস - MZamin",
   "সমন্বিত পল্লী উন্নয়নকে দেশের উন্নয়ন কার্যক্রমের কেন্দ্রবিন্দুতে রাখতে হবে: প্রেসিডেন্ট - MZamin",
@@ -7867,7 +7872,10 @@
   "দিনাজপুরে ট্যাপেন্টাডল ট্যাবলেট উদ্ধার, গ্রেপ্তার ২",
   "অ্যাডিলেডে হেডের ইতিহাস, টানা পাঁচ টেস্টে সেঞ্চুরির বিশ্বরেকর্ড - MZamin",
   "বিরোধপূর্ণ জমি দখলের অভিযোগ, বিএনপি নেতাকে শোকজ",
-  "গোপালগঞ্জে সড়ক অবরোধ-আগুন, পদ্মা সেতু হয়ে ১১ জেলায় বাস চলাচল বন্ধ - MZamin"
+  "গোপালগঞ্জে সড়ক অবরোধ-আগুন, পদ্মা সেতু হয়ে ১১ জেলায় বাস চলাচল বন্ধ - MZamin",
+  "ম্যারাডোনার মৃত্যু কি চিকিৎসকদের অবহেলায়? রায় ঘিরে আর্জেন্টিনায় উত্তেজনা - MZamin",
+  "টাঙ্গাইলে গ্রামীণ ব্যাংকের প্রধান কার্যালয়ে আগুন - MZamin",
+  "চলমান নাশকতা ও অস্থিতিশীলতায় সাধারণ মানুষ ক্ষুব্ধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
