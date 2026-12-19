@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65915",
-  "https://www.mzamin.com/article/65941",
-  "https://www.mzamin.com/article/65913",
   "https://www.mzamin.com/article/65936",
   "https://www.mzamin.com/article/65945",
   "https://www.mzamin.com/article/65914",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/71671",
   "https://dailysangram.com/international/WdUPcfN0YkFF/",
   "https://www.mzamin.com/article/71674",
-  "https://dailysangram.com/bangladesh/politics/ydTVILfEQ4Xp/"
+  "https://dailysangram.com/bangladesh/politics/ydTVILfEQ4Xp/",
+  "https://dailysangram.com/bangladesh/country-news/MWjDLUVnLFMf/",
+  "https://dailysangram.com/bangladesh/country-news/fLM4HzyjT2GA/",
+  "https://www.mzamin.com/article/71675"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69402",
-   "time": "2026-12-12T06:50:39.340490+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/court/N0SKhFlA7U0y/",
    "time": "2026-12-12T07:10:35.178149+00:00"
@@ -7565,12 +7561,21 @@
   {
    "url": "https://www.mzamin.com/article/71674",
    "time": "2026-12-19T06:40:36.663308+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/MWjDLUVnLFMf/",
+   "time": "2026-12-19T07:00:52.003361+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/fLM4HzyjT2GA/",
+   "time": "2026-12-19T07:01:03.655529+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71675",
+   "time": "2026-12-19T07:01:14.282324+00:00"
   }
  ],
  "titles": [
-  "রাডার প্রযুক্তি ব্যবহার করে মালয়েশিয়ায় ২৫৫ অবৈধ অভিবাসী আটক, রয়েছেন ৩০ বাংলাদেশি - MZamin",
-  "ইসরাইলি গোলার আঘাতে জাতিসংঘের ৪ শান্তিরক্ষী নিহত, তীব্র নিন্দা, ‘জঘন্য হামলা’ - MZamin",
-  "ঢাকা-দিল্লি সম্পর্কে অবিশ্বাসের দেয়াল! - MZamin",
   "অভিশংসন প্রস্তাবে ভোট, ভাইস প্রেসিডেন্টের ভাগ্য নির্ধারণ আজ, ওলটপালট হতে পারে ক্যারিয়ার - MZamin",
   "বিদেশি নারীদের সঙ্গে একাধিক যৌন সম্পর্কের কথা স্বীকার করেছেন এনভিডিয়ার প্রধান - MZamin",
   "ঘনিষ্ঠ বন্ধুত্বের তথ্য গোপন, কানাডার প্রধানমন্ত্রীকে ১০০ ডলার জরিমানা - MZamin",
@@ -7867,7 +7872,10 @@
   "শ্রেয়ার কণ্ঠ ও ছবি ব্যবহারে নিষেধাজ্ঞা, কড়া নির্দেশ আদালতের - MZamin",
   "জামালপুরে রেলস্টেশন ও ইউএনও কার্যালয়ের সামনে বিস্ফোরণ - MZamin",
   "ইরানে মসজিদে হামলা, নিহত ৪",
-  "শিবচরে হাইওয়েতে গাড়ির সংকট, বিপাকে যাত্রীরা - MZamin"
+  "শিবচরে হাইওয়েতে গাড়ির সংকট, বিপাকে যাত্রীরা - MZamin",
+  "বেনাপোল সীমান্তে কঠোর নিরাপত্তা",
+  "মাদারীপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ",
+  "রাজৈরে পুলিশের সঙ্গে আওয়ামী লীগের সংঘর্ষ, ঢাকা-বরিশাল রুটে যান চলাচল বন্ধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
