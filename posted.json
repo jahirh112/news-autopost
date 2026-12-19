@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65935",
-  "https://www.mzamin.com/article/65944",
-  "https://www.mzamin.com/article/65917",
   "https://www.mzamin.com/article/65943",
   "https://www.mzamin.com/article/65916",
   "https://www.mzamin.com/article/65942",
@@ -2999,17 +2996,12 @@
   "https://www.mzamin.com/article/71668",
   "https://www.mzamin.com/article/71669",
   "https://www.mzamin.com/article/71670",
-  "https://dailysangram.com/bangladesh/capital/W21uOhw7oVwD/"
+  "https://dailysangram.com/bangladesh/capital/W21uOhw7oVwD/",
+  "https://www.mzamin.com/article/71673",
+  "https://www.mzamin.com/article/71672",
+  "https://www.mzamin.com/article/71671"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/W2vzU7dMOJy8/",
-   "time": "2026-12-12T06:10:42.116640+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/mIbWNTnoGGxL/",
-   "time": "2026-12-12T06:20:49.535534+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69398",
    "time": "2026-12-12T06:21:04.206433+00:00"
@@ -7605,12 +7597,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/W21uOhw7oVwD/",
    "time": "2026-12-19T06:00:53.564504+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71673",
+   "time": "2026-12-19T06:20:32.338335+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71672",
+   "time": "2026-12-19T06:20:42.262768+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71671",
+   "time": "2026-12-19T06:20:52.840357+00:00"
   }
  ],
  "titles": [
-  "পঞ্চগড়ে তাপমাত্রা ৭ দশমিক ২ - MZamin",
-  "স্বাধীনতা-সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ থাকার আহ্বান ছাত্রশিবিরের",
-  "ঋণ, চাপ আর ক্ষোভ থেকেই পিয়াসকে হত্যা করে সাজ্জাদ: তদন্ত কর্মকর্তা - MZamin",
   "যে কারণে বাড়ছে কোটিপতি অ্যাকাউন্টের সংখ্যা - MZamin",
   "কেএনএফের বিরুদ্ধে ৩০ মামলা, তদন্ত শেষ মাত্র চারটির - MZamin",
   "রাডার প্রযুক্তি ব্যবহার করে মালয়েশিয়ায় ২৫৫ অবৈধ অভিবাসী আটক, রয়েছেন ৩০ বাংলাদেশি - MZamin",
@@ -7907,7 +7908,10 @@
   "চিকেনস নেকে নিরাপত্তা জোরদারে পুলিশকে দেয়া হলো যানবাহন ও নজরদারি সরঞ্জাম - MZamin",
   "নয়াদিল্লি থেকে ডেপুটি হাইকমিশনার প্রীতি রহমানকে ঢাকায় ফেরানো হচ্ছে - MZamin",
   "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততার অভিযোগে গ্রেপ্তার ৪ - MZamin",
-  "সাংবাদিক পরিচয়ে ছাত্রলীগ নেতাকে ছাড়াতে থানায় প্রেমিকা রুশা সুর"
+  "সাংবাদিক পরিচয়ে ছাত্রলীগ নেতাকে ছাড়াতে থানায় প্রেমিকা রুশা সুর",
+  "জুডিশিয়াল সার্ভিস অ্যাসোসিয়েশনের ৬১তম বার্ষিক সম্মেলনে প্রধানমন্ত্রী - MZamin",
+  "শ্রেয়ার কণ্ঠ ও ছবি ব্যবহারে নিষেধাজ্ঞা, কড়া নির্দেশ আদালতের - MZamin",
+  "জামালপুরে রেলস্টেশন ও ইউএনও কার্যালয়ের সামনে বিস্ফোরণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
