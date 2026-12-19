@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/dW8qzwluRnwqqj9Z/",
   "https://dailysangram.com/bangladesh/education-campus/GzUatJbhLPFDUJlT/",
   "https://dailysangram.com/bangladesh/crime/NFX477DeEITF17vC/",
   "https://www.mzamin.com/article/66019",
@@ -2999,17 +2998,10 @@
   "https://dailysangram.com/bangladesh/politics/mdRKaFlQeCv4nOXk/",
   "https://dailysangram.com/bangladesh/country-news/BnFAMjbX6TilgYx8/",
   "https://dailysangram.com/bangladesh/court/1pesp32usjkXsj9M/",
-  "https://dailysangram.com/bangladesh/capital/FGLn7UdCmypSewhs/"
+  "https://dailysangram.com/bangladesh/capital/FGLn7UdCmypSewhs/",
+  "https://dailysangram.com/bangladesh/crime/Bfj76YG6E1Rv6rIL/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/iGg2ThFBNF2xFbGQ/",
-   "time": "2026-12-12T17:00:58.683020+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69741",
-   "time": "2026-12-12T17:10:40.777249+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/CflnRfZYfEjjD6SW/",
    "time": "2026-12-12T17:20:43.273888+00:00"
@@ -7613,10 +7605,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/FGLn7UdCmypSewhs/",
    "time": "2026-12-19T17:00:53.086217+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/Bfj76YG6E1Rv6rIL/",
+   "time": "2026-12-19T17:10:39.093195+00:00"
   }
  ],
  "titles": [
-  "নীলফামারী সীমান্তে খনন করা খাল ভরাট করল বিএসএফ",
   "স্থানীয় সরকার নির্বাচন দলীয় প্রভাবমুক্ত না হলে রাজনৈতিক মেরুকরণ আরও তীব্র হবে",
   "ঢাকেশ্বরী মন্দিরসহ তিন স্থানে পেট্রলবোমা হামলার চেষ্টা, পাত্তি হৃদয় গ্রেপ্তার - MZamin",
   "শাহজালালের তৃতীয় টার্মিনালে ৩৮৮ যাত্রীকে রজনীগন্ধা ফুল দিয়ে উষ্ণ অভ্যর্থনা",
@@ -7915,7 +7910,8 @@
   "অনুপ্রবেশ নিয়ে অমিত শাহর বক্তব্যকে চ্যালেঞ্জ কংগ্রেসের - MZamin",
   "শীতে কাঁপছে দেশ আসছে শৈত্য প্রবাহ",
   "চট্টগ্রামে ২১-২৫ ডিসেম্বর তাফসিরুল কুরআন মাহফিল",
-  "মহাকাশ থেকে ঝলমলে রংপুরের নদী"
+  "মহাকাশ থেকে ঝলমলে রংপুরের নদী",
+  "গাজীপুরে পেপার মিলে সরকারি পাঠ্যবই, ব্যবস্থাপকসহ গ্রেপ্তার ৬"
  ],
  "seeded": [
   "dailysangram",
