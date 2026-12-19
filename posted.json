@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65708",
   "https://www.mzamin.com/article/65907",
   "https://dailysangram.com/bangladesh/politics/tu4JxlHA7axM7F1O/",
   "https://www.mzamin.com/article/65937",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/71652",
   "https://www.mzamin.com/article/71401",
   "https://www.mzamin.com/article/71400",
-  "https://www.mzamin.com/article/71655"
+  "https://www.mzamin.com/article/71655",
+  "https://www.mzamin.com/article/71656"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/cUDIY2H1oSVZcIiM/",
-   "time": "2026-12-12T03:10:41.636766+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69389",
    "time": "2026-12-12T03:20:58.674472+00:00"
@@ -7581,10 +7577,13 @@
   {
    "url": "https://www.mzamin.com/article/71655",
    "time": "2026-12-19T02:50:47.513014+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71656",
+   "time": "2026-12-19T03:10:41.357349+00:00"
   }
  ],
  "titles": [
-  "ফেনীতে বিএনপি’র দু’গ্রুপের সংঘর্ষে আহত ১৫ - MZamin",
   "‘বিতর্কে না গিয়ে মুক্তিযুদ্ধের প্রকৃত ইতিহাস তুলে ধরতে হবে’ - MZamin",
   "ছোট পর্দায় আজকের খেলা - MZamin",
   "স্বাধীনতার গৌরব কখনোই ম্লান হবে না: বাণিজ্যমন্ত্রী - MZamin",
@@ -7883,7 +7882,8 @@
   "সড়ক দুর্ঘটনার আড়ালে নির্যাতনের ঘটনা তদন্তে বেরিয়ে এলো মৃত্যুর কারণ - MZamin",
   "বিএনপি নেতার স্ত্রী হওয়ায় ১২ বছর বেতন-ভাতা বঞ্চিত - MZamin",
   "থমথমে জাজিরা - MZamin",
-  "ইন্দিরা গান্ধীকে যে প্রশ্ন করেছিলেন আসাফ্উদ্দৌল্লাহ্ - MZamin"
+  "ইন্দিরা গান্ধীকে যে প্রশ্ন করেছিলেন আসাফ্উদ্দৌল্লাহ্ - MZamin",
+  "পাকিস্তান, তুরস্ক, মিশর ও সৌদি আরবের শান্তি ও স্থিতিশীলতার জন্য অব্যাহত সংলাপের ওপর গুরুত্বারোপ - MZamin"
  ],
  "seeded": [
   "dailysangram",
