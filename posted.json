@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65905",
   "https://dailysangram.com/bangladesh/country-news/IG3Hf9sQCvf9umCV/",
   "https://www.mzamin.com/article/65939",
   "https://www.mzamin.com/article/65912",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/XprZowRmWfSz/",
   "https://www.mzamin.com/article/71682",
   "https://dailysangram.com/bangladesh/country-news/4gkExbUs9HR9/",
-  "https://dailysangram.com/bangladesh/country-news/PWAMdDHZhv0r/"
+  "https://dailysangram.com/bangladesh/country-news/PWAMdDHZhv0r/",
+  "https://www.mzamin.com/article/71683"
  ],
  "posts": [
   {
@@ -7577,10 +7577,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/4gkExbUs9HR9/",
    "time": "2026-12-19T08:30:55.036480+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71683",
+   "time": "2026-12-19T08:40:44.515585+00:00"
   }
  ],
  "titles": [
-  "দুর্নীতিমুক্ত ও জনআস্থার বিচার ব্যবস্থা গড়ে তোলার আহ্বান আইনমন্ত্রীর - MZamin",
   "সৌদির বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত, ইরান যুদ্ধের অবসান চায় চীন - MZamin",
   "গুরুদাসপুরে এমপির ভাইয়ের স্কুলকে প্রথম ঘোষণা, শিক্ষার্থীদের ‘ভুয়া ভুয়া’ স্লোগান",
   "ওয়ালটনের প্রতিষ্ঠাতা চেয়ারম্যান এস এম নজরুল ইসলামের ৯ম মৃত্যুবার্ষিকী আজ - MZamin",
@@ -7879,7 +7882,8 @@
   "ভোলায় শ্রমিক কল্যাণ ফেডারেশনের দ্বিবার্ষিক সম্মেলন",
   "দিনাজপুরে ট্যাপেন্টাডল ট্যাবলেট উদ্ধার, গ্রেপ্তার ২",
   "অ্যাডিলেডে হেডের ইতিহাস, টানা পাঁচ টেস্টে সেঞ্চুরির বিশ্বরেকর্ড - MZamin",
-  "বিরোধপূর্ণ জমি দখলের অভিযোগ, বিএনপি নেতাকে শোকজ"
+  "বিরোধপূর্ণ জমি দখলের অভিযোগ, বিএনপি নেতাকে শোকজ",
+  "গোপালগঞ্জে সড়ক অবরোধ-আগুন, পদ্মা সেতু হয়ে ১১ জেলায় বাস চলাচল বন্ধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
