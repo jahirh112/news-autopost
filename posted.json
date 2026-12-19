@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65943",
   "https://www.mzamin.com/article/65916",
   "https://www.mzamin.com/article/65942",
   "https://www.mzamin.com/article/65915",
@@ -2999,45 +2998,10 @@
   "https://dailysangram.com/bangladesh/capital/W21uOhw7oVwD/",
   "https://www.mzamin.com/article/71673",
   "https://www.mzamin.com/article/71672",
-  "https://www.mzamin.com/article/71671"
+  "https://www.mzamin.com/article/71671",
+  "https://dailysangram.com/international/WdUPcfN0YkFF/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69398",
-   "time": "2026-12-12T06:21:04.206433+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69396",
-   "time": "2026-12-12T06:21:14.303098+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/LFFcpwlj7o4z/",
-   "time": "2026-12-12T06:21:27.371033+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/1pGVSdD1dxEF/",
-   "time": "2026-12-12T06:21:40.977185+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69399",
-   "time": "2026-12-12T06:21:54.613315+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69397",
-   "time": "2026-12-12T06:22:04.598241+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/9l4Hbtxqdbn7/",
-   "time": "2026-12-12T06:30:44.427035+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/A0svpB8LxTfd/",
-   "time": "2026-12-12T06:30:59.537600+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/5DzDgUwmxOKp/",
-   "time": "2026-12-12T06:31:11.488987+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69400",
    "time": "2026-12-12T06:31:22.605962+00:00"
@@ -7609,10 +7573,13 @@
   {
    "url": "https://www.mzamin.com/article/71671",
    "time": "2026-12-19T06:20:52.840357+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/WdUPcfN0YkFF/",
+   "time": "2026-12-19T06:31:15.667276+00:00"
   }
  ],
  "titles": [
-  "যে কারণে বাড়ছে কোটিপতি অ্যাকাউন্টের সংখ্যা - MZamin",
   "কেএনএফের বিরুদ্ধে ৩০ মামলা, তদন্ত শেষ মাত্র চারটির - MZamin",
   "রাডার প্রযুক্তি ব্যবহার করে মালয়েশিয়ায় ২৫৫ অবৈধ অভিবাসী আটক, রয়েছেন ৩০ বাংলাদেশি - MZamin",
   "ইসরাইলি গোলার আঘাতে জাতিসংঘের ৪ শান্তিরক্ষী নিহত, তীব্র নিন্দা, ‘জঘন্য হামলা’ - MZamin",
@@ -7911,7 +7878,8 @@
   "সাংবাদিক পরিচয়ে ছাত্রলীগ নেতাকে ছাড়াতে থানায় প্রেমিকা রুশা সুর",
   "জুডিশিয়াল সার্ভিস অ্যাসোসিয়েশনের ৬১তম বার্ষিক সম্মেলনে প্রধানমন্ত্রী - MZamin",
   "শ্রেয়ার কণ্ঠ ও ছবি ব্যবহারে নিষেধাজ্ঞা, কড়া নির্দেশ আদালতের - MZamin",
-  "জামালপুরে রেলস্টেশন ও ইউএনও কার্যালয়ের সামনে বিস্ফোরণ - MZamin"
+  "জামালপুরে রেলস্টেশন ও ইউএনও কার্যালয়ের সামনে বিস্ফোরণ - MZamin",
+  "ইরানে মসজিদে হামলা, নিহত ৪"
  ],
  "seeded": [
   "dailysangram",
