@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65910",
-  "https://www.mzamin.com/article/65908",
-  "https://www.mzamin.com/article/65906",
   "https://www.mzamin.com/article/65905",
   "https://dailysangram.com/bangladesh/country-news/IG3Hf9sQCvf9umCV/",
   "https://www.mzamin.com/article/65939",
@@ -2999,17 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/W3XR0qvwXibe/",
   "https://www.mzamin.com/article/71681",
   "https://dailysangram.com/bangladesh/country-news/M0zrLzNVEFMz/",
-  "https://dailysangram.com/bangladesh/country-news/XprZowRmWfSz/"
+  "https://dailysangram.com/bangladesh/country-news/XprZowRmWfSz/",
+  "https://www.mzamin.com/article/71682",
+  "https://dailysangram.com/bangladesh/country-news/4gkExbUs9HR9/",
+  "https://dailysangram.com/bangladesh/country-news/PWAMdDHZhv0r/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/WuPUgcr7g5na/",
-   "time": "2026-12-12T08:30:47.955201+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69410",
-   "time": "2026-12-12T08:30:58.575889+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/Lq2Uvpgr9RhU/",
    "time": "2026-12-12T08:58:38.404597+00:00"
@@ -7577,11 +7569,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/XprZowRmWfSz/",
    "time": "2026-12-19T08:21:27.898460+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71682",
+   "time": "2026-12-19T08:30:44.628204+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/4gkExbUs9HR9/",
+   "time": "2026-12-19T08:30:55.036480+00:00"
   }
  ],
  "titles": [
-  "বেনাপোল চেকপোস্টে বাড়ানো হচ্ছে নিরাপত্তা, সতর্ক অবস্থানে বিজিবি - MZamin",
-  "হরমুজ প্রণালিতে তেলবাহী ৪ ট্যাংকারে আগুন",
   "দুর্নীতিমুক্ত ও জনআস্থার বিচার ব্যবস্থা গড়ে তোলার আহ্বান আইনমন্ত্রীর - MZamin",
   "সৌদির বিদ্যুৎকেন্দ্রে হুতিদের হামলা, বিদ্যুৎ সরবরাহ ব্যাহত, ইরান যুদ্ধের অবসান চায় চীন - MZamin",
   "গুরুদাসপুরে এমপির ভাইয়ের স্কুলকে প্রথম ঘোষণা, শিক্ষার্থীদের ‘ভুয়া ভুয়া’ স্লোগান",
@@ -7879,7 +7877,9 @@
   "দেশের স্বাধীনতা সার্বভৌমত্ব নিয়ে ষড়যন্ত্রকারীদের বিরুদ্ধে সতর্ক থাকতে হবে: অধ্যাপক মুজিবুর রহমান",
   "‘কান্ট্রি ভিশন’-এর চেয়ারম্যান হলেন শাহীন - MZamin",
   "ভোলায় শ্রমিক কল্যাণ ফেডারেশনের দ্বিবার্ষিক সম্মেলন",
-  "দিনাজপুরে ট্যাপেন্টাডল ট্যাবলেট উদ্ধার, গ্রেপ্তার ২"
+  "দিনাজপুরে ট্যাপেন্টাডল ট্যাবলেট উদ্ধার, গ্রেপ্তার ২",
+  "অ্যাডিলেডে হেডের ইতিহাস, টানা পাঁচ টেস্টে সেঞ্চুরির বিশ্বরেকর্ড - MZamin",
+  "বিরোধপূর্ণ জমি দখলের অভিযোগ, বিএনপি নেতাকে শোকজ"
  ],
  "seeded": [
   "dailysangram",
