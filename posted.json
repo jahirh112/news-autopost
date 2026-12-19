@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65903",
-  "https://www.mzamin.com/article/65902",
-  "https://www.mzamin.com/article/65901",
   "https://www.mzamin.com/article/65900",
   "https://www.mzamin.com/article/65715",
   "https://www.mzamin.com/article/65714",
@@ -2999,21 +2996,12 @@
   "https://www.mzamin.com/article/71690",
   "https://dailysangram.com/bangladesh/crime/1tlprsb41W0IwtTj/",
   "https://dailysangram.com/bangladesh/crime/VtJrEwc22rsKODyO/",
-  "https://dailysangram.com/bangladesh/national/wGLasMt8sTTkMP9P/"
+  "https://dailysangram.com/bangladesh/national/wGLasMt8sTTkMP9P/",
+  "https://dailysangram.com/bangladesh/country-news/Uj1suSF3tRyl3RR2/",
+  "https://dailysangram.com/bangladesh/education-campus/xBObmNXdhHFTieFI/",
+  "https://dailysangram.com/bangladesh/country-news/7XYHpAvcSDXUPEw0/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69421",
-   "time": "2026-12-12T10:20:46.179105+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69424",
-   "time": "2026-12-12T10:20:58.033406+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69423",
-   "time": "2026-12-12T10:21:09.826044+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/bC61KgYzGVu7kMqK/",
    "time": "2026-12-12T10:30:53.226143+00:00"
@@ -7569,12 +7557,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/wGLasMt8sTTkMP9P/",
    "time": "2026-12-19T10:11:02.564760+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Uj1suSF3tRyl3RR2/",
+   "time": "2026-12-19T10:20:46.850235+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/xBObmNXdhHFTieFI/",
+   "time": "2026-12-19T10:20:58.234016+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/7XYHpAvcSDXUPEw0/",
+   "time": "2026-12-19T10:21:10.900902+00:00"
   }
  ],
  "titles": [
-  "কু‌ড়িগ্রামের তাপমাত্রা ৯ ডিগ্রিতে, কনকনে ঠান্ডায় শীতের দাপট বাড়ছে",
-  "টাঙ্গাইলে ইউপি চেয়ারম্যান প্রার্থীর বাড়িতে অগ্নিসংযোগ, দোষীদের দ্রুত গ্রেপ্তারের দাবি",
-  "চীনে বিশ্বের সর্বোচ্চ বাঁধের পূর্ণ সক্ষমতায় বিদ্যুৎ উৎপাদন শুরু - MZamin",
   "আর ৯ গোলের অপেক্ষা রোনালদোর, হেডের রেকর্ডেও নতুন ইতিহাসের হাতছানি - MZamin",
   "প্রধানমন্ত্রীর ভারত সফর ও গঙ্গা চুক্তি নিয়ে আলোচনা চলছে: হুমায়ুন কবির - MZamin",
   "আইসিজের রায় রোহিঙ্গা প্রত্যাবাসনে শক্ত ভিত্তি দিয়েছে: হুমায়ুন কবির - MZamin",
@@ -7871,7 +7868,10 @@
   "ইউরোপের স্বপ্নভঙ্গ: সর্বস্ব হারিয়ে দেশে ফিরছেন হাজারো বাংলাদেশি - MZamin",
   "সুন্দরবনে দুই মাসে ১১৬ জিম্মি, আতঙ্কে পেশা ছাড়ছেন জেলেরা",
   "ভোলাহাটে সাংবাদিক জামিলের ওপর হামলা, ২৫ হাজার টাকা ও কাগজপত্র ছিনতাইয়ের অভিযোগ",
-  "৭০ সালের ভুলের পুনরাবৃত্তি হচ্ছে, গণভোটের রায় অগ্রাহ্য করার পরিণতি ভালো হবে না: বিরোধীদলীয় নেতা"
+  "৭০ সালের ভুলের পুনরাবৃত্তি হচ্ছে, গণভোটের রায় অগ্রাহ্য করার পরিণতি ভালো হবে না: বিরোধীদলীয় নেতা",
+  "খুলনায় রবীন্দ্রনাথের গ্রাফিতিতে তৃতীয়বার কালি লেপন",
+  "ঢাবির এক আসনের জন্য লড়ছেন ৩৪ শিক্ষার্থী",
+  "ব্যক্তিগত নলকূপে খুলনা ওয়াসার চড়া ফি, গ্রাহকরা ক্ষুব্ধ"
  ],
  "seeded": [
   "dailysangram",
