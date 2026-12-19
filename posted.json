@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66008",
-  "https://www.mzamin.com/article/66009",
-  "https://www.mzamin.com/article/66010",
-  "https://www.mzamin.com/article/66011",
-  "https://www.mzamin.com/article/66012",
   "https://www.mzamin.com/article/66013",
   "https://www.mzamin.com/article/66014",
   "https://www.mzamin.com/article/66015",
@@ -2999,17 +2994,14 @@
   "https://dailysangram.com/bangladesh/country-news/ekmDXnMgi2PnsMpg/",
   "https://dailysangram.com/bangladesh/capital/ERCJzHcuWp2yipM1/",
   "https://dailysangram.com/bangladesh/politics/Tqa5skYc91cNk0dB/",
-  "https://dailysangram.com/bangladesh/politics/nDoN4rhDjbrjPMyd/"
+  "https://dailysangram.com/bangladesh/politics/nDoN4rhDjbrjPMyd/",
+  "https://dailysangram.com/bangladesh/country-news/HKzkkeNlwHIX4dGC/",
+  "https://dailysangram.com/bangladesh/country-news/NgTzhZkwYqT81Qg7/",
+  "https://dailysangram.com/bangladesh/capital/2qNgYfcBPrcswLg5/",
+  "https://www.mzamin.com/article/71996",
+  "https://dailysangram.com/bangladesh/capital/dF3hHkICTL2cSxVn/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/MNLpV01wN45NEyjK/",
-   "time": "2026-12-12T16:40:46.077189+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/7Rg54Qyy26GnCAVg/",
-   "time": "2026-12-12T16:40:59.400126+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/1qmK5Oqog5XIbSAE/",
    "time": "2026-12-12T16:50:40.721365+00:00"
@@ -7605,13 +7597,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/ERCJzHcuWp2yipM1/",
    "time": "2026-12-19T16:31:06.406946+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/HKzkkeNlwHIX4dGC/",
+   "time": "2026-12-19T16:40:47.353459+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/NgTzhZkwYqT81Qg7/",
+   "time": "2026-12-19T16:40:59.985813+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/2qNgYfcBPrcswLg5/",
+   "time": "2026-12-19T16:41:13.633368+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71996",
+   "time": "2026-12-19T16:41:27.966355+00:00"
   }
  ],
  "titles": [
-  "খোকসার শিমুলিয়ায় বিভিন্ন মসজিদে কার্পেট বিতরণ",
-  "শহীদ ওসমান হাদীর প্রথম শাহাদাত বার্ষিকী আজ",
-  "এখনো উদ্ধার হয়নি পণবন্দী বিজিবি সদস্যসহ তিনজন",
-  "জাজিরায় থানা ঘেরাও কর্মসূচি ঘিরে যৌথবাহিনীর সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গুলিবর্ষণ - MZamin",
   "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে বিজয় দিবস উদযাপন, ছায়ানটের ব্যতিক্রমী আয়োজন - MZamin",
   "ঢাকার পরিচ্ছন্নতায় ৮ নির্দেশনা প্রধানমন্ত্রীর",
   "মৃত্যুদণ্ড কার্যকর হওয়া দুই বাংলাদেশির দাফন সম্পন্ন করেছে সৌদি কর্তৃপক্ষ - MZamin",
@@ -7907,7 +7911,11 @@
   "আইনই ন্যায়বিচার নিশ্চিত করবে, কারও অনুগ্রহে নয়  -- প্রধানমন্ত্রী",
   "কৌশলে দেশে অস্থিতিশীলতা উসকে দিচ্ছেন নির্বাসিত স্বৈরাচার হাসিনা",
   "মিয়ানমার থেকে আসছে মাদক, যাচ্ছে অস্ত্র",
-  "নাশকতায় ভরসা আত্মগোপনে থাকা আওয়ামী লীগের"
+  "নাশকতায় ভরসা আত্মগোপনে থাকা আওয়ামী লীগের",
+  "৩০ ডিসেম্বর হার্ডিঞ্জ ব্রিজ পয়েন্টে জামায়াতের জনসভা",
+  "জীবননগর সীমান্তে হেলিকপ্টার নামা রুখতে বাঁশের প্রতিবন্ধকতা, সড়কে বালুর ব্যারিকেড",
+  "তরুণদের মেধা লালন করা গেলে বিশ্বকে নেতৃত্ব দেবে বাংলাদেশ",
+  "অনুপ্রবেশ নিয়ে অমিত শাহর বক্তব্যকে চ্যালেঞ্জ কংগ্রেসের - MZamin"
  ],
  "seeded": [
   "dailysangram",
