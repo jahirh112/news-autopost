@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65937",
-  "https://dailysangram.com/bangladesh/politics/QgPwyGn6ylVX9GYY/",
   "https://dailysangram.com/bangladesh/capital/MrC4lz78WlDlFF86/",
   "https://dailysangram.com/bangladesh/country-news/txEqoG9Pfb7DMT2S/",
   "https://dailysangram.com/bangladesh/capital/hx3DJHaZi2krtspC/",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/71655",
   "https://www.mzamin.com/article/71656",
   "https://dailysangram.com/international/y5veoKy91M7D/",
-  "https://www.mzamin.com/article/71657"
+  "https://www.mzamin.com/article/71657",
+  "https://www.mzamin.com/article/71658",
+  "https://www.mzamin.com/article/71659"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69390",
-   "time": "2026-12-12T03:40:51.765800+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69392",
    "time": "2026-12-12T04:00:48.471291+00:00"
@@ -7577,11 +7573,17 @@
   {
    "url": "https://www.mzamin.com/article/71657",
    "time": "2026-12-19T03:30:42.470944+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71658",
+   "time": "2026-12-19T03:50:41.836129+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71659",
+   "time": "2026-12-19T03:50:52.836047+00:00"
   }
  ],
  "titles": [
-  "স্বাধীনতার গৌরব কখনোই ম্লান হবে না: বাণিজ্যমন্ত্রী - MZamin",
-  "‘ভয়ে দেশ ত্যাগ করলে রাজনীতিতে আর ফেরা যায় না’ - MZamin",
   "দেড় ফুট পানির খালে ৯ ফুটের কুমির - MZamin",
   "ব্যাংকের ঋণের নিম্ন প্রবৃদ্ধি অভ্যন্তরীণ বিনিয়োগকে বাধাগ্রস্ত করছে",
   "শহীদ জিয়ার নাম মানুষ কেয়ামত পর্যন্ত মনে রাখবে - MZamin",
@@ -7879,7 +7881,9 @@
   "ইন্দিরা গান্ধীকে যে প্রশ্ন করেছিলেন আসাফ্উদ্দৌল্লাহ্ - MZamin",
   "পাকিস্তান, তুরস্ক, মিশর ও সৌদি আরবের শান্তি ও স্থিতিশীলতার জন্য অব্যাহত সংলাপের ওপর গুরুত্বারোপ - MZamin",
   "গাজায় দীর্ঘ সময় সেনা মোতায়েন রাখার ঘোষণা দিলেন আইজেনকোট",
-  "কৃত্রিম বুদ্ধিমত্তা কীভাবে গ্লোবাল সাউথে শোষণের নতুন দুয়ার খুলছে - MZamin"
+  "কৃত্রিম বুদ্ধিমত্তা কীভাবে গ্লোবাল সাউথে শোষণের নতুন দুয়ার খুলছে - MZamin",
+  "কিউবায় সামরিক অভিযানের পরিকল্পনা যুক্তরাষ্ট্রের, পেন্টাগনের গোপন বৈঠক - MZamin",
+  "প্রধানমন্ত্রী কি জানেন, সোহেলরা আজ কোথায়? - MZamin"
  ],
  "seeded": [
   "dailysangram",
