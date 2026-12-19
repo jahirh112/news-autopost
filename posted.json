@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65987",
-  "https://www.mzamin.com/article/65989",
   "https://www.mzamin.com/article/65990",
   "https://www.mzamin.com/article/65991",
   "https://dailysangram.com/bangladesh/odmxIDpOxRjO/",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/71710",
   "https://dailysangram.com/bangladesh/country-news/lsKHfVqLO0xSSNwh/",
   "https://dailysangram.com/international/WibVdsyUSox94fxr/",
-  "https://dailysangram.com/bangladesh/country-news/tPXZCTLhMWmhhqgV/"
+  "https://dailysangram.com/bangladesh/country-news/tPXZCTLhMWmhhqgV/",
+  "https://www.mzamin.com/article/71721",
+  "https://www.mzamin.com/article/71720"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/kU9vGlnyekWfaUuq/",
-   "time": "2026-12-12T13:20:38.840558+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69446",
-   "time": "2026-12-12T13:20:52.571700+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/roaM8vbZHQv0raLB/",
    "time": "2026-12-12T13:21:04.755152+00:00"
@@ -7585,11 +7577,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/tPXZCTLhMWmhhqgV/",
    "time": "2026-12-19T13:11:11.911769+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71721",
+   "time": "2026-12-19T13:20:36.940151+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71720",
+   "time": "2026-12-19T13:20:47.764514+00:00"
   }
  ],
  "titles": [
-  "ঝিনাইদহে কৃষকনেতা মণিপীরের মৃত্যুবার্ষিকী পালিত",
-  "১০ লাখ শিক্ষককে হুট করে জাতীয়করণ সম্ভব নয়: শিক্ষামন্ত্রী",
   "শেখ হাসিনা না ফিরলেও সম্পত্তি বাজেয়াপ্তের আদেশ কার্যকরে বাধা নেই: চিফ প্রসিকিউটর - MZamin",
   "বামপন্থীরা বাংলাদেশে শ্রমিক আন্দোলনকে শ্রমিকের মুক্তির জন্য গ্রহণ করেনি: গোলাম পরওয়ার",
   "সারা দুতার্তে অভিশংসিত, আর কোনদিন নির্বাচন করতে পারবেন না - MZamin",
@@ -7887,7 +7885,9 @@
   "ঢাকা ওরিয়েন্টাল কমিউনিটি ক্লাবের আনুষ্ঠানিক যাত্রা শুরু - MZamin",
   "শ্যামনগরে ভারতীয় আধিপত্যবাদের প্রতিবাদে মানববন্ধন, ভারতীয় পণ্য বর্জনের আহ্বান",
   "ভারতে খাদ্য নিরাপত্তার সংকট: জনস্বাস্থ্যের জন্য ক্রমবর্ধমান হুমকি",
-  "হারানো শিশুকে মায়ের কোলে ফেরাল আনসার-ভিডিপি"
+  "হারানো শিশুকে মায়ের কোলে ফেরাল আনসার-ভিডিপি",
+  "বিচার বিভাগের স্বাধীনতা, অতীতের ‘ঐতিহাসিক ভুল’ ও ৫ আগস্ট কেন্দ্রিক মামলার বিচারে আইনমন্ত্রীর খোলামেলা বক্তব্য - MZamin",
+  "শায়রুল কবির খানের বাবা আর নেই - MZamin"
  ],
  "seeded": [
   "dailysangram",
