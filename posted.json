@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65993",
-  "https://dailysangram.com/bangladesh/national/yNWsIhGTqRpW/",
   "https://www.mzamin.com/article/65995",
   "https://www.mzamin.com/article/65994",
   "https://www.mzamin.com/article/65996",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/71722",
   "https://dailysangram.com/bangladesh/accidents/V6U9xIAr2RwImf27/",
   "https://dailysangram.com/bangladesh/national/5dbUV1tVOipTgOf1/",
-  "https://dailysangram.com/bangladesh/politics/DdOefmhw0pNQsylC/"
+  "https://dailysangram.com/bangladesh/politics/DdOefmhw0pNQsylC/",
+  "https://dailysangram.com/bangladesh/country-news/hyg4GChZ2D38y8JY/",
+  "https://www.mzamin.com/article/71723"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69458",
-   "time": "2026-12-12T14:10:49.894431+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69459",
-   "time": "2026-12-12T14:20:40.551521+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69465",
    "time": "2026-12-12T14:30:43.941427+00:00"
@@ -7581,11 +7573,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/5dbUV1tVOipTgOf1/",
    "time": "2026-12-19T14:10:41.624937+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/hyg4GChZ2D38y8JY/",
+   "time": "2026-12-19T14:20:58.604731+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71723",
+   "time": "2026-12-19T14:21:09.237294+00:00"
   }
  ],
  "titles": [
-  "চুক্তি সই, চার প্রকল্পে প্রায় ৮৫ কোটি ডলার অনুদান দিচ্ছে এডিবি - MZamin",
-  "স্পট মার্কেট থেকে তেল কেনার সময় হৃদয়ে রক্তক্ষরণ হয়: অর্থমন্ত্রী - MZamin",
   "‘ভয়েস অব পিপল’ সম্মাননা পেলেন আতিকুর রহমান রুমন - MZamin",
   "মালদ্বীপের সঙ্গে রাজনৈতিক বিষয়ে গুরুত্বপূর্ণ সিদ্ধান্ত হয়েছে: হুমায়ুন কবির - MZamin",
   "৮ লাখ টাকার পুরস্কার নিয়ে আগামীকাল ফার্মগেটে শুরু ছাত্রশিবিরের ‘আল-বিরুনি সায়েন্স ফেস্ট’",
@@ -7883,7 +7881,9 @@
   "শায়রুল কবির খানের বাবা আর নেই - MZamin",
   "জনগনের নিরাপত্তা বজায় রাখতে যা প্রয়োজন আইনশৃঙ্খলা বাহিনী তাই করবে: স্বরাষ্ট্রমন্ত্রী - MZamin",
   "১০ টনের সেতুতে ৩০ টনের ট্রাক, ভেঙে গেছে সোনাহাট সেতু, যান চলাচল বন্ধ",
-  "আমাদের শিশু ও তরুণ-তরুণীদের প্রতিভা দেখে আমরা অভিভূত: ছাত্রশিবিরের সায়েন্স ফেস্টে বিরোধীদলীয় নেতা"
+  "আমাদের শিশু ও তরুণ-তরুণীদের প্রতিভা দেখে আমরা অভিভূত: ছাত্রশিবিরের সায়েন্স ফেস্টে বিরোধীদলীয় নেতা",
+  "গাজীপুরে আইনশৃঙ্খলা উন্নয়নে চ্যালেঞ্জ মোকাবিলায় প্রস্তুত পুলিশ: জিএমপি কমিশনার",
+  "হেফাজতের আমির বাবুনগরীকে দেখতে হাসপাতালে প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
