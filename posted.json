@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65916",
-  "https://www.mzamin.com/article/65942",
   "https://www.mzamin.com/article/65915",
   "https://www.mzamin.com/article/65941",
   "https://www.mzamin.com/article/65913",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/71673",
   "https://www.mzamin.com/article/71672",
   "https://www.mzamin.com/article/71671",
-  "https://dailysangram.com/international/WdUPcfN0YkFF/"
+  "https://dailysangram.com/international/WdUPcfN0YkFF/",
+  "https://www.mzamin.com/article/71674",
+  "https://dailysangram.com/bangladesh/politics/ydTVILfEQ4Xp/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69400",
-   "time": "2026-12-12T06:31:22.605962+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/nGl1c6zLZ9Ol/",
    "time": "2026-12-12T06:40:43.705756+00:00"
@@ -7577,10 +7573,13 @@
   {
    "url": "https://dailysangram.com/international/WdUPcfN0YkFF/",
    "time": "2026-12-19T06:31:15.667276+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71674",
+   "time": "2026-12-19T06:40:36.663308+00:00"
   }
  ],
  "titles": [
-  "কেএনএফের বিরুদ্ধে ৩০ মামলা, তদন্ত শেষ মাত্র চারটির - MZamin",
   "রাডার প্রযুক্তি ব্যবহার করে মালয়েশিয়ায় ২৫৫ অবৈধ অভিবাসী আটক, রয়েছেন ৩০ বাংলাদেশি - MZamin",
   "ইসরাইলি গোলার আঘাতে জাতিসংঘের ৪ শান্তিরক্ষী নিহত, তীব্র নিন্দা, ‘জঘন্য হামলা’ - MZamin",
   "ঢাকা-দিল্লি সম্পর্কে অবিশ্বাসের দেয়াল! - MZamin",
@@ -7879,7 +7878,8 @@
   "জুডিশিয়াল সার্ভিস অ্যাসোসিয়েশনের ৬১তম বার্ষিক সম্মেলনে প্রধানমন্ত্রী - MZamin",
   "শ্রেয়ার কণ্ঠ ও ছবি ব্যবহারে নিষেধাজ্ঞা, কড়া নির্দেশ আদালতের - MZamin",
   "জামালপুরে রেলস্টেশন ও ইউএনও কার্যালয়ের সামনে বিস্ফোরণ - MZamin",
-  "ইরানে মসজিদে হামলা, নিহত ৪"
+  "ইরানে মসজিদে হামলা, নিহত ৪",
+  "শিবচরে হাইওয়েতে গাড়ির সংকট, বিপাকে যাত্রীরা - MZamin"
  ],
  "seeded": [
   "dailysangram",
