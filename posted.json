@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/FSvp9wY7eivR/",
   "https://dailysangram.com/bangladesh/country-news/EzqBWdM2YYKE/",
   "https://dailysangram.com/bangladesh/country-news/EelnBgrTgQhg/",
   "https://www.mzamin.com/article/65998",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/DGkSgpyKrICLKzrR/",
   "https://dailysangram.com/bangladesh/education-campus/TusHLVSY91r6Qjs1/",
   "https://dailysangram.com/bangladesh/politics/Txvj7sDxFMoWhpX4/",
-  "https://dailysangram.com/bangladesh/media/2mGNBLax2NmS/"
+  "https://dailysangram.com/bangladesh/media/2mGNBLax2NmS/",
+  "https://dailysangram.com/bangladesh/country-news/ClfEsoy4I6XU7YOd/"
  ],
  "posts": [
   {
@@ -7593,10 +7593,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/media/2mGNBLax2NmS/",
    "time": "2026-12-19T14:40:43.696447+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/ClfEsoy4I6XU7YOd/",
+   "time": "2026-12-19T14:50:51.319680+00:00"
   }
  ],
  "titles": [
-  "কাগজের স্তূপের আড়ালে ২০২৭ সালের পাঠ্যবই, শ্রীপুরে পেপার মিলে জব্দ",
   "টাঙ্গাইলের দেলদুয়ারে জামায়াত নেতার বাড়িতে অগ্নিসংযোগ, প্রতিবাদে মিছিল-সমাবেশ",
   "ইআরএফ বেস্ট রিপোর্টিং অ্যাওয়ার্ড পেলেন গিয়াস উদ্দিন - MZamin",
   "বিজিবির আপত্তিতে ভরাট - MZamin",
@@ -7895,7 +7898,8 @@
   "বরিশালে হচ্ছে নাডি থ্রি টুর্নামেন্ট - MZamin",
   "কুড়িগ্রামে শ্রমিককল্যাণ ফেডারেশনের দ্বি-বার্ষিক সম্মেলন অনুষ্ঠিত",
   "নূরানী বোর্ডের সমাপনী পরীক্ষায় পাসের হার ৮৯.৮২ শতাংশ",
-  "পরিচয় মিলল যুবকের মাথায় আগুন ধরিয়ে দেওয়া ব্যক্তির"
+  "পরিচয় মিলল যুবকের মাথায় আগুন ধরিয়ে দেওয়া ব্যক্তির",
+  "দীর্ঘদিনের দুর্ভোগ ঘুচাতে খোকসায় তিন রাস্তা করে দিলেন আনোয়ার খান"
  ],
  "seeded": [
   "dailysangram",
