@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66018",
   "https://dailysangram.com/bangladesh/country-news/dW8qzwluRnwqqj9Z/",
   "https://dailysangram.com/bangladesh/education-campus/GzUatJbhLPFDUJlT/",
   "https://dailysangram.com/bangladesh/crime/NFX477DeEITF17vC/",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/SKzkfwjKjdJ5cAHb/",
   "https://dailysangram.com/bangladesh/politics/mdRKaFlQeCv4nOXk/",
   "https://dailysangram.com/bangladesh/country-news/BnFAMjbX6TilgYx8/",
-  "https://dailysangram.com/bangladesh/court/1pesp32usjkXsj9M/"
+  "https://dailysangram.com/bangladesh/court/1pesp32usjkXsj9M/",
+  "https://dailysangram.com/bangladesh/capital/FGLn7UdCmypSewhs/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/lfefH2fmZzTXyTWW/",
-   "time": "2026-12-12T17:00:48.213973+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/iGg2ThFBNF2xFbGQ/",
    "time": "2026-12-12T17:00:58.683020+00:00"
@@ -7613,10 +7609,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/SKzkfwjKjdJ5cAHb/",
    "time": "2026-12-19T16:50:59.309556+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/FGLn7UdCmypSewhs/",
+   "time": "2026-12-19T17:00:53.086217+00:00"
   }
  ],
  "titles": [
-  "মৃত্যুদণ্ড কার্যকর হওয়া দুই বাংলাদেশির দাফন সম্পন্ন করেছে সৌদি কর্তৃপক্ষ - MZamin",
   "নীলফামারী সীমান্তে খনন করা খাল ভরাট করল বিএসএফ",
   "স্থানীয় সরকার নির্বাচন দলীয় প্রভাবমুক্ত না হলে রাজনৈতিক মেরুকরণ আরও তীব্র হবে",
   "ঢাকেশ্বরী মন্দিরসহ তিন স্থানে পেট্রলবোমা হামলার চেষ্টা, পাত্তি হৃদয় গ্রেপ্তার - MZamin",
@@ -7915,7 +7914,8 @@
   "তরুণদের মেধা লালন করা গেলে বিশ্বকে নেতৃত্ব দেবে বাংলাদেশ",
   "অনুপ্রবেশ নিয়ে অমিত শাহর বক্তব্যকে চ্যালেঞ্জ কংগ্রেসের - MZamin",
   "শীতে কাঁপছে দেশ আসছে শৈত্য প্রবাহ",
-  "চট্টগ্রামে ২১-২৫ ডিসেম্বর তাফসিরুল কুরআন মাহফিল"
+  "চট্টগ্রামে ২১-২৫ ডিসেম্বর তাফসিরুল কুরআন মাহফিল",
+  "মহাকাশ থেকে ঝলমলে রংপুরের নদী"
  ],
  "seeded": [
   "dailysangram",
