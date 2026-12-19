@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/aF0ZStj3Xzid/",
-  "https://www.mzamin.com/article/66003",
   "https://www.mzamin.com/article/66002",
   "https://www.mzamin.com/article/66004",
   "https://www.mzamin.com/article/66005",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/country-news/WIZ5L07gmqrIMoMc/",
   "https://dailysangram.com/bangladesh/national/Uvfc966PASbawOQg/",
   "https://www.mzamin.com/article/71955",
-  "https://www.mzamin.com/article/71954"
+  "https://www.mzamin.com/article/71954",
+  "https://www.mzamin.com/article/71962",
+  "https://dailysangram.com/bangladesh/crime/BmSG8pUGRyoK6yeW/"
  ],
  "posts": [
   {
@@ -7597,10 +7597,13 @@
   {
    "url": "https://www.mzamin.com/article/71955",
    "time": "2026-12-19T15:21:19.200384+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71962",
+   "time": "2026-12-19T15:40:42.370028+00:00"
   }
  ],
  "titles": [
-  "লন্ডনে বাংলাদেশ হাইকমিশনের বিজয় দিবসের অনুষ্ঠানে জামায়াতের প্রতিনিধিদলের অংশগ্রহণ",
   "যুক্তরাষ্ট্র ও ইরানের গোপন আলোচনায় মধ্যস্থতা করছেন এক ভারতীয় বংশোদ্ভূত ব্যবসায়ী - MZamin",
   "খোকসায় নতুন কুঁড়ি স্পোর্টসের শুভ উদ্বোধন",
   "জাজিরায় থানায় নিষিদ্ধ আ’লীগের গুলি ও বোমাবর্ষণ, যৌথবাহিনীর ধাওয়ায় পলায়ন",
@@ -7899,7 +7902,8 @@
   "রেসকোর্স মসজিদের ঐতিহ্যবাহী মর্যাদা বাতিল করতে পারবে কেন্দ্র, তবে আদালতের নজরদারিতে: হাইকোর্ট - MZamin",
   "ঝিনাইদহে মাত্র ১৮ দিনেই জমজমাট সোনিয়ার পিঠা ঘর",
   "হেফাজতে আমির আল্লামা বাবুনগরীর শারীরিক অবস্থার খোঁজ নিতে হাসপাতালে প্রধানমন্ত্রী",
-  "ওষুধ ও খাদ্যশিল্পের বিকাশে বিশ্ববিদ্যালয় ও শিল্পপ্রতিষ্ঠানের কার্যকর অংশীদারত্বের আহ্বান ড. জিয়াউদ্দিন হায়দারের - MZamin"
+  "ওষুধ ও খাদ্যশিল্পের বিকাশে বিশ্ববিদ্যালয় ও শিল্পপ্রতিষ্ঠানের কার্যকর অংশীদারত্বের আহ্বান ড. জিয়াউদ্দিন হায়দারের - MZamin",
+  "মরা সাপের লেজ নাড়াচাড়া করে মোদি বোঝাতে চান এটি জীবিত: হাসনাত - MZamin"
  ],
  "seeded": [
   "dailysangram",
