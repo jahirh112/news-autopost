@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65896",
-  "https://www.mzamin.com/article/65894",
-  "https://www.mzamin.com/article/65920",
   "https://www.mzamin.com/article/65716",
   "https://www.mzamin.com/article/65909",
   "https://www.mzamin.com/article/65904",
@@ -2999,21 +2996,12 @@
   "https://www.mzamin.com/article/71687",
   "https://www.mzamin.com/article/71688",
   "https://dailysangram.com/bangladesh/country-news/CY7209efO8fN2V8T/",
-  "https://www.mzamin.com/article/71689"
+  "https://www.mzamin.com/article/71689",
+  "https://dailysangram.com/bangladesh/national/71DaltFBhWJLq1Bu/",
+  "https://www.mzamin.com/article/71691",
+  "https://www.mzamin.com/article/71690"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69418",
-   "time": "2026-12-12T10:00:50.930946+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/NFuTooR4UvuZtKVe/",
-   "time": "2026-12-12T10:01:04.222479+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/1GgAJLsf8nOaRVEC/",
-   "time": "2026-12-12T10:01:15.753785+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/lm0Yi74BpnCBvZRl/",
    "time": "2026-12-12T10:10:31.688861+00:00"
@@ -7569,12 +7557,21 @@
   {
    "url": "https://www.mzamin.com/article/71689",
    "time": "2026-12-19T09:50:57.055718+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/71DaltFBhWJLq1Bu/",
+   "time": "2026-12-19T10:00:52.345708+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71691",
+   "time": "2026-12-19T10:01:03.093164+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71690",
+   "time": "2026-12-19T10:01:13.813413+00:00"
   }
  ],
  "titles": [
-  "সমন্বিত পল্লী উন্নয়নকে দেশের উন্নয়ন কার্যক্রমের কেন্দ্রবিন্দুতে রাখতে হবে: প্রেসিডেন্ট - MZamin",
-  "নাহিদ রানার জন্য রেকর্ড দাম হাঁকানোর কারণ জানালেন রাজস্থান কোচ - MZamin",
-  "সুখবরের’ মাইকিং আর রাতভর পিকনিকের গান বাজনায় অতিষ্ঠ ভূরুঙ্গামারীর মানুষ",
   "১০০ কোটি ডলার জরিমানা দিয়ে মামলা নিষ্পত্তি করছে গুগল",
   "ঝিনাইদহে বিজয়ের গান নিয়ে পথে পথে মেসেজ কালচারাল একাডেমি",
   "দীর্ঘ অপেক্ষার পর সিরাজের উইকেট, স্বস্তি ভারতীয় শিবিরে - MZamin",
@@ -7871,7 +7868,10 @@
   "টাঙ্গাইলে গ্রামীণ ব্যাংকের প্রধান কার্যালয়ে আগুন - MZamin",
   "চলমান নাশকতা ও অস্থিতিশীলতায় সাধারণ মানুষ ক্ষুব্ধ - MZamin",
   "বড়লেখায় ফজর ক্যাম্পেইন দৌড় প্রতিযোগিতা: ১০ বিজয়ীকে সাইকেল উপহার",
-  "ডব্লিউএইচও’তে সায়মা ওয়াজেদের শূন্য পদে নিয়োগ পেতে ভারতের সমর্থন চাইছে শ্রীলঙ্কা - MZamin"
+  "ডব্লিউএইচও’তে সায়মা ওয়াজেদের শূন্য পদে নিয়োগ পেতে ভারতের সমর্থন চাইছে শ্রীলঙ্কা - MZamin",
+  "রোহিঙ্গা ইস্যুকে আন্তর্জাতিক রাডারে নতুনভাবে তুলে ধরতে হবে: স্বরাষ্ট্রমন্ত্রী",
+  "আরাকান আর্মি–নেইবার–বম মিলে ট্রায়াঙ্গুলার প্রেমের কাহিনি, মাঝখানে আমরা হচ্ছি স্যান্ডউইচ - MZamin",
+  "ইউরোপের স্বপ্নভঙ্গ: সর্বস্ব হারিয়ে দেশে ফিরছেন হাজারো বাংলাদেশি - MZamin"
  ],
  "seeded": [
   "dailysangram",
