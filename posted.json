@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/DRNNB5SJRc13/",
-  "https://dailysangram.com/bangladesh/national/uBIBPa6vEhoG/",
   "https://dailysangram.com/bangladesh/country-news/gzyvWIAq7LJi/",
   "https://dailysangram.com/international/Phxgyx86dpnJ/",
   "https://www.mzamin.com/article/65988",
@@ -2999,21 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/suczcsJ2uvR0WHwZ/",
   "https://dailysangram.com/bangladesh/politics/Z0df2fRAbEuWz2QF/",
   "https://www.mzamin.com/article/71708",
-  "https://www.mzamin.com/article/71707"
+  "https://www.mzamin.com/article/71707",
+  "https://www.mzamin.com/article/71709",
+  "https://www.mzamin.com/article/71710"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/J5L7vTjeJ7OK6sct/",
-   "time": "2026-12-12T12:50:44.918087+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69438",
-   "time": "2026-12-12T12:50:57.110845+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/LUqCqryJnZcCCGCZ/",
-   "time": "2026-12-12T13:00:47.457822+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69440",
    "time": "2026-12-12T13:01:01.181095+00:00"
@@ -7589,10 +7577,13 @@
   {
    "url": "https://www.mzamin.com/article/71708",
    "time": "2026-12-19T12:40:35.488101+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71709",
+   "time": "2026-12-19T13:00:51.659243+00:00"
   }
  ],
  "titles": [
-  "বাউবির উন্নয়নে ১৮০ দিনের কর্মপরিকল্পনা নবনিযুক্ত ভিসির",
   "উন্নত চিকিৎসার জন্য ঢাকা এভারকেয়ার হাসপাতালে নেওয়া হলো আল্লামা মুহিব্বুল্লাহ বাবুনগরীকে",
   "নির্বাচিত সদস্য নিয়ে সিনেট গঠনের ঘোষণা বৃটিশ প্রধানমন্ত্রীর - MZamin",
   "পশ্চিমবঙ্গে খনিতে বিস্ফোরণ, ৮৪ ঘন্টা পর আরও ১৫টি মরদেহের খোঁজ, মোট মৃতের সংখ্যা ৩৩ - MZamin",
@@ -7891,7 +7882,8 @@
   "হাজারো সোমালি শরণার্থীকে বহিষ্কারের উদ্যোগ ট্রাম্প প্রশাসনের",
   "আইপিএলে আজীবনের আয়ের চেয়ে কোহলিকে পিএসএলে দ্বিগুণ দেবে কিংসম্যান! - MZamin",
   "খুলনায় নির্যাতন প্রতিরোধ, ভুক্তভোগীদের সুরক্ষা ও ন্যায়বিচার নিশ্চিতকরণে অধিকারের সংলাপ",
-  "কোন উগ্রবাদী, জঙ্গীবাদীরা দেশে বসবাস করতে পারবে না - MZamin"
+  "কোন উগ্রবাদী, জঙ্গীবাদীরা দেশে বসবাস করতে পারবে না - MZamin",
+  "ঢাকা ওরিয়েন্টাল কমিউনিটি ক্লাবের আনুষ্ঠানিক যাত্রা শুরু - MZamin"
  ],
  "seeded": [
   "dailysangram",
