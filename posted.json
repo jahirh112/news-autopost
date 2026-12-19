@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65976",
-  "https://www.mzamin.com/article/65977",
   "https://www.mzamin.com/article/65978",
   "https://www.mzamin.com/article/65980",
   "https://www.mzamin.com/article/65979",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/national/QosHGx3Myd6xe7cm/",
   "https://www.mzamin.com/article/71700",
   "https://www.mzamin.com/article/71699",
-  "https://dailysangram.com/bangladesh/immigrants/vvbGgzqNT34aqMs0/"
+  "https://dailysangram.com/bangladesh/immigrants/vvbGgzqNT34aqMs0/",
+  "https://www.mzamin.com/article/71702",
+  "https://www.mzamin.com/article/71701"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69430",
-   "time": "2026-12-12T11:20:45.230072+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69432",
-   "time": "2026-12-12T11:30:44.341264+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69434",
    "time": "2026-12-12T11:50:41.357836+00:00"
@@ -7593,11 +7585,17 @@
   {
    "url": "https://www.mzamin.com/article/71700",
    "time": "2026-12-19T11:10:57.799337+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71702",
+   "time": "2026-12-19T11:30:48.580429+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71701",
+   "time": "2026-12-19T11:30:59.309554+00:00"
   }
  ],
  "titles": [
-  "মজুরি কাঠামোর অসংগতি সংশোধনসহ ৬ দফা দাবি গার্মেন্টস শ্রমিক উন্নয়ন মঞ্চের",
-  "শেষ মূহুর্তে কেন এপস্টেইন সংক্রান্ত আরও নথি প্রকাশে ভেটো দিলেন ট্রাম্প? - MZamin",
   "বগুড়ার সোনাতলায় দিনব্যাপী বিনামূল্যে চক্ষু শিবির অনুষ্ঠিত",
   "ডেমরায় আল-জীবরান দারুল কোরআন একাডেমির ৮ম কোরআন উৎসব ও সাংস্কৃতিক অনুষ্ঠান",
   "৬৫ বছর পর অন্তর্বর্তী মহাসচিব নিয়োগের পথে জাতিসংঘ - MZamin",
@@ -7895,7 +7893,9 @@
   "৫ আগস্ট কেন্দ্রিক মামলায় ন্যায়বিচার নিশ্চিতের তাগিদ আইনমন্ত্রীর",
   "গুপ্তচর আটক ও নাশকতা পরস্পর সম্পূরক: রিজভী - MZamin",
   "সামরিক বাহিনীকে দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ থাকার আহ্বান স্পিকারের",
-  "দুইবার এগিয়েও জয় অধরা, শেষ মুহূর্তে আবাহনীকে রুখে দিলো মোহামেডান - MZamin"
+  "দুইবার এগিয়েও জয় অধরা, শেষ মুহূর্তে আবাহনীকে রুখে দিলো মোহামেডান - MZamin",
+  "ইবির অ্যারাবিক অ্যালামনাই অ্যাসোসিয়েশনের দ্বিতীয় রিইউনিয়ন - MZamin",
+  "১৫ বছরে সামরিক বাহিনীকে ভুল পথে পরিচালিত করা হয়েছে: স্পিকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
