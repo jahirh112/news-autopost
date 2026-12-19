@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65918",
   "https://www.mzamin.com/article/65935",
   "https://www.mzamin.com/article/65944",
   "https://www.mzamin.com/article/65917",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/71667",
   "https://www.mzamin.com/article/71668",
   "https://www.mzamin.com/article/71669",
-  "https://www.mzamin.com/article/71670"
+  "https://www.mzamin.com/article/71670",
+  "https://dailysangram.com/bangladesh/capital/W21uOhw7oVwD/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Y46gX4kdwBTN/",
-   "time": "2026-12-12T06:00:55.431511+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/IuYrYOl0AEqv/",
    "time": "2026-12-12T06:01:11.758322+00:00"
@@ -7613,10 +7609,13 @@
   {
    "url": "https://www.mzamin.com/article/71670",
    "time": "2026-12-19T05:50:57.843153+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/W21uOhw7oVwD/",
+   "time": "2026-12-19T06:00:53.564504+00:00"
   }
  ],
  "titles": [
-  "সিলেট নগর জামায়াতের বিজয় শোভাযাত্রা - MZamin",
   "পঞ্চগড়ে তাপমাত্রা ৭ দশমিক ২ - MZamin",
   "স্বাধীনতা-সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ থাকার আহ্বান ছাত্রশিবিরের",
   "ঋণ, চাপ আর ক্ষোভ থেকেই পিয়াসকে হত্যা করে সাজ্জাদ: তদন্ত কর্মকর্তা - MZamin",
@@ -7915,7 +7914,8 @@
   "ইসরাইলের কাছে ৬০০ কোটি ডলারের অস্ত্র বিক্রির খবরে ক্ষুব্ধ মার্কিন সিনেটর - MZamin",
   "চিকেনস নেকে নিরাপত্তা জোরদারে পুলিশকে দেয়া হলো যানবাহন ও নজরদারি সরঞ্জাম - MZamin",
   "নয়াদিল্লি থেকে ডেপুটি হাইকমিশনার প্রীতি রহমানকে ঢাকায় ফেরানো হচ্ছে - MZamin",
-  "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততার অভিযোগে গ্রেপ্তার ৪ - MZamin"
+  "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততার অভিযোগে গ্রেপ্তার ৪ - MZamin",
+  "সাংবাদিক পরিচয়ে ছাত্রলীগ নেতাকে ছাড়াতে থানায় প্রেমিকা রুশা সুর"
  ],
  "seeded": [
   "dailysangram",
