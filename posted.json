@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/IeHhkSLpj9vihGqw/",
   "https://dailysangram.com/bangladesh/crime/Umq6VnhnAD1JqHQM/",
   "https://dailysangram.com/bangladesh/politics/9Z1Pdgg4TX4rb1Uj/",
   "https://dailysangram.com/bangladesh/national/iM04BMt6dLbDjjjJ/",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/y5Xf8ZYgvBF7/",
   "https://www.mzamin.com/article/71665",
   "https://dailysangram.com/bangladesh/education-campus/kC4XfVOUzPli/",
-  "https://dailysangram.com/bangladesh/crime/0TbHp6Ddfzig/"
+  "https://dailysangram.com/bangladesh/crime/0TbHp6Ddfzig/",
+  "https://www.mzamin.com/article/71666"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/GrtibYfW1OsH/",
-   "time": "2026-12-12T05:10:38.655101+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/xG8FckdZ7jeu/",
    "time": "2026-12-12T05:50:42.332624+00:00"
@@ -7605,10 +7601,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/0TbHp6Ddfzig/",
    "time": "2026-12-19T05:00:51.000134+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71666",
+   "time": "2026-12-19T05:11:00.083791+00:00"
   }
  ],
  "titles": [
-  "নান্দনিক স্থাপনায় নতুন রূপে চট্টগ্রাম - MZamin",
   "ছত্তিশগড়ের বিধানসভা আদিবাসীদের দখলে",
   "কয়লাভিত্তিক বিদ্যুৎকেন্দ্রের অব্যবহৃত জমিতে ৫৪৬১ মেগাওয়াট সৌরবিদ্যুৎ উৎপাদন সম্ভব",
   "দেশের স্বার্থে এক ইঞ্চিও ছাড় নয় - MZamin",
@@ -7907,7 +7906,8 @@
   "খুলনায় ওষুধ ব্যবসায়ীদের ওপর একের পর গুলি",
   "সুন্দরবনে ডুবে যাওয়া লাইটার জাহাজ এখনো উদ্ধার হয়নি",
   "প্রাইভেট ইউনিভার্সিটি পূর্বের শাখা শিবিরের উদ্যোগে সিলিকন ইন্টেলিজেন্স সেমিনার অনুষ্ঠিত",
-  "বিদেশি গোয়েন্দাদের সাথে সম্পৃক্ততা, চার দেশীয় গুপ্তচর গ্রেপ্তার"
+  "বিদেশি গোয়েন্দাদের সাথে সম্পৃক্ততা, চার দেশীয় গুপ্তচর গ্রেপ্তার",
+  "ইউরোপে পোশাকের দাম কমছে, বাজারও হারাচ্ছে বাংলাদেশ: নীতিনির্ধারকেরা কি ঘুমিয়ে? - MZamin"
  ],
  "seeded": [
   "dailysangram",
