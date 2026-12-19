@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65716",
-  "https://www.mzamin.com/article/65909",
-  "https://www.mzamin.com/article/65904",
   "https://www.mzamin.com/article/65903",
   "https://www.mzamin.com/article/65902",
   "https://www.mzamin.com/article/65901",
@@ -2999,21 +2996,12 @@
   "https://www.mzamin.com/article/71689",
   "https://dailysangram.com/bangladesh/national/71DaltFBhWJLq1Bu/",
   "https://www.mzamin.com/article/71691",
-  "https://www.mzamin.com/article/71690"
+  "https://www.mzamin.com/article/71690",
+  "https://dailysangram.com/bangladesh/crime/1tlprsb41W0IwtTj/",
+  "https://dailysangram.com/bangladesh/crime/VtJrEwc22rsKODyO/",
+  "https://dailysangram.com/bangladesh/national/wGLasMt8sTTkMP9P/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/lm0Yi74BpnCBvZRl/",
-   "time": "2026-12-12T10:10:31.688861+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69420",
-   "time": "2026-12-12T10:10:42.858285+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69419",
-   "time": "2026-12-12T10:10:53.305260+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69421",
    "time": "2026-12-12T10:20:46.179105+00:00"
@@ -7569,12 +7557,21 @@
   {
    "url": "https://www.mzamin.com/article/71690",
    "time": "2026-12-19T10:01:13.813413+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/1tlprsb41W0IwtTj/",
+   "time": "2026-12-19T10:10:41.271665+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/VtJrEwc22rsKODyO/",
+   "time": "2026-12-19T10:10:51.918730+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/wGLasMt8sTTkMP9P/",
+   "time": "2026-12-19T10:11:02.564760+00:00"
   }
  ],
  "titles": [
-  "১০০ কোটি ডলার জরিমানা দিয়ে মামলা নিষ্পত্তি করছে গুগল",
-  "ঝিনাইদহে বিজয়ের গান নিয়ে পথে পথে মেসেজ কালচারাল একাডেমি",
-  "দীর্ঘ অপেক্ষার পর সিরাজের উইকেট, স্বস্তি ভারতীয় শিবিরে - MZamin",
   "কু‌ড়িগ্রামের তাপমাত্রা ৯ ডিগ্রিতে, কনকনে ঠান্ডায় শীতের দাপট বাড়ছে",
   "টাঙ্গাইলে ইউপি চেয়ারম্যান প্রার্থীর বাড়িতে অগ্নিসংযোগ, দোষীদের দ্রুত গ্রেপ্তারের দাবি",
   "চীনে বিশ্বের সর্বোচ্চ বাঁধের পূর্ণ সক্ষমতায় বিদ্যুৎ উৎপাদন শুরু - MZamin",
@@ -7871,7 +7868,10 @@
   "ডব্লিউএইচও’তে সায়মা ওয়াজেদের শূন্য পদে নিয়োগ পেতে ভারতের সমর্থন চাইছে শ্রীলঙ্কা - MZamin",
   "রোহিঙ্গা ইস্যুকে আন্তর্জাতিক রাডারে নতুনভাবে তুলে ধরতে হবে: স্বরাষ্ট্রমন্ত্রী",
   "আরাকান আর্মি–নেইবার–বম মিলে ট্রায়াঙ্গুলার প্রেমের কাহিনি, মাঝখানে আমরা হচ্ছি স্যান্ডউইচ - MZamin",
-  "ইউরোপের স্বপ্নভঙ্গ: সর্বস্ব হারিয়ে দেশে ফিরছেন হাজারো বাংলাদেশি - MZamin"
+  "ইউরোপের স্বপ্নভঙ্গ: সর্বস্ব হারিয়ে দেশে ফিরছেন হাজারো বাংলাদেশি - MZamin",
+  "সুন্দরবনে দুই মাসে ১১৬ জিম্মি, আতঙ্কে পেশা ছাড়ছেন জেলেরা",
+  "ভোলাহাটে সাংবাদিক জামিলের ওপর হামলা, ২৫ হাজার টাকা ও কাগজপত্র ছিনতাইয়ের অভিযোগ",
+  "৭০ সালের ভুলের পুনরাবৃত্তি হচ্ছে, গণভোটের রায় অগ্রাহ্য করার পরিণতি ভালো হবে না: বিরোধীদলীয় নেতা"
  ],
  "seeded": [
   "dailysangram",
