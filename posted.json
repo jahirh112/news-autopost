@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66002",
-  "https://www.mzamin.com/article/66004",
-  "https://www.mzamin.com/article/66005",
   "https://www.mzamin.com/article/66006",
   "https://www.mzamin.com/article/66007",
   "https://dailysangram.com/bangladesh/court/OkLgbwEkqeU1/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/71955",
   "https://www.mzamin.com/article/71954",
   "https://www.mzamin.com/article/71962",
-  "https://dailysangram.com/bangladesh/crime/BmSG8pUGRyoK6yeW/"
+  "https://dailysangram.com/bangladesh/crime/BmSG8pUGRyoK6yeW/",
+  "https://dailysangram.com/bangladesh/national/TJfDUniU1gYnPEKo/",
+  "https://dailysangram.com/bangladesh/capital/OxS4hspcTx5aozuv/",
+  "https://dailysangram.com/bangladesh/politics/v6pr1qAJcm1CcWlJ/"
  ],
  "posts": [
   {
@@ -7589,11 +7589,17 @@
   {
    "url": "https://www.mzamin.com/article/71962",
    "time": "2026-12-19T15:40:42.370028+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/TJfDUniU1gYnPEKo/",
+   "time": "2026-12-19T16:20:46.445968+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/OxS4hspcTx5aozuv/",
+   "time": "2026-12-19T16:20:58.261398+00:00"
   }
  ],
  "titles": [
-  "যুক্তরাষ্ট্র ও ইরানের গোপন আলোচনায় মধ্যস্থতা করছেন এক ভারতীয় বংশোদ্ভূত ব্যবসায়ী - MZamin",
-  "খোকসায় নতুন কুঁড়ি স্পোর্টসের শুভ উদ্বোধন",
   "জাজিরায় থানায় নিষিদ্ধ আ’লীগের গুলি ও বোমাবর্ষণ, যৌথবাহিনীর ধাওয়ায় পলায়ন",
   "১০০ কোটি টাকা পর্যন্ত ঋণ পাবেন ক্ষুদ্র ও মাঝারি উদ্যোক্তারা - MZamin",
   "খোকসার শিমুলিয়ায় বিভিন্ন মসজিদে কার্পেট বিতরণ",
@@ -7891,7 +7897,9 @@
   "ঝিনাইদহে মাত্র ১৮ দিনেই জমজমাট সোনিয়ার পিঠা ঘর",
   "হেফাজতে আমির আল্লামা বাবুনগরীর শারীরিক অবস্থার খোঁজ নিতে হাসপাতালে প্রধানমন্ত্রী",
   "ওষুধ ও খাদ্যশিল্পের বিকাশে বিশ্ববিদ্যালয় ও শিল্পপ্রতিষ্ঠানের কার্যকর অংশীদারত্বের আহ্বান ড. জিয়াউদ্দিন হায়দারের - MZamin",
-  "মরা সাপের লেজ নাড়াচাড়া করে মোদি বোঝাতে চান এটি জীবিত: হাসনাত - MZamin"
+  "মরা সাপের লেজ নাড়াচাড়া করে মোদি বোঝাতে চান এটি জীবিত: হাসনাত - MZamin",
+  "আইনই ন্যায়বিচার নিশ্চিত করবে, কারও অনুগ্রহে নয়  -- প্রধানমন্ত্রী",
+  "কৌশলে দেশে অস্থিতিশীলতা উসকে দিচ্ছেন নির্বাসিত স্বৈরাচার হাসিনা"
  ],
  "seeded": [
   "dailysangram",
