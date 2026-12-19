@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/L13VwNncktG2/",
-  "https://dailysangram.com/bangladesh/country-news/yqKvqMUoZ0ay/",
   "https://dailysangram.com/bangladesh/country-news/3ARmtdix2NmB/",
   "https://www.mzamin.com/article/65986",
   "https://dailysangram.com/bangladesh/DRNNB5SJRc13/",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/national/FVsCHyy0eWA61cSD/",
   "https://dailysangram.com/bangladesh/national/crA7fIeavyqy9MTt/",
   "https://dailysangram.com/international/TOT1wD9aaudWc7yy/",
-  "https://www.mzamin.com/article/71706"
+  "https://www.mzamin.com/article/71706",
+  "https://dailysangram.com/bangladesh/country-news/suczcsJ2uvR0WHwZ/",
+  "https://dailysangram.com/bangladesh/politics/Z0df2fRAbEuWz2QF/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/",
-   "time": "2026-12-12T12:30:41.025455+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/dmNCo2iOACfOzTTb/",
    "time": "2026-12-12T12:40:37.402793+00:00"
@@ -7597,10 +7593,13 @@
   {
    "url": "https://www.mzamin.com/article/71706",
    "time": "2026-12-19T12:21:12.892776+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/suczcsJ2uvR0WHwZ/",
+   "time": "2026-12-19T12:30:46.370703+00:00"
   }
  ],
  "titles": [
-  "রিশাদের ১ উইকেটের দিন পারলো না হোবার্ট - MZamin",
   "একদিনে ডেঙ্গুতে আরও ৩ মৃত্যু - MZamin",
   "বাউবির উন্নয়নে ১৮০ দিনের কর্মপরিকল্পনা নবনিযুক্ত ভিসির",
   "উন্নত চিকিৎসার জন্য ঢাকা এভারকেয়ার হাসপাতালে নেওয়া হলো আল্লামা মুহিব্বুল্লাহ বাবুনগরীকে",
@@ -7899,7 +7898,8 @@
   "বাংলাদেশের মানচিত্রের দিকে কেউ লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: বিরোধীদলীয় নেতা",
   "জেলা পর্যায়ে চালু হবে এআই ও ফ্রিল্যান্সিং প্রশিক্ষণ, বাধ্যতামূলক হচ্ছে ভাষা কোর্স: ক্রীড়া প্রতিমন্ত্রী",
   "হাজারো সোমালি শরণার্থীকে বহিষ্কারের উদ্যোগ ট্রাম্প প্রশাসনের",
-  "আইপিএলে আজীবনের আয়ের চেয়ে কোহলিকে পিএসএলে দ্বিগুণ দেবে কিংসম্যান! - MZamin"
+  "আইপিএলে আজীবনের আয়ের চেয়ে কোহলিকে পিএসএলে দ্বিগুণ দেবে কিংসম্যান! - MZamin",
+  "খুলনায় নির্যাতন প্রতিরোধ, ভুক্তভোগীদের সুরক্ষা ও ন্যায়বিচার নিশ্চিতকরণে অধিকারের সংলাপ"
  ],
  "seeded": [
   "dailysangram",
