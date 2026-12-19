@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65907",
   "https://dailysangram.com/bangladesh/politics/tu4JxlHA7axM7F1O/",
   "https://www.mzamin.com/article/65937",
   "https://dailysangram.com/bangladesh/politics/QgPwyGn6ylVX9GYY/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/71401",
   "https://www.mzamin.com/article/71400",
   "https://www.mzamin.com/article/71655",
-  "https://www.mzamin.com/article/71656"
+  "https://www.mzamin.com/article/71656",
+  "https://dailysangram.com/international/y5veoKy91M7D/"
  ],
  "posts": [
   {
@@ -7581,10 +7581,13 @@
   {
    "url": "https://www.mzamin.com/article/71656",
    "time": "2026-12-19T03:10:41.357349+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/y5veoKy91M7D/",
+   "time": "2026-12-19T03:20:46.665281+00:00"
   }
  ],
  "titles": [
-  "‘বিতর্কে না গিয়ে মুক্তিযুদ্ধের প্রকৃত ইতিহাস তুলে ধরতে হবে’ - MZamin",
   "ছোট পর্দায় আজকের খেলা - MZamin",
   "স্বাধীনতার গৌরব কখনোই ম্লান হবে না: বাণিজ্যমন্ত্রী - MZamin",
   "‘ভয়ে দেশ ত্যাগ করলে রাজনীতিতে আর ফেরা যায় না’ - MZamin",
@@ -7883,7 +7886,8 @@
   "বিএনপি নেতার স্ত্রী হওয়ায় ১২ বছর বেতন-ভাতা বঞ্চিত - MZamin",
   "থমথমে জাজিরা - MZamin",
   "ইন্দিরা গান্ধীকে যে প্রশ্ন করেছিলেন আসাফ্উদ্দৌল্লাহ্ - MZamin",
-  "পাকিস্তান, তুরস্ক, মিশর ও সৌদি আরবের শান্তি ও স্থিতিশীলতার জন্য অব্যাহত সংলাপের ওপর গুরুত্বারোপ - MZamin"
+  "পাকিস্তান, তুরস্ক, মিশর ও সৌদি আরবের শান্তি ও স্থিতিশীলতার জন্য অব্যাহত সংলাপের ওপর গুরুত্বারোপ - MZamin",
+  "গাজায় দীর্ঘ সময় সেনা মোতায়েন রাখার ঘোষণা দিলেন আইজেনকোট"
  ],
  "seeded": [
   "dailysangram",
