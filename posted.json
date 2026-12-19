@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65983",
-  "https://www.mzamin.com/article/65984",
   "https://dailysangram.com/bangladesh/country-news/kvORWbrtGwta/",
   "https://www.mzamin.com/article/65985",
   "https://dailysangram.com/bangladesh/country-news/zEC55FkG6rvd/",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/71703",
   "https://www.mzamin.com/article/71705",
   "https://www.mzamin.com/article/71704",
-  "https://dailysangram.com/bangladesh/politics/5dfIIpdTYJ98gk5j/"
+  "https://dailysangram.com/bangladesh/politics/5dfIIpdTYJ98gk5j/",
+  "https://dailysangram.com/bangladesh/capital/9ktjO4cSAABUqtpu/",
+  "https://dailysangram.com/bangladesh/national/FVsCHyy0eWA61cSD/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/BfsJn1DFtMBFIDqL/",
-   "time": "2026-12-12T12:00:51.412227+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/1a433h9Q1ltOgzH4/",
    "time": "2026-12-12T12:10:40.326652+00:00"
@@ -7597,11 +7593,17 @@
   {
    "url": "https://www.mzamin.com/article/71704",
    "time": "2026-12-19T11:50:53.221277+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/9ktjO4cSAABUqtpu/",
+   "time": "2026-12-19T12:00:49.453144+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/FVsCHyy0eWA61cSD/",
+   "time": "2026-12-19T12:00:59.770722+00:00"
   }
  ],
  "titles": [
-  "নৈতিকতার উন্নয়ন হলেই রাষ্ট্রের উন্নয়ন সম্ভব: নিবরাস মাদরাসায় মাদরাসা শিক্ষা বোর্ডের রেজিস্ট্রার",
-  "ভোলায় সাম্প্রদায়িক সম্প্রীতি রক্ষায় আলেম-ওলামা সমাবেশ",
   "‘জাল বিছানো আছে, দ্রুত বোয়াল ধরা পড়বে’ - MZamin",
   "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ",
   "নাটোর জেলা নির্বাচন অফিসে ‘জয় বাংলা’ স্লোগান দিয়ে অগ্নিসংযোগ করেছে পৌর স্বেচ্ছাসেবক লীগ",
@@ -7899,7 +7901,9 @@
   "১৫ বছরে সামরিক বাহিনীকে ভুল পথে পরিচালিত করা হয়েছে: স্পিকার - MZamin",
   "বিচার বিভাগের প্রকৃত স্বাধীনতায় কাঠামোগত উন্নয়ন জরুরি: প্রধান বিচারপতি - MZamin",
   "বিসিআইয়ের ৪০তম বার্ষিক সাধারণ সভা অনুষ্ঠিত - MZamin",
-  "৪০ লাখ পোশাকশ্রমিক ও পরিবারের স্বাস্থ্যসেবায় বিজিএমইএ-ক্লিনিকলের চুক্তি - MZamin"
+  "৪০ লাখ পোশাকশ্রমিক ও পরিবারের স্বাস্থ্যসেবায় বিজিএমইএ-ক্লিনিকলের চুক্তি - MZamin",
+  "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান, সম্পাদক জাফর",
+  "বাংলাদেশের মানচিত্রের দিকে কেউ লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: বিরোধীদলীয় নেতা"
  ],
  "seeded": [
   "dailysangram",
