@@ -1,19 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66032",
-  "https://dailysangram.com/bangladesh/national/rsjMZODJok46pw7L/",
-  "https://www.mzamin.com/article/66033",
-  "https://www.mzamin.com/article/66034",
-  "https://dailysangram.com/bangladesh/national/87f9UIbHuhk7VV7z/",
-  "https://dailysangram.com/bangladesh/national/VORHnDHa2lXG7hzc/",
-  "https://www.mzamin.com/article/66035",
-  "https://dailysangram.com/international/iIXYk84zAWW2v77L/",
-  "https://www.mzamin.com/article/66036",
-  "https://dailysangram.com/bangladesh/national/HpmcTM4rj5I6OzFO/",
-  "https://www.mzamin.com/article/66045",
-  "https://dailysangram.com/bangladesh/country-news/0nrwauZwjVsyi3Qg/",
-  "https://dailysangram.com/bangladesh/country-news/wO3BIggef9hFHGBh/",
-  "https://dailysangram.com/bangladesh/country-news/TWyoyKj63pl45Uzh/",
   "https://www.mzamin.com/article/66055",
   "https://www.mzamin.com/article/66050",
   "https://www.mzamin.com/article/66054",
@@ -2999,57 +2985,23 @@
   "https://www.mzamin.com/article/71724",
   "https://www.mzamin.com/article/71964",
   "https://www.mzamin.com/article/71928",
-  "https://www.mzamin.com/article/71965"
+  "https://www.mzamin.com/article/71965",
+  "https://www.mzamin.com/article/71961",
+  "https://www.mzamin.com/article/71960",
+  "https://www.mzamin.com/article/71959",
+  "https://www.mzamin.com/article/71956",
+  "https://www.mzamin.com/article/71952",
+  "https://www.mzamin.com/article/71951",
+  "https://www.mzamin.com/article/71950",
+  "https://www.mzamin.com/article/71949",
+  "https://www.mzamin.com/article/71947",
+  "https://www.mzamin.com/article/71946",
+  "https://www.mzamin.com/article/71963",
+  "https://www.mzamin.com/article/71958",
+  "https://www.mzamin.com/article/71957",
+  "https://www.mzamin.com/article/71948"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69687",
-   "time": "2026-12-12T18:12:20.640039+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69695",
-   "time": "2026-12-12T18:12:31.500665+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69660",
-   "time": "2026-12-12T18:12:44.353988+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69686",
-   "time": "2026-12-12T18:20:37.917252+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69453",
-   "time": "2026-12-12T18:20:49.985192+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69685",
-   "time": "2026-12-12T18:21:00.268484+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69693",
-   "time": "2026-12-12T18:21:12.077604+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69684",
-   "time": "2026-12-12T18:21:24.859530+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69692",
-   "time": "2026-12-12T18:21:37.049830+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69691",
-   "time": "2026-12-12T18:21:49.165851+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69690",
-   "time": "2026-12-12T18:21:58.953418+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69448",
-   "time": "2026-12-12T18:22:26.721561+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69689",
    "time": "2026-12-12T18:22:36.829536+00:00"
@@ -7593,19 +7545,49 @@
   {
    "url": "https://www.mzamin.com/article/71964",
    "time": "2026-12-19T18:12:15.349561+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71961",
+   "time": "2026-12-19T18:20:44.992031+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71960",
+   "time": "2026-12-19T18:20:55.437186+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71959",
+   "time": "2026-12-19T18:21:04.817587+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71956",
+   "time": "2026-12-19T18:21:15.609695+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71952",
+   "time": "2026-12-19T18:21:40.411601+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71951",
+   "time": "2026-12-19T18:21:51.715922+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71950",
+   "time": "2026-12-19T18:22:01.540249+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71949",
+   "time": "2026-12-19T18:22:11.828250+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71947",
+   "time": "2026-12-19T18:22:21.698166+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71946",
+   "time": "2026-12-19T18:22:31.584838+00:00"
   }
  ],
  "titles": [
-  "শায়েস্তাগঞ্জে ব্যস্ত লেপ-তোষক কারিগররা - MZamin",
-  "উল্লাপাড়া সরিষা মাঠে মধু সংগ্রহে বসেছে ১৬ হাজার মৌবক্স - MZamin",
-  "হাজার গোলের আরও কাছে রোনালদো, হেডের রেকর্ড - MZamin",
-  "‘আমরা সবাই চাই সিরাজ উইকেট পাক’ - MZamin",
-  "মুক্তিযুদ্ধে অবদানের সম্মান জানালেন জিএমপি কমিশনার - MZamin",
-  "ষড়যন্ত্রের নির্বাচনের মাধ্যমে ক্ষমতায় এসেছে বিএনপি: রফিকুল ইসলাম খান - MZamin",
-  "সিলেটে জামায়াতের শীতবস্ত্র বিতরণ - MZamin",
-  "চট্টগ্রামে বর্জ্য ব্যবস্থাপনায় যুক্ত হচ্ছে আধুনিক এসটিএস - MZamin",
-  "রাজশাহীতে দৃষ্টিপ্রতিবন্ধীদের সাদাছড়ি বিতরণ - MZamin",
-  "নেছারাবাদে ধর্ষণ মামলা ঘিরে নতুন উত্তাপ - MZamin",
   "শহীদদের ফুল দিয়ে জামায়াত ডাবল অপরাধ করেছে: ফজলুর রহমান - MZamin",
   "বন্ধুর মৃত্যুতে শোকবার্তা দিয়ে ফেসবুকে পোস্ট, ৭ ঘণ্টা পর সড়কে প্রাণ গেল তারও - MZamin",
   "চিলাহাটি সীমান্তে বাঙ্কার খনন নিয়ে উত্তেজনা, বিজিবি’র বাধায় ভরাট - MZamin",
@@ -7895,7 +7877,17 @@
   "টেকনাফে ইয়াবাসহ ৭ পাচারকারী আটক - MZamin",
   "চিকিৎসকদের অবহেলাই কি ম্যারাডোনার মৃত্যুর কারণ? জানা যাবে মঙ্গলবার - MZamin",
   "আর্সেনালের অগ্রযাত্রা ইউনাইটেডের বাঁচার যুদ্ধ - MZamin",
-  "সিলেটের উত্তর-পূর্বাঞ্চলে যোগাযোগ, পর্যটনে গুরুত্ব দেয়া হচ্ছে: শ্রমমন্ত্রী - MZamin"
+  "সিলেটের উত্তর-পূর্বাঞ্চলে যোগাযোগ, পর্যটনে গুরুত্ব দেয়া হচ্ছে: শ্রমমন্ত্রী - MZamin",
+  "প্রাণ বাঁচাতে তিন ভাইয়ের পা ধরে মিনতি - MZamin",
+  "ভালুকায় নিষিদ্ধ আওয়ামী লীগ-ছাত্রলীগের ২১ নেতাকর্মী গ্রেপ্তার - MZamin",
+  "চৌদ্দগ্রামে মহাসড়ক অবরোধের চেষ্টা, নিষিদ্ধ সংগঠনের ৬ নেতাকর্মী আটক - MZamin",
+  "পুলিশের কাছ থেকে আওয়ামী লীগ নেতাকে ছিনিয়ে নেয়ার অভিযোগ - MZamin",
+  "জাল ভ্রমণ করের রসিদে কোটি টাকা রাজস্ব ফাঁকি - MZamin",
+  "শীতের পিঠা বিক্রি করে জীবিকা নির্বাহ - MZamin",
+  "জামালগঞ্জ যুবদল নেতার নাচের আপত্তিকর ভিডিও ভাইরাল - MZamin",
+  "ফের মাধ্যমিকে মেধার লড়াইয়ে চট্টগ্রামের শিক্ষার্থীরা - MZamin",
+  "মৌসুমের সর্বনিম্ন তাপমাত্রা চুয়াডাঙ্গায় - MZamin",
+  "এসএসসি ফরম পূরণ করতে পারছে না শিক্ষার্থীরা - MZamin"
  ],
  "seeded": [
   "dailysangram",
