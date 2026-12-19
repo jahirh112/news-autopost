@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/court/fTEtGXA0q9Ai/",
-  "https://www.mzamin.com/article/65999",
-  "https://dailysangram.com/bangladesh/capital/Iv6irMt2cHg6/",
-  "https://www.mzamin.com/article/66000",
   "https://dailysangram.com/bangladesh/country-news/aF0ZStj3Xzid/",
   "https://www.mzamin.com/article/66003",
   "https://www.mzamin.com/article/66002",
@@ -2999,21 +2995,13 @@
   "https://dailysangram.com/bangladesh/country-news/ClfEsoy4I6XU7YOd/",
   "https://dailysangram.com/bangladesh/crime/F85JusFUaJd1QvS7/",
   "https://www.mzamin.com/article/71935",
-  "https://dailysangram.com/bangladesh/accidents/LIV8SUjIWpy9QCiC/"
+  "https://dailysangram.com/bangladesh/accidents/LIV8SUjIWpy9QCiC/",
+  "https://dailysangram.com/bangladesh/country-news/WIZ5L07gmqrIMoMc/",
+  "https://dailysangram.com/bangladesh/national/Uvfc966PASbawOQg/",
+  "https://www.mzamin.com/article/71955",
+  "https://www.mzamin.com/article/71954"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/UX66h0SbyxijFyvs/",
-   "time": "2026-12-12T15:10:50.064834+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/Vh3VOB1Tv3f0TeFi/",
-   "time": "2026-12-12T15:20:40.877539+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/XK67LTC1DnPOvtYj/",
-   "time": "2026-12-12T15:20:53.956096+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69697",
    "time": "2026-12-12T16:00:43.693440+00:00"
@@ -7597,12 +7585,21 @@
   {
    "url": "https://www.mzamin.com/article/71935",
    "time": "2026-12-19T15:01:09.797059+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/WIZ5L07gmqrIMoMc/",
+   "time": "2026-12-19T15:20:58.675877+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/Uvfc966PASbawOQg/",
+   "time": "2026-12-19T15:21:09.314723+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71955",
+   "time": "2026-12-19T15:21:19.200384+00:00"
   }
  ],
  "titles": [
-  "বিজিবির আপত্তিতে ভরাট - MZamin",
-  "নিউ ইয়র্কে যুক্তরাষ্ট্র বিএনপির উদ্যোগে বিজয় দিবস উদযাপন - MZamin",
-  "কৃষক-ভোক্তার সংযোগ তৈরিতে গণমাধ্যমের ভূমিকা গুরুত্বপূর্ণ: বেলার আলোচনা সভা",
   "লন্ডনে বাংলাদেশ হাইকমিশনের বিজয় দিবসের অনুষ্ঠানে জামায়াতের প্রতিনিধিদলের অংশগ্রহণ",
   "যুক্তরাষ্ট্র ও ইরানের গোপন আলোচনায় মধ্যস্থতা করছেন এক ভারতীয় বংশোদ্ভূত ব্যবসায়ী - MZamin",
   "খোকসায় নতুন কুঁড়ি স্পোর্টসের শুভ উদ্বোধন",
@@ -7899,7 +7896,10 @@
   "পরিচয় মিলল যুবকের মাথায় আগুন ধরিয়ে দেওয়া ব্যক্তির",
   "দীর্ঘদিনের দুর্ভোগ ঘুচাতে খোকসায় তিন রাস্তা করে দিলেন আনোয়ার খান",
   "পাটকেলঘাটায় কনসার্ট ঘিরে বিএনপি-ছাত্রদলের দুই পক্ষের তিন দফা সংঘর্ষ, আহত ১৫",
-  "রেসকোর্স মসজিদের ঐতিহ্যবাহী মর্যাদা বাতিল করতে পারবে কেন্দ্র, তবে আদালতের নজরদারিতে: হাইকোর্ট - MZamin"
+  "রেসকোর্স মসজিদের ঐতিহ্যবাহী মর্যাদা বাতিল করতে পারবে কেন্দ্র, তবে আদালতের নজরদারিতে: হাইকোর্ট - MZamin",
+  "ঝিনাইদহে মাত্র ১৮ দিনেই জমজমাট সোনিয়ার পিঠা ঘর",
+  "হেফাজতে আমির আল্লামা বাবুনগরীর শারীরিক অবস্থার খোঁজ নিতে হাসপাতালে প্রধানমন্ত্রী",
+  "ওষুধ ও খাদ্যশিল্পের বিকাশে বিশ্ববিদ্যালয় ও শিল্পপ্রতিষ্ঠানের কার্যকর অংশীদারত্বের আহ্বান ড. জিয়াউদ্দিন হায়দারের - MZamin"
  ],
  "seeded": [
   "dailysangram",
