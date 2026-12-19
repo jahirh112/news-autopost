@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/65923",
-  "https://www.mzamin.com/article/65922",
   "https://www.mzamin.com/article/65896",
   "https://www.mzamin.com/article/65894",
   "https://www.mzamin.com/article/65920",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/71685",
   "https://www.mzamin.com/article/71686",
   "https://www.mzamin.com/article/71687",
-  "https://www.mzamin.com/article/71688"
+  "https://www.mzamin.com/article/71688",
+  "https://dailysangram.com/bangladesh/country-news/CY7209efO8fN2V8T/",
+  "https://www.mzamin.com/article/71689"
  ],
  "posts": [
   {
@@ -7561,11 +7561,17 @@
   {
    "url": "https://www.mzamin.com/article/71686",
    "time": "2026-12-19T09:11:05.074912+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/CY7209efO8fN2V8T/",
+   "time": "2026-12-19T09:50:43.992321+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71689",
+   "time": "2026-12-19T09:50:57.055718+00:00"
   }
  ],
  "titles": [
-  "ঢাকাসহ বিভিন্ন জেলায় ১৩৬ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৮১ - MZamin",
-  "জাতিসংঘের নতুন আবাসিক সমন্বয়কারী হয়ে ঢাকায় ফিরছেন পাওলিন তামেসিস - MZamin",
   "সমন্বিত পল্লী উন্নয়নকে দেশের উন্নয়ন কার্যক্রমের কেন্দ্রবিন্দুতে রাখতে হবে: প্রেসিডেন্ট - MZamin",
   "নাহিদ রানার জন্য রেকর্ড দাম হাঁকানোর কারণ জানালেন রাজস্থান কোচ - MZamin",
   "সুখবরের’ মাইকিং আর রাতভর পিকনিকের গান বাজনায় অতিষ্ঠ ভূরুঙ্গামারীর মানুষ",
@@ -7863,7 +7869,9 @@
   "গোপালগঞ্জে সড়ক অবরোধ-আগুন, পদ্মা সেতু হয়ে ১১ জেলায় বাস চলাচল বন্ধ - MZamin",
   "ম্যারাডোনার মৃত্যু কি চিকিৎসকদের অবহেলায়? রায় ঘিরে আর্জেন্টিনায় উত্তেজনা - MZamin",
   "টাঙ্গাইলে গ্রামীণ ব্যাংকের প্রধান কার্যালয়ে আগুন - MZamin",
-  "চলমান নাশকতা ও অস্থিতিশীলতায় সাধারণ মানুষ ক্ষুব্ধ - MZamin"
+  "চলমান নাশকতা ও অস্থিতিশীলতায় সাধারণ মানুষ ক্ষুব্ধ - MZamin",
+  "বড়লেখায় ফজর ক্যাম্পেইন দৌড় প্রতিযোগিতা: ১০ বিজয়ীকে সাইকেল উপহার",
+  "ডব্লিউএইচও’তে সায়মা ওয়াজেদের শূন্য পদে নিয়োগ পেতে ভারতের সমর্থন চাইছে শ্রীলঙ্কা - MZamin"
  ],
  "seeded": [
   "dailysangram",
