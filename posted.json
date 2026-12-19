@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/kvORWbrtGwta/",
-  "https://www.mzamin.com/article/65985",
-  "https://dailysangram.com/bangladesh/country-news/zEC55FkG6rvd/",
   "https://dailysangram.com/bangladesh/country-news/L13VwNncktG2/",
   "https://dailysangram.com/bangladesh/country-news/yqKvqMUoZ0ay/",
   "https://dailysangram.com/bangladesh/country-news/3ARmtdix2NmB/",
@@ -2999,21 +2996,12 @@
   "https://www.mzamin.com/article/71704",
   "https://dailysangram.com/bangladesh/politics/5dfIIpdTYJ98gk5j/",
   "https://dailysangram.com/bangladesh/capital/9ktjO4cSAABUqtpu/",
-  "https://dailysangram.com/bangladesh/national/FVsCHyy0eWA61cSD/"
+  "https://dailysangram.com/bangladesh/national/FVsCHyy0eWA61cSD/",
+  "https://dailysangram.com/bangladesh/national/crA7fIeavyqy9MTt/",
+  "https://dailysangram.com/international/TOT1wD9aaudWc7yy/",
+  "https://www.mzamin.com/article/71706"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69435",
-   "time": "2026-12-12T12:10:55.981736+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/qmXn7m3b18OcuKeL/",
-   "time": "2026-12-12T12:11:07.115752+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/accidents/UPaxPMIQGCsnNYOB/",
-   "time": "2026-12-12T12:20:32.994880+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/",
    "time": "2026-12-12T12:30:41.025455+00:00"
@@ -7597,12 +7585,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/FVsCHyy0eWA61cSD/",
    "time": "2026-12-19T12:00:59.770722+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/crA7fIeavyqy9MTt/",
+   "time": "2026-12-19T12:20:46.889052+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/TOT1wD9aaudWc7yy/",
+   "time": "2026-12-19T12:20:58.898514+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/71706",
+   "time": "2026-12-19T12:21:12.892776+00:00"
   }
  ],
  "titles": [
-  "‘জাল বিছানো আছে, দ্রুত বোয়াল ধরা পড়বে’ - MZamin",
-  "প্রধানমন্ত্রীর সঙ্গে বুয়েট অ্যালামনাই প্রতিনিধিদলের সৌজন্য সাক্ষাৎ",
-  "নাটোর জেলা নির্বাচন অফিসে ‘জয় বাংলা’ স্লোগান দিয়ে অগ্নিসংযোগ করেছে পৌর স্বেচ্ছাসেবক লীগ",
   "রিশাদের ১ উইকেটের দিন পারলো না হোবার্ট - MZamin",
   "একদিনে ডেঙ্গুতে আরও ৩ মৃত্যু - MZamin",
   "বাউবির উন্নয়নে ১৮০ দিনের কর্মপরিকল্পনা নবনিযুক্ত ভিসির",
@@ -7899,7 +7896,10 @@
   "বিসিআইয়ের ৪০তম বার্ষিক সাধারণ সভা অনুষ্ঠিত - MZamin",
   "৪০ লাখ পোশাকশ্রমিক ও পরিবারের স্বাস্থ্যসেবায় বিজিএমইএ-ক্লিনিকলের চুক্তি - MZamin",
   "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান, সম্পাদক জাফর",
-  "বাংলাদেশের মানচিত্রের দিকে কেউ লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: বিরোধীদলীয় নেতা"
+  "বাংলাদেশের মানচিত্রের দিকে কেউ লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: বিরোধীদলীয় নেতা",
+  "জেলা পর্যায়ে চালু হবে এআই ও ফ্রিল্যান্সিং প্রশিক্ষণ, বাধ্যতামূলক হচ্ছে ভাষা কোর্স: ক্রীড়া প্রতিমন্ত্রী",
+  "হাজারো সোমালি শরণার্থীকে বহিষ্কারের উদ্যোগ ট্রাম্প প্রশাসনের",
+  "আইপিএলে আজীবনের আয়ের চেয়ে কোহলিকে পিএসএলে দ্বিগুণ দেবে কিংসম্যান! - MZamin"
  ],
  "seeded": [
   "dailysangram",
