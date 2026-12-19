@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66013",
-  "https://www.mzamin.com/article/66014",
-  "https://www.mzamin.com/article/66015",
-  "https://www.mzamin.com/article/66016",
-  "https://www.mzamin.com/article/66017",
   "https://www.mzamin.com/article/66018",
   "https://dailysangram.com/bangladesh/country-news/dW8qzwluRnwqqj9Z/",
   "https://dailysangram.com/bangladesh/education-campus/GzUatJbhLPFDUJlT/",
@@ -2999,17 +2994,14 @@
   "https://dailysangram.com/bangladesh/country-news/NgTzhZkwYqT81Qg7/",
   "https://dailysangram.com/bangladesh/capital/2qNgYfcBPrcswLg5/",
   "https://www.mzamin.com/article/71996",
-  "https://dailysangram.com/bangladesh/capital/dF3hHkICTL2cSxVn/"
+  "https://dailysangram.com/bangladesh/capital/dF3hHkICTL2cSxVn/",
+  "https://dailysangram.com/bangladesh/country-news/9uT06ng1hQfYqgZB/",
+  "https://dailysangram.com/bangladesh/country-news/SKzkfwjKjdJ5cAHb/",
+  "https://dailysangram.com/bangladesh/politics/mdRKaFlQeCv4nOXk/",
+  "https://dailysangram.com/bangladesh/country-news/BnFAMjbX6TilgYx8/",
+  "https://dailysangram.com/bangladesh/court/1pesp32usjkXsj9M/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/1qmK5Oqog5XIbSAE/",
-   "time": "2026-12-12T16:50:40.721365+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/cG81TyhtNnZ03aYj/",
-   "time": "2026-12-12T16:50:52.787057+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/lfefH2fmZzTXyTWW/",
    "time": "2026-12-12T17:00:48.213973+00:00"
@@ -7613,11 +7605,17 @@
   {
    "url": "https://www.mzamin.com/article/71996",
    "time": "2026-12-19T16:41:27.966355+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/9uT06ng1hQfYqgZB/",
+   "time": "2026-12-19T16:50:47.730137+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/SKzkfwjKjdJ5cAHb/",
+   "time": "2026-12-19T16:50:59.309556+00:00"
   }
  ],
  "titles": [
-  "শান্ত-মারিয়াম বিশ্ববিদ্যালয়ে বিজয় দিবস উদযাপন, ছায়ানটের ব্যতিক্রমী আয়োজন - MZamin",
-  "ঢাকার পরিচ্ছন্নতায় ৮ নির্দেশনা প্রধানমন্ত্রীর",
   "মৃত্যুদণ্ড কার্যকর হওয়া দুই বাংলাদেশির দাফন সম্পন্ন করেছে সৌদি কর্তৃপক্ষ - MZamin",
   "নীলফামারী সীমান্তে খনন করা খাল ভরাট করল বিএসএফ",
   "স্থানীয় সরকার নির্বাচন দলীয় প্রভাবমুক্ত না হলে রাজনৈতিক মেরুকরণ আরও তীব্র হবে",
@@ -7915,7 +7913,9 @@
   "৩০ ডিসেম্বর হার্ডিঞ্জ ব্রিজ পয়েন্টে জামায়াতের জনসভা",
   "জীবননগর সীমান্তে হেলিকপ্টার নামা রুখতে বাঁশের প্রতিবন্ধকতা, সড়কে বালুর ব্যারিকেড",
   "তরুণদের মেধা লালন করা গেলে বিশ্বকে নেতৃত্ব দেবে বাংলাদেশ",
-  "অনুপ্রবেশ নিয়ে অমিত শাহর বক্তব্যকে চ্যালেঞ্জ কংগ্রেসের - MZamin"
+  "অনুপ্রবেশ নিয়ে অমিত শাহর বক্তব্যকে চ্যালেঞ্জ কংগ্রেসের - MZamin",
+  "শীতে কাঁপছে দেশ আসছে শৈত্য প্রবাহ",
+  "চট্টগ্রামে ২১-২৫ ডিসেম্বর তাফসিরুল কুরআন মাহফিল"
  ],
  "seeded": [
   "dailysangram",
