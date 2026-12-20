@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/oYHnCBrpcuVv0vLA/",
-  "https://www.mzamin.com/article/66366",
   "https://dailysangram.com/bangladesh/crime/StOMGgjwideXyQut/",
   "https://www.mzamin.com/article/66368",
   "https://www.mzamin.com/article/66367",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/international/iXkHxyj7YLg7ZFSh/",
   "https://www.mzamin.com/article/72091",
   "https://dailysangram.com/bangladesh/country-news/aW7Wt0e34e6BbmbF/",
-  "https://dailysangram.com/bangladesh/capital/GN1BCebrHP07swL2/"
+  "https://dailysangram.com/bangladesh/capital/GN1BCebrHP07swL2/",
+  "https://dailysangram.com/bangladesh/national/zxpW3piVdzwJ433o/",
+  "https://www.mzamin.com/article/72100"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69840",
-   "time": "2026-12-13T14:50:49.103456+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/NZy0tkewmlEHzJ7F/",
    "time": "2026-12-13T15:10:42.532305+00:00"
@@ -7481,11 +7477,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/GN1BCebrHP07swL2/",
    "time": "2026-12-20T14:50:43.819947+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/zxpW3piVdzwJ433o/",
+   "time": "2026-12-20T15:01:31.568383+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72100",
+   "time": "2026-12-20T15:01:41.813924+00:00"
   }
  ],
  "titles": [
-  "শীতের সবজি উঠলেও কমেনি দামের উত্তাপ",
-  "যান্ত্রিক ত্রুটিতে শুরু হলো না কেরুর আখ মাড়াই, অনিশ্চয়তায় চাষি ও শ্রমিক",
   "পণবন্দী তিনজনকে নিয়ে ভিডিও করার স্থান শনাক্ত",
   "সৌর বিদ্যুৎ উৎপাদনে অস্থিতিশীলতা প্রকট",
   "হাসিনার মৃত্যুদণ্ডের রায় পরিবর্তনের এখতিয়ার জাতিসংঘের নেই — আইনমন্ত্রী",
@@ -7783,7 +7785,9 @@
   "ফিলিস্তিনে হামাসের বিরুদ্ধে ইসরাইলের হয়ে কাজ করছে ৫ গোপন সংগঠন",
   "বিচার বিভাগে সরকারের কোনো অনৈতিক চাপ নেই: অ্যাটর্নি জেনারেল - MZamin",
   "ঝিনাইদহের মেয়ে তাসকিয়া মেডিকেল ভর্তি পরীক্ষায় দেশসেরা",
-  "নাশকতা ঠেকাতে সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের"
+  "নাশকতা ঠেকাতে সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
+  "থাইল্যান্ডের জনমানবহীন দ্বীপে ৮১ বাংলাদেশিসহ ১২২ অভিবাসী উদ্ধার",
+  "তীব্র হচ্ছে ক্ষমতার লড়াই, লেবাননে সরকারি সদর দপ্তরের কাছে হিজবুল্লাহর বড় সমাবেশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
