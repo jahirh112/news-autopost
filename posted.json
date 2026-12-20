@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66047",
-  "https://www.mzamin.com/article/66302",
   "https://www.mzamin.com/article/66320",
   "https://www.mzamin.com/article/66298",
   "https://www.mzamin.com/article/66295",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/72010",
   "https://dailysangram.com/bangladesh/country-news/plW3KyDpnHfd/",
   "https://www.mzamin.com/article/72011",
-  "https://dailysangram.com/bangladesh/country-news/zioUzZFuuVn1/"
+  "https://dailysangram.com/bangladesh/country-news/zioUzZFuuVn1/",
+  "https://www.mzamin.com/article/72012",
+  "https://www.mzamin.com/article/72013"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69757",
-   "time": "2026-12-13T05:30:48.128066+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69758",
-   "time": "2026-12-13T05:40:31.920488+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69759",
    "time": "2026-12-13T05:50:32.570174+00:00"
@@ -7525,10 +7517,13 @@
   {
    "url": "https://www.mzamin.com/article/72011",
    "time": "2026-12-20T05:20:46.615491+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72012",
+   "time": "2026-12-20T05:40:37.914760+00:00"
   }
  ],
  "titles": [
-  "এসে গেছে পরিযায়ী পাখিরা",
   "বিএনপি-জামায়াতের পাল্টা মিছিল",
   "সাবেক সচিব আবু আলম শহীদ খান আটক - MZamin",
   "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - MZamin",
@@ -7827,7 +7822,8 @@
   "পানিতে ডুবে গেছে টানেল, মরদেহ উদ্ধারে নামানো হলো ডুবুরি - MZamin",
   "বটিয়াঘাটায় মুক্তিপণ দাবিতে অপহৃত যুবক উদ্ধার",
   "গাছের গুঁড়ি ফেলে, টায়ার জ্বালিয়ে মুকসুদপুরে সড়ক অবরোধ - MZamin",
-  "অভিনেতা জাহের আলভীর বিরুদ্ধে ডিবির চার্জশিট - MZamin"
+  "অভিনেতা জাহের আলভীর বিরুদ্ধে ডিবির চার্জশিট - MZamin",
+  "টেকেরহাটে মহাসড়ক অবরোধ আওয়ামী লীগ নেতা-কর্মীদের, আটকা শত শত যানবাহন - MZamin"
  ],
  "seeded": [
   "dailysangram",
