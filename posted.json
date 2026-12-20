@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66327",
-  "https://dailysangram.com/bangladesh/capital/LAs4rbXx5ekkwLAc/",
-  "https://dailysangram.com/bangladesh/country-news/wRjWVz7Phhg5X2Xi/",
-  "https://www.mzamin.com/article/66332",
   "https://www.mzamin.com/article/66333",
   "https://www.mzamin.com/article/66338",
   "https://www.mzamin.com/article/66337",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/72043",
   "https://www.mzamin.com/article/72045",
   "https://www.mzamin.com/article/72044",
-  "https://dailysangram.com/bangladesh/education-campus/pHYVB3brnn2Bqyce/"
+  "https://dailysangram.com/bangladesh/education-campus/pHYVB3brnn2Bqyce/",
+  "https://www.mzamin.com/article/72049",
+  "https://www.mzamin.com/article/72047",
+  "https://www.mzamin.com/article/72046",
+  "https://www.mzamin.com/article/72048"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69800",
-   "time": "2026-12-13T11:30:46.697253+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/bnQeJ4bOuOU5U8pX/",
    "time": "2026-12-13T12:00:53.652012+00:00"
@@ -7497,12 +7493,21 @@
   {
    "url": "https://www.mzamin.com/article/72044",
    "time": "2026-12-20T11:20:54.180696+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72049",
+   "time": "2026-12-20T11:30:46.542485+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72047",
+   "time": "2026-12-20T11:30:58.902765+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72046",
+   "time": "2026-12-20T11:31:09.616454+00:00"
   }
  ],
  "titles": [
-  "ঝিনাইদহে শুরু হলো ব্র্যাক ব্যাংক অপরাজেয় আলো নারী হকি প্রতিযোগিতা",
-  "হাদির খুনি দিল্লির হেফাজতে, মন্ত্রী খুঁজছেন ইন্টারপোলে: রাশেদ প্রধান",
-  "রাশিয়ার সঙ্গে সংযুক্ত ক্রিমিয়া সেতুতে ইউক্রেনের হামলা : রুশ কর্মকর্তা",
   "আইইউবিএটিতে চলছে আন্তর্জাতিক প্রোগ্রামিং প্রতিযোগিতা - MZamin",
   "সন্তানদের শিক্ষা থেকে বাড়িভাড়া— ফিফার অর্থে সবই চেয়েছিলেন ইনফান্তিনো! - MZamin",
   "এই সরকার হাদি হত্যার বিচার না করলে জনগণ সরকারের বিচার করবে: বিরোধীদলীয় নেতা",
@@ -7799,7 +7804,10 @@
   "এক রাতেই কৃষকের গোয়াল শূন্য, চুরি হলো তিন গরু",
   "৬০০ টাকায় সুন্নতে খৎনা, নিমতলায় নিউ আইডিয়াল হাসপাতালে শত শত শিশুর ভিড়",
   "সাবেক বিমানবাহিনী প্রধান হান্নানের ৫ কোটি টাকার অবৈধ সম্পদ, ৩০ কোটির বেশি সন্দেহজনক লেনদেন - MZamin",
-  "মাহিয়া মাহি আটক - MZamin"
+  "মাহিয়া মাহি আটক - MZamin",
+  "নারায়ণগঞ্জ ক্লাবের সভাপতি জুয়েল - MZamin",
+  "হেডকে পিএসএলে পেতে ১৮০ কোটি টাকার প্রস্তাব মুলতানের - MZamin",
+  "গোপালগঞ্জকে ভারতের ছিটমহল বানানোর চেষ্টা চলছে: রিজভী - MZamin"
  ],
  "seeded": [
   "dailysangram",
