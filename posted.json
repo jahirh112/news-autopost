@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66292",
-  "https://www.mzamin.com/article/66323",
   "https://www.mzamin.com/article/66047",
   "https://www.mzamin.com/article/66302",
   "https://www.mzamin.com/article/66320",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/72009",
   "https://dailysangram.com/bangladesh/country-news/avcbtWywDBdV/",
   "https://www.mzamin.com/article/72010",
-  "https://dailysangram.com/bangladesh/country-news/plW3KyDpnHfd/"
+  "https://dailysangram.com/bangladesh/country-news/plW3KyDpnHfd/",
+  "https://www.mzamin.com/article/72011",
+  "https://dailysangram.com/bangladesh/country-news/zioUzZFuuVn1/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69756",
-   "time": "2026-12-13T05:10:44.697609+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69755",
-   "time": "2026-12-13T05:10:56.464256+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69757",
    "time": "2026-12-13T05:30:48.128066+00:00"
@@ -7529,10 +7521,13 @@
   {
    "url": "https://www.mzamin.com/article/72010",
    "time": "2026-12-20T05:01:04.675246+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72011",
+   "time": "2026-12-20T05:20:46.615491+00:00"
   }
  ],
  "titles": [
-  "শ্রমিকের অধিকার প্রতিষ্ঠায়  ঐক্যবদ্ধ হওয়ার আহ্বান",
   "এসে গেছে পরিযায়ী পাখিরা",
   "বিএনপি-জামায়াতের পাল্টা মিছিল",
   "সাবেক সচিব আবু আলম শহীদ খান আটক - MZamin",
@@ -7831,7 +7826,8 @@
   "সৌদির হামলায় সানায় নিহত ১০, পাল্টা হামলার হুঁশিয়ারি হুতিদের - MZamin",
   "পানিতে ডুবে গেছে টানেল, মরদেহ উদ্ধারে নামানো হলো ডুবুরি - MZamin",
   "বটিয়াঘাটায় মুক্তিপণ দাবিতে অপহৃত যুবক উদ্ধার",
-  "গাছের গুঁড়ি ফেলে, টায়ার জ্বালিয়ে মুকসুদপুরে সড়ক অবরোধ - MZamin"
+  "গাছের গুঁড়ি ফেলে, টায়ার জ্বালিয়ে মুকসুদপুরে সড়ক অবরোধ - MZamin",
+  "অভিনেতা জাহের আলভীর বিরুদ্ধে ডিবির চার্জশিট - MZamin"
  ],
  "seeded": [
   "dailysangram",
