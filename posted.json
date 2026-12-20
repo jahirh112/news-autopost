@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/Hs1w7jUZlMH6tIUz/",
-  "https://www.mzamin.com/article/66358",
-  "https://www.mzamin.com/article/66359",
   "https://www.mzamin.com/article/66360",
   "https://www.mzamin.com/article/66361",
   "https://www.mzamin.com/article/66362",
@@ -2999,21 +2996,12 @@
   "https://dailysangram.com/bangladesh/politics/zyR7YhtwbYy6lZlc/",
   "https://dailysangram.com/bangladesh/politics/9lf2HVzEYx0G13Yw/",
   "https://dailysangram.com/bangladesh/politics/j5p11VHwo3p4rh4e/",
-  "https://www.mzamin.com/article/72061"
+  "https://www.mzamin.com/article/72061",
+  "https://www.mzamin.com/article/72072",
+  "https://www.mzamin.com/article/72071",
+  "https://www.mzamin.com/article/72073"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69816",
-   "time": "2026-12-13T13:40:50.143750+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69815",
-   "time": "2026-12-13T13:40:59.531867+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/sfW0jXdXY1PusBCA/",
-   "time": "2026-12-13T13:50:40.826784+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69819",
    "time": "2026-12-13T13:50:51.439786+00:00"
@@ -7497,10 +7485,13 @@
   {
    "url": "https://www.mzamin.com/article/72061",
    "time": "2026-12-20T13:20:51.063146+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72072",
+   "time": "2026-12-20T13:50:42.266238+00:00"
   }
  ],
  "titles": [
-  "ভূরুঙ্গামারীর সোনাহাট সেতুর কাজ দ্রুত শেষ করার দাবিতে মানববন্ধন অনুষ্ঠিত",
   "চবি শিবিরের অর্ধশতাব্দীর পথচলা, সংগ্রাম ও অর্জন নতুন প্রজন্মের জন্য অনুপ্রেরণা: হামিদুর রহমান আযাদ",
   "১৪০০ মানুষকে হত্যা করেও তাদের রক্ত পিপাসা মিটেনি: আইজিপি - MZamin",
   "চরপাথরঘাটায় বিজয় মেলার উদ্বোধন - MZamin",
@@ -7799,7 +7790,8 @@
   "‎দৌলতদিয়া যৌনপল্লিতে এক ব্যক্তির অস্বাভাবিক মৃত্যু - MZamin",
   "বগুড়ায় প্রেসক্লাবসহ সাংবাদিক সংগঠনগুলোর মাঝে বরাদ্দের অর্থের অনুমোদনপত্র বিতরণ",
   "নিত্যপণ্য আমদানিতে সীমিত প্রতিষ্ঠানের আধিপত্য কমাতে নতুন মডেল আসছে - MZamin",
-  "হাসিনার দেশে ফেরার ঘোষণা নিয়ে ভারতেও কৌতুহল - MZamin"
+  "হাসিনার দেশে ফেরার ঘোষণা নিয়ে ভারতেও কৌতুহল - MZamin",
+  "ব্যাংকঋণের ৩৫ শতাংশ সিএমএসএমই খাতে দেওয়ার পরামর্শ গভর্নরের - MZamin"
  ],
  "seeded": [
   "dailysangram",
