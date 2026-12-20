@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66295",
-  "https://www.mzamin.com/article/66046",
-  "https://www.mzamin.com/article/66094",
-  "https://www.mzamin.com/article/66325",
   "https://www.mzamin.com/article/66324",
   "https://www.mzamin.com/article/66305",
   "https://www.mzamin.com/article/66291",
@@ -2999,17 +2995,13 @@
   "https://www.mzamin.com/article/72012",
   "https://www.mzamin.com/article/72013",
   "https://dailysangram.com/bangladesh/country-news/ODgRZM001coc/",
-  "https://www.mzamin.com/article/72014"
+  "https://www.mzamin.com/article/72014",
+  "https://www.mzamin.com/article/72016",
+  "https://www.mzamin.com/article/72017",
+  "https://www.mzamin.com/article/72015",
+  "https://dailysangram.com/international/TkxiLFVQPMix/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69762",
-   "time": "2026-12-13T06:00:54.793815+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69761",
-   "time": "2026-12-13T06:01:06.034450+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69763",
    "time": "2026-12-13T06:20:37.264307+00:00"
@@ -7525,12 +7517,21 @@
   {
    "url": "https://www.mzamin.com/article/72014",
    "time": "2026-12-20T05:51:04.471371+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72016",
+   "time": "2026-12-20T06:10:44.702695+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72017",
+   "time": "2026-12-20T06:10:55.440170+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72015",
+   "time": "2026-12-20T06:11:07.565217+00:00"
   }
  ],
  "titles": [
-  "মেহেরপুর সীমান্তে ভারতীয় ড্রোন, বিজিবির গুলিবর্ষণ - MZamin",
-  "দক্ষ কর্মী যাওয়া বেড়েছে, কমেছে কর্মসংস্থান - MZamin",
-  "সাবেক সংসদ সদস্য তুহিন গ্রেপ্তার - MZamin",
   "বাংলাদেশিদের আশ্রয় পাওয়ার হার ১১.৮ শতাংশ - MZamin",
   "পদোন্নতি ছাড়াই ৮ বছরে উচ্চতর গ্রেড পাবেন যেসব সরকারি কর্মচারী",
   "ঢাকায় তাপমাত্রা আরও কমেছে, আজ কেমন থাকবে আবহাওয়া - MZamin",
@@ -7827,7 +7828,10 @@
   "অভিনেতা জাহের আলভীর বিরুদ্ধে ডিবির চার্জশিট - MZamin",
   "টেকেরহাটে মহাসড়ক অবরোধ আওয়ামী লীগ নেতা-কর্মীদের, আটকা শত শত যানবাহন - MZamin",
   "২১ জেলায় যান চলাচল ব্যাহত",
-  "ইরান যুদ্ধ অবসানে অগ্রগতি নেই, হরমুজে জ্বলছে ৪ ট্যাংকার - MZamin"
+  "ইরান যুদ্ধ অবসানে অগ্রগতি নেই, হরমুজে জ্বলছে ৪ ট্যাংকার - MZamin",
+  "রাশিয়া কি ইউরোপে হামলা চালাবে? যা বলছেন গোয়েন্দারা - MZamin",
+  "কুমিল্লায় ছাত্রলীগের ৪৪ জনসহ আটক ১৭৪ - MZamin",
+  "জাতিসংঘের অন্তর্বর্তী প্রধান নিয়োগে পেছনের রাজনীতি - MZamin"
  ],
  "seeded": [
   "dailysangram",
