@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/education-campus/ZeyzTamprWR8RhD1/",
   "https://dailysangram.com/bangladesh/national/wty6EhyUmqGyuf2Q/",
   "https://www.mzamin.com/article/66294",
   "https://www.mzamin.com/article/66293",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/71999",
   "https://www.mzamin.com/article/71998",
   "https://www.mzamin.com/article/71997",
-  "https://www.mzamin.com/article/72002"
+  "https://www.mzamin.com/article/72002",
+  "https://www.mzamin.com/article/72003"
  ],
  "posts": [
   {
@@ -7541,10 +7541,13 @@
   {
    "url": "https://www.mzamin.com/article/72002",
    "time": "2026-12-20T03:20:38.062692+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72003",
+   "time": "2026-12-20T03:30:59.925712+00:00"
   }
  ],
  "titles": [
-  "বাস মেরামতের সময় চাকায় পিষ্ট হয়ে মেকানিকের মৃত্যু - MZamin",
   "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়লো ১০ দোকান - MZamin",
   "অপেক্ষায় আকবর - MZamin",
   "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে আটককৃতদের নিজ এলাকায় ফেরত - MZamin",
@@ -7843,7 +7846,8 @@
   "সাভারে বৃদ্ধকে পিটিয়ে হত্যার অভিযোগে আটক স্ত্রী-ছেলে - MZamin",
   "গোপালগঞ্জ ও মাদারীপুরে রক্তাক্ত সংঘাত, টিয়ার শেল নিক্ষেপ, গুলি, নিহত ৯ - MZamin",
   "সীমান্তে সর্বোচ্চ সতর্কতায় বিজিবি, ইছামতি ও পুটখালীতে বাড়তি পাহারা - MZamin",
-  "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের - MZamin"
+  "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের - MZamin",
+  "ভারত-বাংলাদেশ সীমান্তে মেঘালয়ের পূর্ব খাসি’তে নৈশকালীন কারফিউ জারি - MZamin"
  ],
  "seeded": [
   "dailysangram",
