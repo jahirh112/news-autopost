@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/XbU7syaVaM2Kudwp/",
   "https://www.mzamin.com/article/66370",
   "https://www.mzamin.com/article/66369",
   "https://www.mzamin.com/article/66371",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/pFVyfFKDExgxHd4a/",
   "https://www.mzamin.com/article/72303",
   "https://www.mzamin.com/article/72305",
-  "https://www.mzamin.com/article/72304"
+  "https://www.mzamin.com/article/72304",
+  "https://www.mzamin.com/article/72327"
  ],
  "posts": [
   {
@@ -7481,10 +7481,13 @@
   {
    "url": "https://www.mzamin.com/article/72304",
    "time": "2026-12-20T15:20:55.460575+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72327",
+   "time": "2026-12-20T15:30:46.724624+00:00"
   }
  ],
  "titles": [
-  "শহীদ জাকিরের মেয়ের  বিয়েতে উপহার পাঠালেন প্রধানমন্ত্রী",
   "শীতের তীব্রতা ও ঘন কুয়াশায় ফেরি নৌপথ সড়কে দুর্ঘটনার ঝুঁকি",
   "খালেদা জিয়া সাহস ও গণতন্ত্রের প্রতীক: রিজভী - MZamin",
   "চাঁদপুরে ‘ভুয়া আদালত’ বসিয়ে বিচারক সেজে প্রতারণা, গ্রেপ্তার ২ - MZamin",
@@ -7783,7 +7786,8 @@
   "মাত্র ১১২ টাকায় পুলিশের চাকরি, গাজীপুরে নির্বাচিত ৯৭ তরুণ-তরুণী",
   "কাফরুলে পার্কিং করা বাসে আগুন - MZamin",
   "বেসরকারি উদ্যোক্তাদের সঙ্গে যৌথভাবে নিত্যপণ্য আমদানি করবে টিসিবি - MZamin",
-  "রমজানে বাজার নিয়ন্ত্রণে থাকবে ৩ মনিটরিং টিম - MZamin"
+  "রমজানে বাজার নিয়ন্ত্রণে থাকবে ৩ মনিটরিং টিম - MZamin",
+  "বিজিবিতে থাকা সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দিয়ে প্রজ্ঞাপন - MZamin"
  ],
  "seeded": [
   "dailysangram",
