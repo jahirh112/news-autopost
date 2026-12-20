@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/StOMGgjwideXyQut/",
-  "https://www.mzamin.com/article/66368",
   "https://www.mzamin.com/article/66367",
   "https://dailysangram.com/bangladesh/country-news/7tksvg1ChzSHqQhV/",
   "https://dailysangram.com/bangladesh/crime/XbU7syaVaM2Kudwp/",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/aW7Wt0e34e6BbmbF/",
   "https://dailysangram.com/bangladesh/capital/GN1BCebrHP07swL2/",
   "https://dailysangram.com/bangladesh/national/zxpW3piVdzwJ433o/",
-  "https://www.mzamin.com/article/72100"
+  "https://www.mzamin.com/article/72100",
+  "https://dailysangram.com/bangladesh/country-news/pFVyfFKDExgxHd4a/",
+  "https://www.mzamin.com/article/72303"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/NZy0tkewmlEHzJ7F/",
-   "time": "2026-12-13T15:10:42.532305+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69846",
    "time": "2026-12-13T15:10:59.659359+00:00"
@@ -7485,11 +7481,17 @@
   {
    "url": "https://www.mzamin.com/article/72100",
    "time": "2026-12-20T15:01:41.813924+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/pFVyfFKDExgxHd4a/",
+   "time": "2026-12-20T15:10:42.425253+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72303",
+   "time": "2026-12-20T15:10:52.117677+00:00"
   }
  ],
  "titles": [
-  "পণবন্দী তিনজনকে নিয়ে ভিডিও করার স্থান শনাক্ত",
-  "সৌর বিদ্যুৎ উৎপাদনে অস্থিতিশীলতা প্রকট",
   "হাসিনার মৃত্যুদণ্ডের রায় পরিবর্তনের এখতিয়ার জাতিসংঘের নেই — আইনমন্ত্রী",
   "হাসিনার দেশে ফেরা তিন সমীকরণের ওপর নির্ভরশীল",
   "শহীদ জাকিরের মেয়ের  বিয়েতে উপহার পাঠালেন প্রধানমন্ত্রী",
@@ -7787,7 +7789,9 @@
   "ঝিনাইদহের মেয়ে তাসকিয়া মেডিকেল ভর্তি পরীক্ষায় দেশসেরা",
   "নাশকতা ঠেকাতে সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
   "থাইল্যান্ডের জনমানবহীন দ্বীপে ৮১ বাংলাদেশিসহ ১২২ অভিবাসী উদ্ধার",
-  "তীব্র হচ্ছে ক্ষমতার লড়াই, লেবাননে সরকারি সদর দপ্তরের কাছে হিজবুল্লাহর বড় সমাবেশ - MZamin"
+  "তীব্র হচ্ছে ক্ষমতার লড়াই, লেবাননে সরকারি সদর দপ্তরের কাছে হিজবুল্লাহর বড় সমাবেশ - MZamin",
+  "মাত্র ১১২ টাকায় পুলিশের চাকরি, গাজীপুরে নির্বাচিত ৯৭ তরুণ-তরুণী",
+  "কাফরুলে পার্কিং করা বাসে আগুন - MZamin"
  ],
  "seeded": [
   "dailysangram",
