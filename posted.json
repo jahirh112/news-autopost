@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/KKOX53O1vqIxX1gy/",
   "https://dailysangram.com/bangladesh/crime/oYHnCBrpcuVv0vLA/",
   "https://www.mzamin.com/article/66366",
   "https://dailysangram.com/bangladesh/crime/StOMGgjwideXyQut/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/politics/BoUZFp1dzpajziNe/",
   "https://dailysangram.com/international/iXkHxyj7YLg7ZFSh/",
   "https://www.mzamin.com/article/72091",
-  "https://dailysangram.com/bangladesh/country-news/aW7Wt0e34e6BbmbF/"
+  "https://dailysangram.com/bangladesh/country-news/aW7Wt0e34e6BbmbF/",
+  "https://dailysangram.com/bangladesh/capital/GN1BCebrHP07swL2/"
  ],
  "posts": [
   {
@@ -7477,10 +7477,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/aW7Wt0e34e6BbmbF/",
    "time": "2026-12-20T14:40:41.229031+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/GN1BCebrHP07swL2/",
+   "time": "2026-12-20T14:50:43.819947+00:00"
   }
  ],
  "titles": [
-  "জনগণের ন্যায়বিচার প্রতিষ্ঠা নিশ্চিত করতে হবে   --- প্রধান বিচারপতি",
   "শীতের সবজি উঠলেও কমেনি দামের উত্তাপ",
   "যান্ত্রিক ত্রুটিতে শুরু হলো না কেরুর আখ মাড়াই, অনিশ্চয়তায় চাষি ও শ্রমিক",
   "পণবন্দী তিনজনকে নিয়ে ভিডিও করার স্থান শনাক্ত",
@@ -7779,7 +7782,8 @@
   "পার্বত্য অঞ্চলের পাঁচ ইউপির ভোট স্থগিত - MZamin",
   "ফিলিস্তিনে হামাসের বিরুদ্ধে ইসরাইলের হয়ে কাজ করছে ৫ গোপন সংগঠন",
   "বিচার বিভাগে সরকারের কোনো অনৈতিক চাপ নেই: অ্যাটর্নি জেনারেল - MZamin",
-  "ঝিনাইদহের মেয়ে তাসকিয়া মেডিকেল ভর্তি পরীক্ষায় দেশসেরা"
+  "ঝিনাইদহের মেয়ে তাসকিয়া মেডিকেল ভর্তি পরীক্ষায় দেশসেরা",
+  "নাশকতা ঠেকাতে সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের"
  ],
  "seeded": [
   "dailysangram",
