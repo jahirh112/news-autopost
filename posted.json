@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66357",
   "https://dailysangram.com/bangladesh/crime/Hs1w7jUZlMH6tIUz/",
   "https://www.mzamin.com/article/66358",
   "https://www.mzamin.com/article/66359",
@@ -2999,37 +2998,10 @@
   "https://www.mzamin.com/article/72060",
   "https://dailysangram.com/bangladesh/politics/zyR7YhtwbYy6lZlc/",
   "https://dailysangram.com/bangladesh/politics/9lf2HVzEYx0G13Yw/",
-  "https://dailysangram.com/bangladesh/politics/j5p11VHwo3p4rh4e/"
+  "https://dailysangram.com/bangladesh/politics/j5p11VHwo3p4rh4e/",
+  "https://www.mzamin.com/article/72061"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69812",
-   "time": "2026-12-13T13:11:00.724789+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/HFSrZS71dYhcNJcR/",
-   "time": "2026-12-13T13:11:11.654388+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69810",
-   "time": "2026-12-13T13:11:24.782151+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69811",
-   "time": "2026-12-13T13:11:39.859543+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/01iCsT5R5NyAHgn7/",
-   "time": "2026-12-13T13:11:59.667620+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69814",
-   "time": "2026-12-13T13:20:34.800362+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69813",
-   "time": "2026-12-13T13:20:46.019218+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mGLVAmr9fcgVgoPe/",
    "time": "2026-12-13T13:20:57.759537+00:00"
@@ -7533,10 +7505,13 @@
   {
    "url": "https://www.mzamin.com/article/72060",
    "time": "2026-12-20T13:10:46.009991+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72061",
+   "time": "2026-12-20T13:20:51.063146+00:00"
   }
  ],
  "titles": [
-  "বেনাপোল সীমান্তে এবার বিজিবি’র কাঁটাতারের ব্যারিকেড - MZamin",
   "ভূরুঙ্গামারীর সোনাহাট সেতুর কাজ দ্রুত শেষ করার দাবিতে মানববন্ধন অনুষ্ঠিত",
   "চবি শিবিরের অর্ধশতাব্দীর পথচলা, সংগ্রাম ও অর্জন নতুন প্রজন্মের জন্য অনুপ্রেরণা: হামিদুর রহমান আযাদ",
   "১৪০০ মানুষকে হত্যা করেও তাদের রক্ত পিপাসা মিটেনি: আইজিপি - MZamin",
@@ -7835,7 +7810,8 @@
   "বিজিবির পোশাকে পরিবর্তন আসছে",
   "‎দৌলতদিয়া যৌনপল্লিতে এক ব্যক্তির অস্বাভাবিক মৃত্যু - MZamin",
   "বগুড়ায় প্রেসক্লাবসহ সাংবাদিক সংগঠনগুলোর মাঝে বরাদ্দের অর্থের অনুমোদনপত্র বিতরণ",
-  "নিত্যপণ্য আমদানিতে সীমিত প্রতিষ্ঠানের আধিপত্য কমাতে নতুন মডেল আসছে - MZamin"
+  "নিত্যপণ্য আমদানিতে সীমিত প্রতিষ্ঠানের আধিপত্য কমাতে নতুন মডেল আসছে - MZamin",
+  "হাসিনার দেশে ফেরার ঘোষণা নিয়ে ভারতেও কৌতুহল - MZamin"
  ],
  "seeded": [
   "dailysangram",
