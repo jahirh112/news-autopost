@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66354",
-  "https://www.mzamin.com/article/66355",
-  "https://www.mzamin.com/article/66356",
-  "https://dailysangram.com/bangladesh/crime/9DoSd1Ky8FrkceSV/",
   "https://www.mzamin.com/article/66357",
   "https://dailysangram.com/bangladesh/crime/Hs1w7jUZlMH6tIUz/",
   "https://www.mzamin.com/article/66358",
@@ -2999,13 +2995,13 @@
   "https://dailysangram.com/bangladesh/national/OmGUzp8MsbPwsTlq/",
   "https://www.mzamin.com/article/72059",
   "https://dailysangram.com/bangladesh/country-news/zuj60zU5jTvRDPxL/",
-  "https://dailysangram.com/bangladesh/politics/FoDSbu10ZnPApeFe/"
+  "https://dailysangram.com/bangladesh/politics/FoDSbu10ZnPApeFe/",
+  "https://www.mzamin.com/article/72060",
+  "https://dailysangram.com/bangladesh/politics/zyR7YhtwbYy6lZlc/",
+  "https://dailysangram.com/bangladesh/politics/9lf2HVzEYx0G13Yw/",
+  "https://dailysangram.com/bangladesh/politics/j5p11VHwo3p4rh4e/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/G1G3uZPj1nnQmYln/",
-   "time": "2026-12-13T13:10:46.987364+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69812",
    "time": "2026-12-13T13:11:00.724789+00:00"
@@ -7533,10 +7529,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/zuj60zU5jTvRDPxL/",
    "time": "2026-12-20T13:02:11.076250+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72060",
+   "time": "2026-12-20T13:10:46.009991+00:00"
   }
  ],
  "titles": [
-  "জাজিরায় যৌথবাহিনী ও নিষিদ্ধ আওয়ামী লীগের সংঘর্ষে পুলিশ-বিজিবিসহ আহত ৪০, সতর্ক অবস্থানে যৌথবাহিনী",
   "বেনাপোল সীমান্তে এবার বিজিবি’র কাঁটাতারের ব্যারিকেড - MZamin",
   "ভূরুঙ্গামারীর সোনাহাট সেতুর কাজ দ্রুত শেষ করার দাবিতে মানববন্ধন অনুষ্ঠিত",
   "চবি শিবিরের অর্ধশতাব্দীর পথচলা, সংগ্রাম ও অর্জন নতুন প্রজন্মের জন্য অনুপ্রেরণা: হামিদুর রহমান আযাদ",
@@ -7835,7 +7834,8 @@
   "বঙ্গোপসাগরে লঘুচাপ, ৩ বিভাগে বাড়তে পারে শীত",
   "বিজিবির পোশাকে পরিবর্তন আসছে",
   "‎দৌলতদিয়া যৌনপল্লিতে এক ব্যক্তির অস্বাভাবিক মৃত্যু - MZamin",
-  "বগুড়ায় প্রেসক্লাবসহ সাংবাদিক সংগঠনগুলোর মাঝে বরাদ্দের অর্থের অনুমোদনপত্র বিতরণ"
+  "বগুড়ায় প্রেসক্লাবসহ সাংবাদিক সংগঠনগুলোর মাঝে বরাদ্দের অর্থের অনুমোদনপত্র বিতরণ",
+  "নিত্যপণ্য আমদানিতে সীমিত প্রতিষ্ঠানের আধিপত্য কমাতে নতুন মডেল আসছে - MZamin"
  ],
  "seeded": [
   "dailysangram",
