@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66294",
   "https://www.mzamin.com/article/66293",
   "https://dailysangram.com/bangladesh/national/4g1gdawCwkX8FRrB/",
   "https://www.mzamin.com/article/66299",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/71997",
   "https://www.mzamin.com/article/72002",
   "https://www.mzamin.com/article/72003",
-  "https://www.mzamin.com/article/72004"
+  "https://www.mzamin.com/article/72004",
+  "https://www.mzamin.com/article/72005"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69746",
-   "time": "2026-12-13T03:50:31.714059+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69745",
    "time": "2026-12-13T03:50:41.447177+00:00"
@@ -7545,10 +7541,13 @@
   {
    "url": "https://www.mzamin.com/article/72003",
    "time": "2026-12-20T03:30:59.925712+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72005",
+   "time": "2026-12-20T03:50:36.052025+00:00"
   }
  ],
  "titles": [
-  "নোয়াখালীতে শর্টসার্কিটের আগুনে পুড়লো ১০ দোকান - MZamin",
   "অপেক্ষায় আকবর - MZamin",
   "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে আটককৃতদের নিজ এলাকায় ফেরত - MZamin",
   "গ্রামীণ জনপদকে সম্ভাবনাময় অর্থনৈতিক অঞ্চলে পরিণত করতে হবে  --- রাষ্ট্রপতি",
@@ -7847,7 +7846,8 @@
   "গোপালগঞ্জ ও মাদারীপুরে রক্তাক্ত সংঘাত, টিয়ার শেল নিক্ষেপ, গুলি, নিহত ৯ - MZamin",
   "সীমান্তে সর্বোচ্চ সতর্কতায় বিজিবি, ইছামতি ও পুটখালীতে বাড়তি পাহারা - MZamin",
   "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের - MZamin",
-  "ভারত-বাংলাদেশ সীমান্তে মেঘালয়ের পূর্ব খাসি’তে নৈশকালীন কারফিউ জারি - MZamin"
+  "ভারত-বাংলাদেশ সীমান্তে মেঘালয়ের পূর্ব খাসি’তে নৈশকালীন কারফিউ জারি - MZamin",
+  "ইসরাইলে সরকারবিরোধী সহিংস বিক্ষোভ, আহত ২৯ পুলিশ কর্মকর্তা - MZamin"
  ],
  "seeded": [
   "dailysangram",
