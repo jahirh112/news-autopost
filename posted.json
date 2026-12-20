@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66341",
   "https://www.mzamin.com/article/66342",
   "https://www.mzamin.com/article/66343",
   "https://dailysangram.com/bangladesh/politics/07sAJQFGX4zcp3C1/",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/capital/JRweuCPCKKBRzmBi/",
   "https://dailysangram.com/bangladesh/national/xodLgyM3PGWNFrQy/",
   "https://dailysangram.com/bangladesh/country-news/Kkh8NUoTmQ6bxnjA/",
-  "https://dailysangram.com/bangladesh/politics/YxZNc1h90oy9IK37/"
+  "https://dailysangram.com/bangladesh/politics/YxZNc1h90oy9IK37/",
+  "https://dailysangram.com/bangladesh/education-campus/EJC8HCCjPs3GbqJa/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69801",
-   "time": "2026-12-13T12:10:44.618528+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69802",
    "time": "2026-12-13T12:10:54.507303+00:00"
@@ -7521,10 +7517,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Kkh8NUoTmQ6bxnjA/",
    "time": "2026-12-20T12:01:08.745517+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/EJC8HCCjPs3GbqJa/",
+   "time": "2026-12-20T12:10:43.137909+00:00"
   }
  ],
  "titles": [
-  "মুক্তাগাছায় সাবিকুন্নাহার মুন্নী এমপির  দুটি রাস্তার সংস্কার ও উন্নয়নকাজ উদ্বোধন",
   "রোটারি ক্লাব অব ভাওয়ালের ১৪তম চার্টার ডে ও ৫০০তম সভা উদ্‌যাপন",
   "৪২ মরদেহের খোঁজ মিলেছে, এখনও নিখোঁজ অনেকে - MZamin",
   "২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান, মোদির কাছে প্রস্তাব পাঠাল ঢাকা - MZamin",
@@ -7823,7 +7822,8 @@
   "এটিজেএফবি’র সভাপতি তানজিম ও সাধারন সম্পাদক বাতেন - MZamin",
   "নিষিদ্ধ আ’লীগের মনোনয়নপ্রত্যাশী, বঙ্গবন্ধু সাংস্কৃতিক জোটের নেত্রী মাহিয়া মাহী গ্রেপ্তার",
   "ইইউ, যুক্তরাষ্ট্র ও কানাডায় শুল্কমুক্ত সুবিধা পাচ্ছে ভারত",
-  "গুরুদাসপুরে প্রবীণ সাংবাদিক ও শিক্ষক মো. জাকির হোসেনের ইন্তেকাল"
+  "গুরুদাসপুরে প্রবীণ সাংবাদিক ও শিক্ষক মো. জাকির হোসেনের ইন্তেকাল",
+  "মুখস্থনির্ভর শিক্ষা থেকে ব্যবহারিক প্রযুক্তি দক্ষতায় জোর দিচ্ছে জাতীয় বিশ্ববিদ্যালয়"
  ],
  "seeded": [
   "dailysangram",
