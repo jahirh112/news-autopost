@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/cV6lhtT3Iok70RQZ/",
-  "https://dailysangram.com/bangladesh/country-news/2y9dV0hA9Hc9Lda0/",
-  "https://www.mzamin.com/article/66364",
   "https://www.mzamin.com/article/66363",
   "https://dailysangram.com/bangladesh/crime/9KCP1YlZeVTuK1ql/",
   "https://www.mzamin.com/article/66365",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/72073",
   "https://dailysangram.com/bangladesh/country-news/afBZbIKYdjt9P33f/",
   "https://dailysangram.com/bangladesh/country-news/OSW8SPfHxHAoIDgn/",
-  "https://dailysangram.com/bangladesh/politics/VLt5KTDbkRVUMguT/"
+  "https://dailysangram.com/bangladesh/politics/VLt5KTDbkRVUMguT/",
+  "https://www.mzamin.com/article/72081",
+  "https://dailysangram.com/bangladesh/politics/jXZTPJpm4Ui3abbO/",
+  "https://dailysangram.com/bangladesh/politics/BoUZFp1dzpajziNe/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69830",
-   "time": "2026-12-13T14:10:43.561379+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/LOH7RgIqZbf9NLNy/",
    "time": "2026-12-13T14:30:45.230263+00:00"
@@ -7473,10 +7469,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/afBZbIKYdjt9P33f/",
    "time": "2026-12-20T14:00:58.760238+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72081",
+   "time": "2026-12-20T14:10:44.778977+00:00"
   }
  ],
  "titles": [
-  "১৪০০ মানুষকে হত্যা করেও তাদের রক্ত পিপাসা মিটেনি: আইজিপি - MZamin",
   "চরপাথরঘাটায় বিজয় মেলার উদ্বোধন - MZamin",
   "যুক্তরাষ্ট্রের জনসংখ্যা বৃদ্ধির হার ইতিহাসে সর্বনিম্ন - MZamin",
   "ইনকিলাব মঞ্চের ‘শহীদি সমাবেশে’ দল-মত নির্বিশেষে ঐক্যবদ্ধ বাংলাদেশ",
@@ -7775,7 +7774,8 @@
   "নিত্যপণ্য আমদানিতে সীমিত প্রতিষ্ঠানের আধিপত্য কমাতে নতুন মডেল আসছে - MZamin",
   "হাসিনার দেশে ফেরার ঘোষণা নিয়ে ভারতেও কৌতুহল - MZamin",
   "ব্যাংকঋণের ৩৫ শতাংশ সিএমএসএমই খাতে দেওয়ার পরামর্শ গভর্নরের - MZamin",
-  "মানিকগঞ্জে করোনারি স্টেন্টিং চালু, হৃদরোগীদের আর ঢাকায় যেতে হবে না: খাদ্যমন্ত্রী"
+  "মানিকগঞ্জে করোনারি স্টেন্টিং চালু, হৃদরোগীদের আর ঢাকায় যেতে হবে না: খাদ্যমন্ত্রী",
+  "পার্বত্য অঞ্চলের পাঁচ ইউপির ভোট স্থগিত - MZamin"
  ],
  "seeded": [
   "dailysangram",
