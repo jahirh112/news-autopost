@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66363",
-  "https://dailysangram.com/bangladesh/crime/9KCP1YlZeVTuK1ql/",
   "https://www.mzamin.com/article/66365",
   "https://dailysangram.com/bangladesh/country-news/KKOX53O1vqIxX1gy/",
   "https://dailysangram.com/bangladesh/crime/oYHnCBrpcuVv0vLA/",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/politics/VLt5KTDbkRVUMguT/",
   "https://www.mzamin.com/article/72081",
   "https://dailysangram.com/bangladesh/politics/jXZTPJpm4Ui3abbO/",
-  "https://dailysangram.com/bangladesh/politics/BoUZFp1dzpajziNe/"
+  "https://dailysangram.com/bangladesh/politics/BoUZFp1dzpajziNe/",
+  "https://dailysangram.com/international/iXkHxyj7YLg7ZFSh/",
+  "https://www.mzamin.com/article/72091"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/LOH7RgIqZbf9NLNy/",
-   "time": "2026-12-13T14:30:45.230263+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69839",
    "time": "2026-12-13T14:40:46.398826+00:00"
@@ -7473,11 +7469,17 @@
   {
    "url": "https://www.mzamin.com/article/72081",
    "time": "2026-12-20T14:10:44.778977+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/iXkHxyj7YLg7ZFSh/",
+   "time": "2026-12-20T14:30:51.505707+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72091",
+   "time": "2026-12-20T14:31:08.682681+00:00"
   }
  ],
  "titles": [
-  "চরপাথরঘাটায় বিজয় মেলার উদ্বোধন - MZamin",
-  "যুক্তরাষ্ট্রের জনসংখ্যা বৃদ্ধির হার ইতিহাসে সর্বনিম্ন - MZamin",
   "ইনকিলাব মঞ্চের ‘শহীদি সমাবেশে’ দল-মত নির্বিশেষে ঐক্যবদ্ধ বাংলাদেশ",
   "জনগণের ন্যায়বিচার প্রতিষ্ঠা নিশ্চিত করতে হবে   --- প্রধান বিচারপতি",
   "শীতের সবজি উঠলেও কমেনি দামের উত্তাপ",
@@ -7775,7 +7777,9 @@
   "হাসিনার দেশে ফেরার ঘোষণা নিয়ে ভারতেও কৌতুহল - MZamin",
   "ব্যাংকঋণের ৩৫ শতাংশ সিএমএসএমই খাতে দেওয়ার পরামর্শ গভর্নরের - MZamin",
   "মানিকগঞ্জে করোনারি স্টেন্টিং চালু, হৃদরোগীদের আর ঢাকায় যেতে হবে না: খাদ্যমন্ত্রী",
-  "পার্বত্য অঞ্চলের পাঁচ ইউপির ভোট স্থগিত - MZamin"
+  "পার্বত্য অঞ্চলের পাঁচ ইউপির ভোট স্থগিত - MZamin",
+  "ফিলিস্তিনে হামাসের বিরুদ্ধে ইসরাইলের হয়ে কাজ করছে ৫ গোপন সংগঠন",
+  "বিচার বিভাগে সরকারের কোনো অনৈতিক চাপ নেই: অ্যাটর্নি জেনারেল - MZamin"
  ],
  "seeded": [
   "dailysangram",
