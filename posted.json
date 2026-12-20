@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66290",
-  "https://www.mzamin.com/article/66322",
   "https://www.mzamin.com/article/66303",
   "https://www.mzamin.com/article/66289",
   "https://www.mzamin.com/article/66321",
@@ -2999,33 +2997,11 @@
   "https://www.mzamin.com/article/72019",
   "https://www.mzamin.com/article/72018",
   "https://www.mzamin.com/article/72020",
-  "https://www.mzamin.com/article/72021"
+  "https://www.mzamin.com/article/72021",
+  "https://dailysangram.com/bangladesh/national/g7w99ZUDl9Be/",
+  "https://dailysangram.com/economy/banking-insurance/JERtPRFR25Ey/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/EB77kmbRPpDF/",
-   "time": "2026-12-13T07:10:46.804856+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/dAs3qXNujKlU/",
-   "time": "2026-12-13T07:10:57.485446+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69767",
-   "time": "2026-12-13T07:11:08.389611+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/WjmszfWpUlzH/",
-   "time": "2026-12-13T07:20:41.373765+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/z2Gejznrzm1U/",
-   "time": "2026-12-13T07:20:51.968617+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69770",
-   "time": "2026-12-13T07:21:02.694736+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69769",
    "time": "2026-12-13T07:21:13.834528+00:00"
@@ -7501,11 +7477,17 @@
   {
    "url": "https://www.mzamin.com/article/72015",
    "time": "2026-12-20T06:11:07.565217+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/g7w99ZUDl9Be/",
+   "time": "2026-12-20T07:20:51.605805+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/JERtPRFR25Ey/",
+   "time": "2026-12-20T07:21:02.416545+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশিদের আশ্রয় পাওয়ার হার ১১.৮ শতাংশ - MZamin",
-  "পদোন্নতি ছাড়াই ৮ বছরে উচ্চতর গ্রেড পাবেন যেসব সরকারি কর্মচারী",
   "ঢাকায় তাপমাত্রা আরও কমেছে, আজ কেমন থাকবে আবহাওয়া - MZamin",
   "এপস্টেইন বিল নিয়ে ট্রাম্পের ভেটো, বাতিল করল মার্কিন কংগ্রেস - MZamin",
   "শ্যামপুরে স্টিল মিলে মেশিন বিস্ফোরণে দগ্ধ ৫ - MZamin",
@@ -7803,7 +7785,9 @@
   "ইরান যুদ্ধ অবসানে অগ্রগতি নেই, হরমুজে জ্বলছে ৪ ট্যাংকার - MZamin",
   "রাশিয়া কি ইউরোপে হামলা চালাবে? যা বলছেন গোয়েন্দারা - MZamin",
   "কুমিল্লায় ছাত্রলীগের ৪৪ জনসহ আটক ১৭৪ - MZamin",
-  "জাতিসংঘের অন্তর্বর্তী প্রধান নিয়োগে পেছনের রাজনীতি - MZamin"
+  "জাতিসংঘের অন্তর্বর্তী প্রধান নিয়োগে পেছনের রাজনীতি - MZamin",
+  "আ.লীগ অত্যাধুনিক অস্ত্র দিয়ে নিরাপত্তা বাহিনীর ওপর হামলা করেছে",
+  "বন্ধ হয়ে যাচ্ছে পদ্মা ব্যাংক"
  ],
  "seeded": [
   "dailysangram",
