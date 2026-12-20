@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/tOoNcGMFyX1EBPae/",
-  "https://dailysangram.com/bangladesh/national/IJElHIwsO9f9Glvs/",
-  "https://www.mzamin.com/article/66306",
   "https://www.mzamin.com/article/66292",
   "https://www.mzamin.com/article/66323",
   "https://www.mzamin.com/article/66047",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/19QEavuURQuJ/",
   "https://dailysangram.com/bangladesh/mXtYVTkNk4fo/",
   "https://www.mzamin.com/article/72008",
-  "https://www.mzamin.com/article/72009"
+  "https://www.mzamin.com/article/72009",
+  "https://dailysangram.com/bangladesh/country-news/avcbtWywDBdV/",
+  "https://www.mzamin.com/article/72010",
+  "https://dailysangram.com/bangladesh/country-news/plW3KyDpnHfd/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69754",
-   "time": "2026-12-13T05:00:41.165535+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69756",
    "time": "2026-12-13T05:10:44.697609+00:00"
@@ -7525,11 +7521,17 @@
   {
    "url": "https://www.mzamin.com/article/72009",
    "time": "2026-12-20T04:50:54.054960+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/avcbtWywDBdV/",
+   "time": "2026-12-20T05:00:53.490661+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72010",
+   "time": "2026-12-20T05:01:04.675246+00:00"
   }
  ],
  "titles": [
-  "চুয়াডাঙ্গা ও কুড়িগ্রামে জেঁকে বসেছে শীত",
-  "পাতাবাহার নয়, লাল পান",
   "শ্রমিকের অধিকার প্রতিষ্ঠায়  ঐক্যবদ্ধ হওয়ার আহ্বান",
   "এসে গেছে পরিযায়ী পাখিরা",
   "বিএনপি-জামায়াতের পাল্টা মিছিল",
@@ -7827,7 +7829,9 @@
   "পঞ্চগড় তাপমাত্রা নামলো ৭.৯ ডিগ্রিতে",
   "১১ জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন",
   "সৌদির হামলায় সানায় নিহত ১০, পাল্টা হামলার হুঁশিয়ারি হুতিদের - MZamin",
-  "পানিতে ডুবে গেছে টানেল, মরদেহ উদ্ধারে নামানো হলো ডুবুরি - MZamin"
+  "পানিতে ডুবে গেছে টানেল, মরদেহ উদ্ধারে নামানো হলো ডুবুরি - MZamin",
+  "বটিয়াঘাটায় মুক্তিপণ দাবিতে অপহৃত যুবক উদ্ধার",
+  "গাছের গুঁড়ি ফেলে, টায়ার জ্বালিয়ে মুকসুদপুরে সড়ক অবরোধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
