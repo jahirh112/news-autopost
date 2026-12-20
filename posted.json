@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66328",
-  "https://dailysangram.com/bangladesh/national/gFhhyzdYaQZQABbk/",
-  "https://www.mzamin.com/article/66059",
   "https://dailysangram.com/bangladesh/national/d88YTrDf85eoT3Gk/",
   "https://www.mzamin.com/article/66057",
   "https://www.mzamin.com/article/66091",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/72029",
   "https://www.mzamin.com/article/72031",
   "https://www.mzamin.com/article/72032",
-  "https://www.mzamin.com/article/72030"
+  "https://www.mzamin.com/article/72030",
+  "https://www.mzamin.com/article/72035",
+  "https://www.mzamin.com/article/72034",
+  "https://www.mzamin.com/article/72033"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69786",
-   "time": "2026-12-13T09:30:51.767848+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/OxZUNMMFU3eSn0G5/",
    "time": "2026-12-13T09:40:37.510466+00:00"
@@ -7465,12 +7461,21 @@
   {
    "url": "https://www.mzamin.com/article/72030",
    "time": "2026-12-20T09:21:06.380697+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72035",
+   "time": "2026-12-20T09:30:59.134965+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72034",
+   "time": "2026-12-20T09:31:10.582419+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72033",
+   "time": "2026-12-20T09:31:20.639295+00:00"
   }
  ],
  "titles": [
-  "‘সুযোগটা হাতছাড়া করবেন না’, কোহলিকে কী অনুরোধ জানালেন শোয়েব - MZamin",
-  "গাজীপুর মহানগর জামায়াতের বার্ষিক পরিকল্পনা বাস্তবায়নে ওরিয়েন্টেশন",
-  "হাদি হত্যার প্রতিবাদ সমাবেশে শাহবাগে মানুষের ঢল",
   "প্রবাসীদের স্বার্থ সুরক্ষা ও অভিবাসন ব্যয় কমাতে কার্যকর পদক্ষেপের আহ্বান রাষ্ট্রপতির - MZamin",
   "পুরোনো চুক্তির বিশেষ বিধান বাতিলে সংসদের অনুমোদন - MZamin",
   "‘ঢাকা মহানগর দক্ষিণের কোথাও ঘাঁটি গড়লে আমার নেটওয়ার্কে ধরা পড়বেন’ - MZamin",
@@ -7767,7 +7772,10 @@
   "শিক্ষা প্রকৌশলের ৪ কর্মকর্তার বিরুদ্ধে মন্ত্রণালয় ও দুদকে অভিযোগ - MZamin",
   "উত্তর গোলার্ধে সোমবার থেকে শুরু শীতকাল, পুরো রমজান কাটবে শীতের মধ্যে - MZamin",
   "৪৪তম বিসিএস সাধারণ শিক্ষা অ্যাসোসিয়েশনের আহ্বায়ক জুয়েল, সদস্যসচিব নোমান - MZamin",
-  "মেডিকেল-ডেন্টালের ভর্তি পরীক্ষার ফল আজ, ঘোষণা বিকেল সাড়ে ৪টায় - MZamin"
+  "মেডিকেল-ডেন্টালের ভর্তি পরীক্ষার ফল আজ, ঘোষণা বিকেল সাড়ে ৪টায় - MZamin",
+  "সরকার পছন্দের কিংবা নিহত বিপক্ষের রাজনৈতিক দলের হলে কেন সমানভাবে নাড়া দেয় না - MZamin",
+  "যখন যেমন, তখন তেমন ব্যবস্থা নেয়া হবে - MZamin",
+  "চার বছরের জান্নাতি হারালো বাবাকে, স্বামীহারা অন্তঃসত্ত্বা নদী - MZamin"
  ],
  "seeded": [
   "dailysangram",
