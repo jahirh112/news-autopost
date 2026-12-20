@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66347",
-  "https://dailysangram.com/bangladesh/court/cmNtpZEwFvFrgZqj/",
-  "https://www.mzamin.com/article/66348",
-  "https://dailysangram.com/bangladesh/environment/Vu3Dom6YD83DMBiN/",
   "https://www.mzamin.com/article/66349",
   "https://www.mzamin.com/article/66350",
   "https://dailysangram.com/bangladesh/country-news/EcAcZJ2AUDWbWzfC/",
@@ -2999,7 +2995,11 @@
   "https://www.mzamin.com/article/72055",
   "https://dailysangram.com/bangladesh/politics/MaZeCgql8HMwIqe0/",
   "https://dailysangram.com/bangladesh/politics/hUoLIaxKa07pKhko/",
-  "https://dailysangram.com/bangladesh/politics/uVFcWymFhXuKijgF/"
+  "https://dailysangram.com/bangladesh/politics/uVFcWymFhXuKijgF/",
+  "https://dailysangram.com/bangladesh/crime/Koin7qiwCHLlHt0O/",
+  "https://dailysangram.com/bangladesh/politics/g6DZbqz6WZHjQBdQ/",
+  "https://dailysangram.com/bangladesh/politics/EftbFAkSgzSCNtu8/",
+  "https://dailysangram.com/bangladesh/politics/YwSglo5Sw7cXW9eG/"
  ],
  "posts": [
   {
@@ -7517,10 +7517,13 @@
   {
    "url": "https://www.mzamin.com/article/72055",
    "time": "2026-12-20T12:31:22.908214+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/Koin7qiwCHLlHt0O/",
+   "time": "2026-12-20T12:41:01.038715+00:00"
   }
  ],
  "titles": [
-  "প্রেসিডেন্টের হাত থেকে সিআইপি সম্মাননা নিলেন ব্যবসায়ী সাহেদ - MZamin",
   "৬১ কোটি টাকা লোকসানের বোঝা নিয়ে জয়পুরহাট চিনিকলে আখ মাড়াই শুরু",
   "নতুন জলবায়ু তহবিলের ৮ কোটি ৩৬ লাখ ডলার পাবে কোন পাঁচ দেশ - MZamin",
   "ভারতের কাছে হেরে বিদায় নিলো বাংলাদেশ - MZamin",
@@ -7819,7 +7822,8 @@
   "সৌদি আরবে এক সপ্তাহে ৮ হাজারের বেশি প্রবাসী গ্রেফতার",
   "একে অপরের কূটনীতিককে তলব করল পাকিস্তান ও ভারত - MZamin",
   "জানুয়ারিতে সংখ্যাগরিষ্ঠতা হারানোর আগে ট্রাম্পের মনোনীত শতাধিক ব্যক্তিকে অনুমোদন দিল সিনেট - MZamin",
-  "২৬শে মার্চের মধ্যে ‘ই-বাংলাদেশ পার্লামেন্ট প্রকল্প’ চালু - MZamin"
+  "২৬শে মার্চের মধ্যে ‘ই-বাংলাদেশ পার্লামেন্ট প্রকল্প’ চালু - MZamin",
+  "২ কোটি টাকা চাঁদা দাবি, খুলনায় সেভেন রিংস কারখানায় গুলি"
  ],
  "seeded": [
   "dailysangram",
