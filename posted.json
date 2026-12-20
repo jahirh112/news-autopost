@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66369",
-  "https://www.mzamin.com/article/66371",
-  "https://www.mzamin.com/article/66372",
-  "https://dailysangram.com/bangladesh/accidents/0RGedRTYkfi1aCvk/",
   "https://www.mzamin.com/article/66374",
   "https://www.mzamin.com/article/66373",
   "https://dailysangram.com/bangladesh/country-news/Y6NFNQUQgqF8ij0k/",
@@ -2999,21 +2995,13 @@
   "https://www.mzamin.com/article/72305",
   "https://www.mzamin.com/article/72304",
   "https://www.mzamin.com/article/72327",
-  "https://www.mzamin.com/article/72355"
+  "https://www.mzamin.com/article/72355",
+  "https://dailysangram.com/bangladesh/national/I87xcS5JroTgh7sJ/",
+  "https://dailysangram.com/bangladesh/country-news/L2I7GHkIQMu1jMsS/",
+  "https://dailysangram.com/bangladesh/court/5J7BbbITbAPXZ6dZ/",
+  "https://dailysangram.com/bangladesh/crime/17maCVX8MLlxP4TI/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/power-energy/teSui9BsS9AdrAQF/",
-   "time": "2026-12-13T16:20:42.058620+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/mUdzB7I3NdiLMyop/",
-   "time": "2026-12-13T16:20:55.632098+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/wNVDEbWchCHoTrhL/",
-   "time": "2026-12-13T16:21:07.192229+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70123",
    "time": "2026-12-13T17:00:48.941103+00:00"
@@ -7473,12 +7461,21 @@
   {
    "url": "https://www.mzamin.com/article/72355",
    "time": "2026-12-20T16:10:40.173348+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/I87xcS5JroTgh7sJ/",
+   "time": "2026-12-20T16:21:01.655338+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/L2I7GHkIQMu1jMsS/",
+   "time": "2026-12-20T16:21:13.322859+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/5J7BbbITbAPXZ6dZ/",
+   "time": "2026-12-20T16:21:24.799128+00:00"
   }
  ],
  "titles": [
-  "খালেদা জিয়া সাহস ও গণতন্ত্রের প্রতীক: রিজভী - MZamin",
-  "চাঁদপুরে ‘ভুয়া আদালত’ বসিয়ে বিচারক সেজে প্রতারণা, গ্রেপ্তার ২ - MZamin",
-  "ব্রাদার্সকে গোল বন্যায় ভাসিয়ে শীর্ষে কিংস - MZamin",
   "সাংবাদিকদের কারাবন্দি করার দিক থেকে এশিয়া আর বিশ্বে শীর্ষে নেই - MZamin",
   "বিমানকর্মীর জুতায় মিললো সাড়ে সাত কোটি টাকার সোনা - MZamin",
   "পুলিশের জালে ভুয়া সেনা কর্মকর্তা গ্রেপ্তার - MZamin",
@@ -7775,7 +7772,10 @@
   "বেসরকারি উদ্যোক্তাদের সঙ্গে যৌথভাবে নিত্যপণ্য আমদানি করবে টিসিবি - MZamin",
   "রমজানে বাজার নিয়ন্ত্রণে থাকবে ৩ মনিটরিং টিম - MZamin",
   "বিজিবিতে থাকা সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দিয়ে প্রজ্ঞাপন - MZamin",
-  "৬২ লাখ পাউন্ড ব্যয়ে নির্মিত লন্ডনের স্টেপনি শাহজালাল মসজিদের উদ্বোধন - MZamin"
+  "৬২ লাখ পাউন্ড ব্যয়ে নির্মিত লন্ডনের স্টেপনি শাহজালাল মসজিদের উদ্বোধন - MZamin",
+  "ঢাকা-দিল্লীর নতুন কূটনৈতিক তৎপরতা",
+  "ফ্যাসিবাদের অপতৎপরতা রুখতে জনগণকে ঐক্যবদ্ধ থাকার আহ্বান",
+  "চিত্রনায়িকা মাহিয়া মাহি গ্রেফতার"
  ],
  "seeded": [
   "dailysangram",
