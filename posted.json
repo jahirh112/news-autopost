@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66083",
   "https://www.mzamin.com/article/66082",
   "https://www.mzamin.com/article/66081",
   "https://www.mzamin.com/article/66080",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72037",
   "https://dailysangram.com/bangladesh/court/zRLOWAKA5FtPKsTH/",
   "https://dailysangram.com/bangladesh/crime/G7M7Lko9jCIwBQaf/",
-  "https://dailysangram.com/bangladesh/politics/fhfEa2p55xta4onu/"
+  "https://dailysangram.com/bangladesh/politics/fhfEa2p55xta4onu/",
+  "https://dailysangram.com/bangladesh/education-campus/yRWPdPElcXbfynjv/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69793",
-   "time": "2026-12-13T10:10:35.799581+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/w8AIBG1Cw5ErFVWz/",
    "time": "2026-12-13T10:40:41.492177+00:00"
@@ -7477,10 +7473,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/G7M7Lko9jCIwBQaf/",
    "time": "2026-12-20T10:01:27.680476+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/yRWPdPElcXbfynjv/",
+   "time": "2026-12-20T10:10:43.546617+00:00"
   }
  ],
  "titles": [
-  "গজারিয়া উপজেলা কিন্ডারগার্টেন এসোসিয়েশনের বৃত্তি পরীক্ষা অনুষ্ঠিত",
   "সাকিবকে বিদেশি ফ্র্যাঞ্চাইজি লীগে এনওসি না দেয়ার নির্দেশ সরকারের - MZamin",
   "ঝিনাইদহে আন্তর্জাতিক অভিবাসী ও জাতীয় প্রবাসী দিবস উদযাপন",
   "শহীদ শরিফ ওসমান বিন হাদির কবর জিয়ারত করলেন জামায়াত নেতৃবৃন্দ",
@@ -7779,7 +7778,8 @@
   "গোপালগঞ্জ এড়িয়ে চলছে দক্ষিণ-পশ্চিমাঞ্চলের গণপরিবহন",
   "অ্যাডিলেড টেস্ট জিততে রেকর্ড গড়তে হবে অস্ট্রেলিয়াকে - MZamin",
   "জুডিসিয়াল সার্ভিস অ্যাসোসিয়েশনের ফল প্রকাশ নিয়ে যা জানা গেলো",
-  "জিএমপির সতর্কতায় নাশকতার পরিকল্পনা নস্যাৎ, গ্যারেজে মিলল ২৭ কেজি বিস্ফোরক, গ্রেপ্তার ২"
+  "জিএমপির সতর্কতায় নাশকতার পরিকল্পনা নস্যাৎ, গ্যারেজে মিলল ২৭ কেজি বিস্ফোরক, গ্রেপ্তার ২",
+  "এক হাজার অনগ্রসর কলেজে আইসিটি সুবিধা দেবে জাতীয় বিশ্ববিদ্যালয়"
  ],
  "seeded": [
   "dailysangram",
