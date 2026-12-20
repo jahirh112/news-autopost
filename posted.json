@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66349",
-  "https://www.mzamin.com/article/66350",
-  "https://dailysangram.com/bangladesh/country-news/EcAcZJ2AUDWbWzfC/",
-  "https://dailysangram.com/bangladesh/country-news/Lfsa3Gk2K4KBHesE/",
-  "https://dailysangram.com/bangladesh/capital/Xuy6oYBKixUq4trc/",
   "https://www.mzamin.com/article/66351",
   "https://dailysangram.com/bangladesh/capital/SjJvyXHrEsj50NsL/",
   "https://www.mzamin.com/article/66352",
@@ -2999,13 +2994,14 @@
   "https://dailysangram.com/bangladesh/crime/Koin7qiwCHLlHt0O/",
   "https://dailysangram.com/bangladesh/politics/g6DZbqz6WZHjQBdQ/",
   "https://dailysangram.com/bangladesh/politics/EftbFAkSgzSCNtu8/",
-  "https://dailysangram.com/bangladesh/politics/YwSglo5Sw7cXW9eG/"
+  "https://dailysangram.com/bangladesh/politics/YwSglo5Sw7cXW9eG/",
+  "https://dailysangram.com/international/BL2DvxHXHCTrLn8F/",
+  "https://www.mzamin.com/article/72058",
+  "https://www.mzamin.com/article/72057",
+  "https://dailysangram.com/bangladesh/environment/Vu3Dom6YD83DMBiN/",
+  "https://dailysangram.com/bangladesh/politics/lBNC2P0fhhA1EH0G/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69808",
-   "time": "2026-12-13T12:50:43.724847+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69809",
    "time": "2026-12-13T13:00:49.084842+00:00"
@@ -7521,13 +7517,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/Koin7qiwCHLlHt0O/",
    "time": "2026-12-20T12:41:01.038715+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/BL2DvxHXHCTrLn8F/",
+   "time": "2026-12-20T12:50:55.255107+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72058",
+   "time": "2026-12-20T12:51:09.160655+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72057",
+   "time": "2026-12-20T12:51:20.910998+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/environment/Vu3Dom6YD83DMBiN/",
+   "time": "2026-12-20T12:51:34.058747+00:00"
   }
  ],
  "titles": [
-  "৬১ কোটি টাকা লোকসানের বোঝা নিয়ে জয়পুরহাট চিনিকলে আখ মাড়াই শুরু",
-  "নতুন জলবায়ু তহবিলের ৮ কোটি ৩৬ লাখ ডলার পাবে কোন পাঁচ দেশ - MZamin",
-  "ভারতের কাছে হেরে বিদায় নিলো বাংলাদেশ - MZamin",
-  "‌‌মতলব উত্তরে ৩ নং সাদুল্লাপুর ইউনিয়নের চেয়ারম্যান পদপ্রার্থী ডা. নাজমুলের উদ্যোগে কম্বল বিতরণ",
   "পিয়াসের হত‍্যাকারীদের ফাঁসির দাবিতে ভূরুঙ্গামারীতে মানববন্ধন অনুষ্ঠিত",
   "নৌ-পুলিশ ফাঁড়ি ও বিজিবির হয়রানির প্রতিবাদে শ্যামনগরে মানববন্ধন",
   "ঝিনাইদহে আখের দাম বাড়ায় চাষে ফিরছেন কৃষক",
@@ -7823,7 +7831,11 @@
   "একে অপরের কূটনীতিককে তলব করল পাকিস্তান ও ভারত - MZamin",
   "জানুয়ারিতে সংখ্যাগরিষ্ঠতা হারানোর আগে ট্রাম্পের মনোনীত শতাধিক ব্যক্তিকে অনুমোদন দিল সিনেট - MZamin",
   "২৬শে মার্চের মধ্যে ‘ই-বাংলাদেশ পার্লামেন্ট প্রকল্প’ চালু - MZamin",
-  "২ কোটি টাকা চাঁদা দাবি, খুলনায় সেভেন রিংস কারখানায় গুলি"
+  "২ কোটি টাকা চাঁদা দাবি, খুলনায় সেভেন রিংস কারখানায় গুলি",
+  "থাইল্যান্ডের জনমানবশূন্য দ্বীপে বাংলাদেশ-মিয়ানমারের ১২০ অভিবাসী",
+  "ফিক্সিং কাণ্ডে বড় অ্যাকশনে বাফুফে! জানুয়ারিতেই শাস্তি, তালিকায় নতুন ১০ ম্যাচ - MZamin",
+  "ডি থ্রি’র অনুশীলনে নাহিদ রানা, মাঠে ফেরা নিয়ে যা জানা গেল - MZamin",
+  "বঙ্গোপসাগরে লঘুচাপ, ৩ বিভাগে বাড়তে পারে শীত"
  ],
  "seeded": [
   "dailysangram",
