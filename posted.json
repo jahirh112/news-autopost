@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/1VlySIycPeW0I29l/",
-  "https://dailysangram.com/bangladesh/crime/3JRxO6mFgWbrJGnq/",
-  "https://www.mzamin.com/article/66719",
-  "https://www.mzamin.com/article/66706",
-  "https://www.mzamin.com/article/66707",
-  "https://www.mzamin.com/article/66720",
-  "https://www.mzamin.com/article/66663",
   "https://www.mzamin.com/article/66683",
   "https://www.mzamin.com/article/66677",
   "https://www.mzamin.com/article/66662",
@@ -2999,17 +2992,16 @@
   "https://www.mzamin.com/article/72089",
   "https://www.mzamin.com/article/72088",
   "https://www.mzamin.com/article/72099",
-  "https://www.mzamin.com/article/72098"
+  "https://www.mzamin.com/article/72098",
+  "https://www.mzamin.com/article/72087",
+  "https://www.mzamin.com/article/72086",
+  "https://www.mzamin.com/article/72363",
+  "https://www.mzamin.com/article/72360",
+  "https://www.mzamin.com/article/72359",
+  "https://www.mzamin.com/article/72362",
+  "https://www.mzamin.com/article/72361"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69835",
-   "time": "2026-12-13T18:32:25.308537+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70119",
-   "time": "2026-12-13T18:40:36.088106+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/3iyfJ5Rmy8Fz/",
    "time": "2026-12-14T02:30:46.612919+00:00"
@@ -7497,14 +7489,29 @@
   {
    "url": "https://www.mzamin.com/article/72088",
    "time": "2026-12-20T18:32:10.617932+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72087",
+   "time": "2026-12-20T18:40:43.930443+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72086",
+   "time": "2026-12-20T18:40:55.769653+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72363",
+   "time": "2026-12-20T18:41:05.755298+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72360",
+   "time": "2026-12-20T18:41:17.777925+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72359",
+   "time": "2026-12-20T18:41:28.454159+00:00"
   }
  ],
  "titles": [
-  "কৃত্রিম বুদ্ধিমত্তা কীভাবে গ্লোবাল সাউথে শোষণের নতুন দুয়ার খুলছে - MZamin",
-  "কিউবায় সামরিক অভিযানের পরিকল্পনা যুক্তরাষ্ট্রের, পেন্টাগনের গোপন বৈঠক - MZamin",
-  "প্রধানমন্ত্রী কি জানেন, সোহেলরা আজ কোথায়? - MZamin",
-  "‘আদালতপাড়ায় ঘোরে ভুয়া আইনজীবী, প্রতারিত মানুষ - MZamin",
-  "মানিকগঞ্জে বাসে অগ্নিসংযোগ, রাতে একের পর এক ককটেল বিস্ফোরণ-মশাল মিছিল - MZamin",
   "মাস্ক পরে মোটরসাইকেলে এসে কক্সবাজার ডিসি কার্যালয় ও নির্বাচন অফিসে ককটেল বিস্ফোরণ - MZamin",
   "শীতে কাঁপছে চাঁপাইনবাবগঞ্জ, তাপমাত্রা ১১ ডিগ্রি",
   "ময়মনসিংহে ‘জয় বাংলা’ স্লোগান দিয়ে পুলিশের গাড়িতে অগ্নিসংযোগ - MZamin",
@@ -7799,7 +7806,12 @@
   "খুলনায় দুর্বৃত্তদের গুলিতে সিমেন্ট ফ্যাক্টরির নিরাপত্তারক্ষী গুলিবিদ্ধ - MZamin",
   "২০ টাকার কাপড়ের বাজার - MZamin",
   "কমলনগরে বিএনপি নেতার ভাগিনা পরিচয়ে জমি দখল - MZamin",
-  "কাঠের পুল ভেঙে কয়েক গ্রামের যোগাযোগ বিচ্ছিন্ন যোগাযোগ বিচ্ছিন্ন - MZamin"
+  "কাঠের পুল ভেঙে কয়েক গ্রামের যোগাযোগ বিচ্ছিন্ন যোগাযোগ বিচ্ছিন্ন - MZamin",
+  "নিয়ামতপুরে পাকা রাস্তা নির্মাণে অনিয়মের অভিযোগ - MZamin",
+  "গাজীপুরে হাত বোমার সরঞ্জাম ও বিস্ফোরক উদ্ধার, গ্রেপ্তার ২ - MZamin",
+  "ব্যাংকে সাইবার হামলা, অর্থ উধাও, কয়েকটির ডিজিটাল সেবা বন্ধ - MZamin",
+  "এখন থেকে যেকোনো সহিংসতা কঠোর হস্তে দমন করা হবে - MZamin",
+  "নির্বাচন বাতিলের মতো পরিস্থিতি তৈরি হয়নি - MZamin"
  ],
  "seeded": [
   "dailysangram",
