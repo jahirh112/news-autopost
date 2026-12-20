@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66288",
   "https://www.mzamin.com/article/66285",
   "https://www.mzamin.com/article/66318",
   "https://www.mzamin.com/article/66297",
@@ -2999,29 +2998,10 @@
   "https://dailysangram.com/economy/banking-insurance/JERtPRFR25Ey/",
   "https://dailysangram.com/bangladesh/country-news/N6i4W8LkIIrN/",
   "https://dailysangram.com/bangladesh/country-news/o7VGb9BBSML0/",
-  "https://dailysangram.com/bangladesh/country-news/uoNZbKQRCo9p/"
+  "https://dailysangram.com/bangladesh/country-news/uoNZbKQRCo9p/",
+  "https://dailysangram.com/bangladesh/country-news/lQJLMz1Y0riW/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69775",
-   "time": "2026-12-13T07:51:11.680737+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/3NREnvXExWqH/",
-   "time": "2026-12-13T07:51:23.627502+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/mVmdbn8Zcx8P/",
-   "time": "2026-12-13T07:51:40.824726+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69777",
-   "time": "2026-12-13T08:00:45.767068+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69776",
-   "time": "2026-12-13T08:00:58.733986+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/7wkQ9L17O2sd/",
    "time": "2026-12-13T08:10:40.585332+00:00"
@@ -7465,10 +7445,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/o7VGb9BBSML0/",
    "time": "2026-12-20T07:50:56.859095+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/lQJLMz1Y0riW/",
+   "time": "2026-12-20T08:00:57.647196+00:00"
   }
  ],
  "titles": [
-  "শ্যামপুরে স্টিল মিলে মেশিন বিস্ফোরণে দগ্ধ ৫ - MZamin",
   "ওয়াশিংটন ডিসির বাংলাদেশ দূতাবাসে বিজয় দিবস উদযাপন - MZamin",
   "হাঙ্গেরির দাবাড়ু যুবতীর সঙ্গে গুকেশের ছবি ঘিরে তোলপাড় - MZamin",
   "রাজধানীতে ২৪ ঘণ্টায় গ্রেপ্তার ৪৭৭ - MZamin",
@@ -7767,7 +7750,8 @@
   "আ.লীগ অত্যাধুনিক অস্ত্র দিয়ে নিরাপত্তা বাহিনীর ওপর হামলা করেছে",
   "বন্ধ হয়ে যাচ্ছে পদ্মা ব্যাংক",
   "পৌষের শীতেও পানিবন্দি জীবন পাটকেলপোতায় জলাবদ্ধতার করুণ ছবি",
-  "পটুয়াখালীতে জামায়াতের সমাবেশ ও বিক্ষোভ মিছিল"
+  "পটুয়াখালীতে জামায়াতের সমাবেশ ও বিক্ষোভ মিছিল",
+  "টাঙ্গাইলে জামায়াতের বিক্ষোভ মিছিল"
  ],
  "seeded": [
   "dailysangram",
