@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/ZJQX2oZnl6sU/",
-  "https://www.mzamin.com/article/66376",
-  "https://www.mzamin.com/article/66377",
-  "https://www.mzamin.com/article/66378",
-  "https://www.mzamin.com/article/66379",
   "https://www.mzamin.com/article/66380",
   "https://www.mzamin.com/article/66381",
   "https://www.mzamin.com/article/66382",
@@ -2999,7 +2994,12 @@
   "https://dailysangram.com/bangladesh/national/EFVJYonXldmZ7wyw/",
   "https://dailysangram.com/bangladesh/politics/5c6TDl7fChTdI3gW/",
   "https://dailysangram.com/bangladesh/country-news/JNob0mm0cFmyqZi5/",
-  "https://dailysangram.com/bangladesh/capital/TXMwEYLuymeCqSIN/"
+  "https://dailysangram.com/bangladesh/capital/TXMwEYLuymeCqSIN/",
+  "https://dailysangram.com/bangladesh/capital/fEhpWVINv7DMKqtM/",
+  "https://dailysangram.com/bangladesh/politics/iSUHIOXm4QxhM53N/",
+  "https://dailysangram.com/bangladesh/politics/FuyZTKBKENy1ymq3/",
+  "https://dailysangram.com/bangladesh/country-news/TTzz5obuir5vxFVk/",
+  "https://dailysangram.com/bangladesh/capital/QC6qt6Pc8EeV1QXT/"
  ],
  "posts": [
   {
@@ -7481,10 +7481,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/environment/mYczLYyxWXeU5uwH/",
    "time": "2026-12-20T16:31:08.654222+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/fEhpWVINv7DMKqtM/",
+   "time": "2026-12-20T16:51:46.421598+00:00"
   }
  ],
  "titles": [
-  "পুলিশের জালে ভুয়া সেনা কর্মকর্তা গ্রেপ্তার - MZamin",
   "বিসিবি’র গঠনতন্ত্রে কী আছে? - MZamin",
   "আয়কর রিটার্ন একবার অডিট হলে পরের ৩ বছর ছাড় - MZamin",
   "খেজুরের রস-গুড়ের মৌসুম ঘিরে ব্যস্ত গাছিরা - MZamin",
@@ -7783,7 +7786,8 @@
   "ফ্যাসিবাদের অপতৎপরতা রুখতে জনগণকে ঐক্যবদ্ধ থাকার আহ্বান",
   "চিত্রনায়িকা মাহিয়া মাহি গ্রেফতার",
   "৭০ শতাংশ মানুষের রায় উপেক্ষা করলে কাউকে ক্ষমতায় থাকতে দেওয়া হবে না",
-  "রাজশাহীতে তাপমাত্রা ৮.২ ডিগ্রি কনকনে ঠাণ্ডায় বিপর্যস্ত জনজীবন"
+  "রাজশাহীতে তাপমাত্রা ৮.২ ডিগ্রি কনকনে ঠাণ্ডায় বিপর্যস্ত জনজীবন",
+  "ওষুধের অস্বাভাবিক দাম বৃদ্ধি পদক্ষেপ নেই সরকারের"
  ],
  "seeded": [
   "dailysangram",
