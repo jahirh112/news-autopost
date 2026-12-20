@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66344",
-  "https://dailysangram.com/bangladesh/national/KjRaG2QWq6w3KSkZ/",
-  "https://dailysangram.com/bangladesh/politics/YRLqDgJzrMvVcUpa/",
-  "https://dailysangram.com/bangladesh/politics/Gv7jzt05yWuRMlUN/",
-  "https://www.mzamin.com/article/66345",
-  "https://www.mzamin.com/article/66346",
-  "https://dailysangram.com/bangladesh/education-campus/nozyLLIPgIfBEC43/",
   "https://www.mzamin.com/article/66347",
   "https://dailysangram.com/bangladesh/court/cmNtpZEwFvFrgZqj/",
   "https://www.mzamin.com/article/66348",
@@ -2999,21 +2992,16 @@
   "https://dailysangram.com/bangladesh/education-campus/EJC8HCCjPs3GbqJa/",
   "https://www.mzamin.com/article/72053",
   "https://dailysangram.com/bangladesh/politics/rNUqDtlaajCSnd7U/",
-  "https://dailysangram.com/bangladesh/politics/r6e3Gt2fkNrYLm95/"
+  "https://dailysangram.com/bangladesh/politics/r6e3Gt2fkNrYLm95/",
+  "https://dailysangram.com/international/O4vBjDRLfXSu1VMk/",
+  "https://www.mzamin.com/article/72056",
+  "https://www.mzamin.com/article/72054",
+  "https://www.mzamin.com/article/72055",
+  "https://dailysangram.com/bangladesh/politics/MaZeCgql8HMwIqe0/",
+  "https://dailysangram.com/bangladesh/politics/hUoLIaxKa07pKhko/",
+  "https://dailysangram.com/bangladesh/politics/uVFcWymFhXuKijgF/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69803",
-   "time": "2026-12-13T12:20:54.067355+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69807",
-   "time": "2026-12-13T12:30:38.078887+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69806",
-   "time": "2026-12-13T12:30:50.806890+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69808",
    "time": "2026-12-13T12:50:43.724847+00:00"
@@ -7513,13 +7501,25 @@
   {
    "url": "https://www.mzamin.com/article/72053",
    "time": "2026-12-20T12:20:48.124885+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/O4vBjDRLfXSu1VMk/",
+   "time": "2026-12-20T12:30:50.336141+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72056",
+   "time": "2026-12-20T12:31:01.894707+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72054",
+   "time": "2026-12-20T12:31:11.195474+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72055",
+   "time": "2026-12-20T12:31:22.908214+00:00"
   }
  ],
  "titles": [
-  "৪২ মরদেহের খোঁজ মিলেছে, এখনও নিখোঁজ অনেকে - MZamin",
-  "২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন তারেক রহমান, মোদির কাছে প্রস্তাব পাঠাল ঢাকা - MZamin",
-  "আসাফউদ্দৌল্লাহ আর নেই - MZamin",
-  "নভেম্বর মাসে সীমান্তে বিজিবির অভিযানে ২০০ কোটি টাকার পণ্য জব্দ",
   "প্রেসিডেন্টের হাত থেকে সিআইপি সম্মাননা নিলেন ব্যবসায়ী সাহেদ - MZamin",
   "৬১ কোটি টাকা লোকসানের বোঝা নিয়ে জয়পুরহাট চিনিকলে আখ মাড়াই শুরু",
   "নতুন জলবায়ু তহবিলের ৮ কোটি ৩৬ লাখ ডলার পাবে কোন পাঁচ দেশ - MZamin",
@@ -7815,7 +7815,11 @@
   "ইইউ, যুক্তরাষ্ট্র ও কানাডায় শুল্কমুক্ত সুবিধা পাচ্ছে ভারত",
   "গুরুদাসপুরে প্রবীণ সাংবাদিক ও শিক্ষক মো. জাকির হোসেনের ইন্তেকাল",
   "মুখস্থনির্ভর শিক্ষা থেকে ব্যবহারিক প্রযুক্তি দক্ষতায় জোর দিচ্ছে জাতীয় বিশ্ববিদ্যালয়",
-  "৯০ শতাংশ সংস্কার বাস্তবায়ন পর্যায়ে আটকে যায়: রেহমান সোবহান - MZamin"
+  "৯০ শতাংশ সংস্কার বাস্তবায়ন পর্যায়ে আটকে যায়: রেহমান সোবহান - MZamin",
+  "সৌদি আরবে এক সপ্তাহে ৮ হাজারের বেশি প্রবাসী গ্রেফতার",
+  "একে অপরের কূটনীতিককে তলব করল পাকিস্তান ও ভারত - MZamin",
+  "জানুয়ারিতে সংখ্যাগরিষ্ঠতা হারানোর আগে ট্রাম্পের মনোনীত শতাধিক ব্যক্তিকে অনুমোদন দিল সিনেট - MZamin",
+  "২৬শে মার্চের মধ্যে ‘ই-বাংলাদেশ পার্লামেন্ট প্রকল্প’ চালু - MZamin"
  ],
  "seeded": [
   "dailysangram",
