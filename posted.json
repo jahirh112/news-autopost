@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66333",
-  "https://www.mzamin.com/article/66338",
-  "https://www.mzamin.com/article/66337",
   "https://www.mzamin.com/article/66336",
   "https://www.mzamin.com/article/66334",
   "https://www.mzamin.com/article/66339",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/72049",
   "https://www.mzamin.com/article/72047",
   "https://www.mzamin.com/article/72046",
-  "https://www.mzamin.com/article/72048"
+  "https://www.mzamin.com/article/72048",
+  "https://www.mzamin.com/article/72050",
+  "https://www.mzamin.com/article/72051",
+  "https://www.mzamin.com/article/72052"
  ],
  "posts": [
   {
@@ -7505,11 +7505,17 @@
   {
    "url": "https://www.mzamin.com/article/72046",
    "time": "2026-12-20T11:31:09.616454+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72050",
+   "time": "2026-12-20T11:40:50.120556+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72051",
+   "time": "2026-12-20T11:41:02.013289+00:00"
   }
  ],
  "titles": [
-  "আইইউবিএটিতে চলছে আন্তর্জাতিক প্রোগ্রামিং প্রতিযোগিতা - MZamin",
-  "সন্তানদের শিক্ষা থেকে বাড়িভাড়া— ফিফার অর্থে সবই চেয়েছিলেন ইনফান্তিনো! - MZamin",
   "এই সরকার হাদি হত্যার বিচার না করলে জনগণ সরকারের বিচার করবে: বিরোধীদলীয় নেতা",
   "স্বাধীনতার ৫৫ বছরেও বদলায়নি প্রবাসীদের ভাগ্য - MZamin",
   "এবিজি মিডিয়া কাপের প্রথম শিরোপা চ্যানেল আইয়ের - MZamin",
@@ -7807,7 +7813,9 @@
   "মাহিয়া মাহি আটক - MZamin",
   "নারায়ণগঞ্জ ক্লাবের সভাপতি জুয়েল - MZamin",
   "হেডকে পিএসএলে পেতে ১৮০ কোটি টাকার প্রস্তাব মুলতানের - MZamin",
-  "গোপালগঞ্জকে ভারতের ছিটমহল বানানোর চেষ্টা চলছে: রিজভী - MZamin"
+  "গোপালগঞ্জকে ভারতের ছিটমহল বানানোর চেষ্টা চলছে: রিজভী - MZamin",
+  "ক্রীড়া সংগঠক তৌসিফুল ইসলামের মায়ের ইন্তেকাল - MZamin",
+  "এটিজেএফবি’র সভাপতি তানজিম ও সাধারন সম্পাদক বাতেন - MZamin"
  ],
  "seeded": [
   "dailysangram",
