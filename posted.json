@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66082",
-  "https://www.mzamin.com/article/66081",
-  "https://www.mzamin.com/article/66080",
   "https://www.mzamin.com/article/66079",
   "https://www.mzamin.com/article/66078",
   "https://www.mzamin.com/article/66077",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/bangladesh/court/zRLOWAKA5FtPKsTH/",
   "https://dailysangram.com/bangladesh/crime/G7M7Lko9jCIwBQaf/",
   "https://dailysangram.com/bangladesh/politics/fhfEa2p55xta4onu/",
-  "https://dailysangram.com/bangladesh/education-campus/yRWPdPElcXbfynjv/"
+  "https://dailysangram.com/bangladesh/education-campus/yRWPdPElcXbfynjv/",
+  "https://dailysangram.com/bangladesh/education-campus/bGTaVzB9Kf5EmmD8/",
+  "https://dailysangram.com/bangladesh/national/bFuoTEwhSunZCzYE/",
+  "https://www.mzamin.com/article/72038"
  ],
  "posts": [
   {
@@ -7477,11 +7477,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/yRWPdPElcXbfynjv/",
    "time": "2026-12-20T10:10:43.546617+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/bGTaVzB9Kf5EmmD8/",
+   "time": "2026-12-20T10:20:43.412186+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/bFuoTEwhSunZCzYE/",
+   "time": "2026-12-20T10:20:54.730290+00:00"
   }
  ],
  "titles": [
-  "সাকিবকে বিদেশি ফ্র্যাঞ্চাইজি লীগে এনওসি না দেয়ার নির্দেশ সরকারের - MZamin",
-  "ঝিনাইদহে আন্তর্জাতিক অভিবাসী ও জাতীয় প্রবাসী দিবস উদযাপন",
   "শহীদ শরিফ ওসমান বিন হাদির কবর জিয়ারত করলেন জামায়াত নেতৃবৃন্দ",
   "ফুলপুরে বৃদ্ধকে মারধরের ঘটনায় ইজারাদার গ্রেফতার - MZamin",
   "সিটির মুখোমুখি এভারটন, লিভারপুলের প্রতিপক্ষ প্যালেস - MZamin",
@@ -7779,7 +7785,9 @@
   "অ্যাডিলেড টেস্ট জিততে রেকর্ড গড়তে হবে অস্ট্রেলিয়াকে - MZamin",
   "জুডিসিয়াল সার্ভিস অ্যাসোসিয়েশনের ফল প্রকাশ নিয়ে যা জানা গেলো",
   "জিএমপির সতর্কতায় নাশকতার পরিকল্পনা নস্যাৎ, গ্যারেজে মিলল ২৭ কেজি বিস্ফোরক, গ্রেপ্তার ২",
-  "এক হাজার অনগ্রসর কলেজে আইসিটি সুবিধা দেবে জাতীয় বিশ্ববিদ্যালয়"
+  "এক হাজার অনগ্রসর কলেজে আইসিটি সুবিধা দেবে জাতীয় বিশ্ববিদ্যালয়",
+  "বিশ্বের পাঁচ তরুণ গবেষকের একজন ঢাবি শিক্ষার্থী ইতু, পেলেন মর্যাদাপূর্ণ এজিইউ ফেলোশিপ",
+  "স্থানীয় সরকার নির্বাচনকে অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির"
  ],
  "seeded": [
   "dailysangram",
