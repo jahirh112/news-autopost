@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66303",
-  "https://www.mzamin.com/article/66289",
-  "https://www.mzamin.com/article/66321",
   "https://www.mzamin.com/article/66288",
   "https://www.mzamin.com/article/66285",
   "https://www.mzamin.com/article/66318",
@@ -2999,17 +2996,12 @@
   "https://www.mzamin.com/article/72020",
   "https://www.mzamin.com/article/72021",
   "https://dailysangram.com/bangladesh/national/g7w99ZUDl9Be/",
-  "https://dailysangram.com/economy/banking-insurance/JERtPRFR25Ey/"
+  "https://dailysangram.com/economy/banking-insurance/JERtPRFR25Ey/",
+  "https://dailysangram.com/bangladesh/country-news/N6i4W8LkIIrN/",
+  "https://dailysangram.com/bangladesh/country-news/o7VGb9BBSML0/",
+  "https://dailysangram.com/bangladesh/country-news/uoNZbKQRCo9p/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/ksgsh3ONn6Tp/",
-   "time": "2026-12-13T07:50:47.624514+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69774",
-   "time": "2026-12-13T07:50:59.559088+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69775",
    "time": "2026-12-13T07:51:11.680737+00:00"
@@ -7465,11 +7457,17 @@
   {
    "url": "https://dailysangram.com/economy/banking-insurance/JERtPRFR25Ey/",
    "time": "2026-12-20T07:21:02.416545+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/N6i4W8LkIIrN/",
+   "time": "2026-12-20T07:50:46.126293+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/o7VGb9BBSML0/",
+   "time": "2026-12-20T07:50:56.859095+00:00"
   }
  ],
  "titles": [
-  "ঢাকায় তাপমাত্রা আরও কমেছে, আজ কেমন থাকবে আবহাওয়া - MZamin",
-  "এপস্টেইন বিল নিয়ে ট্রাম্পের ভেটো, বাতিল করল মার্কিন কংগ্রেস - MZamin",
   "শ্যামপুরে স্টিল মিলে মেশিন বিস্ফোরণে দগ্ধ ৫ - MZamin",
   "ওয়াশিংটন ডিসির বাংলাদেশ দূতাবাসে বিজয় দিবস উদযাপন - MZamin",
   "হাঙ্গেরির দাবাড়ু যুবতীর সঙ্গে গুকেশের ছবি ঘিরে তোলপাড় - MZamin",
@@ -7767,7 +7765,9 @@
   "কুমিল্লায় ছাত্রলীগের ৪৪ জনসহ আটক ১৭৪ - MZamin",
   "জাতিসংঘের অন্তর্বর্তী প্রধান নিয়োগে পেছনের রাজনীতি - MZamin",
   "আ.লীগ অত্যাধুনিক অস্ত্র দিয়ে নিরাপত্তা বাহিনীর ওপর হামলা করেছে",
-  "বন্ধ হয়ে যাচ্ছে পদ্মা ব্যাংক"
+  "বন্ধ হয়ে যাচ্ছে পদ্মা ব্যাংক",
+  "পৌষের শীতেও পানিবন্দি জীবন পাটকেলপোতায় জলাবদ্ধতার করুণ ছবি",
+  "পটুয়াখালীতে জামায়াতের সমাবেশ ও বিক্ষোভ মিছিল"
  ],
  "seeded": [
   "dailysangram",
