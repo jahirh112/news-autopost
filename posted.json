@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66092",
-  "https://www.mzamin.com/article/66089",
   "https://www.mzamin.com/article/66088",
   "https://www.mzamin.com/article/66085",
   "https://www.mzamin.com/article/66330",
@@ -2999,25 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/Jnk5oicDtmEM/",
   "https://www.mzamin.com/article/72026",
   "https://dailysangram.com/bangladesh/country-news/AHVdNSuFnpUc/",
-  "https://www.mzamin.com/article/72027"
+  "https://www.mzamin.com/article/72027",
+  "https://www.mzamin.com/article/72028",
+  "https://www.mzamin.com/article/72029"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69783",
-   "time": "2026-12-13T08:50:56.992443+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69782",
-   "time": "2026-12-13T08:51:10.588995+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69781",
-   "time": "2026-12-13T08:51:20.309452+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69784",
-   "time": "2026-12-13T09:01:01.116680+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69785",
    "time": "2026-12-13T09:20:36.343930+00:00"
@@ -7465,11 +7449,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/AHVdNSuFnpUc/",
    "time": "2026-12-20T08:50:42.107030+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72028",
+   "time": "2026-12-20T09:00:59.907284+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72029",
+   "time": "2026-12-20T09:01:13.112629+00:00"
   }
  ],
  "titles": [
-  "স্বর্ণা-আফিয়ার রেকর্ড জুটিও বাঁচাতে পারলো না বাংলাদেশকে - MZamin",
-  "যুক্তরাষ্ট্রে ২০৩০ ও ২০৩৪ বিশ্বকাপ সম্প্রচারের স্বত্ব নেটফ্লিক্সের - MZamin",
   "টানা তৃতীয়বার কুষ্টিয়ার সেরা রেমিট্যান্স যোদ্ধা খোকসার আনোয়ার খান",
   "শুধু এমপি বা মন্ত্রিত্ব নয়, দেশও ছাড়তে চেয়েছিলেন ইশরাক - MZamin",
   "কুষ্টিয়ায় বিএটির গুদামে পেট্রল বোমা নিক্ষেপ",
@@ -7767,7 +7757,9 @@
   "বাউবিতে পিডিটি পঞ্চম ও ষষ্ঠ ব্যাচের প্রশিক্ষণ সমাপ্ত, সনদ বিতরণ",
   "বিএসএফের গুলিতে পাকিস্তানি নাগরিক নিহত",
   "‘শুধু স্ট্রাইক বদলাতে চেয়েছি’, গিলের পাশে থেকে দায়িত্বশীল ইনিংসে কোহলি - MZamin",
-  "কেএনএফ প্রধান নাথান বম কোথায় আছেন, মিলল নতুন তথ্য"
+  "কেএনএফ প্রধান নাথান বম কোথায় আছেন, মিলল নতুন তথ্য",
+  "লিভারপুলের জয়, ক্ষোভে ফুঁসছেন টটেনহ্যাম কোচ - MZamin",
+  "শিক্ষা প্রকৌশলের ৪ কর্মকর্তার বিরুদ্ধে মন্ত্রণালয় ও দুদকে অভিযোগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
