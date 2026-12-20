@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66299",
-  "https://www.mzamin.com/article/66300",
-  "https://www.mzamin.com/article/66307",
   "https://www.mzamin.com/article/66317",
   "https://www.mzamin.com/article/66331",
   "https://dailysangram.com/bangladesh/national/tOoNcGMFyX1EBPae/",
@@ -2999,25 +2996,12 @@
   "https://www.mzamin.com/article/72004",
   "https://www.mzamin.com/article/72005",
   "https://www.mzamin.com/article/72006",
-  "https://www.mzamin.com/article/72007"
+  "https://www.mzamin.com/article/72007",
+  "https://dailysangram.com/bangladesh/national/ezt8BdiAaTF7/",
+  "https://dailysangram.com/bangladesh/country-news/19QEavuURQuJ/",
+  "https://dailysangram.com/bangladesh/mXtYVTkNk4fo/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/xexTk88iI6Kq/",
-   "time": "2026-12-13T04:30:48.428982+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69751",
-   "time": "2026-12-13T04:40:44.180070+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/moQEUIVEUPKa/",
-   "time": "2026-12-13T04:40:54.870379+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/E9YidJUfqQOp/",
-   "time": "2026-12-13T04:41:05.753836+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69752",
    "time": "2026-12-13T04:50:55.006177+00:00"
@@ -7525,12 +7509,21 @@
   {
    "url": "https://www.mzamin.com/article/72006",
    "time": "2026-12-20T04:10:39.437890+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/ezt8BdiAaTF7/",
+   "time": "2026-12-20T04:40:56.166295+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/19QEavuURQuJ/",
+   "time": "2026-12-20T04:41:07.919628+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/mXtYVTkNk4fo/",
+   "time": "2026-12-20T04:41:20.267927+00:00"
   }
  ],
  "titles": [
-  "রামগড় সীমান্তে অবৈধ অনুপ্রবেশের অভিযোগে আটককৃতদের নিজ এলাকায় ফেরত - MZamin",
-  "গ্রামীণ জনপদকে সম্ভাবনাময় অর্থনৈতিক অঞ্চলে পরিণত করতে হবে  --- রাষ্ট্রপতি",
-  "চট্টগ্রামের অচল ও ব্যয়বহুল তিন বিদ্যুৎকেন্দ্র বন্ধের দাবি",
   "ওষুধের অবৈধ মূল্যবৃদ্ধির সিদ্ধান্ত বাতিল করতে লিগ্যাল নোটিশ",
   "হাম ও ডেঙ্গুতে ছয়জনের মৃত্যু",
   "চুয়াডাঙ্গা ও কুড়িগ্রামে জেঁকে বসেছে শীত",
@@ -7827,7 +7820,10 @@
   "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের - MZamin",
   "ভারত-বাংলাদেশ সীমান্তে মেঘালয়ের পূর্ব খাসি’তে নৈশকালীন কারফিউ জারি - MZamin",
   "ইসরাইলে সরকারবিরোধী সহিংস বিক্ষোভ, আহত ২৯ পুলিশ কর্মকর্তা - MZamin",
-  "কী ঘটেছিল মুকসুদপুর ও রাজৈরে - MZamin"
+  "কী ঘটেছিল মুকসুদপুর ও রাজৈরে - MZamin",
+  "এনবিআর বাড়ির মালিকদের ওপর নজরদারি বাড়াচ্ছে",
+  "পঞ্চগড় তাপমাত্রা নামলো ৭.৯ ডিগ্রিতে",
+  "১১ জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন"
  ],
  "seeded": [
   "dailysangram",
