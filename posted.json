@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66336",
   "https://www.mzamin.com/article/66334",
   "https://www.mzamin.com/article/66339",
   "https://www.mzamin.com/article/66335",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/72048",
   "https://www.mzamin.com/article/72050",
   "https://www.mzamin.com/article/72051",
-  "https://www.mzamin.com/article/72052"
+  "https://www.mzamin.com/article/72052",
+  "https://dailysangram.com/bangladesh/capital/JRweuCPCKKBRzmBi/"
  ],
  "posts": [
   {
@@ -7513,10 +7513,13 @@
   {
    "url": "https://www.mzamin.com/article/72051",
    "time": "2026-12-20T11:41:02.013289+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/JRweuCPCKKBRzmBi/",
+   "time": "2026-12-20T11:51:01.289656+00:00"
   }
  ],
  "titles": [
-  "এই সরকার হাদি হত্যার বিচার না করলে জনগণ সরকারের বিচার করবে: বিরোধীদলীয় নেতা",
   "স্বাধীনতার ৫৫ বছরেও বদলায়নি প্রবাসীদের ভাগ্য - MZamin",
   "এবিজি মিডিয়া কাপের প্রথম শিরোপা চ্যানেল আইয়ের - MZamin",
   "মুক্তাগাছায় সাবিকুন্নাহার মুন্নী এমপির  দুটি রাস্তার সংস্কার ও উন্নয়নকাজ উদ্বোধন",
@@ -7815,7 +7818,8 @@
   "হেডকে পিএসএলে পেতে ১৮০ কোটি টাকার প্রস্তাব মুলতানের - MZamin",
   "গোপালগঞ্জকে ভারতের ছিটমহল বানানোর চেষ্টা চলছে: রিজভী - MZamin",
   "ক্রীড়া সংগঠক তৌসিফুল ইসলামের মায়ের ইন্তেকাল - MZamin",
-  "এটিজেএফবি’র সভাপতি তানজিম ও সাধারন সম্পাদক বাতেন - MZamin"
+  "এটিজেএফবি’র সভাপতি তানজিম ও সাধারন সম্পাদক বাতেন - MZamin",
+  "নিষিদ্ধ আ’লীগের মনোনয়নপ্রত্যাশী, বঙ্গবন্ধু সাংস্কৃতিক জোটের নেত্রী মাহিয়া মাহী গ্রেপ্তার"
  ],
  "seeded": [
   "dailysangram",
