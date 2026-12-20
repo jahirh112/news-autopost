@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66079",
-  "https://www.mzamin.com/article/66078",
   "https://www.mzamin.com/article/66077",
   "https://www.mzamin.com/article/66076",
   "https://dailysangram.com/bangladesh/court/GXvltArAVDIPIZQ4/",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/education-campus/yRWPdPElcXbfynjv/",
   "https://dailysangram.com/bangladesh/education-campus/bGTaVzB9Kf5EmmD8/",
   "https://dailysangram.com/bangladesh/national/bFuoTEwhSunZCzYE/",
-  "https://www.mzamin.com/article/72038"
+  "https://www.mzamin.com/article/72038",
+  "https://dailysangram.com/international/LBHHZDyn4viC5OBS/",
+  "https://www.mzamin.com/article/72039"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/w8AIBG1Cw5ErFVWz/",
-   "time": "2026-12-13T10:40:41.492177+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/FXZHnD1BgJM5aA7a/",
-   "time": "2026-12-13T10:40:53.924162+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/doLxJiqg1adsnwbB/",
    "time": "2026-12-13T10:50:38.947284+00:00"
@@ -7485,11 +7477,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/bFuoTEwhSunZCzYE/",
    "time": "2026-12-20T10:20:54.730290+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/LBHHZDyn4viC5OBS/",
+   "time": "2026-12-20T10:40:44.655528+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72039",
+   "time": "2026-12-20T10:40:53.810995+00:00"
   }
  ],
  "titles": [
-  "শহীদ শরিফ ওসমান বিন হাদির কবর জিয়ারত করলেন জামায়াত নেতৃবৃন্দ",
-  "ফুলপুরে বৃদ্ধকে মারধরের ঘটনায় ইজারাদার গ্রেফতার - MZamin",
   "সিটির মুখোমুখি এভারটন, লিভারপুলের প্রতিপক্ষ প্যালেস - MZamin",
   "বৃটেনে সপ্তাহে শতাধিক সাইবার হামলা - MZamin",
   "বিয়ের অনুষ্ঠানে গাড়িচাপায় বৃটিশ বর নিহত - MZamin",
@@ -7787,7 +7785,9 @@
   "জিএমপির সতর্কতায় নাশকতার পরিকল্পনা নস্যাৎ, গ্যারেজে মিলল ২৭ কেজি বিস্ফোরক, গ্রেপ্তার ২",
   "এক হাজার অনগ্রসর কলেজে আইসিটি সুবিধা দেবে জাতীয় বিশ্ববিদ্যালয়",
   "বিশ্বের পাঁচ তরুণ গবেষকের একজন ঢাবি শিক্ষার্থী ইতু, পেলেন মর্যাদাপূর্ণ এজিইউ ফেলোশিপ",
-  "স্থানীয় সরকার নির্বাচনকে অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির"
+  "স্থানীয় সরকার নির্বাচনকে অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
+  "রাশিয়ার সামরিক হাসপাতালে অগ্নিকাণ্ডে ৭ সেনার মৃত্যু",
+  "বিনামূল্যের পাঠ্যবই বিক্রি বা আত্মসাৎ করলে ফৌজদারি মামলা - MZamin"
  ],
  "seeded": [
   "dailysangram",
