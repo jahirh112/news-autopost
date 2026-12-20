@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66285",
-  "https://www.mzamin.com/article/66318",
-  "https://www.mzamin.com/article/66297",
-  "https://www.mzamin.com/article/66283",
   "https://www.mzamin.com/article/66316",
   "https://www.mzamin.com/article/66296",
   "https://www.mzamin.com/article/66281",
@@ -2999,13 +2995,13 @@
   "https://dailysangram.com/bangladesh/country-news/N6i4W8LkIIrN/",
   "https://dailysangram.com/bangladesh/country-news/o7VGb9BBSML0/",
   "https://dailysangram.com/bangladesh/country-news/uoNZbKQRCo9p/",
-  "https://dailysangram.com/bangladesh/country-news/lQJLMz1Y0riW/"
+  "https://dailysangram.com/bangladesh/country-news/lQJLMz1Y0riW/",
+  "https://dailysangram.com/bangladesh/country-news/bctdVqm4rXfS/",
+  "https://www.mzamin.com/article/72022",
+  "https://www.mzamin.com/article/72023",
+  "https://www.mzamin.com/article/72024"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/7wkQ9L17O2sd/",
-   "time": "2026-12-13T08:10:40.585332+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69779",
    "time": "2026-12-13T08:30:46.654447+00:00"
@@ -7449,13 +7445,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/lQJLMz1Y0riW/",
    "time": "2026-12-20T08:00:57.647196+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/bctdVqm4rXfS/",
+   "time": "2026-12-20T08:10:46.317507+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72022",
+   "time": "2026-12-20T08:10:57.549086+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72023",
+   "time": "2026-12-20T08:11:23.219130+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72024",
+   "time": "2026-12-20T08:11:34.558521+00:00"
   }
  ],
  "titles": [
-  "ওয়াশিংটন ডিসির বাংলাদেশ দূতাবাসে বিজয় দিবস উদযাপন - MZamin",
-  "হাঙ্গেরির দাবাড়ু যুবতীর সঙ্গে গুকেশের ছবি ঘিরে তোলপাড় - MZamin",
-  "রাজধানীতে ২৪ ঘণ্টায় গ্রেপ্তার ৪৭৭ - MZamin",
-  "বাংলাদেশ-ভারত সম্পর্ক স্বাভাবিক করতে দুই দেশের তৎপরতা - MZamin",
   "এবার পাঞ্জাবি গায়ক গুরু রানধাওয়ার বাড়ির সামনে গুলি - MZamin",
   "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষায় প্রতি আসনে লড়ছেন ১৬ জন",
   "সবজির দামে সেঞ্চুরি, কাটছে না বাজারের অস্থিরতা",
@@ -7751,7 +7759,11 @@
   "বন্ধ হয়ে যাচ্ছে পদ্মা ব্যাংক",
   "পৌষের শীতেও পানিবন্দি জীবন পাটকেলপোতায় জলাবদ্ধতার করুণ ছবি",
   "পটুয়াখালীতে জামায়াতের সমাবেশ ও বিক্ষোভ মিছিল",
-  "টাঙ্গাইলে জামায়াতের বিক্ষোভ মিছিল"
+  "টাঙ্গাইলে জামায়াতের বিক্ষোভ মিছিল",
+  "খাগড়াছড়িতে ইউপিডিএফ-জেএসএস গোলাগুলি",
+  "৪০ বছর পর একই বৃদ্ধাশ্রমে ফের দেখা, ৮৪ ও ৭৯ বছর বয়সে বিয়ে করলেন পুরোনো সহকর্মী - MZamin",
+  "রাফিনহা ও ফ্লিকের রেকর্ড, জয় দিয়ে বছর শেষ বার্সেলোনার - MZamin",
+  "পোস্টমর্টেম রিপোর্ট পেলে বলা যাবে—কাদের গুলিতে কারা নিহত হয়েছেন - MZamin"
  ],
  "seeded": [
   "dailysangram",
