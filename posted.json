@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66380",
-  "https://www.mzamin.com/article/66381",
-  "https://www.mzamin.com/article/66382",
-  "https://www.mzamin.com/article/66383",
   "https://www.mzamin.com/article/66384",
   "https://dailysangram.com/bangladesh/national/y0As0HUSYqpZbqws/",
   "https://dailysangram.com/bangladesh/country-news/caI57adpGJfypv3o/",
@@ -2999,13 +2995,13 @@
   "https://dailysangram.com/bangladesh/politics/iSUHIOXm4QxhM53N/",
   "https://dailysangram.com/bangladesh/politics/FuyZTKBKENy1ymq3/",
   "https://dailysangram.com/bangladesh/country-news/TTzz5obuir5vxFVk/",
-  "https://dailysangram.com/bangladesh/capital/QC6qt6Pc8EeV1QXT/"
+  "https://dailysangram.com/bangladesh/capital/QC6qt6Pc8EeV1QXT/",
+  "https://dailysangram.com/bangladesh/court/btaQBbaRnICCKnwT/",
+  "https://dailysangram.com/bangladesh/capital/A0cGMMh8UQ4pXkZb/",
+  "https://dailysangram.com/bangladesh/capital/oRxcRtuElikUcaQh/",
+  "https://dailysangram.com/bangladesh/capital/xXHQMIy1qFvpVyg9/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70123",
-   "time": "2026-12-13T17:00:48.941103+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70121",
    "time": "2026-12-13T18:00:42.809685+00:00"
@@ -7485,12 +7481,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/fEhpWVINv7DMKqtM/",
    "time": "2026-12-20T16:51:46.421598+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/btaQBbaRnICCKnwT/",
+   "time": "2026-12-20T17:00:55.912145+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/A0cGMMh8UQ4pXkZb/",
+   "time": "2026-12-20T17:01:09.256039+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/oRxcRtuElikUcaQh/",
+   "time": "2026-12-20T17:01:21.141136+00:00"
   }
  ],
  "titles": [
-  "বিসিবি’র গঠনতন্ত্রে কী আছে? - MZamin",
-  "আয়কর রিটার্ন একবার অডিট হলে পরের ৩ বছর ছাড় - MZamin",
-  "খেজুরের রস-গুড়ের মৌসুম ঘিরে ব্যস্ত গাছিরা - MZamin",
   "ফ্র্যাঞ্চাইজি ক্রিকেটের দরজাও বন্ধ হচ্ছে সাকিবের! - MZamin",
   "সিংগাইরে যুবকের মরদেহ উদ্ধার - MZamin",
   "রেকর্ড জুটির দিনেও বড় হার বাংলাদেশের - MZamin",
@@ -7787,7 +7792,10 @@
   "চিত্রনায়িকা মাহিয়া মাহি গ্রেফতার",
   "৭০ শতাংশ মানুষের রায় উপেক্ষা করলে কাউকে ক্ষমতায় থাকতে দেওয়া হবে না",
   "রাজশাহীতে তাপমাত্রা ৮.২ ডিগ্রি কনকনে ঠাণ্ডায় বিপর্যস্ত জনজীবন",
-  "ওষুধের অস্বাভাবিক দাম বৃদ্ধি পদক্ষেপ নেই সরকারের"
+  "ওষুধের অস্বাভাবিক দাম বৃদ্ধি পদক্ষেপ নেই সরকারের",
+  "শীর্ষসন্ত্রাসী রায়হান ও সহযোগী শুটার ইউসুফ গ্রেপ্তার",
+  "গোপালগঞ্জে সহিংসতার বিরুদ্ধে সরকার কঠোর ব্যবস্থা নেওয়ার সিদ্ধান্ত নিয়েছে       -- স্বরাষ্ট্রমন্ত্রী",
+  "এক হাতিয়ারে তিন সংকট নিরাপত্তা নীতির মূল্য কত"
  ],
  "seeded": [
   "dailysangram",
