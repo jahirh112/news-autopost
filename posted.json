@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66317",
-  "https://www.mzamin.com/article/66331",
   "https://dailysangram.com/bangladesh/national/tOoNcGMFyX1EBPae/",
   "https://dailysangram.com/bangladesh/national/IJElHIwsO9f9Glvs/",
   "https://www.mzamin.com/article/66306",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/72007",
   "https://dailysangram.com/bangladesh/national/ezt8BdiAaTF7/",
   "https://dailysangram.com/bangladesh/country-news/19QEavuURQuJ/",
-  "https://dailysangram.com/bangladesh/mXtYVTkNk4fo/"
+  "https://dailysangram.com/bangladesh/mXtYVTkNk4fo/",
+  "https://www.mzamin.com/article/72008",
+  "https://www.mzamin.com/article/72009"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69752",
-   "time": "2026-12-13T04:50:55.006177+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69754",
    "time": "2026-12-13T05:00:41.165535+00:00"
@@ -7521,11 +7517,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/mXtYVTkNk4fo/",
    "time": "2026-12-20T04:41:20.267927+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72008",
+   "time": "2026-12-20T04:50:43.665544+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72009",
+   "time": "2026-12-20T04:50:54.054960+00:00"
   }
  ],
  "titles": [
-  "ওষুধের অবৈধ মূল্যবৃদ্ধির সিদ্ধান্ত বাতিল করতে লিগ্যাল নোটিশ",
-  "হাম ও ডেঙ্গুতে ছয়জনের মৃত্যু",
   "চুয়াডাঙ্গা ও কুড়িগ্রামে জেঁকে বসেছে শীত",
   "পাতাবাহার নয়, লাল পান",
   "শ্রমিকের অধিকার প্রতিষ্ঠায়  ঐক্যবদ্ধ হওয়ার আহ্বান",
@@ -7823,7 +7825,9 @@
   "কী ঘটেছিল মুকসুদপুর ও রাজৈরে - MZamin",
   "এনবিআর বাড়ির মালিকদের ওপর নজরদারি বাড়াচ্ছে",
   "পঞ্চগড় তাপমাত্রা নামলো ৭.৯ ডিগ্রিতে",
-  "১১ জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন"
+  "১১ জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন",
+  "সৌদির হামলায় সানায় নিহত ১০, পাল্টা হামলার হুঁশিয়ারি হুতিদের - MZamin",
+  "পানিতে ডুবে গেছে টানেল, মরদেহ উদ্ধারে নামানো হলো ডুবুরি - MZamin"
  ],
  "seeded": [
   "dailysangram",
