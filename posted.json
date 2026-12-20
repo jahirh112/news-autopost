@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66351",
-  "https://dailysangram.com/bangladesh/capital/SjJvyXHrEsj50NsL/",
-  "https://www.mzamin.com/article/66352",
-  "https://www.mzamin.com/article/66353",
   "https://www.mzamin.com/article/66354",
   "https://www.mzamin.com/article/66355",
   "https://www.mzamin.com/article/66356",
@@ -2999,21 +2995,13 @@
   "https://www.mzamin.com/article/72058",
   "https://www.mzamin.com/article/72057",
   "https://dailysangram.com/bangladesh/environment/Vu3Dom6YD83DMBiN/",
-  "https://dailysangram.com/bangladesh/politics/lBNC2P0fhhA1EH0G/"
+  "https://dailysangram.com/bangladesh/politics/lBNC2P0fhhA1EH0G/",
+  "https://dailysangram.com/bangladesh/national/OmGUzp8MsbPwsTlq/",
+  "https://www.mzamin.com/article/72059",
+  "https://dailysangram.com/bangladesh/country-news/zuj60zU5jTvRDPxL/",
+  "https://dailysangram.com/bangladesh/politics/FoDSbu10ZnPApeFe/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/69809",
-   "time": "2026-12-13T13:00:49.084842+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/8i8fcIrLkti1qUr9/",
-   "time": "2026-12-13T13:01:02.172600+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/zKl65UHiCiMEVoV8/",
-   "time": "2026-12-13T13:01:18.445088+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/G1G3uZPj1nnQmYln/",
    "time": "2026-12-13T13:10:46.987364+00:00"
@@ -7533,12 +7521,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/environment/Vu3Dom6YD83DMBiN/",
    "time": "2026-12-20T12:51:34.058747+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/OmGUzp8MsbPwsTlq/",
+   "time": "2026-12-20T13:01:19.799409+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72059",
+   "time": "2026-12-20T13:01:57.130413+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/zuj60zU5jTvRDPxL/",
+   "time": "2026-12-20T13:02:11.076250+00:00"
   }
  ],
  "titles": [
-  "পিয়াসের হত‍্যাকারীদের ফাঁসির দাবিতে ভূরুঙ্গামারীতে মানববন্ধন অনুষ্ঠিত",
-  "নৌ-পুলিশ ফাঁড়ি ও বিজিবির হয়রানির প্রতিবাদে শ্যামনগরে মানববন্ধন",
-  "ঝিনাইদহে আখের দাম বাড়ায় চাষে ফিরছেন কৃষক",
   "জাজিরায় যৌথবাহিনী ও নিষিদ্ধ আওয়ামী লীগের সংঘর্ষে পুলিশ-বিজিবিসহ আহত ৪০, সতর্ক অবস্থানে যৌথবাহিনী",
   "বেনাপোল সীমান্তে এবার বিজিবি’র কাঁটাতারের ব্যারিকেড - MZamin",
   "ভূরুঙ্গামারীর সোনাহাট সেতুর কাজ দ্রুত শেষ করার দাবিতে মানববন্ধন অনুষ্ঠিত",
@@ -7835,7 +7832,10 @@
   "থাইল্যান্ডের জনমানবশূন্য দ্বীপে বাংলাদেশ-মিয়ানমারের ১২০ অভিবাসী",
   "ফিক্সিং কাণ্ডে বড় অ্যাকশনে বাফুফে! জানুয়ারিতেই শাস্তি, তালিকায় নতুন ১০ ম্যাচ - MZamin",
   "ডি থ্রি’র অনুশীলনে নাহিদ রানা, মাঠে ফেরা নিয়ে যা জানা গেল - MZamin",
-  "বঙ্গোপসাগরে লঘুচাপ, ৩ বিভাগে বাড়তে পারে শীত"
+  "বঙ্গোপসাগরে লঘুচাপ, ৩ বিভাগে বাড়তে পারে শীত",
+  "বিজিবির পোশাকে পরিবর্তন আসছে",
+  "‎দৌলতদিয়া যৌনপল্লিতে এক ব্যক্তির অস্বাভাবিক মৃত্যু - MZamin",
+  "বগুড়ায় প্রেসক্লাবসহ সাংবাদিক সংগঠনগুলোর মাঝে বরাদ্দের অর্থের অনুমোদনপত্র বিতরণ"
  ],
  "seeded": [
   "dailysangram",
