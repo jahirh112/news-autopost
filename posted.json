@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/cmQe5Loml2jH3UG2/",
-  "https://www.mzamin.com/article/66090",
-  "https://www.mzamin.com/article/66087",
-  "https://www.mzamin.com/article/66086",
-  "https://www.mzamin.com/article/66084",
   "https://www.mzamin.com/article/66083",
   "https://www.mzamin.com/article/66082",
   "https://www.mzamin.com/article/66081",
@@ -2999,21 +2994,14 @@
   "https://www.mzamin.com/article/72033",
   "https://dailysangram.com/bangladesh/country-news/3P0SdqZ5NO3PWRMN/",
   "https://dailysangram.com/bangladesh/national/oMj7lhkdzs9fN1q9/",
-  "https://www.mzamin.com/article/72036"
+  "https://www.mzamin.com/article/72036",
+  "https://dailysangram.com/bangladesh/country-news/mwP4cZd26QmVg44Z/",
+  "https://www.mzamin.com/article/72037",
+  "https://dailysangram.com/bangladesh/court/zRLOWAKA5FtPKsTH/",
+  "https://dailysangram.com/bangladesh/crime/G7M7Lko9jCIwBQaf/",
+  "https://dailysangram.com/bangladesh/politics/fhfEa2p55xta4onu/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Idfa1rKKgZHMEz3W/",
-   "time": "2026-12-13T10:01:00.820452+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69791",
-   "time": "2026-12-13T10:01:14.988785+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69790",
-   "time": "2026-12-13T10:01:25.715079+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/69793",
    "time": "2026-12-13T10:10:35.799581+00:00"
@@ -7473,13 +7461,25 @@
   {
    "url": "https://www.mzamin.com/article/72036",
    "time": "2026-12-20T09:51:10.220576+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mwP4cZd26QmVg44Z/",
+   "time": "2026-12-20T10:00:55.401124+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72037",
+   "time": "2026-12-20T10:01:06.832205+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/zRLOWAKA5FtPKsTH/",
+   "time": "2026-12-20T10:01:17.255226+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/G7M7Lko9jCIwBQaf/",
+   "time": "2026-12-20T10:01:27.680476+00:00"
   }
  ],
  "titles": [
-  "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী",
-  "ঝিনাইদহে শহীদ মিনার চত্বরে ফ্রি মেডিকেল ক্যাম্প, সেবা পেলেন সহস্রাধিক মানুষ",
-  "নাটোরে গ্রামীণ ব্যাংক ও জনস্বাস্থ্য প্রকৌশল অফিসে পেট্রোল ঢেলে আগুন - MZamin",
-  "হাদি হত্যার বিচার না হলে সরকারের ক্ষমতায় থাকার দরকার নেই: ভিপি সাদিক কায়েম",
   "গজারিয়া উপজেলা কিন্ডারগার্টেন এসোসিয়েশনের বৃত্তি পরীক্ষা অনুষ্ঠিত",
   "সাকিবকে বিদেশি ফ্র্যাঞ্চাইজি লীগে এনওসি না দেয়ার নির্দেশ সরকারের - MZamin",
   "ঝিনাইদহে আন্তর্জাতিক অভিবাসী ও জাতীয় প্রবাসী দিবস উদযাপন",
@@ -7775,7 +7775,11 @@
   "চার বছরের জান্নাতি হারালো বাবাকে, স্বামীহারা অন্তঃসত্ত্বা নদী - MZamin",
   "টাঙ্গাইলে দৈনিক সংগ্রামের সাংবাদিকদের সাথে জেলা জামায়াতের মতবিনিময় সভা অনুষ্ঠিত",
   "গোপালগঞ্জের ১৪ ইউপি নির্বাচন পেছাতে পারে: সিইসি",
-  "আশুলিয়ায় বিদেশি পিস্তলসহ আটক ৩ - MZamin"
+  "আশুলিয়ায় বিদেশি পিস্তলসহ আটক ৩ - MZamin",
+  "গোপালগঞ্জ এড়িয়ে চলছে দক্ষিণ-পশ্চিমাঞ্চলের গণপরিবহন",
+  "অ্যাডিলেড টেস্ট জিততে রেকর্ড গড়তে হবে অস্ট্রেলিয়াকে - MZamin",
+  "জুডিসিয়াল সার্ভিস অ্যাসোসিয়েশনের ফল প্রকাশ নিয়ে যা জানা গেলো",
+  "জিএমপির সতর্কতায় নাশকতার পরিকল্পনা নস্যাৎ, গ্যারেজে মিলল ২৭ কেজি বিস্ফোরক, গ্রেপ্তার ২"
  ],
  "seeded": [
   "dailysangram",
