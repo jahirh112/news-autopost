@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66316",
   "https://www.mzamin.com/article/66296",
   "https://www.mzamin.com/article/66281",
   "https://www.mzamin.com/article/66280",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/bctdVqm4rXfS/",
   "https://www.mzamin.com/article/72022",
   "https://www.mzamin.com/article/72023",
-  "https://www.mzamin.com/article/72024"
+  "https://www.mzamin.com/article/72024",
+  "https://www.mzamin.com/article/72025"
  ],
  "posts": [
   {
@@ -7461,10 +7461,13 @@
   {
    "url": "https://www.mzamin.com/article/72024",
    "time": "2026-12-20T08:11:34.558521+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72025",
+   "time": "2026-12-20T08:25:10.150590+00:00"
   }
  ],
  "titles": [
-  "এবার পাঞ্জাবি গায়ক গুরু রানধাওয়ার বাড়ির সামনে গুলি - MZamin",
   "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষায় প্রতি আসনে লড়ছেন ১৬ জন",
   "সবজির দামে সেঞ্চুরি, কাটছে না বাজারের অস্থিরতা",
   "রিয়াল ছাড়তে চান এনদ্রিক, মরিনহো বললেন ‘থাকতে হবে’ - MZamin",
@@ -7763,7 +7766,8 @@
   "খাগড়াছড়িতে ইউপিডিএফ-জেএসএস গোলাগুলি",
   "৪০ বছর পর একই বৃদ্ধাশ্রমে ফের দেখা, ৮৪ ও ৭৯ বছর বয়সে বিয়ে করলেন পুরোনো সহকর্মী - MZamin",
   "রাফিনহা ও ফ্লিকের রেকর্ড, জয় দিয়ে বছর শেষ বার্সেলোনার - MZamin",
-  "পোস্টমর্টেম রিপোর্ট পেলে বলা যাবে—কাদের গুলিতে কারা নিহত হয়েছেন - MZamin"
+  "পোস্টমর্টেম রিপোর্ট পেলে বলা যাবে—কাদের গুলিতে কারা নিহত হয়েছেন - MZamin",
+  "দৃষ্টি প্রতিবন্ধীদের জন্য স্মার্ট চশমা বানালেন ভারতীয় তরুণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
