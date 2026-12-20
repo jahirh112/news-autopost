@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/d88YTrDf85eoT3Gk/",
-  "https://www.mzamin.com/article/66057",
-  "https://www.mzamin.com/article/66091",
   "https://dailysangram.com/bangladesh/politics/cmQe5Loml2jH3UG2/",
   "https://www.mzamin.com/article/66090",
   "https://www.mzamin.com/article/66087",
@@ -2999,21 +2996,12 @@
   "https://www.mzamin.com/article/72030",
   "https://www.mzamin.com/article/72035",
   "https://www.mzamin.com/article/72034",
-  "https://www.mzamin.com/article/72033"
+  "https://www.mzamin.com/article/72033",
+  "https://dailysangram.com/bangladesh/country-news/3P0SdqZ5NO3PWRMN/",
+  "https://dailysangram.com/bangladesh/national/oMj7lhkdzs9fN1q9/",
+  "https://www.mzamin.com/article/72036"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/OxZUNMMFU3eSn0G5/",
-   "time": "2026-12-13T09:40:37.510466+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69788",
-   "time": "2026-12-13T09:40:46.758330+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/69789",
-   "time": "2026-12-13T09:50:39.058959+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Idfa1rKKgZHMEz3W/",
    "time": "2026-12-13T10:01:00.820452+00:00"
@@ -7473,12 +7461,21 @@
   {
    "url": "https://www.mzamin.com/article/72033",
    "time": "2026-12-20T09:31:20.639295+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/3P0SdqZ5NO3PWRMN/",
+   "time": "2026-12-20T09:50:47.475197+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/oMj7lhkdzs9fN1q9/",
+   "time": "2026-12-20T09:50:59.273205+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72036",
+   "time": "2026-12-20T09:51:10.220576+00:00"
   }
  ],
  "titles": [
-  "প্রবাসীদের স্বার্থ সুরক্ষা ও অভিবাসন ব্যয় কমাতে কার্যকর পদক্ষেপের আহ্বান রাষ্ট্রপতির - MZamin",
-  "পুরোনো চুক্তির বিশেষ বিধান বাতিলে সংসদের অনুমোদন - MZamin",
-  "‘ঢাকা মহানগর দক্ষিণের কোথাও ঘাঁটি গড়লে আমার নেটওয়ার্কে ধরা পড়বেন’ - MZamin",
   "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী",
   "ঝিনাইদহে শহীদ মিনার চত্বরে ফ্রি মেডিকেল ক্যাম্প, সেবা পেলেন সহস্রাধিক মানুষ",
   "নাটোরে গ্রামীণ ব্যাংক ও জনস্বাস্থ্য প্রকৌশল অফিসে পেট্রোল ঢেলে আগুন - MZamin",
@@ -7775,7 +7772,10 @@
   "মেডিকেল-ডেন্টালের ভর্তি পরীক্ষার ফল আজ, ঘোষণা বিকেল সাড়ে ৪টায় - MZamin",
   "সরকার পছন্দের কিংবা নিহত বিপক্ষের রাজনৈতিক দলের হলে কেন সমানভাবে নাড়া দেয় না - MZamin",
   "যখন যেমন, তখন তেমন ব্যবস্থা নেয়া হবে - MZamin",
-  "চার বছরের জান্নাতি হারালো বাবাকে, স্বামীহারা অন্তঃসত্ত্বা নদী - MZamin"
+  "চার বছরের জান্নাতি হারালো বাবাকে, স্বামীহারা অন্তঃসত্ত্বা নদী - MZamin",
+  "টাঙ্গাইলে দৈনিক সংগ্রামের সাংবাদিকদের সাথে জেলা জামায়াতের মতবিনিময় সভা অনুষ্ঠিত",
+  "গোপালগঞ্জের ১৪ ইউপি নির্বাচন পেছাতে পারে: সিইসি",
+  "আশুলিয়ায় বিদেশি পিস্তলসহ আটক ৩ - MZamin"
  ],
  "seeded": [
   "dailysangram",
