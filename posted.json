@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66075",
-  "https://www.mzamin.com/article/66074",
   "https://www.mzamin.com/article/66073",
   "https://www.mzamin.com/article/66072",
   "https://www.mzamin.com/article/66062",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/72039",
   "https://dailysangram.com/bangladesh/crime/bQLKFX3SSISiDTHb/",
   "https://www.mzamin.com/article/72040",
-  "https://www.mzamin.com/article/72041"
+  "https://www.mzamin.com/article/72041",
+  "https://dailysangram.com/international/QwWxHtenIDgNeRco/",
+  "https://www.mzamin.com/article/72042"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/IlKj0Rbiam0DP7NY/",
-   "time": "2026-12-13T11:00:45.243379+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/SwVx8ZIiV6hWeWe5/",
    "time": "2026-12-13T11:10:42.923450+00:00"
@@ -7489,11 +7485,17 @@
   {
    "url": "https://www.mzamin.com/article/72041",
    "time": "2026-12-20T10:51:06.489003+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/QwWxHtenIDgNeRco/",
+   "time": "2026-12-20T11:00:58.019900+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72042",
+   "time": "2026-12-20T11:01:08.369674+00:00"
   }
  ],
  "titles": [
-  "পাইকগাছায় ননদ-বৌদিকে কুপিয়ে হত্যায় দৃষ্টান্তমূলক শাস্তির নির্দেশ এমপি আবুল কালাম আজাদের",
-  "গণতান্ত্রিক সংস্কৃতি গড়ে তোলার কথা বলতেন হাদি: আখতার হোসেন - MZamin",
   "মিশরের সঙ্গে ট্রাম্পের ‘বোর্ড অব পিসের’ চুক্তি - MZamin",
   "বাউবির অগ্রযাত্রায় প্রত্যেককে দায়িত্বশীল ভূমিকা রাখতে হবে: ভিসি",
   "ডুমুরিয়ায় বাস উল্টে বেতারশিল্পী নিহত, আহত ৮",
@@ -7791,7 +7793,9 @@
   "বিনামূল্যের পাঠ্যবই বিক্রি বা আত্মসাৎ করলে ফৌজদারি মামলা - MZamin",
   "সাবেক বিমানবাহিনীপ্রধান হান্নানের বিরুদ্ধে চার্জশিট অনুমোদন",
   "থাইল্যান্ডের জনশূন্য দ্বীপ থেকে ১২০ জনের বেশি বাংলাদেশি ও রোহিঙ্গা উদ্ধার - MZamin",
-  "ব্রাসেলসে তিন দিনের প্রাথমিক আলোচনা শেষ, পরবর্তী বৈঠক ঢাকায় এপ্রিলে - MZamin"
+  "ব্রাসেলসে তিন দিনের প্রাথমিক আলোচনা শেষ, পরবর্তী বৈঠক ঢাকায় এপ্রিলে - MZamin",
+  "সিরিয়ায় ইসরাইলি হামলায় চার শান্তিরক্ষী নিহত, পূর্ণ জবাবদিহি চায় নেপাল",
+  "ব্রাজিল-উরুগুয়ে ম্যাচের বকেয়া অর্থ পরিশোধ করেনি ভারত - MZamin"
  ],
  "seeded": [
   "dailysangram",
