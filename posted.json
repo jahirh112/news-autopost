@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66374",
-  "https://www.mzamin.com/article/66373",
-  "https://dailysangram.com/bangladesh/country-news/Y6NFNQUQgqF8ij0k/",
-  "https://dailysangram.com/bangladesh/crime/qRRu2mOo4fxhggnP/",
   "https://www.mzamin.com/article/66375",
   "https://dailysangram.com/bangladesh/crime/cCpI7l6Fe4w5OLGU/",
   "https://dailysangram.com/bangladesh/country-news/ZJQX2oZnl6sU/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/national/I87xcS5JroTgh7sJ/",
   "https://dailysangram.com/bangladesh/country-news/L2I7GHkIQMu1jMsS/",
   "https://dailysangram.com/bangladesh/court/5J7BbbITbAPXZ6dZ/",
-  "https://dailysangram.com/bangladesh/crime/17maCVX8MLlxP4TI/"
+  "https://dailysangram.com/bangladesh/crime/17maCVX8MLlxP4TI/",
+  "https://dailysangram.com/bangladesh/capital/2BlIma9O24Fzqv1I/",
+  "https://dailysangram.com/bangladesh/environment/mYczLYyxWXeU5uwH/",
+  "https://dailysangram.com/bangladesh/national/EFVJYonXldmZ7wyw/",
+  "https://dailysangram.com/bangladesh/politics/5c6TDl7fChTdI3gW/"
  ],
  "posts": [
   {
@@ -7473,11 +7473,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/court/5J7BbbITbAPXZ6dZ/",
    "time": "2026-12-20T16:21:24.799128+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/2BlIma9O24Fzqv1I/",
+   "time": "2026-12-20T16:30:56.589190+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/environment/mYczLYyxWXeU5uwH/",
+   "time": "2026-12-20T16:31:08.654222+00:00"
   }
  ],
  "titles": [
-  "সাংবাদিকদের কারাবন্দি করার দিক থেকে এশিয়া আর বিশ্বে শীর্ষে নেই - MZamin",
-  "বিমানকর্মীর জুতায় মিললো সাড়ে সাত কোটি টাকার সোনা - MZamin",
   "পুলিশের জালে ভুয়া সেনা কর্মকর্তা গ্রেপ্তার - MZamin",
   "বিসিবি’র গঠনতন্ত্রে কী আছে? - MZamin",
   "আয়কর রিটার্ন একবার অডিট হলে পরের ৩ বছর ছাড় - MZamin",
@@ -7775,7 +7781,9 @@
   "৬২ লাখ পাউন্ড ব্যয়ে নির্মিত লন্ডনের স্টেপনি শাহজালাল মসজিদের উদ্বোধন - MZamin",
   "ঢাকা-দিল্লীর নতুন কূটনৈতিক তৎপরতা",
   "ফ্যাসিবাদের অপতৎপরতা রুখতে জনগণকে ঐক্যবদ্ধ থাকার আহ্বান",
-  "চিত্রনায়িকা মাহিয়া মাহি গ্রেফতার"
+  "চিত্রনায়িকা মাহিয়া মাহি গ্রেফতার",
+  "৭০ শতাংশ মানুষের রায় উপেক্ষা করলে কাউকে ক্ষমতায় থাকতে দেওয়া হবে না",
+  "রাজশাহীতে তাপমাত্রা ৮.২ ডিগ্রি কনকনে ঠাণ্ডায় বিপর্যস্ত জনজীবন"
  ],
  "seeded": [
   "dailysangram",
