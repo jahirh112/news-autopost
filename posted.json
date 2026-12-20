@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66281",
-  "https://www.mzamin.com/article/66280",
   "https://dailysangram.com/bangladesh/national/iAlENtIHAqGoypnL/",
   "https://www.mzamin.com/article/66093",
   "https://www.mzamin.com/article/66092",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/72023",
   "https://www.mzamin.com/article/72024",
   "https://www.mzamin.com/article/72025",
-  "https://dailysangram.com/bangladesh/country-news/cgRrvmd11ZrW/"
+  "https://dailysangram.com/bangladesh/country-news/cgRrvmd11ZrW/",
+  "https://dailysangram.com/bangladesh/country-news/Jnk5oicDtmEM/",
+  "https://www.mzamin.com/article/72026"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/ZwzViF9qKZJ3/",
-   "time": "2026-12-13T08:40:45.036066+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/qhKnj6xGzNcq/",
-   "time": "2026-12-13T08:40:55.748413+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/1XI7BjxUPyUy/",
    "time": "2026-12-13T08:50:45.908026+00:00"
@@ -7465,11 +7457,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/cgRrvmd11ZrW/",
    "time": "2026-12-20T08:31:07.742396+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Jnk5oicDtmEM/",
+   "time": "2026-12-20T08:40:46.686981+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72026",
+   "time": "2026-12-20T08:40:58.128541+00:00"
   }
  ],
  "titles": [
-  "সবজির দামে সেঞ্চুরি, কাটছে না বাজারের অস্থিরতা",
-  "রিয়াল ছাড়তে চান এনদ্রিক, মরিনহো বললেন ‘থাকতে হবে’ - MZamin",
   "অশান্ত জাজিরায় ২৫ প্লাটুন বিজিবি",
   "স্বর্ণা-আফিয়ার রেকর্ড জুটিও বাঁচাতে পারলো না বাংলাদেশকে - MZamin",
   "যুক্তরাষ্ট্রে ২০৩০ ও ২০৩৪ বিশ্বকাপ সম্প্রচারের স্বত্ব নেটফ্লিক্সের - MZamin",
@@ -7767,7 +7765,9 @@
   "রাফিনহা ও ফ্লিকের রেকর্ড, জয় দিয়ে বছর শেষ বার্সেলোনার - MZamin",
   "পোস্টমর্টেম রিপোর্ট পেলে বলা যাবে—কাদের গুলিতে কারা নিহত হয়েছেন - MZamin",
   "দৃষ্টি প্রতিবন্ধীদের জন্য স্মার্ট চশমা বানালেন ভারতীয় তরুণ - MZamin",
-  "বাউবিতে পিডিটি পঞ্চম ও ষষ্ঠ ব্যাচের প্রশিক্ষণ সমাপ্ত, সনদ বিতরণ"
+  "বাউবিতে পিডিটি পঞ্চম ও ষষ্ঠ ব্যাচের প্রশিক্ষণ সমাপ্ত, সনদ বিতরণ",
+  "বিএসএফের গুলিতে পাকিস্তানি নাগরিক নিহত",
+  "‘শুধু স্ট্রাইক বদলাতে চেয়েছি’, গিলের পাশে থেকে দায়িত্বশীল ইনিংসে কোহলি - MZamin"
  ],
  "seeded": [
   "dailysangram",
