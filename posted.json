@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66461",
-  "https://www.mzamin.com/article/66460",
-  "https://www.mzamin.com/article/66459",
-  "https://www.mzamin.com/article/66458",
   "https://www.mzamin.com/article/66448",
   "https://www.mzamin.com/article/66447",
   "https://www.mzamin.com/article/66446",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/72388",
   "https://www.mzamin.com/article/72390",
   "https://www.mzamin.com/article/72389",
-  "https://www.mzamin.com/article/72391"
+  "https://www.mzamin.com/article/72391",
+  "https://dailysangram.com/economy/banking-insurance/6LVwDv4CAruq/",
+  "https://dailysangram.com/bangladesh/country-news/fN22hrQjxoRC/",
+  "https://dailysangram.com/bangladesh/country-news/mnpnU9TR3cdA/",
+  "https://dailysangram.com/bangladesh/country-news/EG8Jtmn9acd6/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70149",
-   "time": "2026-12-14T07:40:45.816292+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70151",
    "time": "2026-12-14T08:10:40.483580+00:00"
@@ -7509,13 +7505,25 @@
   {
    "url": "https://www.mzamin.com/article/72389",
    "time": "2026-12-21T07:30:51.773225+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/6LVwDv4CAruq/",
+   "time": "2026-12-21T07:50:42.075252+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/fN22hrQjxoRC/",
+   "time": "2026-12-21T07:51:04.340821+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mnpnU9TR3cdA/",
+   "time": "2026-12-21T07:51:14.763509+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/EG8Jtmn9acd6/",
+   "time": "2026-12-21T07:51:24.479508+00:00"
   }
  ],
  "titles": [
-  "টাঙ্গাইলে গ্রামীণ ব্যাংকের প্রধান কার্যালয়ে আগুন - MZamin",
-  "চলমান নাশকতা ও অস্থিতিশীলতায় সাধারণ মানুষ ক্ষুব্ধ - MZamin",
-  "বড়লেখায় ফজর ক্যাম্পেইন দৌড় প্রতিযোগিতা: ১০ বিজয়ীকে সাইকেল উপহার",
-  "ডব্লিউএইচও’তে সায়মা ওয়াজেদের শূন্য পদে নিয়োগ পেতে ভারতের সমর্থন চাইছে শ্রীলঙ্কা - MZamin",
   "রোহিঙ্গা ইস্যুকে আন্তর্জাতিক রাডারে নতুনভাবে তুলে ধরতে হবে: স্বরাষ্ট্রমন্ত্রী",
   "আরাকান আর্মি–নেইবার–বম মিলে ট্রায়াঙ্গুলার প্রেমের কাহিনি, মাঝখানে আমরা হচ্ছি স্যান্ডউইচ - MZamin",
   "ইউরোপের স্বপ্নভঙ্গ: সর্বস্ব হারিয়ে দেশে ফিরছেন হাজারো বাংলাদেশি - MZamin",
@@ -7811,7 +7819,11 @@
   "নিউ ইয়র্কে বাংলাদেশি স্কুল সেফটি কর্মকর্তাদের মিলনমেলা - MZamin",
   "রেলপথ সুরক্ষায় নিশ্ছিদ্র নিরাপত্তা-ব্যবস্থা, মাঠে ৮১ প্লাটুন আনসার-ভিডিপি - MZamin",
   "নতুন কর্মসংস্থানের সুযোগ সৃষ্টিতে উৎসাহিত করার লক্ষ্যে দেশে বিশ্ববিদ্যালয়ভিত্তিক স্টার্ট-আপ ইকোসিস্টেম গড়ে তোলার আহ্বান বিশিষ্টজনদের - MZamin",
-  "রিমান্ডে দুই আসামির দেওয়া তথ্যে নদীতে মিলল বিএনপি নেতার লাশ - MZamin"
+  "রিমান্ডে দুই আসামির দেওয়া তথ্যে নদীতে মিলল বিএনপি নেতার লাশ - MZamin",
+  "‘ইসলামী ব্যাংক কোনো সাইবার হামলার শিকার হয়নি’",
+  "ঝিনাইদহে ১৩‘শ কৃষকের মাঝে বিনামূল্যে সার ও বীজ বিতরণ",
+  "দিঘলিয়া উপজেলা জামায়াত কার্যালয়ে অগ্নিসংযোগে মামলা, গ্রেপ্তার নেই",
+  "‘সাংগঠনিক শৃঙ্খলা ও ত্যাগের ইতিহাসকে পাথেয় করে আগামী দিনের কর্মকাণ্ডকে আরও গতিশীল করতে হবে’"
  ],
  "seeded": [
   "dailysangram",
