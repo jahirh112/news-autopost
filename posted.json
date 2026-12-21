@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66764",
-  "https://www.mzamin.com/article/66765",
   "https://www.mzamin.com/article/66766",
   "https://dailysangram.com/international/4bPmw55uXfI0eWr5/",
   "https://www.mzamin.com/article/66767",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/72672",
   "https://dailysangram.com/bangladesh/crime/nQZy6ILonJ44ECt6/",
   "https://www.mzamin.com/article/72681",
-  "https://www.mzamin.com/article/72680"
+  "https://www.mzamin.com/article/72680",
+  "https://www.mzamin.com/article/72694",
+  "https://www.mzamin.com/article/72691"
  ],
  "posts": [
   {
@@ -7497,11 +7497,17 @@
   {
    "url": "https://www.mzamin.com/article/72680",
    "time": "2026-12-21T15:31:43.080177+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72694",
+   "time": "2026-12-21T15:50:42.822995+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72691",
+   "time": "2026-12-21T15:50:56.748612+00:00"
   }
  ],
  "titles": [
-  "কৌশলে দেশে অস্থিতিশীলতা উসকে দিচ্ছেন নির্বাসিত স্বৈরাচার হাসিনা",
-  "মিয়ানমার থেকে আসছে মাদক, যাচ্ছে অস্ত্র",
   "নাশকতায় ভরসা আত্মগোপনে থাকা আওয়ামী লীগের",
   "৩০ ডিসেম্বর হার্ডিঞ্জ ব্রিজ পয়েন্টে জামায়াতের জনসভা",
   "জীবননগর সীমান্তে হেলিকপ্টার নামা রুখতে বাঁশের প্রতিবন্ধকতা, সড়কে বালুর ব্যারিকেড",
@@ -7799,7 +7805,9 @@
   "শহীদ মেহেদীর কবর জিয়ারত করলেন গাজীপুরের ডিসি",
   "মিরপুরে নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে প্রাইভেটকার, নিহত ১ - MZamin",
   "২৮০০ কোটি টাকার বেক্সিমকো সুকুক পুনর্গঠনে বিএসইসির নীতিগত অনুমোদন - MZamin",
-  "অসম্পূর্ণ কেওয়াইসি থাকা সব ব্যাংক হিসাবে লেনদেন বন্ধের নির্দেশ - MZamin"
+  "অসম্পূর্ণ কেওয়াইসি থাকা সব ব্যাংক হিসাবে লেনদেন বন্ধের নির্দেশ - MZamin",
+  "ইডিসিএলের ইসমাইল-রফিকুলের বিরুদ্ধে স্বাস্থ্য মন্ত্রণালয়ে লিখিত অভিযোগ - MZamin",
+  "৪.৪ মেগাহার্টজ তরঙ্গ কিনল রবি ও বাংলালিংক, অবিক্রীত ৪ মেগাহার্টজ - MZamin"
  ],
  "seeded": [
   "dailysangram",
