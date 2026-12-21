@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66726",
   "https://www.mzamin.com/article/66725",
   "https://dailysangram.com/bangladesh/national/IX1RvEGBeulsosu0/",
   "https://www.mzamin.com/article/66729",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72406",
   "https://www.mzamin.com/article/72408",
   "https://dailysangram.com/bangladesh/crime/AALb656zrWzhkWuM/",
-  "https://www.mzamin.com/article/72409"
+  "https://www.mzamin.com/article/72409",
+  "https://dailysangram.com/bangladesh/country-news/jDpGXfvfv5k1bJnl/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70159",
-   "time": "2026-12-14T10:00:47.446096+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70160",
    "time": "2026-12-14T10:10:31.607817+00:00"
@@ -7521,10 +7517,13 @@
   {
    "url": "https://www.mzamin.com/article/72409",
    "time": "2026-12-21T09:51:04.937871+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/jDpGXfvfv5k1bJnl/",
+   "time": "2026-12-21T10:01:05.952320+00:00"
   }
  ],
  "titles": [
-  "জামালপুরে পরীক্ষা ছাড়াই জরিমানা-কাঁচামাল ধ্বংস, ভোক্তা অধিদপ্তরের বিরুদ্ধে হাইকোর্টের রুল - MZamin",
   "বাঙালিরা স্বাধীনতার জন্য উদ্‌গ্রীব না থাকলে ভারত কী করতে পারত: সাখাওয়াত হোসেন - MZamin",
   "শহর ও পৌর এলাকায় নিরাপদ পানি সরবরাহে এডিবির ১৪৫ মিলিয়ন ডলার ঋণ",
   "দেশের যেকোনো সংকটে শিক্ষার্থীরাই পথ দেখিয়েছে: দুলু - MZamin",
@@ -7823,7 +7822,8 @@
   "এক এনআইডির বিপরীতে সর্বোচ্চ ৫ সিম, সিদ্ধান্ত চূড়ান্ত",
   "দীর্ঘায়ু লাভের ৮ গোপন সূত্র জানালেন শীর্ষ চিকিৎসক - MZamin",
   "মাহিয়া মাহি ৫ দিনের রিমান্ডে",
-  "শিক্ষাব্যবস্থার নিয়ন্ত্রণ নিতে রাজনীতিকরণের পথ নিয়েছে সরকারগুলো - MZamin"
+  "শিক্ষাব্যবস্থার নিয়ন্ত্রণ নিতে রাজনীতিকরণের পথ নিয়েছে সরকারগুলো - MZamin",
+  "কেডিএ চেয়ারম্যানের সাথে ড্যাবের শুভেচ্ছা বিনিময়"
  ],
  "seeded": [
   "dailysangram",
