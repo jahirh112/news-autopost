@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/Bxr1ddEUVtA5q1mk/",
-  "https://dailysangram.com/bangladesh/national/H1vIg1u7d1HnpcRj/",
-  "https://www.mzamin.com/article/66773",
-  "https://www.mzamin.com/article/66775",
-  "https://www.mzamin.com/article/66774",
   "https://www.mzamin.com/article/66776",
   "https://www.mzamin.com/article/66778",
   "https://www.mzamin.com/article/66777",
@@ -2999,13 +2994,14 @@
   "https://dailysangram.com/economy/banking-insurance/qI8g1cTAIO762IbB/",
   "https://dailysangram.com/bangladesh/capital/nJap0oYAp08FJdzc/",
   "https://dailysangram.com/bangladesh/politics/WZ4vPiBWYOw6lEw9/",
-  "https://dailysangram.com/bangladesh/politics/cQZQkr0JeMFWdcw7/"
+  "https://dailysangram.com/bangladesh/politics/cQZQkr0JeMFWdcw7/",
+  "https://dailysangram.com/bangladesh/country-news/b6k3z74bac37H2Gp/",
+  "https://dailysangram.com/bangladesh/court/wqZJnHsxKzaP7aQL/",
+  "https://dailysangram.com/bangladesh/capital/N3jUweBNzbNVz2Ma/",
+  "https://dailysangram.com/bangladesh/politics/EaOfOxJMeO8Ff914/",
+  "https://dailysangram.com/bangladesh/politics/Lr9LM44lfVWTPifE/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/oqVt6567tIsrLl00/",
-   "time": "2026-12-14T17:20:42.942742+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/court/wcIxtRROZZIQrGmB/",
    "time": "2026-12-14T17:30:49.386938+00:00"
@@ -7497,12 +7493,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/nJap0oYAp08FJdzc/",
    "time": "2026-12-21T17:11:24.755576+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/b6k3z74bac37H2Gp/",
+   "time": "2026-12-21T17:20:47.504895+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/wqZJnHsxKzaP7aQL/",
+   "time": "2026-12-21T17:21:10.355293+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/N3jUweBNzbNVz2Ma/",
+   "time": "2026-12-21T17:21:23.185413+00:00"
   }
  ],
  "titles": [
-  "চট্টগ্রামে ২১-২৫ ডিসেম্বর তাফসিরুল কুরআন মাহফিল",
-  "মহাকাশ থেকে ঝলমলে রংপুরের নদী",
-  "গাজীপুরে পেপার মিলে সরকারি পাঠ্যবই, ব্যবস্থাপকসহ গ্রেপ্তার ৬",
   "ঈশ্বরগঞ্জে পুলিশের গাড়িতে আগুন - MZamin",
   "পদ্মা ব্যাংকের পর্ষদ বিলুপ্ত প্রশাসক নিয়োগ - MZamin",
   "সাকিবের এনওসি দেয়ার এখতিয়ার বিসিবি’র, ফিক্সিংয়ে কঠোর সরকার - MZamin",
@@ -7799,7 +7804,10 @@
   "ঢাকায় ১৮ রুটে মনোরেল চালুর উদ্যোগ, অগ্রাধিকার ৩ রুটের",
   "তৈরি পোশাক রপ্তানি: নয়াদিল্লী কি ঢাকাকে প্রতিদ্বন্দ্বী ভাবছে?",
   "নৌপথে উপচেপড়া ভিড়",
-  "ঢাকায় সার্ক শীর্ষ সম্মেলনের আয়োজন নিয়ে কূটনৈতিক তৎপরতা জোরদার"
+  "ঢাকায় সার্ক শীর্ষ সম্মেলনের আয়োজন নিয়ে কূটনৈতিক তৎপরতা জোরদার",
+  "আল্লামা সাঈদীর পক্ষে সাক্ষ্য দেওয়ায় ভাতা বন্ধ বীর মুক্তিযোদ্ধা খসরুল আলমের",
+  "বিদেশী গোয়েন্দা সম্পৃক্ততা সাবেক সেনা কর্মকর্তা মোয়াজ্জেম রিমান্ডে",
+  "২৪ ডিসেম্বর থেকে ৫দিন ব্যাপী রিহ্যাব ফেয়ার শুরু"
  ],
  "seeded": [
   "dailysangram",
