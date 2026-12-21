@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66769",
-  "https://dailysangram.com/bangladesh/national/N7ZkgnlLeAhzS0ZO/",
-  "https://www.mzamin.com/article/66770",
-  "https://www.mzamin.com/article/66771",
   "https://dailysangram.com/bangladesh/politics/dosIRIsxXL6uknD2/",
   "https://www.mzamin.com/article/66772",
   "https://dailysangram.com/bangladesh/crime/WDZB7FGJEsWkW8KS/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/education-campus/HysWctlRCHxrVAST/",
   "https://www.mzamin.com/article/72722",
   "https://www.mzamin.com/article/72733",
-  "https://dailysangram.com/bangladesh/capital/WsHaDkB1YEoX9TGS/"
+  "https://dailysangram.com/bangladesh/capital/WsHaDkB1YEoX9TGS/",
+  "https://dailysangram.com/bangladesh/national/NwTj2kuaIeNCJw3k/",
+  "https://dailysangram.com/bangladesh/country-news/cKlesXj5p62WWbnl/",
+  "https://dailysangram.com/bangladesh/country-news/7cKTi3B27Isfd483/",
+  "https://dailysangram.com/economy/banking-insurance/qI8g1cTAIO762IbB/"
  ],
  "posts": [
   {
@@ -7481,12 +7481,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/WsHaDkB1YEoX9TGS/",
    "time": "2026-12-21T16:50:50.083249+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/NwTj2kuaIeNCJw3k/",
+   "time": "2026-12-21T17:00:57.382525+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/cKlesXj5p62WWbnl/",
+   "time": "2026-12-21T17:01:52.599162+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/7cKTi3B27Isfd483/",
+   "time": "2026-12-21T17:02:13.437100+00:00"
   }
  ],
  "titles": [
-  "জীবননগর সীমান্তে হেলিকপ্টার নামা রুখতে বাঁশের প্রতিবন্ধকতা, সড়কে বালুর ব্যারিকেড",
-  "তরুণদের মেধা লালন করা গেলে বিশ্বকে নেতৃত্ব দেবে বাংলাদেশ",
-  "অনুপ্রবেশ নিয়ে অমিত শাহর বক্তব্যকে চ্যালেঞ্জ কংগ্রেসের - MZamin",
   "শীতে কাঁপছে দেশ আসছে শৈত্য প্রবাহ",
   "চট্টগ্রামে ২১-২৫ ডিসেম্বর তাফসিরুল কুরআন মাহফিল",
   "মহাকাশ থেকে ঝলমলে রংপুরের নদী",
@@ -7783,7 +7792,10 @@
   "ইডিসিএলের ইসমাইল-রফিকুলের বিরুদ্ধে স্বাস্থ্য মন্ত্রণালয়ে লিখিত অভিযোগ - MZamin",
   "৪.৪ মেগাহার্টজ তরঙ্গ কিনল রবি ও বাংলালিংক, অবিক্রীত ৪ মেগাহার্টজ - MZamin",
   "খালেদা জিয়ার জীবন ও নেতৃত্ব নতুন প্রজন্মের কাছে তুলে ধরতে ৮০ সেকেন্ডের ভিডিও ক্যাম্পেইন - MZamin",
-  "বিশ্বে নিপাহ ভাইরাসে আক্রান্তের প্রায় অর্ধেকই বাংলাদেশে —আইইডিসিআর"
+  "বিশ্বে নিপাহ ভাইরাসে আক্রান্তের প্রায় অর্ধেকই বাংলাদেশে —আইইডিসিআর",
+  "ঢাকায় ১৮ রুটে মনোরেল চালুর উদ্যোগ, অগ্রাধিকার ৩ রুটের",
+  "তৈরি পোশাক রপ্তানি: নয়াদিল্লী কি ঢাকাকে প্রতিদ্বন্দ্বী ভাবছে?",
+  "নৌপথে উপচেপড়া ভিড়"
  ],
  "seeded": [
   "dailysangram",
