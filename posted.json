@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66759",
   "https://www.mzamin.com/article/66758",
   "https://dailysangram.com/bangladesh/politics/ffGrwUjvLnIk/",
   "https://www.mzamin.com/article/66760",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/72453",
   "https://dailysangram.com/bangladesh/crime/LXpV6FB7EimTu2zT/",
   "https://www.mzamin.com/article/72455",
-  "https://dailysangram.com/bangladesh/capital/W3S2uwpVvSCsFI1s/"
+  "https://dailysangram.com/bangladesh/capital/W3S2uwpVvSCsFI1s/",
+  "https://dailysangram.com/bangladesh/capital/GGDwwadhXURXjhbb/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70216",
-   "time": "2026-12-14T14:50:42.434447+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70213",
-   "time": "2026-12-14T14:50:53.540125+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70218",
    "time": "2026-12-14T15:01:21.860071+00:00"
@@ -7509,10 +7501,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/W3S2uwpVvSCsFI1s/",
    "time": "2026-12-21T14:41:30.815288+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/GGDwwadhXURXjhbb/",
+   "time": "2026-12-21T14:51:36.047896+00:00"
   }
  ],
  "titles": [
-  "ঝিনাইদহে মাত্র ১৮ দিনেই জমজমাট সোনিয়ার পিঠা ঘর",
   "হেফাজতে আমির আল্লামা বাবুনগরীর শারীরিক অবস্থার খোঁজ নিতে হাসপাতালে প্রধানমন্ত্রী",
   "ওষুধ ও খাদ্যশিল্পের বিকাশে বিশ্ববিদ্যালয় ও শিল্পপ্রতিষ্ঠানের কার্যকর অংশীদারত্বের আহ্বান ড. জিয়াউদ্দিন হায়দারের - MZamin",
   "মরা সাপের লেজ নাড়াচাড়া করে মোদি বোঝাতে চান এটি জীবিত: হাসনাত - MZamin",
@@ -7811,7 +7806,8 @@
   "কর্ণফুলীতে ‘উদ্যোগ’ কর্মসূচির প্রচারমূলক কর্মশালা - MZamin",
   "নীরব ঘাতক ওরাল ক্যান্সার বা মুখগহ্বরের ক্যান্সার - MZamin",
   "ডিএমপির ১০ পুলিশ কর্মকর্তাকে বদলি - MZamin",
-  "তা'লীমুল কুরআন ফাউন্ডেশন এর বার্ষিক সাধারণ সভা অনুষ্ঠিত"
+  "তা'লীমুল কুরআন ফাউন্ডেশন এর বার্ষিক সাধারণ সভা অনুষ্ঠিত",
+  "ন্যাশনাল ডক্টরস ফোরামের ফ্যাসিবাদবিরোধী চিকিৎসক সমাবেশ অনুষ্ঠিত"
  ],
  "seeded": [
   "dailysangram",
