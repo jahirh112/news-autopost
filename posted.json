@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66416",
-  "https://www.mzamin.com/article/66470",
   "https://www.mzamin.com/article/66469",
   "https://www.mzamin.com/article/66468",
   "https://www.mzamin.com/article/66467",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/72381",
   "https://dailysangram.com/economy/banking-insurance/rVWANTt8gUNm/",
   "https://dailysangram.com/bangladesh/education-campus/S3hFOeKC5eZK/",
-  "https://www.mzamin.com/article/72382"
+  "https://www.mzamin.com/article/72382",
+  "https://www.mzamin.com/article/72383",
+  "https://dailysangram.com/international/ECrQMRqefX8p/"
  ],
  "posts": [
   {
@@ -7525,10 +7525,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/S3hFOeKC5eZK/",
    "time": "2026-12-21T05:50:43.957643+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72383",
+   "time": "2026-12-21T06:00:53.225380+00:00"
   }
  ],
  "titles": [
-  "‘কান্ট্রি ভিশন’-এর চেয়ারম্যান হলেন শাহীন - MZamin",
   "ভোলায় শ্রমিক কল্যাণ ফেডারেশনের দ্বিবার্ষিক সম্মেলন",
   "দিনাজপুরে ট্যাপেন্টাডল ট্যাবলেট উদ্ধার, গ্রেপ্তার ২",
   "অ্যাডিলেডে হেডের ইতিহাস, টানা পাঁচ টেস্টে সেঞ্চুরির বিশ্বরেকর্ড - MZamin",
@@ -7827,7 +7830,8 @@
   "বরিশাল থেকে টানা তৃতীয় দিনের মতো ছাড়েনি কোনো দূরপাল্লার বাস - MZamin",
   "এবার চলচ্চিত্রের কেন্দ্রীয় চরিত্রে সেন্টু - MZamin",
   "খুলনা-গোপালগঞ্জ-ঢাকামুখী বাস বন্ধ, চলছে বিকল্প রুটে - MZamin",
-  "মেডিকেলে দেশসেরা হওয়া ইশরাকে ছাত্রশিবিরের সংবর্ধনা"
+  "মেডিকেলে দেশসেরা হওয়া ইশরাকে ছাত্রশিবিরের সংবর্ধনা",
+  "বিয়ে, মেয়েকে লালন-পালন, ওপেনএআই এজেন্টের গোপন পরিবার পরিকল্পনা - MZamin"
  ],
  "seeded": [
   "dailysangram",
