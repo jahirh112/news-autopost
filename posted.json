@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66445",
-  "https://www.mzamin.com/article/66443",
-  "https://www.mzamin.com/article/66442",
   "https://www.mzamin.com/article/66441",
   "https://www.mzamin.com/article/66440",
   "https://www.mzamin.com/article/66439",
@@ -2999,21 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/EG8Jtmn9acd6/",
   "https://www.mzamin.com/article/72393",
   "https://www.mzamin.com/article/72392",
-  "https://www.mzamin.com/article/72394"
+  "https://www.mzamin.com/article/72394",
+  "https://dailysangram.com/economy/banking-insurance/jcah5vpTooFD/",
+  "https://dailysangram.com/bangladesh/country-news/2bhQwICRlpxi/",
+  "https://www.mzamin.com/article/72395"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70151",
-   "time": "2026-12-14T08:10:40.483580+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70152",
-   "time": "2026-12-14T08:20:33.649942+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/tnPa7RslJzTh/",
-   "time": "2026-12-14T08:20:45.114525+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70153",
    "time": "2026-12-14T08:30:46.450521+00:00"
@@ -7521,11 +7509,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/EG8Jtmn9acd6/",
    "time": "2026-12-21T07:51:24.479508+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/jcah5vpTooFD/",
+   "time": "2026-12-21T08:20:48.972481+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/2bhQwICRlpxi/",
+   "time": "2026-12-21T08:20:59.387868+00:00"
   }
  ],
  "titles": [
-  "রোহিঙ্গা ইস্যুকে আন্তর্জাতিক রাডারে নতুনভাবে তুলে ধরতে হবে: স্বরাষ্ট্রমন্ত্রী",
-  "আরাকান আর্মি–নেইবার–বম মিলে ট্রায়াঙ্গুলার প্রেমের কাহিনি, মাঝখানে আমরা হচ্ছি স্যান্ডউইচ - MZamin",
   "ইউরোপের স্বপ্নভঙ্গ: সর্বস্ব হারিয়ে দেশে ফিরছেন হাজারো বাংলাদেশি - MZamin",
   "সুন্দরবনে দুই মাসে ১১৬ জিম্মি, আতঙ্কে পেশা ছাড়ছেন জেলেরা",
   "ভোলাহাটে সাংবাদিক জামিলের ওপর হামলা, ২৫ হাজার টাকা ও কাগজপত্র ছিনতাইয়ের অভিযোগ",
@@ -7823,7 +7817,9 @@
   "‘ইসলামী ব্যাংক কোনো সাইবার হামলার শিকার হয়নি’",
   "ঝিনাইদহে ১৩‘শ কৃষকের মাঝে বিনামূল্যে সার ও বীজ বিতরণ",
   "দিঘলিয়া উপজেলা জামায়াত কার্যালয়ে অগ্নিসংযোগে মামলা, গ্রেপ্তার নেই",
-  "‘সাংগঠনিক শৃঙ্খলা ও ত্যাগের ইতিহাসকে পাথেয় করে আগামী দিনের কর্মকাণ্ডকে আরও গতিশীল করতে হবে’"
+  "‘সাংগঠনিক শৃঙ্খলা ও ত্যাগের ইতিহাসকে পাথেয় করে আগামী দিনের কর্মকাণ্ডকে আরও গতিশীল করতে হবে’",
+  "সাইবার নিরাপত্তা ঝুঁকিতে বিকাশের ব্যাংকিং সেবা বন্ধ",
+  "খুলনায় বিশ্ব মেডিটেশন দিবস উদযাপন"
  ],
  "seeded": [
   "dailysangram",
