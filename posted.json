@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66767",
   "https://www.mzamin.com/article/66768",
   "https://www.mzamin.com/article/66769",
   "https://dailysangram.com/bangladesh/national/N7ZkgnlLeAhzS0ZO/",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/72694",
   "https://www.mzamin.com/article/72691",
   "https://dailysangram.com/bangladesh/education-campus/HysWctlRCHxrVAST/",
-  "https://www.mzamin.com/article/72722"
+  "https://www.mzamin.com/article/72722",
+  "https://www.mzamin.com/article/72733"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70452",
-   "time": "2026-12-14T16:10:49.130598+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/rqwPpAkYFn2wzS1m/",
-   "time": "2026-12-14T16:20:49.724558+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/Bf92uEIMYPIbrFP5/",
    "time": "2026-12-14T16:30:51.492400+00:00"
@@ -7505,10 +7497,13 @@
   {
    "url": "https://www.mzamin.com/article/72691",
    "time": "2026-12-21T15:50:56.748612+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72733",
+   "time": "2026-12-21T16:21:10.112762+00:00"
   }
  ],
  "titles": [
-  "নাশকতায় ভরসা আত্মগোপনে থাকা আওয়ামী লীগের",
   "৩০ ডিসেম্বর হার্ডিঞ্জ ব্রিজ পয়েন্টে জামায়াতের জনসভা",
   "জীবননগর সীমান্তে হেলিকপ্টার নামা রুখতে বাঁশের প্রতিবন্ধকতা, সড়কে বালুর ব্যারিকেড",
   "তরুণদের মেধা লালন করা গেলে বিশ্বকে নেতৃত্ব দেবে বাংলাদেশ",
@@ -7807,7 +7802,8 @@
   "২৮০০ কোটি টাকার বেক্সিমকো সুকুক পুনর্গঠনে বিএসইসির নীতিগত অনুমোদন - MZamin",
   "অসম্পূর্ণ কেওয়াইসি থাকা সব ব্যাংক হিসাবে লেনদেন বন্ধের নির্দেশ - MZamin",
   "ইডিসিএলের ইসমাইল-রফিকুলের বিরুদ্ধে স্বাস্থ্য মন্ত্রণালয়ে লিখিত অভিযোগ - MZamin",
-  "৪.৪ মেগাহার্টজ তরঙ্গ কিনল রবি ও বাংলালিংক, অবিক্রীত ৪ মেগাহার্টজ - MZamin"
+  "৪.৪ মেগাহার্টজ তরঙ্গ কিনল রবি ও বাংলালিংক, অবিক্রীত ৪ মেগাহার্টজ - MZamin",
+  "খালেদা জিয়ার জীবন ও নেতৃত্ব নতুন প্রজন্মের কাছে তুলে ধরতে ৮০ সেকেন্ডের ভিডিও ক্যাম্পেইন - MZamin"
  ],
  "seeded": [
   "dailysangram",
