@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66733",
-  "https://www.mzamin.com/article/66734",
   "https://www.mzamin.com/article/66735",
   "https://dailysangram.com/international/Wq23lNcZB7nv/",
   "https://www.mzamin.com/article/66737",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/72411",
   "https://www.mzamin.com/article/72413",
   "https://www.mzamin.com/article/72412",
-  "https://www.mzamin.com/article/72414"
+  "https://www.mzamin.com/article/72414",
+  "https://dailysangram.com/bangladesh/health/5bcnIIOJy207QVcS/",
+  "https://www.mzamin.com/article/72415"
  ],
  "posts": [
   {
@@ -7541,11 +7541,17 @@
   {
    "url": "https://www.mzamin.com/article/72414",
    "time": "2026-12-21T10:40:40.121950+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/health/5bcnIIOJy207QVcS/",
+   "time": "2026-12-21T10:50:52.981898+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72415",
+   "time": "2026-12-21T10:51:03.089331+00:00"
   }
  ],
  "titles": [
-  "সামরিক বাহিনীকে দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ থাকার আহ্বান স্পিকারের",
-  "দুইবার এগিয়েও জয় অধরা, শেষ মুহূর্তে আবাহনীকে রুখে দিলো মোহামেডান - MZamin",
   "ইবির অ্যারাবিক অ্যালামনাই অ্যাসোসিয়েশনের দ্বিতীয় রিইউনিয়ন - MZamin",
   "১৫ বছরে সামরিক বাহিনীকে ভুল পথে পরিচালিত করা হয়েছে: স্পিকার - MZamin",
   "বিচার বিভাগের প্রকৃত স্বাধীনতায় কাঠামোগত উন্নয়ন জরুরি: প্রধান বিচারপতি - MZamin",
@@ -7843,7 +7849,9 @@
   "দেশে নিপাহ ভাইরাসে এ পর্যন্ত মারা গেছেন ২৫০ জন, মৃত্যুহার ৭২ - MZamin",
   "দেশে গৃহযুদ্ধ সৃষ্টির লক্ষ্যে প্রতিবেশী রাষ্ট্রের তৎপরতা আশঙ্কাজনক: স্পিকার - MZamin",
   "তলানিতে থাকা ইউনাইটেডের সামনে কী অপেক্ষা করছে - MZamin",
-  "জামায়াত এমপি শাহজাহান চৌধুরীর রুকন পদ বাতিল - MZamin"
+  "জামায়াত এমপি শাহজাহান চৌধুরীর রুকন পদ বাতিল - MZamin",
+  "হাম উপসর্গে ২৪ ঘন্টায় ৬ জনের মৃত্যু",
+  "ফেরত এলো চুরি হওয়া ৯২.৫৪ কোটি রুপি, নিরাপত্তা নিয়ে উদ্বেগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
