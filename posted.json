@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66751",
-  "https://dailysangram.com/bangladesh/country-news/vb0xEHe40TDH/",
-  "https://www.mzamin.com/article/66753",
-  "https://www.mzamin.com/article/66752",
-  "https://www.mzamin.com/article/66754",
   "https://www.mzamin.com/article/66755",
   "https://www.mzamin.com/article/66757",
   "https://www.mzamin.com/article/66756",
@@ -2999,13 +2994,14 @@
   "https://www.mzamin.com/article/72427",
   "https://www.mzamin.com/article/72442",
   "https://www.mzamin.com/article/72448",
-  "https://www.mzamin.com/article/72446"
+  "https://www.mzamin.com/article/72446",
+  "https://www.mzamin.com/article/72451",
+  "https://dailysangram.com/bangladesh/education-campus/4dqaTJCpiM34R224/",
+  "https://www.mzamin.com/article/72450",
+  "https://dailysangram.com/bangladesh/country-news/ptqHVswtJ6BKOfN3/",
+  "https://www.mzamin.com/article/72449"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/Cf0GztVeWzHxDIzS/",
-   "time": "2026-12-14T14:10:37.222162+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70204",
    "time": "2026-12-14T14:20:41.088061+00:00"
@@ -7501,12 +7497,21 @@
   {
    "url": "https://www.mzamin.com/article/72448",
    "time": "2026-12-21T14:02:00.829857+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72451",
+   "time": "2026-12-21T14:11:46.517803+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/4dqaTJCpiM34R224/",
+   "time": "2026-12-21T14:13:19.373524+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72450",
+   "time": "2026-12-21T14:14:08.745310+00:00"
   }
  ],
  "titles": [
-  "বরিশালে হচ্ছে নাডি থ্রি টুর্নামেন্ট - MZamin",
-  "কুড়িগ্রামে শ্রমিককল্যাণ ফেডারেশনের দ্বি-বার্ষিক সম্মেলন অনুষ্ঠিত",
-  "নূরানী বোর্ডের সমাপনী পরীক্ষায় পাসের হার ৮৯.৮২ শতাংশ",
   "পরিচয় মিলল যুবকের মাথায় আগুন ধরিয়ে দেওয়া ব্যক্তির",
   "দীর্ঘদিনের দুর্ভোগ ঘুচাতে খোকসায় তিন রাস্তা করে দিলেন আনোয়ার খান",
   "পাটকেলঘাটায় কনসার্ট ঘিরে বিএনপি-ছাত্রদলের দুই পক্ষের তিন দফা সংঘর্ষ, আহত ১৫",
@@ -7803,7 +7808,10 @@
   "রিহ্যাবের পাঁচ দিনব্যাপী আবাসন মেলা শুরু ২৪ ডিসেম্বর - MZamin",
   "পাঁচটি প্রতিষ্ঠানের ৫ পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ - MZamin",
   "সংসদের মেয়াদ শেষ হওয়া পর্যন্ত সরকার স্থিতিশীল থাকবে: আনোয়ার ইব্রাহিম - MZamin",
-  "গুলশান থানা বিএনপির আহ্বায়ক হলেন শরীফ উদ্দিন জুয়েল - MZamin"
+  "গুলশান থানা বিএনপির আহ্বায়ক হলেন শরীফ উদ্দিন জুয়েল - MZamin",
+  "নারীর অবৈতনিক কৃষিশ্রমের মূল্য বছরে ৮ লাখ ৬৩ হাজার কোটি টাকা: সিপিডি - MZamin",
+  "গাজীপুর পুলিশ লাইন্স স্কুলের বার্ষিক পরীক্ষার ফল প্রকাশ, পুরস্কার বিতরণ",
+  "সাইবার হামলার ঝুঁকি, নিরাপত্তা জোরদারের নির্দেশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
