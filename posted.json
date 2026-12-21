@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66762",
-  "https://www.mzamin.com/article/66763",
   "https://www.mzamin.com/article/66764",
   "https://www.mzamin.com/article/66765",
   "https://www.mzamin.com/article/66766",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/2cwIVLEd0W3AbVHo/",
   "https://www.mzamin.com/article/72464",
   "https://www.mzamin.com/article/72672",
-  "https://dailysangram.com/bangladesh/crime/nQZy6ILonJ44ECt6/"
+  "https://dailysangram.com/bangladesh/crime/nQZy6ILonJ44ECt6/",
+  "https://www.mzamin.com/article/72681",
+  "https://www.mzamin.com/article/72680"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/BjfeX2ruykO2MtDO/",
-   "time": "2026-12-14T15:30:50.962547+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Fzg7hNIeODScx7Aq/",
-   "time": "2026-12-14T15:31:05.824244+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70452",
    "time": "2026-12-14T16:10:49.130598+00:00"
@@ -7497,11 +7489,17 @@
   {
    "url": "https://www.mzamin.com/article/72672",
    "time": "2026-12-21T15:22:01.579584+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72681",
+   "time": "2026-12-21T15:30:54.050480+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72680",
+   "time": "2026-12-21T15:31:43.080177+00:00"
   }
  ],
  "titles": [
-  "মরা সাপের লেজ নাড়াচাড়া করে মোদি বোঝাতে চান এটি জীবিত: হাসনাত - MZamin",
-  "আইনই ন্যায়বিচার নিশ্চিত করবে, কারও অনুগ্রহে নয়  -- প্রধানমন্ত্রী",
   "কৌশলে দেশে অস্থিতিশীলতা উসকে দিচ্ছেন নির্বাসিত স্বৈরাচার হাসিনা",
   "মিয়ানমার থেকে আসছে মাদক, যাচ্ছে অস্ত্র",
   "নাশকতায় ভরসা আত্মগোপনে থাকা আওয়ামী লীগের",
@@ -7799,7 +7797,9 @@
   "তা'লীমুল কুরআন ফাউন্ডেশন এর বার্ষিক সাধারণ সভা অনুষ্ঠিত",
   "ন্যাশনাল ডক্টরস ফোরামের ফ্যাসিবাদবিরোধী চিকিৎসক সমাবেশ অনুষ্ঠিত",
   "শহীদ মেহেদীর কবর জিয়ারত করলেন গাজীপুরের ডিসি",
-  "মিরপুরে নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে প্রাইভেটকার, নিহত ১ - MZamin"
+  "মিরপুরে নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে প্রাইভেটকার, নিহত ১ - MZamin",
+  "২৮০০ কোটি টাকার বেক্সিমকো সুকুক পুনর্গঠনে বিএসইসির নীতিগত অনুমোদন - MZamin",
+  "অসম্পূর্ণ কেওয়াইসি থাকা সব ব্যাংক হিসাবে লেনদেন বন্ধের নির্দেশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
