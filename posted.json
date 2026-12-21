@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66721",
-  "https://www.mzamin.com/article/66722",
-  "https://www.mzamin.com/article/66723",
   "https://www.mzamin.com/article/66724",
   "https://www.mzamin.com/article/66728",
   "https://www.mzamin.com/article/66727",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/72403",
   "https://www.mzamin.com/article/72404",
   "https://www.mzamin.com/article/72402",
-  "https://www.mzamin.com/article/72405"
+  "https://www.mzamin.com/article/72405",
+  "https://dailysangram.com/bangladesh/national/TRzzcHHimEDpQpWM/",
+  "https://www.mzamin.com/article/72407",
+  "https://www.mzamin.com/article/72406"
  ],
  "posts": [
   {
@@ -7509,10 +7509,13 @@
   {
    "url": "https://www.mzamin.com/article/72405",
    "time": "2026-12-21T09:20:50.611627+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/TRzzcHHimEDpQpWM/",
+   "time": "2026-12-21T09:40:38.254411+00:00"
   }
  ],
  "titles": [
-  "ভূরুঙ্গামারী থেকে নিখোঁজ হওয়া দুই বোনকে জামালপুর থেকে উদ্ধার, গ্রেফতার-১",
   "ভোটার তালিকা মামলায় সোনিয়া গান্ধীর বিরুদ্ধে এফআইআর করার নির্দেশ দিল্লি আদালতের - MZamin",
   "এলএলবি পরীক্ষায় অব্যবস্থাপনা, সেন্ট্রাল উইমেন কলেজ কেন্দ্রে ১৮ পরীক্ষার্থী বহিষ্কার",
   "কেবল আইনের শাসন নয়, ন্যায়বিচার প্রতিষ্ঠাই রাষ্ট্রের অঙ্গীকার : প্রধানমন্ত্রী",
@@ -7811,7 +7814,8 @@
   "২৯ ডিসেম্বর থেকে ২ কোটি ২৭ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানো হবে - MZamin",
   "অস্ট্রেলিয়াকে হারিয়ে ১৫ বছরের আক্ষেপ ঘোচালো নিউজিল্যান্ড - MZamin",
   "ডিজিটাল ব্যাংকিং সার্ভার চালু রাখলে অনেক বড় ক্ষতি হয়ে যেতে পারে: অর্থমন্ত্রী - MZamin",
-  "তেভেজের বিদায়ী ম্যাচে হ্যাটট্রিক মেসির - MZamin"
+  "তেভেজের বিদায়ী ম্যাচে হ্যাটট্রিক মেসির - MZamin",
+  "এক এনআইডির বিপরীতে সর্বোচ্চ ৫ সিম, সিদ্ধান্ত চূড়ান্ত"
  ],
  "seeded": [
   "dailysangram",
