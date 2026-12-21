@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66745",
   "https://dailysangram.com/bangladesh/politics/I0wyJf3hZbuD/",
   "https://www.mzamin.com/article/66744",
   "https://www.mzamin.com/article/66746",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/yjK6REdJJtQAXjQL/",
   "https://dailysangram.com/bangladesh/crime/LJ2BVrwxRA2HTMAo/",
   "https://dailysangram.com/bangladesh/country-news/GOqGLhSscMp4tjwA/",
-  "https://dailysangram.com/bangladesh/country-news/yjim8BPua6mrHHKF/"
+  "https://dailysangram.com/bangladesh/country-news/yjim8BPua6mrHHKF/",
+  "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/"
  ],
  "posts": [
   {
@@ -7509,10 +7509,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/yjim8BPua6mrHHKF/",
    "time": "2026-12-21T12:40:59.122061+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/",
+   "time": "2026-12-21T12:50:47.770805+00:00"
   }
  ],
  "titles": [
-  "হারানো শিশুকে মায়ের কোলে ফেরাল আনসার-ভিডিপি",
   "বিচার বিভাগের স্বাধীনতা, অতীতের ‘ঐতিহাসিক ভুল’ ও ৫ আগস্ট কেন্দ্রিক মামলার বিচারে আইনমন্ত্রীর খোলামেলা বক্তব্য - MZamin",
   "শায়রুল কবির খানের বাবা আর নেই - MZamin",
   "জনগনের নিরাপত্তা বজায় রাখতে যা প্রয়োজন আইনশৃঙ্খলা বাহিনী তাই করবে: স্বরাষ্ট্রমন্ত্রী - MZamin",
@@ -7811,7 +7814,8 @@
   "সাংবাদিক মোস্তফা মোঘল কে দেখতে হাসপাতালে জামায়াত নেতৃবৃন্দ",
   "গজারিয়ায় মহাসড়কে গাছ ফেলে অবরোধের চেষ্টা",
   "দালালচক্র, যন্ত্রের অচলতা ও সিন্ডিকেটের বেড়াজালে পাইকগাছা স্বাস্থ্য কমপ্লেক্স",
-  "জগন্নাথপুর পৌরসভা নির্বাচনে জামায়াতের মেয়র প্রার্থী কবীর উদ্দিন"
+  "জগন্নাথপুর পৌরসভা নির্বাচনে জামায়াতের মেয়র প্রার্থী কবীর উদ্দিন",
+  "মাদারীপুরের পুলিশ সুপারকে বদলি, নতুন দায়িত্বে আব্দুর রউফ"
  ],
  "seeded": [
   "dailysangram",
