@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66655",
-  "https://www.mzamin.com/article/66669",
-  "https://www.mzamin.com/article/66473",
-  "https://dailysangram.com/bangladesh/national/e1Wm0k4K7dUdFDAd/",
   "https://www.mzamin.com/article/66418",
   "https://www.mzamin.com/article/66668",
   "https://www.mzamin.com/article/66472",
@@ -2999,21 +2995,13 @@
   "https://dailysangram.com/economy/banking-insurance/itBZbIArpNly/",
   "https://dailysangram.com/economy/banking-insurance/N4Mg0OIjRnMs/",
   "https://www.mzamin.com/article/72377",
-  "https://www.mzamin.com/article/72378"
+  "https://www.mzamin.com/article/72378",
+  "https://dailysangram.com/bangladesh/education-campus/o1iWHwJm9sbY/",
+  "https://dailysangram.com/international/KKek7BHv5Lgg/",
+  "https://dailysangram.com/bangladesh/education-campus/n68jWyJjG6T8/",
+  "https://www.mzamin.com/article/72379"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70136",
-   "time": "2026-12-14T05:11:03.811812+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/QsmIhIqsHxzE/",
-   "time": "2026-12-14T05:21:07.504096+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70137",
-   "time": "2026-12-14T05:21:33.481415+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/Bpd36bylVONl/",
    "time": "2026-12-14T05:30:50.569306+00:00"
@@ -7521,13 +7509,25 @@
   {
    "url": "https://www.mzamin.com/article/72378",
    "time": "2026-12-21T05:10:49.626939+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/o1iWHwJm9sbY/",
+   "time": "2026-12-21T05:20:44.876810+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/KKek7BHv5Lgg/",
+   "time": "2026-12-21T05:20:54.916592+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/n68jWyJjG6T8/",
+   "time": "2026-12-21T05:21:10.526472+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72379",
+   "time": "2026-12-21T05:21:56.246160+00:00"
   }
  ],
  "titles": [
-  "রাজৈরে পুলিশের সঙ্গে আওয়ামী লীগের সংঘর্ষ, ঢাকা-বরিশাল রুটে যান চলাচল বন্ধ - MZamin",
-  "ইউনাইটেড হেলথকেয়ারের প্রধানকে হত্যা: লুইজি ম্যানজিওনের ৩৫ বছরের কারাদণ্ড - MZamin",
-  "দ্রুত মামলা নিষ্পত্তিতে বাস্তবসম্মত পথ খোঁজার তাগিদ প্রধানমন্ত্রীর - MZamin",
-  "শরীয়তপুরে জমি দখল ও বসতবাড়ি থেকে উচ্ছেদের অভিযোগ, বিচারের দাবিতে সংবাদ সম্মেলন - MZamin",
   "বান্দরবানের তিন উপজেলায় ভ্রমণে নিষেধাজ্ঞা - MZamin",
   "ব্রাজিলের দায়িত্ব ছাড়ার কথা ভাবছেন আনচেলোত্তি! - MZamin",
   "দেশের স্বাধীনতা সার্বভৌমত্ব নিয়ে ষড়যন্ত্রকারীদের বিরুদ্ধে সতর্ক থাকতে হবে: অধ্যাপক মুজিবুর রহমান",
@@ -7823,7 +7823,11 @@
   "সোনালী ও বিডিবিএলে সাইবার হামলা, ইসলামী ব্যাংকের গ্রাহকদের টাকা উধাও",
   "ব্যাংকিং খাতে সাইবার হামলা, এখনই যা করা দরকার",
   "মুকসুদপুরে দ্বিতীয় দিনেও বন্ধ সড়ক যোগাযোগ - MZamin",
-  "বরগুনা থেকে ঢাকাগামী বাস চলাচল বন্ধ, ভোগান্তিতে যাত্রীরা - MZamin"
+  "বরগুনা থেকে ঢাকাগামী বাস চলাচল বন্ধ, ভোগান্তিতে যাত্রীরা - MZamin",
+  "মেডিকেলের শীর্ষ তিনের দুজনই মেয়ে",
+  "সাইবার ঝুঁকিতে মালয়েশিয়ায় ব্যাংক লেনদেন সীমিত",
+  "একই মেডিকেলে ভর্তির সুযোগ পেলেন যমজ বোন",
+  "বরিশাল থেকে টানা তৃতীয় দিনের মতো ছাড়েনি কোনো দূরপাল্লার বাস - MZamin"
  ],
  "seeded": [
   "dailysangram",
