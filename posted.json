@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66468",
-  "https://www.mzamin.com/article/66467",
   "https://www.mzamin.com/article/66466",
   "https://www.mzamin.com/article/66465",
   "https://www.mzamin.com/article/66464",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/72382",
   "https://www.mzamin.com/article/72383",
   "https://dailysangram.com/international/ECrQMRqefX8p/",
-  "https://www.mzamin.com/article/72384"
+  "https://www.mzamin.com/article/72384",
+  "https://dailysangram.com/bangladesh/education-campus/efuizHwOUXKL/",
+  "https://www.mzamin.com/article/72385"
  ],
  "posts": [
   {
@@ -7533,11 +7533,17 @@
   {
    "url": "https://www.mzamin.com/article/72384",
    "time": "2026-12-21T06:20:39.114677+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/efuizHwOUXKL/",
+   "time": "2026-12-21T06:30:50.952629+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72385",
+   "time": "2026-12-21T06:31:30.837273+00:00"
   }
  ],
  "titles": [
-  "দিনাজপুরে ট্যাপেন্টাডল ট্যাবলেট উদ্ধার, গ্রেপ্তার ২",
-  "অ্যাডিলেডে হেডের ইতিহাস, টানা পাঁচ টেস্টে সেঞ্চুরির বিশ্বরেকর্ড - MZamin",
   "বিরোধপূর্ণ জমি দখলের অভিযোগ, বিএনপি নেতাকে শোকজ",
   "গোপালগঞ্জে সড়ক অবরোধ-আগুন, পদ্মা সেতু হয়ে ১১ জেলায় বাস চলাচল বন্ধ - MZamin",
   "ম্যারাডোনার মৃত্যু কি চিকিৎসকদের অবহেলায়? রায় ঘিরে আর্জেন্টিনায় উত্তেজনা - MZamin",
@@ -7835,7 +7841,9 @@
   "খুলনা-গোপালগঞ্জ-ঢাকামুখী বাস বন্ধ, চলছে বিকল্প রুটে - MZamin",
   "মেডিকেলে দেশসেরা হওয়া ইশরাকে ছাত্রশিবিরের সংবর্ধনা",
   "বিয়ে, মেয়েকে লালন-পালন, ওপেনএআই এজেন্টের গোপন পরিবার পরিকল্পনা - MZamin",
-  "এলএনজি টার্মিনালে রক্ষণাবেক্ষণ, ১৬ ঘণ্টা সারাদেশে কমতে পারে ‘গ্যাসের চাপ’ - MZamin"
+  "এলএনজি টার্মিনালে রক্ষণাবেক্ষণ, ১৬ ঘণ্টা সারাদেশে কমতে পারে ‘গ্যাসের চাপ’ - MZamin",
+  "বরাদ্দের টাকা থেকে খরচ শেষে ‘৩০ টাকা’ ফেরত দিলেন ঢাবি হল সংসদ নেতা",
+  "নিউ ইয়র্কে বাংলাদেশি স্কুল সেফটি কর্মকর্তাদের মিলনমেলা - MZamin"
  ],
  "seeded": [
   "dailysangram",
