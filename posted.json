@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/HWYvtwag4cYB/",
-  "https://dailysangram.com/bangladesh/country-news/Ekwqrd8vlxwb/",
   "https://dailysangram.com/bangladesh/country-news/mdy2z8UGOGXZ/",
   "https://www.mzamin.com/article/66738",
   "https://www.mzamin.com/article/66739",
@@ -2999,29 +2997,11 @@
   "https://www.mzamin.com/article/72415",
   "https://www.mzamin.com/article/72418",
   "https://www.mzamin.com/article/72417",
-  "https://www.mzamin.com/article/72416"
+  "https://www.mzamin.com/article/72416",
+  "https://www.mzamin.com/article/72420",
+  "https://www.mzamin.com/article/72419"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/court/c9aO2F7AVvcKxscV/",
-   "time": "2026-12-14T11:20:48.497617+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70163",
-   "time": "2026-12-14T11:21:01.303550+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70166",
-   "time": "2026-12-14T11:30:46.131865+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70165",
-   "time": "2026-12-14T11:30:56.791793+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70164",
-   "time": "2026-12-14T11:31:09.554580+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70168",
    "time": "2026-12-14T11:40:44.194774+00:00"
@@ -7557,11 +7537,17 @@
   {
    "url": "https://www.mzamin.com/article/72416",
    "time": "2026-12-21T11:01:14.165044+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72420",
+   "time": "2026-12-21T11:31:34.656517+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72419",
+   "time": "2026-12-21T11:31:45.262129+00:00"
   }
  ],
  "titles": [
-  "বিসিআইয়ের ৪০তম বার্ষিক সাধারণ সভা অনুষ্ঠিত - MZamin",
-  "৪০ লাখ পোশাকশ্রমিক ও পরিবারের স্বাস্থ্যসেবায় বিজিএমইএ-ক্লিনিকলের চুক্তি - MZamin",
   "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান, সম্পাদক জাফর",
   "বাংলাদেশের মানচিত্রের দিকে কেউ লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: বিরোধীদলীয় নেতা",
   "জেলা পর্যায়ে চালু হবে এআই ও ফ্রিল্যান্সিং প্রশিক্ষণ, বাধ্যতামূলক হচ্ছে ভাষা কোর্স: ক্রীড়া প্রতিমন্ত্রী",
@@ -7859,7 +7845,9 @@
   "ফেরত এলো চুরি হওয়া ৯২.৫৪ কোটি রুপি, নিরাপত্তা নিয়ে উদ্বেগ - MZamin",
   "পিএসএলে বিদেশিদের জন্য কাঁড়ি কাঁড়ি টাকা ঢালায় ক্ষুব্ধ হাফিজ - MZamin",
   "২০২৭ সালে শিক্ষাপ্রতিষ্ঠানে ছুটি ৭১ দিন - MZamin",
-  "ঢাকায় ৩টি রুটে মনোরেল চালু করতে কাজ শুরু করার নিদের্শ প্রধানমন্ত্রীর - MZamin"
+  "ঢাকায় ৩টি রুটে মনোরেল চালু করতে কাজ শুরু করার নিদের্শ প্রধানমন্ত্রীর - MZamin",
+  "বিইউপির ‘অ্যাডভেন্ট এইচআর ৫.০’-এর চূড়ান্ত পর্ব ও পুরস্কার বিতরণী অনুষ্ঠিত - MZamin",
+  "ক্ষুদে বিজ্ঞানীদের উদ্ভাবন স্বনির্ভর বাংলাদেশ গড়ার অন্যতম ভিত্তি: রশিদুজ্জামান মিল্লাত - MZamin"
  ],
  "seeded": [
   "dailysangram",
