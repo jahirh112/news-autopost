@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66744",
-  "https://www.mzamin.com/article/66746",
   "https://www.mzamin.com/article/66747",
   "https://www.mzamin.com/article/66748",
   "https://dailysangram.com/bangladesh/politics/e7GY2B00arTD/",
@@ -2999,33 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/GOqGLhSscMp4tjwA/",
   "https://dailysangram.com/bangladesh/country-news/yjim8BPua6mrHHKF/",
   "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/",
-  "https://dailysangram.com/bangladesh/crime/mAL2FRFnzwc9VuzO/"
+  "https://dailysangram.com/bangladesh/crime/mAL2FRFnzwc9VuzO/",
+  "https://dailysangram.com/bangladesh/country-news/YJq7rYB1tKgzr1n7/",
+  "https://dailysangram.com/bangladesh/education-campus/iZV2OKqFmgVzGMSn/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70188",
-   "time": "2026-12-14T13:20:41.550309+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Qq0iZ56uQhLdyKlD/",
-   "time": "2026-12-14T13:20:55.921912+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/R5RXNjJpYlnP8El4/",
-   "time": "2026-12-14T13:21:06.966958+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70187",
-   "time": "2026-12-14T13:21:17.206154+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/7wfBM6YMPFePsFJX/",
-   "time": "2026-12-14T13:30:47.859013+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70189",
-   "time": "2026-12-14T13:31:01.253465+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/mX1Vd0p6sP9vKMdw/",
    "time": "2026-12-14T13:50:45.227293+00:00"
@@ -7509,11 +7485,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/mAL2FRFnzwc9VuzO/",
    "time": "2026-12-21T13:10:45.848133+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/YJq7rYB1tKgzr1n7/",
+   "time": "2026-12-21T13:30:51.810487+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/iZV2OKqFmgVzGMSn/",
+   "time": "2026-12-21T13:31:03.377989+00:00"
   }
  ],
  "titles": [
-  "শায়রুল কবির খানের বাবা আর নেই - MZamin",
-  "জনগনের নিরাপত্তা বজায় রাখতে যা প্রয়োজন আইনশৃঙ্খলা বাহিনী তাই করবে: স্বরাষ্ট্রমন্ত্রী - MZamin",
   "১০ টনের সেতুতে ৩০ টনের ট্রাক, ভেঙে গেছে সোনাহাট সেতু, যান চলাচল বন্ধ",
   "আমাদের শিশু ও তরুণ-তরুণীদের প্রতিভা দেখে আমরা অভিভূত: ছাত্রশিবিরের সায়েন্স ফেস্টে বিরোধীদলীয় নেতা",
   "গাজীপুরে আইনশৃঙ্খলা উন্নয়নে চ্যালেঞ্জ মোকাবিলায় প্রস্তুত পুলিশ: জিএমপি কমিশনার",
@@ -7811,7 +7793,9 @@
   "দালালচক্র, যন্ত্রের অচলতা ও সিন্ডিকেটের বেড়াজালে পাইকগাছা স্বাস্থ্য কমপ্লেক্স",
   "জগন্নাথপুর পৌরসভা নির্বাচনে জামায়াতের মেয়র প্রার্থী কবীর উদ্দিন",
   "মাদারীপুরের পুলিশ সুপারকে বদলি, নতুন দায়িত্বে আব্দুর রউফ",
-  "জিয়াউল আহসানের জমি-ফ্ল্যাট ও ব্যাংক হিসাব অবরুদ্ধ"
+  "জিয়াউল আহসানের জমি-ফ্ল্যাট ও ব্যাংক হিসাব অবরুদ্ধ",
+  "দিঘলিয়ায় জামায়াত কার্যালয়ে অগ্নিসংযোগের প্রতিবাদে স্মারকলিপি পেশ",
+  "গ্রামীণফোন একাডেমির সঙ্গে জাতীয় বিশ্ববিদ্যালয়ের চুক্তি স্বাক্ষর"
  ],
  "seeded": [
   "dailysangram",
