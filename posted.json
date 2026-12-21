@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66760",
-  "https://dailysangram.com/international/HoSmIAJrwkkH/",
   "https://dailysangram.com/bangladesh/politics/KvBOSawn2PvM/",
   "https://www.mzamin.com/article/66761",
   "https://www.mzamin.com/article/66762",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/capital/W3S2uwpVvSCsFI1s/",
   "https://dailysangram.com/bangladesh/capital/GGDwwadhXURXjhbb/",
   "https://dailysangram.com/bangladesh/country-news/HysWctlRCHxrVAST/",
-  "https://www.mzamin.com/article/72465"
+  "https://www.mzamin.com/article/72465",
+  "https://dailysangram.com/bangladesh/country-news/2cwIVLEd0W3AbVHo/",
+  "https://www.mzamin.com/article/72464"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70227",
-   "time": "2026-12-14T15:10:51.398672+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/o5Mi9gjbR5La6Vmm/",
    "time": "2026-12-14T15:20:45.388604+00:00"
@@ -7497,10 +7493,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/GGDwwadhXURXjhbb/",
    "time": "2026-12-21T14:51:36.047896+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/2cwIVLEd0W3AbVHo/",
+   "time": "2026-12-21T15:11:29.197327+00:00"
   }
  ],
  "titles": [
-  "হেফাজতে আমির আল্লামা বাবুনগরীর শারীরিক অবস্থার খোঁজ নিতে হাসপাতালে প্রধানমন্ত্রী",
   "ওষুধ ও খাদ্যশিল্পের বিকাশে বিশ্ববিদ্যালয় ও শিল্পপ্রতিষ্ঠানের কার্যকর অংশীদারত্বের আহ্বান ড. জিয়াউদ্দিন হায়দারের - MZamin",
   "মরা সাপের লেজ নাড়াচাড়া করে মোদি বোঝাতে চান এটি জীবিত: হাসনাত - MZamin",
   "আইনই ন্যায়বিচার নিশ্চিত করবে, কারও অনুগ্রহে নয়  -- প্রধানমন্ত্রী",
@@ -7799,7 +7798,8 @@
   "নীরব ঘাতক ওরাল ক্যান্সার বা মুখগহ্বরের ক্যান্সার - MZamin",
   "ডিএমপির ১০ পুলিশ কর্মকর্তাকে বদলি - MZamin",
   "তা'লীমুল কুরআন ফাউন্ডেশন এর বার্ষিক সাধারণ সভা অনুষ্ঠিত",
-  "ন্যাশনাল ডক্টরস ফোরামের ফ্যাসিবাদবিরোধী চিকিৎসক সমাবেশ অনুষ্ঠিত"
+  "ন্যাশনাল ডক্টরস ফোরামের ফ্যাসিবাদবিরোধী চিকিৎসক সমাবেশ অনুষ্ঠিত",
+  "শহীদ মেহেদীর কবর জিয়ারত করলেন গাজীপুরের ডিসি"
  ],
  "seeded": [
   "dailysangram",
