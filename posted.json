@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66475",
-  "https://www.mzamin.com/article/66656",
-  "https://www.mzamin.com/article/66670",
   "https://www.mzamin.com/article/66474",
   "https://www.mzamin.com/article/66655",
   "https://www.mzamin.com/article/66669",
@@ -2999,17 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/RoALZYQkVpG5/",
   "https://www.mzamin.com/article/72375",
   "https://www.mzamin.com/article/72376",
-  "https://dailysangram.com/bangladesh/immigrants/9aVnHNrcBgo0/"
+  "https://dailysangram.com/bangladesh/immigrants/9aVnHNrcBgo0/",
+  "https://dailysangram.com/economy/banking-insurance/itBZbIArpNly/",
+  "https://dailysangram.com/economy/banking-insurance/N4Mg0OIjRnMs/",
+  "https://www.mzamin.com/article/72377"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70135",
-   "time": "2026-12-14T05:01:04.143116+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/1z5SFfkFWrTI/",
-   "time": "2026-12-14T05:01:25.353951+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/UTsyE0A9unja/",
    "time": "2026-12-14T05:01:49.144377+00:00"
@@ -7529,12 +7521,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/immigrants/9aVnHNrcBgo0/",
    "time": "2026-12-21T04:51:22.149882+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/itBZbIArpNly/",
+   "time": "2026-12-21T05:00:59.475406+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/N4Mg0OIjRnMs/",
+   "time": "2026-12-21T05:01:14.074033+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72377",
+   "time": "2026-12-21T05:01:25.827208+00:00"
   }
  ],
  "titles": [
-  "ইরানে মসজিদে হামলা, নিহত ৪",
-  "শিবচরে হাইওয়েতে গাড়ির সংকট, বিপাকে যাত্রীরা - MZamin",
-  "বেনাপোল সীমান্তে কঠোর নিরাপত্তা",
   "মাদারীপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ",
   "রাজৈরে পুলিশের সঙ্গে আওয়ামী লীগের সংঘর্ষ, ঢাকা-বরিশাল রুটে যান চলাচল বন্ধ - MZamin",
   "ইউনাইটেড হেলথকেয়ারের প্রধানকে হত্যা: লুইজি ম্যানজিওনের ৩৫ বছরের কারাদণ্ড - MZamin",
@@ -7831,7 +7832,10 @@
   "ঝিনাইদহে ত্রাণের মাংস সরানোর অভিযোগ, এমপির হস্তক্ষেপে উদ্ধার",
   "ব্যারিকেডে অবরুদ্ধ গোপালগঞ্জ, স্থবির জনজীবন - MZamin",
   "বাংলাদেশের সঙ্গে সাংস্কৃতিক সম্পর্ক জোরদারে আগ্রহী কেন রাশিয়া? - MZamin",
-  "লন্ডনে শহীদ হাদির শাহাদাতবার্ষিকীতে উন্মোচিত হলো স্মারক ম্যাগাজিন ‘চির উন্নত শির’"
+  "লন্ডনে শহীদ হাদির শাহাদাতবার্ষিকীতে উন্মোচিত হলো স্মারক ম্যাগাজিন ‘চির উন্নত শির’",
+  "সোনালী ও বিডিবিএলে সাইবার হামলা, ইসলামী ব্যাংকের গ্রাহকদের টাকা উধাও",
+  "ব্যাংকিং খাতে সাইবার হামলা, এখনই যা করা দরকার",
+  "মুকসুদপুরে দ্বিতীয় দিনেও বন্ধ সড়ক যোগাযোগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
