@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66676",
-  "https://www.mzamin.com/article/66661",
   "https://www.mzamin.com/article/66681",
   "https://www.mzamin.com/article/66667",
   "https://www.mzamin.com/article/66660",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/72365",
   "https://www.mzamin.com/article/72364",
   "https://www.mzamin.com/article/72366",
-  "https://dailysangram.com/economy/banking-insurance/DVsOMlXGTEmQ/"
+  "https://dailysangram.com/economy/banking-insurance/DVsOMlXGTEmQ/",
+  "https://www.mzamin.com/article/72367",
+  "https://www.mzamin.com/article/72368"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70124",
-   "time": "2026-12-14T03:10:49.336026+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/dsGAXVMe1X1K/",
    "time": "2026-12-14T03:30:41.959662+00:00"
@@ -7513,11 +7509,17 @@
   {
    "url": "https://www.mzamin.com/article/72366",
    "time": "2026-12-21T03:10:44.140553+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72367",
+   "time": "2026-12-21T03:20:37.413812+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72368",
+   "time": "2026-12-21T03:20:48.117455+00:00"
   }
  ],
  "titles": [
-  "প্যারিসে মহান বিজয় দিবস উপলক্ষে বাংলাদেশী নাগরিক পরিষদ–ফ্রান্সের আলোচনা সভা",
-  "খুলনায় ওষুধ ব্যবসায়ীদের ওপর একের পর গুলি",
   "সুন্দরবনে ডুবে যাওয়া লাইটার জাহাজ এখনো উদ্ধার হয়নি",
   "প্রাইভেট ইউনিভার্সিটি পূর্বের শাখা শিবিরের উদ্যোগে সিলিকন ইন্টেলিজেন্স সেমিনার অনুষ্ঠিত",
   "বিদেশি গোয়েন্দাদের সাথে সম্পৃক্ততা, চার দেশীয় গুপ্তচর গ্রেপ্তার",
@@ -7815,7 +7817,9 @@
   "নির্বাচন বাতিলের মতো পরিস্থিতি তৈরি হয়নি - MZamin",
   "সৌদি আরবের অভ্যন্তরে তিনটি বড় হামলার দাবি হুতিদের - MZamin",
   "আনোয়ার ইব্রাহিম সরকারের ওপর থেকে সমর্থন প্রত্যাহার: সাধারণ নির্বাচন আয়োজনের দাবি - MZamin",
-  "ইরান জানে কীভাবে পারমাণবিক বোমা বানাতে হয়: ইব্রাহিম রেজাই - MZamin"
+  "ইরান জানে কীভাবে পারমাণবিক বোমা বানাতে হয়: ইব্রাহিম রেজাই - MZamin",
+  "কেন হরমুজ প্রণালিতে জাহাজে হামলা বাড়াচ্ছে ইরান? - MZamin",
+  "পুলিশ ক্লিয়ারেন্স: ফি বেড়ে ১,৭২৫, বখশিশ কত? - MZamin"
  ],
  "seeded": [
   "dailysangram",
