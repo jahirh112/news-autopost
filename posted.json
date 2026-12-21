@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66441",
-  "https://www.mzamin.com/article/66440",
-  "https://www.mzamin.com/article/66439",
-  "https://www.mzamin.com/article/66438",
   "https://dailysangram.com/bangladesh/health/avWyT0JXTYnUavdI/",
   "https://www.mzamin.com/article/66437",
   "https://www.mzamin.com/article/66717",
@@ -2999,21 +2995,13 @@
   "https://www.mzamin.com/article/72394",
   "https://dailysangram.com/economy/banking-insurance/jcah5vpTooFD/",
   "https://dailysangram.com/bangladesh/country-news/2bhQwICRlpxi/",
-  "https://www.mzamin.com/article/72395"
+  "https://www.mzamin.com/article/72395",
+  "https://www.mzamin.com/article/72397",
+  "https://www.mzamin.com/article/72398",
+  "https://www.mzamin.com/article/72399",
+  "https://www.mzamin.com/article/72396"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70153",
-   "time": "2026-12-14T08:30:46.450521+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/R8VxBYI4YBfT/",
-   "time": "2026-12-14T08:30:59.961903+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/v6G5v7p1M4Ll/",
-   "time": "2026-12-14T08:31:09.584849+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70154",
    "time": "2026-12-14T08:40:39.061784+00:00"
@@ -7517,12 +7505,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/2bhQwICRlpxi/",
    "time": "2026-12-21T08:20:59.387868+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72397",
+   "time": "2026-12-21T08:30:47.595479+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72398",
+   "time": "2026-12-21T08:30:59.192539+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72399",
+   "time": "2026-12-21T08:31:10.845798+00:00"
   }
  ],
  "titles": [
-  "ইউরোপের স্বপ্নভঙ্গ: সর্বস্ব হারিয়ে দেশে ফিরছেন হাজারো বাংলাদেশি - MZamin",
-  "সুন্দরবনে দুই মাসে ১১৬ জিম্মি, আতঙ্কে পেশা ছাড়ছেন জেলেরা",
-  "ভোলাহাটে সাংবাদিক জামিলের ওপর হামলা, ২৫ হাজার টাকা ও কাগজপত্র ছিনতাইয়ের অভিযোগ",
   "৭০ সালের ভুলের পুনরাবৃত্তি হচ্ছে, গণভোটের রায় অগ্রাহ্য করার পরিণতি ভালো হবে না: বিরোধীদলীয় নেতা",
   "খুলনায় রবীন্দ্রনাথের গ্রাফিতিতে তৃতীয়বার কালি লেপন",
   "ঢাবির এক আসনের জন্য লড়ছেন ৩৪ শিক্ষার্থী",
@@ -7819,7 +7816,10 @@
   "দিঘলিয়া উপজেলা জামায়াত কার্যালয়ে অগ্নিসংযোগে মামলা, গ্রেপ্তার নেই",
   "‘সাংগঠনিক শৃঙ্খলা ও ত্যাগের ইতিহাসকে পাথেয় করে আগামী দিনের কর্মকাণ্ডকে আরও গতিশীল করতে হবে’",
   "সাইবার নিরাপত্তা ঝুঁকিতে বিকাশের ব্যাংকিং সেবা বন্ধ",
-  "খুলনায় বিশ্ব মেডিটেশন দিবস উদযাপন"
+  "খুলনায় বিশ্ব মেডিটেশন দিবস উদযাপন",
+  "মঞ্চনাটকের সংলাপে ধর্মীয় অনুভূতিতে আঘাতের অভিযোগ, নাট্যশিল্পী গ্রেপ্তার - MZamin",
+  "নিউজিল্যান্ডে ফের বড় ব্যবধানে হার বাংলাদেশের মেয়েদের - MZamin",
+  "টেনশন গেম - MZamin"
  ],
  "seeded": [
   "dailysangram",
