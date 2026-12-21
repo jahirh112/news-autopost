@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66657",
-  "https://www.mzamin.com/article/66671",
   "https://www.mzamin.com/article/66475",
   "https://www.mzamin.com/article/66656",
   "https://www.mzamin.com/article/66670",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/country-news/MmYSZNwMxBpd/",
   "https://www.mzamin.com/article/72374",
   "https://dailysangram.com/bangladesh/country-news/RoALZYQkVpG5/",
-  "https://www.mzamin.com/article/72375"
+  "https://www.mzamin.com/article/72375",
+  "https://www.mzamin.com/article/72376",
+  "https://dailysangram.com/bangladesh/immigrants/9aVnHNrcBgo0/"
  ],
  "posts": [
   {
@@ -7521,11 +7521,17 @@
   {
    "url": "https://www.mzamin.com/article/72375",
    "time": "2026-12-21T04:41:20.078741+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72376",
+   "time": "2026-12-21T04:51:01.309386+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/immigrants/9aVnHNrcBgo0/",
+   "time": "2026-12-21T04:51:22.149882+00:00"
   }
  ],
  "titles": [
-  "শ্রেয়ার কণ্ঠ ও ছবি ব্যবহারে নিষেধাজ্ঞা, কড়া নির্দেশ আদালতের - MZamin",
-  "জামালপুরে রেলস্টেশন ও ইউএনও কার্যালয়ের সামনে বিস্ফোরণ - MZamin",
   "ইরানে মসজিদে হামলা, নিহত ৪",
   "শিবচরে হাইওয়েতে গাড়ির সংকট, বিপাকে যাত্রীরা - MZamin",
   "বেনাপোল সীমান্তে কঠোর নিরাপত্তা",
@@ -7823,7 +7829,9 @@
   "খুলনায় ১৩ বিএনপির নেতাকর্মী হত্যার শিকার",
   "বৈরুতে হিজবুল্লাহর বিশাল সমাবেশে গুলিতে নিহত ১ - MZamin",
   "ঝিনাইদহে ত্রাণের মাংস সরানোর অভিযোগ, এমপির হস্তক্ষেপে উদ্ধার",
-  "ব্যারিকেডে অবরুদ্ধ গোপালগঞ্জ, স্থবির জনজীবন - MZamin"
+  "ব্যারিকেডে অবরুদ্ধ গোপালগঞ্জ, স্থবির জনজীবন - MZamin",
+  "বাংলাদেশের সঙ্গে সাংস্কৃতিক সম্পর্ক জোরদারে আগ্রহী কেন রাশিয়া? - MZamin",
+  "লন্ডনে শহীদ হাদির শাহাদাতবার্ষিকীতে উন্মোচিত হলো স্মারক ম্যাগাজিন ‘চির উন্নত শির’"
  ],
  "seeded": [
   "dailysangram",
