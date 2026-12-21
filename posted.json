@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66742",
   "https://dailysangram.com/bangladesh/national/6IbOkFVscGNB/",
   "https://dailysangram.com/bangladesh/country-news/1KE3T2RTxL5m/",
   "https://www.mzamin.com/article/66743",
@@ -2999,21 +2998,10 @@
   "https://www.mzamin.com/article/72425",
   "https://www.mzamin.com/article/72423",
   "https://www.mzamin.com/article/72424",
-  "https://dailysangram.com/economy/vDT9kcO2OQB7RGNG/"
+  "https://dailysangram.com/economy/vDT9kcO2OQB7RGNG/",
+  "https://www.mzamin.com/article/72426"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70177",
-   "time": "2026-12-14T12:11:14.920564+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70175",
-   "time": "2026-12-14T12:11:28.422688+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70174",
-   "time": "2026-12-14T12:11:43.329702+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/4G9W9YZustNVWVsf/",
    "time": "2026-12-14T12:20:52.983692+00:00"
@@ -7529,10 +7517,13 @@
   {
    "url": "https://www.mzamin.com/article/72424",
    "time": "2026-12-21T12:11:07.970383+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72426",
+   "time": "2026-12-21T12:20:45.807414+00:00"
   }
  ],
  "titles": [
-  "খুলনায় নির্যাতন প্রতিরোধ, ভুক্তভোগীদের সুরক্ষা ও ন্যায়বিচার নিশ্চিতকরণে অধিকারের সংলাপ",
   "কোন উগ্রবাদী, জঙ্গীবাদীরা দেশে বসবাস করতে পারবে না - MZamin",
   "ঢাকা ওরিয়েন্টাল কমিউনিটি ক্লাবের আনুষ্ঠানিক যাত্রা শুরু - MZamin",
   "শ্যামনগরে ভারতীয় আধিপত্যবাদের প্রতিবাদে মানববন্ধন, ভারতীয় পণ্য বর্জনের আহ্বান",
@@ -7831,7 +7822,8 @@
   "প্রত্যেকের জন্য মানসম্মত চিকিৎসাসেবা নিশ্চিত করতে চায় সরকার: ডা. জুবাইদা - MZamin",
   "অভিনয়ের স্বপ্ন থেকে আন্তর্জাতিক মার্শাল আর্টে পদকজয়ী বাবুল রুবেল - MZamin",
   "অর্থনীতিতে গতি ফেরাতে বিনিয়োগ ও উৎপাদন বাড়ানোর তাগিদ - MZamin",
-  "ঘুমিয়ে ছিলেন নাহিদ, তাকে নিয়ে তখন ১৫ কোটির লড়াই! - MZamin"
+  "ঘুমিয়ে ছিলেন নাহিদ, তাকে নিয়ে তখন ১৫ কোটির লড়াই! - MZamin",
+  "দুই দশক পূর্তিতে ব্যবসা সম্প্রসারণের ঘোষণা কান্ট্রিবয় লাইফস্টাইলের - MZamin"
  ],
  "seeded": [
   "dailysangram",
