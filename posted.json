@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66474",
   "https://www.mzamin.com/article/66655",
   "https://www.mzamin.com/article/66669",
   "https://www.mzamin.com/article/66473",
@@ -2999,25 +2998,10 @@
   "https://dailysangram.com/bangladesh/immigrants/9aVnHNrcBgo0/",
   "https://dailysangram.com/economy/banking-insurance/itBZbIArpNly/",
   "https://dailysangram.com/economy/banking-insurance/N4Mg0OIjRnMs/",
-  "https://www.mzamin.com/article/72377"
+  "https://www.mzamin.com/article/72377",
+  "https://www.mzamin.com/article/72378"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/UTsyE0A9unja/",
-   "time": "2026-12-14T05:01:49.144377+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/O4tF6o84isns/",
-   "time": "2026-12-14T05:02:12.178508+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70134",
-   "time": "2026-12-14T05:02:29.117057+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
-   "time": "2026-12-14T05:10:42.120166+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70136",
    "time": "2026-12-14T05:11:03.811812+00:00"
@@ -7533,10 +7517,13 @@
   {
    "url": "https://www.mzamin.com/article/72377",
    "time": "2026-12-21T05:01:25.827208+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72378",
+   "time": "2026-12-21T05:10:49.626939+00:00"
   }
  ],
  "titles": [
-  "মাদারীপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষ",
   "রাজৈরে পুলিশের সঙ্গে আওয়ামী লীগের সংঘর্ষ, ঢাকা-বরিশাল রুটে যান চলাচল বন্ধ - MZamin",
   "ইউনাইটেড হেলথকেয়ারের প্রধানকে হত্যা: লুইজি ম্যানজিওনের ৩৫ বছরের কারাদণ্ড - MZamin",
   "দ্রুত মামলা নিষ্পত্তিতে বাস্তবসম্মত পথ খোঁজার তাগিদ প্রধানমন্ত্রীর - MZamin",
@@ -7835,7 +7822,8 @@
   "লন্ডনে শহীদ হাদির শাহাদাতবার্ষিকীতে উন্মোচিত হলো স্মারক ম্যাগাজিন ‘চির উন্নত শির’",
   "সোনালী ও বিডিবিএলে সাইবার হামলা, ইসলামী ব্যাংকের গ্রাহকদের টাকা উধাও",
   "ব্যাংকিং খাতে সাইবার হামলা, এখনই যা করা দরকার",
-  "মুকসুদপুরে দ্বিতীয় দিনেও বন্ধ সড়ক যোগাযোগ - MZamin"
+  "মুকসুদপুরে দ্বিতীয় দিনেও বন্ধ সড়ক যোগাযোগ - MZamin",
+  "বরগুনা থেকে ঢাকাগামী বাস চলাচল বন্ধ, ভোগান্তিতে যাত্রীরা - MZamin"
  ],
  "seeded": [
   "dailysangram",
