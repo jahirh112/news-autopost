@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66730",
-  "https://www.mzamin.com/article/66731",
   "https://www.mzamin.com/article/66732",
   "https://www.mzamin.com/article/66733",
   "https://www.mzamin.com/article/66734",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/crime/5qpjq888QdHwmvyf/",
   "https://dailysangram.com/bangladesh/crime/QFaxRXMJlG1b87jj/",
   "https://www.mzamin.com/article/72410",
-  "https://www.mzamin.com/article/72411"
+  "https://www.mzamin.com/article/72411",
+  "https://www.mzamin.com/article/72413",
+  "https://www.mzamin.com/article/72412"
  ],
  "posts": [
   {
@@ -7529,11 +7529,17 @@
   {
    "url": "https://www.mzamin.com/article/72410",
    "time": "2026-12-21T10:11:16.709822+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72413",
+   "time": "2026-12-21T10:30:47.880160+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72412",
+   "time": "2026-12-21T10:31:03.123595+00:00"
   }
  ],
  "titles": [
-  "প্রায় ১ কোটি শিক্ষার্থীকে উপবৃত্তি দিচ্ছে সরকার, উদ্বোধন ৩০ ডিসেম্বর",
-  "৫ আগস্ট কেন্দ্রিক মামলায় ন্যায়বিচার নিশ্চিতের তাগিদ আইনমন্ত্রীর",
   "গুপ্তচর আটক ও নাশকতা পরস্পর সম্পূরক: রিজভী - MZamin",
   "সামরিক বাহিনীকে দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় ঐক্যবদ্ধ থাকার আহ্বান স্পিকারের",
   "দুইবার এগিয়েও জয় অধরা, শেষ মুহূর্তে আবাহনীকে রুখে দিলো মোহামেডান - MZamin",
@@ -7831,7 +7837,9 @@
   "সুন্দরবনে বন বিভাগের অভিযানে আটটি হরিণ ধরার ফাঁদ উদ্ধার",
   "রূপসায় যুবকের হাত-পা কাটার ঘটনায় মূল অভিযুক্ত পনি গ্রেফতার",
   "খুলনায় তাঁতিদল নেতা হুমায়ুন হত্যা মামলার আসামি গ্রেফতার",
-  "দেশে নিপাহ ভাইরাসে এ পর্যন্ত মারা গেছেন ২৫০ জন, মৃত্যুহার ৭২ - MZamin"
+  "দেশে নিপাহ ভাইরাসে এ পর্যন্ত মারা গেছেন ২৫০ জন, মৃত্যুহার ৭২ - MZamin",
+  "দেশে গৃহযুদ্ধ সৃষ্টির লক্ষ্যে প্রতিবেশী রাষ্ট্রের তৎপরতা আশঙ্কাজনক: স্পিকার - MZamin",
+  "তলানিতে থাকা ইউনাইটেডের সামনে কী অপেক্ষা করছে - MZamin"
  ],
  "seeded": [
   "dailysangram",
