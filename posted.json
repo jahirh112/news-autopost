@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66463",
-  "https://dailysangram.com/bangladesh/country-news/8qzgopGaeWGY1EPw/",
-  "https://www.mzamin.com/article/66462",
   "https://www.mzamin.com/article/66461",
   "https://www.mzamin.com/article/66460",
   "https://www.mzamin.com/article/66459",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/72385",
   "https://www.mzamin.com/article/72386",
   "https://www.mzamin.com/article/72387",
-  "https://www.mzamin.com/article/72388"
+  "https://www.mzamin.com/article/72388",
+  "https://www.mzamin.com/article/72390",
+  "https://www.mzamin.com/article/72389",
+  "https://www.mzamin.com/article/72391"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70148",
-   "time": "2026-12-14T07:30:47.513836+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/gHcUURN9PCEs/",
    "time": "2026-12-14T07:30:59.558829+00:00"
@@ -7513,11 +7509,17 @@
   {
    "url": "https://www.mzamin.com/article/72386",
    "time": "2026-12-21T07:21:36.729138+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72390",
+   "time": "2026-12-21T07:30:42.091825+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72389",
+   "time": "2026-12-21T07:30:51.773225+00:00"
   }
  ],
  "titles": [
-  "গোপালগঞ্জে সড়ক অবরোধ-আগুন, পদ্মা সেতু হয়ে ১১ জেলায় বাস চলাচল বন্ধ - MZamin",
-  "ম্যারাডোনার মৃত্যু কি চিকিৎসকদের অবহেলায়? রায় ঘিরে আর্জেন্টিনায় উত্তেজনা - MZamin",
   "টাঙ্গাইলে গ্রামীণ ব্যাংকের প্রধান কার্যালয়ে আগুন - MZamin",
   "চলমান নাশকতা ও অস্থিতিশীলতায় সাধারণ মানুষ ক্ষুব্ধ - MZamin",
   "বড়লেখায় ফজর ক্যাম্পেইন দৌড় প্রতিযোগিতা: ১০ বিজয়ীকে সাইকেল উপহার",
@@ -7815,7 +7817,9 @@
   "এলএনজি টার্মিনালে রক্ষণাবেক্ষণ, ১৬ ঘণ্টা সারাদেশে কমতে পারে ‘গ্যাসের চাপ’ - MZamin",
   "বরাদ্দের টাকা থেকে খরচ শেষে ‘৩০ টাকা’ ফেরত দিলেন ঢাবি হল সংসদ নেতা",
   "নিউ ইয়র্কে বাংলাদেশি স্কুল সেফটি কর্মকর্তাদের মিলনমেলা - MZamin",
-  "রেলপথ সুরক্ষায় নিশ্ছিদ্র নিরাপত্তা-ব্যবস্থা, মাঠে ৮১ প্লাটুন আনসার-ভিডিপি - MZamin"
+  "রেলপথ সুরক্ষায় নিশ্ছিদ্র নিরাপত্তা-ব্যবস্থা, মাঠে ৮১ প্লাটুন আনসার-ভিডিপি - MZamin",
+  "নতুন কর্মসংস্থানের সুযোগ সৃষ্টিতে উৎসাহিত করার লক্ষ্যে দেশে বিশ্ববিদ্যালয়ভিত্তিক স্টার্ট-আপ ইকোসিস্টেম গড়ে তোলার আহ্বান বিশিষ্টজনদের - MZamin",
+  "রিমান্ডে দুই আসামির দেওয়া তথ্যে নদীতে মিলল বিএনপি নেতার লাশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
