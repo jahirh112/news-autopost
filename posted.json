@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/e7GY2B00arTD/",
   "https://www.mzamin.com/article/66749",
   "https://www.mzamin.com/article/66750",
   "https://www.mzamin.com/article/66751",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/YJq7rYB1tKgzr1n7/",
   "https://dailysangram.com/bangladesh/education-campus/iZV2OKqFmgVzGMSn/",
   "https://www.mzamin.com/article/72428",
-  "https://www.mzamin.com/article/72427"
+  "https://www.mzamin.com/article/72427",
+  "https://www.mzamin.com/article/72442"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/mX1Vd0p6sP9vKMdw/",
-   "time": "2026-12-14T13:50:45.227293+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/FNPe7U5q4TF58LYS/",
    "time": "2026-12-14T14:00:59.382269+00:00"
@@ -7501,10 +7497,13 @@
   {
    "url": "https://www.mzamin.com/article/72427",
    "time": "2026-12-21T13:40:51.685875+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72442",
+   "time": "2026-12-21T13:51:09.217499+00:00"
   }
  ],
  "titles": [
-  "গাজীপুরে আইনশৃঙ্খলা উন্নয়নে চ্যালেঞ্জ মোকাবিলায় প্রস্তুত পুলিশ: জিএমপি কমিশনার",
   "হেফাজতের আমির বাবুনগরীকে দেখতে হাসপাতালে প্রধানমন্ত্রী - MZamin",
   "বরিশালে হচ্ছে নাডি থ্রি টুর্নামেন্ট - MZamin",
   "কুড়িগ্রামে শ্রমিককল্যাণ ফেডারেশনের দ্বি-বার্ষিক সম্মেলন অনুষ্ঠিত",
@@ -7803,7 +7802,8 @@
   "দিঘলিয়ায় জামায়াত কার্যালয়ে অগ্নিসংযোগের প্রতিবাদে স্মারকলিপি পেশ",
   "গ্রামীণফোন একাডেমির সঙ্গে জাতীয় বিশ্ববিদ্যালয়ের চুক্তি স্বাক্ষর",
   "রিহ্যাবের পাঁচ দিনব্যাপী আবাসন মেলা শুরু ২৪ ডিসেম্বর - MZamin",
-  "পাঁচটি প্রতিষ্ঠানের ৫ পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ - MZamin"
+  "পাঁচটি প্রতিষ্ঠানের ৫ পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ - MZamin",
+  "সংসদের মেয়াদ শেষ হওয়া পর্যন্ত সরকার স্থিতিশীল থাকবে: আনোয়ার ইব্রাহিম - MZamin"
  ],
  "seeded": [
   "dailysangram",
