@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66680",
   "https://www.mzamin.com/article/66666",
   "https://www.mzamin.com/article/66659",
   "https://www.mzamin.com/article/66679",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72368",
   "https://www.mzamin.com/article/72370",
   "https://www.mzamin.com/article/72369",
-  "https://www.mzamin.com/article/72371"
+  "https://www.mzamin.com/article/72371",
+  "https://www.mzamin.com/article/72372"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70133",
-   "time": "2026-12-14T04:20:42.055985+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70135",
    "time": "2026-12-14T05:01:04.143116+00:00"
@@ -7493,10 +7489,13 @@
   {
    "url": "https://www.mzamin.com/article/72369",
    "time": "2026-12-21T03:40:46.311900+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72372",
+   "time": "2026-12-21T04:20:42.823377+00:00"
   }
  ],
  "titles": [
-  "বিদেশি গোয়েন্দাদের সাথে সম্পৃক্ততা, চার দেশীয় গুপ্তচর গ্রেপ্তার",
   "ইউরোপে পোশাকের দাম কমছে, বাজারও হারাচ্ছে বাংলাদেশ: নীতিনির্ধারকেরা কি ঘুমিয়ে? - MZamin",
   "ইসরাইলের কাছে ৬০০ কোটি ডলারের অস্ত্র বিক্রির খবরে ক্ষুব্ধ মার্কিন সিনেটর - MZamin",
   "চিকেনস নেকে নিরাপত্তা জোরদারে পুলিশকে দেয়া হলো যানবাহন ও নজরদারি সরঞ্জাম - MZamin",
@@ -7795,7 +7794,8 @@
   "কেন হরমুজ প্রণালিতে জাহাজে হামলা বাড়াচ্ছে ইরান? - MZamin",
   "পুলিশ ক্লিয়ারেন্স: ফি বেড়ে ১,৭২৫, বখশিশ কত? - MZamin",
   "১২০তম কংগ্রেস: কার্যপ্রণালী বিধিতে যেসব পরিবর্তন আনতে চায় ডেমোক্র্যাটরা - MZamin",
-  "কম্বোডিয়ার মর্গে ২৫ বাংলাদেশির লাশ - MZamin"
+  "কম্বোডিয়ার মর্গে ২৫ বাংলাদেশির লাশ - MZamin",
+  "টিকটককে ২০০ কোটি ডলার জরিমানা ইউরোপের - MZamin"
  ],
  "seeded": [
   "dailysangram",
