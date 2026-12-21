@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66725",
-  "https://dailysangram.com/bangladesh/national/IX1RvEGBeulsosu0/",
-  "https://www.mzamin.com/article/66729",
-  "https://dailysangram.com/bangladesh/ks2hcdHPnU6y/",
   "https://dailysangram.com/bangladesh/national/ehGNflLd1b3vbQXq/",
   "https://www.mzamin.com/article/66730",
   "https://www.mzamin.com/article/66731",
@@ -2999,17 +2995,13 @@
   "https://www.mzamin.com/article/72408",
   "https://dailysangram.com/bangladesh/crime/AALb656zrWzhkWuM/",
   "https://www.mzamin.com/article/72409",
-  "https://dailysangram.com/bangladesh/country-news/jDpGXfvfv5k1bJnl/"
+  "https://dailysangram.com/bangladesh/country-news/jDpGXfvfv5k1bJnl/",
+  "https://dailysangram.com/bangladesh/crime/UZgRJQlLGjqMrGQG/",
+  "https://dailysangram.com/bangladesh/crime/5qpjq888QdHwmvyf/",
+  "https://dailysangram.com/bangladesh/crime/QFaxRXMJlG1b87jj/",
+  "https://www.mzamin.com/article/72410"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70160",
-   "time": "2026-12-14T10:10:31.607817+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70161",
-   "time": "2026-12-14T10:10:42.518444+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70162",
    "time": "2026-12-14T11:10:37.873412+00:00"
@@ -7521,13 +7513,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/jDpGXfvfv5k1bJnl/",
    "time": "2026-12-21T10:01:05.952320+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/UZgRJQlLGjqMrGQG/",
+   "time": "2026-12-21T10:10:45.273253+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/5qpjq888QdHwmvyf/",
+   "time": "2026-12-21T10:10:55.091289+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/QFaxRXMJlG1b87jj/",
+   "time": "2026-12-21T10:11:05.719621+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72410",
+   "time": "2026-12-21T10:11:16.709822+00:00"
   }
  ],
  "titles": [
-  "বাঙালিরা স্বাধীনতার জন্য উদ্‌গ্রীব না থাকলে ভারত কী করতে পারত: সাখাওয়াত হোসেন - MZamin",
-  "শহর ও পৌর এলাকায় নিরাপদ পানি সরবরাহে এডিবির ১৪৫ মিলিয়ন ডলার ঋণ",
-  "দেশের যেকোনো সংকটে শিক্ষার্থীরাই পথ দেখিয়েছে: দুলু - MZamin",
-  "কেমন ছিল মোস্তাফিজের আইএলটি-টোয়েন্টি অভিযান - MZamin",
   "প্রায় ১ কোটি শিক্ষার্থীকে উপবৃত্তি দিচ্ছে সরকার, উদ্বোধন ৩০ ডিসেম্বর",
   "৫ আগস্ট কেন্দ্রিক মামলায় ন্যায়বিচার নিশ্চিতের তাগিদ আইনমন্ত্রীর",
   "গুপ্তচর আটক ও নাশকতা পরস্পর সম্পূরক: রিজভী - MZamin",
@@ -7823,7 +7827,11 @@
   "দীর্ঘায়ু লাভের ৮ গোপন সূত্র জানালেন শীর্ষ চিকিৎসক - MZamin",
   "মাহিয়া মাহি ৫ দিনের রিমান্ডে",
   "শিক্ষাব্যবস্থার নিয়ন্ত্রণ নিতে রাজনীতিকরণের পথ নিয়েছে সরকারগুলো - MZamin",
-  "কেডিএ চেয়ারম্যানের সাথে ড্যাবের শুভেচ্ছা বিনিময়"
+  "কেডিএ চেয়ারম্যানের সাথে ড্যাবের শুভেচ্ছা বিনিময়",
+  "সুন্দরবনে বন বিভাগের অভিযানে আটটি হরিণ ধরার ফাঁদ উদ্ধার",
+  "রূপসায় যুবকের হাত-পা কাটার ঘটনায় মূল অভিযুক্ত পনি গ্রেফতার",
+  "খুলনায় তাঁতিদল নেতা হুমায়ুন হত্যা মামলার আসামি গ্রেফতার",
+  "দেশে নিপাহ ভাইরাসে এ পর্যন্ত মারা গেছেন ২৫০ জন, মৃত্যুহার ৭২ - MZamin"
  ],
  "seeded": [
   "dailysangram",
