@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66776",
-  "https://www.mzamin.com/article/66778",
-  "https://www.mzamin.com/article/66777",
-  "https://www.mzamin.com/article/66779",
-  "https://dailysangram.com/bangladesh/national/AFhPQbwFXA9MDtW3/",
   "https://www.mzamin.com/article/66780",
   "https://dailysangram.com/bangladesh/national/t7XsLZKhi38ub9wo/",
   "https://www.mzamin.com/article/66781",
@@ -2999,17 +2994,14 @@
   "https://dailysangram.com/bangladesh/court/wqZJnHsxKzaP7aQL/",
   "https://dailysangram.com/bangladesh/capital/N3jUweBNzbNVz2Ma/",
   "https://dailysangram.com/bangladesh/politics/EaOfOxJMeO8Ff914/",
-  "https://dailysangram.com/bangladesh/politics/Lr9LM44lfVWTPifE/"
+  "https://dailysangram.com/bangladesh/politics/Lr9LM44lfVWTPifE/",
+  "https://dailysangram.com/bangladesh/country-news/vpQ9B83k2XnKyfpZ/",
+  "https://dailysangram.com/bangladesh/capital/HoDNAaMcYRz0xJ9t/",
+  "https://dailysangram.com/bangladesh/politics/aB7j29AwQVJ9buzH/",
+  "https://dailysangram.com/bangladesh/politics/YwX0L10uTtJbVkee/",
+  "https://dailysangram.com/bangladesh/country-news/lABnU6IggcSdTn4H/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/court/wcIxtRROZZIQrGmB/",
-   "time": "2026-12-14T17:30:49.386938+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/Cbgk5k9mepMqUMGJ/",
-   "time": "2026-12-14T17:31:00.695864+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70446",
    "time": "2026-12-14T18:00:50.403898+00:00"
@@ -7505,11 +7497,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/N3jUweBNzbNVz2Ma/",
    "time": "2026-12-21T17:21:23.185413+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/vpQ9B83k2XnKyfpZ/",
+   "time": "2026-12-21T17:30:54.213401+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/HoDNAaMcYRz0xJ9t/",
+   "time": "2026-12-21T17:31:06.210209+00:00"
   }
  ],
  "titles": [
-  "ঈশ্বরগঞ্জে পুলিশের গাড়িতে আগুন - MZamin",
-  "পদ্মা ব্যাংকের পর্ষদ বিলুপ্ত প্রশাসক নিয়োগ - MZamin",
   "সাকিবের এনওসি দেয়ার এখতিয়ার বিসিবি’র, ফিক্সিংয়ে কঠোর সরকার - MZamin",
   "সেদিন বিজয় র‌্যালির মঞ্চে যা ঘটেছিল - MZamin",
   "গফরগাঁওয়ে বিএনপি’র অফিস ভাঙচুর - MZamin",
@@ -7807,7 +7805,9 @@
   "ঢাকায় সার্ক শীর্ষ সম্মেলনের আয়োজন নিয়ে কূটনৈতিক তৎপরতা জোরদার",
   "আল্লামা সাঈদীর পক্ষে সাক্ষ্য দেওয়ায় ভাতা বন্ধ বীর মুক্তিযোদ্ধা খসরুল আলমের",
   "বিদেশী গোয়েন্দা সম্পৃক্ততা সাবেক সেনা কর্মকর্তা মোয়াজ্জেম রিমান্ডে",
-  "২৪ ডিসেম্বর থেকে ৫দিন ব্যাপী রিহ্যাব ফেয়ার শুরু"
+  "২৪ ডিসেম্বর থেকে ৫দিন ব্যাপী রিহ্যাব ফেয়ার শুরু",
+  "বেনাপোল ও দর্শনা সীমান্তে নিñিদ্র নিরাপত্তাবেষ্টনী",
+  "ভিয়েতনামের কারাগারে শতাধিক বাংলাদেশী"
  ],
  "seeded": [
   "dailysangram",
