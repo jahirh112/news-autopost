@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66666",
-  "https://www.mzamin.com/article/66659",
-  "https://www.mzamin.com/article/66679",
   "https://www.mzamin.com/article/66665",
   "https://www.mzamin.com/article/66658",
   "https://www.mzamin.com/article/66678",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/72370",
   "https://www.mzamin.com/article/72369",
   "https://www.mzamin.com/article/72371",
-  "https://www.mzamin.com/article/72372"
+  "https://www.mzamin.com/article/72372",
+  "https://dailysangram.com/bangladesh/country-news/2MgPls5ICBQq/",
+  "https://dailysangram.com/bangladesh/country-news/GLvKOyN1KDSJ/",
+  "https://www.mzamin.com/article/72373"
  ],
  "posts": [
   {
@@ -7493,12 +7493,21 @@
   {
    "url": "https://www.mzamin.com/article/72372",
    "time": "2026-12-21T04:20:42.823377+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/2MgPls5ICBQq/",
+   "time": "2026-12-21T04:31:06.119047+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/GLvKOyN1KDSJ/",
+   "time": "2026-12-21T04:31:16.090556+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72373",
+   "time": "2026-12-21T04:31:26.210845+00:00"
   }
  ],
  "titles": [
-  "ইউরোপে পোশাকের দাম কমছে, বাজারও হারাচ্ছে বাংলাদেশ: নীতিনির্ধারকেরা কি ঘুমিয়ে? - MZamin",
-  "ইসরাইলের কাছে ৬০০ কোটি ডলারের অস্ত্র বিক্রির খবরে ক্ষুব্ধ মার্কিন সিনেটর - MZamin",
-  "চিকেনস নেকে নিরাপত্তা জোরদারে পুলিশকে দেয়া হলো যানবাহন ও নজরদারি সরঞ্জাম - MZamin",
   "নয়াদিল্লি থেকে ডেপুটি হাইকমিশনার প্রীতি রহমানকে ঢাকায় ফেরানো হচ্ছে - MZamin",
   "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততার অভিযোগে গ্রেপ্তার ৪ - MZamin",
   "সাংবাদিক পরিচয়ে ছাত্রলীগ নেতাকে ছাড়াতে থানায় প্রেমিকা রুশা সুর",
@@ -7795,7 +7804,10 @@
   "পুলিশ ক্লিয়ারেন্স: ফি বেড়ে ১,৭২৫, বখশিশ কত? - MZamin",
   "১২০তম কংগ্রেস: কার্যপ্রণালী বিধিতে যেসব পরিবর্তন আনতে চায় ডেমোক্র্যাটরা - MZamin",
   "কম্বোডিয়ার মর্গে ২৫ বাংলাদেশির লাশ - MZamin",
-  "টিকটককে ২০০ কোটি ডলার জরিমানা ইউরোপের - MZamin"
+  "টিকটককে ২০০ কোটি ডলার জরিমানা ইউরোপের - MZamin",
+  "মেডিকেল ভর্তি পরীক্ষায় ১০ বছরের রেকর্ড ভাঙল ইশরা",
+  "দস্যুমুক্ত সুন্দরবন গড়ে তোলা অঙ্গীকার এমপি আবুল কালাম আজাদের",
+  "সাইবার হামলা মোকাবিলায় ব্যাংকগুলোর প্রস্তুতি কতটা? যেসব পদক্ষেপ জরুরি - MZamin"
  ],
  "seeded": [
   "dailysangram",
