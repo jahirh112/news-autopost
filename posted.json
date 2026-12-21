@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/DDvlQvSfnehPaaru/",
-  "https://www.mzamin.com/article/66740",
-  "https://dailysangram.com/bangladesh/country-news/2jn6kJXTvh2o/",
-  "https://www.mzamin.com/article/66741",
   "https://www.mzamin.com/article/66742",
   "https://dailysangram.com/bangladesh/national/6IbOkFVscGNB/",
   "https://dailysangram.com/bangladesh/country-news/1KE3T2RTxL5m/",
@@ -2999,29 +2995,13 @@
   "https://www.mzamin.com/article/72419",
   "https://www.mzamin.com/article/72421",
   "https://dailysangram.com/economy/banking-insurance/9xIahranBRGI9BFm/",
-  "https://www.mzamin.com/article/72422"
+  "https://www.mzamin.com/article/72422",
+  "https://www.mzamin.com/article/72425",
+  "https://www.mzamin.com/article/72423",
+  "https://www.mzamin.com/article/72424",
+  "https://dailysangram.com/economy/vDT9kcO2OQB7RGNG/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70172",
-   "time": "2026-12-14T12:01:16.092939+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70171",
-   "time": "2026-12-14T12:01:29.212430+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/accidents/GtSd5RtcP2SkwZcc/",
-   "time": "2026-12-14T12:10:39.648296+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70176",
-   "time": "2026-12-14T12:10:52.772788+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70173",
-   "time": "2026-12-14T12:11:04.062647+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70177",
    "time": "2026-12-14T12:11:14.920564+00:00"
@@ -7537,12 +7517,21 @@
   {
    "url": "https://www.mzamin.com/article/72422",
    "time": "2026-12-21T12:00:55.729779+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72425",
+   "time": "2026-12-21T12:10:45.150527+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72423",
+   "time": "2026-12-21T12:10:55.959976+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72424",
+   "time": "2026-12-21T12:11:07.970383+00:00"
   }
  ],
  "titles": [
-  "জেলা পর্যায়ে চালু হবে এআই ও ফ্রিল্যান্সিং প্রশিক্ষণ, বাধ্যতামূলক হচ্ছে ভাষা কোর্স: ক্রীড়া প্রতিমন্ত্রী",
-  "হাজারো সোমালি শরণার্থীকে বহিষ্কারের উদ্যোগ ট্রাম্প প্রশাসনের",
-  "আইপিএলে আজীবনের আয়ের চেয়ে কোহলিকে পিএসএলে দ্বিগুণ দেবে কিংসম্যান! - MZamin",
   "খুলনায় নির্যাতন প্রতিরোধ, ভুক্তভোগীদের সুরক্ষা ও ন্যায়বিচার নিশ্চিতকরণে অধিকারের সংলাপ",
   "কোন উগ্রবাদী, জঙ্গীবাদীরা দেশে বসবাস করতে পারবে না - MZamin",
   "ঢাকা ওরিয়েন্টাল কমিউনিটি ক্লাবের আনুষ্ঠানিক যাত্রা শুরু - MZamin",
@@ -7839,7 +7828,10 @@
   "বিইউপির ‘অ্যাডভেন্ট এইচআর ৫.০’-এর চূড়ান্ত পর্ব ও পুরস্কার বিতরণী অনুষ্ঠিত - MZamin",
   "ক্ষুদে বিজ্ঞানীদের উদ্ভাবন স্বনির্ভর বাংলাদেশ গড়ার অন্যতম ভিত্তি: রশিদুজ্জামান মিল্লাত - MZamin",
   "মাদারীপুরে নতুন পুলিশ সুপার - MZamin",
-  "প্রত্যেকের জন্য মানসম্মত চিকিৎসাসেবা নিশ্চিত করতে চায় সরকার: ডা. জুবাইদা - MZamin"
+  "প্রত্যেকের জন্য মানসম্মত চিকিৎসাসেবা নিশ্চিত করতে চায় সরকার: ডা. জুবাইদা - MZamin",
+  "অভিনয়ের স্বপ্ন থেকে আন্তর্জাতিক মার্শাল আর্টে পদকজয়ী বাবুল রুবেল - MZamin",
+  "অর্থনীতিতে গতি ফেরাতে বিনিয়োগ ও উৎপাদন বাড়ানোর তাগিদ - MZamin",
+  "ঘুমিয়ে ছিলেন নাহিদ, তাকে নিয়ে তখন ১৫ কোটির লড়াই! - MZamin"
  ],
  "seeded": [
   "dailysangram",
