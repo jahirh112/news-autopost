@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66756",
-  "https://dailysangram.com/bangladesh/country-news/NGR67BdqQojq/",
-  "https://dailysangram.com/bangladesh/AeFvjakxEmcm/",
   "https://dailysangram.com/bangladesh/country-news/dQeXRdx2EYo3/",
   "https://dailysangram.com/bangladesh/country-news/pU1SId496pay/",
   "https://www.mzamin.com/article/66759",
@@ -2999,21 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/ptqHVswtJ6BKOfN3/",
   "https://www.mzamin.com/article/72449",
   "https://www.mzamin.com/article/72452",
-  "https://dailysangram.com/bangladesh/country-news/YADuUhBjyHhiyyAT/"
+  "https://dailysangram.com/bangladesh/country-news/YADuUhBjyHhiyyAT/",
+  "https://www.mzamin.com/article/72454",
+  "https://www.mzamin.com/article/72453",
+  "https://dailysangram.com/bangladesh/crime/LXpV6FB7EimTu2zT/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70208",
-   "time": "2026-12-14T14:30:42.369823+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70205",
-   "time": "2026-12-14T14:30:56.018658+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70207",
-   "time": "2026-12-14T14:31:09.099219+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70216",
    "time": "2026-12-14T14:50:42.434447+00:00"
@@ -7505,11 +7493,17 @@
   {
    "url": "https://www.mzamin.com/article/72450",
    "time": "2026-12-21T14:14:08.745310+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72454",
+   "time": "2026-12-21T14:32:18.351343+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72453",
+   "time": "2026-12-21T14:32:48.440838+00:00"
   }
  ],
  "titles": [
-  "পরিচয় মিলল যুবকের মাথায় আগুন ধরিয়ে দেওয়া ব্যক্তির",
-  "দীর্ঘদিনের দুর্ভোগ ঘুচাতে খোকসায় তিন রাস্তা করে দিলেন আনোয়ার খান",
   "পাটকেলঘাটায় কনসার্ট ঘিরে বিএনপি-ছাত্রদলের দুই পক্ষের তিন দফা সংঘর্ষ, আহত ১৫",
   "রেসকোর্স মসজিদের ঐতিহ্যবাহী মর্যাদা বাতিল করতে পারবে কেন্দ্র, তবে আদালতের নজরদারিতে: হাইকোর্ট - MZamin",
   "ঝিনাইদহে মাত্র ১৮ দিনেই জমজমাট সোনিয়ার পিঠা ঘর",
@@ -7807,7 +7801,9 @@
   "গুলশান থানা বিএনপির আহ্বায়ক হলেন শরীফ উদ্দিন জুয়েল - MZamin",
   "নারীর অবৈতনিক কৃষিশ্রমের মূল্য বছরে ৮ লাখ ৬৩ হাজার কোটি টাকা: সিপিডি - MZamin",
   "গাজীপুর পুলিশ লাইন্স স্কুলের বার্ষিক পরীক্ষার ফল প্রকাশ, পুরস্কার বিতরণ",
-  "সাইবার হামলার ঝুঁকি, নিরাপত্তা জোরদারের নির্দেশ - MZamin"
+  "সাইবার হামলার ঝুঁকি, নিরাপত্তা জোরদারের নির্দেশ - MZamin",
+  "কর্ণফুলীতে ‘উদ্যোগ’ কর্মসূচির প্রচারমূলক কর্মশালা - MZamin",
+  "নীরব ঘাতক ওরাল ক্যান্সার বা মুখগহ্বরের ক্যান্সার - MZamin"
  ],
  "seeded": [
   "dailysangram",
