@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66717",
-  "https://www.mzamin.com/article/66716",
-  "https://dailysangram.com/bangladesh/national/jVsK2xew0lMwQNum/",
   "https://dailysangram.com/bangladesh/national/ypBpkcMuTwNxEoQM/",
   "https://www.mzamin.com/article/66721",
   "https://www.mzamin.com/article/66722",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/72399",
   "https://www.mzamin.com/article/72396",
   "https://www.mzamin.com/article/72400",
-  "https://www.mzamin.com/article/72401"
+  "https://www.mzamin.com/article/72401",
+  "https://www.mzamin.com/article/72403",
+  "https://www.mzamin.com/article/72404",
+  "https://www.mzamin.com/article/72402"
  ],
  "posts": [
   {
@@ -7505,11 +7505,17 @@
   {
    "url": "https://www.mzamin.com/article/72401",
    "time": "2026-12-21T08:51:29.718595+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72403",
+   "time": "2026-12-21T09:00:51.839894+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72404",
+   "time": "2026-12-21T09:01:05.210825+00:00"
   }
  ],
  "titles": [
-  "খুলনায় রবীন্দ্রনাথের গ্রাফিতিতে তৃতীয়বার কালি লেপন",
-  "ঢাবির এক আসনের জন্য লড়ছেন ৩৪ শিক্ষার্থী",
   "ব্যক্তিগত নলকূপে খুলনা ওয়াসার চড়া ফি, গ্রাহকরা ক্ষুব্ধ",
   "ভূরুঙ্গামারী থেকে নিখোঁজ হওয়া দুই বোনকে জামালপুর থেকে উদ্ধার, গ্রেফতার-১",
   "ভোটার তালিকা মামলায় সোনিয়া গান্ধীর বিরুদ্ধে এফআইআর করার নির্দেশ দিল্লি আদালতের - MZamin",
@@ -7807,7 +7813,9 @@
   "মঞ্চনাটকের সংলাপে ধর্মীয় অনুভূতিতে আঘাতের অভিযোগ, নাট্যশিল্পী গ্রেপ্তার - MZamin",
   "নিউজিল্যান্ডে ফের বড় ব্যবধানে হার বাংলাদেশের মেয়েদের - MZamin",
   "টেনশন গেম - MZamin",
-  "২৯ ডিসেম্বর থেকে ২ কোটি ২৭ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানো হবে - MZamin"
+  "২৯ ডিসেম্বর থেকে ২ কোটি ২৭ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানো হবে - MZamin",
+  "অস্ট্রেলিয়াকে হারিয়ে ১৫ বছরের আক্ষেপ ঘোচালো নিউজিল্যান্ড - MZamin",
+  "ডিজিটাল ব্যাংকিং সার্ভার চালু রাখলে অনেক বড় ক্ষতি হয়ে যেতে পারে: অর্থমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
