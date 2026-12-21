@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66665",
-  "https://www.mzamin.com/article/66658",
-  "https://www.mzamin.com/article/66678",
-  "https://www.mzamin.com/article/66664",
   "https://www.mzamin.com/article/66657",
   "https://www.mzamin.com/article/66671",
   "https://www.mzamin.com/article/66475",
@@ -2999,7 +2995,11 @@
   "https://www.mzamin.com/article/72372",
   "https://dailysangram.com/bangladesh/country-news/2MgPls5ICBQq/",
   "https://dailysangram.com/bangladesh/country-news/GLvKOyN1KDSJ/",
-  "https://www.mzamin.com/article/72373"
+  "https://www.mzamin.com/article/72373",
+  "https://dailysangram.com/bangladesh/country-news/MmYSZNwMxBpd/",
+  "https://www.mzamin.com/article/72374",
+  "https://dailysangram.com/bangladesh/country-news/RoALZYQkVpG5/",
+  "https://www.mzamin.com/article/72375"
  ],
  "posts": [
   {
@@ -7505,13 +7505,25 @@
   {
    "url": "https://www.mzamin.com/article/72373",
    "time": "2026-12-21T04:31:26.210845+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/MmYSZNwMxBpd/",
+   "time": "2026-12-21T04:40:45.812200+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72374",
+   "time": "2026-12-21T04:40:57.097631+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/RoALZYQkVpG5/",
+   "time": "2026-12-21T04:41:08.157812+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72375",
+   "time": "2026-12-21T04:41:20.078741+00:00"
   }
  ],
  "titles": [
-  "নয়াদিল্লি থেকে ডেপুটি হাইকমিশনার প্রীতি রহমানকে ঢাকায় ফেরানো হচ্ছে - MZamin",
-  "বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততার অভিযোগে গ্রেপ্তার ৪ - MZamin",
-  "সাংবাদিক পরিচয়ে ছাত্রলীগ নেতাকে ছাড়াতে থানায় প্রেমিকা রুশা সুর",
-  "জুডিশিয়াল সার্ভিস অ্যাসোসিয়েশনের ৬১তম বার্ষিক সম্মেলনে প্রধানমন্ত্রী - MZamin",
   "শ্রেয়ার কণ্ঠ ও ছবি ব্যবহারে নিষেধাজ্ঞা, কড়া নির্দেশ আদালতের - MZamin",
   "জামালপুরে রেলস্টেশন ও ইউএনও কার্যালয়ের সামনে বিস্ফোরণ - MZamin",
   "ইরানে মসজিদে হামলা, নিহত ৪",
@@ -7807,7 +7819,11 @@
   "টিকটককে ২০০ কোটি ডলার জরিমানা ইউরোপের - MZamin",
   "মেডিকেল ভর্তি পরীক্ষায় ১০ বছরের রেকর্ড ভাঙল ইশরা",
   "দস্যুমুক্ত সুন্দরবন গড়ে তোলা অঙ্গীকার এমপি আবুল কালাম আজাদের",
-  "সাইবার হামলা মোকাবিলায় ব্যাংকগুলোর প্রস্তুতি কতটা? যেসব পদক্ষেপ জরুরি - MZamin"
+  "সাইবার হামলা মোকাবিলায় ব্যাংকগুলোর প্রস্তুতি কতটা? যেসব পদক্ষেপ জরুরি - MZamin",
+  "খুলনায় ১৩ বিএনপির নেতাকর্মী হত্যার শিকার",
+  "বৈরুতে হিজবুল্লাহর বিশাল সমাবেশে গুলিতে নিহত ১ - MZamin",
+  "ঝিনাইদহে ত্রাণের মাংস সরানোর অভিযোগ, এমপির হস্তক্ষেপে উদ্ধার",
+  "ব্যারিকেডে অবরুদ্ধ গোপালগঞ্জ, স্থবির জনজীবন - MZamin"
  ],
  "seeded": [
   "dailysangram",
