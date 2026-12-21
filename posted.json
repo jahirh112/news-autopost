@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66768",
   "https://www.mzamin.com/article/66769",
   "https://dailysangram.com/bangladesh/national/N7ZkgnlLeAhzS0ZO/",
   "https://www.mzamin.com/article/66770",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72691",
   "https://dailysangram.com/bangladesh/education-campus/HysWctlRCHxrVAST/",
   "https://www.mzamin.com/article/72722",
-  "https://www.mzamin.com/article/72733"
+  "https://www.mzamin.com/article/72733",
+  "https://dailysangram.com/bangladesh/capital/WsHaDkB1YEoX9TGS/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70471",
-   "time": "2026-12-14T16:50:50.742765+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/oqVt6567tIsrLl00/",
    "time": "2026-12-14T17:20:42.942742+00:00"
@@ -7481,10 +7477,13 @@
   {
    "url": "https://www.mzamin.com/article/72733",
    "time": "2026-12-21T16:21:10.112762+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/WsHaDkB1YEoX9TGS/",
+   "time": "2026-12-21T16:50:50.083249+00:00"
   }
  ],
  "titles": [
-  "৩০ ডিসেম্বর হার্ডিঞ্জ ব্রিজ পয়েন্টে জামায়াতের জনসভা",
   "জীবননগর সীমান্তে হেলিকপ্টার নামা রুখতে বাঁশের প্রতিবন্ধকতা, সড়কে বালুর ব্যারিকেড",
   "তরুণদের মেধা লালন করা গেলে বিশ্বকে নেতৃত্ব দেবে বাংলাদেশ",
   "অনুপ্রবেশ নিয়ে অমিত শাহর বক্তব্যকে চ্যালেঞ্জ কংগ্রেসের - MZamin",
@@ -7783,7 +7782,8 @@
   "অসম্পূর্ণ কেওয়াইসি থাকা সব ব্যাংক হিসাবে লেনদেন বন্ধের নির্দেশ - MZamin",
   "ইডিসিএলের ইসমাইল-রফিকুলের বিরুদ্ধে স্বাস্থ্য মন্ত্রণালয়ে লিখিত অভিযোগ - MZamin",
   "৪.৪ মেগাহার্টজ তরঙ্গ কিনল রবি ও বাংলালিংক, অবিক্রীত ৪ মেগাহার্টজ - MZamin",
-  "খালেদা জিয়ার জীবন ও নেতৃত্ব নতুন প্রজন্মের কাছে তুলে ধরতে ৮০ সেকেন্ডের ভিডিও ক্যাম্পেইন - MZamin"
+  "খালেদা জিয়ার জীবন ও নেতৃত্ব নতুন প্রজন্মের কাছে তুলে ধরতে ৮০ সেকেন্ডের ভিডিও ক্যাম্পেইন - MZamin",
+  "বিশ্বে নিপাহ ভাইরাসে আক্রান্তের প্রায় অর্ধেকই বাংলাদেশে —আইইডিসিআর"
  ],
  "seeded": [
   "dailysangram",
