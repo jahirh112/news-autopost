@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66668",
-  "https://www.mzamin.com/article/66472",
   "https://www.mzamin.com/article/66417",
   "https://www.mzamin.com/article/66471",
   "https://www.mzamin.com/article/66416",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/international/KKek7BHv5Lgg/",
   "https://dailysangram.com/bangladesh/education-campus/n68jWyJjG6T8/",
   "https://www.mzamin.com/article/72379",
-  "https://www.mzamin.com/article/72380"
+  "https://www.mzamin.com/article/72380",
+  "https://www.mzamin.com/article/72381",
+  "https://dailysangram.com/economy/banking-insurance/rVWANTt8gUNm/"
  ],
  "posts": [
   {
@@ -7525,10 +7525,13 @@
   {
    "url": "https://www.mzamin.com/article/72380",
    "time": "2026-12-21T05:31:25.064068+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72381",
+   "time": "2026-12-21T05:40:41.612535+00:00"
   }
  ],
  "titles": [
-  "ব্রাজিলের দায়িত্ব ছাড়ার কথা ভাবছেন আনচেলোত্তি! - MZamin",
   "দেশের স্বাধীনতা সার্বভৌমত্ব নিয়ে ষড়যন্ত্রকারীদের বিরুদ্ধে সতর্ক থাকতে হবে: অধ্যাপক মুজিবুর রহমান",
   "‘কান্ট্রি ভিশন’-এর চেয়ারম্যান হলেন শাহীন - MZamin",
   "ভোলায় শ্রমিক কল্যাণ ফেডারেশনের দ্বিবার্ষিক সম্মেলন",
@@ -7827,7 +7830,8 @@
   "সাইবার ঝুঁকিতে মালয়েশিয়ায় ব্যাংক লেনদেন সীমিত",
   "একই মেডিকেলে ভর্তির সুযোগ পেলেন যমজ বোন",
   "বরিশাল থেকে টানা তৃতীয় দিনের মতো ছাড়েনি কোনো দূরপাল্লার বাস - MZamin",
-  "এবার চলচ্চিত্রের কেন্দ্রীয় চরিত্রে সেন্টু - MZamin"
+  "এবার চলচ্চিত্রের কেন্দ্রীয় চরিত্রে সেন্টু - MZamin",
+  "খুলনা-গোপালগঞ্জ-ঢাকামুখী বাস বন্ধ, চলছে বিকল্প রুটে - MZamin"
  ],
  "seeded": [
   "dailysangram",
