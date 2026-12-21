@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66747",
-  "https://www.mzamin.com/article/66748",
   "https://dailysangram.com/bangladesh/politics/e7GY2B00arTD/",
   "https://www.mzamin.com/article/66749",
   "https://www.mzamin.com/article/66750",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/",
   "https://dailysangram.com/bangladesh/crime/mAL2FRFnzwc9VuzO/",
   "https://dailysangram.com/bangladesh/country-news/YJq7rYB1tKgzr1n7/",
-  "https://dailysangram.com/bangladesh/education-campus/iZV2OKqFmgVzGMSn/"
+  "https://dailysangram.com/bangladesh/education-campus/iZV2OKqFmgVzGMSn/",
+  "https://www.mzamin.com/article/72428",
+  "https://www.mzamin.com/article/72427"
  ],
  "posts": [
   {
@@ -7493,11 +7493,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/iZV2OKqFmgVzGMSn/",
    "time": "2026-12-21T13:31:03.377989+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72428",
+   "time": "2026-12-21T13:40:38.905001+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72427",
+   "time": "2026-12-21T13:40:51.685875+00:00"
   }
  ],
  "titles": [
-  "১০ টনের সেতুতে ৩০ টনের ট্রাক, ভেঙে গেছে সোনাহাট সেতু, যান চলাচল বন্ধ",
-  "আমাদের শিশু ও তরুণ-তরুণীদের প্রতিভা দেখে আমরা অভিভূত: ছাত্রশিবিরের সায়েন্স ফেস্টে বিরোধীদলীয় নেতা",
   "গাজীপুরে আইনশৃঙ্খলা উন্নয়নে চ্যালেঞ্জ মোকাবিলায় প্রস্তুত পুলিশ: জিএমপি কমিশনার",
   "হেফাজতের আমির বাবুনগরীকে দেখতে হাসপাতালে প্রধানমন্ত্রী - MZamin",
   "বরিশালে হচ্ছে নাডি থ্রি টুর্নামেন্ট - MZamin",
@@ -7795,7 +7801,9 @@
   "মাদারীপুরের পুলিশ সুপারকে বদলি, নতুন দায়িত্বে আব্দুর রউফ",
   "জিয়াউল আহসানের জমি-ফ্ল্যাট ও ব্যাংক হিসাব অবরুদ্ধ",
   "দিঘলিয়ায় জামায়াত কার্যালয়ে অগ্নিসংযোগের প্রতিবাদে স্মারকলিপি পেশ",
-  "গ্রামীণফোন একাডেমির সঙ্গে জাতীয় বিশ্ববিদ্যালয়ের চুক্তি স্বাক্ষর"
+  "গ্রামীণফোন একাডেমির সঙ্গে জাতীয় বিশ্ববিদ্যালয়ের চুক্তি স্বাক্ষর",
+  "রিহ্যাবের পাঁচ দিনব্যাপী আবাসন মেলা শুরু ২৪ ডিসেম্বর - MZamin",
+  "পাঁচটি প্রতিষ্ঠানের ৫ পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
