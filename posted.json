@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66437",
   "https://www.mzamin.com/article/66717",
   "https://www.mzamin.com/article/66716",
   "https://dailysangram.com/bangladesh/national/jVsK2xew0lMwQNum/",
@@ -2999,25 +2998,10 @@
   "https://www.mzamin.com/article/72398",
   "https://www.mzamin.com/article/72399",
   "https://www.mzamin.com/article/72396",
-  "https://www.mzamin.com/article/72400"
+  "https://www.mzamin.com/article/72400",
+  "https://www.mzamin.com/article/72401"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70154",
-   "time": "2026-12-14T08:40:39.061784+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Gv4e6MFHw0EC/",
-   "time": "2026-12-14T08:40:49.161419+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/L6VR98OQO7yU/",
-   "time": "2026-12-14T08:40:59.511240+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70155",
-   "time": "2026-12-14T08:50:40.295194+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70156",
    "time": "2026-12-14T09:10:39.087010+00:00"
@@ -7517,10 +7501,13 @@
   {
    "url": "https://www.mzamin.com/article/72399",
    "time": "2026-12-21T08:31:10.845798+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72401",
+   "time": "2026-12-21T08:51:29.718595+00:00"
   }
  ],
  "titles": [
-  "৭০ সালের ভুলের পুনরাবৃত্তি হচ্ছে, গণভোটের রায় অগ্রাহ্য করার পরিণতি ভালো হবে না: বিরোধীদলীয় নেতা",
   "খুলনায় রবীন্দ্রনাথের গ্রাফিতিতে তৃতীয়বার কালি লেপন",
   "ঢাবির এক আসনের জন্য লড়ছেন ৩৪ শিক্ষার্থী",
   "ব্যক্তিগত নলকূপে খুলনা ওয়াসার চড়া ফি, গ্রাহকরা ক্ষুব্ধ",
@@ -7819,7 +7806,8 @@
   "খুলনায় বিশ্ব মেডিটেশন দিবস উদযাপন",
   "মঞ্চনাটকের সংলাপে ধর্মীয় অনুভূতিতে আঘাতের অভিযোগ, নাট্যশিল্পী গ্রেপ্তার - MZamin",
   "নিউজিল্যান্ডে ফের বড় ব্যবধানে হার বাংলাদেশের মেয়েদের - MZamin",
-  "টেনশন গেম - MZamin"
+  "টেনশন গেম - MZamin",
+  "২৯ ডিসেম্বর থেকে ২ কোটি ২৭ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানো হবে - MZamin"
  ],
  "seeded": [
   "dailysangram",
