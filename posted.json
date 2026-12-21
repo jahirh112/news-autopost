@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/6IbOkFVscGNB/",
-  "https://dailysangram.com/bangladesh/country-news/1KE3T2RTxL5m/",
-  "https://www.mzamin.com/article/66743",
   "https://dailysangram.com/bangladesh/country-news/EX2gzsFNb9Y3/",
   "https://dailysangram.com/bangladesh/country-news/uesmWN15KkQQ/",
   "https://www.mzamin.com/article/66745",
@@ -2999,37 +2996,12 @@
   "https://www.mzamin.com/article/72423",
   "https://www.mzamin.com/article/72424",
   "https://dailysangram.com/economy/vDT9kcO2OQB7RGNG/",
-  "https://www.mzamin.com/article/72426"
+  "https://www.mzamin.com/article/72426",
+  "https://dailysangram.com/bangladesh/country-news/CZXQa3qnLK4RbkwI/",
+  "https://dailysangram.com/bangladesh/country-news/yjK6REdJJtQAXjQL/",
+  "https://dailysangram.com/bangladesh/crime/LJ2BVrwxRA2HTMAo/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/4G9W9YZustNVWVsf/",
-   "time": "2026-12-14T12:20:52.983692+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70182",
-   "time": "2026-12-14T12:21:06.766573+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70183",
-   "time": "2026-12-14T12:21:20.744070+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70181",
-   "time": "2026-12-14T12:21:34.678586+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70178",
-   "time": "2026-12-14T12:21:46.256181+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70184",
-   "time": "2026-12-14T12:30:51.218017+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/rapYo4Ea4c4AhwEP/",
-   "time": "2026-12-14T12:31:04.807955+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70186",
    "time": "2026-12-14T13:01:14.217455+00:00"
@@ -7521,11 +7493,17 @@
   {
    "url": "https://www.mzamin.com/article/72426",
    "time": "2026-12-21T12:20:45.807414+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/CZXQa3qnLK4RbkwI/",
+   "time": "2026-12-21T12:31:34.417998+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/yjK6REdJJtQAXjQL/",
+   "time": "2026-12-21T12:31:48.185728+00:00"
   }
  ],
  "titles": [
-  "কোন উগ্রবাদী, জঙ্গীবাদীরা দেশে বসবাস করতে পারবে না - MZamin",
-  "ঢাকা ওরিয়েন্টাল কমিউনিটি ক্লাবের আনুষ্ঠানিক যাত্রা শুরু - MZamin",
   "শ্যামনগরে ভারতীয় আধিপত্যবাদের প্রতিবাদে মানববন্ধন, ভারতীয় পণ্য বর্জনের আহ্বান",
   "ভারতে খাদ্য নিরাপত্তার সংকট: জনস্বাস্থ্যের জন্য ক্রমবর্ধমান হুমকি",
   "হারানো শিশুকে মায়ের কোলে ফেরাল আনসার-ভিডিপি",
@@ -7823,7 +7801,9 @@
   "অভিনয়ের স্বপ্ন থেকে আন্তর্জাতিক মার্শাল আর্টে পদকজয়ী বাবুল রুবেল - MZamin",
   "অর্থনীতিতে গতি ফেরাতে বিনিয়োগ ও উৎপাদন বাড়ানোর তাগিদ - MZamin",
   "ঘুমিয়ে ছিলেন নাহিদ, তাকে নিয়ে তখন ১৫ কোটির লড়াই! - MZamin",
-  "দুই দশক পূর্তিতে ব্যবসা সম্প্রসারণের ঘোষণা কান্ট্রিবয় লাইফস্টাইলের - MZamin"
+  "দুই দশক পূর্তিতে ব্যবসা সম্প্রসারণের ঘোষণা কান্ট্রিবয় লাইফস্টাইলের - MZamin",
+  "সাংবাদিক মোস্তফা মোঘল কে দেখতে হাসপাতালে জামায়াত নেতৃবৃন্দ",
+  "গজারিয়ায় মহাসড়কে গাছ ফেলে অবরোধের চেষ্টা"
  ],
  "seeded": [
   "dailysangram",
