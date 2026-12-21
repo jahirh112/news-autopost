@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/ypBpkcMuTwNxEoQM/",
   "https://www.mzamin.com/article/66721",
   "https://www.mzamin.com/article/66722",
   "https://www.mzamin.com/article/66723",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/72401",
   "https://www.mzamin.com/article/72403",
   "https://www.mzamin.com/article/72404",
-  "https://www.mzamin.com/article/72402"
+  "https://www.mzamin.com/article/72402",
+  "https://www.mzamin.com/article/72405"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70156",
-   "time": "2026-12-14T09:10:39.087010+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70157",
-   "time": "2026-12-14T09:10:52.615680+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70158",
    "time": "2026-12-14T09:50:38.676021+00:00"
@@ -7513,10 +7505,13 @@
   {
    "url": "https://www.mzamin.com/article/72404",
    "time": "2026-12-21T09:01:05.210825+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72405",
+   "time": "2026-12-21T09:20:50.611627+00:00"
   }
  ],
  "titles": [
-  "ব্যক্তিগত নলকূপে খুলনা ওয়াসার চড়া ফি, গ্রাহকরা ক্ষুব্ধ",
   "ভূরুঙ্গামারী থেকে নিখোঁজ হওয়া দুই বোনকে জামালপুর থেকে উদ্ধার, গ্রেফতার-১",
   "ভোটার তালিকা মামলায় সোনিয়া গান্ধীর বিরুদ্ধে এফআইআর করার নির্দেশ দিল্লি আদালতের - MZamin",
   "এলএলবি পরীক্ষায় অব্যবস্থাপনা, সেন্ট্রাল উইমেন কলেজ কেন্দ্রে ১৮ পরীক্ষার্থী বহিষ্কার",
@@ -7815,7 +7810,8 @@
   "টেনশন গেম - MZamin",
   "২৯ ডিসেম্বর থেকে ২ কোটি ২৭ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানো হবে - MZamin",
   "অস্ট্রেলিয়াকে হারিয়ে ১৫ বছরের আক্ষেপ ঘোচালো নিউজিল্যান্ড - MZamin",
-  "ডিজিটাল ব্যাংকিং সার্ভার চালু রাখলে অনেক বড় ক্ষতি হয়ে যেতে পারে: অর্থমন্ত্রী - MZamin"
+  "ডিজিটাল ব্যাংকিং সার্ভার চালু রাখলে অনেক বড় ক্ষতি হয়ে যেতে পারে: অর্থমন্ত্রী - MZamin",
+  "তেভেজের বিদায়ী ম্যাচে হ্যাটট্রিক মেসির - MZamin"
  ],
  "seeded": [
   "dailysangram",
