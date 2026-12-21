@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/mdy2z8UGOGXZ/",
   "https://www.mzamin.com/article/66738",
   "https://www.mzamin.com/article/66739",
   "https://dailysangram.com/bangladesh/politics/DDvlQvSfnehPaaru/",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72417",
   "https://www.mzamin.com/article/72416",
   "https://www.mzamin.com/article/72420",
-  "https://www.mzamin.com/article/72419"
+  "https://www.mzamin.com/article/72419",
+  "https://www.mzamin.com/article/72421"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70168",
-   "time": "2026-12-14T11:40:44.194774+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70167",
    "time": "2026-12-14T11:40:56.128069+00:00"
@@ -7545,10 +7541,13 @@
   {
    "url": "https://www.mzamin.com/article/72419",
    "time": "2026-12-21T11:31:45.262129+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72421",
+   "time": "2026-12-21T11:40:42.489441+00:00"
   }
  ],
  "titles": [
-  "ফেনী সাংবাদিক ফোরাম ঢাকার সভাপতি মিজান, সম্পাদক জাফর",
   "বাংলাদেশের মানচিত্রের দিকে কেউ লাল চোখে তাকালে চোখ উপড়ে ফেলতে হবে: বিরোধীদলীয় নেতা",
   "জেলা পর্যায়ে চালু হবে এআই ও ফ্রিল্যান্সিং প্রশিক্ষণ, বাধ্যতামূলক হচ্ছে ভাষা কোর্স: ক্রীড়া প্রতিমন্ত্রী",
   "হাজারো সোমালি শরণার্থীকে বহিষ্কারের উদ্যোগ ট্রাম্প প্রশাসনের",
@@ -7847,7 +7846,8 @@
   "২০২৭ সালে শিক্ষাপ্রতিষ্ঠানে ছুটি ৭১ দিন - MZamin",
   "ঢাকায় ৩টি রুটে মনোরেল চালু করতে কাজ শুরু করার নিদের্শ প্রধানমন্ত্রীর - MZamin",
   "বিইউপির ‘অ্যাডভেন্ট এইচআর ৫.০’-এর চূড়ান্ত পর্ব ও পুরস্কার বিতরণী অনুষ্ঠিত - MZamin",
-  "ক্ষুদে বিজ্ঞানীদের উদ্ভাবন স্বনির্ভর বাংলাদেশ গড়ার অন্যতম ভিত্তি: রশিদুজ্জামান মিল্লাত - MZamin"
+  "ক্ষুদে বিজ্ঞানীদের উদ্ভাবন স্বনির্ভর বাংলাদেশ গড়ার অন্যতম ভিত্তি: রশিদুজ্জামান মিল্লাত - MZamin",
+  "মাদারীপুরে নতুন পুলিশ সুপার - MZamin"
  ],
  "seeded": [
   "dailysangram",
