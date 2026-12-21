@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/dosIRIsxXL6uknD2/",
-  "https://www.mzamin.com/article/66772",
-  "https://dailysangram.com/bangladesh/crime/WDZB7FGJEsWkW8KS/",
   "https://dailysangram.com/bangladesh/country-news/Bxr1ddEUVtA5q1mk/",
   "https://dailysangram.com/bangladesh/national/H1vIg1u7d1HnpcRj/",
   "https://www.mzamin.com/article/66773",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/bangladesh/national/NwTj2kuaIeNCJw3k/",
   "https://dailysangram.com/bangladesh/country-news/cKlesXj5p62WWbnl/",
   "https://dailysangram.com/bangladesh/country-news/7cKTi3B27Isfd483/",
-  "https://dailysangram.com/economy/banking-insurance/qI8g1cTAIO762IbB/"
+  "https://dailysangram.com/economy/banking-insurance/qI8g1cTAIO762IbB/",
+  "https://dailysangram.com/bangladesh/capital/nJap0oYAp08FJdzc/",
+  "https://dailysangram.com/bangladesh/politics/WZ4vPiBWYOw6lEw9/",
+  "https://dailysangram.com/bangladesh/politics/cQZQkr0JeMFWdcw7/"
  ],
  "posts": [
   {
@@ -7493,10 +7493,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/7cKTi3B27Isfd483/",
    "time": "2026-12-21T17:02:13.437100+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/nJap0oYAp08FJdzc/",
+   "time": "2026-12-21T17:11:24.755576+00:00"
   }
  ],
  "titles": [
-  "শীতে কাঁপছে দেশ আসছে শৈত্য প্রবাহ",
   "চট্টগ্রামে ২১-২৫ ডিসেম্বর তাফসিরুল কুরআন মাহফিল",
   "মহাকাশ থেকে ঝলমলে রংপুরের নদী",
   "গাজীপুরে পেপার মিলে সরকারি পাঠ্যবই, ব্যবস্থাপকসহ গ্রেপ্তার ৬",
@@ -7795,7 +7798,8 @@
   "বিশ্বে নিপাহ ভাইরাসে আক্রান্তের প্রায় অর্ধেকই বাংলাদেশে —আইইডিসিআর",
   "ঢাকায় ১৮ রুটে মনোরেল চালুর উদ্যোগ, অগ্রাধিকার ৩ রুটের",
   "তৈরি পোশাক রপ্তানি: নয়াদিল্লী কি ঢাকাকে প্রতিদ্বন্দ্বী ভাবছে?",
-  "নৌপথে উপচেপড়া ভিড়"
+  "নৌপথে উপচেপড়া ভিড়",
+  "ঢাকায় সার্ক শীর্ষ সম্মেলনের আয়োজন নিয়ে কূটনৈতিক তৎপরতা জোরদার"
  ],
  "seeded": [
   "dailysangram",
