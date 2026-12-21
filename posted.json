@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/I0wyJf3hZbuD/",
   "https://www.mzamin.com/article/66744",
   "https://www.mzamin.com/article/66746",
   "https://www.mzamin.com/article/66747",
@@ -2999,17 +2998,10 @@
   "https://dailysangram.com/bangladesh/crime/LJ2BVrwxRA2HTMAo/",
   "https://dailysangram.com/bangladesh/country-news/GOqGLhSscMp4tjwA/",
   "https://dailysangram.com/bangladesh/country-news/yjim8BPua6mrHHKF/",
-  "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/"
+  "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/",
+  "https://dailysangram.com/bangladesh/crime/mAL2FRFnzwc9VuzO/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70186",
-   "time": "2026-12-14T13:01:14.217455+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/lwmnjDHfXM9U5noW/",
-   "time": "2026-12-14T13:10:50.439423+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70188",
    "time": "2026-12-14T13:20:41.550309+00:00"
@@ -7513,10 +7505,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/",
    "time": "2026-12-21T12:50:47.770805+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/mAL2FRFnzwc9VuzO/",
+   "time": "2026-12-21T13:10:45.848133+00:00"
   }
  ],
  "titles": [
-  "বিচার বিভাগের স্বাধীনতা, অতীতের ‘ঐতিহাসিক ভুল’ ও ৫ আগস্ট কেন্দ্রিক মামলার বিচারে আইনমন্ত্রীর খোলামেলা বক্তব্য - MZamin",
   "শায়রুল কবির খানের বাবা আর নেই - MZamin",
   "জনগনের নিরাপত্তা বজায় রাখতে যা প্রয়োজন আইনশৃঙ্খলা বাহিনী তাই করবে: স্বরাষ্ট্রমন্ত্রী - MZamin",
   "১০ টনের সেতুতে ৩০ টনের ট্রাক, ভেঙে গেছে সোনাহাট সেতু, যান চলাচল বন্ধ",
@@ -7815,7 +7810,8 @@
   "গজারিয়ায় মহাসড়কে গাছ ফেলে অবরোধের চেষ্টা",
   "দালালচক্র, যন্ত্রের অচলতা ও সিন্ডিকেটের বেড়াজালে পাইকগাছা স্বাস্থ্য কমপ্লেক্স",
   "জগন্নাথপুর পৌরসভা নির্বাচনে জামায়াতের মেয়র প্রার্থী কবীর উদ্দিন",
-  "মাদারীপুরের পুলিশ সুপারকে বদলি, নতুন দায়িত্বে আব্দুর রউফ"
+  "মাদারীপুরের পুলিশ সুপারকে বদলি, নতুন দায়িত্বে আব্দুর রউফ",
+  "জিয়াউল আহসানের জমি-ফ্ল্যাট ও ব্যাংক হিসাব অবরুদ্ধ"
  ],
  "seeded": [
   "dailysangram",
