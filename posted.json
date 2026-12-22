@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67157",
-  "https://www.mzamin.com/article/67156",
-  "https://www.mzamin.com/article/67152",
-  "https://www.mzamin.com/article/67166",
-  "https://www.mzamin.com/article/67159",
   "https://www.mzamin.com/article/67423",
   "https://www.mzamin.com/article/67422",
   "https://www.mzamin.com/article/67421",
@@ -2999,7 +2994,12 @@
   "https://www.mzamin.com/article/72893",
   "https://www.mzamin.com/article/72891",
   "https://www.mzamin.com/article/72889",
-  "https://www.mzamin.com/article/72884"
+  "https://www.mzamin.com/article/72884",
+  "https://www.mzamin.com/article/72945",
+  "https://www.mzamin.com/article/72942",
+  "https://www.mzamin.com/article/72944",
+  "https://www.mzamin.com/article/72943",
+  "https://www.mzamin.com/article/72941"
  ],
  "posts": [
   {
@@ -7453,11 +7453,17 @@
   {
    "url": "https://www.mzamin.com/article/72879",
    "time": "2026-12-22T18:33:38.819059+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72945",
+   "time": "2026-12-22T18:40:42.295453+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72942",
+   "time": "2026-12-22T18:40:55.944493+00:00"
   }
  ],
  "titles": [
-  "টিকটককে ২০০ কোটি ডলার জরিমানা ইউরোপের - MZamin",
-  "মেডিকেল ভর্তি পরীক্ষায় ১০ বছরের রেকর্ড ভাঙল ইশরা",
   "দস্যুমুক্ত সুন্দরবন গড়ে তোলা অঙ্গীকার এমপি আবুল কালাম আজাদের",
   "সাইবার হামলা মোকাবিলায় ব্যাংকগুলোর প্রস্তুতি কতটা? যেসব পদক্ষেপ জরুরি - MZamin",
   "খুলনায় ১৩ বিএনপির নেতাকর্মী হত্যার শিকার",
@@ -7755,7 +7761,9 @@
   "দোকান, কম দামে কিনতে ক্রেতার ভিড় - MZamin",
   "সদরপুরে নিভে যাচ্ছে তাঁতের খটখট শব্দ - MZamin",
   "প্রবাসী ছেলের মরদেহ ফেরত পেতে মায়ের আকুতি - MZamin",
-  "আমন্ত্রণ না জানানোয় মঞ্চেই ক্ষোভ ঝাড়লেন এমপি সরোয়ার - MZamin"
+  "আমন্ত্রণ না জানানোয় মঞ্চেই ক্ষোভ ঝাড়লেন এমপি সরোয়ার - MZamin",
+  "কুমিল্লায় টহল পুলিশের ওপর নিষিদ্ধ ছাত্রলীগের হামলা, আহত ৩ - MZamin",
+  "হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন? - MZamin"
  ],
  "seeded": [
   "dailysangram",
