@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/mmPyKTIFec6paKit/",
-  "https://dailysangram.com/bangladesh/country-news/MwEKxl7h60dFTNp2/",
-  "https://dailysangram.com/bangladesh/national/dCkfmdNrrdtRofk4/",
-  "https://dailysangram.com/bangladesh/education-campus/X1tci5JIwwQypih6/",
-  "https://www.mzamin.com/article/67187",
   "https://www.mzamin.com/article/67188",
   "https://www.mzamin.com/article/67190",
   "https://www.mzamin.com/article/67189",
@@ -2999,13 +2994,14 @@
   "https://dailysangram.com/bangladesh/politics/KR9wprRhDXPApwes/",
   "https://dailysangram.com/bangladesh/capital/a2mxPTAFDoK1eawy/",
   "https://dailysangram.com/bangladesh/politics/D6clxGCPmU3l4qdx/",
-  "https://dailysangram.com/bangladesh/politics/NlGVNaVEqzhVtd0O/"
+  "https://dailysangram.com/bangladesh/politics/NlGVNaVEqzhVtd0O/",
+  "https://dailysangram.com/bangladesh/capital/94CijWHXTmfSYc4l/",
+  "https://dailysangram.com/bangladesh/capital/78avQrpPJHzNjFWV/",
+  "https://dailysangram.com/bangladesh/politics/9yfV4lK6yRUUoTiQ/",
+  "https://dailysangram.com/bangladesh/politics/9uvX2t1oN9xdx5Mp/",
+  "https://dailysangram.com/bangladesh/politics/cz4xyWYFXstQoNZJ/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/lO3kNFJ3IssUUdrQ/",
-   "time": "2026-12-15T16:50:59.466086+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70624",
    "time": "2026-12-15T17:30:54.039503+00:00"
@@ -7409,11 +7405,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/a2mxPTAFDoK1eawy/",
    "time": "2026-12-22T16:50:49.246915+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/94CijWHXTmfSYc4l/",
+   "time": "2026-12-22T17:01:04.772155+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/78avQrpPJHzNjFWV/",
+   "time": "2026-12-22T17:01:39.890348+00:00"
   }
  ],
  "titles": [
-  "ডি-থ্রি টুর্নামেন্টের ১৫ ম্যাচ মিরপুরে ক্ষীণ আশায় বরিশাল - MZamin",
-  "বিজয় দিবসে বীর মুক্তিযোদ্ধাদের সংবর্ধনা দিলো নাসিক - MZamin",
   "বিজয় দিবস ভলিবল চ্যাম্পিয়ন সেনাবাহিনী - MZamin",
   "২৪ ঘণ্টায় রাজধানীতে গ্রেপ্তার ৫২২ - MZamin",
   "দেশের কৃষি খাতকে আরও এগিয়ে নিতে কৃষি বিশ্ববিদ্যালয় প্রতিষ্ঠার পরিকল্পনা করছে সরকার: কৃষিমন্ত্রী - MZamin",
@@ -7711,7 +7713,9 @@
   "মেডিকেল ভর্তির সুযোগ পেলেন তারাগঞ্জের মাদরাসা শিক্ষার্থী আয়েশা",
   "আগাম নির্বাচনের দাবি নাকচ করলেন আনোয়ার ইব্রাহিম",
   "হাসিনা স্বেচ্ছায় ফিরতে চাইলে বাংলাদেশ",
-  "বনবিভাগের অসাধু কর্মকর্তা কর্মচারীদের দুর্নীতিতে সুন্দরবনের দীর্ঘস্থায়ী ক্ষতি হচ্ছে  -- টিআইবি"
+  "বনবিভাগের অসাধু কর্মকর্তা কর্মচারীদের দুর্নীতিতে সুন্দরবনের দীর্ঘস্থায়ী ক্ষতি হচ্ছে  -- টিআইবি",
+  "কালেমা তাইয়্যেবা প্রদর্শনের সরকারি উদ্যোগকে অভিনন্দন",
+  "প্রতিকূলতাকে জয় করে লক্ষ্য নির্ধারণে শিক্ষার্থীদের এগিয়ে যেতে হবে"
  ],
  "seeded": [
   "dailysangram",
