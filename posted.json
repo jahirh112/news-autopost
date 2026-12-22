@@ -1,19 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67177",
-  "https://www.mzamin.com/article/67176",
-  "https://www.mzamin.com/article/67175",
-  "https://www.mzamin.com/article/67173",
-  "https://www.mzamin.com/article/67168",
-  "https://www.mzamin.com/article/67167",
-  "https://www.mzamin.com/article/67174",
-  "https://www.mzamin.com/article/67165",
-  "https://www.mzamin.com/article/67164",
-  "https://www.mzamin.com/article/67163",
-  "https://www.mzamin.com/article/67162",
-  "https://www.mzamin.com/article/67161",
-  "https://www.mzamin.com/article/67160",
-  "https://www.mzamin.com/article/67158",
   "https://www.mzamin.com/article/67157",
   "https://www.mzamin.com/article/67156",
   "https://www.mzamin.com/article/67152",
@@ -2999,13 +2985,23 @@
   "https://www.mzamin.com/article/72859",
   "https://www.mzamin.com/article/72857",
   "https://www.mzamin.com/article/72897",
-  "https://www.mzamin.com/article/72821"
+  "https://www.mzamin.com/article/72821",
+  "https://www.mzamin.com/article/72894",
+  "https://www.mzamin.com/article/72892",
+  "https://www.mzamin.com/article/72890",
+  "https://www.mzamin.com/article/72887",
+  "https://www.mzamin.com/article/72886",
+  "https://www.mzamin.com/article/72885",
+  "https://www.mzamin.com/article/72882",
+  "https://www.mzamin.com/article/72881",
+  "https://www.mzamin.com/article/72880",
+  "https://www.mzamin.com/article/72879",
+  "https://www.mzamin.com/article/72893",
+  "https://www.mzamin.com/article/72891",
+  "https://www.mzamin.com/article/72889",
+  "https://www.mzamin.com/article/72884"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70620",
-   "time": "2026-12-15T18:30:42.533248+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70625",
    "time": "2026-12-15T19:20:49.892854+00:00"
@@ -7417,19 +7413,49 @@
   {
    "url": "https://www.mzamin.com/article/72895",
    "time": "2026-12-22T18:22:45.321028+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72894",
+   "time": "2026-12-22T18:30:43.370313+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72892",
+   "time": "2026-12-22T18:30:54.888637+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72890",
+   "time": "2026-12-22T18:32:07.622727+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72887",
+   "time": "2026-12-22T18:32:21.248770+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72886",
+   "time": "2026-12-22T18:32:33.657990+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72885",
+   "time": "2026-12-22T18:32:45.446317+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72882",
+   "time": "2026-12-22T18:33:00.379538+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72881",
+   "time": "2026-12-22T18:33:14.776085+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72880",
+   "time": "2026-12-22T18:33:25.463896+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72879",
+   "time": "2026-12-22T18:33:38.819059+00:00"
   }
  ],
  "titles": [
-  "ব্যাংকে সাইবার হামলা, অর্থ উধাও, কয়েকটির ডিজিটাল সেবা বন্ধ - MZamin",
-  "এখন থেকে যেকোনো সহিংসতা কঠোর হস্তে দমন করা হবে - MZamin",
-  "নির্বাচন বাতিলের মতো পরিস্থিতি তৈরি হয়নি - MZamin",
-  "সৌদি আরবের অভ্যন্তরে তিনটি বড় হামলার দাবি হুতিদের - MZamin",
-  "আনোয়ার ইব্রাহিম সরকারের ওপর থেকে সমর্থন প্রত্যাহার: সাধারণ নির্বাচন আয়োজনের দাবি - MZamin",
-  "ইরান জানে কীভাবে পারমাণবিক বোমা বানাতে হয়: ইব্রাহিম রেজাই - MZamin",
-  "কেন হরমুজ প্রণালিতে জাহাজে হামলা বাড়াচ্ছে ইরান? - MZamin",
-  "পুলিশ ক্লিয়ারেন্স: ফি বেড়ে ১,৭২৫, বখশিশ কত? - MZamin",
-  "১২০তম কংগ্রেস: কার্যপ্রণালী বিধিতে যেসব পরিবর্তন আনতে চায় ডেমোক্র্যাটরা - MZamin",
-  "কম্বোডিয়ার মর্গে ২৫ বাংলাদেশির লাশ - MZamin",
   "টিকটককে ২০০ কোটি ডলার জরিমানা ইউরোপের - MZamin",
   "মেডিকেল ভর্তি পরীক্ষায় ১০ বছরের রেকর্ড ভাঙল ইশরা",
   "দস্যুমুক্ত সুন্দরবন গড়ে তোলা অঙ্গীকার এমপি আবুল কালাম আজাদের",
@@ -7719,7 +7745,17 @@
   "সিলেটের ৫৩ ছড়া ও খাল পুনরুদ্ধারে কার্যক্রম শুরু হবে - MZamin",
   "তিন ইস্যুতে বিশেষ নজর নির্বাচন কমিশনের - MZamin",
   "সিলেটে শেষ হলো হাছন উৎসব - MZamin",
-  "উদ্ধার হওয়া স্বর্ণালংকার নিয়ে যা জানালেন এসপি মাসুদ - MZamin"
+  "উদ্ধার হওয়া স্বর্ণালংকার নিয়ে যা জানালেন এসপি মাসুদ - MZamin",
+  "খুলনায় ক্লুলেস হত্যা মামলায় আপন ভাই গ্রেপ্তার - MZamin",
+  "নিয়ন্ত্রণ হারিয়ে ট্রাক খাদে, প্রাণ গেল দুই শ্রমিকের - MZamin",
+  "কক্সবাজার থেকে ইয়াবা এনে নোয়াখালীতে বিক্রি, গ্রেপ্তার - MZamin",
+  "পাহাড়ে কেএনএফের সঙ্গে ম্রো জনগোষ্ঠীর কোনো সম্পৃক্ততা নেই: ম্রো সোশ্যাল কাউন্সিল - MZamin",
+  "ফেসবুকে ‘পারমাণবিক টাইম বোমা’ প্রচারের অভিযোগে রূপপুর কর্মকর্তার এজাহার - MZamin",
+  "সিরাজগঞ্জে ৬ প্রতিষ্ঠানকে জরিমানা - MZamin",
+  "দোকান, কম দামে কিনতে ক্রেতার ভিড় - MZamin",
+  "সদরপুরে নিভে যাচ্ছে তাঁতের খটখট শব্দ - MZamin",
+  "প্রবাসী ছেলের মরদেহ ফেরত পেতে মায়ের আকুতি - MZamin",
+  "আমন্ত্রণ না জানানোয় মঞ্চেই ক্ষোভ ঝাড়লেন এমপি সরোয়ার - MZamin"
  ],
  "seeded": [
   "dailysangram",
