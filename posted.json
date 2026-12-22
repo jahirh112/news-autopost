@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67103",
-  "https://dailysangram.com/bangladesh/country-news/zo1MH8BA5NG5uYHV/",
   "https://www.mzamin.com/article/67104",
   "https://dailysangram.com/bangladesh/national/l8PT0lJ59Zsya6UP/",
   "https://www.mzamin.com/article/67105",
@@ -2999,33 +2997,11 @@
   "https://dailysangram.com/bangladesh/politics/t8MRh8RL6RYZeEcS/",
   "https://www.mzamin.com/article/72808",
   "https://www.mzamin.com/article/72807",
-  "https://dailysangram.com/bangladesh/politics/an6dIDtMBmRCiFZe/"
+  "https://dailysangram.com/bangladesh/politics/an6dIDtMBmRCiFZe/",
+  "https://dailysangram.com/bangladesh/national/OMx7Sks0vw8iXkBK/",
+  "https://www.mzamin.com/article/72809"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/CR6Bs2EWj8U2r4Ym/",
-   "time": "2026-12-15T12:30:51.230570+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70546",
-   "time": "2026-12-15T12:31:01.863505+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/kaSXlG11tAERcutp/",
-   "time": "2026-12-15T12:31:13.368949+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70547",
-   "time": "2026-12-15T12:31:26.631941+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/pP78rfYbo3SoSFEr/",
-   "time": "2026-12-15T12:40:38.450771+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Iiny3UYZnNyVDTTd/",
-   "time": "2026-12-15T12:40:58.427084+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70550",
    "time": "2026-12-15T12:50:52.201226+00:00"
@@ -7397,11 +7373,17 @@
   {
    "url": "https://www.mzamin.com/article/72807",
    "time": "2026-12-22T12:20:51.238516+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/OMx7Sks0vw8iXkBK/",
+   "time": "2026-12-22T12:40:44.901392+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72809",
+   "time": "2026-12-22T12:41:48.679866+00:00"
   }
  ],
  "titles": [
-  "জানুয়ারিতে সংখ্যাগরিষ্ঠতা হারানোর আগে ট্রাম্পের মনোনীত শতাধিক ব্যক্তিকে অনুমোদন দিল সিনেট - MZamin",
-  "২৬শে মার্চের মধ্যে ‘ই-বাংলাদেশ পার্লামেন্ট প্রকল্প’ চালু - MZamin",
   "২ কোটি টাকা চাঁদা দাবি, খুলনায় সেভেন রিংস কারখানায় গুলি",
   "থাইল্যান্ডের জনমানবশূন্য দ্বীপে বাংলাদেশ-মিয়ানমারের ১২০ অভিবাসী",
   "ফিক্সিং কাণ্ডে বড় অ্যাকশনে বাফুফে! জানুয়ারিতেই শাস্তি, তালিকায় নতুন ১০ ম্যাচ - MZamin",
@@ -7699,7 +7681,9 @@
   "প্লে-অফ নিশ্চিত ফর্টিসের, আবাহনীও এগিয়ে - MZamin",
   "শিক্ষার্থীদের দেখে নতুন করে আশাবাদী হয়ে উঠেছি: প্রেসিডেন্ট - MZamin",
   "৩৬ কোটি টাকায় মুলতানেই স্টিভ স্মিথ - MZamin",
-  "অজিত দোভাল ও শীর্ষ নিরাপত্তা কর্মকর্তাদের সঙ্গে ভারতের স্বরাষ্ট্রমন্ত্রীর বৈঠক - MZamin"
+  "অজিত দোভাল ও শীর্ষ নিরাপত্তা কর্মকর্তাদের সঙ্গে ভারতের স্বরাষ্ট্রমন্ত্রীর বৈঠক - MZamin",
+  "সার্বজনীন মজুরি কাঠামো না থাকায় বঞ্চিত শ্রমিকেরা: আতিকুর রহমান",
+  "‘শুধু একটা স্নাইপার এর অভাব ছিল’-মন্তব্য করা শিক্ষার্থীকে স্থায়ী বহিষ্কার - MZamin"
  ],
  "seeded": [
   "dailysangram",
