@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67061",
-  "https://www.mzamin.com/article/67057",
-  "https://www.mzamin.com/article/67023",
   "https://www.mzamin.com/article/67042",
   "https://www.mzamin.com/article/67041",
   "https://www.mzamin.com/article/66836",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/72737",
   "https://www.mzamin.com/article/72741",
   "https://www.mzamin.com/article/72742",
-  "https://dailysangram.com/international/DiJyfshkSV99/"
+  "https://dailysangram.com/international/DiJyfshkSV99/",
+  "https://www.mzamin.com/article/72745",
+  "https://www.mzamin.com/article/72744",
+  "https://www.mzamin.com/article/72743"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70483",
-   "time": "2026-12-15T03:30:44.261220+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70486",
    "time": "2026-12-15T03:50:42.702420+00:00"
@@ -7425,12 +7421,21 @@
   {
    "url": "https://dailysangram.com/international/DiJyfshkSV99/",
    "time": "2026-12-22T03:10:58.297108+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72745",
+   "time": "2026-12-22T03:40:48.700233+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72744",
+   "time": "2026-12-22T03:40:58.237448+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72743",
+   "time": "2026-12-22T03:41:08.095162+00:00"
   }
  ],
  "titles": [
-  "জৌলুস হারিয়েছে নবান্ন - MZamin",
-  "সাভারে বৃদ্ধকে পিটিয়ে হত্যার অভিযোগে আটক স্ত্রী-ছেলে - MZamin",
-  "গোপালগঞ্জ ও মাদারীপুরে রক্তাক্ত সংঘাত, টিয়ার শেল নিক্ষেপ, গুলি, নিহত ৯ - MZamin",
   "সীমান্তে সর্বোচ্চ সতর্কতায় বিজিবি, ইছামতি ও পুটখালীতে বাড়তি পাহারা - MZamin",
   "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের - MZamin",
   "ভারত-বাংলাদেশ সীমান্তে মেঘালয়ের পূর্ব খাসি’তে নৈশকালীন কারফিউ জারি - MZamin",
@@ -7727,7 +7732,10 @@
   "মব করে আটকডিবি হেফাজতে স্বেচ্ছাসেবক লীগ নেতার মৃত্যু - MZamin",
   "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ - MZamin",
   "শুক্র থেকে রোববারের মধ্যে যেকোনো দিন বাংলাদেশে ফিরছি - MZamin",
-  "কুয়েতের মার্কিন ঘাঁটিতে হামলার দাবি ইরানের"
+  "কুয়েতের মার্কিন ঘাঁটিতে হামলার দাবি ইরানের",
+  "ইরাকে ড্রোন হামলায় নিহত ৪, কুয়েতে হামলা চালিয়েছে ইরান - MZamin",
+  "নিরাপত্তার নামে ডিজিটাল বাংলাদেশকে অচল করে দেওয়া কি সমাধান? - MZamin",
+  "সন্তান লালনপালনে বছরে ৯ হাজার ডলার সহায়তার প্রস্তাব! - MZamin"
  ],
  "seeded": [
   "dailysangram",
