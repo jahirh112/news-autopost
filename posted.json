@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67087",
-  "https://www.mzamin.com/article/67088",
   "https://www.mzamin.com/article/67089",
   "https://dailysangram.com/bangladesh/country-news/9qzDE9MRPJVe/",
   "https://dailysangram.com/bangladesh/politics/OzSTaBjS5znx/",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/crime/zMSsrRJMIoVz0bD3/",
   "https://www.mzamin.com/article/72794",
   "https://dailysangram.com/bangladesh/country-news/mkzC5s1OappyXbaD/",
-  "https://dailysangram.com/bangladesh/national/TVPrRKyJ4lpOSX1Q/"
+  "https://dailysangram.com/bangladesh/national/TVPrRKyJ4lpOSX1Q/",
+  "https://www.mzamin.com/article/72796",
+  "https://www.mzamin.com/article/72795"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/N3nwt34jVyuzV9uQ/",
-   "time": "2026-12-15T10:50:41.693194+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70527",
    "time": "2026-12-15T10:50:52.722383+00:00"
@@ -7417,10 +7413,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/TVPrRKyJ4lpOSX1Q/",
    "time": "2026-12-22T10:41:06.284773+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72796",
+   "time": "2026-12-22T10:50:41.994580+00:00"
   }
  ],
  "titles": [
-  "ব্রাসেলসে তিন দিনের প্রাথমিক আলোচনা শেষ, পরবর্তী বৈঠক ঢাকায় এপ্রিলে - MZamin",
   "সিরিয়ায় ইসরাইলি হামলায় চার শান্তিরক্ষী নিহত, পূর্ণ জবাবদিহি চায় নেপাল",
   "ব্রাজিল-উরুগুয়ে ম্যাচের বকেয়া অর্থ পরিশোধ করেনি ভারত - MZamin",
   "এক রাতেই কৃষকের গোয়াল শূন্য, চুরি হলো তিন গরু",
@@ -7719,7 +7718,8 @@
   "হাটহাজারীতে ২ কোটি ৮৫ লাখ টাকার সরকারি সম্পত্তি উদ্ধার, ৩৭ শতক খাসজমি দখলমুক্ত",
   "আবারো ‘ঘরছাড়া’ বার্সেলোনা - MZamin",
   "স্পিকারকে ২০২৭ সালের নববর্ষের প্রকাশনা উপহার দিল ভোলা শহর ছাত্রশিবির",
-  "মন্ত্রিসভায় সরকারি চাকরিতে প্রবেশের বয়স বাড়ানোর অনানুষ্ঠানিক প্রস্তাব"
+  "মন্ত্রিসভায় সরকারি চাকরিতে প্রবেশের বয়স বাড়ানোর অনানুষ্ঠানিক প্রস্তাব",
+  "সন্ত্রাসবিরোধী ও বিস্ফোরক আইনের মামলায় জহিরুল ইসলাম মামুনকে আদালতে সোপর্দ, ১০ দিনের রিমান্ড আবেদন - MZamin"
  ],
  "seeded": [
   "dailysangram",
