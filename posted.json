@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67128",
-  "https://dailysangram.com/bangladesh/country-news/48vCvuHQ6kspCeVa/",
-  "https://www.mzamin.com/article/67127",
   "https://dailysangram.com/bangladesh/capital/mmPyKTIFec6paKit/",
   "https://dailysangram.com/bangladesh/country-news/MwEKxl7h60dFTNp2/",
   "https://dailysangram.com/bangladesh/national/dCkfmdNrrdtRofk4/",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/education-campus/UN3NWKNOhpRihfv5/",
   "https://dailysangram.com/bangladesh/capital/qVVCuxlajOKpx34M/",
   "https://dailysangram.com/bangladesh/capital/O8NBqFXMRppIE8ym/",
-  "https://dailysangram.com/bangladesh/politics/KR9wprRhDXPApwes/"
+  "https://dailysangram.com/bangladesh/politics/KR9wprRhDXPApwes/",
+  "https://dailysangram.com/bangladesh/capital/a2mxPTAFDoK1eawy/",
+  "https://dailysangram.com/bangladesh/politics/D6clxGCPmU3l4qdx/",
+  "https://dailysangram.com/bangladesh/politics/NlGVNaVEqzhVtd0O/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/7jNB4JwoK1XhqeD8/",
-   "time": "2026-12-15T16:50:45.758423+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/lO3kNFJ3IssUUdrQ/",
    "time": "2026-12-15T16:50:59.466086+00:00"
@@ -7409,10 +7405,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/O8NBqFXMRppIE8ym/",
    "time": "2026-12-22T16:41:54.295520+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/a2mxPTAFDoK1eawy/",
+   "time": "2026-12-22T16:50:49.246915+00:00"
   }
  ],
  "titles": [
-  "রাজৈরে দুই সাংবাদিকের ওপর হামলা ক্যামেরা-মাইক্রোফোন ছিনতাই - MZamin",
   "ডি-থ্রি টুর্নামেন্টের ১৫ ম্যাচ মিরপুরে ক্ষীণ আশায় বরিশাল - MZamin",
   "বিজয় দিবসে বীর মুক্তিযোদ্ধাদের সংবর্ধনা দিলো নাসিক - MZamin",
   "বিজয় দিবস ভলিবল চ্যাম্পিয়ন সেনাবাহিনী - MZamin",
@@ -7711,7 +7710,8 @@
   "বিভিন্ন স্থানে আ’লীগের নাশকতা, সড়কে প্রতিবন্ধকতা",
   "মেডিকেল ভর্তির সুযোগ পেলেন তারাগঞ্জের মাদরাসা শিক্ষার্থী আয়েশা",
   "আগাম নির্বাচনের দাবি নাকচ করলেন আনোয়ার ইব্রাহিম",
-  "হাসিনা স্বেচ্ছায় ফিরতে চাইলে বাংলাদেশ"
+  "হাসিনা স্বেচ্ছায় ফিরতে চাইলে বাংলাদেশ",
+  "বনবিভাগের অসাধু কর্মকর্তা কর্মচারীদের দুর্নীতিতে সুন্দরবনের দীর্ঘস্থায়ী ক্ষতি হচ্ছে  -- টিআইবি"
  ],
  "seeded": [
   "dailysangram",
