@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66828",
-  "https://www.mzamin.com/article/67035",
-  "https://www.mzamin.com/article/66809",
   "https://www.mzamin.com/article/67030",
   "https://www.mzamin.com/article/66827",
   "https://www.mzamin.com/article/66826",
@@ -2999,21 +2996,12 @@
   "https://www.mzamin.com/article/72756",
   "https://www.mzamin.com/article/72758",
   "https://dailysangram.com/bangladesh/country-news/aiAw6Nkt6OKH/",
-  "https://www.mzamin.com/article/72759"
+  "https://www.mzamin.com/article/72759",
+  "https://dailysangram.com/international/PeyBBJsSQpwJ/",
+  "https://www.mzamin.com/article/72760",
+  "https://www.mzamin.com/article/72761"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/rH8zsTvsW8Rz/",
-   "time": "2026-12-15T05:30:59.595150+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/tlgzZ0l91xXK/",
-   "time": "2026-12-15T05:40:39.595997+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/ukjGOSNnquzV/",
-   "time": "2026-12-15T05:40:50.196387+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70493",
    "time": "2026-12-15T05:50:38.851593+00:00"
@@ -7457,12 +7445,21 @@
   {
    "url": "https://www.mzamin.com/article/72759",
    "time": "2026-12-22T05:30:42.283927+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/PeyBBJsSQpwJ/",
+   "time": "2026-12-22T05:40:42.227883+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72760",
+   "time": "2026-12-22T05:40:53.348825+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72761",
+   "time": "2026-12-22T05:41:04.073187+00:00"
   }
  ],
  "titles": [
-  "জাতিসংঘের অন্তর্বর্তী প্রধান নিয়োগে পেছনের রাজনীতি - MZamin",
-  "আ.লীগ অত্যাধুনিক অস্ত্র দিয়ে নিরাপত্তা বাহিনীর ওপর হামলা করেছে",
-  "বন্ধ হয়ে যাচ্ছে পদ্মা ব্যাংক",
   "পৌষের শীতেও পানিবন্দি জীবন পাটকেলপোতায় জলাবদ্ধতার করুণ ছবি",
   "পটুয়াখালীতে জামায়াতের সমাবেশ ও বিক্ষোভ মিছিল",
   "টাঙ্গাইলে জামায়াতের বিক্ষোভ মিছিল",
@@ -7759,7 +7756,10 @@
   "সিরাজগঞ্জে বৈদ্যুতিক খুঁটি থেকে তার চুরি, বিচ্ছিন্ন শতাধিক পরিবার - MZamin",
   "শীতকালীন ঝড়ে যুক্তরাষ্ট্রে বিদ্যুৎহীন লাখো মানুষ, বড়দিনের ভ্রমণে বিপর্যয়ের শঙ্কা - MZamin",
   "দৈনিক সংগ্রামে সংবাদ প্রকাশের পর কালীগঞ্জে দুই কর্মচারীকে শোকজ",
-  "'জয় বাংলা' স্লোগান দিয়ে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রল বোমা নিক্ষেপ - MZamin"
+  "'জয় বাংলা' স্লোগান দিয়ে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রল বোমা নিক্ষেপ - MZamin",
+  "জাতিসংঘের অন্তর্বর্তী মহাসচিব হলেন ক্যাথরিন পোলার্ড",
+  "চীনে আবারও শনাক্ত প্রাণঘাতী মার্স ভাইরাস, কতটা ভয়াবহ রোগ? - MZamin",
+  "টেকেরহাটে ঢাকা-বরিশাল মহাসড়কে সীমিত পরিসরে চলছে পণ্যবাহী যান, বন্ধ যাত্রীবাহী বাস - MZamin"
  ],
  "seeded": [
   "dailysangram",
