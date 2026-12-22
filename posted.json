@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66826",
-  "https://www.mzamin.com/article/66825",
-  "https://www.mzamin.com/article/66824",
   "https://www.mzamin.com/article/66821",
   "https://www.mzamin.com/article/66808",
   "https://www.mzamin.com/article/66807",
@@ -2999,25 +2996,12 @@
   "https://www.mzamin.com/article/72760",
   "https://www.mzamin.com/article/72761",
   "https://www.mzamin.com/article/72762",
-  "https://www.mzamin.com/article/72763"
+  "https://www.mzamin.com/article/72763",
+  "https://www.mzamin.com/article/72765",
+  "https://www.mzamin.com/article/72764",
+  "https://www.mzamin.com/article/72766"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/oGcnc9RXKdOM/",
-   "time": "2026-12-15T06:20:44.526120+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70498",
-   "time": "2026-12-15T06:20:58.370105+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/c3WRzAevJ0nW/",
-   "time": "2026-12-15T06:21:12.286339+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/GQLraITRPOOA/",
-   "time": "2026-12-15T06:21:25.607613+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70501",
    "time": "2026-12-15T06:40:31.460673+00:00"
@@ -7437,12 +7421,21 @@
   {
    "url": "https://www.mzamin.com/article/72763",
    "time": "2026-12-22T06:01:21.940047+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72765",
+   "time": "2026-12-22T06:30:41.424724+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72764",
+   "time": "2026-12-22T06:30:51.462148+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72766",
+   "time": "2026-12-22T06:31:02.787850+00:00"
   }
  ],
  "titles": [
-  "পটুয়াখালীতে জামায়াতের সমাবেশ ও বিক্ষোভ মিছিল",
-  "টাঙ্গাইলে জামায়াতের বিক্ষোভ মিছিল",
-  "খাগড়াছড়িতে ইউপিডিএফ-জেএসএস গোলাগুলি",
   "৪০ বছর পর একই বৃদ্ধাশ্রমে ফের দেখা, ৮৪ ও ৭৯ বছর বয়সে বিয়ে করলেন পুরোনো সহকর্মী - MZamin",
   "রাফিনহা ও ফ্লিকের রেকর্ড, জয় দিয়ে বছর শেষ বার্সেলোনার - MZamin",
   "পোস্টমর্টেম রিপোর্ট পেলে বলা যাবে—কাদের গুলিতে কারা নিহত হয়েছেন - MZamin",
@@ -7739,7 +7732,10 @@
   "জাতিসংঘের অন্তর্বর্তী মহাসচিব হলেন ক্যাথরিন পোলার্ড",
   "চীনে আবারও শনাক্ত প্রাণঘাতী মার্স ভাইরাস, কতটা ভয়াবহ রোগ? - MZamin",
   "টেকেরহাটে ঢাকা-বরিশাল মহাসড়কে সীমিত পরিসরে চলছে পণ্যবাহী যান, বন্ধ যাত্রীবাহী বাস - MZamin",
-  "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী - MZamin"
+  "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী - MZamin",
+  "বৈরুত বন্দরে বিস্ফোরণ ঘটনায় অভিযুক্তদের বিরুদ্ধে অভিযোগপত্র - MZamin",
+  "ফাইনাল বরিশালে আয়োজনের চেষ্টা থাকবে: ক্রীড়া প্রতিমন্ত্রী - MZamin",
+  "রাষ্ট্রের ইতিবাচক পরিবর্তনে তারুণ্যের শক্তিকে উৎসাহিত করতে সরকার সচেষ্ট: প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
