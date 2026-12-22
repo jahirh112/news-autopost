@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/gpr6lx4p6Ts5/",
   "https://dailysangram.com/bangladesh/country-news/w5qdEBhi4JDT/",
   "https://dailysangram.com/international/vRfw7V6ilXLP/",
   "https://www.mzamin.com/article/67087",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/politics/8tSqJZxzgddXQLfT/",
   "https://www.mzamin.com/article/72793",
   "https://dailysangram.com/bangladesh/country-news/mKAZdz97eIeKs5c2/",
-  "https://dailysangram.com/bangladesh/crime/zMSsrRJMIoVz0bD3/"
+  "https://dailysangram.com/bangladesh/crime/zMSsrRJMIoVz0bD3/",
+  "https://www.mzamin.com/article/72794"
  ],
  "posts": [
   {
@@ -7413,10 +7413,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mKAZdz97eIeKs5c2/",
    "time": "2026-12-22T10:21:24.497516+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72794",
+   "time": "2026-12-22T10:30:48.987397+00:00"
   }
  ],
  "titles": [
-  "বিনামূল্যের পাঠ্যবই বিক্রি বা আত্মসাৎ করলে ফৌজদারি মামলা - MZamin",
   "সাবেক বিমানবাহিনীপ্রধান হান্নানের বিরুদ্ধে চার্জশিট অনুমোদন",
   "থাইল্যান্ডের জনশূন্য দ্বীপ থেকে ১২০ জনের বেশি বাংলাদেশি ও রোহিঙ্গা উদ্ধার - MZamin",
   "ব্রাসেলসে তিন দিনের প্রাথমিক আলোচনা শেষ, পরবর্তী বৈঠক ঢাকায় এপ্রিলে - MZamin",
@@ -7715,7 +7718,8 @@
   "মেলবোর্ন টেস্টে ফিরছেন স্যান্টনার - MZamin",
   "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে তদন্ত শুরু করলো বাংলাদেশ ব্যাংক - MZamin",
   "৩২ বলেই সেঞ্চুরি, বিগ ব্যাশে রেকর্ডের ঝড় ফ্রেজার-ম্যাগার্কের - MZamin",
-  "হাটহাজারীতে ২ কোটি ৮৫ লাখ টাকার সরকারি সম্পত্তি উদ্ধার, ৩৭ শতক খাসজমি দখলমুক্ত"
+  "হাটহাজারীতে ২ কোটি ৮৫ লাখ টাকার সরকারি সম্পত্তি উদ্ধার, ৩৭ শতক খাসজমি দখলমুক্ত",
+  "আবারো ‘ঘরছাড়া’ বার্সেলোনা - MZamin"
  ],
  "seeded": [
   "dailysangram",
