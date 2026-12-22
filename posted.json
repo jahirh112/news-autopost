@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67018",
-  "https://www.mzamin.com/article/66834",
   "https://www.mzamin.com/article/67046",
   "https://www.mzamin.com/article/67022",
   "https://www.mzamin.com/article/67021",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/72747",
   "https://www.mzamin.com/article/72750",
   "https://www.mzamin.com/article/72749",
-  "https://www.mzamin.com/article/72751"
+  "https://www.mzamin.com/article/72751",
+  "https://www.mzamin.com/article/72752",
+  "https://www.mzamin.com/article/72753"
  ],
  "posts": [
   {
@@ -7437,11 +7437,17 @@
   {
    "url": "https://www.mzamin.com/article/72751",
    "time": "2026-12-22T04:20:39.580112+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72752",
+   "time": "2026-12-22T04:30:47.101374+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72753",
+   "time": "2026-12-22T04:30:57.324170+00:00"
   }
  ],
  "titles": [
-  "পঞ্চগড় তাপমাত্রা নামলো ৭.৯ ডিগ্রিতে",
-  "১১ জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন",
   "সৌদির হামলায় সানায় নিহত ১০, পাল্টা হামলার হুঁশিয়ারি হুতিদের - MZamin",
   "পানিতে ডুবে গেছে টানেল, মরদেহ উদ্ধারে নামানো হলো ডুবুরি - MZamin",
   "বটিয়াঘাটায় মুক্তিপণ দাবিতে অপহৃত যুবক উদ্ধার",
@@ -7739,7 +7745,9 @@
   "বাসা, অফিসে ‘অভিযান’, দলীয় নেতা-কর্মীরা পুলিশের ভূমিকায় - MZamin",
   "পাকিস্তানের অভিযোগ উড়িয়ে দিল নয়াদিল্লি - MZamin",
   "টানা তৃতীয় দিনের মতো গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল বন্ধ, গাছ ফেলে ও টায়ার জ্বালিয়ে ব্যারিকেড - MZamin",
-  "ইরানে বড় ধরনের হামলার পরিকল্পনা বাতিল করেছে নতুন ইসরাইল সরকার: নেতানিয়াহু - MZamin"
+  "ইরানে বড় ধরনের হামলার পরিকল্পনা বাতিল করেছে নতুন ইসরাইল সরকার: নেতানিয়াহু - MZamin",
+  "খলিফা হাফতারের স্থলাভিষিক্ত হয়ে পূর্ব লিবিয়ার সেনাপ্রধান হচ্ছেন সাদ্দাম হাফতার - MZamin",
+  "সাংবাদিক জ ই মামুন গ্রেপ্তার - MZamin"
  ],
  "seeded": [
   "dailysangram",
