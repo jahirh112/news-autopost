@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67104",
-  "https://dailysangram.com/bangladesh/national/l8PT0lJ59Zsya6UP/",
-  "https://www.mzamin.com/article/67105",
-  "https://www.mzamin.com/article/67106",
-  "https://dailysangram.com/bangladesh/national/86WPv4K0pal3AKnq/",
-  "https://dailysangram.com/bangladesh/national/dCe1GEKMzlgTvr1S/",
   "https://www.mzamin.com/article/67107",
   "https://dailysangram.com/bangladesh/health/Bqwo6xHknM3qceHE/",
   "https://dailysangram.com/bangladesh/national/0ZEcBRESUxrc9nBG/",
@@ -2999,13 +2993,15 @@
   "https://www.mzamin.com/article/72807",
   "https://dailysangram.com/bangladesh/politics/an6dIDtMBmRCiFZe/",
   "https://dailysangram.com/bangladesh/national/OMx7Sks0vw8iXkBK/",
-  "https://www.mzamin.com/article/72809"
+  "https://www.mzamin.com/article/72809",
+  "https://dailysangram.com/bangladesh/country-news/qVLGztxXGbUv4gCi/",
+  "https://www.mzamin.com/article/72810",
+  "https://dailysangram.com/bangladesh/country-news/PLm8lEx1jrQwY8EB/",
+  "https://www.mzamin.com/article/72813",
+  "https://www.mzamin.com/article/72812",
+  "https://www.mzamin.com/article/72811"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70550",
-   "time": "2026-12-15T12:50:52.201226+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70552",
    "time": "2026-12-15T13:00:55.557399+00:00"
@@ -7381,15 +7377,33 @@
   {
    "url": "https://www.mzamin.com/article/72809",
    "time": "2026-12-22T12:41:48.679866+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/qVLGztxXGbUv4gCi/",
+   "time": "2026-12-22T12:50:42.855264+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72810",
+   "time": "2026-12-22T12:50:51.812620+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/PLm8lEx1jrQwY8EB/",
+   "time": "2026-12-22T12:51:11.478878+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72813",
+   "time": "2026-12-22T12:51:32.145386+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72812",
+   "time": "2026-12-22T12:51:43.182780+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72811",
+   "time": "2026-12-22T12:51:53.876016+00:00"
   }
  ],
  "titles": [
-  "২ কোটি টাকা চাঁদা দাবি, খুলনায় সেভেন রিংস কারখানায় গুলি",
-  "থাইল্যান্ডের জনমানবশূন্য দ্বীপে বাংলাদেশ-মিয়ানমারের ১২০ অভিবাসী",
-  "ফিক্সিং কাণ্ডে বড় অ্যাকশনে বাফুফে! জানুয়ারিতেই শাস্তি, তালিকায় নতুন ১০ ম্যাচ - MZamin",
-  "ডি থ্রি’র অনুশীলনে নাহিদ রানা, মাঠে ফেরা নিয়ে যা জানা গেল - MZamin",
-  "বঙ্গোপসাগরে লঘুচাপ, ৩ বিভাগে বাড়তে পারে শীত",
-  "বিজিবির পোশাকে পরিবর্তন আসছে",
   "‎দৌলতদিয়া যৌনপল্লিতে এক ব্যক্তির অস্বাভাবিক মৃত্যু - MZamin",
   "বগুড়ায় প্রেসক্লাবসহ সাংবাদিক সংগঠনগুলোর মাঝে বরাদ্দের অর্থের অনুমোদনপত্র বিতরণ",
   "নিত্যপণ্য আমদানিতে সীমিত প্রতিষ্ঠানের আধিপত্য কমাতে নতুন মডেল আসছে - MZamin",
@@ -7683,7 +7697,13 @@
   "৩৬ কোটি টাকায় মুলতানেই স্টিভ স্মিথ - MZamin",
   "অজিত দোভাল ও শীর্ষ নিরাপত্তা কর্মকর্তাদের সঙ্গে ভারতের স্বরাষ্ট্রমন্ত্রীর বৈঠক - MZamin",
   "সার্বজনীন মজুরি কাঠামো না থাকায় বঞ্চিত শ্রমিকেরা: আতিকুর রহমান",
-  "‘শুধু একটা স্নাইপার এর অভাব ছিল’-মন্তব্য করা শিক্ষার্থীকে স্থায়ী বহিষ্কার - MZamin"
+  "‘শুধু একটা স্নাইপার এর অভাব ছিল’-মন্তব্য করা শিক্ষার্থীকে স্থায়ী বহিষ্কার - MZamin",
+  "কেএমপির নতুন কমিশনার নাজমুল করিম খান",
+  "শেখ হাসিনাকে বাংলাদেশ থেকে ট্রাভেল পাস নিতে হবে: জয়সোয়াল - MZamin",
+  "নাগরপুরে ১০ ইউনিয়নে জামায়াত সমর্থিত চেয়ারম্যান প্রার্থী ঘোষণা, পাকুটিয়া উন্মুক্ত",
+  "উপযুক্ত সময়ে ভারত সফর করবেন প্রধানমন্ত্রী: পররাষ্ট্র প্রতিমন্ত্রী - MZamin",
+  "সন্ত্রাসী কর্মকাণ্ডের মাধ্যমে দেশের অগ্রযাত্রাকে বাধাগ্রস্ত করতে দেয়া হবে না: দুলু - MZamin",
+  "আইনজীবী অন্তর্ভুক্তির ভাইভায় অংশ নেবেন ব্যারিস্টার জাইমা রহমান - MZamin"
  ],
  "seeded": [
   "dailysangram",
