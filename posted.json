@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67031",
   "https://www.mzamin.com/article/66828",
   "https://www.mzamin.com/article/67035",
   "https://www.mzamin.com/article/66809",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/PMAv8hhIdfEq/",
   "https://www.mzamin.com/article/72756",
   "https://www.mzamin.com/article/72758",
-  "https://dailysangram.com/bangladesh/country-news/aiAw6Nkt6OKH/"
+  "https://dailysangram.com/bangladesh/country-news/aiAw6Nkt6OKH/",
+  "https://www.mzamin.com/article/72759"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/JY23BHCaBoqZ/",
-   "time": "2026-12-15T05:30:44.952707+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/rH8zsTvsW8Rz/",
    "time": "2026-12-15T05:30:59.595150+00:00"
@@ -7457,10 +7453,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/aiAw6Nkt6OKH/",
    "time": "2026-12-22T05:20:56.032943+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72759",
+   "time": "2026-12-22T05:30:42.283927+00:00"
   }
  ],
  "titles": [
-  "কুমিল্লায় ছাত্রলীগের ৪৪ জনসহ আটক ১৭৪ - MZamin",
   "জাতিসংঘের অন্তর্বর্তী প্রধান নিয়োগে পেছনের রাজনীতি - MZamin",
   "আ.লীগ অত্যাধুনিক অস্ত্র দিয়ে নিরাপত্তা বাহিনীর ওপর হামলা করেছে",
   "বন্ধ হয়ে যাচ্ছে পদ্মা ব্যাংক",
@@ -7759,7 +7758,8 @@
   "চট্টগ্রামের ঐতিহাসিক মাহফিলের ১ম দিনে মাওলানা মোশতাক ফয়েজী",
   "সিরাজগঞ্জে বৈদ্যুতিক খুঁটি থেকে তার চুরি, বিচ্ছিন্ন শতাধিক পরিবার - MZamin",
   "শীতকালীন ঝড়ে যুক্তরাষ্ট্রে বিদ্যুৎহীন লাখো মানুষ, বড়দিনের ভ্রমণে বিপর্যয়ের শঙ্কা - MZamin",
-  "দৈনিক সংগ্রামে সংবাদ প্রকাশের পর কালীগঞ্জে দুই কর্মচারীকে শোকজ"
+  "দৈনিক সংগ্রামে সংবাদ প্রকাশের পর কালীগঞ্জে দুই কর্মচারীকে শোকজ",
+  "'জয় বাংলা' স্লোগান দিয়ে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রল বোমা নিক্ষেপ - MZamin"
  ],
  "seeded": [
   "dailysangram",
