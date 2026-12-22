@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66797",
   "https://www.mzamin.com/article/67067",
   "https://www.mzamin.com/article/66803",
   "https://www.mzamin.com/article/66801",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72769",
   "https://dailysangram.com/bangladesh/country-news/pcg2r3NMzThk/",
   "https://www.mzamin.com/article/72773",
-  "https://www.mzamin.com/article/72772"
+  "https://www.mzamin.com/article/72772",
+  "https://www.mzamin.com/article/72774"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/vLnIEyfzX3wg/",
-   "time": "2026-12-15T07:10:43.846564+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70502",
    "time": "2026-12-15T07:30:46.165758+00:00"
@@ -7445,10 +7441,13 @@
   {
    "url": "https://www.mzamin.com/article/72772",
    "time": "2026-12-22T07:01:19.783038+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72774",
+   "time": "2026-12-22T07:10:40.767759+00:00"
   }
  ],
  "titles": [
-  "লিভারপুলের জয়, ক্ষোভে ফুঁসছেন টটেনহ্যাম কোচ - MZamin",
   "শিক্ষা প্রকৌশলের ৪ কর্মকর্তার বিরুদ্ধে মন্ত্রণালয় ও দুদকে অভিযোগ - MZamin",
   "উত্তর গোলার্ধে সোমবার থেকে শুরু শীতকাল, পুরো রমজান কাটবে শীতের মধ্যে - MZamin",
   "৪৪তম বিসিএস সাধারণ শিক্ষা অ্যাসোসিয়েশনের আহ্বায়ক জুয়েল, সদস্যসচিব নোমান - MZamin",
@@ -7747,7 +7746,8 @@
   "নতুন চুক্তির পর নেইমার বললেন, গল্পটা চলতেই থাকবে - MZamin",
   "শহীদ সোহরাওয়ার্দী মেডিকেলে সুযোগ পাওয়া গুরুদাসপুরের গোলাম মোর্শেদকে শিবিরের সংবর্ধনা",
   "১৬ থেকে ৩০ বছর বয়সী নাগরিকদের বাধ্যতামূলক সামরিক ও আত্মরক্ষামূলক প্রশিক্ষণের নির্দেশনা চেয়ে হাইকোর্টে রিট - MZamin",
-  "বেরোবিতে চালু হচ্ছে চাইনিজ ও আরবি ভাষা শিক্ষা - MZamin"
+  "বেরোবিতে চালু হচ্ছে চাইনিজ ও আরবি ভাষা শিক্ষা - MZamin",
+  "তুরস্কে রিচার্লিসন, নুসাকে নিয়ে আর্সেনাল-চেলসির কাড়াকাড়ি - MZamin"
  ],
  "seeded": [
   "dailysangram",
