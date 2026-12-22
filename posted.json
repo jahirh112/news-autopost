@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/0ZEcBRESUxrc9nBG/",
-  "https://www.mzamin.com/article/67108",
-  "https://www.mzamin.com/article/67110",
-  "https://www.mzamin.com/article/67111",
-  "https://dailysangram.com/bangladesh/national/58BXqDKRU0WQWqSz/",
   "https://www.mzamin.com/article/67109",
   "https://www.mzamin.com/article/67112",
   "https://www.mzamin.com/article/67113",
@@ -2999,13 +2994,14 @@
   "https://www.mzamin.com/article/72812",
   "https://www.mzamin.com/article/72811",
   "https://dailysangram.com/bangladesh/education-campus/sZwmOFeNp0mJdseg/",
-  "https://dailysangram.com/bangladesh/national/thzSJztnYF9LgiBM/"
+  "https://dailysangram.com/bangladesh/national/thzSJztnYF9LgiBM/",
+  "https://dailysangram.com/bangladesh/country-news/wiLIb7E9UhQmw0EK/",
+  "https://dailysangram.com/bangladesh/country-news/s8RWBRRU4Dtp2ZNh/",
+  "https://www.mzamin.com/article/72814",
+  "https://dailysangram.com/economy/banking-insurance/x5nV9LFu1i0oiZAx/",
+  "https://www.mzamin.com/article/72815"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70553",
-   "time": "2026-12-15T13:10:43.896582+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70554",
    "time": "2026-12-15T13:20:46.347406+00:00"
@@ -7405,14 +7401,29 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/thzSJztnYF9LgiBM/",
    "time": "2026-12-22T13:01:06.352831+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/wiLIb7E9UhQmw0EK/",
+   "time": "2026-12-22T13:10:44.194771+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/s8RWBRRU4Dtp2ZNh/",
+   "time": "2026-12-22T13:10:56.392720+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72814",
+   "time": "2026-12-22T13:11:07.915098+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/x5nV9LFu1i0oiZAx/",
+   "time": "2026-12-22T13:11:20.629775+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72815",
+   "time": "2026-12-22T13:11:31.009547+00:00"
   }
  ],
  "titles": [
-  "নিত্যপণ্য আমদানিতে সীমিত প্রতিষ্ঠানের আধিপত্য কমাতে নতুন মডেল আসছে - MZamin",
-  "হাসিনার দেশে ফেরার ঘোষণা নিয়ে ভারতেও কৌতুহল - MZamin",
-  "ব্যাংকঋণের ৩৫ শতাংশ সিএমএসএমই খাতে দেওয়ার পরামর্শ গভর্নরের - MZamin",
-  "মানিকগঞ্জে করোনারি স্টেন্টিং চালু, হৃদরোগীদের আর ঢাকায় যেতে হবে না: খাদ্যমন্ত্রী",
-  "পার্বত্য অঞ্চলের পাঁচ ইউপির ভোট স্থগিত - MZamin",
   "ফিলিস্তিনে হামাসের বিরুদ্ধে ইসরাইলের হয়ে কাজ করছে ৫ গোপন সংগঠন",
   "বিচার বিভাগে সরকারের কোনো অনৈতিক চাপ নেই: অ্যাটর্নি জেনারেল - MZamin",
   "ঝিনাইদহের মেয়ে তাসকিয়া মেডিকেল ভর্তি পরীক্ষায় দেশসেরা",
@@ -7707,7 +7718,12 @@
   "সন্ত্রাসী কর্মকাণ্ডের মাধ্যমে দেশের অগ্রযাত্রাকে বাধাগ্রস্ত করতে দেয়া হবে না: দুলু - MZamin",
   "আইনজীবী অন্তর্ভুক্তির ভাইভায় অংশ নেবেন ব্যারিস্টার জাইমা রহমান - MZamin",
   "ফালাহ-ই-আম ট্রাস্টের উদ্যোগে মেধাবীদের শিক্ষাবৃত্তি, সনদপত্র ও উপহারসামগ্রী প্রদান",
-  "ইউপি ভোটে সব কেন্দ্রে সিসি ক্যামেরা বসাতে ৪ সচিবকে ইসির চিঠি"
+  "ইউপি ভোটে সব কেন্দ্রে সিসি ক্যামেরা বসাতে ৪ সচিবকে ইসির চিঠি",
+  "৫৯তম বিশ্ব ইজতেমা ঘিরে নিরাপত্তা জোরদার, ফেব্রুয়ারিতে সাদপন্থিদের আয়োজন নিয়ে বিতর্ক",
+  "গাজীপুরে কাশিমপুর থানা নির্মাণে ৫৯ শতাংশ জমি দান করলেন মাহবুবুর রহমান",
+  "ব্যাংক খাতে সাত ধরনের ঝুঁকি পেয়েছে জাতীয় সাইবার সুরক্ষা এজেন্সি - MZamin",
+  "সব ব্যাংকের সম্পদ মান পর্যালোচনা করা হবে: গভর্নর",
+  "গ্রীন ডেল্টা ইন্স্যুরেন্স পিএলসি’র মেরিন কার্গো বীমা ব্যবসার ওপর আরোপিত নিষেধাজ্ঞা প্রত্যাহার - MZamin"
  ],
  "seeded": [
   "dailysangram",
