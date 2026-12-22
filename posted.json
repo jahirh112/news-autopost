@@ -1,24 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67385",
-  "https://www.mzamin.com/article/67396",
-  "https://www.mzamin.com/article/67383",
-  "https://www.mzamin.com/article/67186",
-  "https://www.mzamin.com/article/67172",
-  "https://www.mzamin.com/article/67185",
-  "https://www.mzamin.com/article/67171",
-  "https://www.mzamin.com/article/67184",
-  "https://www.mzamin.com/article/67170",
-  "https://www.mzamin.com/article/67183",
-  "https://www.mzamin.com/article/67169",
-  "https://www.mzamin.com/article/67182",
-  "https://www.mzamin.com/article/67393",
-  "https://www.mzamin.com/article/67382",
-  "https://www.mzamin.com/article/67381",
-  "https://www.mzamin.com/article/67181",
-  "https://www.mzamin.com/article/67180",
-  "https://www.mzamin.com/article/67179",
-  "https://www.mzamin.com/article/67178",
   "https://www.mzamin.com/article/67177",
   "https://www.mzamin.com/article/67176",
   "https://www.mzamin.com/article/67175",
@@ -2999,49 +2980,28 @@
   "https://www.mzamin.com/article/72908",
   "https://www.mzamin.com/article/72828",
   "https://www.mzamin.com/article/72827",
-  "https://www.mzamin.com/article/72918"
+  "https://www.mzamin.com/article/72918",
+  "https://www.mzamin.com/article/72905",
+  "https://www.mzamin.com/article/72870",
+  "https://www.mzamin.com/article/72903",
+  "https://www.mzamin.com/article/72869",
+  "https://www.mzamin.com/article/72868",
+  "https://www.mzamin.com/article/72900",
+  "https://www.mzamin.com/article/72899",
+  "https://www.mzamin.com/article/72858",
+  "https://www.mzamin.com/article/72898",
+  "https://www.mzamin.com/article/72895",
+  "https://www.mzamin.com/article/72916",
+  "https://www.mzamin.com/article/72904",
+  "https://www.mzamin.com/article/72902",
+  "https://www.mzamin.com/article/72901",
+  "https://www.mzamin.com/article/72861",
+  "https://www.mzamin.com/article/72859",
+  "https://www.mzamin.com/article/72857",
+  "https://www.mzamin.com/article/72897",
+  "https://www.mzamin.com/article/72821"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70587",
-   "time": "2026-12-15T18:20:38.239451+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70586",
-   "time": "2026-12-15T18:20:48.781194+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70585",
-   "time": "2026-12-15T18:21:00.012482+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70584",
-   "time": "2026-12-15T18:21:11.894393+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70582",
-   "time": "2026-12-15T18:21:22.796311+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70581",
-   "time": "2026-12-15T18:21:34.255276+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70580",
-   "time": "2026-12-15T18:21:45.776991+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/court/PnwtCCYqftwv6tAj/",
-   "time": "2026-12-15T18:22:00.849804+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/0J6ZatIRufrMwlQ1/",
-   "time": "2026-12-15T18:22:13.360692+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70622",
-   "time": "2026-12-15T18:22:24.728095+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70620",
    "time": "2026-12-15T18:30:42.533248+00:00"
@@ -7417,19 +7377,49 @@
   {
    "url": "https://www.mzamin.com/article/72917",
    "time": "2026-12-22T18:13:22.254027+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72905",
+   "time": "2026-12-22T18:21:05.165004+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72870",
+   "time": "2026-12-22T18:21:16.441149+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72903",
+   "time": "2026-12-22T18:21:26.404246+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72869",
+   "time": "2026-12-22T18:21:36.039776+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72868",
+   "time": "2026-12-22T18:21:46.243102+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72900",
+   "time": "2026-12-22T18:21:57.480124+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72899",
+   "time": "2026-12-22T18:22:07.060631+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72858",
+   "time": "2026-12-22T18:22:20.857898+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72898",
+   "time": "2026-12-22T18:22:31.071509+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72895",
+   "time": "2026-12-22T18:22:45.321028+00:00"
   }
  ],
  "titles": [
-  "জামালপুরে দেশীয় অস্ত্র হাতে নিষিদ্ধ ছাত্রলীগের ঝটিকা মিছিল - MZamin",
-  "ফটিকছড়ি উপজেলা পরিষদ ও ভূমি অফিসের সামনে ককটেল বিস্ফোরণ - MZamin",
-  "ভাঙ্গায় ৫৬ নারীর মাঝে সেলাই মেশিন বিতরণ - MZamin",
-  "রংপুরে শিক্ষাপ্রতিষ্ঠানে পুনঃভর্তি ফি আদায় বন্ধের দাবি - MZamin",
-  "খুলনায় দুর্বৃত্তদের গুলিতে সিমেন্ট ফ্যাক্টরির নিরাপত্তারক্ষী গুলিবিদ্ধ - MZamin",
-  "২০ টাকার কাপড়ের বাজার - MZamin",
-  "কমলনগরে বিএনপি নেতার ভাগিনা পরিচয়ে জমি দখল - MZamin",
-  "কাঠের পুল ভেঙে কয়েক গ্রামের যোগাযোগ বিচ্ছিন্ন যোগাযোগ বিচ্ছিন্ন - MZamin",
-  "নিয়ামতপুরে পাকা রাস্তা নির্মাণে অনিয়মের অভিযোগ - MZamin",
-  "গাজীপুরে হাত বোমার সরঞ্জাম ও বিস্ফোরক উদ্ধার, গ্রেপ্তার ২ - MZamin",
   "ব্যাংকে সাইবার হামলা, অর্থ উধাও, কয়েকটির ডিজিটাল সেবা বন্ধ - MZamin",
   "এখন থেকে যেকোনো সহিংসতা কঠোর হস্তে দমন করা হবে - MZamin",
   "নির্বাচন বাতিলের মতো পরিস্থিতি তৈরি হয়নি - MZamin",
@@ -7719,7 +7709,17 @@
   "আওয়ামী লীগকে বিচারিক প্রক্রিয়ার জন্য অপেক্ষা করার আহ্বান তথ্য উপদেষ্টার - MZamin",
   "তামাবিল সীমান্তে সমাবেশে জামায়াত নেতাদের হুঁশিয়ারি - MZamin",
   "পটিয়ায় পাঁচতলা ভবনের ফ্ল্যাটে চুরি স্বর্ণালংকার ও নগদ টাকা লুট - MZamin",
-  "২৪ ঘণ্টায় রাজধানীতে গ্রেপ্তার ৪৫৭ - MZamin"
+  "২৪ ঘণ্টায় রাজধানীতে গ্রেপ্তার ৪৫৭ - MZamin",
+  "চাটখিলে গৃহবধূকে হত্যার অভিযোগ, স্বামী পলাতক - MZamin",
+  "মৃত ৪২ জনের মধ্যে উদ্ধার ৩৬ জনের মরদেহ, ১৭ জন শনাক্ত - MZamin",
+  "গাজীপুরে প্রতিপক্ষের গুলিতে শ্রমিক দল নেতা নিহত, গুলিবিদ্ধ ২ - MZamin",
+  "জুয়ায় হেরে মুঠোফোন জমা রাখা নিয়ে ওয়াহিদকে খুন করে বন্ধুরা - MZamin",
+  "প্রতি কেন্দ্রে ২৩ সদস্যের স্ট্রাইকিং ফোর্স প্রতি ইউনিয়নে নির্বাহী ম্যাজিস্ট্রেট - MZamin",
+  "সুন্দরবনে দুই বনদস্যু বাহিনীর বন্দুকযুদ্ধ, অস্ত্র ও নৌকা লুট - MZamin",
+  "সিলেটের ৫৩ ছড়া ও খাল পুনরুদ্ধারে কার্যক্রম শুরু হবে - MZamin",
+  "তিন ইস্যুতে বিশেষ নজর নির্বাচন কমিশনের - MZamin",
+  "সিলেটে শেষ হলো হাছন উৎসব - MZamin",
+  "উদ্ধার হওয়া স্বর্ণালংকার নিয়ে যা জানালেন এসপি মাসুদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
