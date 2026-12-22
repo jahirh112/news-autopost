@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67081",
-  "https://www.mzamin.com/article/67083",
   "https://www.mzamin.com/article/67082",
   "https://dailysangram.com/bangladesh/fX0lFBNoE8VF/",
   "https://www.mzamin.com/article/67084",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/72783",
   "https://www.mzamin.com/article/72784",
   "https://www.mzamin.com/article/72785",
-  "https://dailysangram.com/economy/corporate/HoUSzuuCVQBC/"
+  "https://dailysangram.com/economy/corporate/HoUSzuuCVQBC/",
+  "https://www.mzamin.com/article/72787",
+  "https://www.mzamin.com/article/72786"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70512",
-   "time": "2026-12-15T09:10:45.792178+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/47yM79KHYc15NlTj/",
    "time": "2026-12-15T09:20:43.394833+00:00"
@@ -7449,10 +7445,13 @@
   {
    "url": "https://dailysangram.com/economy/corporate/HoUSzuuCVQBC/",
    "time": "2026-12-22T09:01:10.928997+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72787",
+   "time": "2026-12-22T09:10:44.343977+00:00"
   }
  ],
  "titles": [
-  "জিএমপির সতর্কতায় নাশকতার পরিকল্পনা নস্যাৎ, গ্যারেজে মিলল ২৭ কেজি বিস্ফোরক, গ্রেপ্তার ২",
   "এক হাজার অনগ্রসর কলেজে আইসিটি সুবিধা দেবে জাতীয় বিশ্ববিদ্যালয়",
   "বিশ্বের পাঁচ তরুণ গবেষকের একজন ঢাবি শিক্ষার্থী ইতু, পেলেন মর্যাদাপূর্ণ এজিইউ ফেলোশিপ",
   "স্থানীয় সরকার নির্বাচনকে অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
@@ -7751,7 +7750,8 @@
   "সুন্দরবনে অভয়ারণ্য কমছে, দখল-অনিয়ম বন্ধের দাবি টিআইবির - MZamin",
   "লকডাউনের সুযোগে গোপালগঞ্জে মহাসড়কের দু’পাশের গাছ কেটে নিচ্ছে ‘সংঘবদ্ধ চক্র’ - MZamin",
   "সাঘাটায় বিএনপি অফিসে অগ্নিসংযোগ - MZamin",
-  "বায়োফার্মা লিমিটেড ও বায়োগ্রুপ-এর এমডি ও সিইও ডা. লকিয়ত উল্যার ডাবল গোল্ড মেডেল অর্জন"
+  "বায়োফার্মা লিমিটেড ও বায়োগ্রুপ-এর এমডি ও সিইও ডা. লকিয়ত উল্যার ডাবল গোল্ড মেডেল অর্জন",
+  "মোংলা বন্দরে সফটওয়্যারের মাধ্যমে জাহাজের সিরিয়াল প্রথা চালু - MZamin"
  ],
  "seeded": [
   "dailysangram",
