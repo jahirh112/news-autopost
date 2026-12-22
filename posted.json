@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66822",
-  "https://www.mzamin.com/article/66802",
-  "https://www.mzamin.com/article/66800",
   "https://www.mzamin.com/article/66797",
   "https://www.mzamin.com/article/67067",
   "https://www.mzamin.com/article/66803",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/72771",
   "https://dailysangram.com/bangladesh/f23efgEj220E/",
   "https://www.mzamin.com/article/72770",
-  "https://www.mzamin.com/article/72769"
+  "https://www.mzamin.com/article/72769",
+  "https://dailysangram.com/bangladesh/country-news/pcg2r3NMzThk/",
+  "https://www.mzamin.com/article/72773",
+  "https://www.mzamin.com/article/72772"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/BobSAjikMTFl/",
-   "time": "2026-12-15T07:00:54.886173+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/vLnIEyfzX3wg/",
    "time": "2026-12-15T07:10:43.846564+00:00"
@@ -7437,12 +7433,21 @@
   {
    "url": "https://www.mzamin.com/article/72770",
    "time": "2026-12-22T06:51:19.776555+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/pcg2r3NMzThk/",
+   "time": "2026-12-22T07:00:56.437388+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72773",
+   "time": "2026-12-22T07:01:08.725800+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72772",
+   "time": "2026-12-22T07:01:19.783038+00:00"
   }
  ],
  "titles": [
-  "বিএসএফের গুলিতে পাকিস্তানি নাগরিক নিহত",
-  "‘শুধু স্ট্রাইক বদলাতে চেয়েছি’, গিলের পাশে থেকে দায়িত্বশীল ইনিংসে কোহলি - MZamin",
-  "কেএনএফ প্রধান নাথান বম কোথায় আছেন, মিলল নতুন তথ্য",
   "লিভারপুলের জয়, ক্ষোভে ফুঁসছেন টটেনহ্যাম কোচ - MZamin",
   "শিক্ষা প্রকৌশলের ৪ কর্মকর্তার বিরুদ্ধে মন্ত্রণালয় ও দুদকে অভিযোগ - MZamin",
   "উত্তর গোলার্ধে সোমবার থেকে শুরু শীতকাল, পুরো রমজান কাটবে শীতের মধ্যে - MZamin",
@@ -7739,7 +7744,10 @@
   "সাইবার হামলা নিয়ে আতঙ্কিত হওয়ার কিছু নেই: অর্থমন্ত্রী",
   "মোদি বললেন, ভারত সবকিছুর মালিক হয়ে গেলে বিশ্ব ক্রিকেটই মারা যাবে - MZamin",
   "দুই উপজেলায় ৭২ ঘণ্টা মোটরসাইকেল চলাচলে নিষেধাজ্ঞা",
-  "নতুন চুক্তির পর নেইমার বললেন, গল্পটা চলতেই থাকবে - MZamin"
+  "নতুন চুক্তির পর নেইমার বললেন, গল্পটা চলতেই থাকবে - MZamin",
+  "শহীদ সোহরাওয়ার্দী মেডিকেলে সুযোগ পাওয়া গুরুদাসপুরের গোলাম মোর্শেদকে শিবিরের সংবর্ধনা",
+  "১৬ থেকে ৩০ বছর বয়সী নাগরিকদের বাধ্যতামূলক সামরিক ও আত্মরক্ষামূলক প্রশিক্ষণের নির্দেশনা চেয়ে হাইকোর্টে রিট - MZamin",
+  "বেরোবিতে চালু হচ্ছে চাইনিজ ও আরবি ভাষা শিক্ষা - MZamin"
  ],
  "seeded": [
   "dailysangram",
