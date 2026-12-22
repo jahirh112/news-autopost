@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/6fRjzF2N27Mc0duW/",
   "https://www.mzamin.com/article/67117",
   "https://www.mzamin.com/article/67118",
   "https://dailysangram.com/bangladesh/immigrants/MuF3V5PIEgDPcAtp/",
@@ -2999,21 +2998,10 @@
   "https://dailysangram.com/bangladesh/education-campus/oWWDR41S0BKBasYZ/",
   "https://dailysangram.com/bangladesh/country-news/3P1y2YCsymE8o1Dc/",
   "https://www.mzamin.com/article/72820",
-  "https://www.mzamin.com/article/72819"
+  "https://www.mzamin.com/article/72819",
+  "https://dailysangram.com/bangladesh/country-news/j2SmSOzzy3YqVhsP/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/cTFxsIeSo0twMe4n/",
-   "time": "2026-12-15T14:20:42.280725+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/SIM01qELyqeJdDJS/",
-   "time": "2026-12-15T14:20:55.682991+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Am0A3IHFPW3IIGdb/",
-   "time": "2026-12-15T14:30:51.631958+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70568",
    "time": "2026-12-15T14:31:03.574127+00:00"
@@ -7417,10 +7405,13 @@
   {
    "url": "https://www.mzamin.com/article/72819",
    "time": "2026-12-22T14:01:19.761172+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/j2SmSOzzy3YqVhsP/",
+   "time": "2026-12-22T14:30:54.481394+00:00"
   }
  ],
  "titles": [
-  "কাফরুলে পার্কিং করা বাসে আগুন - MZamin",
   "বেসরকারি উদ্যোক্তাদের সঙ্গে যৌথভাবে নিত্যপণ্য আমদানি করবে টিসিবি - MZamin",
   "রমজানে বাজার নিয়ন্ত্রণে থাকবে ৩ মনিটরিং টিম - MZamin",
   "বিজিবিতে থাকা সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দিয়ে প্রজ্ঞাপন - MZamin",
@@ -7719,7 +7710,8 @@
   "বাংলাদেশের সঙ্গে আগ্রাসী আচরণ করলে দেশের মানুষ বসে থাকবে না: ড. হামিদ আযাদ",
   "বেকারত্ব দূর করে আত্মনির্ভর যুবসমাজ গড়তে শ্রীপুরে আর্ন প্রকল্প",
   "২০২৮ সালের মধ্যে দেশব্যাপী ভূমি ডেটা ডিজিটালাইজেশন সম্পন্ন হবে: ভূমি প্রতিমন্ত্রী - MZamin",
-  "ড. ইউনূসের চেয়ে তারেক রহমান শতগুণে ভালো দেশ চালাচ্ছেন: কাদের সিদ্দিকী - MZamin"
+  "ড. ইউনূসের চেয়ে তারেক রহমান শতগুণে ভালো দেশ চালাচ্ছেন: কাদের সিদ্দিকী - MZamin",
+  "কালিয়াকৈরে গ্রামীণ অবকাঠামো উন্নয়নে ১৬ প্রকল্পে চেক দিলেন এমপি নাজমুন্নাহার"
  ],
  "seeded": [
   "dailysangram",
