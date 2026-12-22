@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67067",
-  "https://www.mzamin.com/article/66803",
-  "https://www.mzamin.com/article/66801",
-  "https://www.mzamin.com/article/66799",
-  "https://www.mzamin.com/article/66798",
   "https://www.mzamin.com/article/67069",
   "https://www.mzamin.com/article/67068",
   "https://www.mzamin.com/article/67066",
@@ -2999,17 +2994,14 @@
   "https://dailysangram.com/bangladesh/country-news/pcg2r3NMzThk/",
   "https://www.mzamin.com/article/72773",
   "https://www.mzamin.com/article/72772",
-  "https://www.mzamin.com/article/72774"
+  "https://www.mzamin.com/article/72774",
+  "https://www.mzamin.com/article/72776",
+  "https://dailysangram.com/bangladesh/country-news/Qz6QVA7CYcG2/",
+  "https://dailysangram.com/bangladesh/country-news/oqKpLOrhDpZ6/",
+  "https://dailysangram.com/bangladesh/country-news/sXpmaobdE3Uy/",
+  "https://www.mzamin.com/article/72775"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70502",
-   "time": "2026-12-15T07:30:46.165758+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70503",
-   "time": "2026-12-15T07:30:58.770817+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70506",
    "time": "2026-12-15T07:50:44.711779+00:00"
@@ -7445,14 +7437,29 @@
   {
    "url": "https://www.mzamin.com/article/72774",
    "time": "2026-12-22T07:10:40.767759+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72776",
+   "time": "2026-12-22T07:30:51.120836+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Qz6QVA7CYcG2/",
+   "time": "2026-12-22T07:31:03.299817+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/oqKpLOrhDpZ6/",
+   "time": "2026-12-22T07:31:46.827800+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/sXpmaobdE3Uy/",
+   "time": "2026-12-22T07:32:01.751548+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72775",
+   "time": "2026-12-22T07:32:25.081216+00:00"
   }
  ],
  "titles": [
-  "শিক্ষা প্রকৌশলের ৪ কর্মকর্তার বিরুদ্ধে মন্ত্রণালয় ও দুদকে অভিযোগ - MZamin",
-  "উত্তর গোলার্ধে সোমবার থেকে শুরু শীতকাল, পুরো রমজান কাটবে শীতের মধ্যে - MZamin",
-  "৪৪তম বিসিএস সাধারণ শিক্ষা অ্যাসোসিয়েশনের আহ্বায়ক জুয়েল, সদস্যসচিব নোমান - MZamin",
-  "মেডিকেল-ডেন্টালের ভর্তি পরীক্ষার ফল আজ, ঘোষণা বিকেল সাড়ে ৪টায় - MZamin",
-  "সরকার পছন্দের কিংবা নিহত বিপক্ষের রাজনৈতিক দলের হলে কেন সমানভাবে নাড়া দেয় না - MZamin",
   "যখন যেমন, তখন তেমন ব্যবস্থা নেয়া হবে - MZamin",
   "চার বছরের জান্নাতি হারালো বাবাকে, স্বামীহারা অন্তঃসত্ত্বা নদী - MZamin",
   "টাঙ্গাইলে দৈনিক সংগ্রামের সাংবাদিকদের সাথে জেলা জামায়াতের মতবিনিময় সভা অনুষ্ঠিত",
@@ -7747,7 +7754,12 @@
   "শহীদ সোহরাওয়ার্দী মেডিকেলে সুযোগ পাওয়া গুরুদাসপুরের গোলাম মোর্শেদকে শিবিরের সংবর্ধনা",
   "১৬ থেকে ৩০ বছর বয়সী নাগরিকদের বাধ্যতামূলক সামরিক ও আত্মরক্ষামূলক প্রশিক্ষণের নির্দেশনা চেয়ে হাইকোর্টে রিট - MZamin",
   "বেরোবিতে চালু হচ্ছে চাইনিজ ও আরবি ভাষা শিক্ষা - MZamin",
-  "তুরস্কে রিচার্লিসন, নুসাকে নিয়ে আর্সেনাল-চেলসির কাড়াকাড়ি - MZamin"
+  "তুরস্কে রিচার্লিসন, নুসাকে নিয়ে আর্সেনাল-চেলসির কাড়াকাড়ি - MZamin",
+  "ব্যাংক খাতে সাইবার হামলা ঠেকাতে সমন্বিত পদক্ষেপ নেয়ার পরিকল্পনা - MZamin",
+  "খুলনায় পিকআপভ্যান খাদে পড়ে নিহত ২",
+  "ঝিনাইদহে ৩ দিনব্যাপী কৃষি প্রযুক্তি মেলার উদ্বোধন",
+  "বিয়ের মঞ্চে ‘জাস্টিস ফর হাদি’",
+  "শুটিংয়ে আহত সাবিলা নূর - MZamin"
  ],
  "seeded": [
   "dailysangram",
