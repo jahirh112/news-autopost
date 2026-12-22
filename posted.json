@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67053",
   "https://www.mzamin.com/article/67061",
   "https://www.mzamin.com/article/67057",
   "https://www.mzamin.com/article/67023",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/72738",
   "https://www.mzamin.com/article/72737",
   "https://www.mzamin.com/article/72741",
-  "https://www.mzamin.com/article/72742"
+  "https://www.mzamin.com/article/72742",
+  "https://dailysangram.com/international/DiJyfshkSV99/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70480",
-   "time": "2026-12-15T03:10:43.457203+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70479",
-   "time": "2026-12-15T03:10:55.073965+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70477",
    "time": "2026-12-15T03:11:06.586913+00:00"
@@ -7453,10 +7445,13 @@
   {
    "url": "https://www.mzamin.com/article/72742",
    "time": "2026-12-22T03:00:46.774236+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/DiJyfshkSV99/",
+   "time": "2026-12-22T03:10:58.297108+00:00"
   }
  ],
  "titles": [
-  "দৌলতপুরে ককটেল হামলা দুই বাড়ি লুট - MZamin",
   "জৌলুস হারিয়েছে নবান্ন - MZamin",
   "সাভারে বৃদ্ধকে পিটিয়ে হত্যার অভিযোগে আটক স্ত্রী-ছেলে - MZamin",
   "গোপালগঞ্জ ও মাদারীপুরে রক্তাক্ত সংঘাত, টিয়ার শেল নিক্ষেপ, গুলি, নিহত ৯ - MZamin",
@@ -7755,7 +7750,8 @@
   "বড়লেখায় জামায়াত প্রার্থীকে সমর্থন, বিএনপি নেতা বহিষ্কার - MZamin",
   "মব করে আটকডিবি হেফাজতে স্বেচ্ছাসেবক লীগ নেতার মৃত্যু - MZamin",
   "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ - MZamin",
-  "শুক্র থেকে রোববারের মধ্যে যেকোনো দিন বাংলাদেশে ফিরছি - MZamin"
+  "শুক্র থেকে রোববারের মধ্যে যেকোনো দিন বাংলাদেশে ফিরছি - MZamin",
+  "কুয়েতের মার্কিন ঘাঁটিতে হামলার দাবি ইরানের"
  ],
  "seeded": [
   "dailysangram",
