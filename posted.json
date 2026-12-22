@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67095",
   "https://dailysangram.com/bangladesh/BKFfw9b4H1A9/",
   "https://dailysangram.com/bangladesh/country-news/pqAZxhOexMpx/",
   "https://www.mzamin.com/article/67096",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/rYFVAxZzoRyDQ99a/",
   "https://dailysangram.com/bangladesh/national/nyoYN8uaylfHtnT0/",
   "https://www.mzamin.com/article/72800",
-  "https://www.mzamin.com/article/72799"
+  "https://www.mzamin.com/article/72799",
+  "https://www.mzamin.com/article/72801"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70534",
-   "time": "2026-12-15T11:31:09.546983+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/accidents/YkYagkSZeQhrNTtQ/",
    "time": "2026-12-15T11:50:45.972836+00:00"
@@ -7405,10 +7401,13 @@
   {
    "url": "https://www.mzamin.com/article/72799",
    "time": "2026-12-22T11:21:07.327164+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72801",
+   "time": "2026-12-22T11:40:37.758333+00:00"
   }
  ],
  "titles": [
-  "ক্রীড়া সংগঠক তৌসিফুল ইসলামের মায়ের ইন্তেকাল - MZamin",
   "এটিজেএফবি’র সভাপতি তানজিম ও সাধারন সম্পাদক বাতেন - MZamin",
   "নিষিদ্ধ আ’লীগের মনোনয়নপ্রত্যাশী, বঙ্গবন্ধু সাংস্কৃতিক জোটের নেত্রী মাহিয়া মাহী গ্রেপ্তার",
   "ইইউ, যুক্তরাষ্ট্র ও কানাডায় শুল্কমুক্ত সুবিধা পাচ্ছে ভারত",
@@ -7707,7 +7706,8 @@
   "কুড়িগ্রাম সীমান্তে বিএসএফের বাংকার খনন, বিজিবির পাল্টা বাংকার",
   "অপশক্তি দেশের স্বাধীনতা ও সার্বভৌমত্ব ভূলুণ্ঠিত করতে চেয়েছিল: প্রধানমন্ত্রী",
   "তারেক রহমানের প্রত্যাবর্তন দিবসে র‌্যালি করবে বিএনপি - MZamin",
-  "জড়িতদের আইনের মুখোমুখি করা রাষ্ট্রের দায়িত্ব: অ্যাটর্নি জেনারেল - MZamin"
+  "জড়িতদের আইনের মুখোমুখি করা রাষ্ট্রের দায়িত্ব: অ্যাটর্নি জেনারেল - MZamin",
+  "কৃষি গুচ্ছের ভর্তি পরীক্ষায় আসন প্রতি লড়বেন ১৯ জন - MZamin"
  ],
  "seeded": [
   "dailysangram",
