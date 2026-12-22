@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/BKFfw9b4H1A9/",
-  "https://dailysangram.com/bangladesh/country-news/pqAZxhOexMpx/",
-  "https://www.mzamin.com/article/67096",
-  "https://www.mzamin.com/article/67097",
   "https://www.mzamin.com/article/67098",
   "https://www.mzamin.com/article/67099",
   "https://www.mzamin.com/article/67101",
@@ -2999,21 +2995,13 @@
   "https://dailysangram.com/bangladesh/national/nyoYN8uaylfHtnT0/",
   "https://www.mzamin.com/article/72800",
   "https://www.mzamin.com/article/72799",
-  "https://www.mzamin.com/article/72801"
+  "https://www.mzamin.com/article/72801",
+  "https://dailysangram.com/bangladesh/country-news/aLRczJjXx7d5vRgY/",
+  "https://www.mzamin.com/article/72803",
+  "https://www.mzamin.com/article/72802",
+  "https://www.mzamin.com/article/72804"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/accidents/YkYagkSZeQhrNTtQ/",
-   "time": "2026-12-15T11:50:45.972836+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70537",
-   "time": "2026-12-15T11:51:02.569262+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70538",
-   "time": "2026-12-15T11:51:15.620951+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70536",
    "time": "2026-12-15T11:51:28.715882+00:00"
@@ -7405,13 +7393,25 @@
   {
    "url": "https://www.mzamin.com/article/72801",
    "time": "2026-12-22T11:40:37.758333+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/aLRczJjXx7d5vRgY/",
+   "time": "2026-12-22T11:50:46.984731+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72803",
+   "time": "2026-12-22T11:50:59.524785+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72802",
+   "time": "2026-12-22T11:51:10.994298+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72804",
+   "time": "2026-12-22T11:51:23.665158+00:00"
   }
  ],
  "titles": [
-  "এটিজেএফবি’র সভাপতি তানজিম ও সাধারন সম্পাদক বাতেন - MZamin",
-  "নিষিদ্ধ আ’লীগের মনোনয়নপ্রত্যাশী, বঙ্গবন্ধু সাংস্কৃতিক জোটের নেত্রী মাহিয়া মাহী গ্রেপ্তার",
-  "ইইউ, যুক্তরাষ্ট্র ও কানাডায় শুল্কমুক্ত সুবিধা পাচ্ছে ভারত",
-  "গুরুদাসপুরে প্রবীণ সাংবাদিক ও শিক্ষক মো. জাকির হোসেনের ইন্তেকাল",
   "মুখস্থনির্ভর শিক্ষা থেকে ব্যবহারিক প্রযুক্তি দক্ষতায় জোর দিচ্ছে জাতীয় বিশ্ববিদ্যালয়",
   "৯০ শতাংশ সংস্কার বাস্তবায়ন পর্যায়ে আটকে যায়: রেহমান সোবহান - MZamin",
   "সৌদি আরবে এক সপ্তাহে ৮ হাজারের বেশি প্রবাসী গ্রেফতার",
@@ -7707,7 +7707,11 @@
   "অপশক্তি দেশের স্বাধীনতা ও সার্বভৌমত্ব ভূলুণ্ঠিত করতে চেয়েছিল: প্রধানমন্ত্রী",
   "তারেক রহমানের প্রত্যাবর্তন দিবসে র‌্যালি করবে বিএনপি - MZamin",
   "জড়িতদের আইনের মুখোমুখি করা রাষ্ট্রের দায়িত্ব: অ্যাটর্নি জেনারেল - MZamin",
-  "কৃষি গুচ্ছের ভর্তি পরীক্ষায় আসন প্রতি লড়বেন ১৯ জন - MZamin"
+  "কৃষি গুচ্ছের ভর্তি পরীক্ষায় আসন প্রতি লড়বেন ১৯ জন - MZamin",
+  "আমরা কারোর পক্ষে নই, সুষ্ঠু নির্বাচনের পক্ষে: গাজীপুরের পুলিশ সুপার জসিম উদ্দিন",
+  "২০২৬ সালের সেরা ৭ বৈজ্ঞানিক আবিষ্কার - MZamin",
+  "র‍্যাঙ্কিংয়ে বড় লাফ স্বর্ণার, শীর্ষে ফিরলেন মান্ধানা - MZamin",
+  "হামের উপসর্গে প্রাণ গেলো আরও ৪ শিশুর - MZamin"
  ],
  "seeded": [
   "dailysangram",
