@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67114",
   "https://www.mzamin.com/article/67116",
   "https://www.mzamin.com/article/67115",
   "https://dailysangram.com/international/J8AfJcHqEMRDW96j/",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/72816",
   "https://dailysangram.com/economy/fkt3MEFizhDzMxCv/",
   "https://www.mzamin.com/article/72817",
-  "https://www.mzamin.com/article/72818"
+  "https://www.mzamin.com/article/72818",
+  "https://dailysangram.com/bangladesh/education-campus/oWWDR41S0BKBasYZ/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70558",
-   "time": "2026-12-15T13:40:47.336960+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70556",
-   "time": "2026-12-15T13:41:00.234050+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/xPp5SnriTG9ooHOl/",
    "time": "2026-12-15T14:00:57.092362+00:00"
@@ -7417,10 +7409,13 @@
   {
    "url": "https://www.mzamin.com/article/72818",
    "time": "2026-12-22T13:40:40.398249+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/oWWDR41S0BKBasYZ/",
+   "time": "2026-12-22T13:50:43.596432+00:00"
   }
  ],
  "titles": [
-  "নাশকতা ঠেকাতে সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
   "থাইল্যান্ডের জনমানবহীন দ্বীপে ৮১ বাংলাদেশিসহ ১২২ অভিবাসী উদ্ধার",
   "তীব্র হচ্ছে ক্ষমতার লড়াই, লেবাননে সরকারি সদর দপ্তরের কাছে হিজবুল্লাহর বড় সমাবেশ - MZamin",
   "মাত্র ১১২ টাকায় পুলিশের চাকরি, গাজীপুরে নির্বাচিত ৯৭ তরুণ-তরুণী",
@@ -7719,7 +7714,8 @@
   "গ্রীন ডেল্টা ইন্স্যুরেন্স পিএলসি’র মেরিন কার্গো বীমা ব্যবসার ওপর আরোপিত নিষেধাজ্ঞা প্রত্যাহার - MZamin",
   "নগদ ডলারের বিনিময় হার প্রকাশ করবে বাংলাদেশ ব্যাংক - MZamin",
   "৩১ ডিসেম্বরের মধ্যে রিটার্ন না দিলে অন্তত ৩ হাজার টাকা জরিমানা",
-  "বুটেক্সের জন্মদিনে নীরব ক্যাম্পাস - MZamin"
+  "বুটেক্সের জন্মদিনে নীরব ক্যাম্পাস - MZamin",
+  "বাংলাদেশের সঙ্গে আগ্রাসী আচরণ করলে দেশের মানুষ বসে থাকবে না: ড. হামিদ আযাদ"
  ],
  "seeded": [
   "dailysangram",
