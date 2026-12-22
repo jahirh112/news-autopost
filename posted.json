@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67078",
   "https://www.mzamin.com/article/67080",
   "https://www.mzamin.com/article/67081",
   "https://www.mzamin.com/article/67083",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/economy/banking-insurance/RT7zaLGlSeKw/",
   "https://dailysangram.com/bangladesh/country-news/px2SF2g9G0iV/",
   "https://www.mzamin.com/article/72783",
-  "https://www.mzamin.com/article/72784"
+  "https://www.mzamin.com/article/72784",
+  "https://www.mzamin.com/article/72785"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70510",
-   "time": "2026-12-15T08:50:46.127039+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70511",
    "time": "2026-12-15T09:00:41.576757+00:00"
@@ -7449,10 +7445,13 @@
   {
    "url": "https://www.mzamin.com/article/72783",
    "time": "2026-12-22T08:30:42.709236+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72785",
+   "time": "2026-12-22T08:50:42.149235+00:00"
   }
  ],
  "titles": [
-  "অ্যাডিলেড টেস্ট জিততে রেকর্ড গড়তে হবে অস্ট্রেলিয়াকে - MZamin",
   "জুডিসিয়াল সার্ভিস অ্যাসোসিয়েশনের ফল প্রকাশ নিয়ে যা জানা গেলো",
   "জিএমপির সতর্কতায় নাশকতার পরিকল্পনা নস্যাৎ, গ্যারেজে মিলল ২৭ কেজি বিস্ফোরক, গ্রেপ্তার ২",
   "এক হাজার অনগ্রসর কলেজে আইসিটি সুবিধা দেবে জাতীয় বিশ্ববিদ্যালয়",
@@ -7751,7 +7750,8 @@
   "আধিপত্য বিস্তারকে কেন্দ্র করে গোপালগঞ্জে দু’পক্ষের সংঘর্ষ, নিহত ২ - MZamin",
   "অস্ট্রেলিয়া দলে ফিরলেন মারফি, জায়গা হলো না লায়নের - MZamin",
   "সুন্দরবনে অভয়ারণ্য কমছে, দখল-অনিয়ম বন্ধের দাবি টিআইবির - MZamin",
-  "লকডাউনের সুযোগে গোপালগঞ্জে মহাসড়কের দু’পাশের গাছ কেটে নিচ্ছে ‘সংঘবদ্ধ চক্র’ - MZamin"
+  "লকডাউনের সুযোগে গোপালগঞ্জে মহাসড়কের দু’পাশের গাছ কেটে নিচ্ছে ‘সংঘবদ্ধ চক্র’ - MZamin",
+  "সাঘাটায় বিএনপি অফিসে অগ্নিসংযোগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
