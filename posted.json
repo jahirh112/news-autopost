@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66829",
-  "https://www.mzamin.com/article/67032",
   "https://www.mzamin.com/article/67031",
   "https://www.mzamin.com/article/66828",
   "https://www.mzamin.com/article/67035",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/6Fr0AzYVHwt2/",
   "https://www.mzamin.com/article/72757",
   "https://dailysangram.com/bangladesh/country-news/PMAv8hhIdfEq/",
-  "https://www.mzamin.com/article/72756"
+  "https://www.mzamin.com/article/72756",
+  "https://www.mzamin.com/article/72758",
+  "https://dailysangram.com/bangladesh/country-news/aiAw6Nkt6OKH/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/asia/QZwd5RbbNWhI/",
-   "time": "2026-12-15T05:20:40.695748+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/JY23BHCaBoqZ/",
    "time": "2026-12-15T05:30:44.952707+00:00"
@@ -7453,11 +7449,17 @@
   {
    "url": "https://www.mzamin.com/article/72757",
    "time": "2026-12-22T05:11:37.948977+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72758",
+   "time": "2026-12-22T05:20:43.704383+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/aiAw6Nkt6OKH/",
+   "time": "2026-12-22T05:20:56.032943+00:00"
   }
  ],
  "titles": [
-  "ইরান যুদ্ধ অবসানে অগ্রগতি নেই, হরমুজে জ্বলছে ৪ ট্যাংকার - MZamin",
-  "রাশিয়া কি ইউরোপে হামলা চালাবে? যা বলছেন গোয়েন্দারা - MZamin",
   "কুমিল্লায় ছাত্রলীগের ৪৪ জনসহ আটক ১৭৪ - MZamin",
   "জাতিসংঘের অন্তর্বর্তী প্রধান নিয়োগে পেছনের রাজনীতি - MZamin",
   "আ.লীগ অত্যাধুনিক অস্ত্র দিয়ে নিরাপত্তা বাহিনীর ওপর হামলা করেছে",
@@ -7755,7 +7757,9 @@
   "সুন্দরবনের বনকর্মীদের রেশনিং ও দুর্গম ভাতার দাবি",
   "জোয়ারের বাঁধ ভেঙে স্বস্তির স্বপ্ন",
   "চট্টগ্রামের ঐতিহাসিক মাহফিলের ১ম দিনে মাওলানা মোশতাক ফয়েজী",
-  "সিরাজগঞ্জে বৈদ্যুতিক খুঁটি থেকে তার চুরি, বিচ্ছিন্ন শতাধিক পরিবার - MZamin"
+  "সিরাজগঞ্জে বৈদ্যুতিক খুঁটি থেকে তার চুরি, বিচ্ছিন্ন শতাধিক পরিবার - MZamin",
+  "শীতকালীন ঝড়ে যুক্তরাষ্ট্রে বিদ্যুৎহীন লাখো মানুষ, বড়দিনের ভ্রমণে বিপর্যয়ের শঙ্কা - MZamin",
+  "দৈনিক সংগ্রামে সংবাদ প্রকাশের পর কালীগঞ্জে দুই কর্মচারীকে শোকজ"
  ],
  "seeded": [
   "dailysangram",
