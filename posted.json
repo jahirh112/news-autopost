@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67117",
   "https://www.mzamin.com/article/67118",
   "https://dailysangram.com/bangladesh/immigrants/MuF3V5PIEgDPcAtp/",
   "https://dailysangram.com/bangladesh/national/uUWDdc7Aono3QM2h/",
@@ -2999,17 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/3P1y2YCsymE8o1Dc/",
   "https://www.mzamin.com/article/72820",
   "https://www.mzamin.com/article/72819",
-  "https://dailysangram.com/bangladesh/country-news/j2SmSOzzy3YqVhsP/"
+  "https://dailysangram.com/bangladesh/country-news/j2SmSOzzy3YqVhsP/",
+  "https://dailysangram.com/bangladesh/country-news/YwEN77cQ6giyvJnU/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/h91dZa6GIuMrv5Mj/",
-   "time": "2026-12-15T14:40:42.956068+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/S5RalOH6Y5SL66L2/",
-   "time": "2026-12-15T14:50:53.124265+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70576",
    "time": "2026-12-15T14:51:09.639959+00:00"
@@ -7401,10 +7393,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/j2SmSOzzy3YqVhsP/",
    "time": "2026-12-22T14:30:54.481394+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/YwEN77cQ6giyvJnU/",
+   "time": "2026-12-22T14:50:58.832699+00:00"
   }
  ],
  "titles": [
-  "বেসরকারি উদ্যোক্তাদের সঙ্গে যৌথভাবে নিত্যপণ্য আমদানি করবে টিসিবি - MZamin",
   "রমজানে বাজার নিয়ন্ত্রণে থাকবে ৩ মনিটরিং টিম - MZamin",
   "বিজিবিতে থাকা সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দিয়ে প্রজ্ঞাপন - MZamin",
   "৬২ লাখ পাউন্ড ব্যয়ে নির্মিত লন্ডনের স্টেপনি শাহজালাল মসজিদের উদ্বোধন - MZamin",
@@ -7703,7 +7698,8 @@
   "বেকারত্ব দূর করে আত্মনির্ভর যুবসমাজ গড়তে শ্রীপুরে আর্ন প্রকল্প",
   "২০২৮ সালের মধ্যে দেশব্যাপী ভূমি ডেটা ডিজিটালাইজেশন সম্পন্ন হবে: ভূমি প্রতিমন্ত্রী - MZamin",
   "ড. ইউনূসের চেয়ে তারেক রহমান শতগুণে ভালো দেশ চালাচ্ছেন: কাদের সিদ্দিকী - MZamin",
-  "কালিয়াকৈরে গ্রামীণ অবকাঠামো উন্নয়নে ১৬ প্রকল্পে চেক দিলেন এমপি নাজমুন্নাহার"
+  "কালিয়াকৈরে গ্রামীণ অবকাঠামো উন্নয়নে ১৬ প্রকল্পে চেক দিলেন এমপি নাজমুন্নাহার",
+  "মসজিদে ইমামতি করে পড়াশোনা, পটুয়াখালির মাইনুদ্দীনের মেডিকেল জয়"
  ],
  "seeded": [
   "dailysangram",
