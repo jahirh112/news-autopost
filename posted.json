@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67109",
-  "https://www.mzamin.com/article/67112",
-  "https://www.mzamin.com/article/67113",
   "https://dailysangram.com/bangladesh/politics/od8cKxV22oYrLrnC/",
   "https://www.mzamin.com/article/67114",
   "https://www.mzamin.com/article/67116",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/s8RWBRRU4Dtp2ZNh/",
   "https://www.mzamin.com/article/72814",
   "https://dailysangram.com/economy/banking-insurance/x5nV9LFu1i0oiZAx/",
-  "https://www.mzamin.com/article/72815"
+  "https://www.mzamin.com/article/72815",
+  "https://www.mzamin.com/article/72816",
+  "https://dailysangram.com/economy/fkt3MEFizhDzMxCv/",
+  "https://www.mzamin.com/article/72817"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70554",
-   "time": "2026-12-15T13:20:46.347406+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/2KfT1n4xuFiekbdX/",
    "time": "2026-12-15T13:30:50.603641+00:00"
@@ -7421,11 +7417,17 @@
   {
    "url": "https://www.mzamin.com/article/72815",
    "time": "2026-12-22T13:11:31.009547+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72816",
+   "time": "2026-12-22T13:21:41.232808+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/fkt3MEFizhDzMxCv/",
+   "time": "2026-12-22T13:21:53.384077+00:00"
   }
  ],
  "titles": [
-  "ফিলিস্তিনে হামাসের বিরুদ্ধে ইসরাইলের হয়ে কাজ করছে ৫ গোপন সংগঠন",
-  "বিচার বিভাগে সরকারের কোনো অনৈতিক চাপ নেই: অ্যাটর্নি জেনারেল - MZamin",
   "ঝিনাইদহের মেয়ে তাসকিয়া মেডিকেল ভর্তি পরীক্ষায় দেশসেরা",
   "নাশকতা ঠেকাতে সর্বোচ্চ সতর্ক থাকার নির্দেশ ডিএমপি কমিশনারের",
   "থাইল্যান্ডের জনমানবহীন দ্বীপে ৮১ বাংলাদেশিসহ ১২২ অভিবাসী উদ্ধার",
@@ -7723,7 +7725,9 @@
   "গাজীপুরে কাশিমপুর থানা নির্মাণে ৫৯ শতাংশ জমি দান করলেন মাহবুবুর রহমান",
   "ব্যাংক খাতে সাত ধরনের ঝুঁকি পেয়েছে জাতীয় সাইবার সুরক্ষা এজেন্সি - MZamin",
   "সব ব্যাংকের সম্পদ মান পর্যালোচনা করা হবে: গভর্নর",
-  "গ্রীন ডেল্টা ইন্স্যুরেন্স পিএলসি’র মেরিন কার্গো বীমা ব্যবসার ওপর আরোপিত নিষেধাজ্ঞা প্রত্যাহার - MZamin"
+  "গ্রীন ডেল্টা ইন্স্যুরেন্স পিএলসি’র মেরিন কার্গো বীমা ব্যবসার ওপর আরোপিত নিষেধাজ্ঞা প্রত্যাহার - MZamin",
+  "নগদ ডলারের বিনিময় হার প্রকাশ করবে বাংলাদেশ ব্যাংক - MZamin",
+  "৩১ ডিসেম্বরের মধ্যে রিটার্ন না দিলে অন্তত ৩ হাজার টাকা জরিমানা"
  ],
  "seeded": [
   "dailysangram",
