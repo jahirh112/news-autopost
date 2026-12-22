@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67125",
-  "https://dailysangram.com/bangladesh/country-news/HmckWURiocGhEHwG/",
-  "https://dailysangram.com/bangladesh/country-news/RVGM0llGS8IalnmX/",
-  "https://dailysangram.com/bangladesh/country-news/Q0MXddNF1tnVtHx6/",
-  "https://dailysangram.com/bangladesh/national/xqrjVn1wx08mt5dL/",
-  "https://www.mzamin.com/article/67126",
   "https://www.mzamin.com/article/67128",
   "https://dailysangram.com/bangladesh/country-news/48vCvuHQ6kspCeVa/",
   "https://www.mzamin.com/article/67127",
@@ -2999,13 +2993,15 @@
   "https://dailysangram.com/bangladesh/national/A0UvS1nKC6FC6nKu/",
   "https://dailysangram.com/bangladesh/country-news/0UL002YQq2fhyUIo/",
   "https://dailysangram.com/bangladesh/capital/10E96ImmMh8F2aIX/",
-  "https://dailysangram.com/bangladesh/capital/DozOzWd8kSR6WrG8/"
+  "https://dailysangram.com/bangladesh/capital/DozOzWd8kSR6WrG8/",
+  "https://dailysangram.com/economy/markets/n6HItPpZ5XB18fOq/",
+  "https://dailysangram.com/bangladesh/country-news/DjsqA3FzZDFYw19O/",
+  "https://dailysangram.com/bangladesh/education-campus/UN3NWKNOhpRihfv5/",
+  "https://dailysangram.com/bangladesh/capital/qVVCuxlajOKpx34M/",
+  "https://dailysangram.com/bangladesh/capital/O8NBqFXMRppIE8ym/",
+  "https://dailysangram.com/bangladesh/politics/KR9wprRhDXPApwes/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/h8OrP76rZJvsvyil/",
-   "time": "2026-12-15T16:40:47.874232+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/7jNB4JwoK1XhqeD8/",
    "time": "2026-12-15T16:50:45.758423+00:00"
@@ -7393,14 +7389,29 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/10E96ImmMh8F2aIX/",
    "time": "2026-12-22T16:31:30.847194+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/markets/n6HItPpZ5XB18fOq/",
+   "time": "2026-12-22T16:40:52.536768+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/DjsqA3FzZDFYw19O/",
+   "time": "2026-12-22T16:41:03.986671+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/UN3NWKNOhpRihfv5/",
+   "time": "2026-12-22T16:41:31.209698+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/qVVCuxlajOKpx34M/",
+   "time": "2026-12-22T16:41:42.841989+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/O8NBqFXMRppIE8ym/",
+   "time": "2026-12-22T16:41:54.295520+00:00"
   }
  ],
  "titles": [
-  "দুষ্ট লোক জনপ্রতিনিধি হলে এলাকার উন্নয়ন হবে না: রিতা - MZamin",
-  "জানুয়ারিতেই ফিক্সিংয়ের শাস্তি, ‘বোয়াল মাছ’ সিআইডি রাডারে - MZamin",
-  "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষায় উত্তীর্ণ ৪৩ হাজার ৬০৭ জন, মেয়েরা এগিয়ে - MZamin",
-  "২৭৮ কোটি টাকা ব্যয়ে প্রশস্ত হচ্ছে যমুনা সেতু - MZamin",
-  "হঠাৎ কেন বাংলাদেশ ছাড়লেন ওয়ান্ডারার্সের অস্ট্রেলিয়ান ফুটবলার - MZamin",
   "রাজৈরে দুই সাংবাদিকের ওপর হামলা ক্যামেরা-মাইক্রোফোন ছিনতাই - MZamin",
   "ডি-থ্রি টুর্নামেন্টের ১৫ ম্যাচ মিরপুরে ক্ষীণ আশায় বরিশাল - MZamin",
   "বিজয় দিবসে বীর মুক্তিযোদ্ধাদের সংবর্ধনা দিলো নাসিক - MZamin",
@@ -7695,7 +7706,12 @@
   "কেরানীগঞ্জে বোমা তৈরির সময় ভয়াবহ বিস্ফোরণ, একজনের হাত-পা ও মুখমণ্ডল ক্ষতবিক্ষত - MZamin",
   "‘কমিউনিটিভিত্তিক স্কাউটিং’ চালুর আহ্বান প্রধানমন্ত্রীর",
   "দর্শনা সীমান্তে ড্রোন ঘিরে বিজিবির গুলী, পরদিন বিশেষ মহড়া",
-  "গোপালগঞ্জে জনগণের অসুবিধা দূর করতে সরকার প্রয়োজনীয় ব্যবস্থা নেবে: তথ্য উপদেষ্টা"
+  "গোপালগঞ্জে জনগণের অসুবিধা দূর করতে সরকার প্রয়োজনীয় ব্যবস্থা নেবে: তথ্য উপদেষ্টা",
+  "অভিজাত মার্কেটের চাইতে ফুটপাতে বেচাকেনা বেশি",
+  "বিভিন্ন স্থানে আ’লীগের নাশকতা, সড়কে প্রতিবন্ধকতা",
+  "মেডিকেল ভর্তির সুযোগ পেলেন তারাগঞ্জের মাদরাসা শিক্ষার্থী আয়েশা",
+  "আগাম নির্বাচনের দাবি নাকচ করলেন আনোয়ার ইব্রাহিম",
+  "হাসিনা স্বেচ্ছায় ফিরতে চাইলে বাংলাদেশ"
  ],
  "seeded": [
   "dailysangram",
