@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67107",
-  "https://dailysangram.com/bangladesh/health/Bqwo6xHknM3qceHE/",
   "https://dailysangram.com/bangladesh/national/0ZEcBRESUxrc9nBG/",
   "https://www.mzamin.com/article/67108",
   "https://www.mzamin.com/article/67110",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/PLm8lEx1jrQwY8EB/",
   "https://www.mzamin.com/article/72813",
   "https://www.mzamin.com/article/72812",
-  "https://www.mzamin.com/article/72811"
+  "https://www.mzamin.com/article/72811",
+  "https://dailysangram.com/bangladesh/education-campus/sZwmOFeNp0mJdseg/",
+  "https://dailysangram.com/bangladesh/national/thzSJztnYF9LgiBM/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70552",
-   "time": "2026-12-15T13:00:55.557399+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70553",
    "time": "2026-12-15T13:10:43.896582+00:00"
@@ -7401,11 +7397,17 @@
   {
    "url": "https://www.mzamin.com/article/72811",
    "time": "2026-12-22T12:51:53.876016+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/sZwmOFeNp0mJdseg/",
+   "time": "2026-12-22T13:00:55.923257+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/thzSJztnYF9LgiBM/",
+   "time": "2026-12-22T13:01:06.352831+00:00"
   }
  ],
  "titles": [
-  "‎দৌলতদিয়া যৌনপল্লিতে এক ব্যক্তির অস্বাভাবিক মৃত্যু - MZamin",
-  "বগুড়ায় প্রেসক্লাবসহ সাংবাদিক সংগঠনগুলোর মাঝে বরাদ্দের অর্থের অনুমোদনপত্র বিতরণ",
   "নিত্যপণ্য আমদানিতে সীমিত প্রতিষ্ঠানের আধিপত্য কমাতে নতুন মডেল আসছে - MZamin",
   "হাসিনার দেশে ফেরার ঘোষণা নিয়ে ভারতেও কৌতুহল - MZamin",
   "ব্যাংকঋণের ৩৫ শতাংশ সিএমএসএমই খাতে দেওয়ার পরামর্শ গভর্নরের - MZamin",
@@ -7703,7 +7705,9 @@
   "নাগরপুরে ১০ ইউনিয়নে জামায়াত সমর্থিত চেয়ারম্যান প্রার্থী ঘোষণা, পাকুটিয়া উন্মুক্ত",
   "উপযুক্ত সময়ে ভারত সফর করবেন প্রধানমন্ত্রী: পররাষ্ট্র প্রতিমন্ত্রী - MZamin",
   "সন্ত্রাসী কর্মকাণ্ডের মাধ্যমে দেশের অগ্রযাত্রাকে বাধাগ্রস্ত করতে দেয়া হবে না: দুলু - MZamin",
-  "আইনজীবী অন্তর্ভুক্তির ভাইভায় অংশ নেবেন ব্যারিস্টার জাইমা রহমান - MZamin"
+  "আইনজীবী অন্তর্ভুক্তির ভাইভায় অংশ নেবেন ব্যারিস্টার জাইমা রহমান - MZamin",
+  "ফালাহ-ই-আম ট্রাস্টের উদ্যোগে মেধাবীদের শিক্ষাবৃত্তি, সনদপত্র ও উপহারসামগ্রী প্রদান",
+  "ইউপি ভোটে সব কেন্দ্রে সিসি ক্যামেরা বসাতে ৪ সচিবকে ইসির চিঠি"
  ],
  "seeded": [
   "dailysangram",
