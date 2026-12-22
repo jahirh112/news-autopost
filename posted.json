@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67188",
-  "https://www.mzamin.com/article/67190",
-  "https://www.mzamin.com/article/67189",
-  "https://dailysangram.com/bangladesh/national/joKl6NhJxW4yvyeV/",
   "https://www.mzamin.com/article/67191",
   "https://www.mzamin.com/article/67192",
   "https://dailysangram.com/bangladesh/politics/A7uDjrME7dbqiBLS/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/capital/78avQrpPJHzNjFWV/",
   "https://dailysangram.com/bangladesh/politics/9yfV4lK6yRUUoTiQ/",
   "https://dailysangram.com/bangladesh/politics/9uvX2t1oN9xdx5Mp/",
-  "https://dailysangram.com/bangladesh/politics/cz4xyWYFXstQoNZJ/"
+  "https://dailysangram.com/bangladesh/politics/cz4xyWYFXstQoNZJ/",
+  "https://dailysangram.com/bangladesh/country-news/cVzhBVLA0HcOkSgY/",
+  "https://dailysangram.com/bangladesh/country-news/w7GQBJO15hmKNlKu/",
+  "https://dailysangram.com/bangladesh/education-campus/k8m9NU4agzTqPJ0r/",
+  "https://dailysangram.com/bangladesh/politics/YLsycxVwI3UDnXTk/"
  ],
  "posts": [
   {
@@ -7413,12 +7413,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/78avQrpPJHzNjFWV/",
    "time": "2026-12-22T17:01:39.890348+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/cVzhBVLA0HcOkSgY/",
+   "time": "2026-12-22T17:11:02.851756+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/w7GQBJO15hmKNlKu/",
+   "time": "2026-12-22T17:11:55.308764+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/k8m9NU4agzTqPJ0r/",
+   "time": "2026-12-22T17:12:06.926137+00:00"
   }
  ],
  "titles": [
-  "বিজয় দিবস ভলিবল চ্যাম্পিয়ন সেনাবাহিনী - MZamin",
-  "২৪ ঘণ্টায় রাজধানীতে গ্রেপ্তার ৫২২ - MZamin",
-  "দেশের কৃষি খাতকে আরও এগিয়ে নিতে কৃষি বিশ্ববিদ্যালয় প্রতিষ্ঠার পরিকল্পনা করছে সরকার: কৃষিমন্ত্রী - MZamin",
   "এনএসসি তদন্ত কমিটির জেরার মুখে চট্টগ্রাম সিটি এফসি - MZamin",
   "কেন্দ্রীয় কারাগারে হাজতির মৃত্যু - MZamin",
   "পাঁচ বছর পর ঢাকায় ফিরছে এশিয়ান ট্যুরের গলফ - MZamin",
@@ -7715,7 +7724,10 @@
   "হাসিনা স্বেচ্ছায় ফিরতে চাইলে বাংলাদেশ",
   "বনবিভাগের অসাধু কর্মকর্তা কর্মচারীদের দুর্নীতিতে সুন্দরবনের দীর্ঘস্থায়ী ক্ষতি হচ্ছে  -- টিআইবি",
   "কালেমা তাইয়্যেবা প্রদর্শনের সরকারি উদ্যোগকে অভিনন্দন",
-  "প্রতিকূলতাকে জয় করে লক্ষ্য নির্ধারণে শিক্ষার্থীদের এগিয়ে যেতে হবে"
+  "প্রতিকূলতাকে জয় করে লক্ষ্য নির্ধারণে শিক্ষার্থীদের এগিয়ে যেতে হবে",
+  "২৫ বছরে চট্টগ্রামকে বিশ্বমানের মহানগর হিসেবে গড়ে তোলার মহাপরিকল্পনা",
+  "জৈন্তাপুরের নান্দনিক ডিবির হাওর পর্যটকদের জন্য এক অনন্য মেলবন্ধন",
+  "চট্টগ্রাম বিশ্ববিদ্যালয়ে পোষ্য কোটা বাতিল"
  ],
  "seeded": [
   "dailysangram",
