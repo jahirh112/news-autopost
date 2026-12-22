@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/4RicM2rxekTc/",
-  "https://www.mzamin.com/article/67085",
-  "https://www.mzamin.com/article/67086",
-  "https://dailysangram.com/bangladesh/country-news/xB3we2DAhLMH/",
   "https://dailysangram.com/bangladesh/country-news/hmvz7QXSy5zh/",
   "https://dailysangram.com/bangladesh/country-news/cd00rQgZMCjD/",
   "https://dailysangram.com/bangladesh/country-news/gpr6lx4p6Ts5/",
@@ -2999,21 +2995,13 @@
   "https://www.mzamin.com/article/72788",
   "https://www.mzamin.com/article/72789",
   "https://www.mzamin.com/article/72791",
-  "https://www.mzamin.com/article/72790"
+  "https://www.mzamin.com/article/72790",
+  "https://www.mzamin.com/article/72792",
+  "https://dailysangram.com/bangladesh/crime/laKYlv7cL65Sb9Gv/",
+  "https://dailysangram.com/bangladesh/politics/8tSqJZxzgddXQLfT/",
+  "https://www.mzamin.com/article/72793"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/banking-insurance/6GGyZiAlHxHAqLLd/",
-   "time": "2026-12-15T10:00:57.483257+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70522",
-   "time": "2026-12-15T10:01:07.570667+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70523",
-   "time": "2026-12-15T10:10:48.384708+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70525",
    "time": "2026-12-15T10:20:38.969138+00:00"
@@ -7421,10 +7409,13 @@
   {
    "url": "https://www.mzamin.com/article/72790",
    "time": "2026-12-22T09:51:12.251480+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72792",
+   "time": "2026-12-22T10:11:49.442083+00:00"
   }
  ],
  "titles": [
-  "স্থানীয় সরকার নির্বাচনকে অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
   "রাশিয়ার সামরিক হাসপাতালে অগ্নিকাণ্ডে ৭ সেনার মৃত্যু",
   "বিনামূল্যের পাঠ্যবই বিক্রি বা আত্মসাৎ করলে ফৌজদারি মামলা - MZamin",
   "সাবেক বিমানবাহিনীপ্রধান হান্নানের বিরুদ্ধে চার্জশিট অনুমোদন",
@@ -7723,7 +7714,8 @@
   "বায়োফার্মা লিমিটেড ও বায়োগ্রুপ-এর এমডি ও সিইও ডা. লকিয়ত উল্যার ডাবল গোল্ড মেডেল অর্জন",
   "মোংলা বন্দরে সফটওয়্যারের মাধ্যমে জাহাজের সিরিয়াল প্রথা চালু - MZamin",
   "মেলবোর্ন টেস্টে ফিরছেন স্যান্টনার - MZamin",
-  "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে তদন্ত শুরু করলো বাংলাদেশ ব্যাংক - MZamin"
+  "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে তদন্ত শুরু করলো বাংলাদেশ ব্যাংক - MZamin",
+  "৩২ বলেই সেঞ্চুরি, বিগ ব্যাশে রেকর্ডের ঝড় ফ্রেজার-ম্যাগার্কের - MZamin"
  ],
  "seeded": [
   "dailysangram",
