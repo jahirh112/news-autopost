@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67084",
-  "https://dailysangram.com/bangladesh/national/capJWseE3GNY/",
   "https://dailysangram.com/bangladesh/country-news/4RicM2rxekTc/",
   "https://www.mzamin.com/article/67085",
   "https://www.mzamin.com/article/67086",
@@ -2999,25 +2997,11 @@
   "https://www.mzamin.com/article/72787",
   "https://www.mzamin.com/article/72786",
   "https://www.mzamin.com/article/72788",
-  "https://www.mzamin.com/article/72789"
+  "https://www.mzamin.com/article/72789",
+  "https://www.mzamin.com/article/72791",
+  "https://www.mzamin.com/article/72790"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70518",
-   "time": "2026-12-15T09:40:49.872193+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/2LnFy9vXYoxfjT9j/",
-   "time": "2026-12-15T09:50:43.978008+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70520",
-   "time": "2026-12-15T09:50:55.245725+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70519",
-   "time": "2026-12-15T09:51:06.197327+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/banking-insurance/6GGyZiAlHxHAqLLd/",
    "time": "2026-12-15T10:00:57.483257+00:00"
@@ -7429,11 +7413,17 @@
   {
    "url": "https://www.mzamin.com/article/72787",
    "time": "2026-12-22T09:10:44.343977+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72791",
+   "time": "2026-12-22T09:51:00.218351+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72790",
+   "time": "2026-12-22T09:51:12.251480+00:00"
   }
  ],
  "titles": [
-  "এক হাজার অনগ্রসর কলেজে আইসিটি সুবিধা দেবে জাতীয় বিশ্ববিদ্যালয়",
-  "বিশ্বের পাঁচ তরুণ গবেষকের একজন ঢাবি শিক্ষার্থী ইতু, পেলেন মর্যাদাপূর্ণ এজিইউ ফেলোশিপ",
   "স্থানীয় সরকার নির্বাচনকে অবাধ, সুষ্ঠু ও উৎসবমুখর করার আহ্বান রাষ্ট্রপতির",
   "রাশিয়ার সামরিক হাসপাতালে অগ্নিকাণ্ডে ৭ সেনার মৃত্যু",
   "বিনামূল্যের পাঠ্যবই বিক্রি বা আত্মসাৎ করলে ফৌজদারি মামলা - MZamin",
@@ -7731,7 +7721,9 @@
   "লকডাউনের সুযোগে গোপালগঞ্জে মহাসড়কের দু’পাশের গাছ কেটে নিচ্ছে ‘সংঘবদ্ধ চক্র’ - MZamin",
   "সাঘাটায় বিএনপি অফিসে অগ্নিসংযোগ - MZamin",
   "বায়োফার্মা লিমিটেড ও বায়োগ্রুপ-এর এমডি ও সিইও ডা. লকিয়ত উল্যার ডাবল গোল্ড মেডেল অর্জন",
-  "মোংলা বন্দরে সফটওয়্যারের মাধ্যমে জাহাজের সিরিয়াল প্রথা চালু - MZamin"
+  "মোংলা বন্দরে সফটওয়্যারের মাধ্যমে জাহাজের সিরিয়াল প্রথা চালু - MZamin",
+  "মেলবোর্ন টেস্টে ফিরছেন স্যান্টনার - MZamin",
+  "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে তদন্ত শুরু করলো বাংলাদেশ ব্যাংক - MZamin"
  ],
  "seeded": [
   "dailysangram",
