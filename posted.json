@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67039",
   "https://www.mzamin.com/article/67018",
   "https://www.mzamin.com/article/66834",
   "https://www.mzamin.com/article/67046",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72748",
   "https://www.mzamin.com/article/72747",
   "https://www.mzamin.com/article/72750",
-  "https://www.mzamin.com/article/72749"
+  "https://www.mzamin.com/article/72749",
+  "https://www.mzamin.com/article/72751"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70487",
-   "time": "2026-12-15T04:10:52.620279+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/KMxV1l1z0g5l/",
    "time": "2026-12-15T04:40:41.258770+00:00"
@@ -7437,10 +7433,13 @@
   {
    "url": "https://www.mzamin.com/article/72749",
    "time": "2026-12-22T04:10:46.303492+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72751",
+   "time": "2026-12-22T04:20:39.580112+00:00"
   }
  ],
  "titles": [
-  "এনবিআর বাড়ির মালিকদের ওপর নজরদারি বাড়াচ্ছে",
   "পঞ্চগড় তাপমাত্রা নামলো ৭.৯ ডিগ্রিতে",
   "১১ জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন",
   "সৌদির হামলায় সানায় নিহত ১০, পাল্টা হামলার হুঁশিয়ারি হুতিদের - MZamin",
@@ -7739,7 +7738,8 @@
   "ফেনীতে মধ্যরাতে যুবলীগের মশাল মিছিল - MZamin",
   "বাসা, অফিসে ‘অভিযান’, দলীয় নেতা-কর্মীরা পুলিশের ভূমিকায় - MZamin",
   "পাকিস্তানের অভিযোগ উড়িয়ে দিল নয়াদিল্লি - MZamin",
-  "টানা তৃতীয় দিনের মতো গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল বন্ধ, গাছ ফেলে ও টায়ার জ্বালিয়ে ব্যারিকেড - MZamin"
+  "টানা তৃতীয় দিনের মতো গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল বন্ধ, গাছ ফেলে ও টায়ার জ্বালিয়ে ব্যারিকেড - MZamin",
+  "ইরানে বড় ধরনের হামলার পরিকল্পনা বাতিল করেছে নতুন ইসরাইল সরকার: নেতানিয়াহু - MZamin"
  ],
  "seeded": [
   "dailysangram",
