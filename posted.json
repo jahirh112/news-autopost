@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67072",
   "https://dailysangram.com/bangladesh/QguvODlQDztR/",
   "https://www.mzamin.com/article/67073",
   "https://www.mzamin.com/article/67074",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/El2VJJVj9Gy8/",
   "https://www.mzamin.com/article/72779",
   "https://dailysangram.com/bangladesh/politics/jtZxij4nugAL/",
-  "https://dailysangram.com/bangladesh/country-news/Ve3TXPr8962U/"
+  "https://dailysangram.com/bangladesh/country-news/Ve3TXPr8962U/",
+  "https://www.mzamin.com/article/72780"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70509",
-   "time": "2026-12-15T08:10:45.323482+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/GwIr7E3IRca2/",
    "time": "2026-12-15T08:31:00.354215+00:00"
@@ -7441,10 +7437,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Ve3TXPr8962U/",
    "time": "2026-12-22T08:00:57.231223+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72780",
+   "time": "2026-12-22T08:11:48.131340+00:00"
   }
  ],
  "titles": [
-  "টাঙ্গাইলে দৈনিক সংগ্রামের সাংবাদিকদের সাথে জেলা জামায়াতের মতবিনিময় সভা অনুষ্ঠিত",
   "গোপালগঞ্জের ১৪ ইউপি নির্বাচন পেছাতে পারে: সিইসি",
   "আশুলিয়ায় বিদেশি পিস্তলসহ আটক ৩ - MZamin",
   "গোপালগঞ্জ এড়িয়ে চলছে দক্ষিণ-পশ্চিমাঞ্চলের গণপরিবহন",
@@ -7743,7 +7742,8 @@
   "বিয়ের মঞ্চে ‘জাস্টিস ফর হাদি’",
   "শুটিংয়ে আহত সাবিলা নূর - MZamin",
   "সিটির আপিল শুনানি শেষ, জানুয়ারিতেই আসতে পারে চূড়ান্ত রায় - MZamin",
-  "ভোমরা সীমান্তে পরিদর্শনে জামায়াত নেতারা"
+  "ভোমরা সীমান্তে পরিদর্শনে জামায়াত নেতারা",
+  "আধিপত্য বিস্তারকে কেন্দ্র করে গোপালগঞ্জে দু’পক্ষের সংঘর্ষ, নিহত ২ - MZamin"
  ],
  "seeded": [
   "dailysangram",
