@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66807",
-  "https://www.mzamin.com/article/66806",
-  "https://www.mzamin.com/article/66805",
-  "https://www.mzamin.com/article/66804",
-  "https://www.mzamin.com/article/66823",
   "https://www.mzamin.com/article/66822",
   "https://www.mzamin.com/article/66802",
   "https://www.mzamin.com/article/66800",
@@ -2999,21 +2994,14 @@
   "https://www.mzamin.com/article/72764",
   "https://www.mzamin.com/article/72766",
   "https://www.mzamin.com/article/72768",
-  "https://www.mzamin.com/article/72767"
+  "https://www.mzamin.com/article/72767",
+  "https://dailysangram.com/bangladesh/national/IgytDs6cHWF9/",
+  "https://www.mzamin.com/article/72771",
+  "https://dailysangram.com/bangladesh/f23efgEj220E/",
+  "https://www.mzamin.com/article/72770",
+  "https://www.mzamin.com/article/72769"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/x56k9dGTqUOl/",
-   "time": "2026-12-15T06:50:42.967594+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/cricket/xdilZHzbGMLB/",
-   "time": "2026-12-15T06:50:55.496868+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/wl1crKDDsg0D/",
-   "time": "2026-12-15T06:51:07.021769+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/BobSAjikMTFl/",
    "time": "2026-12-15T07:00:54.886173+00:00"
@@ -7433,13 +7421,25 @@
   {
    "url": "https://www.mzamin.com/article/72768",
    "time": "2026-12-22T06:41:59.854675+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/IgytDs6cHWF9/",
+   "time": "2026-12-22T06:50:45.715991+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72771",
+   "time": "2026-12-22T06:50:57.424498+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/f23efgEj220E/",
+   "time": "2026-12-22T06:51:08.925077+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72770",
+   "time": "2026-12-22T06:51:19.776555+00:00"
   }
  ],
  "titles": [
-  "রাফিনহা ও ফ্লিকের রেকর্ড, জয় দিয়ে বছর শেষ বার্সেলোনার - MZamin",
-  "পোস্টমর্টেম রিপোর্ট পেলে বলা যাবে—কাদের গুলিতে কারা নিহত হয়েছেন - MZamin",
-  "দৃষ্টি প্রতিবন্ধীদের জন্য স্মার্ট চশমা বানালেন ভারতীয় তরুণ - MZamin",
-  "বাউবিতে পিডিটি পঞ্চম ও ষষ্ঠ ব্যাচের প্রশিক্ষণ সমাপ্ত, সনদ বিতরণ",
   "বিএসএফের গুলিতে পাকিস্তানি নাগরিক নিহত",
   "‘শুধু স্ট্রাইক বদলাতে চেয়েছি’, গিলের পাশে থেকে দায়িত্বশীল ইনিংসে কোহলি - MZamin",
   "কেএনএফ প্রধান নাথান বম কোথায় আছেন, মিলল নতুন তথ্য",
@@ -7735,7 +7735,11 @@
   "বৈরুত বন্দরে বিস্ফোরণ ঘটনায় অভিযুক্তদের বিরুদ্ধে অভিযোগপত্র - MZamin",
   "ফাইনাল বরিশালে আয়োজনের চেষ্টা থাকবে: ক্রীড়া প্রতিমন্ত্রী - MZamin",
   "রাষ্ট্রের ইতিবাচক পরিবর্তনে তারুণ্যের শক্তিকে উৎসাহিত করতে সরকার সচেষ্ট: প্রধানমন্ত্রী - MZamin",
-  "মগবাজারে ফ্লাইওভারের ওপর থেকে ককটেল নিক্ষেপ - MZamin"
+  "মগবাজারে ফ্লাইওভারের ওপর থেকে ককটেল নিক্ষেপ - MZamin",
+  "সাইবার হামলা নিয়ে আতঙ্কিত হওয়ার কিছু নেই: অর্থমন্ত্রী",
+  "মোদি বললেন, ভারত সবকিছুর মালিক হয়ে গেলে বিশ্ব ক্রিকেটই মারা যাবে - MZamin",
+  "দুই উপজেলায় ৭২ ঘণ্টা মোটরসাইকেল চলাচলে নিষেধাজ্ঞা",
+  "নতুন চুক্তির পর নেইমার বললেন, গল্পটা চলতেই থাকবে - MZamin"
  ],
  "seeded": [
   "dailysangram",
