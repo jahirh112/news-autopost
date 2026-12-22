@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67046",
   "https://www.mzamin.com/article/67022",
   "https://www.mzamin.com/article/67021",
   "https://www.mzamin.com/article/67019",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72749",
   "https://www.mzamin.com/article/72751",
   "https://www.mzamin.com/article/72752",
-  "https://www.mzamin.com/article/72753"
+  "https://www.mzamin.com/article/72753",
+  "https://www.mzamin.com/article/72754"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/KMxV1l1z0g5l/",
-   "time": "2026-12-15T04:40:41.258770+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/i5g6QsacvKME/",
    "time": "2026-12-15T04:50:43.079628+00:00"
@@ -7445,10 +7441,13 @@
   {
    "url": "https://www.mzamin.com/article/72753",
    "time": "2026-12-22T04:30:57.324170+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72754",
+   "time": "2026-12-22T04:40:44.700402+00:00"
   }
  ],
  "titles": [
-  "সৌদির হামলায় সানায় নিহত ১০, পাল্টা হামলার হুঁশিয়ারি হুতিদের - MZamin",
   "পানিতে ডুবে গেছে টানেল, মরদেহ উদ্ধারে নামানো হলো ডুবুরি - MZamin",
   "বটিয়াঘাটায় মুক্তিপণ দাবিতে অপহৃত যুবক উদ্ধার",
   "গাছের গুঁড়ি ফেলে, টায়ার জ্বালিয়ে মুকসুদপুরে সড়ক অবরোধ - MZamin",
@@ -7747,7 +7746,8 @@
   "টানা তৃতীয় দিনের মতো গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল বন্ধ, গাছ ফেলে ও টায়ার জ্বালিয়ে ব্যারিকেড - MZamin",
   "ইরানে বড় ধরনের হামলার পরিকল্পনা বাতিল করেছে নতুন ইসরাইল সরকার: নেতানিয়াহু - MZamin",
   "খলিফা হাফতারের স্থলাভিষিক্ত হয়ে পূর্ব লিবিয়ার সেনাপ্রধান হচ্ছেন সাদ্দাম হাফতার - MZamin",
-  "সাংবাদিক জ ই মামুন গ্রেপ্তার - MZamin"
+  "সাংবাদিক জ ই মামুন গ্রেপ্তার - MZamin",
+  "বড়াইগ্রামে মধ্যরাতে দুর্বৃত্তদের এলোপাতাড়ি গুলিবর্ষণ, বিএনপি'র ৫ নেতা-কর্মী আহত - MZamin"
  ],
  "seeded": [
   "dailysangram",
