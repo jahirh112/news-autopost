@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67040",
-  "https://www.mzamin.com/article/66835",
   "https://www.mzamin.com/article/67039",
   "https://www.mzamin.com/article/67018",
   "https://www.mzamin.com/article/66834",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/72743",
   "https://www.mzamin.com/article/72746",
   "https://www.mzamin.com/article/72748",
-  "https://www.mzamin.com/article/72747"
+  "https://www.mzamin.com/article/72747",
+  "https://www.mzamin.com/article/72750",
+  "https://www.mzamin.com/article/72749"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70488",
-   "time": "2026-12-15T04:10:40.108462+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70487",
    "time": "2026-12-15T04:10:52.620279+00:00"
@@ -7433,11 +7429,17 @@
   {
    "url": "https://www.mzamin.com/article/72747",
    "time": "2026-12-22T03:50:57.790855+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72750",
+   "time": "2026-12-22T04:10:34.713726+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72749",
+   "time": "2026-12-22T04:10:46.303492+00:00"
   }
  ],
  "titles": [
-  "ইসরাইলে সরকারবিরোধী সহিংস বিক্ষোভ, আহত ২৯ পুলিশ কর্মকর্তা - MZamin",
-  "কী ঘটেছিল মুকসুদপুর ও রাজৈরে - MZamin",
   "এনবিআর বাড়ির মালিকদের ওপর নজরদারি বাড়াচ্ছে",
   "পঞ্চগড় তাপমাত্রা নামলো ৭.৯ ডিগ্রিতে",
   "১১ জেলায় ১৩৫ প্লাটুন বিজিবি মোতায়েন",
@@ -7735,7 +7737,9 @@
   "সন্তান লালনপালনে বছরে ৯ হাজার ডলার সহায়তার প্রস্তাব! - MZamin",
   "সৌদি আরবের কাছে ১২০০ কোটি ডলারের ক্ষেপণাস্ত্র সতর্কীকরণ ব্যবস্থা বিক্রির অনুমোদন যুক্তরাষ্ট্রের - MZamin",
   "ফেনীতে মধ্যরাতে যুবলীগের মশাল মিছিল - MZamin",
-  "বাসা, অফিসে ‘অভিযান’, দলীয় নেতা-কর্মীরা পুলিশের ভূমিকায় - MZamin"
+  "বাসা, অফিসে ‘অভিযান’, দলীয় নেতা-কর্মীরা পুলিশের ভূমিকায় - MZamin",
+  "পাকিস্তানের অভিযোগ উড়িয়ে দিল নয়াদিল্লি - MZamin",
+  "টানা তৃতীয় দিনের মতো গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল বন্ধ, গাছ ফেলে ও টায়ার জ্বালিয়ে ব্যারিকেড - MZamin"
  ],
  "seeded": [
   "dailysangram",
