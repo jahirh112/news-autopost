@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/w5qdEBhi4JDT/",
-  "https://dailysangram.com/international/vRfw7V6ilXLP/",
   "https://www.mzamin.com/article/67087",
   "https://www.mzamin.com/article/67088",
   "https://www.mzamin.com/article/67089",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/72793",
   "https://dailysangram.com/bangladesh/country-news/mKAZdz97eIeKs5c2/",
   "https://dailysangram.com/bangladesh/crime/zMSsrRJMIoVz0bD3/",
-  "https://www.mzamin.com/article/72794"
+  "https://www.mzamin.com/article/72794",
+  "https://dailysangram.com/bangladesh/country-news/mkzC5s1OappyXbaD/",
+  "https://dailysangram.com/bangladesh/national/TVPrRKyJ4lpOSX1Q/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/MkpTiJCYTADFKVfp/",
-   "time": "2026-12-15T10:40:38.494604+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70526",
-   "time": "2026-12-15T10:40:51.190698+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/N3nwt34jVyuzV9uQ/",
    "time": "2026-12-15T10:50:41.693194+00:00"
@@ -7417,11 +7409,17 @@
   {
    "url": "https://www.mzamin.com/article/72794",
    "time": "2026-12-22T10:30:48.987397+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mkzC5s1OappyXbaD/",
+   "time": "2026-12-22T10:40:54.464366+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/TVPrRKyJ4lpOSX1Q/",
+   "time": "2026-12-22T10:41:06.284773+00:00"
   }
  ],
  "titles": [
-  "সাবেক বিমানবাহিনীপ্রধান হান্নানের বিরুদ্ধে চার্জশিট অনুমোদন",
-  "থাইল্যান্ডের জনশূন্য দ্বীপ থেকে ১২০ জনের বেশি বাংলাদেশি ও রোহিঙ্গা উদ্ধার - MZamin",
   "ব্রাসেলসে তিন দিনের প্রাথমিক আলোচনা শেষ, পরবর্তী বৈঠক ঢাকায় এপ্রিলে - MZamin",
   "সিরিয়ায় ইসরাইলি হামলায় চার শান্তিরক্ষী নিহত, পূর্ণ জবাবদিহি চায় নেপাল",
   "ব্রাজিল-উরুগুয়ে ম্যাচের বকেয়া অর্থ পরিশোধ করেনি ভারত - MZamin",
@@ -7719,7 +7717,9 @@
   "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে তদন্ত শুরু করলো বাংলাদেশ ব্যাংক - MZamin",
   "৩২ বলেই সেঞ্চুরি, বিগ ব্যাশে রেকর্ডের ঝড় ফ্রেজার-ম্যাগার্কের - MZamin",
   "হাটহাজারীতে ২ কোটি ৮৫ লাখ টাকার সরকারি সম্পত্তি উদ্ধার, ৩৭ শতক খাসজমি দখলমুক্ত",
-  "আবারো ‘ঘরছাড়া’ বার্সেলোনা - MZamin"
+  "আবারো ‘ঘরছাড়া’ বার্সেলোনা - MZamin",
+  "স্পিকারকে ২০২৭ সালের নববর্ষের প্রকাশনা উপহার দিল ভোলা শহর ছাত্রশিবির",
+  "মন্ত্রিসভায় সরকারি চাকরিতে প্রবেশের বয়স বাড়ানোর অনানুষ্ঠানিক প্রস্তাব"
  ],
  "seeded": [
   "dailysangram",
