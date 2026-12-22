@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67042",
-  "https://www.mzamin.com/article/67041",
-  "https://www.mzamin.com/article/66836",
   "https://www.mzamin.com/article/67040",
   "https://www.mzamin.com/article/66835",
   "https://www.mzamin.com/article/67039",
@@ -2999,21 +2996,12 @@
   "https://dailysangram.com/international/DiJyfshkSV99/",
   "https://www.mzamin.com/article/72745",
   "https://www.mzamin.com/article/72744",
-  "https://www.mzamin.com/article/72743"
+  "https://www.mzamin.com/article/72743",
+  "https://www.mzamin.com/article/72746",
+  "https://www.mzamin.com/article/72748",
+  "https://www.mzamin.com/article/72747"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70486",
-   "time": "2026-12-15T03:50:42.702420+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70485",
-   "time": "2026-12-15T03:50:52.505996+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70484",
-   "time": "2026-12-15T03:51:01.584532+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70488",
    "time": "2026-12-15T04:10:40.108462+00:00"
@@ -7433,12 +7421,21 @@
   {
    "url": "https://www.mzamin.com/article/72743",
    "time": "2026-12-22T03:41:08.095162+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72746",
+   "time": "2026-12-22T03:50:36.683682+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72748",
+   "time": "2026-12-22T03:50:47.856211+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72747",
+   "time": "2026-12-22T03:50:57.790855+00:00"
   }
  ],
  "titles": [
-  "সীমান্তে সর্বোচ্চ সতর্কতায় বিজিবি, ইছামতি ও পুটখালীতে বাড়তি পাহারা - MZamin",
-  "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের - MZamin",
-  "ভারত-বাংলাদেশ সীমান্তে মেঘালয়ের পূর্ব খাসি’তে নৈশকালীন কারফিউ জারি - MZamin",
   "ইসরাইলে সরকারবিরোধী সহিংস বিক্ষোভ, আহত ২৯ পুলিশ কর্মকর্তা - MZamin",
   "কী ঘটেছিল মুকসুদপুর ও রাজৈরে - MZamin",
   "এনবিআর বাড়ির মালিকদের ওপর নজরদারি বাড়াচ্ছে",
@@ -7735,7 +7732,10 @@
   "কুয়েতের মার্কিন ঘাঁটিতে হামলার দাবি ইরানের",
   "ইরাকে ড্রোন হামলায় নিহত ৪, কুয়েতে হামলা চালিয়েছে ইরান - MZamin",
   "নিরাপত্তার নামে ডিজিটাল বাংলাদেশকে অচল করে দেওয়া কি সমাধান? - MZamin",
-  "সন্তান লালনপালনে বছরে ৯ হাজার ডলার সহায়তার প্রস্তাব! - MZamin"
+  "সন্তান লালনপালনে বছরে ৯ হাজার ডলার সহায়তার প্রস্তাব! - MZamin",
+  "সৌদি আরবের কাছে ১২০০ কোটি ডলারের ক্ষেপণাস্ত্র সতর্কীকরণ ব্যবস্থা বিক্রির অনুমোদন যুক্তরাষ্ট্রের - MZamin",
+  "ফেনীতে মধ্যরাতে যুবলীগের মশাল মিছিল - MZamin",
+  "বাসা, অফিসে ‘অভিযান’, দলীয় নেতা-কর্মীরা পুলিশের ভূমিকায় - MZamin"
  ],
  "seeded": [
   "dailysangram",
