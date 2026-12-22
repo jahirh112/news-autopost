@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67091",
-  "https://dailysangram.com/bangladesh/country-news/FzdS9z0mRHFX/",
   "https://www.mzamin.com/article/67092",
   "https://www.mzamin.com/article/67093",
   "https://www.mzamin.com/article/67094",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/72797",
   "https://www.mzamin.com/article/72798",
   "https://dailysangram.com/bangladesh/country-news/jqbSjfqQrGAsInpE/",
-  "https://dailysangram.com/bangladesh/country-news/46DGk2OS3eRibc6P/"
+  "https://dailysangram.com/bangladesh/country-news/46DGk2OS3eRibc6P/",
+  "https://dailysangram.com/bangladesh/education-campus/is41bbCiqu3122T7/",
+  "https://dailysangram.com/bangladesh/country-news/rYFVAxZzoRyDQ99a/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70532",
-   "time": "2026-12-15T11:10:39.267123+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70533",
    "time": "2026-12-15T11:20:41.037092+00:00"
@@ -7397,11 +7393,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/46DGk2OS3eRibc6P/",
    "time": "2026-12-22T11:06:35.303181+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/is41bbCiqu3122T7/",
+   "time": "2026-12-22T11:11:01.389213+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/rYFVAxZzoRyDQ99a/",
+   "time": "2026-12-22T11:11:12.549798+00:00"
   }
  ],
  "titles": [
-  "সাবেক বিমানবাহিনী প্রধান হান্নানের ৫ কোটি টাকার অবৈধ সম্পদ, ৩০ কোটির বেশি সন্দেহজনক লেনদেন - MZamin",
-  "মাহিয়া মাহি আটক - MZamin",
   "নারায়ণগঞ্জ ক্লাবের সভাপতি জুয়েল - MZamin",
   "হেডকে পিএসএলে পেতে ১৮০ কোটি টাকার প্রস্তাব মুলতানের - MZamin",
   "গোপালগঞ্জকে ভারতের ছিটমহল বানানোর চেষ্টা চলছে: রিজভী - MZamin",
@@ -7699,7 +7701,9 @@
   "নামজারি থেকে খতিয়ান-সব সেবা এক কেন্দ্রে, গাজীপুরে চালু ভূমিসেবা কেন্দ্র",
   "পিএসএলের অর্থের উৎস নিয়ে ক্লার্কের প্রশ্ন, ‘টাকা আসছে কোত্থেকে?’ - MZamin",
   "প্লেন চলাচল খাতে স্বচ্ছতা ও জবাবদিহি নিশ্চিতের নির্দেশ বিমানমন্ত্রীর - MZamin",
-  "৫৯তম বিশ্ব ইজতেমায় নিরাপত্তায় কঠোর অবস্থানে জিএমপি, দুই পর্বে থাকছে ১৬ হাজার স্বেচ্ছাসেবক"
+  "৫৯তম বিশ্ব ইজতেমায় নিরাপত্তায় কঠোর অবস্থানে জিএমপি, দুই পর্বে থাকছে ১৬ হাজার স্বেচ্ছাসেবক",
+  "ফেসবুকে প্রধানমন্ত্রীকে আপত্তিকর মন্তব্য, শিক্ষার্থীকে স্থায়ী বহিষ্কার করল জাতীয় বিশ্ববিদ্যালয়",
+  "কুড়িগ্রাম সীমান্তে বিএসএফের বাংকার খনন, বিজিবির পাল্টা বাংকার"
  ],
  "seeded": [
   "dailysangram",
