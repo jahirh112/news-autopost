@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66811",
-  "https://www.mzamin.com/article/66831",
-  "https://www.mzamin.com/article/67034",
-  "https://www.mzamin.com/article/66810",
-  "https://www.mzamin.com/article/66830",
-  "https://www.mzamin.com/article/67033",
   "https://www.mzamin.com/article/66829",
   "https://www.mzamin.com/article/67032",
   "https://www.mzamin.com/article/67031",
@@ -2999,21 +2993,15 @@
   "https://www.mzamin.com/article/72754",
   "https://dailysangram.com/bangladesh/country-news/Ef1O82rKiXeN/",
   "https://dailysangram.com/bangladesh/FDpfagrFH1FD/",
-  "https://www.mzamin.com/article/72755"
+  "https://www.mzamin.com/article/72755",
+  "https://dailysangram.com/bangladesh/country-news/7gPfsBwmu8Sv/",
+  "https://dailysangram.com/bangladesh/country-news/dSisJtKLGZDV/",
+  "https://dailysangram.com/bangladesh/country-news/6Fr0AzYVHwt2/",
+  "https://www.mzamin.com/article/72757",
+  "https://dailysangram.com/bangladesh/country-news/PMAv8hhIdfEq/",
+  "https://www.mzamin.com/article/72756"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70490",
-   "time": "2026-12-15T05:00:58.916094+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70492",
-   "time": "2026-12-15T05:10:45.839925+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70491",
-   "time": "2026-12-15T05:10:57.447909+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/asia/QZwd5RbbNWhI/",
    "time": "2026-12-15T05:20:40.695748+00:00"
@@ -7449,13 +7437,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/FDpfagrFH1FD/",
    "time": "2026-12-22T04:50:56.436263+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/7gPfsBwmu8Sv/",
+   "time": "2026-12-22T05:10:54.404640+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/dSisJtKLGZDV/",
+   "time": "2026-12-22T05:11:15.191901+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/6Fr0AzYVHwt2/",
+   "time": "2026-12-22T05:11:27.411553+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72757",
+   "time": "2026-12-22T05:11:37.948977+00:00"
   }
  ],
  "titles": [
-  "গাছের গুঁড়ি ফেলে, টায়ার জ্বালিয়ে মুকসুদপুরে সড়ক অবরোধ - MZamin",
-  "অভিনেতা জাহের আলভীর বিরুদ্ধে ডিবির চার্জশিট - MZamin",
-  "টেকেরহাটে মহাসড়ক অবরোধ আওয়ামী লীগ নেতা-কর্মীদের, আটকা শত শত যানবাহন - MZamin",
-  "২১ জেলায় যান চলাচল ব্যাহত",
   "ইরান যুদ্ধ অবসানে অগ্রগতি নেই, হরমুজে জ্বলছে ৪ ট্যাংকার - MZamin",
   "রাশিয়া কি ইউরোপে হামলা চালাবে? যা বলছেন গোয়েন্দারা - MZamin",
   "কুমিল্লায় ছাত্রলীগের ৪৪ জনসহ আটক ১৭৪ - MZamin",
@@ -7751,7 +7751,11 @@
   "সাংবাদিক জ ই মামুন গ্রেপ্তার - MZamin",
   "বড়াইগ্রামে মধ্যরাতে দুর্বৃত্তদের এলোপাতাড়ি গুলিবর্ষণ, বিএনপি'র ৫ নেতা-কর্মী আহত - MZamin",
   "বেনাপোল সীমান্তে বিজিবির চার রাউন্ড ফাঁকা গুলি",
-  "সরকারি সহায়তার বাইরে ৫৩ শতাংশ দরিদ্র পরিবারের নারী"
+  "সরকারি সহায়তার বাইরে ৫৩ শতাংশ দরিদ্র পরিবারের নারী",
+  "সুন্দরবনের বনকর্মীদের রেশনিং ও দুর্গম ভাতার দাবি",
+  "জোয়ারের বাঁধ ভেঙে স্বস্তির স্বপ্ন",
+  "চট্টগ্রামের ঐতিহাসিক মাহফিলের ১ম দিনে মাওলানা মোশতাক ফয়েজী",
+  "সিরাজগঞ্জে বৈদ্যুতিক খুঁটি থেকে তার চুরি, বিচ্ছিন্ন শতাধিক পরিবার - MZamin"
  ],
  "seeded": [
   "dailysangram",
