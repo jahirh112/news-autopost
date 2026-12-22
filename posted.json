@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67098",
-  "https://www.mzamin.com/article/67099",
   "https://www.mzamin.com/article/67101",
   "https://www.mzamin.com/article/67100",
   "https://www.mzamin.com/article/67102",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/aLRczJjXx7d5vRgY/",
   "https://www.mzamin.com/article/72803",
   "https://www.mzamin.com/article/72802",
-  "https://www.mzamin.com/article/72804"
+  "https://www.mzamin.com/article/72804",
+  "https://www.mzamin.com/article/72805",
+  "https://www.mzamin.com/article/72806"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70536",
-   "time": "2026-12-15T11:51:28.715882+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/fagiZkSxk66a0It9/",
-   "time": "2026-12-15T12:00:50.235436+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/4Kx3UYXVssbnTm8I/",
    "time": "2026-12-15T12:10:42.699860+00:00"
@@ -7409,11 +7401,17 @@
   {
    "url": "https://www.mzamin.com/article/72804",
    "time": "2026-12-22T11:51:23.665158+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72805",
+   "time": "2026-12-22T12:00:50.987341+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72806",
+   "time": "2026-12-22T12:01:02.594347+00:00"
   }
  ],
  "titles": [
-  "মুখস্থনির্ভর শিক্ষা থেকে ব্যবহারিক প্রযুক্তি দক্ষতায় জোর দিচ্ছে জাতীয় বিশ্ববিদ্যালয়",
-  "৯০ শতাংশ সংস্কার বাস্তবায়ন পর্যায়ে আটকে যায়: রেহমান সোবহান - MZamin",
   "সৌদি আরবে এক সপ্তাহে ৮ হাজারের বেশি প্রবাসী গ্রেফতার",
   "একে অপরের কূটনীতিককে তলব করল পাকিস্তান ও ভারত - MZamin",
   "জানুয়ারিতে সংখ্যাগরিষ্ঠতা হারানোর আগে ট্রাম্পের মনোনীত শতাধিক ব্যক্তিকে অনুমোদন দিল সিনেট - MZamin",
@@ -7711,7 +7709,9 @@
   "আমরা কারোর পক্ষে নই, সুষ্ঠু নির্বাচনের পক্ষে: গাজীপুরের পুলিশ সুপার জসিম উদ্দিন",
   "২০২৬ সালের সেরা ৭ বৈজ্ঞানিক আবিষ্কার - MZamin",
   "র‍্যাঙ্কিংয়ে বড় লাফ স্বর্ণার, শীর্ষে ফিরলেন মান্ধানা - MZamin",
-  "হামের উপসর্গে প্রাণ গেলো আরও ৪ শিশুর - MZamin"
+  "হামের উপসর্গে প্রাণ গেলো আরও ৪ শিশুর - MZamin",
+  "প্লে-অফ নিশ্চিত ফর্টিসের, আবাহনীও এগিয়ে - MZamin",
+  "শিক্ষার্থীদের দেখে নতুন করে আশাবাদী হয়ে উঠেছি: প্রেসিডেন্ট - MZamin"
  ],
  "seeded": [
   "dailysangram",
