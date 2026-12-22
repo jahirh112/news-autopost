@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67071",
   "https://www.mzamin.com/article/67072",
   "https://dailysangram.com/bangladesh/QguvODlQDztR/",
   "https://www.mzamin.com/article/67073",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/72778",
   "https://dailysangram.com/bangladesh/country-news/El2VJJVj9Gy8/",
   "https://www.mzamin.com/article/72779",
-  "https://dailysangram.com/bangladesh/politics/jtZxij4nugAL/"
+  "https://dailysangram.com/bangladesh/politics/jtZxij4nugAL/",
+  "https://dailysangram.com/bangladesh/country-news/Ve3TXPr8962U/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/b1afzBvbzMSP/",
-   "time": "2026-12-15T08:00:45.457690+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70508",
-   "time": "2026-12-15T08:00:56.467750+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70509",
    "time": "2026-12-15T08:10:45.323482+00:00"
@@ -7445,10 +7437,13 @@
   {
    "url": "https://www.mzamin.com/article/72777",
    "time": "2026-12-22T07:40:32.723726+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Ve3TXPr8962U/",
+   "time": "2026-12-22T08:00:57.231223+00:00"
   }
  ],
  "titles": [
-  "চার বছরের জান্নাতি হারালো বাবাকে, স্বামীহারা অন্তঃসত্ত্বা নদী - MZamin",
   "টাঙ্গাইলে দৈনিক সংগ্রামের সাংবাদিকদের সাথে জেলা জামায়াতের মতবিনিময় সভা অনুষ্ঠিত",
   "গোপালগঞ্জের ১৪ ইউপি নির্বাচন পেছাতে পারে: সিইসি",
   "আশুলিয়ায় বিদেশি পিস্তলসহ আটক ৩ - MZamin",
@@ -7747,7 +7742,8 @@
   "ঝিনাইদহে ৩ দিনব্যাপী কৃষি প্রযুক্তি মেলার উদ্বোধন",
   "বিয়ের মঞ্চে ‘জাস্টিস ফর হাদি’",
   "শুটিংয়ে আহত সাবিলা নূর - MZamin",
-  "সিটির আপিল শুনানি শেষ, জানুয়ারিতেই আসতে পারে চূড়ান্ত রায় - MZamin"
+  "সিটির আপিল শুনানি শেষ, জানুয়ারিতেই আসতে পারে চূড়ান্ত রায় - MZamin",
+  "ভোমরা সীমান্তে পরিদর্শনে জামায়াত নেতারা"
  ],
  "seeded": [
   "dailysangram",
