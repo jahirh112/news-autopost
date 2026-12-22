@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/QguvODlQDztR/",
-  "https://www.mzamin.com/article/67073",
-  "https://www.mzamin.com/article/67074",
-  "https://www.mzamin.com/article/67076",
   "https://www.mzamin.com/article/67077",
   "https://www.mzamin.com/article/67079",
   "https://www.mzamin.com/article/67078",
@@ -2999,7 +2995,11 @@
   "https://www.mzamin.com/article/72779",
   "https://dailysangram.com/bangladesh/politics/jtZxij4nugAL/",
   "https://dailysangram.com/bangladesh/country-news/Ve3TXPr8962U/",
-  "https://www.mzamin.com/article/72780"
+  "https://www.mzamin.com/article/72780",
+  "https://www.mzamin.com/article/72782",
+  "https://www.mzamin.com/article/72781",
+  "https://dailysangram.com/economy/banking-insurance/RT7zaLGlSeKw/",
+  "https://dailysangram.com/bangladesh/country-news/px2SF2g9G0iV/"
  ],
  "posts": [
   {
@@ -7441,11 +7441,17 @@
   {
    "url": "https://www.mzamin.com/article/72780",
    "time": "2026-12-22T08:11:48.131340+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72782",
+   "time": "2026-12-22T08:20:46.707118+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72781",
+   "time": "2026-12-22T08:22:14.699820+00:00"
   }
  ],
  "titles": [
-  "গোপালগঞ্জের ১৪ ইউপি নির্বাচন পেছাতে পারে: সিইসি",
-  "আশুলিয়ায় বিদেশি পিস্তলসহ আটক ৩ - MZamin",
   "গোপালগঞ্জ এড়িয়ে চলছে দক্ষিণ-পশ্চিমাঞ্চলের গণপরিবহন",
   "অ্যাডিলেড টেস্ট জিততে রেকর্ড গড়তে হবে অস্ট্রেলিয়াকে - MZamin",
   "জুডিসিয়াল সার্ভিস অ্যাসোসিয়েশনের ফল প্রকাশ নিয়ে যা জানা গেলো",
@@ -7743,7 +7749,9 @@
   "শুটিংয়ে আহত সাবিলা নূর - MZamin",
   "সিটির আপিল শুনানি শেষ, জানুয়ারিতেই আসতে পারে চূড়ান্ত রায় - MZamin",
   "ভোমরা সীমান্তে পরিদর্শনে জামায়াত নেতারা",
-  "আধিপত্য বিস্তারকে কেন্দ্র করে গোপালগঞ্জে দু’পক্ষের সংঘর্ষ, নিহত ২ - MZamin"
+  "আধিপত্য বিস্তারকে কেন্দ্র করে গোপালগঞ্জে দু’পক্ষের সংঘর্ষ, নিহত ২ - MZamin",
+  "অস্ট্রেলিয়া দলে ফিরলেন মারফি, জায়গা হলো না লায়নের - MZamin",
+  "সুন্দরবনে অভয়ারণ্য কমছে, দখল-অনিয়ম বন্ধের দাবি টিআইবির - MZamin"
  ],
  "seeded": [
   "dailysangram",
