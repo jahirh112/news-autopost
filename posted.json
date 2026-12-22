@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67092",
-  "https://www.mzamin.com/article/67093",
-  "https://www.mzamin.com/article/67094",
   "https://www.mzamin.com/article/67095",
   "https://dailysangram.com/bangladesh/BKFfw9b4H1A9/",
   "https://dailysangram.com/bangladesh/country-news/pqAZxhOexMpx/",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/jqbSjfqQrGAsInpE/",
   "https://dailysangram.com/bangladesh/country-news/46DGk2OS3eRibc6P/",
   "https://dailysangram.com/bangladesh/education-campus/is41bbCiqu3122T7/",
-  "https://dailysangram.com/bangladesh/country-news/rYFVAxZzoRyDQ99a/"
+  "https://dailysangram.com/bangladesh/country-news/rYFVAxZzoRyDQ99a/",
+  "https://dailysangram.com/bangladesh/national/nyoYN8uaylfHtnT0/",
+  "https://www.mzamin.com/article/72800",
+  "https://www.mzamin.com/article/72799"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70533",
-   "time": "2026-12-15T11:20:41.037092+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70535",
    "time": "2026-12-15T11:30:54.083821+00:00"
@@ -7401,12 +7397,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/rYFVAxZzoRyDQ99a/",
    "time": "2026-12-22T11:11:12.549798+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/nyoYN8uaylfHtnT0/",
+   "time": "2026-12-22T11:20:49.072701+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72800",
+   "time": "2026-12-22T11:20:58.159630+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72799",
+   "time": "2026-12-22T11:21:07.327164+00:00"
   }
  ],
  "titles": [
-  "নারায়ণগঞ্জ ক্লাবের সভাপতি জুয়েল - MZamin",
-  "হেডকে পিএসএলে পেতে ১৮০ কোটি টাকার প্রস্তাব মুলতানের - MZamin",
-  "গোপালগঞ্জকে ভারতের ছিটমহল বানানোর চেষ্টা চলছে: রিজভী - MZamin",
   "ক্রীড়া সংগঠক তৌসিফুল ইসলামের মায়ের ইন্তেকাল - MZamin",
   "এটিজেএফবি’র সভাপতি তানজিম ও সাধারন সম্পাদক বাতেন - MZamin",
   "নিষিদ্ধ আ’লীগের মনোনয়নপ্রত্যাশী, বঙ্গবন্ধু সাংস্কৃতিক জোটের নেত্রী মাহিয়া মাহী গ্রেপ্তার",
@@ -7703,7 +7708,10 @@
   "প্লেন চলাচল খাতে স্বচ্ছতা ও জবাবদিহি নিশ্চিতের নির্দেশ বিমানমন্ত্রীর - MZamin",
   "৫৯তম বিশ্ব ইজতেমায় নিরাপত্তায় কঠোর অবস্থানে জিএমপি, দুই পর্বে থাকছে ১৬ হাজার স্বেচ্ছাসেবক",
   "ফেসবুকে প্রধানমন্ত্রীকে আপত্তিকর মন্তব্য, শিক্ষার্থীকে স্থায়ী বহিষ্কার করল জাতীয় বিশ্ববিদ্যালয়",
-  "কুড়িগ্রাম সীমান্তে বিএসএফের বাংকার খনন, বিজিবির পাল্টা বাংকার"
+  "কুড়িগ্রাম সীমান্তে বিএসএফের বাংকার খনন, বিজিবির পাল্টা বাংকার",
+  "অপশক্তি দেশের স্বাধীনতা ও সার্বভৌমত্ব ভূলুণ্ঠিত করতে চেয়েছিল: প্রধানমন্ত্রী",
+  "তারেক রহমানের প্রত্যাবর্তন দিবসে র‌্যালি করবে বিএনপি - MZamin",
+  "জড়িতদের আইনের মুখোমুখি করা রাষ্ট্রের দায়িত্ব: অ্যাটর্নি জেনারেল - MZamin"
  ],
  "seeded": [
   "dailysangram",
