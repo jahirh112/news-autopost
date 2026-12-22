@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67123",
   "https://dailysangram.com/bangladesh/politics/7F3wxBg1YU1iKkSZ/",
   "https://dailysangram.com/bangladesh/country-news/gIIcuHJVPSa8QMze/",
   "https://dailysangram.com/bangladesh/education-campus/6qo1I1O0Pt7fbXkc/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/72843",
   "https://www.mzamin.com/article/72846",
   "https://www.mzamin.com/article/72845",
-  "https://www.mzamin.com/article/72844"
+  "https://www.mzamin.com/article/72844",
+  "https://www.mzamin.com/article/72883"
  ],
  "posts": [
   {
@@ -7377,10 +7377,13 @@
   {
    "url": "https://www.mzamin.com/article/72844",
    "time": "2026-12-22T15:31:50.396933+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72883",
+   "time": "2026-12-22T16:00:59.934521+00:00"
   }
  ],
  "titles": [
-  "ওষুধের অস্বাভাবিক দাম বৃদ্ধি পদক্ষেপ নেই সরকারের",
   "শীর্ষসন্ত্রাসী রায়হান ও সহযোগী শুটার ইউসুফ গ্রেপ্তার",
   "গোপালগঞ্জে সহিংসতার বিরুদ্ধে সরকার কঠোর ব্যবস্থা নেওয়ার সিদ্ধান্ত নিয়েছে       -- স্বরাষ্ট্রমন্ত্রী",
   "এক হাতিয়ারে তিন সংকট নিরাপত্তা নীতির মূল্য কত",
@@ -7679,7 +7682,8 @@
   "সাইবার হামলায় টাকা হারালে দায় ব্যাংক-আর্থিক প্রতিষ্ঠানের, গ্রাহকের নয় - MZamin",
   "সচিবালয় সংলগ্ন ট্রাফিক বক্সে পেট্রোল বোমা নিক্ষেপ, আটক ১ - MZamin",
   "পাঁচ লক্ষাধিক মানুষের জন্য অপর্যাপ্ত চিকিৎসা সেবা, ৮৯টি শূন্য পদ, আবাসন ও নিরাপত্তার সংকটÑপ্রয়োজন জরুরি রাষ্ট্রীয় উদ্যোগ - MZamin",
-  "ঢাকা উত্তর বিএনপির নতুন কমিটিকে স্বাগত জানিয়ে মিছিল - MZamin"
+  "ঢাকা উত্তর বিএনপির নতুন কমিটিকে স্বাগত জানিয়ে মিছিল - MZamin",
+  "কেরানীগঞ্জে ককটেল বানাতে গিয়ে বিস্ফোরণ, যুবক আহত - MZamin"
  ],
  "seeded": [
   "dailysangram",
