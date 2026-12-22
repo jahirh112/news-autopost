@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/66827",
   "https://www.mzamin.com/article/66826",
   "https://www.mzamin.com/article/66825",
   "https://www.mzamin.com/article/66824",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/international/PeyBBJsSQpwJ/",
   "https://www.mzamin.com/article/72760",
   "https://www.mzamin.com/article/72761",
-  "https://www.mzamin.com/article/72762"
+  "https://www.mzamin.com/article/72762",
+  "https://www.mzamin.com/article/72763"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70494",
-   "time": "2026-12-15T06:00:48.999601+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/mvOyouJRqiCj/",
    "time": "2026-12-15T06:10:41.123616+00:00"
@@ -7453,10 +7449,13 @@
   {
    "url": "https://www.mzamin.com/article/72761",
    "time": "2026-12-22T05:41:04.073187+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72763",
+   "time": "2026-12-22T06:01:21.940047+00:00"
   }
  ],
  "titles": [
-  "পৌষের শীতেও পানিবন্দি জীবন পাটকেলপোতায় জলাবদ্ধতার করুণ ছবি",
   "পটুয়াখালীতে জামায়াতের সমাবেশ ও বিক্ষোভ মিছিল",
   "টাঙ্গাইলে জামায়াতের বিক্ষোভ মিছিল",
   "খাগড়াছড়িতে ইউপিডিএফ-জেএসএস গোলাগুলি",
@@ -7755,7 +7754,8 @@
   "'জয় বাংলা' স্লোগান দিয়ে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রল বোমা নিক্ষেপ - MZamin",
   "জাতিসংঘের অন্তর্বর্তী মহাসচিব হলেন ক্যাথরিন পোলার্ড",
   "চীনে আবারও শনাক্ত প্রাণঘাতী মার্স ভাইরাস, কতটা ভয়াবহ রোগ? - MZamin",
-  "টেকেরহাটে ঢাকা-বরিশাল মহাসড়কে সীমিত পরিসরে চলছে পণ্যবাহী যান, বন্ধ যাত্রীবাহী বাস - MZamin"
+  "টেকেরহাটে ঢাকা-বরিশাল মহাসড়কে সীমিত পরিসরে চলছে পণ্যবাহী যান, বন্ধ যাত্রীবাহী বাস - MZamin",
+  "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী - MZamin"
  ],
  "seeded": [
   "dailysangram",
