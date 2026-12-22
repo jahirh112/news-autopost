@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67100",
-  "https://www.mzamin.com/article/67102",
   "https://dailysangram.com/bangladesh/education-campus/TNjBvFtB0EC1vl4q/",
   "https://www.mzamin.com/article/67103",
   "https://dailysangram.com/bangladesh/country-news/zo1MH8BA5NG5uYHV/",
@@ -2999,25 +2997,11 @@
   "https://www.mzamin.com/article/72804",
   "https://www.mzamin.com/article/72805",
   "https://www.mzamin.com/article/72806",
-  "https://dailysangram.com/bangladesh/politics/t8MRh8RL6RYZeEcS/"
+  "https://dailysangram.com/bangladesh/politics/t8MRh8RL6RYZeEcS/",
+  "https://www.mzamin.com/article/72808",
+  "https://www.mzamin.com/article/72807"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/4Kx3UYXVssbnTm8I/",
-   "time": "2026-12-15T12:10:42.699860+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70543",
-   "time": "2026-12-15T12:10:55.926264+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/dKoZt95zLbF7zjoi/",
-   "time": "2026-12-15T12:20:44.373167+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70545",
-   "time": "2026-12-15T12:20:55.788327+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70544",
    "time": "2026-12-15T12:21:06.464049+00:00"
@@ -7409,11 +7393,17 @@
   {
    "url": "https://www.mzamin.com/article/72806",
    "time": "2026-12-22T12:01:02.594347+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72808",
+   "time": "2026-12-22T12:20:40.659979+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72807",
+   "time": "2026-12-22T12:20:51.238516+00:00"
   }
  ],
  "titles": [
-  "সৌদি আরবে এক সপ্তাহে ৮ হাজারের বেশি প্রবাসী গ্রেফতার",
-  "একে অপরের কূটনীতিককে তলব করল পাকিস্তান ও ভারত - MZamin",
   "জানুয়ারিতে সংখ্যাগরিষ্ঠতা হারানোর আগে ট্রাম্পের মনোনীত শতাধিক ব্যক্তিকে অনুমোদন দিল সিনেট - MZamin",
   "২৬শে মার্চের মধ্যে ‘ই-বাংলাদেশ পার্লামেন্ট প্রকল্প’ চালু - MZamin",
   "২ কোটি টাকা চাঁদা দাবি, খুলনায় সেভেন রিংস কারখানায় গুলি",
@@ -7711,7 +7701,9 @@
   "র‍্যাঙ্কিংয়ে বড় লাফ স্বর্ণার, শীর্ষে ফিরলেন মান্ধানা - MZamin",
   "হামের উপসর্গে প্রাণ গেলো আরও ৪ শিশুর - MZamin",
   "প্লে-অফ নিশ্চিত ফর্টিসের, আবাহনীও এগিয়ে - MZamin",
-  "শিক্ষার্থীদের দেখে নতুন করে আশাবাদী হয়ে উঠেছি: প্রেসিডেন্ট - MZamin"
+  "শিক্ষার্থীদের দেখে নতুন করে আশাবাদী হয়ে উঠেছি: প্রেসিডেন্ট - MZamin",
+  "৩৬ কোটি টাকায় মুলতানেই স্টিভ স্মিথ - MZamin",
+  "অজিত দোভাল ও শীর্ষ নিরাপত্তা কর্মকর্তাদের সঙ্গে ভারতের স্বরাষ্ট্রমন্ত্রীর বৈঠক - MZamin"
  ],
  "seeded": [
   "dailysangram",
