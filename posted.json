@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67116",
-  "https://www.mzamin.com/article/67115",
-  "https://dailysangram.com/international/J8AfJcHqEMRDW96j/",
   "https://dailysangram.com/bangladesh/crime/6fRjzF2N27Mc0duW/",
   "https://www.mzamin.com/article/67117",
   "https://www.mzamin.com/article/67118",
@@ -2999,17 +2996,12 @@
   "https://dailysangram.com/economy/fkt3MEFizhDzMxCv/",
   "https://www.mzamin.com/article/72817",
   "https://www.mzamin.com/article/72818",
-  "https://dailysangram.com/bangladesh/education-campus/oWWDR41S0BKBasYZ/"
+  "https://dailysangram.com/bangladesh/education-campus/oWWDR41S0BKBasYZ/",
+  "https://dailysangram.com/bangladesh/country-news/3P1y2YCsymE8o1Dc/",
+  "https://www.mzamin.com/article/72820",
+  "https://www.mzamin.com/article/72819"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/xPp5SnriTG9ooHOl/",
-   "time": "2026-12-15T14:00:57.092362+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70562",
-   "time": "2026-12-15T14:01:12.232693+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/cTFxsIeSo0twMe4n/",
    "time": "2026-12-15T14:20:42.280725+00:00"
@@ -7413,12 +7405,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/oWWDR41S0BKBasYZ/",
    "time": "2026-12-22T13:50:43.596432+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/3P1y2YCsymE8o1Dc/",
+   "time": "2026-12-22T14:00:58.330991+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72820",
+   "time": "2026-12-22T14:01:10.704960+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72819",
+   "time": "2026-12-22T14:01:19.761172+00:00"
   }
  ],
  "titles": [
-  "থাইল্যান্ডের জনমানবহীন দ্বীপে ৮১ বাংলাদেশিসহ ১২২ অভিবাসী উদ্ধার",
-  "তীব্র হচ্ছে ক্ষমতার লড়াই, লেবাননে সরকারি সদর দপ্তরের কাছে হিজবুল্লাহর বড় সমাবেশ - MZamin",
-  "মাত্র ১১২ টাকায় পুলিশের চাকরি, গাজীপুরে নির্বাচিত ৯৭ তরুণ-তরুণী",
   "কাফরুলে পার্কিং করা বাসে আগুন - MZamin",
   "বেসরকারি উদ্যোক্তাদের সঙ্গে যৌথভাবে নিত্যপণ্য আমদানি করবে টিসিবি - MZamin",
   "রমজানে বাজার নিয়ন্ত্রণে থাকবে ৩ মনিটরিং টিম - MZamin",
@@ -7715,7 +7716,10 @@
   "নগদ ডলারের বিনিময় হার প্রকাশ করবে বাংলাদেশ ব্যাংক - MZamin",
   "৩১ ডিসেম্বরের মধ্যে রিটার্ন না দিলে অন্তত ৩ হাজার টাকা জরিমানা",
   "বুটেক্সের জন্মদিনে নীরব ক্যাম্পাস - MZamin",
-  "বাংলাদেশের সঙ্গে আগ্রাসী আচরণ করলে দেশের মানুষ বসে থাকবে না: ড. হামিদ আযাদ"
+  "বাংলাদেশের সঙ্গে আগ্রাসী আচরণ করলে দেশের মানুষ বসে থাকবে না: ড. হামিদ আযাদ",
+  "বেকারত্ব দূর করে আত্মনির্ভর যুবসমাজ গড়তে শ্রীপুরে আর্ন প্রকল্প",
+  "২০২৮ সালের মধ্যে দেশব্যাপী ভূমি ডেটা ডিজিটালাইজেশন সম্পন্ন হবে: ভূমি প্রতিমন্ত্রী - MZamin",
+  "ড. ইউনূসের চেয়ে তারেক রহমান শতগুণে ভালো দেশ চালাচ্ছেন: কাদের সিদ্দিকী - MZamin"
  ],
  "seeded": [
   "dailysangram",
