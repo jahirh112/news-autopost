@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/immigrants/MuF3V5PIEgDPcAtp/",
   "https://dailysangram.com/bangladesh/national/uUWDdc7Aono3QM2h/",
   "https://www.mzamin.com/article/67121",
   "https://www.mzamin.com/article/67119",
@@ -2999,29 +2998,10 @@
   "https://www.mzamin.com/article/72819",
   "https://dailysangram.com/bangladesh/country-news/j2SmSOzzy3YqVhsP/",
   "https://dailysangram.com/bangladesh/country-news/YwEN77cQ6giyvJnU/",
-  "https://www.mzamin.com/article/72826"
+  "https://www.mzamin.com/article/72826",
+  "https://dailysangram.com/bangladesh/education-campus/g76KEeAZLaLAD4GV/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/immigrants/cUykAmkYIiw4EgT0/",
-   "time": "2026-12-15T15:01:29.543831+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70578",
-   "time": "2026-12-15T15:02:13.939090+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70577",
-   "time": "2026-12-15T15:02:25.153563+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70579",
-   "time": "2026-12-15T15:03:05.885734+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/nsUQSyPsfzbOL1qr/",
-   "time": "2026-12-15T15:10:58.067481+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70590",
    "time": "2026-12-15T15:11:10.747723+00:00"
@@ -7377,10 +7357,13 @@
   {
    "url": "https://www.mzamin.com/article/72826",
    "time": "2026-12-22T15:01:01.640302+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/g76KEeAZLaLAD4GV/",
+   "time": "2026-12-22T15:10:53.775497+00:00"
   }
  ],
  "titles": [
-  "বিজিবিতে থাকা সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দিয়ে প্রজ্ঞাপন - MZamin",
   "৬২ লাখ পাউন্ড ব্যয়ে নির্মিত লন্ডনের স্টেপনি শাহজালাল মসজিদের উদ্বোধন - MZamin",
   "ঢাকা-দিল্লীর নতুন কূটনৈতিক তৎপরতা",
   "ফ্যাসিবাদের অপতৎপরতা রুখতে জনগণকে ঐক্যবদ্ধ থাকার আহ্বান",
@@ -7679,7 +7662,8 @@
   "ড. ইউনূসের চেয়ে তারেক রহমান শতগুণে ভালো দেশ চালাচ্ছেন: কাদের সিদ্দিকী - MZamin",
   "কালিয়াকৈরে গ্রামীণ অবকাঠামো উন্নয়নে ১৬ প্রকল্পে চেক দিলেন এমপি নাজমুন্নাহার",
   "মসজিদে ইমামতি করে পড়াশোনা, পটুয়াখালির মাইনুদ্দীনের মেডিকেল জয়",
-  "যুক্তরাষ্ট্রের আগেই মহাকাশে চীনের স্যাটেলাইট ক্ষেপণাস্ত্র পরীক্ষা - MZamin"
+  "যুক্তরাষ্ট্রের আগেই মহাকাশে চীনের স্যাটেলাইট ক্ষেপণাস্ত্র পরীক্ষা - MZamin",
+  "প্রথম হওয়া শিক্ষার্থী ভর্তি ছিলেন মডেল টেস্টে, অনিবন্ধিত কারও সাফল্য প্রচার না করার দাবি রেটিনার"
  ],
  "seeded": [
   "dailysangram",
