@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/gIIcuHJVPSa8QMze/",
-  "https://dailysangram.com/bangladesh/education-campus/6qo1I1O0Pt7fbXkc/",
-  "https://www.mzamin.com/article/67124",
-  "https://dailysangram.com/bangladesh/country-news/AVCKS2a9AKPwMIUE/",
   "https://www.mzamin.com/article/67125",
   "https://dailysangram.com/bangladesh/country-news/HmckWURiocGhEHwG/",
   "https://dailysangram.com/bangladesh/country-news/RVGM0llGS8IalnmX/",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/72845",
   "https://www.mzamin.com/article/72844",
   "https://www.mzamin.com/article/72883",
-  "https://www.mzamin.com/article/72929"
+  "https://www.mzamin.com/article/72929",
+  "https://dailysangram.com/bangladesh/national/A0UvS1nKC6FC6nKu/",
+  "https://dailysangram.com/bangladesh/country-news/0UL002YQq2fhyUIo/",
+  "https://dailysangram.com/bangladesh/capital/10E96ImmMh8F2aIX/",
+  "https://dailysangram.com/bangladesh/capital/DozOzWd8kSR6WrG8/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/BQaYAgjQ15xmyvSn/",
-   "time": "2026-12-15T16:30:54.444312+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/h8OrP76rZJvsvyil/",
    "time": "2026-12-15T16:40:47.874232+00:00"
@@ -7385,12 +7381,21 @@
   {
    "url": "https://www.mzamin.com/article/72929",
    "time": "2026-12-22T16:20:41.321222+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/A0UvS1nKC6FC6nKu/",
+   "time": "2026-12-22T16:31:05.163512+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/0UL002YQq2fhyUIo/",
+   "time": "2026-12-22T16:31:16.999909+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/10E96ImmMh8F2aIX/",
+   "time": "2026-12-22T16:31:30.847194+00:00"
   }
  ],
  "titles": [
-  "গোপালগঞ্জে সহিংসতার বিরুদ্ধে সরকার কঠোর ব্যবস্থা নেওয়ার সিদ্ধান্ত নিয়েছে       -- স্বরাষ্ট্রমন্ত্রী",
-  "এক হাতিয়ারে তিন সংকট নিরাপত্তা নীতির মূল্য কত",
-  "বরিশালকে মিস করবেন মিরাজরা - MZamin",
   "দুষ্ট লোক জনপ্রতিনিধি হলে এলাকার উন্নয়ন হবে না: রিতা - MZamin",
   "জানুয়ারিতেই ফিক্সিংয়ের শাস্তি, ‘বোয়াল মাছ’ সিআইডি রাডারে - MZamin",
   "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষায় উত্তীর্ণ ৪৩ হাজার ৬০৭ জন, মেয়েরা এগিয়ে - MZamin",
@@ -7687,7 +7692,10 @@
   "পাঁচ লক্ষাধিক মানুষের জন্য অপর্যাপ্ত চিকিৎসা সেবা, ৮৯টি শূন্য পদ, আবাসন ও নিরাপত্তার সংকটÑপ্রয়োজন জরুরি রাষ্ট্রীয় উদ্যোগ - MZamin",
   "ঢাকা উত্তর বিএনপির নতুন কমিটিকে স্বাগত জানিয়ে মিছিল - MZamin",
   "কেরানীগঞ্জে ককটেল বানাতে গিয়ে বিস্ফোরণ, যুবক আহত - MZamin",
-  "কেরানীগঞ্জে বোমা তৈরির সময় ভয়াবহ বিস্ফোরণ, একজনের হাত-পা ও মুখমণ্ডল ক্ষতবিক্ষত - MZamin"
+  "কেরানীগঞ্জে বোমা তৈরির সময় ভয়াবহ বিস্ফোরণ, একজনের হাত-পা ও মুখমণ্ডল ক্ষতবিক্ষত - MZamin",
+  "‘কমিউনিটিভিত্তিক স্কাউটিং’ চালুর আহ্বান প্রধানমন্ত্রীর",
+  "দর্শনা সীমান্তে ড্রোন ঘিরে বিজিবির গুলী, পরদিন বিশেষ মহড়া",
+  "গোপালগঞ্জে জনগণের অসুবিধা দূর করতে সরকার প্রয়োজনীয় ব্যবস্থা নেবে: তথ্য উপদেষ্টা"
  ],
  "seeded": [
   "dailysangram",
