@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/sZYGX1oSb47858Vg/",
-  "https://www.mzamin.com/article/67489",
   "https://www.mzamin.com/article/67488",
   "https://www.mzamin.com/article/67490",
   "https://dailysangram.com/bangladesh/country-news/UauAqQleirWvwpgU/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/country-news/oMXP216Ahi98WHQD/",
   "https://dailysangram.com/economy/banking-insurance/v0i2DjZXvsXSLhRT/",
   "https://dailysangram.com/economy/banking-insurance/J7Q2QxJmfAwYJR7d/",
-  "https://www.mzamin.com/article/73031"
+  "https://www.mzamin.com/article/73031",
+  "https://www.mzamin.com/article/73035",
+  "https://dailysangram.com/bangladesh/politics/YVbT6zQbs6MzO8FU/"
  ],
  "posts": [
   {
@@ -7197,10 +7197,13 @@
   {
    "url": "https://www.mzamin.com/article/73031",
    "time": "2026-12-23T14:21:23.349597+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73035",
+   "time": "2026-12-23T14:30:49.602360+00:00"
   }
  ],
  "titles": [
-  "তৈরি পোশাক রপ্তানি: নয়াদিল্লী কি ঢাকাকে প্রতিদ্বন্দ্বী ভাবছে?",
   "নৌপথে উপচেপড়া ভিড়",
   "ঢাকায় সার্ক শীর্ষ সম্মেলনের আয়োজন নিয়ে কূটনৈতিক তৎপরতা জোরদার",
   "আল্লামা সাঈদীর পক্ষে সাক্ষ্য দেওয়ায় ভাতা বন্ধ বীর মুক্তিযোদ্ধা খসরুল আলমের",
@@ -7499,7 +7502,8 @@
   "খোকসায় চাঁদ মানব উন্নয়ন সংস্থার শীতবস্ত্র বিতরণ কার্যক্রমের উদ্বোধন",
   "ডিজিটাল লেনদেনে ফিরল ১০ ব্যাংক, গ্রাহকদের স্বস্তি",
   "পোশাকশ্রমিকদের বেতন দিতে বিশেষ ঋণ দেবে ব্যাংক",
-  "সন্ত্রাসী অর্থায়নের অভিযোগে মালয়েশিয়ায় সাত রোহিঙ্গার বিরুদ্ধে অভিযোগ গঠন - MZamin"
+  "সন্ত্রাসী অর্থায়নের অভিযোগে মালয়েশিয়ায় সাত রোহিঙ্গার বিরুদ্ধে অভিযোগ গঠন - MZamin",
+  "ইসরাইলের অংশগ্রহণের প্রতিবাদে ২০২৭ ইউরোভিশন বয়কট স্পেনের - MZamin"
  ],
  "seeded": [
   "dailysangram",
