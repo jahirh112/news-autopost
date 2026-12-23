@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67442",
-  "https://dailysangram.com/bangladesh/country-news/yxmLeKFiZL9W/",
-  "https://www.mzamin.com/article/67443",
-  "https://www.mzamin.com/article/67444",
   "https://www.mzamin.com/article/67445",
   "https://www.mzamin.com/article/67446",
   "https://www.mzamin.com/article/67447",
@@ -2999,29 +2995,13 @@
   "https://www.mzamin.com/article/72968",
   "https://www.mzamin.com/article/72970",
   "https://www.mzamin.com/article/72969",
-  "https://www.mzamin.com/article/72971"
+  "https://www.mzamin.com/article/72971",
+  "https://www.mzamin.com/article/72975",
+  "https://www.mzamin.com/article/72973",
+  "https://www.mzamin.com/article/72972",
+  "https://www.mzamin.com/article/72974"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70648",
-   "time": "2026-12-16T06:41:39.006177+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70646",
-   "time": "2026-12-16T06:41:52.948604+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/97buTPXt8J0P/",
-   "time": "2026-12-16T06:42:06.010068+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70647",
-   "time": "2026-12-16T06:42:17.282646+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/oRHPea9MDKd8/",
-   "time": "2026-12-16T06:50:51.270861+00:00"
-  },
   {
    "url": "https://dailysangram.com/sports/cricket/QlOUvdoLTLAb/",
    "time": "2026-12-16T07:00:50.719410+00:00"
@@ -7461,12 +7441,21 @@
   {
    "url": "https://www.mzamin.com/article/72971",
    "time": "2026-12-23T06:40:58.085027+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72975",
+   "time": "2026-12-23T06:50:33.797377+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72973",
+   "time": "2026-12-23T06:50:43.986536+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72972",
+   "time": "2026-12-23T06:50:53.514353+00:00"
   }
  ],
  "titles": [
-  "‘সাংগঠনিক শৃঙ্খলা ও ত্যাগের ইতিহাসকে পাথেয় করে আগামী দিনের কর্মকাণ্ডকে আরও গতিশীল করতে হবে’",
-  "সাইবার নিরাপত্তা ঝুঁকিতে বিকাশের ব্যাংকিং সেবা বন্ধ",
-  "খুলনায় বিশ্ব মেডিটেশন দিবস উদযাপন",
   "মঞ্চনাটকের সংলাপে ধর্মীয় অনুভূতিতে আঘাতের অভিযোগ, নাট্যশিল্পী গ্রেপ্তার - MZamin",
   "নিউজিল্যান্ডে ফের বড় ব্যবধানে হার বাংলাদেশের মেয়েদের - MZamin",
   "টেনশন গেম - MZamin",
@@ -7763,7 +7752,10 @@
   "দশ বছর পরের বিশ্বে বাংলাদেশ কোথায় থাকবে? - MZamin",
   "বিশ্ববিদ্যালয়ভিত্তিক উদ্যোক্তা উন্নয়ন কার্যক্রমকে আরও টেকসই করার তাগিদ - MZamin",
   "সাইবার হামলা: হারানো ১০ লাখ টাকা ফিরে পেলেন শফিকুল আলম - MZamin",
-  "জাতীয় নিরাপত্তার প্রশ্নে কোনো আপস নয় : প্রধানমন্ত্রী - MZamin"
+  "জাতীয় নিরাপত্তার প্রশ্নে কোনো আপস নয় : প্রধানমন্ত্রী - MZamin",
+  "ইরান যুদ্ধ নিয়ে সাক্ষ্য দিতে মার্কিন সিনেটে তলব পেন্টাগন প্রধানকে - MZamin",
+  "গোপালগঞ্জের ১১ কলেজের পরীক্ষা কেন্দ্র খুলনায় নির্ধারণ - MZamin",
+  "জাবির জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’ এ অগ্নিসংযোগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
