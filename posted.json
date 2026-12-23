@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67446",
-  "https://www.mzamin.com/article/67447",
   "https://www.mzamin.com/article/67450",
   "https://www.mzamin.com/article/67448",
   "https://www.mzamin.com/article/67449",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/72973",
   "https://www.mzamin.com/article/72972",
   "https://www.mzamin.com/article/72974",
-  "https://dailysangram.com/bangladesh/country-news/VCkYei6XaJsW/"
+  "https://dailysangram.com/bangladesh/country-news/VCkYei6XaJsW/",
+  "https://www.mzamin.com/article/72976",
+  "https://dailysangram.com/bangladesh/country-news/K1tXbFdMnVmf/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/UPrk79kVd02c/",
-   "time": "2026-12-16T07:10:41.801033+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70651",
    "time": "2026-12-16T07:20:46.613960+00:00"
@@ -7453,11 +7449,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/VCkYei6XaJsW/",
    "time": "2026-12-23T07:01:02.654756+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72976",
+   "time": "2026-12-23T07:10:37.786559+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/K1tXbFdMnVmf/",
+   "time": "2026-12-23T07:10:48.614992+00:00"
   }
  ],
  "titles": [
-  "নিউজিল্যান্ডে ফের বড় ব্যবধানে হার বাংলাদেশের মেয়েদের - MZamin",
-  "টেনশন গেম - MZamin",
   "২৯ ডিসেম্বর থেকে ২ কোটি ২৭ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানো হবে - MZamin",
   "অস্ট্রেলিয়াকে হারিয়ে ১৫ বছরের আক্ষেপ ঘোচালো নিউজিল্যান্ড - MZamin",
   "ডিজিটাল ব্যাংকিং সার্ভার চালু রাখলে অনেক বড় ক্ষতি হয়ে যেতে পারে: অর্থমন্ত্রী - MZamin",
@@ -7755,7 +7757,9 @@
   "ইরান যুদ্ধ নিয়ে সাক্ষ্য দিতে মার্কিন সিনেটে তলব পেন্টাগন প্রধানকে - MZamin",
   "গোপালগঞ্জের ১১ কলেজের পরীক্ষা কেন্দ্র খুলনায় নির্ধারণ - MZamin",
   "জাবির জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’ এ অগ্নিসংযোগ - MZamin",
-  "পদ্মা সেতু দিয়ে মোংলা বন্দরের আমদানী-রফতানী পণ্যবাহী পরিবহন বন্ধ"
+  "পদ্মা সেতু দিয়ে মোংলা বন্দরের আমদানী-রফতানী পণ্যবাহী পরিবহন বন্ধ",
+  "‘বিদ্বেষমূলক অপরাধের’ তদন্ত দাবি মুসলিম সংগঠনের - MZamin",
+  "আচরণবিধি ভাঙলেই কঠোর ব্যবস্থা, হুঁশিয়ারি ডিসি-এসপির"
  ],
  "seeded": [
   "dailysangram",
