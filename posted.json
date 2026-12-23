@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67438",
   "https://www.mzamin.com/article/67439",
   "https://www.mzamin.com/article/67441",
   "https://www.mzamin.com/article/67440",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72964",
   "https://dailysangram.com/bangladesh/politics/1j2XL9dBir2w/",
   "https://www.mzamin.com/article/72967",
-  "https://www.mzamin.com/article/72966"
+  "https://www.mzamin.com/article/72966",
+  "https://www.mzamin.com/article/72968"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/8XvYUsoZMyzA/",
-   "time": "2026-12-16T06:10:51.423182+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/j4n7dPJlkUm8/",
    "time": "2026-12-16T06:20:43.594361+00:00"
@@ -7481,10 +7477,13 @@
   {
    "url": "https://www.mzamin.com/article/72966",
    "time": "2026-12-23T06:00:59.201130+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72968",
+   "time": "2026-12-23T06:20:37.550868+00:00"
   }
  ],
  "titles": [
-  "রিমান্ডে দুই আসামির দেওয়া তথ্যে নদীতে মিলল বিএনপি নেতার লাশ - MZamin",
   "‘ইসলামী ব্যাংক কোনো সাইবার হামলার শিকার হয়নি’",
   "ঝিনাইদহে ১৩‘শ কৃষকের মাঝে বিনামূল্যে সার ও বীজ বিতরণ",
   "দিঘলিয়া উপজেলা জামায়াত কার্যালয়ে অগ্নিসংযোগে মামলা, গ্রেপ্তার নেই",
@@ -7783,7 +7782,8 @@
   "মাকে বালিশচাপা দিয়ে হত্যার অভিযোগ, ছেলে আটক - MZamin",
   "সিলেটে রেলের বগিতে আগুন - MZamin",
   "ভারত-শাসিত কাশ্মীর নিয়ে ভারতের ‘একতরফা’ আইন সংশোধন প্রত্যাখ্যান পাকিস্তানের - MZamin",
-  "হাসিনার ঘোষণায় কলকাতা-ঢাকা ফ্লাইটের টিকিট কাটতে আওয়ামী লীগের ১৪০ নেতার তৎপরতা - MZamin"
+  "হাসিনার ঘোষণায় কলকাতা-ঢাকা ফ্লাইটের টিকিট কাটতে আওয়ামী লীগের ১৪০ নেতার তৎপরতা - MZamin",
+  "দশ বছর পরের বিশ্বে বাংলাদেশ কোথায় থাকবে? - MZamin"
  ],
  "seeded": [
   "dailysangram",
