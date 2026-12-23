@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/18y0eJd3EoQ6/",
-  "https://dailysangram.com/bangladesh/politics/zlBqairu8wTR/",
   "https://dailysangram.com/bangladesh/politics/nU0YUGCs8OkE/",
   "https://dailysangram.com/bangladesh/politics/kkknEXmR47wB/",
   "https://www.mzamin.com/article/67428",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/72955",
   "https://www.mzamin.com/article/72957",
   "https://www.mzamin.com/article/72958",
-  "https://www.mzamin.com/article/72959"
+  "https://www.mzamin.com/article/72959",
+  "https://dailysangram.com/bangladesh/national/A0Ech723g91V/",
+  "https://dailysangram.com/economy/industry-commerce/mgzPXaILLOhZ/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/NokLsPOp7i4k/",
-   "time": "2026-12-16T05:00:52.101918+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/AWFQLfLcQ8n6/",
-   "time": "2026-12-16T05:01:07.575588+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/HI1Aj14wguMg/",
    "time": "2026-12-16T05:01:21.501014+00:00"
@@ -7473,11 +7465,17 @@
   {
    "url": "https://www.mzamin.com/article/72959",
    "time": "2026-12-23T04:40:48.866662+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/A0Ech723g91V/",
+   "time": "2026-12-23T05:00:59.439152+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/industry-commerce/mgzPXaILLOhZ/",
+   "time": "2026-12-23T05:01:10.999662+00:00"
   }
  ],
  "titles": [
-  "সাইবার ঝুঁকিতে মালয়েশিয়ায় ব্যাংক লেনদেন সীমিত",
-  "একই মেডিকেলে ভর্তির সুযোগ পেলেন যমজ বোন",
   "বরিশাল থেকে টানা তৃতীয় দিনের মতো ছাড়েনি কোনো দূরপাল্লার বাস - MZamin",
   "এবার চলচ্চিত্রের কেন্দ্রীয় চরিত্রে সেন্টু - MZamin",
   "খুলনা-গোপালগঞ্জ-ঢাকামুখী বাস বন্ধ, চলছে বিকল্প রুটে - MZamin",
@@ -7775,7 +7773,9 @@
   "লাইফ সাপোর্টে রফিকুল ইসলাম মিয়া - MZamin",
   "হাসপাতালে জিমি লাই, মুক্তির আহ্বান বৃটেনের - MZamin",
   "ভারত-আফগানিস্তানের ‘সন্ত্রাসী যোগসাজশ’, সামরিক পদক্ষেপের হুঁশিয়ারি পাকিস্তানের - MZamin",
-  "রাস্তায় বালির বস্তা ফেলে অবরোধ, লাগানো হয়েছে কলাগাছ, চতুর্থ দিনেও বন্ধ দূরপাল্লার বাস - MZamin"
+  "রাস্তায় বালির বস্তা ফেলে অবরোধ, লাগানো হয়েছে কলাগাছ, চতুর্থ দিনেও বন্ধ দূরপাল্লার বাস - MZamin",
+  "সামরিক বাহিনী কমান্ড ও স্টাফ কলেজের গ্র্যাজুয়েশন অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী",
+  "রমজানে পণ্যের সরবরাহে কঠোর সিদ্ধান্ত"
  ],
  "seeded": [
   "dailysangram",
