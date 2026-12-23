@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67461",
-  "https://www.mzamin.com/article/67462",
-  "https://dailysangram.com/bangladesh/politics/Fi6C4tLOOBy6/",
   "https://dailysangram.com/bangladesh/country-news/YemTyp4tCv8D/",
   "https://dailysangram.com/bangladesh/country-news/OVFQUmIxj1GN/",
   "https://www.mzamin.com/article/67464",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/72993",
   "https://dailysangram.com/bangladesh/crime/10u0A3Vs9u2NzR2m/",
   "https://dailysangram.com/bangladesh/accidents/1cbqgnr1FDa7ijN8/",
-  "https://www.mzamin.com/article/72994"
+  "https://www.mzamin.com/article/72994",
+  "https://www.mzamin.com/article/72995",
+  "https://dailysangram.com/economy/banking-insurance/wWmvVx8p9XnzIJ6t/",
+  "https://dailysangram.com/bangladesh/crime/QBhizgbCK6Y9uay4/"
  ],
  "posts": [
   {
@@ -7377,11 +7377,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/accidents/1cbqgnr1FDa7ijN8/",
    "time": "2026-12-23T10:11:18.642866+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72995",
+   "time": "2026-12-23T10:20:41.589389+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/wWmvVx8p9XnzIJ6t/",
+   "time": "2026-12-23T10:20:54.648447+00:00"
   }
  ],
  "titles": [
-  "অর্থনীতিতে গতি ফেরাতে বিনিয়োগ ও উৎপাদন বাড়ানোর তাগিদ - MZamin",
-  "ঘুমিয়ে ছিলেন নাহিদ, তাকে নিয়ে তখন ১৫ কোটির লড়াই! - MZamin",
   "দুই দশক পূর্তিতে ব্যবসা সম্প্রসারণের ঘোষণা কান্ট্রিবয় লাইফস্টাইলের - MZamin",
   "সাংবাদিক মোস্তফা মোঘল কে দেখতে হাসপাতালে জামায়াত নেতৃবৃন্দ",
   "গজারিয়ায় মহাসড়কে গাছ ফেলে অবরোধের চেষ্টা",
@@ -7679,7 +7685,9 @@
   "বড়দিন ঘিরে গাজীপুরে পটকা-আতশবাজি ও ফানুস ওড়ানো নিষিদ্ধ",
   "পাঁচ বছরের জাতীয় ক্রীড়া পুরস্কার পাচ্ছেন ৩১ জন, অনুষ্ঠান ২৬ ডিসেম্বর - MZamin",
   "কুড়িগ্রামের ফুলবাড়ী ও কচাকাটায় ৫৪২ পিস ইয়াবা মোটরসাইকেলসহ গ্রেফতার ৪",
-  "মহেশপুরে গৃহবধূর রহস্যজনক মৃত্যুর শোক সইতে না পেরে প্রাণ গেল দাদার"
+  "মহেশপুরে গৃহবধূর রহস্যজনক মৃত্যুর শোক সইতে না পেরে প্রাণ গেল দাদার",
+  "পদে থেকে ক্রীড়া পুরস্কার নেবেন না আমিনুল হক - MZamin",
+  "এস আলম সংশ্লিষ্ট ৬৬৩ ব্যাংক হিসাব খুলে দেওয়ার নির্দেশ"
  ],
  "seeded": [
   "dailysangram",
