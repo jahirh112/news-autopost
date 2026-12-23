@@ -73,8 +73,8 @@ INCLUDE_SOURCE = True
 # রিলস-এর দৈর্ঘ্য ও সীমা (ফেসবুক রিলস সাধারণত ৩ থেকে ৯০ সেকেন্ডের মধ্যে রাখা নিরাপদ)
 MIN_DURATION_SEC = 3
 MAX_DURATION_SEC = 90
-MAX_POSTS_PER_RUN = _env_int("MAX_REELS_PER_RUN", 2)
-MAX_POSTS_PER_DAY = _env_int("MAX_REELS_PER_DAY", 15)
+MAX_POSTS_PER_RUN = _env_int("MAX_REELS_PER_RUN", 1)
+MAX_POSTS_PER_DAY = _env_int("MAX_REELS_PER_DAY", 50)
 
 SKIP_WORDS = []
 AVOID_WORDS = {}
