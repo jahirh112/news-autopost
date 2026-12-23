@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67481",
   "https://dailysangram.com/bangladesh/country-news/EGHqofWyFg2PxUOU/",
   "https://dailysangram.com/bangladesh/country-news/KucRfRTxdqrPM1qz/",
   "https://www.mzamin.com/article/67482",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/politics/lzZxFeF0FmDjFgOz/",
   "https://dailysangram.com/bangladesh/national/GbEXxqwbmHFtb0rC/",
   "https://www.mzamin.com/article/73021",
-  "https://www.mzamin.com/article/73020"
+  "https://www.mzamin.com/article/73020",
+  "https://dailysangram.com/bangladesh/country-news/aRDBjdDCSfh2Vmyo/"
  ],
  "posts": [
   {
@@ -7181,10 +7181,13 @@
   {
    "url": "https://www.mzamin.com/article/73021",
    "time": "2026-12-23T13:21:10.767913+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/aRDBjdDCSfh2Vmyo/",
+   "time": "2026-12-23T13:31:24.423085+00:00"
   }
  ],
  "titles": [
-  "ন্যাশনাল ডক্টরস ফোরামের ফ্যাসিবাদবিরোধী চিকিৎসক সমাবেশ অনুষ্ঠিত",
   "শহীদ মেহেদীর কবর জিয়ারত করলেন গাজীপুরের ডিসি",
   "মিরপুরে নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে প্রাইভেটকার, নিহত ১ - MZamin",
   "২৮০০ কোটি টাকার বেক্সিমকো সুকুক পুনর্গঠনে বিএসইসির নীতিগত অনুমোদন - MZamin",
@@ -7483,7 +7486,8 @@
   "গাজীপুরে সড়ক দুর্ঘটনায় নিহতদের পরিবার পেল ১ কোটি ৯৫ লাখ, আহতরা ২১ লাখ টাকা",
   "উদ্ভাবনের মাধ্যমে দেশ ও জাতিকে এগিয়ে নিতে হবে : ডা. জুবাইদা রহমান",
   "স্বাস্থ্য ও ডিজিটাল খাতে বাংলাদেশকে ৩৭৮ মিলিয়ন ডলার দিচ্ছে বিশ্বব্যাংক",
-  "সুইজারল্যান্ডে হামের প্রাদুর্ভাব, কোয়ারেন্টাইনে ৭৩ জন - MZamin"
+  "সুইজারল্যান্ডে হামের প্রাদুর্ভাব, কোয়ারেন্টাইনে ৭৩ জন - MZamin",
+  "সিলেট সীমান্তে ৪৬ লাখ টাকা মূল্যের চোরাই পণ্য জব্দ করেছে বিজিবি"
  ],
  "seeded": [
   "dailysangram",
