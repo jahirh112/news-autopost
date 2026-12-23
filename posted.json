@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67490",
-  "https://dailysangram.com/bangladesh/country-news/UauAqQleirWvwpgU/",
-  "https://dailysangram.com/bangladesh/country-news/4btCdVBtjTw1RgiB/",
   "https://www.mzamin.com/article/67491",
   "https://www.mzamin.com/article/67492",
   "https://dailysangram.com/bangladesh/national/WAWgwV2TvlCVw2cy/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/73031",
   "https://www.mzamin.com/article/73035",
   "https://dailysangram.com/bangladesh/politics/YVbT6zQbs6MzO8FU/",
-  "https://dailysangram.com/bangladesh/education-campus/GlyRNZlWU3Or42zk/"
+  "https://dailysangram.com/bangladesh/education-campus/GlyRNZlWU3Or42zk/",
+  "https://www.mzamin.com/article/73037",
+  "https://www.mzamin.com/article/73038",
+  "https://www.mzamin.com/article/73036"
  ],
  "posts": [
   {
@@ -7205,12 +7205,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/GlyRNZlWU3Or42zk/",
    "time": "2026-12-23T14:41:13.145590+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73037",
+   "time": "2026-12-23T14:50:46.652731+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73038",
+   "time": "2026-12-23T14:51:01.870780+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73036",
+   "time": "2026-12-23T14:51:24.425932+00:00"
   }
  ],
  "titles": [
-  "ঢাকায় সার্ক শীর্ষ সম্মেলনের আয়োজন নিয়ে কূটনৈতিক তৎপরতা জোরদার",
-  "আল্লামা সাঈদীর পক্ষে সাক্ষ্য দেওয়ায় ভাতা বন্ধ বীর মুক্তিযোদ্ধা খসরুল আলমের",
-  "বিদেশী গোয়েন্দা সম্পৃক্ততা সাবেক সেনা কর্মকর্তা মোয়াজ্জেম রিমান্ডে",
   "২৪ ডিসেম্বর থেকে ৫দিন ব্যাপী রিহ্যাব ফেয়ার শুরু",
   "বেনাপোল ও দর্শনা সীমান্তে নিñিদ্র নিরাপত্তাবেষ্টনী",
   "ভিয়েতনামের কারাগারে শতাধিক বাংলাদেশী",
@@ -7507,7 +7516,10 @@
   "পোশাকশ্রমিকদের বেতন দিতে বিশেষ ঋণ দেবে ব্যাংক",
   "সন্ত্রাসী অর্থায়নের অভিযোগে মালয়েশিয়ায় সাত রোহিঙ্গার বিরুদ্ধে অভিযোগ গঠন - MZamin",
   "ইসরাইলের অংশগ্রহণের প্রতিবাদে ২০২৭ ইউরোভিশন বয়কট স্পেনের - MZamin",
-  "বিরল স্নায়ুরোগে জবি শিক্ষার্থী সামিয়ার মৃত্যু"
+  "বিরল স্নায়ুরোগে জবি শিক্ষার্থী সামিয়ার মৃত্যু",
+  "নড়াইলে মাছের ঘেরে বিদ্যুৎস্পৃষ্টে ২ জনের মৃত্যু - MZamin",
+  "আফগানিস্তানে পাকিস্তানের বিমান হামলা, নিহত অন্তত ১২ - MZamin",
+  "কক্সবাজার প্রেসক্লাব মাহবুব সভাপতি, বাহারী সাধারণ সম্পাদক - MZamin"
  ],
  "seeded": [
   "dailysangram",
