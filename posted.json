@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67468",
-  "https://www.mzamin.com/article/67470",
   "https://www.mzamin.com/article/67469",
   "https://www.mzamin.com/article/67471",
   "https://dailysangram.com/bangladesh/accidents/BHD3fgebwwXwqizR/",
@@ -2999,29 +2997,11 @@
   "https://www.mzamin.com/article/72998",
   "https://dailysangram.com/bangladesh/education-campus/1ZnKcr4zX1T5SWtM/",
   "https://dailysangram.com/bangladesh/education-campus/lM2JH6Ke5BuuTIBN/",
-  "https://www.mzamin.com/article/72999"
+  "https://www.mzamin.com/article/72999",
+  "https://dailysangram.com/bangladesh/country-news/lsNQDTMs5Rnos00d/",
+  "https://www.mzamin.com/article/73000"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70671",
-   "time": "2026-12-16T11:30:42.204317+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/europe/6YtWa0SR1BFG/",
-   "time": "2026-12-16T11:30:54.706889+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/eF9xVTM6QKsr/",
-   "time": "2026-12-16T11:31:09.548533+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/HLhs674uhDHa9OWO/",
-   "time": "2026-12-16T11:40:40.803303+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70673",
-   "time": "2026-12-16T11:40:58.165085+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/europe/dnyJC5pDjitH/",
    "time": "2026-12-16T11:41:10.193609+00:00"
@@ -7361,11 +7341,17 @@
   {
    "url": "https://www.mzamin.com/article/72999",
    "time": "2026-12-23T11:20:53.247955+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/lsNQDTMs5Rnos00d/",
+   "time": "2026-12-23T11:40:45.318213+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73000",
+   "time": "2026-12-23T11:40:56.101903+00:00"
   }
  ],
  "titles": [
-  "জিয়াউল আহসানের জমি-ফ্ল্যাট ও ব্যাংক হিসাব অবরুদ্ধ",
-  "দিঘলিয়ায় জামায়াত কার্যালয়ে অগ্নিসংযোগের প্রতিবাদে স্মারকলিপি পেশ",
   "গ্রামীণফোন একাডেমির সঙ্গে জাতীয় বিশ্ববিদ্যালয়ের চুক্তি স্বাক্ষর",
   "রিহ্যাবের পাঁচ দিনব্যাপী আবাসন মেলা শুরু ২৪ ডিসেম্বর - MZamin",
   "পাঁচটি প্রতিষ্ঠানের ৫ পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ - MZamin",
@@ -7663,7 +7649,9 @@
   "ভারতে বসে সন্ত্রাসীদের লেলিয়ে দেয়া ও গোপালগঞ্জের সহিংসতা ‘এক ধরনের মানবতাবিরোধী অপরাধ’: চিফ প্রসিকিউটর - MZamin",
   "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে স্প্রিং ২০২৭ থেকে পুনরায় ভর্তি শুরু",
   "তা’লীমুল কুরআন ফাউন্ডেশনের প্যানেল উস্তায ক্বারী নুরুল আমিনের ইন্তেকাল",
-  "বাড়লো সময়, দোকানপাট খোলা থাকবে ১০টা পর্যন্ত - MZamin"
+  "বাড়লো সময়, দোকানপাট খোলা থাকবে ১০টা পর্যন্ত - MZamin",
+  "কুমারখালীর মুন্নির মেডিকেলে ভর্তির সাফল্যে তাঁর বাসায় গিয়ে শুভেচ্ছা জানালেন এমপি আফজাল",
+  "টিম বাসে গম্ভীরের গোপন ভিডিও ধারণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
