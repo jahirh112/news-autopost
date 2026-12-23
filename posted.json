@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67456",
   "https://www.mzamin.com/article/67457",
   "https://dailysangram.com/bangladesh/country-news/yCU9v08J3zKO/",
   "https://dailysangram.com/bangladesh/country-news/QkIajoCopql9/",
@@ -2999,33 +2998,10 @@
   "https://www.mzamin.com/article/72989",
   "https://www.mzamin.com/article/72988",
   "https://www.mzamin.com/article/72990",
-  "https://www.mzamin.com/article/72991"
+  "https://www.mzamin.com/article/72991",
+  "https://dailysangram.com/economy/international-business/DpQJJMTvmkituiz0/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/asia/south-asia/DgYrWNdrHkZH/",
-   "time": "2026-12-16T09:40:39.584755+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/asia/south-asia/pbRM0zNR1v3E/",
-   "time": "2026-12-16T09:40:52.452463+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/aJQKq0DsAq4U/",
-   "time": "2026-12-16T09:41:03.748746+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/WG5Yxu4XpsEi/",
-   "time": "2026-12-16T09:41:15.682800+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/stock-market/bSPzmjikYc79/",
-   "time": "2026-12-16T09:41:27.064117+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/ORIeZ8N64COz/",
-   "time": "2026-12-16T09:50:46.262847+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/asia/middle-east/g6DY4awbsn5Q/",
    "time": "2026-12-16T09:51:00.536971+00:00"
@@ -7405,10 +7381,13 @@
   {
    "url": "https://www.mzamin.com/article/72991",
    "time": "2026-12-23T09:38:43.343056+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/international-business/DpQJJMTvmkituiz0/",
+   "time": "2026-12-23T09:50:43.920175+00:00"
   }
  ],
  "titles": [
-  "২০২৭ সালে শিক্ষাপ্রতিষ্ঠানে ছুটি ৭১ দিন - MZamin",
   "ঢাকায় ৩টি রুটে মনোরেল চালু করতে কাজ শুরু করার নিদের্শ প্রধানমন্ত্রীর - MZamin",
   "বিইউপির ‘অ্যাডভেন্ট এইচআর ৫.০’-এর চূড়ান্ত পর্ব ও পুরস্কার বিতরণী অনুষ্ঠিত - MZamin",
   "ক্ষুদে বিজ্ঞানীদের উদ্ভাবন স্বনির্ভর বাংলাদেশ গড়ার অন্যতম ভিত্তি: রশিদুজ্জামান মিল্লাত - MZamin",
@@ -7707,7 +7686,8 @@
   "ঋণ পরিশোধে ব্যর্থ, নিলামে অনন্ত-বর্ষা’র জমি-কারখানা - MZamin",
   "ঢাকায় ই-রিকশার ভাড়া নির্ধারণ করল সরকার - MZamin",
   "জাজিরায় ট্রাকে করে বালু ফেলে শরীয়তপুর-ঢাকা মহাসড়ক অবরোধ - MZamin",
-  "খুলনায় নাশকতার হাত থেকে রক্ষা পেল দুটি ট্রেন, সন্দেহভাজন আটক - MZamin"
+  "খুলনায় নাশকতার হাত থেকে রক্ষা পেল দুটি ট্রেন, সন্দেহভাজন আটক - MZamin",
+  "বিশ্ববাজারে কমল জ্বালানি তেলের দাম"
  ],
  "seeded": [
   "dailysangram",
