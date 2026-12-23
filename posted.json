@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/OVFQUmIxj1GN/",
-  "https://www.mzamin.com/article/67464",
-  "https://www.mzamin.com/article/67463",
   "https://www.mzamin.com/article/67465",
   "https://www.mzamin.com/article/67466",
   "https://www.mzamin.com/article/67467",
@@ -2999,25 +2996,12 @@
   "https://www.mzamin.com/article/72995",
   "https://dailysangram.com/economy/banking-insurance/wWmvVx8p9XnzIJ6t/",
   "https://dailysangram.com/bangladesh/crime/QBhizgbCK6Y9uay4/",
-  "https://dailysangram.com/bangladesh/education-campus/TwjTTSm8QgAqfweg/"
+  "https://dailysangram.com/bangladesh/education-campus/TwjTTSm8QgAqfweg/",
+  "https://www.mzamin.com/article/72996",
+  "https://www.mzamin.com/article/72997",
+  "https://www.mzamin.com/article/72998"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70668",
-   "time": "2026-12-16T10:50:38.260009+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/europe/xHG28B9eXK0P/",
-   "time": "2026-12-16T10:50:57.274050+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/DSoZcZwFfuSe/",
-   "time": "2026-12-16T11:01:03.187026+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70669",
-   "time": "2026-12-16T11:01:19.061062+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/europe/EtzEmxQoidGm/",
    "time": "2026-12-16T11:11:01.812556+00:00"
@@ -7381,11 +7365,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/TwjTTSm8QgAqfweg/",
    "time": "2026-12-23T10:40:59.684978+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72996",
+   "time": "2026-12-23T11:00:59.287190+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72997",
+   "time": "2026-12-23T11:01:24.955064+00:00"
   }
  ],
  "titles": [
-  "সাংবাদিক মোস্তফা মোঘল কে দেখতে হাসপাতালে জামায়াত নেতৃবৃন্দ",
-  "গজারিয়ায় মহাসড়কে গাছ ফেলে অবরোধের চেষ্টা",
   "দালালচক্র, যন্ত্রের অচলতা ও সিন্ডিকেটের বেড়াজালে পাইকগাছা স্বাস্থ্য কমপ্লেক্স",
   "জগন্নাথপুর পৌরসভা নির্বাচনে জামায়াতের মেয়র প্রার্থী কবীর উদ্দিন",
   "মাদারীপুরের পুলিশ সুপারকে বদলি, নতুন দায়িত্বে আব্দুর রউফ",
@@ -7683,7 +7673,9 @@
   "মহেশপুরে গৃহবধূর রহস্যজনক মৃত্যুর শোক সইতে না পেরে প্রাণ গেল দাদার",
   "পদে থেকে ক্রীড়া পুরস্কার নেবেন না আমিনুল হক - MZamin",
   "এস আলম সংশ্লিষ্ট ৬৬৩ ব্যাংক হিসাব খুলে দেওয়ার নির্দেশ",
-  "বিশ্ববিদ্যালয়গুলোকে মুক্তচিন্তা, মানবিকতা ও গবেষণার কেন্দ্র হতে হবে : রাষ্ট্রপতি"
+  "বিশ্ববিদ্যালয়গুলোকে মুক্তচিন্তা, মানবিকতা ও গবেষণার কেন্দ্র হতে হবে : রাষ্ট্রপতি",
+  "জীবন্ত নরকে পরিণত হয়েছে ইউক্রেনের যে শহর - MZamin",
+  "ভারতে বসে সন্ত্রাসীদের লেলিয়ে দেয়া ও গোপালগঞ্জের সহিংসতা ‘এক ধরনের মানবতাবিরোধী অপরাধ’: চিফ প্রসিকিউটর - MZamin"
  ],
  "seeded": [
   "dailysangram",
