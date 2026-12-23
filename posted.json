@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67432",
   "https://www.mzamin.com/article/67433",
   "https://www.mzamin.com/article/67434",
   "https://www.mzamin.com/article/67435",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/72961",
   "https://dailysangram.com/bangladesh/country-news/Wef9uPNNyuD2/",
   "https://www.mzamin.com/article/72960",
-  "https://www.mzamin.com/article/72962"
+  "https://www.mzamin.com/article/72962",
+  "https://www.mzamin.com/article/72963"
  ],
  "posts": [
   {
@@ -7469,10 +7469,13 @@
   {
    "url": "https://www.mzamin.com/article/72960",
    "time": "2026-12-23T05:21:17.950497+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72963",
+   "time": "2026-12-23T05:40:46.634870+00:00"
   }
  ],
  "titles": [
-  "এলএনজি টার্মিনালে রক্ষণাবেক্ষণ, ১৬ ঘণ্টা সারাদেশে কমতে পারে ‘গ্যাসের চাপ’ - MZamin",
   "বরাদ্দের টাকা থেকে খরচ শেষে ‘৩০ টাকা’ ফেরত দিলেন ঢাবি হল সংসদ নেতা",
   "নিউ ইয়র্কে বাংলাদেশি স্কুল সেফটি কর্মকর্তাদের মিলনমেলা - MZamin",
   "রেলপথ সুরক্ষায় নিশ্ছিদ্র নিরাপত্তা-ব্যবস্থা, মাঠে ৮১ প্লাটুন আনসার-ভিডিপি - MZamin",
@@ -7771,7 +7774,8 @@
   "সরকার আইনশৃঙ্খলা রক্ষায় সম্পূর্ণ ব্যর্থতার পরিচয় দিয়েছে: গোলাম পরওয়ার",
   "মাধবপুরে বাস-ট্রাক সংঘর্ষে নিহত ২ - MZamin",
   "পাইকগাছায় জোড়া খুনের মামলা হলেও ৫ দিনে মেলেনি ক্লু",
-  "শেখ হাসিনার গোপন অনুপ্রবেশ ভারত কি অনুমোদন করবে? - MZamin"
+  "শেখ হাসিনার গোপন অনুপ্রবেশ ভারত কি অনুমোদন করবে? - MZamin",
+  "চলমান রাজনৈতিক পরিস্থিতি নিয়ে কূটনৈতিকদের ব্রিফ করলেন হুমায়ুন কবির - MZamin"
  ],
  "seeded": [
   "dailysangram",
