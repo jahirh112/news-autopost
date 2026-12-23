@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67466",
-  "https://www.mzamin.com/article/67467",
   "https://www.mzamin.com/article/67468",
   "https://www.mzamin.com/article/67470",
   "https://www.mzamin.com/article/67469",
@@ -2999,25 +2997,11 @@
   "https://www.mzamin.com/article/72996",
   "https://www.mzamin.com/article/72997",
   "https://www.mzamin.com/article/72998",
-  "https://dailysangram.com/bangladesh/education-campus/1ZnKcr4zX1T5SWtM/"
+  "https://dailysangram.com/bangladesh/education-campus/1ZnKcr4zX1T5SWtM/",
+  "https://dailysangram.com/bangladesh/education-campus/lM2JH6Ke5BuuTIBN/",
+  "https://www.mzamin.com/article/72999"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/europe/EtzEmxQoidGm/",
-   "time": "2026-12-16T11:11:01.812556+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/TTkWLr3jMfCAEIof/",
-   "time": "2026-12-16T11:11:13.452743+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/NJgZG97MfpMnEvLM/",
-   "time": "2026-12-16T11:20:39.980757+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/sbQm0DkW1KK4GTUF/",
-   "time": "2026-12-16T11:20:57.538813+00:00"
-  },
   {
    "url": "https://dailysangram.com/sports/football/E05fVQwSC0sw/",
    "time": "2026-12-16T11:21:09.919951+00:00"
@@ -7377,11 +7361,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/1ZnKcr4zX1T5SWtM/",
    "time": "2026-12-23T11:10:43.801911+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/lM2JH6Ke5BuuTIBN/",
+   "time": "2026-12-23T11:20:42.269637+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72999",
+   "time": "2026-12-23T11:20:53.247955+00:00"
   }
  ],
  "titles": [
-  "জগন্নাথপুর পৌরসভা নির্বাচনে জামায়াতের মেয়র প্রার্থী কবীর উদ্দিন",
-  "মাদারীপুরের পুলিশ সুপারকে বদলি, নতুন দায়িত্বে আব্দুর রউফ",
   "জিয়াউল আহসানের জমি-ফ্ল্যাট ও ব্যাংক হিসাব অবরুদ্ধ",
   "দিঘলিয়ায় জামায়াত কার্যালয়ে অগ্নিসংযোগের প্রতিবাদে স্মারকলিপি পেশ",
   "গ্রামীণফোন একাডেমির সঙ্গে জাতীয় বিশ্ববিদ্যালয়ের চুক্তি স্বাক্ষর",
@@ -7679,7 +7669,9 @@
   "বিশ্ববিদ্যালয়গুলোকে মুক্তচিন্তা, মানবিকতা ও গবেষণার কেন্দ্র হতে হবে : রাষ্ট্রপতি",
   "জীবন্ত নরকে পরিণত হয়েছে ইউক্রেনের যে শহর - MZamin",
   "ভারতে বসে সন্ত্রাসীদের লেলিয়ে দেয়া ও গোপালগঞ্জের সহিংসতা ‘এক ধরনের মানবতাবিরোধী অপরাধ’: চিফ প্রসিকিউটর - MZamin",
-  "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে স্প্রিং ২০২৭ থেকে পুনরায় ভর্তি শুরু"
+  "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে স্প্রিং ২০২৭ থেকে পুনরায় ভর্তি শুরু",
+  "তা’লীমুল কুরআন ফাউন্ডেশনের প্যানেল উস্তায ক্বারী নুরুল আমিনের ইন্তেকাল",
+  "বাড়লো সময়, দোকানপাট খোলা থাকবে ১০টা পর্যন্ত - MZamin"
  ],
  "seeded": [
   "dailysangram",
