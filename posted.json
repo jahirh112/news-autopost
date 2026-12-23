@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67445",
   "https://www.mzamin.com/article/67446",
   "https://www.mzamin.com/article/67447",
   "https://www.mzamin.com/article/67450",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72975",
   "https://www.mzamin.com/article/72973",
   "https://www.mzamin.com/article/72972",
-  "https://www.mzamin.com/article/72974"
+  "https://www.mzamin.com/article/72974",
+  "https://dailysangram.com/bangladesh/country-news/VCkYei6XaJsW/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/sports/cricket/QlOUvdoLTLAb/",
-   "time": "2026-12-16T07:00:50.719410+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/UPrk79kVd02c/",
    "time": "2026-12-16T07:10:41.801033+00:00"
@@ -7453,10 +7449,13 @@
   {
    "url": "https://www.mzamin.com/article/72972",
    "time": "2026-12-23T06:50:53.514353+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/VCkYei6XaJsW/",
+   "time": "2026-12-23T07:01:02.654756+00:00"
   }
  ],
  "titles": [
-  "মঞ্চনাটকের সংলাপে ধর্মীয় অনুভূতিতে আঘাতের অভিযোগ, নাট্যশিল্পী গ্রেপ্তার - MZamin",
   "নিউজিল্যান্ডে ফের বড় ব্যবধানে হার বাংলাদেশের মেয়েদের - MZamin",
   "টেনশন গেম - MZamin",
   "২৯ ডিসেম্বর থেকে ২ কোটি ২৭ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানো হবে - MZamin",
@@ -7755,7 +7754,8 @@
   "জাতীয় নিরাপত্তার প্রশ্নে কোনো আপস নয় : প্রধানমন্ত্রী - MZamin",
   "ইরান যুদ্ধ নিয়ে সাক্ষ্য দিতে মার্কিন সিনেটে তলব পেন্টাগন প্রধানকে - MZamin",
   "গোপালগঞ্জের ১১ কলেজের পরীক্ষা কেন্দ্র খুলনায় নির্ধারণ - MZamin",
-  "জাবির জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’ এ অগ্নিসংযোগ - MZamin"
+  "জাবির জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’ এ অগ্নিসংযোগ - MZamin",
+  "পদ্মা সেতু দিয়ে মোংলা বন্দরের আমদানী-রফতানী পণ্যবাহী পরিবহন বন্ধ"
  ],
  "seeded": [
   "dailysangram",
