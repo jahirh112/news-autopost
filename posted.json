@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/3v7UcCrCi0Oy/",
-  "https://www.mzamin.com/article/67453",
-  "https://www.mzamin.com/article/67452",
   "https://www.mzamin.com/article/67454",
   "https://www.mzamin.com/article/67455",
   "https://www.mzamin.com/article/67456",
@@ -2999,17 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/dmk7JoXw9GOe/",
   "https://dailysangram.com/bangladesh/country-news/P6hrhDztkFmL/",
   "https://dailysangram.com/bangladesh/country-news/sFvzVN9SS7TL/",
-  "https://www.mzamin.com/article/72986"
+  "https://www.mzamin.com/article/72986",
+  "https://www.mzamin.com/article/72987",
+  "https://www.mzamin.com/article/72989",
+  "https://www.mzamin.com/article/72988"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/economy-interview/0FMl7tfD9dbY/",
-   "time": "2026-12-16T08:50:50.431495+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/asia/south-asia/LHd0G8RA0dmt/",
-   "time": "2026-12-16T09:00:49.228484+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/economy-interview/N9KJUP0avqGI/",
    "time": "2026-12-16T09:10:33.344016+00:00"
@@ -7433,12 +7425,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/sFvzVN9SS7TL/",
    "time": "2026-12-23T08:40:41.742043+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72987",
+   "time": "2026-12-23T09:00:43.814983+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72989",
+   "time": "2026-12-23T09:00:52.026262+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72988",
+   "time": "2026-12-23T09:01:01.761500+00:00"
   }
  ],
  "titles": [
-  "তলানিতে থাকা ইউনাইটেডের সামনে কী অপেক্ষা করছে - MZamin",
-  "জামায়াত এমপি শাহজাহান চৌধুরীর রুকন পদ বাতিল - MZamin",
-  "হাম উপসর্গে ২৪ ঘন্টায় ৬ জনের মৃত্যু",
   "ফেরত এলো চুরি হওয়া ৯২.৫৪ কোটি রুপি, নিরাপত্তা নিয়ে উদ্বেগ - MZamin",
   "পিএসএলে বিদেশিদের জন্য কাঁড়ি কাঁড়ি টাকা ঢালায় ক্ষুব্ধ হাফিজ - MZamin",
   "২০২৭ সালে শিক্ষাপ্রতিষ্ঠানে ছুটি ৭১ দিন - MZamin",
@@ -7735,7 +7736,10 @@
   "ঝুট-সিন্ডিকেট নির্মূল, নির্ধারিত ডিপো চালু ও জড়িতদের গ্রেপ্তারের আহ্বান জাতীয় যুবশক্তির",
   "ঝুট ব্যবসার দ্বন্দ্বে গুলিতে ১ জন নিহতের পর বিএনপির দুই নেতার বিরুদ্ধে সাংগঠনিক ব্যবস্থা",
   "বাগাতিপাড়ায় জাতীয় ভিটামিন-এ প্লাস ক্যাম্পেইন অবহিতকরণ ও পরিকল্পনা সভা",
-  "ঝিনাইদহ কলেজের সামনে মিলল ককটেল সদৃশ দুটি বস্তু উদ্ধার, উদ্ধার করল পুলিশ"
+  "ঝিনাইদহ কলেজের সামনে মিলল ককটেল সদৃশ দুটি বস্তু উদ্ধার, উদ্ধার করল পুলিশ",
+  "হাসিনাকে বাংলাদেশ সীমান্তে প্রবেশ আটকে দেয়ার খবর নাকচ করল ভারত - MZamin",
+  "ঋণ পরিশোধে ব্যর্থ, নিলামে অনন্ত-বর্ষা’র জমি-কারখানা - MZamin",
+  "ঢাকায় ই-রিকশার ভাড়া নির্ধারণ করল সরকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
