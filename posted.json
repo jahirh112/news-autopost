@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67421",
   "https://www.mzamin.com/article/67426",
   "https://www.mzamin.com/article/67427",
   "https://dailysangram.com/bangladesh/national/2m0rJRRcEB9G/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/72943",
   "https://www.mzamin.com/article/72941",
   "https://www.mzamin.com/article/72946",
-  "https://www.mzamin.com/article/72947"
+  "https://www.mzamin.com/article/72947",
+  "https://www.mzamin.com/article/72948"
  ],
  "posts": [
   {
@@ -7461,10 +7461,13 @@
   {
    "url": "https://www.mzamin.com/article/72947",
    "time": "2026-12-23T03:10:50.991180+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72948",
+   "time": "2026-12-23T03:20:35.357339+00:00"
   }
  ],
  "titles": [
-  "খুলনায় ১৩ বিএনপির নেতাকর্মী হত্যার শিকার",
   "বৈরুতে হিজবুল্লাহর বিশাল সমাবেশে গুলিতে নিহত ১ - MZamin",
   "ঝিনাইদহে ত্রাণের মাংস সরানোর অভিযোগ, এমপির হস্তক্ষেপে উদ্ধার",
   "ব্যারিকেডে অবরুদ্ধ গোপালগঞ্জ, স্থবির জনজীবন - MZamin",
@@ -7763,7 +7766,8 @@
   "কুমিল্লায় টহল পুলিশের ওপর নিষিদ্ধ ছাত্রলীগের হামলা, আহত ৩ - MZamin",
   "হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন? - MZamin",
   "সিলেটে মন্ত্রী আরিফুল হকের বাসার সামনে ককটেল বিস্ফোরণ - MZamin",
-  "৩১ ডিসেম্বর শেষ হচ্ছে বিশেষ ‘মেতিয়ে আঁ তঁসিওঁ’ সুবিধা, এরপর কী হবে বাংলাদেশি শ্রমিকদের? - MZamin"
+  "৩১ ডিসেম্বর শেষ হচ্ছে বিশেষ ‘মেতিয়ে আঁ তঁসিওঁ’ সুবিধা, এরপর কী হবে বাংলাদেশি শ্রমিকদের? - MZamin",
+  "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন? - MZamin"
  ],
  "seeded": [
   "dailysangram",
