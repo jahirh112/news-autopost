@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/KlO4sV2mJ9xE/",
   "https://dailysangram.com/bangladesh/politics/79TyYNYYWNVB/",
   "https://dailysangram.com/bangladesh/3v7UcCrCi0Oy/",
   "https://www.mzamin.com/article/67453",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/kXLMiPtpVJai/",
   "https://dailysangram.com/bangladesh/country-news/MOpLyMAlhOdI/",
   "https://dailysangram.com/bangladesh/country-news/dmk7JoXw9GOe/",
-  "https://dailysangram.com/bangladesh/country-news/P6hrhDztkFmL/"
+  "https://dailysangram.com/bangladesh/country-news/P6hrhDztkFmL/",
+  "https://dailysangram.com/bangladesh/country-news/sFvzVN9SS7TL/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70658",
-   "time": "2026-12-16T08:40:38.982872+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70660",
    "time": "2026-12-16T08:40:50.726556+00:00"
@@ -7445,10 +7441,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/P6hrhDztkFmL/",
    "time": "2026-12-23T08:31:17.678781+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/sFvzVN9SS7TL/",
+   "time": "2026-12-23T08:40:41.742043+00:00"
   }
  ],
  "titles": [
-  "দেশে গৃহযুদ্ধ সৃষ্টির লক্ষ্যে প্রতিবেশী রাষ্ট্রের তৎপরতা আশঙ্কাজনক: স্পিকার - MZamin",
   "তলানিতে থাকা ইউনাইটেডের সামনে কী অপেক্ষা করছে - MZamin",
   "জামায়াত এমপি শাহজাহান চৌধুরীর রুকন পদ বাতিল - MZamin",
   "হাম উপসর্গে ২৪ ঘন্টায় ৬ জনের মৃত্যু",
@@ -7747,7 +7746,8 @@
   "আমিরাতে বন্ধুদের সঙ্গে ২৫ হাজার দিরহাম জিতলেন বাংলাদেশি প্রবাসী কাওসার - MZamin",
   "ঝুট-সিন্ডিকেট নির্মূল, নির্ধারিত ডিপো চালু ও জড়িতদের গ্রেপ্তারের আহ্বান জাতীয় যুবশক্তির",
   "ঝুট ব্যবসার দ্বন্দ্বে গুলিতে ১ জন নিহতের পর বিএনপির দুই নেতার বিরুদ্ধে সাংগঠনিক ব্যবস্থা",
-  "বাগাতিপাড়ায় জাতীয় ভিটামিন-এ প্লাস ক্যাম্পেইন অবহিতকরণ ও পরিকল্পনা সভা"
+  "বাগাতিপাড়ায় জাতীয় ভিটামিন-এ প্লাস ক্যাম্পেইন অবহিতকরণ ও পরিকল্পনা সভা",
+  "ঝিনাইদহ কলেজের সামনে মিলল ককটেল সদৃশ দুটি বস্তু উদ্ধার, উদ্ধার করল পুলিশ"
  ],
  "seeded": [
   "dailysangram",
