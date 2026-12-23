@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67433",
-  "https://www.mzamin.com/article/67434",
-  "https://www.mzamin.com/article/67435",
   "https://www.mzamin.com/article/67437",
   "https://www.mzamin.com/article/67436",
   "https://www.mzamin.com/article/67438",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/bangladesh/country-news/Wef9uPNNyuD2/",
   "https://www.mzamin.com/article/72960",
   "https://www.mzamin.com/article/72962",
-  "https://www.mzamin.com/article/72963"
+  "https://www.mzamin.com/article/72963",
+  "https://www.mzamin.com/article/72965",
+  "https://www.mzamin.com/article/72964",
+  "https://dailysangram.com/bangladesh/politics/1j2XL9dBir2w/"
  ],
  "posts": [
   {
@@ -7473,11 +7473,17 @@
   {
    "url": "https://www.mzamin.com/article/72963",
    "time": "2026-12-23T05:40:46.634870+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72965",
+   "time": "2026-12-23T05:50:46.084974+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72964",
+   "time": "2026-12-23T05:50:54.266912+00:00"
   }
  ],
  "titles": [
-  "বরাদ্দের টাকা থেকে খরচ শেষে ‘৩০ টাকা’ ফেরত দিলেন ঢাবি হল সংসদ নেতা",
-  "নিউ ইয়র্কে বাংলাদেশি স্কুল সেফটি কর্মকর্তাদের মিলনমেলা - MZamin",
   "রেলপথ সুরক্ষায় নিশ্ছিদ্র নিরাপত্তা-ব্যবস্থা, মাঠে ৮১ প্লাটুন আনসার-ভিডিপি - MZamin",
   "নতুন কর্মসংস্থানের সুযোগ সৃষ্টিতে উৎসাহিত করার লক্ষ্যে দেশে বিশ্ববিদ্যালয়ভিত্তিক স্টার্ট-আপ ইকোসিস্টেম গড়ে তোলার আহ্বান বিশিষ্টজনদের - MZamin",
   "রিমান্ডে দুই আসামির দেওয়া তথ্যে নদীতে মিলল বিএনপি নেতার লাশ - MZamin",
@@ -7775,7 +7781,9 @@
   "মাধবপুরে বাস-ট্রাক সংঘর্ষে নিহত ২ - MZamin",
   "পাইকগাছায় জোড়া খুনের মামলা হলেও ৫ দিনে মেলেনি ক্লু",
   "শেখ হাসিনার গোপন অনুপ্রবেশ ভারত কি অনুমোদন করবে? - MZamin",
-  "চলমান রাজনৈতিক পরিস্থিতি নিয়ে কূটনৈতিকদের ব্রিফ করলেন হুমায়ুন কবির - MZamin"
+  "চলমান রাজনৈতিক পরিস্থিতি নিয়ে কূটনৈতিকদের ব্রিফ করলেন হুমায়ুন কবির - MZamin",
+  "মাকে বালিশচাপা দিয়ে হত্যার অভিযোগ, ছেলে আটক - MZamin",
+  "সিলেটে রেলের বগিতে আগুন - MZamin"
  ],
  "seeded": [
   "dailysangram",
