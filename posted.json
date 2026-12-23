@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67477",
   "https://dailysangram.com/bangladesh/education-campus/AAC3YcLnXKk6bhgp/",
   "https://dailysangram.com/bangladesh/health/AIZ4EZVAtZajWgCg/",
   "https://www.mzamin.com/article/67478",
@@ -2999,33 +2998,10 @@
   "https://www.mzamin.com/article/73003",
   "https://dailysangram.com/bangladesh/country-news/QLRy3VeYzhEESb7w/",
   "https://www.mzamin.com/article/73008",
-  "https://www.mzamin.com/article/73009"
+  "https://www.mzamin.com/article/73009",
+  "https://dailysangram.com/bangladesh/national/MhOZtaVm0Y7dTOCh/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/SoRsoOBZfKKm5lWP/",
-   "time": "2026-12-16T12:40:46.250502+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/YKPXPaqjMaSRFZEL/",
-   "time": "2026-12-16T12:40:58.478973+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/oJhWPRvH9Fezobqx/",
-   "time": "2026-12-16T12:41:12.891556+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/v03le6YWcyFF2v8b/",
-   "time": "2026-12-16T12:41:26.606171+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/international-business/eRvZbQEPbJZz/",
-   "time": "2026-12-16T12:41:48.385345+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/accidents/kIj8dudrN7uROkNR/",
-   "time": "2026-12-16T12:50:44.480203+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/tVe2wOXzmrvZougo/",
    "time": "2026-12-16T12:51:00.255810+00:00"
@@ -7213,10 +7189,13 @@
   {
    "url": "https://www.mzamin.com/article/73009",
    "time": "2026-12-23T12:40:40.492026+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/MhOZtaVm0Y7dTOCh/",
+   "time": "2026-12-23T12:50:43.349320+00:00"
   }
  ],
  "titles": [
-  "সাইবার হামলার ঝুঁকি, নিরাপত্তা জোরদারের নির্দেশ - MZamin",
   "কর্ণফুলীতে ‘উদ্যোগ’ কর্মসূচির প্রচারমূলক কর্মশালা - MZamin",
   "নীরব ঘাতক ওরাল ক্যান্সার বা মুখগহ্বরের ক্যান্সার - MZamin",
   "ডিএমপির ১০ পুলিশ কর্মকর্তাকে বদলি - MZamin",
@@ -7515,7 +7494,8 @@
   "এমইউজের সাবেক নির্বাহী সদস্য খলিলুর রহমান সুমন ব্রেন স্ট্রোকে আক্রান্ত",
   "বিদেশে বসে দেশকে অস্থিতিশীল করার চেষ্টা চালানো হলেও সরকার সব ধরনের সতর্কতামূলক ব্যবস্থা নিয়েছে: তথ্যমন্ত্রী - MZamin",
   "ইউপি নির্বাচন: খুলনায় বিএনপি ও জামায়াতের প্রার্থী চূড়ান্ত, কাল মনোনয়নপত্র দাখিল",
-  "আইজেনকোটের সঙ্গে প্রথম বৈঠকের পর যা জানালেন ট্রাম্প - MZamin"
+  "আইজেনকোটের সঙ্গে প্রথম বৈঠকের পর যা জানালেন ট্রাম্প - MZamin",
+  "বাংলাদেশি পরিচয়ে সবাইকে ঐক্যবদ্ধ থাকার আহ্বান প্রধানমন্ত্রীর"
  ],
  "seeded": [
   "dailysangram",
