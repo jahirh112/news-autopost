@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/SgFfVW7eM4Ix/",
-  "https://dailysangram.com/bangladesh/country-news/rjQLFBh74EEL/",
-  "https://dailysangram.com/bangladesh/country-news/3jdS3l2kI2Hx/",
   "https://www.mzamin.com/article/67451",
   "https://dailysangram.com/bangladesh/country-news/OX1B3BSrt7DY/",
   "https://dailysangram.com/bangladesh/country-news/lSdegRrW0y1h/",
@@ -2999,17 +2996,12 @@
   "https://www.mzamin.com/article/72977",
   "https://www.mzamin.com/article/72978",
   "https://dailysangram.com/bangladesh/education-campus/IVGZ67lm2oCV/",
-  "https://www.mzamin.com/article/72979"
+  "https://www.mzamin.com/article/72979",
+  "https://www.mzamin.com/article/72980",
+  "https://www.mzamin.com/article/72981",
+  "https://www.mzamin.com/article/72982"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/sports/Bo1inPggjAEA/",
-   "time": "2026-12-16T07:50:46.805669+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/1Fn3qxIGuUsn/",
-   "time": "2026-12-16T07:50:58.030895+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70655",
    "time": "2026-12-16T08:00:58.022821+00:00"
@@ -7441,12 +7433,21 @@
   {
    "url": "https://www.mzamin.com/article/72979",
    "time": "2026-12-23T07:40:48.878349+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72980",
+   "time": "2026-12-23T07:50:39.239339+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72981",
+   "time": "2026-12-23T07:50:48.282890+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72982",
+   "time": "2026-12-23T07:50:57.247538+00:00"
   }
  ],
  "titles": [
-  "এক এনআইডির বিপরীতে সর্বোচ্চ ৫ সিম, সিদ্ধান্ত চূড়ান্ত",
-  "দীর্ঘায়ু লাভের ৮ গোপন সূত্র জানালেন শীর্ষ চিকিৎসক - MZamin",
-  "মাহিয়া মাহি ৫ দিনের রিমান্ডে",
   "শিক্ষাব্যবস্থার নিয়ন্ত্রণ নিতে রাজনীতিকরণের পথ নিয়েছে সরকারগুলো - MZamin",
   "কেডিএ চেয়ারম্যানের সাথে ড্যাবের শুভেচ্ছা বিনিময়",
   "সুন্দরবনে বন বিভাগের অভিযানে আটটি হরিণ ধরার ফাঁদ উদ্ধার",
@@ -7743,7 +7744,10 @@
   "হলিউডের বক্স অফিস আয় ১০০০ কোটি ডলার ছাড়াল - MZamin",
   "জামায়াত কি কিং মেকার - MZamin",
   "প্রথম সারির প্রার্থীদের বাদ, ঢাবিতে শিক্ষক নিয়োগের সুপারিশ পেলেন ছাত্রদল নেতা",
-  "জ্যোতিদের ব্যর্থতার বৃত্ত, হোয়াইটওয়াশ বাংলাদেশ - MZamin"
+  "জ্যোতিদের ব্যর্থতার বৃত্ত, হোয়াইটওয়াশ বাংলাদেশ - MZamin",
+  "আমরা সত্যিকার অর্থেই একটি মানবিক দেশ গড়ে তুলতে চাই: ক্রীড়া প্রতিমন্ত্রী - MZamin",
+  "ম্যারাডোনার মৃত্যুতে বড় রায়, কারাদণ্ড পেলেন যারা - MZamin",
+  "বিদেশ থেকে উসকানি–নাশকতার নির্দেশনা দিচ্ছেন আওয়ামী লীগের পলাতক নেতারা - MZamin"
  ],
  "seeded": [
   "dailysangram",
