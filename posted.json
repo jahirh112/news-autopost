@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/e8QkHws9NV0B/",
-  "https://dailysangram.com/bangladesh/education-campus/MVWcNeZkOs4w/",
   "https://dailysangram.com/bangladesh/18y0eJd3EoQ6/",
   "https://dailysangram.com/bangladesh/politics/zlBqairu8wTR/",
   "https://dailysangram.com/bangladesh/politics/nU0YUGCs8OkE/",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/72953",
   "https://www.mzamin.com/article/72956",
   "https://www.mzamin.com/article/72955",
-  "https://www.mzamin.com/article/72957"
+  "https://www.mzamin.com/article/72957",
+  "https://www.mzamin.com/article/72958",
+  "https://www.mzamin.com/article/72959"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70634",
-   "time": "2026-12-16T04:31:02.068009+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70636",
-   "time": "2026-12-16T04:40:32.466937+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/NokLsPOp7i4k/",
    "time": "2026-12-16T05:00:52.101918+00:00"
@@ -7473,11 +7465,17 @@
   {
    "url": "https://www.mzamin.com/article/72957",
    "time": "2026-12-23T04:20:57.389534+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72958",
+   "time": "2026-12-23T04:40:36.869938+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72959",
+   "time": "2026-12-23T04:40:48.866662+00:00"
   }
  ],
  "titles": [
-  "বরগুনা থেকে ঢাকাগামী বাস চলাচল বন্ধ, ভোগান্তিতে যাত্রীরা - MZamin",
-  "মেডিকেলের শীর্ষ তিনের দুজনই মেয়ে",
   "সাইবার ঝুঁকিতে মালয়েশিয়ায় ব্যাংক লেনদেন সীমিত",
   "একই মেডিকেলে ভর্তির সুযোগ পেলেন যমজ বোন",
   "বরিশাল থেকে টানা তৃতীয় দিনের মতো ছাড়েনি কোনো দূরপাল্লার বাস - MZamin",
@@ -7775,7 +7773,9 @@
   "অস্কারজয়ী হলিউড কিংবদন্তি ক্লিন্ট ইস্টউডের আর নেই - MZamin",
   "গভীর রাতে বেনাপোল দিয়ে ভারত থেকে ১২ ঘোড়া আমদানি - MZamin",
   "লাইফ সাপোর্টে রফিকুল ইসলাম মিয়া - MZamin",
-  "হাসপাতালে জিমি লাই, মুক্তির আহ্বান বৃটেনের - MZamin"
+  "হাসপাতালে জিমি লাই, মুক্তির আহ্বান বৃটেনের - MZamin",
+  "ভারত-আফগানিস্তানের ‘সন্ত্রাসী যোগসাজশ’, সামরিক পদক্ষেপের হুঁশিয়ারি পাকিস্তানের - MZamin",
+  "রাস্তায় বালির বস্তা ফেলে অবরোধ, লাগানো হয়েছে কলাগাছ, চতুর্থ দিনেও বন্ধ দূরপাল্লার বাস - MZamin"
  ],
  "seeded": [
   "dailysangram",
