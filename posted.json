@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67454",
   "https://www.mzamin.com/article/67455",
   "https://www.mzamin.com/article/67456",
   "https://www.mzamin.com/article/67457",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/72986",
   "https://www.mzamin.com/article/72987",
   "https://www.mzamin.com/article/72989",
-  "https://www.mzamin.com/article/72988"
+  "https://www.mzamin.com/article/72988",
+  "https://www.mzamin.com/article/72990"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/economy-interview/N9KJUP0avqGI/",
-   "time": "2026-12-16T09:10:33.344016+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70661",
    "time": "2026-12-16T09:20:35.138794+00:00"
@@ -7437,10 +7433,13 @@
   {
    "url": "https://www.mzamin.com/article/72988",
    "time": "2026-12-23T09:01:01.761500+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72990",
+   "time": "2026-12-23T09:11:02.521051+00:00"
   }
  ],
  "titles": [
-  "ফেরত এলো চুরি হওয়া ৯২.৫৪ কোটি রুপি, নিরাপত্তা নিয়ে উদ্বেগ - MZamin",
   "পিএসএলে বিদেশিদের জন্য কাঁড়ি কাঁড়ি টাকা ঢালায় ক্ষুব্ধ হাফিজ - MZamin",
   "২০২৭ সালে শিক্ষাপ্রতিষ্ঠানে ছুটি ৭১ দিন - MZamin",
   "ঢাকায় ৩টি রুটে মনোরেল চালু করতে কাজ শুরু করার নিদের্শ প্রধানমন্ত্রীর - MZamin",
@@ -7739,7 +7738,8 @@
   "ঝিনাইদহ কলেজের সামনে মিলল ককটেল সদৃশ দুটি বস্তু উদ্ধার, উদ্ধার করল পুলিশ",
   "হাসিনাকে বাংলাদেশ সীমান্তে প্রবেশ আটকে দেয়ার খবর নাকচ করল ভারত - MZamin",
   "ঋণ পরিশোধে ব্যর্থ, নিলামে অনন্ত-বর্ষা’র জমি-কারখানা - MZamin",
-  "ঢাকায় ই-রিকশার ভাড়া নির্ধারণ করল সরকার - MZamin"
+  "ঢাকায় ই-রিকশার ভাড়া নির্ধারণ করল সরকার - MZamin",
+  "জাজিরায় ট্রাকে করে বালু ফেলে শরীয়তপুর-ঢাকা মহাসড়ক অবরোধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
