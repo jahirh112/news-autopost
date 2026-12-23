@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67475",
-  "https://www.mzamin.com/article/67476",
   "https://dailysangram.com/bangladesh/court/LLwqQ5cGdRLBf3Ba/",
   "https://www.mzamin.com/article/67477",
   "https://dailysangram.com/bangladesh/education-campus/AAC3YcLnXKk6bhgp/",
@@ -2999,49 +2997,11 @@
   "https://www.mzamin.com/article/73002",
   "https://dailysangram.com/bangladesh/politics/ztU6b28VPpsLDnz0/",
   "https://dailysangram.com/bangladesh/country-news/KUHEMfwQURaZTDzi/",
-  "https://www.mzamin.com/article/73003"
+  "https://www.mzamin.com/article/73003",
+  "https://dailysangram.com/bangladesh/country-news/QLRy3VeYzhEESb7w/",
+  "https://www.mzamin.com/article/73008"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/olMZ8exWy4bbm0a0/",
-   "time": "2026-12-16T12:20:38.901135+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/4K09DnreOTkEYQqa/",
-   "time": "2026-12-16T12:20:59.561359+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/wj7IPa2FM2bKqqAX/",
-   "time": "2026-12-16T12:21:14.623625+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/africa/lVnlQCjVT6WO/",
-   "time": "2026-12-16T12:21:33.040413+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/africa/1CxoIdRlZ819/",
-   "time": "2026-12-16T12:21:44.212271+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/africa/vnTcriNDRphv/",
-   "time": "2026-12-16T12:22:04.921583+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/XYr94LWvUQYu/",
-   "time": "2026-12-16T12:22:20.910477+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/wpYKoqNMlpiv/",
-   "time": "2026-12-16T12:22:37.070349+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/environment/s1w5cBEe9yq1qkuI/",
-   "time": "2026-12-16T12:30:46.798724+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/8SXp0YLuB4Cq0Rds/",
-   "time": "2026-12-16T12:31:06.598264+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/xRhzkPtVrn0Lmxz3/",
    "time": "2026-12-16T12:31:18.436197+00:00"
@@ -7257,10 +7217,13 @@
   {
    "url": "https://www.mzamin.com/article/73003",
    "time": "2026-12-23T12:10:53.077705+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/QLRy3VeYzhEESb7w/",
+   "time": "2026-12-23T12:31:07.378939+00:00"
   }
  ],
  "titles": [
-  "নারীর অবৈতনিক কৃষিশ্রমের মূল্য বছরে ৮ লাখ ৬৩ হাজার কোটি টাকা: সিপিডি - MZamin",
   "গাজীপুর পুলিশ লাইন্স স্কুলের বার্ষিক পরীক্ষার ফল প্রকাশ, পুরস্কার বিতরণ",
   "সাইবার হামলার ঝুঁকি, নিরাপত্তা জোরদারের নির্দেশ - MZamin",
   "কর্ণফুলীতে ‘উদ্যোগ’ কর্মসূচির প্রচারমূলক কর্মশালা - MZamin",
@@ -7559,7 +7522,8 @@
   "নকলায় চেয়ারম্যান পদে মনোনয়ন জমা দিলেন সাংবাদিক রেজাউল হাসান সাফিত, চাইলেন ইউনিয়নবাসীর দোয়া",
   "রবিনসনের হাত ধরে ফিরলো ৬৭ বছরের রেকর্ড - MZamin",
   "এমইউজের সাবেক নির্বাহী সদস্য খলিলুর রহমান সুমন ব্রেন স্ট্রোকে আক্রান্ত",
-  "বিদেশে বসে দেশকে অস্থিতিশীল করার চেষ্টা চালানো হলেও সরকার সব ধরনের সতর্কতামূলক ব্যবস্থা নিয়েছে: তথ্যমন্ত্রী - MZamin"
+  "বিদেশে বসে দেশকে অস্থিতিশীল করার চেষ্টা চালানো হলেও সরকার সব ধরনের সতর্কতামূলক ব্যবস্থা নিয়েছে: তথ্যমন্ত্রী - MZamin",
+  "ইউপি নির্বাচন: খুলনায় বিএনপি ও জামায়াতের প্রার্থী চূড়ান্ত, কাল মনোনয়নপত্র দাখিল"
  ],
  "seeded": [
   "dailysangram",
