@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67465",
   "https://www.mzamin.com/article/67466",
   "https://www.mzamin.com/article/67467",
   "https://www.mzamin.com/article/67468",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/education-campus/TwjTTSm8QgAqfweg/",
   "https://www.mzamin.com/article/72996",
   "https://www.mzamin.com/article/72997",
-  "https://www.mzamin.com/article/72998"
+  "https://www.mzamin.com/article/72998",
+  "https://dailysangram.com/bangladesh/education-campus/1ZnKcr4zX1T5SWtM/"
  ],
  "posts": [
   {
@@ -7373,10 +7373,13 @@
   {
    "url": "https://www.mzamin.com/article/72997",
    "time": "2026-12-23T11:01:24.955064+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/1ZnKcr4zX1T5SWtM/",
+   "time": "2026-12-23T11:10:43.801911+00:00"
   }
  ],
  "titles": [
-  "দালালচক্র, যন্ত্রের অচলতা ও সিন্ডিকেটের বেড়াজালে পাইকগাছা স্বাস্থ্য কমপ্লেক্স",
   "জগন্নাথপুর পৌরসভা নির্বাচনে জামায়াতের মেয়র প্রার্থী কবীর উদ্দিন",
   "মাদারীপুরের পুলিশ সুপারকে বদলি, নতুন দায়িত্বে আব্দুর রউফ",
   "জিয়াউল আহসানের জমি-ফ্ল্যাট ও ব্যাংক হিসাব অবরুদ্ধ",
@@ -7675,7 +7678,8 @@
   "এস আলম সংশ্লিষ্ট ৬৬৩ ব্যাংক হিসাব খুলে দেওয়ার নির্দেশ",
   "বিশ্ববিদ্যালয়গুলোকে মুক্তচিন্তা, মানবিকতা ও গবেষণার কেন্দ্র হতে হবে : রাষ্ট্রপতি",
   "জীবন্ত নরকে পরিণত হয়েছে ইউক্রেনের যে শহর - MZamin",
-  "ভারতে বসে সন্ত্রাসীদের লেলিয়ে দেয়া ও গোপালগঞ্জের সহিংসতা ‘এক ধরনের মানবতাবিরোধী অপরাধ’: চিফ প্রসিকিউটর - MZamin"
+  "ভারতে বসে সন্ত্রাসীদের লেলিয়ে দেয়া ও গোপালগঞ্জের সহিংসতা ‘এক ধরনের মানবতাবিরোধী অপরাধ’: চিফ প্রসিকিউটর - MZamin",
+  "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে স্প্রিং ২০২৭ থেকে পুনরায় ভর্তি শুরু"
  ],
  "seeded": [
   "dailysangram",
