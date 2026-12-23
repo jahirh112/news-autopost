@@ -21,6 +21,18 @@ from pathlib import Path
 
 import requests
 
+
+def _env_int(name, default):
+    raw = (os.getenv(name) or "").strip()
+    if not raw:
+        return default
+    try:
+        return max(0, int(raw))
+    except ValueError:
+        print(f"  ⚠ {name} এর মান সঠিক সংখ্যা নয় ({raw}), ডিফল্ট {default} ব্যবহার করছি।")
+        return default
+
+
 # ------------------------- সেটিংস (এখানে বদলাতে পারবেন) -------------------------
 YOUTUBE_CHANNELS = [
     {
@@ -33,23 +45,23 @@ YOUTUBE_CHANNELS = [
         "name": "সময় টিভি বুলেটিন",
         "url": "https://www.youtube.com/@SOMOYTVBulletin",
     },
-   {
-        "id": "somoy_bulletin",
+    {
+        "id": "jamuna_tv",
         "name": "যমুনা টিভি",
         "url": "https://www.youtube.com/@jamunatvbd",
     },
-   {
-        "id": "somoy_bulletin",
+    {
+        "id": "channel_24",
         "name": "চ্যানেল ২৪",
         "url": "https://www.youtube.com/@channel24digital",
     },
-   {
-        "id": "somoy_bulletin",
-        "name": "ইন্ডিপেন্ডেড টিভি",
+    {
+        "id": "independent_tv",
+        "name": "ইন্ডিপেন্ডেন্ট টিভি",
         "url": "https://www.youtube.com/@independenttelevision",
     },
-  {
-        "id": "somoy_bulletin",
+    {
+        "id": "atn_bangla",
         "name": "এটি এন",
         "url": "https://www.youtube.com/@atnbanglanews",
     },
@@ -61,8 +73,8 @@ INCLUDE_SOURCE = True
 # রিলস-এর দৈর্ঘ্য ও সীমা (ফেসবুক রিলস সাধারণত ৩ থেকে ৯০ সেকেন্ডের মধ্যে রাখা নিরাপদ)
 MIN_DURATION_SEC = 3
 MAX_DURATION_SEC = 90
-MAX_POSTS_PER_RUN = int(os.getenv("MAX_REELS_PER_RUN") or 2)
-MAX_POSTS_PER_DAY = int(os.getenv("MAX_REELS_PER_DAY") or 15)
+MAX_POSTS_PER_RUN = _env_int("MAX_REELS_PER_RUN", 2)
+MAX_POSTS_PER_DAY = _env_int("MAX_REELS_PER_DAY", 15)
 
 SKIP_WORDS = []
 AVOID_WORDS = {}
@@ -368,7 +380,11 @@ def post_reel_to_facebook(video_path, description, page_id, token):
             data=f,
             timeout=300,
         )
-    if not r2.ok or not r2.json().get("success"):
+    try:
+        r2_data = r2.json()
+    except ValueError:
+        r2_data = {}
+    if not r2.ok or not r2_data.get("success"):
         print("  ✘ ভিডিও ফাইল আপলোড ব্যর্থ:", r2.status_code, r2.text[:300])
         return False
 
@@ -392,6 +408,11 @@ def post_reel_to_facebook(video_path, description, page_id, token):
 
 
 # -------------------------------------- স্টেট --------------------------------------
+def parse_iso_utc(ts):
+    dt = datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+    return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+
+
 def load_state():
     if STATE_FILE.exists():
         return json.loads(STATE_FILE.read_text(encoding="utf-8")), False
@@ -401,18 +422,27 @@ def load_state():
 def save_state(state):
     state["seen"] = state["seen"][-2000:]
     cutoff = datetime.now(timezone.utc) - timedelta(days=7)
-    state["posts"] = [p for p in state["posts"] if datetime.fromisoformat(p["time"]) > cutoff]
+    valid_posts = []
+    for p in state.get("posts", []):
+        try:
+            if parse_iso_utc(p["time"]) > cutoff:
+                valid_posts.append(p)
+        except Exception:
+            continue
+    state["posts"] = valid_posts
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 # --------------------------------------- মেইন ---------------------------------------
 def main():
     dry = os.getenv("DRY_RUN") == "1"
-    api_key = os.environ["AI_API_KEY"]
+    api_key = os.getenv("AI_API_KEY")
     page_id = os.getenv("FB_PAGE_ID")
     token = os.getenv("FB_PAGE_TOKEN")
     yt_cookies_raw = os.getenv("YT_COOKIES", "").strip()
 
+    if not api_key:
+        sys.exit("AI_API_KEY secret পাওয়া যায়নি।")
     if not dry and not (page_id and token):
         sys.exit("FB_PAGE_ID বা FB_PAGE_TOKEN secret পাওয়া যায়নি।")
     if not dry:
@@ -442,11 +472,27 @@ def main():
             print("কোনো শর্টস পাওয়া যায়নি, স্টেট তৈরি করছি না।")
             return
 
-        recent = [p for p in state["posts"] if datetime.fromisoformat(p["time"]) > now - timedelta(hours=24)]
+        recent = []
+        for p in state.get("posts", []):
+            try:
+                if parse_iso_utc(p["time"]) > now - timedelta(hours=24):
+                    recent.append(p)
+            except Exception:
+                continue
+
         quota = max(0, MAX_POSTS_PER_DAY - len(recent))
         limit = min(1 if first_run else MAX_POSTS_PER_RUN, quota)
+        print(
+            f"গত ২৪ ঘণ্টায় পোস্ট: {len(recent)}/{MAX_POSTS_PER_DAY}, "
+            f"বাকি কোটা: {quota}, প্রতি রানে সর্বোচ্চ: {MAX_POSTS_PER_RUN}, এই রানে লিমিট: {limit}"
+        )
+
         if first_run:
             print("প্রথম রান: সবচেয়ে ওপরের ১টি শর্ট রিলস হিসেবে পোস্ট হবে, বাকিগুলো seen হিসেবে সেভ হবে।")
+
+        if limit == 0:
+            print("দৈনিক কোটা বা প্রতি রানের লিমিট ০ হওয়ায় এই রানে পোস্ট করা হচ্ছে না। (নতুন ভিডিওগুলো পরের রানের জন্য রাখা হলো)")
+            return
 
         handled = set()
         fail_streak = 0
@@ -543,7 +589,7 @@ def main():
                 continue
 
         if not dry and (posted > 0 or not fail_streak):
-            keep_for_next = set() if (first_run or quota == 0) else {i["video_id"] for i in postable} - handled
+            keep_for_next = set() if first_run else {i["video_id"] for i in postable} - handled
             for item in candidates:
                 vid = item["video_id"]
                 if vid not in keep_for_next and vid not in state["seen"]:
