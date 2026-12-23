@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67426",
-  "https://www.mzamin.com/article/67427",
-  "https://dailysangram.com/bangladesh/national/2m0rJRRcEB9G/",
   "https://dailysangram.com/bangladesh/national/Jp4QCe61KLHl/",
   "https://dailysangram.com/bangladesh/country-news/cj9cxYG5q6cI/",
   "https://dailysangram.com/bangladesh/country-news/MssHtfXe5NqA/",
@@ -2999,17 +2996,12 @@
   "https://www.mzamin.com/article/72941",
   "https://www.mzamin.com/article/72946",
   "https://www.mzamin.com/article/72947",
-  "https://www.mzamin.com/article/72948"
+  "https://www.mzamin.com/article/72948",
+  "https://dailysangram.com/bangladesh/national/oPhRcLtjRa2B/",
+  "https://www.mzamin.com/article/72950",
+  "https://www.mzamin.com/article/72949"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70628",
-   "time": "2026-12-16T03:20:43.988649+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70629",
-   "time": "2026-12-16T03:30:53.011767+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70630",
    "time": "2026-12-16T03:40:37.559402+00:00"
@@ -7465,12 +7457,21 @@
   {
    "url": "https://www.mzamin.com/article/72948",
    "time": "2026-12-23T03:20:35.357339+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/oPhRcLtjRa2B/",
+   "time": "2026-12-23T03:30:48.935521+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72950",
+   "time": "2026-12-23T03:31:03.159607+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72949",
+   "time": "2026-12-23T03:31:13.828861+00:00"
   }
  ],
  "titles": [
-  "বৈরুতে হিজবুল্লাহর বিশাল সমাবেশে গুলিতে নিহত ১ - MZamin",
-  "ঝিনাইদহে ত্রাণের মাংস সরানোর অভিযোগ, এমপির হস্তক্ষেপে উদ্ধার",
-  "ব্যারিকেডে অবরুদ্ধ গোপালগঞ্জ, স্থবির জনজীবন - MZamin",
   "বাংলাদেশের সঙ্গে সাংস্কৃতিক সম্পর্ক জোরদারে আগ্রহী কেন রাশিয়া? - MZamin",
   "লন্ডনে শহীদ হাদির শাহাদাতবার্ষিকীতে উন্মোচিত হলো স্মারক ম্যাগাজিন ‘চির উন্নত শির’",
   "সোনালী ও বিডিবিএলে সাইবার হামলা, ইসলামী ব্যাংকের গ্রাহকদের টাকা উধাও",
@@ -7767,7 +7768,10 @@
   "হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন? - MZamin",
   "সিলেটে মন্ত্রী আরিফুল হকের বাসার সামনে ককটেল বিস্ফোরণ - MZamin",
   "৩১ ডিসেম্বর শেষ হচ্ছে বিশেষ ‘মেতিয়ে আঁ তঁসিওঁ’ সুবিধা, এরপর কী হবে বাংলাদেশি শ্রমিকদের? - MZamin",
-  "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন? - MZamin"
+  "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন? - MZamin",
+  "১০ জানুয়ারি সাধারণ ছুটি ঘোষণা করে প্রজ্ঞাপন",
+  "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ - MZamin",
+  "সংসদের আসনের অনুপাতে উচ্চকক্ষ, নাম হবে সিনেট - MZamin"
  ],
  "seeded": [
   "dailysangram",
