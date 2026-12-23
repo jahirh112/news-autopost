@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67450",
-  "https://www.mzamin.com/article/67448",
   "https://www.mzamin.com/article/67449",
   "https://dailysangram.com/bangladesh/country-news/ZBJmnqd3ywQi/",
   "https://dailysangram.com/bangladesh/country-news/SgFfVW7eM4Ix/",
@@ -2999,37 +2997,11 @@
   "https://www.mzamin.com/article/72974",
   "https://dailysangram.com/bangladesh/country-news/VCkYei6XaJsW/",
   "https://www.mzamin.com/article/72976",
-  "https://dailysangram.com/bangladesh/country-news/K1tXbFdMnVmf/"
+  "https://dailysangram.com/bangladesh/country-news/K1tXbFdMnVmf/",
+  "https://www.mzamin.com/article/72977",
+  "https://www.mzamin.com/article/72978"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70651",
-   "time": "2026-12-16T07:20:46.613960+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70650",
-   "time": "2026-12-16T07:20:56.965782+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/x0MDODXaCogn/",
-   "time": "2026-12-16T07:21:10.601033+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/1RwSMs5aoLPZ/",
-   "time": "2026-12-16T07:21:21.422653+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/sNgEsrvUMyz8/",
-   "time": "2026-12-16T07:21:33.283618+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/VtpseQB2vfTz/",
-   "time": "2026-12-16T07:30:41.209257+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70652",
-   "time": "2026-12-16T07:30:52.703573+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70653",
    "time": "2026-12-16T07:40:32.328537+00:00"
@@ -7457,11 +7429,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/K1tXbFdMnVmf/",
    "time": "2026-12-23T07:10:48.614992+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72977",
+   "time": "2026-12-23T07:30:46.539631+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72978",
+   "time": "2026-12-23T07:31:00.273432+00:00"
   }
  ],
  "titles": [
-  "২৯ ডিসেম্বর থেকে ২ কোটি ২৭ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানো হবে - MZamin",
-  "অস্ট্রেলিয়াকে হারিয়ে ১৫ বছরের আক্ষেপ ঘোচালো নিউজিল্যান্ড - MZamin",
   "ডিজিটাল ব্যাংকিং সার্ভার চালু রাখলে অনেক বড় ক্ষতি হয়ে যেতে পারে: অর্থমন্ত্রী - MZamin",
   "তেভেজের বিদায়ী ম্যাচে হ্যাটট্রিক মেসির - MZamin",
   "এক এনআইডির বিপরীতে সর্বোচ্চ ৫ সিম, সিদ্ধান্ত চূড়ান্ত",
@@ -7759,7 +7737,9 @@
   "জাবির জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’ এ অগ্নিসংযোগ - MZamin",
   "পদ্মা সেতু দিয়ে মোংলা বন্দরের আমদানী-রফতানী পণ্যবাহী পরিবহন বন্ধ",
   "‘বিদ্বেষমূলক অপরাধের’ তদন্ত দাবি মুসলিম সংগঠনের - MZamin",
-  "আচরণবিধি ভাঙলেই কঠোর ব্যবস্থা, হুঁশিয়ারি ডিসি-এসপির"
+  "আচরণবিধি ভাঙলেই কঠোর ব্যবস্থা, হুঁশিয়ারি ডিসি-এসপির",
+  "হলিউডের বক্স অফিস আয় ১০০০ কোটি ডলার ছাড়াল - MZamin",
+  "জামায়াত কি কিং মেকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
