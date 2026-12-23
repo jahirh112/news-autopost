@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/EGHqofWyFg2PxUOU/",
-  "https://dailysangram.com/bangladesh/country-news/KucRfRTxdqrPM1qz/",
-  "https://www.mzamin.com/article/67482",
-  "https://www.mzamin.com/article/67483",
   "https://www.mzamin.com/article/67484",
   "https://dailysangram.com/bangladesh/country-news/UJrUCC1FZBjr2v5c/",
   "https://www.mzamin.com/article/67486",
@@ -2999,17 +2995,13 @@
   "https://dailysangram.com/bangladesh/national/GbEXxqwbmHFtb0rC/",
   "https://www.mzamin.com/article/73021",
   "https://www.mzamin.com/article/73020",
-  "https://dailysangram.com/bangladesh/country-news/aRDBjdDCSfh2Vmyo/"
+  "https://dailysangram.com/bangladesh/country-news/aRDBjdDCSfh2Vmyo/",
+  "https://dailysangram.com/bangladesh/crime/WvkgS8Rtlzo645cF/",
+  "https://www.mzamin.com/article/73027",
+  "https://www.mzamin.com/article/73026",
+  "https://www.mzamin.com/article/73028"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70688",
-   "time": "2026-12-16T13:50:38.598529+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70687",
-   "time": "2026-12-16T13:50:54.324677+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/itDYZnK9vDjGqxg2/",
    "time": "2026-12-16T14:01:06.596230+00:00"
@@ -7185,12 +7177,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/aRDBjdDCSfh2Vmyo/",
    "time": "2026-12-23T13:31:24.423085+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/WvkgS8Rtlzo645cF/",
+   "time": "2026-12-23T13:51:06.967344+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73027",
+   "time": "2026-12-23T13:51:19.894830+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73026",
+   "time": "2026-12-23T13:51:34.455012+00:00"
   }
  ],
  "titles": [
-  "শহীদ মেহেদীর কবর জিয়ারত করলেন গাজীপুরের ডিসি",
-  "মিরপুরে নিয়ন্ত্রণ হারিয়ে শাড়ির দোকানে প্রাইভেটকার, নিহত ১ - MZamin",
-  "২৮০০ কোটি টাকার বেক্সিমকো সুকুক পুনর্গঠনে বিএসইসির নীতিগত অনুমোদন - MZamin",
   "অসম্পূর্ণ কেওয়াইসি থাকা সব ব্যাংক হিসাবে লেনদেন বন্ধের নির্দেশ - MZamin",
   "ইডিসিএলের ইসমাইল-রফিকুলের বিরুদ্ধে স্বাস্থ্য মন্ত্রণালয়ে লিখিত অভিযোগ - MZamin",
   "৪.৪ মেগাহার্টজ তরঙ্গ কিনল রবি ও বাংলালিংক, অবিক্রীত ৪ মেগাহার্টজ - MZamin",
@@ -7487,7 +7488,10 @@
   "উদ্ভাবনের মাধ্যমে দেশ ও জাতিকে এগিয়ে নিতে হবে : ডা. জুবাইদা রহমান",
   "স্বাস্থ্য ও ডিজিটাল খাতে বাংলাদেশকে ৩৭৮ মিলিয়ন ডলার দিচ্ছে বিশ্বব্যাংক",
   "সুইজারল্যান্ডে হামের প্রাদুর্ভাব, কোয়ারেন্টাইনে ৭৩ জন - MZamin",
-  "সিলেট সীমান্তে ৪৬ লাখ টাকা মূল্যের চোরাই পণ্য জব্দ করেছে বিজিবি"
+  "সিলেট সীমান্তে ৪৬ লাখ টাকা মূল্যের চোরাই পণ্য জব্দ করেছে বিজিবি",
+  "টেকনাফে কোস্ট গার্ডের অভিযানে ৫১ ভুক্তভোগীকে উদ্ধার, আটক ১৯",
+  "অপপ্রচারের প্রতিবাদ জানালেন খন্দকার মারুফ - MZamin",
+  "খুদে উদ্ভাবকদের বিজ্ঞান মেলায় জুবাইদা রহমান - MZamin"
  ],
  "seeded": [
   "dailysangram",
