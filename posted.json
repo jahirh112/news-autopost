@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/pDzkzjmasfSr/",
-  "https://dailysangram.com/bangladesh/country-news/l8AwH8mXBhMn/",
-  "https://dailysangram.com/bangladesh/country-news/TSb0ngIgejfS/",
   "https://dailysangram.com/bangladesh/country-news/KlO4sV2mJ9xE/",
   "https://dailysangram.com/bangladesh/politics/79TyYNYYWNVB/",
   "https://dailysangram.com/bangladesh/3v7UcCrCi0Oy/",
@@ -2999,21 +2996,12 @@
   "https://www.mzamin.com/article/72984",
   "https://www.mzamin.com/article/72983",
   "https://www.mzamin.com/article/72985",
-  "https://dailysangram.com/bangladesh/country-news/kXLMiPtpVJai/"
+  "https://dailysangram.com/bangladesh/country-news/kXLMiPtpVJai/",
+  "https://dailysangram.com/bangladesh/country-news/MOpLyMAlhOdI/",
+  "https://dailysangram.com/bangladesh/country-news/dmk7JoXw9GOe/",
+  "https://dailysangram.com/bangladesh/country-news/P6hrhDztkFmL/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/sports/cricket/0s0HjEgXTbon/",
-   "time": "2026-12-16T08:20:46.317137+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70656",
-   "time": "2026-12-16T08:30:44.130941+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70657",
-   "time": "2026-12-16T08:30:54.553860+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70658",
    "time": "2026-12-16T08:40:38.982872+00:00"
@@ -7445,12 +7433,21 @@
   {
    "url": "https://www.mzamin.com/article/72985",
    "time": "2026-12-23T08:10:43.467405+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/MOpLyMAlhOdI/",
+   "time": "2026-12-23T08:30:53.273718+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/dmk7JoXw9GOe/",
+   "time": "2026-12-23T08:31:04.850919+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/P6hrhDztkFmL/",
+   "time": "2026-12-23T08:31:17.678781+00:00"
   }
  ],
  "titles": [
-  "রূপসায় যুবকের হাত-পা কাটার ঘটনায় মূল অভিযুক্ত পনি গ্রেফতার",
-  "খুলনায় তাঁতিদল নেতা হুমায়ুন হত্যা মামলার আসামি গ্রেফতার",
-  "দেশে নিপাহ ভাইরাসে এ পর্যন্ত মারা গেছেন ২৫০ জন, মৃত্যুহার ৭২ - MZamin",
   "দেশে গৃহযুদ্ধ সৃষ্টির লক্ষ্যে প্রতিবেশী রাষ্ট্রের তৎপরতা আশঙ্কাজনক: স্পিকার - MZamin",
   "তলানিতে থাকা ইউনাইটেডের সামনে কী অপেক্ষা করছে - MZamin",
   "জামায়াত এমপি শাহজাহান চৌধুরীর রুকন পদ বাতিল - MZamin",
@@ -7747,7 +7744,10 @@
   "বিদেশ থেকে উসকানি–নাশকতার নির্দেশনা দিচ্ছেন আওয়ামী লীগের পলাতক নেতারা - MZamin",
   "ডি থ্রি টি-টোয়েন্টি লড়াইয়ে  ছয় দল, কে কোন দলে? - MZamin",
   "ভারতের লাক্ষাদ্বীপ জুড়ে ক্ষোভের আগুন - MZamin",
-  "আমিরাতে বন্ধুদের সঙ্গে ২৫ হাজার দিরহাম জিতলেন বাংলাদেশি প্রবাসী কাওসার - MZamin"
+  "আমিরাতে বন্ধুদের সঙ্গে ২৫ হাজার দিরহাম জিতলেন বাংলাদেশি প্রবাসী কাওসার - MZamin",
+  "ঝুট-সিন্ডিকেট নির্মূল, নির্ধারিত ডিপো চালু ও জড়িতদের গ্রেপ্তারের আহ্বান জাতীয় যুবশক্তির",
+  "ঝুট ব্যবসার দ্বন্দ্বে গুলিতে ১ জন নিহতের পর বিএনপির দুই নেতার বিরুদ্ধে সাংগঠনিক ব্যবস্থা",
+  "বাগাতিপাড়ায় জাতীয় ভিটামিন-এ প্লাস ক্যাম্পেইন অবহিতকরণ ও পরিকল্পনা সভা"
  ],
  "seeded": [
   "dailysangram",
