@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/fslg1DLnf0WIzJPT/",
   "https://www.mzamin.com/article/67932",
   "https://www.mzamin.com/article/67931",
   "https://dailysangram.com/bangladesh/politics/ncnFQb0F1AJmKAxk/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/73050",
   "https://dailysangram.com/international/asia/middle-east/Wb6JRBlerYKr/",
   "https://www.mzamin.com/article/73045",
-  "https://www.mzamin.com/article/73105"
+  "https://www.mzamin.com/article/73105",
+  "https://www.mzamin.com/article/73108"
  ],
  "posts": [
   {
@@ -7101,10 +7101,13 @@
   {
    "url": "https://www.mzamin.com/article/73105",
    "time": "2026-12-23T18:31:29.450200+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73108",
+   "time": "2026-12-23T19:00:56.880428+00:00"
   }
  ],
  "titles": [
-  "নিরাপত্তার নামে ডিজিটাল বাংলাদেশকে অচল করে দেওয়া কি সমাধান? - MZamin",
   "সন্তান লালনপালনে বছরে ৯ হাজার ডলার সহায়তার প্রস্তাব! - MZamin",
   "সৌদি আরবের কাছে ১২০০ কোটি ডলারের ক্ষেপণাস্ত্র সতর্কীকরণ ব্যবস্থা বিক্রির অনুমোদন যুক্তরাষ্ট্রের - MZamin",
   "ফেনীতে মধ্যরাতে যুবলীগের মশাল মিছিল - MZamin",
@@ -7403,7 +7406,8 @@
   "মানবজমিন-এ সংবাদ প্রকাশের পর সরানো হলো নিম্নমানের ইট - MZamin",
   "রিয়াদের বিখ্যাত ফয়সলিয়া টাওয়ারে ড্রোন হামলা",
   "নালিতাবাড়ীতে আগুনে পুড়ে ৪ বছরের শিশুর মৃত্যু - MZamin",
-  "ডিজিটাল লেনদেনে সীমাবদ্ধতায় ই-কমার্স ব্যবসায়ীদের ভোগান্তি - MZamin"
+  "ডিজিটাল লেনদেনে সীমাবদ্ধতায় ই-কমার্স ব্যবসায়ীদের ভোগান্তি - MZamin",
+  "আওয়ামী লীগের সহিংসতা শুরুতেই স্মার্টলি হ্যান্ডল করা উচিত ছিল : ডা. শফিকুর রহমান - MZamin"
  ],
  "seeded": [
   "dailysangram",
