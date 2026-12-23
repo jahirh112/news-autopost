@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67488",
   "https://www.mzamin.com/article/67490",
   "https://dailysangram.com/bangladesh/country-news/UauAqQleirWvwpgU/",
   "https://dailysangram.com/bangladesh/country-news/4btCdVBtjTw1RgiB/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/economy/banking-insurance/J7Q2QxJmfAwYJR7d/",
   "https://www.mzamin.com/article/73031",
   "https://www.mzamin.com/article/73035",
-  "https://dailysangram.com/bangladesh/politics/YVbT6zQbs6MzO8FU/"
+  "https://dailysangram.com/bangladesh/politics/YVbT6zQbs6MzO8FU/",
+  "https://dailysangram.com/bangladesh/education-campus/GlyRNZlWU3Or42zk/"
  ],
  "posts": [
   {
@@ -7201,10 +7201,13 @@
   {
    "url": "https://www.mzamin.com/article/73035",
    "time": "2026-12-23T14:30:49.602360+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/GlyRNZlWU3Or42zk/",
+   "time": "2026-12-23T14:41:13.145590+00:00"
   }
  ],
  "titles": [
-  "নৌপথে উপচেপড়া ভিড়",
   "ঢাকায় সার্ক শীর্ষ সম্মেলনের আয়োজন নিয়ে কূটনৈতিক তৎপরতা জোরদার",
   "আল্লামা সাঈদীর পক্ষে সাক্ষ্য দেওয়ায় ভাতা বন্ধ বীর মুক্তিযোদ্ধা খসরুল আলমের",
   "বিদেশী গোয়েন্দা সম্পৃক্ততা সাবেক সেনা কর্মকর্তা মোয়াজ্জেম রিমান্ডে",
@@ -7503,7 +7506,8 @@
   "ডিজিটাল লেনদেনে ফিরল ১০ ব্যাংক, গ্রাহকদের স্বস্তি",
   "পোশাকশ্রমিকদের বেতন দিতে বিশেষ ঋণ দেবে ব্যাংক",
   "সন্ত্রাসী অর্থায়নের অভিযোগে মালয়েশিয়ায় সাত রোহিঙ্গার বিরুদ্ধে অভিযোগ গঠন - MZamin",
-  "ইসরাইলের অংশগ্রহণের প্রতিবাদে ২০২৭ ইউরোভিশন বয়কট স্পেনের - MZamin"
+  "ইসরাইলের অংশগ্রহণের প্রতিবাদে ২০২৭ ইউরোভিশন বয়কট স্পেনের - MZamin",
+  "বিরল স্নায়ুরোগে জবি শিক্ষার্থী সামিয়ার মৃত্যু"
  ],
  "seeded": [
   "dailysangram",
