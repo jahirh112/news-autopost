@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67472",
-  "https://www.mzamin.com/article/67473",
   "https://dailysangram.com/bangladesh/national/cnzgHyvuGVKL8L76/",
   "https://www.mzamin.com/article/67474",
   "https://www.mzamin.com/article/67475",
@@ -2999,29 +2997,11 @@
   "https://www.mzamin.com/article/73000",
   "https://www.mzamin.com/article/73001",
   "https://dailysangram.com/bangladesh/country-news/P0DwG9esdazskHhQ/",
-  "https://dailysangram.com/bangladesh/crime/IdOTZ9TnNkbtlYS5/"
+  "https://dailysangram.com/bangladesh/crime/IdOTZ9TnNkbtlYS5/",
+  "https://www.mzamin.com/article/73002",
+  "https://dailysangram.com/bangladesh/politics/ztU6b28VPpsLDnz0/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/services/EZYAgRLigShi/",
-   "time": "2026-12-16T11:51:15.364450+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/america/g43tA6ur54mQ/",
-   "time": "2026-12-16T11:51:32.055604+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/tennis/CViWC3cZ3qoM/",
-   "time": "2026-12-16T11:51:46.154107+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/services/1awhzI29d6oi/",
-   "time": "2026-12-16T11:52:08.378228+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/health/eS08Tpvju7KyM3Rm/",
-   "time": "2026-12-16T12:00:58.800044+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/america/HYZFtyYtLwdk/",
    "time": "2026-12-16T12:01:09.897337+00:00"
@@ -7337,10 +7317,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/P0DwG9esdazskHhQ/",
    "time": "2026-12-23T11:50:58.664041+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73002",
+   "time": "2026-12-23T12:00:59.873462+00:00"
   }
  ],
  "titles": [
-  "পাঁচটি প্রতিষ্ঠানের ৫ পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ - MZamin",
   "সংসদের মেয়াদ শেষ হওয়া পর্যন্ত সরকার স্থিতিশীল থাকবে: আনোয়ার ইব্রাহিম - MZamin",
   "গুলশান থানা বিএনপির আহ্বায়ক হলেন শরীফ উদ্দিন জুয়েল - MZamin",
   "নারীর অবৈতনিক কৃষিশ্রমের মূল্য বছরে ৮ লাখ ৬৩ হাজার কোটি টাকা: সিপিডি - MZamin",
@@ -7639,7 +7622,8 @@
   "কুমারখালীর মুন্নির মেডিকেলে ভর্তির সাফল্যে তাঁর বাসায় গিয়ে শুভেচ্ছা জানালেন এমপি আফজাল",
   "টিম বাসে গম্ভীরের গোপন ভিডিও ধারণ - MZamin",
   "এশিয়ায় আসছে বিশ্বচ্যাম্পিয়ন আর্জেন্টিনা,  যেখানে খেলবে প্রীতি ম্যাচ - MZamin",
-  "নকলায় চেয়ারম্যান পদে মনোনয়ন জমা দিলেন সাংবাদিক রেজাউল হাসান সাফিত, চাইলেন ইউনিয়নবাসীর দোয়া"
+  "নকলায় চেয়ারম্যান পদে মনোনয়ন জমা দিলেন সাংবাদিক রেজাউল হাসান সাফিত, চাইলেন ইউনিয়নবাসীর দোয়া",
+  "রবিনসনের হাত ধরে ফিরলো ৬৭ বছরের রেকর্ড - MZamin"
  ],
  "seeded": [
   "dailysangram",
