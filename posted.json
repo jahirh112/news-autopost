@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/education-campus/AAC3YcLnXKk6bhgp/",
-  "https://dailysangram.com/bangladesh/health/AIZ4EZVAtZajWgCg/",
-  "https://www.mzamin.com/article/67478",
   "https://www.mzamin.com/article/67479",
   "https://www.mzamin.com/article/67480",
   "https://dailysangram.com/bangladesh/politics/tpDBpI2mWYOtVzQd/",
@@ -2999,29 +2996,12 @@
   "https://dailysangram.com/bangladesh/country-news/QLRy3VeYzhEESb7w/",
   "https://www.mzamin.com/article/73008",
   "https://www.mzamin.com/article/73009",
-  "https://dailysangram.com/bangladesh/national/MhOZtaVm0Y7dTOCh/"
+  "https://dailysangram.com/bangladesh/national/MhOZtaVm0Y7dTOCh/",
+  "https://dailysangram.com/bangladesh/country-news/P6nFc85MV5SpbhWg/",
+  "https://dailysangram.com/bangladesh/national/9RFqPN2JtCfhd22t/",
+  "https://dailysangram.com/bangladesh/politics/zUIg0HPpxn8pvPXE/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/tVe2wOXzmrvZougo/",
-   "time": "2026-12-16T12:51:00.255810+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/P0NRmet53NawbczG/",
-   "time": "2026-12-16T12:51:12.864159+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/4hEbZcNrKSrc3lxC/",
-   "time": "2026-12-16T13:00:55.318397+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/accidents/KIYvP2iP6FhQQMD5/",
-   "time": "2026-12-16T13:01:08.291075+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/T6z5yDiX1vRBMY3Q/",
-   "time": "2026-12-16T13:01:19.475023+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/KexoUE8vrLASs3z8/",
    "time": "2026-12-16T13:20:43.827011+00:00"
@@ -7193,11 +7173,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/MhOZtaVm0Y7dTOCh/",
    "time": "2026-12-23T12:50:43.349320+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/P6nFc85MV5SpbhWg/",
+   "time": "2026-12-23T13:01:26.464156+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/9RFqPN2JtCfhd22t/",
+   "time": "2026-12-23T13:01:39.539293+00:00"
   }
  ],
  "titles": [
-  "কর্ণফুলীতে ‘উদ্যোগ’ কর্মসূচির প্রচারমূলক কর্মশালা - MZamin",
-  "নীরব ঘাতক ওরাল ক্যান্সার বা মুখগহ্বরের ক্যান্সার - MZamin",
   "ডিএমপির ১০ পুলিশ কর্মকর্তাকে বদলি - MZamin",
   "তা'লীমুল কুরআন ফাউন্ডেশন এর বার্ষিক সাধারণ সভা অনুষ্ঠিত",
   "ন্যাশনাল ডক্টরস ফোরামের ফ্যাসিবাদবিরোধী চিকিৎসক সমাবেশ অনুষ্ঠিত",
@@ -7495,7 +7481,9 @@
   "বিদেশে বসে দেশকে অস্থিতিশীল করার চেষ্টা চালানো হলেও সরকার সব ধরনের সতর্কতামূলক ব্যবস্থা নিয়েছে: তথ্যমন্ত্রী - MZamin",
   "ইউপি নির্বাচন: খুলনায় বিএনপি ও জামায়াতের প্রার্থী চূড়ান্ত, কাল মনোনয়নপত্র দাখিল",
   "আইজেনকোটের সঙ্গে প্রথম বৈঠকের পর যা জানালেন ট্রাম্প - MZamin",
-  "বাংলাদেশি পরিচয়ে সবাইকে ঐক্যবদ্ধ থাকার আহ্বান প্রধানমন্ত্রীর"
+  "বাংলাদেশি পরিচয়ে সবাইকে ঐক্যবদ্ধ থাকার আহ্বান প্রধানমন্ত্রীর",
+  "গাজীপুরে সড়ক দুর্ঘটনায় নিহতদের পরিবার পেল ১ কোটি ৯৫ লাখ, আহতরা ২১ লাখ টাকা",
+  "উদ্ভাবনের মাধ্যমে দেশ ও জাতিকে এগিয়ে নিতে হবে : ডা. জুবাইদা রহমান"
  ],
  "seeded": [
   "dailysangram",
