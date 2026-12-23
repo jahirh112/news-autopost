@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67439",
-  "https://www.mzamin.com/article/67441",
   "https://www.mzamin.com/article/67440",
   "https://www.mzamin.com/article/67442",
   "https://dailysangram.com/bangladesh/country-news/yxmLeKFiZL9W/",
@@ -2999,29 +2997,11 @@
   "https://dailysangram.com/bangladesh/politics/1j2XL9dBir2w/",
   "https://www.mzamin.com/article/72967",
   "https://www.mzamin.com/article/72966",
-  "https://www.mzamin.com/article/72968"
+  "https://www.mzamin.com/article/72968",
+  "https://www.mzamin.com/article/72970",
+  "https://www.mzamin.com/article/72969"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/j4n7dPJlkUm8/",
-   "time": "2026-12-16T06:20:43.594361+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/cricket/dAScenMY4OKg/",
-   "time": "2026-12-16T06:21:01.356312+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/bIUtAp8mDvnz/",
-   "time": "2026-12-16T06:21:13.052024+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70644",
-   "time": "2026-12-16T06:21:25.244580+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/B93GlBn2RpyN/",
-   "time": "2026-12-16T06:30:47.294993+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/industry-commerce/sGPWP2WAShMU/",
    "time": "2026-12-16T06:30:59.249989+00:00"
@@ -7481,11 +7461,17 @@
   {
    "url": "https://www.mzamin.com/article/72968",
    "time": "2026-12-23T06:20:37.550868+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72970",
+   "time": "2026-12-23T06:30:41.511526+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72969",
+   "time": "2026-12-23T06:30:52.461244+00:00"
   }
  ],
  "titles": [
-  "‘ইসলামী ব্যাংক কোনো সাইবার হামলার শিকার হয়নি’",
-  "ঝিনাইদহে ১৩‘শ কৃষকের মাঝে বিনামূল্যে সার ও বীজ বিতরণ",
   "দিঘলিয়া উপজেলা জামায়াত কার্যালয়ে অগ্নিসংযোগে মামলা, গ্রেপ্তার নেই",
   "‘সাংগঠনিক শৃঙ্খলা ও ত্যাগের ইতিহাসকে পাথেয় করে আগামী দিনের কর্মকাণ্ডকে আরও গতিশীল করতে হবে’",
   "সাইবার নিরাপত্তা ঝুঁকিতে বিকাশের ব্যাংকিং সেবা বন্ধ",
@@ -7783,7 +7769,9 @@
   "সিলেটে রেলের বগিতে আগুন - MZamin",
   "ভারত-শাসিত কাশ্মীর নিয়ে ভারতের ‘একতরফা’ আইন সংশোধন প্রত্যাখ্যান পাকিস্তানের - MZamin",
   "হাসিনার ঘোষণায় কলকাতা-ঢাকা ফ্লাইটের টিকিট কাটতে আওয়ামী লীগের ১৪০ নেতার তৎপরতা - MZamin",
-  "দশ বছর পরের বিশ্বে বাংলাদেশ কোথায় থাকবে? - MZamin"
+  "দশ বছর পরের বিশ্বে বাংলাদেশ কোথায় থাকবে? - MZamin",
+  "বিশ্ববিদ্যালয়ভিত্তিক উদ্যোক্তা উন্নয়ন কার্যক্রমকে আরও টেকসই করার তাগিদ - MZamin",
+  "সাইবার হামলা: হারানো ১০ লাখ টাকা ফিরে পেলেন শফিকুল আলম - MZamin"
  ],
  "seeded": [
   "dailysangram",
