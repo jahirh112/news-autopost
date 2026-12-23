@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/2HgnwLlbZTEv/",
   "https://dailysangram.com/bangladesh/country-news/e8QkHws9NV0B/",
   "https://dailysangram.com/bangladesh/education-campus/MVWcNeZkOs4w/",
   "https://dailysangram.com/bangladesh/18y0eJd3EoQ6/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/72952",
   "https://www.mzamin.com/article/72953",
   "https://www.mzamin.com/article/72956",
-  "https://www.mzamin.com/article/72955"
+  "https://www.mzamin.com/article/72955",
+  "https://www.mzamin.com/article/72957"
  ],
  "posts": [
   {
@@ -7473,10 +7473,13 @@
   {
    "url": "https://www.mzamin.com/article/72955",
    "time": "2026-12-23T03:51:02.124809+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72957",
+   "time": "2026-12-23T04:20:57.389534+00:00"
   }
  ],
  "titles": [
-  "মুকসুদপুরে দ্বিতীয় দিনেও বন্ধ সড়ক যোগাযোগ - MZamin",
   "বরগুনা থেকে ঢাকাগামী বাস চলাচল বন্ধ, ভোগান্তিতে যাত্রীরা - MZamin",
   "মেডিকেলের শীর্ষ তিনের দুজনই মেয়ে",
   "সাইবার ঝুঁকিতে মালয়েশিয়ায় ব্যাংক লেনদেন সীমিত",
@@ -7775,7 +7778,8 @@
   "চীনে মার্স ভাইরাসে আক্রান্ত হওয়ার উৎস এখনো অজানা, বাড়ছে উদ্বেগ - MZamin",
   "অস্কারজয়ী হলিউড কিংবদন্তি ক্লিন্ট ইস্টউডের আর নেই - MZamin",
   "গভীর রাতে বেনাপোল দিয়ে ভারত থেকে ১২ ঘোড়া আমদানি - MZamin",
-  "লাইফ সাপোর্টে রফিকুল ইসলাম মিয়া - MZamin"
+  "লাইফ সাপোর্টে রফিকুল ইসলাম মিয়া - MZamin",
+  "হাসপাতালে জিমি লাই, মুক্তির আহ্বান বৃটেনের - MZamin"
  ],
  "seeded": [
   "dailysangram",
