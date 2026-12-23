@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67457",
-  "https://dailysangram.com/bangladesh/country-news/yCU9v08J3zKO/",
   "https://dailysangram.com/bangladesh/country-news/QkIajoCopql9/",
   "https://www.mzamin.com/article/67458",
   "https://www.mzamin.com/article/67459",
@@ -2999,25 +2997,11 @@
   "https://www.mzamin.com/article/72988",
   "https://www.mzamin.com/article/72990",
   "https://www.mzamin.com/article/72991",
-  "https://dailysangram.com/economy/international-business/DpQJJMTvmkituiz0/"
+  "https://dailysangram.com/economy/international-business/DpQJJMTvmkituiz0/",
+  "https://dailysangram.com/bangladesh/country-news/KGczScygRzZbr5CC/",
+  "https://www.mzamin.com/article/72992"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/asia/middle-east/g6DY4awbsn5Q/",
-   "time": "2026-12-16T09:51:00.536971+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/stock-market/VmcFucKUcM8e/",
-   "time": "2026-12-16T09:51:12.290554+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/stock-market/z1qqfHFX6k9I/",
-   "time": "2026-12-16T09:51:23.537373+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/EpVeANpnJjMe/",
-   "time": "2026-12-16T10:00:55.902800+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/asia/middle-east/cEi4f2VP7goI/",
    "time": "2026-12-16T10:01:13.656065+00:00"
@@ -7385,11 +7369,17 @@
   {
    "url": "https://dailysangram.com/economy/international-business/DpQJJMTvmkituiz0/",
    "time": "2026-12-23T09:50:43.920175+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/KGczScygRzZbr5CC/",
+   "time": "2026-12-23T10:00:54.176546+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72992",
+   "time": "2026-12-23T10:01:02.802504+00:00"
   }
  ],
  "titles": [
-  "ঢাকায় ৩টি রুটে মনোরেল চালু করতে কাজ শুরু করার নিদের্শ প্রধানমন্ত্রীর - MZamin",
-  "বিইউপির ‘অ্যাডভেন্ট এইচআর ৫.০’-এর চূড়ান্ত পর্ব ও পুরস্কার বিতরণী অনুষ্ঠিত - MZamin",
   "ক্ষুদে বিজ্ঞানীদের উদ্ভাবন স্বনির্ভর বাংলাদেশ গড়ার অন্যতম ভিত্তি: রশিদুজ্জামান মিল্লাত - MZamin",
   "মাদারীপুরে নতুন পুলিশ সুপার - MZamin",
   "প্রত্যেকের জন্য মানসম্মত চিকিৎসাসেবা নিশ্চিত করতে চায় সরকার: ডা. জুবাইদা - MZamin",
@@ -7687,7 +7677,9 @@
   "ঢাকায় ই-রিকশার ভাড়া নির্ধারণ করল সরকার - MZamin",
   "জাজিরায় ট্রাকে করে বালু ফেলে শরীয়তপুর-ঢাকা মহাসড়ক অবরোধ - MZamin",
   "খুলনায় নাশকতার হাত থেকে রক্ষা পেল দুটি ট্রেন, সন্দেহভাজন আটক - MZamin",
-  "বিশ্ববাজারে কমল জ্বালানি তেলের দাম"
+  "বিশ্ববাজারে কমল জ্বালানি তেলের দাম",
+  "মেডিকেলে চান্স পেয়ে বাবা-মায়ের স্বপ্ন পূরণ করলেন দিঘি",
+  "চিপ নিষেধাজ্ঞা ও রাজনৈতিক চাপের ঝুঁকিতে মালয়েশিয়ার বিনিয়োগবাজার - MZamin"
  ],
  "seeded": [
   "dailysangram",
