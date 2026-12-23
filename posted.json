@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/Jp4QCe61KLHl/",
-  "https://dailysangram.com/bangladesh/country-news/cj9cxYG5q6cI/",
   "https://dailysangram.com/bangladesh/country-news/MssHtfXe5NqA/",
   "https://dailysangram.com/bangladesh/country-news/J1SydPnReXDR/",
   "https://dailysangram.com/bangladesh/country-news/E92lJzrjRWb2/",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/72948",
   "https://dailysangram.com/bangladesh/national/oPhRcLtjRa2B/",
   "https://www.mzamin.com/article/72950",
-  "https://www.mzamin.com/article/72949"
+  "https://www.mzamin.com/article/72949",
+  "https://www.mzamin.com/article/72951",
+  "https://www.mzamin.com/article/72952"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70630",
-   "time": "2026-12-16T03:40:37.559402+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70631",
    "time": "2026-12-16T03:50:37.753418+00:00"
@@ -7469,10 +7465,13 @@
   {
    "url": "https://www.mzamin.com/article/72949",
    "time": "2026-12-23T03:31:13.828861+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72951",
+   "time": "2026-12-23T03:40:41.775719+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশের সঙ্গে সাংস্কৃতিক সম্পর্ক জোরদারে আগ্রহী কেন রাশিয়া? - MZamin",
   "লন্ডনে শহীদ হাদির শাহাদাতবার্ষিকীতে উন্মোচিত হলো স্মারক ম্যাগাজিন ‘চির উন্নত শির’",
   "সোনালী ও বিডিবিএলে সাইবার হামলা, ইসলামী ব্যাংকের গ্রাহকদের টাকা উধাও",
   "ব্যাংকিং খাতে সাইবার হামলা, এখনই যা করা দরকার",
@@ -7771,7 +7770,8 @@
   "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন? - MZamin",
   "১০ জানুয়ারি সাধারণ ছুটি ঘোষণা করে প্রজ্ঞাপন",
   "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ - MZamin",
-  "সংসদের আসনের অনুপাতে উচ্চকক্ষ, নাম হবে সিনেট - MZamin"
+  "সংসদের আসনের অনুপাতে উচ্চকক্ষ, নাম হবে সিনেট - MZamin",
+  "চীনে মার্স ভাইরাসে আক্রান্ত হওয়ার উৎস এখনো অজানা, বাড়ছে উদ্বেগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
