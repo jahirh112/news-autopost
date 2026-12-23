@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/lSdegRrW0y1h/",
   "https://dailysangram.com/bangladesh/country-news/OvQf8VblCUTt/",
   "https://dailysangram.com/bangladesh/country-news/pDzkzjmasfSr/",
   "https://dailysangram.com/bangladesh/country-news/l8AwH8mXBhMn/",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/72981",
   "https://www.mzamin.com/article/72982",
   "https://www.mzamin.com/article/72984",
-  "https://www.mzamin.com/article/72983"
+  "https://www.mzamin.com/article/72983",
+  "https://www.mzamin.com/article/72985"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/OV5WsN7M3Nld/",
-   "time": "2026-12-16T08:01:13.901820+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/4AttIrbwkrOF/",
-   "time": "2026-12-16T08:10:46.852724+00:00"
-  },
   {
    "url": "https://dailysangram.com/sports/cricket/0s0HjEgXTbon/",
    "time": "2026-12-16T08:20:46.317137+00:00"
@@ -7449,10 +7441,13 @@
   {
    "url": "https://www.mzamin.com/article/72983",
    "time": "2026-12-23T08:00:59.089419+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72985",
+   "time": "2026-12-23T08:10:43.467405+00:00"
   }
  ],
  "titles": [
-  "সুন্দরবনে বন বিভাগের অভিযানে আটটি হরিণ ধরার ফাঁদ উদ্ধার",
   "রূপসায় যুবকের হাত-পা কাটার ঘটনায় মূল অভিযুক্ত পনি গ্রেফতার",
   "খুলনায় তাঁতিদল নেতা হুমায়ুন হত্যা মামলার আসামি গ্রেফতার",
   "দেশে নিপাহ ভাইরাসে এ পর্যন্ত মারা গেছেন ২৫০ জন, মৃত্যুহার ৭২ - MZamin",
@@ -7751,7 +7746,8 @@
   "ম্যারাডোনার মৃত্যুতে বড় রায়, কারাদণ্ড পেলেন যারা - MZamin",
   "বিদেশ থেকে উসকানি–নাশকতার নির্দেশনা দিচ্ছেন আওয়ামী লীগের পলাতক নেতারা - MZamin",
   "ডি থ্রি টি-টোয়েন্টি লড়াইয়ে  ছয় দল, কে কোন দলে? - MZamin",
-  "ভারতের লাক্ষাদ্বীপ জুড়ে ক্ষোভের আগুন - MZamin"
+  "ভারতের লাক্ষাদ্বীপ জুড়ে ক্ষোভের আগুন - MZamin",
+  "আমিরাতে বন্ধুদের সঙ্গে ২৫ হাজার দিরহাম জিতলেন বাংলাদেশি প্রবাসী কাওসার - MZamin"
  ],
  "seeded": [
   "dailysangram",
