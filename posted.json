@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67485",
-  "https://dailysangram.com/bangladesh/country-news/N1kaRPTmVaQWCGNF/",
-  "https://www.mzamin.com/article/67487",
   "https://dailysangram.com/bangladesh/country-news/sZYGX1oSb47858Vg/",
   "https://www.mzamin.com/article/67489",
   "https://www.mzamin.com/article/67488",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/73028",
   "https://www.mzamin.com/article/73029",
   "https://www.mzamin.com/article/73030",
-  "https://dailysangram.com/bangladesh/country-news/oMXP216Ahi98WHQD/"
+  "https://dailysangram.com/bangladesh/country-news/oMXP216Ahi98WHQD/",
+  "https://dailysangram.com/economy/banking-insurance/v0i2DjZXvsXSLhRT/",
+  "https://dailysangram.com/economy/banking-insurance/J7Q2QxJmfAwYJR7d/",
+  "https://www.mzamin.com/article/73031"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/Bp2zRR3k9BqPr9k7/",
-   "time": "2026-12-16T14:20:58.995241+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70905",
    "time": "2026-12-16T15:40:49.823572+00:00"
@@ -7189,12 +7185,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/oMXP216Ahi98WHQD/",
    "time": "2026-12-23T14:10:56.210011+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/v0i2DjZXvsXSLhRT/",
+   "time": "2026-12-23T14:20:54.681333+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/J7Q2QxJmfAwYJR7d/",
+   "time": "2026-12-23T14:21:12.290584+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73031",
+   "time": "2026-12-23T14:21:23.349597+00:00"
   }
  ],
  "titles": [
-  "খালেদা জিয়ার জীবন ও নেতৃত্ব নতুন প্রজন্মের কাছে তুলে ধরতে ৮০ সেকেন্ডের ভিডিও ক্যাম্পেইন - MZamin",
-  "বিশ্বে নিপাহ ভাইরাসে আক্রান্তের প্রায় অর্ধেকই বাংলাদেশে —আইইডিসিআর",
-  "ঢাকায় ১৮ রুটে মনোরেল চালুর উদ্যোগ, অগ্রাধিকার ৩ রুটের",
   "তৈরি পোশাক রপ্তানি: নয়াদিল্লী কি ঢাকাকে প্রতিদ্বন্দ্বী ভাবছে?",
   "নৌপথে উপচেপড়া ভিড়",
   "ঢাকায় সার্ক শীর্ষ সম্মেলনের আয়োজন নিয়ে কূটনৈতিক তৎপরতা জোরদার",
@@ -7491,7 +7496,10 @@
   "খুদে উদ্ভাবকদের বিজ্ঞান মেলায় জুবাইদা রহমান - MZamin",
   "দৌলতদিয়ায় নদী শাসন প্রকল্পের অর্থ লোপাটের অভিযোগ - MZamin",
   "আরও এক দফা কমিয়ে নীতি সুদহার ৯ শতাংশ করল বাংলাদেশ ব্যাংক - MZamin",
-  "খোকসায় চাঁদ মানব উন্নয়ন সংস্থার শীতবস্ত্র বিতরণ কার্যক্রমের উদ্বোধন"
+  "খোকসায় চাঁদ মানব উন্নয়ন সংস্থার শীতবস্ত্র বিতরণ কার্যক্রমের উদ্বোধন",
+  "ডিজিটাল লেনদেনে ফিরল ১০ ব্যাংক, গ্রাহকদের স্বস্তি",
+  "পোশাকশ্রমিকদের বেতন দিতে বিশেষ ঋণ দেবে ব্যাংক",
+  "সন্ত্রাসী অর্থায়নের অভিযোগে মালয়েশিয়ায় সাত রোহিঙ্গার বিরুদ্ধে অভিযোগ গঠন - MZamin"
  ],
  "seeded": [
   "dailysangram",
