@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67491",
-  "https://www.mzamin.com/article/67492",
-  "https://dailysangram.com/bangladesh/national/WAWgwV2TvlCVw2cy/",
-  "https://www.mzamin.com/article/67493",
   "https://dailysangram.com/bangladesh/crime/FxcpYLICH45Bj9Tq/",
   "https://www.mzamin.com/article/67495",
   "https://dailysangram.com/bangladesh/politics/N6VwugNnK8kCrsJG/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/education-campus/GlyRNZlWU3Or42zk/",
   "https://www.mzamin.com/article/73037",
   "https://www.mzamin.com/article/73038",
-  "https://www.mzamin.com/article/73036"
+  "https://www.mzamin.com/article/73036",
+  "https://www.mzamin.com/article/73041",
+  "https://www.mzamin.com/article/73042",
+  "https://www.mzamin.com/article/73040",
+  "https://dailysangram.com/bangladesh/politics/J5EnxFHSI53QG19C/"
  ],
  "posts": [
   {
@@ -7217,12 +7217,21 @@
   {
    "url": "https://www.mzamin.com/article/73036",
    "time": "2026-12-23T14:51:24.425932+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73041",
+   "time": "2026-12-23T15:10:45.040770+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73042",
+   "time": "2026-12-23T15:11:00.930009+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73040",
+   "time": "2026-12-23T15:11:13.396936+00:00"
   }
  ],
  "titles": [
-  "২৪ ডিসেম্বর থেকে ৫দিন ব্যাপী রিহ্যাব ফেয়ার শুরু",
-  "বেনাপোল ও দর্শনা সীমান্তে নিñিদ্র নিরাপত্তাবেষ্টনী",
-  "ভিয়েতনামের কারাগারে শতাধিক বাংলাদেশী",
   "আউটসোর্সিংয়ে নিয়োগ পাওয়া কর্মীর যোগদানে বাধা - MZamin",
   "গ্যাস বিক্রির ৪ হাজার ৫৯৭ কোটি টাকা ভ্যাট-ট্যাক্স সরকারি কোষাগারে জমা হয়নি - MZamin",
   "শরীর চাইলে বহুদূর যেতে চান তাসকিন - MZamin",
@@ -7519,7 +7528,10 @@
   "বিরল স্নায়ুরোগে জবি শিক্ষার্থী সামিয়ার মৃত্যু",
   "নড়াইলে মাছের ঘেরে বিদ্যুৎস্পৃষ্টে ২ জনের মৃত্যু - MZamin",
   "আফগানিস্তানে পাকিস্তানের বিমান হামলা, নিহত অন্তত ১২ - MZamin",
-  "কক্সবাজার প্রেসক্লাব মাহবুব সভাপতি, বাহারী সাধারণ সম্পাদক - MZamin"
+  "কক্সবাজার প্রেসক্লাব মাহবুব সভাপতি, বাহারী সাধারণ সম্পাদক - MZamin",
+  "জাবিতে ‘অদম্য ২৪’-এ অগ্নিসংযোগের ঘটনায় নিন্দা - MZamin",
+  "দর্শনা-গেদে রুটে ট্রেন চলাচল বন্ধে ভারতকে চিঠি - MZamin",
+  "শুধু একজনের বিচারে ফ্যাসিবাদ বন্ধ হবে না, সহযোগীদেরও আইনের আওতায় আনা হবে: আইনমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
