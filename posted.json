@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/nU0YUGCs8OkE/",
   "https://dailysangram.com/bangladesh/politics/kkknEXmR47wB/",
   "https://www.mzamin.com/article/67428",
   "https://www.mzamin.com/article/67429",
@@ -2999,25 +2998,10 @@
   "https://www.mzamin.com/article/72958",
   "https://www.mzamin.com/article/72959",
   "https://dailysangram.com/bangladesh/national/A0Ech723g91V/",
-  "https://dailysangram.com/economy/industry-commerce/mgzPXaILLOhZ/"
+  "https://dailysangram.com/economy/industry-commerce/mgzPXaILLOhZ/",
+  "https://dailysangram.com/international/zLaPf19gqm8f/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/HI1Aj14wguMg/",
-   "time": "2026-12-16T05:01:21.501014+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/0m7smP65UnKF/",
-   "time": "2026-12-16T05:01:34.152185+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70637",
-   "time": "2026-12-16T05:10:43.374888+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/C7Tjop4YRW9J/",
-   "time": "2026-12-16T05:10:55.606686+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70638",
    "time": "2026-12-16T05:20:41.931468+00:00"
@@ -7473,10 +7457,13 @@
   {
    "url": "https://dailysangram.com/economy/industry-commerce/mgzPXaILLOhZ/",
    "time": "2026-12-23T05:01:10.999662+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/zLaPf19gqm8f/",
+   "time": "2026-12-23T05:10:52.243673+00:00"
   }
  ],
  "titles": [
-  "বরিশাল থেকে টানা তৃতীয় দিনের মতো ছাড়েনি কোনো দূরপাল্লার বাস - MZamin",
   "এবার চলচ্চিত্রের কেন্দ্রীয় চরিত্রে সেন্টু - MZamin",
   "খুলনা-গোপালগঞ্জ-ঢাকামুখী বাস বন্ধ, চলছে বিকল্প রুটে - MZamin",
   "মেডিকেলে দেশসেরা হওয়া ইশরাকে ছাত্রশিবিরের সংবর্ধনা",
@@ -7775,7 +7762,8 @@
   "ভারত-আফগানিস্তানের ‘সন্ত্রাসী যোগসাজশ’, সামরিক পদক্ষেপের হুঁশিয়ারি পাকিস্তানের - MZamin",
   "রাস্তায় বালির বস্তা ফেলে অবরোধ, লাগানো হয়েছে কলাগাছ, চতুর্থ দিনেও বন্ধ দূরপাল্লার বাস - MZamin",
   "সামরিক বাহিনী কমান্ড ও স্টাফ কলেজের গ্র্যাজুয়েশন অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী",
-  "রমজানে পণ্যের সরবরাহে কঠোর সিদ্ধান্ত"
+  "রমজানে পণ্যের সরবরাহে কঠোর সিদ্ধান্ত",
+  "পেরুতে ভয়াবহ ভূমিধসে নিহত অন্তত ২৩"
  ],
  "seeded": [
   "dailysangram",
