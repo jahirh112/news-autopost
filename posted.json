@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67455",
   "https://www.mzamin.com/article/67456",
   "https://www.mzamin.com/article/67457",
   "https://dailysangram.com/bangladesh/country-news/yCU9v08J3zKO/",
@@ -2999,33 +2998,10 @@
   "https://www.mzamin.com/article/72987",
   "https://www.mzamin.com/article/72989",
   "https://www.mzamin.com/article/72988",
-  "https://www.mzamin.com/article/72990"
+  "https://www.mzamin.com/article/72990",
+  "https://www.mzamin.com/article/72991"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/JYjFwJhwshKe5wzP/",
-   "time": "2026-12-16T09:30:50.402762+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70665",
-   "time": "2026-12-16T09:31:01.771994+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/NTV6CCOAGRuz/",
-   "time": "2026-12-16T09:31:17.430311+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/stock-market/ZgfjNx8CiqRQ/",
-   "time": "2026-12-16T09:31:31.947268+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70664",
-   "time": "2026-12-16T09:31:44.115782+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70663",
-   "time": "2026-12-16T09:31:53.950940+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/asia/south-asia/DgYrWNdrHkZH/",
    "time": "2026-12-16T09:40:39.584755+00:00"
@@ -7425,10 +7401,13 @@
   {
    "url": "https://www.mzamin.com/article/72990",
    "time": "2026-12-23T09:11:02.521051+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72991",
+   "time": "2026-12-23T09:38:43.343056+00:00"
   }
  ],
  "titles": [
-  "পিএসএলে বিদেশিদের জন্য কাঁড়ি কাঁড়ি টাকা ঢালায় ক্ষুব্ধ হাফিজ - MZamin",
   "২০২৭ সালে শিক্ষাপ্রতিষ্ঠানে ছুটি ৭১ দিন - MZamin",
   "ঢাকায় ৩টি রুটে মনোরেল চালু করতে কাজ শুরু করার নিদের্শ প্রধানমন্ত্রীর - MZamin",
   "বিইউপির ‘অ্যাডভেন্ট এইচআর ৫.০’-এর চূড়ান্ত পর্ব ও পুরস্কার বিতরণী অনুষ্ঠিত - MZamin",
@@ -7727,7 +7706,8 @@
   "হাসিনাকে বাংলাদেশ সীমান্তে প্রবেশ আটকে দেয়ার খবর নাকচ করল ভারত - MZamin",
   "ঋণ পরিশোধে ব্যর্থ, নিলামে অনন্ত-বর্ষা’র জমি-কারখানা - MZamin",
   "ঢাকায় ই-রিকশার ভাড়া নির্ধারণ করল সরকার - MZamin",
-  "জাজিরায় ট্রাকে করে বালু ফেলে শরীয়তপুর-ঢাকা মহাসড়ক অবরোধ - MZamin"
+  "জাজিরায় ট্রাকে করে বালু ফেলে শরীয়তপুর-ঢাকা মহাসড়ক অবরোধ - MZamin",
+  "খুলনায় নাশকতার হাত থেকে রক্ষা পেল দুটি ট্রেন, সন্দেহভাজন আটক - MZamin"
  ],
  "seeded": [
   "dailysangram",
