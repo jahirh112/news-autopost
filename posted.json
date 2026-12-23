@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67469",
-  "https://www.mzamin.com/article/67471",
-  "https://dailysangram.com/bangladesh/accidents/BHD3fgebwwXwqizR/",
   "https://www.mzamin.com/article/67472",
   "https://www.mzamin.com/article/67473",
   "https://dailysangram.com/bangladesh/national/cnzgHyvuGVKL8L76/",
@@ -2999,29 +2996,12 @@
   "https://dailysangram.com/bangladesh/education-campus/lM2JH6Ke5BuuTIBN/",
   "https://www.mzamin.com/article/72999",
   "https://dailysangram.com/bangladesh/country-news/lsNQDTMs5Rnos00d/",
-  "https://www.mzamin.com/article/73000"
+  "https://www.mzamin.com/article/73000",
+  "https://www.mzamin.com/article/73001",
+  "https://dailysangram.com/bangladesh/country-news/P0DwG9esdazskHhQ/",
+  "https://dailysangram.com/bangladesh/crime/IdOTZ9TnNkbtlYS5/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/europe/dnyJC5pDjitH/",
-   "time": "2026-12-16T11:41:10.193609+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/europe/cTcwfrNrRcwV/",
-   "time": "2026-12-16T11:41:27.103374+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/2uCtS03cfJ9P/",
-   "time": "2026-12-16T11:41:40.337568+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/america/p3zKqFlb3ZTt/",
-   "time": "2026-12-16T11:50:43.049098+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/sports/football/kSjHOlrXCdZ5/",
-   "time": "2026-12-16T11:51:01.307195+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/services/EZYAgRLigShi/",
    "time": "2026-12-16T11:51:15.364450+00:00"
@@ -7349,11 +7329,17 @@
   {
    "url": "https://www.mzamin.com/article/73000",
    "time": "2026-12-23T11:40:56.101903+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73001",
+   "time": "2026-12-23T11:50:41.991486+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/P0DwG9esdazskHhQ/",
+   "time": "2026-12-23T11:50:58.664041+00:00"
   }
  ],
  "titles": [
-  "গ্রামীণফোন একাডেমির সঙ্গে জাতীয় বিশ্ববিদ্যালয়ের চুক্তি স্বাক্ষর",
-  "রিহ্যাবের পাঁচ দিনব্যাপী আবাসন মেলা শুরু ২৪ ডিসেম্বর - MZamin",
   "পাঁচটি প্রতিষ্ঠানের ৫ পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ - MZamin",
   "সংসদের মেয়াদ শেষ হওয়া পর্যন্ত সরকার স্থিতিশীল থাকবে: আনোয়ার ইব্রাহিম - MZamin",
   "গুলশান থানা বিএনপির আহ্বায়ক হলেন শরীফ উদ্দিন জুয়েল - MZamin",
@@ -7651,7 +7637,9 @@
   "তা’লীমুল কুরআন ফাউন্ডেশনের প্যানেল উস্তায ক্বারী নুরুল আমিনের ইন্তেকাল",
   "বাড়লো সময়, দোকানপাট খোলা থাকবে ১০টা পর্যন্ত - MZamin",
   "কুমারখালীর মুন্নির মেডিকেলে ভর্তির সাফল্যে তাঁর বাসায় গিয়ে শুভেচ্ছা জানালেন এমপি আফজাল",
-  "টিম বাসে গম্ভীরের গোপন ভিডিও ধারণ - MZamin"
+  "টিম বাসে গম্ভীরের গোপন ভিডিও ধারণ - MZamin",
+  "এশিয়ায় আসছে বিশ্বচ্যাম্পিয়ন আর্জেন্টিনা,  যেখানে খেলবে প্রীতি ম্যাচ - MZamin",
+  "নকলায় চেয়ারম্যান পদে মনোনয়ন জমা দিলেন সাংবাদিক রেজাউল হাসান সাফিত, চাইলেন ইউনিয়নবাসীর দোয়া"
  ],
  "seeded": [
   "dailysangram",
