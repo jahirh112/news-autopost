@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67451",
-  "https://dailysangram.com/bangladesh/country-news/OX1B3BSrt7DY/",
   "https://dailysangram.com/bangladesh/country-news/lSdegRrW0y1h/",
   "https://dailysangram.com/bangladesh/country-news/OvQf8VblCUTt/",
   "https://dailysangram.com/bangladesh/country-news/pDzkzjmasfSr/",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/72979",
   "https://www.mzamin.com/article/72980",
   "https://www.mzamin.com/article/72981",
-  "https://www.mzamin.com/article/72982"
+  "https://www.mzamin.com/article/72982",
+  "https://www.mzamin.com/article/72984",
+  "https://www.mzamin.com/article/72983"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70655",
-   "time": "2026-12-16T08:00:58.022821+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/OV5WsN7M3Nld/",
    "time": "2026-12-16T08:01:13.901820+00:00"
@@ -7445,11 +7441,17 @@
   {
    "url": "https://www.mzamin.com/article/72982",
    "time": "2026-12-23T07:50:57.247538+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72984",
+   "time": "2026-12-23T08:00:48.495348+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/72983",
+   "time": "2026-12-23T08:00:59.089419+00:00"
   }
  ],
  "titles": [
-  "শিক্ষাব্যবস্থার নিয়ন্ত্রণ নিতে রাজনীতিকরণের পথ নিয়েছে সরকারগুলো - MZamin",
-  "কেডিএ চেয়ারম্যানের সাথে ড্যাবের শুভেচ্ছা বিনিময়",
   "সুন্দরবনে বন বিভাগের অভিযানে আটটি হরিণ ধরার ফাঁদ উদ্ধার",
   "রূপসায় যুবকের হাত-পা কাটার ঘটনায় মূল অভিযুক্ত পনি গ্রেফতার",
   "খুলনায় তাঁতিদল নেতা হুমায়ুন হত্যা মামলার আসামি গ্রেফতার",
@@ -7747,7 +7749,9 @@
   "জ্যোতিদের ব্যর্থতার বৃত্ত, হোয়াইটওয়াশ বাংলাদেশ - MZamin",
   "আমরা সত্যিকার অর্থেই একটি মানবিক দেশ গড়ে তুলতে চাই: ক্রীড়া প্রতিমন্ত্রী - MZamin",
   "ম্যারাডোনার মৃত্যুতে বড় রায়, কারাদণ্ড পেলেন যারা - MZamin",
-  "বিদেশ থেকে উসকানি–নাশকতার নির্দেশনা দিচ্ছেন আওয়ামী লীগের পলাতক নেতারা - MZamin"
+  "বিদেশ থেকে উসকানি–নাশকতার নির্দেশনা দিচ্ছেন আওয়ামী লীগের পলাতক নেতারা - MZamin",
+  "ডি থ্রি টি-টোয়েন্টি লড়াইয়ে  ছয় দল, কে কোন দলে? - MZamin",
+  "ভারতের লাক্ষাদ্বীপ জুড়ে ক্ষোভের আগুন - MZamin"
  ],
  "seeded": [
   "dailysangram",
