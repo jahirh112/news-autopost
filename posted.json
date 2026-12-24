@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/UD0FUi4IxvT2tU9X/",
-  "https://www.mzamin.com/article/68652",
   "https://www.mzamin.com/article/68353",
   "https://dailysangram.com/bangladesh/country-news/ErdAvPQhAPNTlEUd/",
   "https://www.mzamin.com/article/68381",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/capital/f2vtnKbTiBPNS1GP/",
   "https://dailysangram.com/bangladesh/country-news/Xm2aF2RusPXvU4ql/",
   "https://dailysangram.com/bangladesh/education-campus/xUcufBc1ui3dwDMn/",
-  "https://dailysangram.com/bangladesh/politics/sNLRVVfDErx5kGrm/"
+  "https://dailysangram.com/bangladesh/politics/sNLRVVfDErx5kGrm/",
+  "https://dailysangram.com/bangladesh/country-news/KAHQ946GNrgOhSNf/",
+  "https://dailysangram.com/bangladesh/politics/h4CAlUbn2FfGy18j/"
  ],
  "posts": [
   {
@@ -7241,10 +7241,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/xUcufBc1ui3dwDMn/",
    "time": "2026-12-24T16:50:46.442602+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/KAHQ946GNrgOhSNf/",
+   "time": "2026-12-24T17:00:56.660290+00:00"
   }
  ],
  "titles": [
-  "একই মাঠে ১০ দিনে ১৫ ম্যাচ, উইকেট নিয়ে শঙ্কা - MZamin",
   "দ্বিতীয় ধাপের তফসিল বৃহস্পতিবার, ভোট ৪ঠা ফেব্রুয়ারি - MZamin",
   "শাহজাদপুরে স্বাস্থ্য প্রতিমন্ত্রী ও সুইডেনের রাষ্ট্রদূতের মতবিনিময় - MZamin",
   "ডি-থ্রি টি-টোয়েন্টির ফাইনাল হতে পারে বরিশালে - MZamin",
@@ -7543,7 +7546,8 @@
   "২৪ দিনে ভবনের পরিকল্পনা ও নকশা অনুমোদনের আশ্বাস মন্ত্রীর",
   "৫.১ মাত্রার ভূমিকম্প, কেঁপে উঠল রাজধানীসহ দেশ",
   "নতুন সভ্যতা গড়তে ঈমানি চেতনায় কুরআনন হাতে নিতে হবে মুসলিম যুবসমাজকে : অধ্যাপক মফিজুর রহমান",
-  "ঢাবি ভিসির পিএস বরখাস্তে সাবেক ভিপি সাদিক কায়েমের নিন্দা"
+  "ঢাবি ভিসির পিএস বরখাস্তে সাবেক ভিপি সাদিক কায়েমের নিন্দা",
+  "কুষ্টিয়াসহ দেশের দক্ষিণ-পশ্চিমাঞ্চলে জীববৈচিত্র্য ধ্বংসের পথে"
  ],
  "seeded": [
   "dailysangram",
