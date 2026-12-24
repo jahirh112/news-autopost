@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/69CXqu776w9Wl5cy/",
   "https://www.mzamin.com/article/68740",
   "https://www.mzamin.com/article/68726",
   "https://www.mzamin.com/article/68374",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/73134",
   "https://dailysangram.com/bangladesh/country-news/mM6ZjRrPcFacq1Py/",
   "https://www.mzamin.com/article/73135",
-  "https://www.mzamin.com/article/73136"
+  "https://www.mzamin.com/article/73136",
+  "https://www.mzamin.com/article/73137"
  ],
  "posts": [
   {
@@ -7185,10 +7185,13 @@
   {
    "url": "https://www.mzamin.com/article/73136",
    "time": "2026-12-24T07:11:09.908463+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73137",
+   "time": "2026-12-24T07:20:44.074764+00:00"
   }
  ],
  "titles": [
-  "ভোমরা সীমান্তে পরিদর্শনে জামায়াত নেতারা",
   "আধিপত্য বিস্তারকে কেন্দ্র করে গোপালগঞ্জে দু’পক্ষের সংঘর্ষ, নিহত ২ - MZamin",
   "অস্ট্রেলিয়া দলে ফিরলেন মারফি, জায়গা হলো না লায়নের - MZamin",
   "সুন্দরবনে অভয়ারণ্য কমছে, দখল-অনিয়ম বন্ধের দাবি টিআইবির - MZamin",
@@ -7487,7 +7490,8 @@
   "হাসিনা ফিরবেন না, দণ্ডিতদের ফরেনার্স অ্যাক্টে গ্রেপ্তার করে ফেরত দেয়ার অনুরোধ চিফ প্রসিকিউটরের - MZamin",
   "লোকালয়সংলগ্ন সুন্দরবনে বাঘের পদচিহ্ন ও চোরাশিকারির ফাঁদ",
   "ভারতকে সিদ্ধান্ত নিতে হবে বাংলাদেশ অথবা হাসিনার সঙ্গে সম্পর্ক - MZamin",
-  "নিজেকে গড়ে তোলো, দেশের জন্য কাজ করো: শিক্ষার্থীদের প্রতি প্রধানমন্ত্রী - MZamin"
+  "নিজেকে গড়ে তোলো, দেশের জন্য কাজ করো: শিক্ষার্থীদের প্রতি প্রধানমন্ত্রী - MZamin",
+  "যুক্তরাষ্ট্র-চীন বাণিজ্যযুদ্ধের বিরতি ১০ই জুলাই পর্যন্ত বাড়ালেন ট্রাম্প - MZamin"
  ],
  "seeded": [
   "dailysangram",
