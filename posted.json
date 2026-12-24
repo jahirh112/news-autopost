@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68774",
-  "https://www.mzamin.com/article/68626",
-  "https://dailysangram.com/economy/banking-insurance/qpfVMnz53YoZhOXf/",
   "https://dailysangram.com/international/asia/middle-east/xZZyo30iTmYd/",
   "https://www.mzamin.com/article/68735",
   "https://www.mzamin.com/article/68773",
@@ -2999,17 +2996,12 @@
   "https://dailysangram.com/bangladesh/crime/dUbduZqKnDuJxPOn/",
   "https://dailysangram.com/bangladesh/country-news/GNJaydqGHrQql0zt/",
   "https://dailysangram.com/bangladesh/country-news/CHfo0ctOgTIpGFWV/",
-  "https://www.mzamin.com/article/73128"
+  "https://www.mzamin.com/article/73128",
+  "https://dailysangram.com/bangladesh/national/s07GfDN2yK2BFdX2/",
+  "https://dailysangram.com/bangladesh/country-news/8edv7J95CSKR7Rmd/",
+  "https://www.mzamin.com/article/73129"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70976",
-   "time": "2026-12-17T06:10:55.157070+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/McCDs16p8any1eRJ/",
-   "time": "2026-12-17T06:20:50.789072+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70978",
    "time": "2026-12-17T06:30:43.808722+00:00"
@@ -7149,12 +7141,21 @@
   {
    "url": "https://www.mzamin.com/article/73128",
    "time": "2026-12-24T06:01:16.839493+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/s07GfDN2yK2BFdX2/",
+   "time": "2026-12-24T06:20:45.694536+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/8edv7J95CSKR7Rmd/",
+   "time": "2026-12-24T06:20:55.251134+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73129",
+   "time": "2026-12-24T06:21:05.936824+00:00"
   }
  ],
  "titles": [
-  "সাইবার হামলা নিয়ে আতঙ্কিত হওয়ার কিছু নেই: অর্থমন্ত্রী",
-  "মোদি বললেন, ভারত সবকিছুর মালিক হয়ে গেলে বিশ্ব ক্রিকেটই মারা যাবে - MZamin",
-  "দুই উপজেলায় ৭২ ঘণ্টা মোটরসাইকেল চলাচলে নিষেধাজ্ঞা",
   "নতুন চুক্তির পর নেইমার বললেন, গল্পটা চলতেই থাকবে - MZamin",
   "শহীদ সোহরাওয়ার্দী মেডিকেলে সুযোগ পাওয়া গুরুদাসপুরের গোলাম মোর্শেদকে শিবিরের সংবর্ধনা",
   "১৬ থেকে ৩০ বছর বয়সী নাগরিকদের বাধ্যতামূলক সামরিক ও আত্মরক্ষামূলক প্রশিক্ষণের নির্দেশনা চেয়ে হাইকোর্টে রিট - MZamin",
@@ -7451,7 +7452,10 @@
   "​দেশে ভূমিকম্প অনুভূত - MZamin",
   "মধ্যরাতে টঙ্গীতে ছিন্নমূল মানুষের পাশে মেয়রপ্রার্থী ড. হাফিজুর রহমান",
   "ভবদহ-বিলডাকাতিয়ার জলাবদ্ধতা নিরসনে ১ হাজার ৬৬ কোটি টাকার মেগা প্রকল্প",
-  "দৌলতদিয়ায় ফেরিতে ওঠার সময় ব্যারিকেড ভেঙে ঝুলে পড়ল ট্রাক - MZamin"
+  "দৌলতদিয়ায় ফেরিতে ওঠার সময় ব্যারিকেড ভেঙে ঝুলে পড়ল ট্রাক - MZamin",
+  "জাতিসংঘের অন্তর্বর্তীকালীন মহাসচিবকে শপথ পড়ালেন খলিলুর রহমান",
+  "গাজীপুরে উৎসবমুখর বই বিতরণ",
+  "কাশিয়ানীতে নির্বাচন অফিসে পেট্রল বোমা নিক্ষেপ - MZamin"
  ],
  "seeded": [
   "dailysangram",
