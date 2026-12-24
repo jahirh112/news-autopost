@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68362",
-  "https://dailysangram.com/bangladesh/national/cGwzeFKu6sBCZKBs/",
-  "https://dailysangram.com/bangladesh/politics/8YMgrILWnKIVlfrq/",
-  "https://dailysangram.com/bangladesh/national/ElTnybthMPb5VNj4/",
-  "https://dailysangram.com/bangladesh/country-news/nZo9erZgLrOuVzUN/",
   "https://www.mzamin.com/article/68387",
   "https://www.mzamin.com/article/68355",
   "https://www.mzamin.com/article/67782",
@@ -2999,21 +2994,14 @@
   "https://dailysangram.com/bangladesh/ewRCLzahYPCO8Aam/",
   "https://dailysangram.com/bangladesh/national/XyOQIv9m8q6eM64F/",
   "https://dailysangram.com/bangladesh/national/Z96lOyvEfJZjI3Lv/",
-  "https://dailysangram.com/bangladesh/capital/nau04ggj5Jq3rda1/"
+  "https://dailysangram.com/bangladesh/capital/nau04ggj5Jq3rda1/",
+  "https://dailysangram.com/bangladesh/national/wynHmh1QNc1ArMm3/",
+  "https://dailysangram.com/bangladesh/capital/CsHaWWWdk29SB990/",
+  "https://dailysangram.com/bangladesh/PhIFrmztdN5S06Er/",
+  "https://dailysangram.com/bangladesh/politics/3b9gvGpTN0q0uAxN/",
+  "https://dailysangram.com/bangladesh/capital/f2vtnKbTiBPNS1GP/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/zjeaDsvqiltig54p/",
-   "time": "2026-12-17T16:30:57.277235+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/IIaZIfdNQIKsPVFL/",
-   "time": "2026-12-17T16:31:12.394299+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71302",
-   "time": "2026-12-17T16:31:24.345954+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/7dH288iAuFsdCNnf/",
    "time": "2026-12-17T17:41:24.897485+00:00"
@@ -7233,12 +7221,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/ewRCLzahYPCO8Aam/",
    "time": "2026-12-24T16:21:42.438097+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/wynHmh1QNc1ArMm3/",
+   "time": "2026-12-24T16:30:52.303314+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/CsHaWWWdk29SB990/",
+   "time": "2026-12-24T16:31:03.120462+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/PhIFrmztdN5S06Er/",
+   "time": "2026-12-24T16:31:27.167120+00:00"
   }
  ],
  "titles": [
-  "জৈন্তাপুরের নান্দনিক ডিবির হাওর পর্যটকদের জন্য এক অনন্য মেলবন্ধন",
-  "চট্টগ্রাম বিশ্ববিদ্যালয়ে পোষ্য কোটা বাতিল",
-  "দেশের মানুষ এবার হাসিনাকে লাল কার্ড দেখাবে: হুইপ দুলু - MZamin",
   "প্রধানমন্ত্রীর স্বদেশ প্রত্যাবর্তনের বর্ষপূর্তি ঘিরে ক্রীড়াঙ্গনে বিশেষ আয়োজন - MZamin",
   "বাংলাদেশের স্থিতিশীলতা বিনষ্ট করার চেষ্টা চলছে - MZamin",
   "একই মাঠে ১০ দিনে ১৫ ম্যাচ, উইকেট নিয়ে শঙ্কা - MZamin",
@@ -7535,7 +7532,10 @@
   "তিনস্থানে কার্যক্রম নিষিদ্ধ আওয়ামী দুর্বৃত্তদের আগুন সন্ত্রাস ও ভাঙচুর",
   "নাটোরে ট্রেনের ৫টি বগি লাইনচ্যুত",
   "ফ্যাসিস্ট হাসিনার ফেরার ঘোষণা দেশকে সংঘাতের দিকে ঠেলে দেওয়ার চক্রান্ত",
-  "আজ খ্রীস্টান ধর্মাবলম্বীদের শুভ বড়দিন"
+  "আজ খ্রীস্টান ধর্মাবলম্বীদের শুভ বড়দিন",
+  "বাংলাদেশ এখনো নানা বহুমুখী চ্যালেঞ্জ মোকাবিলা করে অত্যন্ত কঠিন পরিস্থিতির মধ্য দিয়ে এগিয়ে যাচ্ছে বলে মন্তব্য করেছেন পররাষ্ট্র সচিব সালাহউদ্দিন নোমান চৌধুরী।",
+  "২৪ দিনে ভবনের পরিকল্পনা ও নকশা অনুমোদনের আশ্বাস মন্ত্রীর",
+  "৫.১ মাত্রার ভূমিকম্প, কেঁপে উঠল রাজধানীসহ দেশ"
  ],
  "seeded": [
   "dailysangram",
