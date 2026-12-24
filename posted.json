@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68772",
-  "https://www.mzamin.com/article/68749",
-  "https://dailysangram.com/international/Ki3QoR6E9Lc36mM8/",
   "https://dailysangram.com/bangladesh/national/TXvGkrwMYrpEuoft/",
   "https://www.mzamin.com/article/68775",
   "https://www.mzamin.com/article/68778",
@@ -2999,17 +2996,12 @@
   "https://www.mzamin.com/article/73121",
   "https://dailysangram.com/bangladesh/national/CVpTNQaty2wPDLzf/",
   "https://www.mzamin.com/article/73122",
-  "https://www.mzamin.com/article/73123"
+  "https://www.mzamin.com/article/73123",
+  "https://www.mzamin.com/article/73127",
+  "https://www.mzamin.com/article/73126",
+  "https://dailysangram.com/bangladesh/crime/dUbduZqKnDuJxPOn/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70974",
-   "time": "2026-12-17T05:40:40.588182+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/XzHKDOProzgEw5qQ/",
-   "time": "2026-12-17T05:50:41.315754+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70975",
    "time": "2026-12-17T06:00:52.356880+00:00"
@@ -7141,11 +7133,17 @@
   {
    "url": "https://www.mzamin.com/article/73122",
    "time": "2026-12-24T05:20:37.568142+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73127",
+   "time": "2026-12-24T05:50:44.701495+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73126",
+   "time": "2026-12-24T05:50:53.281363+00:00"
   }
  ],
  "titles": [
-  "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী - MZamin",
-  "বৈরুত বন্দরে বিস্ফোরণ ঘটনায় অভিযুক্তদের বিরুদ্ধে অভিযোগপত্র - MZamin",
   "ফাইনাল বরিশালে আয়োজনের চেষ্টা থাকবে: ক্রীড়া প্রতিমন্ত্রী - MZamin",
   "রাষ্ট্রের ইতিবাচক পরিবর্তনে তারুণ্যের শক্তিকে উৎসাহিত করতে সরকার সচেষ্ট: প্রধানমন্ত্রী - MZamin",
   "মগবাজারে ফ্লাইওভারের ওপর থেকে ককটেল নিক্ষেপ - MZamin",
@@ -7443,7 +7441,9 @@
   "চার ফুট বরফে চাপা কাশ্মীরের সোনমার্গ, বাড়ি-দোকানে যেতে বরফের ভিতর দিয়ে সুড়ঙ্গ করছেন স্থানীয়রা - MZamin",
   "ফেনীতে মধ্যরাতে ছাত্রলীগের ব্যানারে মশাল মিছিল - MZamin",
   "ইউপি নির্বাচন: প্রথম ধাপে মনোনয়নপত্র জমার শেষ দিন আজ",
-  "যানবাহনকে বিক্ষোভের হাতিয়ার হিসেবে ব্যবহার করা উচিত নয় - MZamin"
+  "যানবাহনকে বিক্ষোভের হাতিয়ার হিসেবে ব্যবহার করা উচিত নয় - MZamin",
+  "বাংলাদেশে তুরস্কের নতুন রাষ্ট্রদূত হচ্ছেন এনগিন আরিকান - MZamin",
+  "​দেশে ভূমিকম্প অনুভূত - MZamin"
  ],
  "seeded": [
   "dailysangram",
