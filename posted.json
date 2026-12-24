@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/hMFg1u0urVCE/",
   "https://dailysangram.com/bangladesh/politics/t3dKbtEjyd5Z/",
   "https://dailysangram.com/bangladesh/capital/f3D9b23cVKXKq9zT/",
   "https://dailysangram.com/international/JuLmANtHGGBH2G3e/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/crime/EXWMsinO5oQk4uJp/",
   "https://dailysangram.com/economy/banking-insurance/96CtCcTUbo9SW15y/",
   "https://dailysangram.com/bangladesh/country-news/w4VV5Mmz8deGPPId/",
-  "https://dailysangram.com/bangladesh/politics/p99qVbH3iybpiiEy/"
+  "https://dailysangram.com/bangladesh/politics/p99qVbH3iybpiiEy/",
+  "https://dailysangram.com/bangladesh/country-news/HVRzjsh3pvNv181q/"
  ],
  "posts": [
   {
@@ -7129,10 +7129,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/w4VV5Mmz8deGPPId/",
    "time": "2026-12-24T01:50:42.683768+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/HVRzjsh3pvNv181q/",
+   "time": "2026-12-24T01:55:24.197464+00:00"
   }
  ],
  "titles": [
-  "ইরানে বড় ধরনের হামলার পরিকল্পনা বাতিল করেছে নতুন ইসরাইল সরকার: নেতানিয়াহু - MZamin",
   "খলিফা হাফতারের স্থলাভিষিক্ত হয়ে পূর্ব লিবিয়ার সেনাপ্রধান হচ্ছেন সাদ্দাম হাফতার - MZamin",
   "সাংবাদিক জ ই মামুন গ্রেপ্তার - MZamin",
   "বড়াইগ্রামে মধ্যরাতে দুর্বৃত্তদের এলোপাতাড়ি গুলিবর্ষণ, বিএনপি'র ৫ নেতা-কর্মী আহত - MZamin",
@@ -7431,7 +7434,8 @@
   "ফ্যাসিস্ট হাসিনার ডিসেম্বরে ফেরা নিয়ে নানা সমীকরণ",
   "আওয়ামী লীগের সহিংস তাণ্ডবে",
   "সাইবার হামলায় ১৩ প্রতিষ্ঠানের সার্ভার ডাউন, ঝুঁকিমুক্ত হলেই চালু",
-  "হিলিতে জামায়াতে ইসলামীর প্রতিবাদী সমাবেশ আজ"
+  "হিলিতে জামায়াতে ইসলামীর প্রতিবাদী সমাবেশ আজ",
+  "ঈমান ও দ্বীনের জন্য আত্মোৎসর্গের মানসিকতা গড়ে তুলতে হবে"
  ],
  "seeded": [
   "dailysangram",
