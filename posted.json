@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68665",
-  "https://dailysangram.com/bangladesh/national/bGsMK5Qq8024GOGn/",
-  "https://www.mzamin.com/article/68711",
-  "https://www.mzamin.com/article/68623",
   "https://www.mzamin.com/article/67865",
   "https://dailysangram.com/bangladesh/national/qG8haczhXprn0pjd/",
   "https://dailysangram.com/bangladesh/national/9f3aZJp26YKMUY3M/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/education-campus/gz0qrYnY8GzNrW78/",
   "https://dailysangram.com/bangladesh/country-news/Lv95lWxjfpgP1v9D/",
   "https://dailysangram.com/bangladesh/country-news/5wwsduvyFnYrVYoz/",
-  "https://www.mzamin.com/article/73158"
+  "https://www.mzamin.com/article/73158",
+  "https://dailysangram.com/bangladesh/education-campus/dayt0De6GsTZhrYu/",
+  "https://www.mzamin.com/article/73160",
+  "https://dailysangram.com/economy/industry-commerce/uSJavjciOncLvNgl/",
+  "https://www.mzamin.com/article/73159"
  ],
  "posts": [
   {
@@ -7257,13 +7257,25 @@
   {
    "url": "https://www.mzamin.com/article/73158",
    "time": "2026-12-24T10:20:37.183613+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/dayt0De6GsTZhrYu/",
+   "time": "2026-12-24T10:30:58.936552+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73160",
+   "time": "2026-12-24T10:31:20.264593+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/industry-commerce/uSJavjciOncLvNgl/",
+   "time": "2026-12-24T10:31:31.050361+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73159",
+   "time": "2026-12-24T10:31:58.923252+00:00"
   }
  ],
  "titles": [
-  "শিক্ষার্থীদের দেখে নতুন করে আশাবাদী হয়ে উঠেছি: প্রেসিডেন্ট - MZamin",
-  "৩৬ কোটি টাকায় মুলতানেই স্টিভ স্মিথ - MZamin",
-  "অজিত দোভাল ও শীর্ষ নিরাপত্তা কর্মকর্তাদের সঙ্গে ভারতের স্বরাষ্ট্রমন্ত্রীর বৈঠক - MZamin",
-  "সার্বজনীন মজুরি কাঠামো না থাকায় বঞ্চিত শ্রমিকেরা: আতিকুর রহমান",
   "‘শুধু একটা স্নাইপার এর অভাব ছিল’-মন্তব্য করা শিক্ষার্থীকে স্থায়ী বহিষ্কার - MZamin",
   "কেএমপির নতুন কমিশনার নাজমুল করিম খান",
   "শেখ হাসিনাকে বাংলাদেশ থেকে ট্রাভেল পাস নিতে হবে: জয়সোয়াল - MZamin",
@@ -7559,7 +7571,11 @@
   "আদর্শ মানুষ গড়ার প্রত্যয়ে এগিয়ে চলছে ইন্টারন্যাশনাল পিস স্কুল",
   "বাগাতিপাড়ায় ২৮ হাজার ২১৫ জন শিক্ষার্থী পেল নতুন বই",
   "গাকৃবি হাই স্কুলে আগাম বই বিতরণ উৎসবের উদ্বোধন করলেন ভিসি",
-  "সিয়ামের মৃত্যুতে ফের উত্তপ্ত টেকেরহাট, ষষ্ঠ দিনেও অবরোধ - MZamin"
+  "সিয়ামের মৃত্যুতে ফের উত্তপ্ত টেকেরহাট, ষষ্ঠ দিনেও অবরোধ - MZamin",
+  "হুকুমের গোলাম ভিসি-প্রোভিসি কর্তৃক মব করে দলীয় ক্যাডারকে শিক্ষক নিয়োগ অবৈধ: সাদিক কায়েম",
+  "ইংল্যান্ড সিরিজের বাকি দুই টেস্টেও নেই এনগিডি - MZamin",
+  "এমএফএস ব্যবহারে গ্রামীণ পরিবারের আয় বাড়ে বছরে লাখ টাকা",
+  "সামাজিক যোগাযোগমাধ্যমে মতপ্রকাশের স্বাধীনতার নামে অনেক ক্ষেত্রে শালীনতা বজায় রাখা হচ্ছে না - MZamin"
  ],
  "seeded": [
   "dailysangram",
