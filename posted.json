@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67784",
-  "https://www.mzamin.com/article/68654",
   "https://www.mzamin.com/article/68390",
   "https://dailysangram.com/bangladesh/country-news/dMoI84TI4i5Iy88b/",
   "https://www.mzamin.com/article/68356",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73209",
   "https://dailysangram.com/bangladesh/national/WoLaENTwox3E0uNZ/",
   "https://www.mzamin.com/article/73211",
-  "https://www.mzamin.com/article/73212"
+  "https://www.mzamin.com/article/73212",
+  "https://dailysangram.com/bangladesh/capital/ZdIRLPjFEmxagXag/",
+  "https://www.mzamin.com/article/73215"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/QN4Xd79joVMmaTnu/",
-   "time": "2026-12-17T16:00:56.711664+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/AdLkNVDwF6V6Eu1o/",
    "time": "2026-12-17T16:10:49.504536+00:00"
@@ -7233,11 +7229,17 @@
   {
    "url": "https://www.mzamin.com/article/73212",
    "time": "2026-12-24T15:51:03.848095+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/ZdIRLPjFEmxagXag/",
+   "time": "2026-12-24T16:00:56.196616+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73215",
+   "time": "2026-12-24T16:01:06.486563+00:00"
   }
  ],
  "titles": [
-  "মেডিকেল ভর্তির সুযোগ পেলেন তারাগঞ্জের মাদরাসা শিক্ষার্থী আয়েশা",
-  "আগাম নির্বাচনের দাবি নাকচ করলেন আনোয়ার ইব্রাহিম",
   "হাসিনা স্বেচ্ছায় ফিরতে চাইলে বাংলাদেশ",
   "বনবিভাগের অসাধু কর্মকর্তা কর্মচারীদের দুর্নীতিতে সুন্দরবনের দীর্ঘস্থায়ী ক্ষতি হচ্ছে  -- টিআইবি",
   "কালেমা তাইয়্যেবা প্রদর্শনের সরকারি উদ্যোগকে অভিনন্দন",
@@ -7535,7 +7537,9 @@
   "বিটিভিকে জনগণের মুখপাত্র হয়ে উঠতে হবে: প্রধানমন্ত্রী - MZamin",
   "শেখ হাসিনার প্রত্যাবর্তনের কৌশল: বৈধতা ও রাজনৈতিক টিকে থাকার লড়াই - MZamin",
   "সাইবার হামলায় কোনো গ্রাহকের ব্যক্তিগত তথ্য বা অর্থের ক্ষতি হয়নি: নগদ - MZamin",
-  "পশ্চিমা তেল কোম্পানিগুলোর মুনাফা ২০ হাজার কোটি ডলার ছাড়াতে পারে - MZamin"
+  "পশ্চিমা তেল কোম্পানিগুলোর মুনাফা ২০ হাজার কোটি ডলার ছাড়াতে পারে - MZamin",
+  "আগামীকাল জিন্নাহর জন্মবার্ষিকীতে শাহবাগে আধিপত্যবাদবিরোধী কার্নিভাল ও গণআলোচনা",
+  "দক্ষিণে যোগাযোগের লাইফলাইন এখন ফরিদপুর - MZamin"
  ],
  "seeded": [
   "dailysangram",
