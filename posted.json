@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/8JiJ7IkSTHk7ls9u/",
-  "https://dailysangram.com/bangladesh/politics/9e6Ou1XUhvV8f4iU/",
-  "https://www.mzamin.com/article/68130",
   "https://dailysangram.com/bangladesh/health/8RGWIb8petXmKhvZ/",
   "https://www.mzamin.com/article/67870",
   "https://dailysangram.com/bangladesh/politics/CGL8dtamxeSEaGRy/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/73109",
   "https://dailysangram.com/bangladesh/court/ShsVMSkXxALouyWQ/",
   "https://dailysangram.com/bangladesh/court/jSwks210R1vBE8di/",
-  "https://dailysangram.com/bangladesh/politics/V0UrmlhqLzsgRzRP/"
+  "https://dailysangram.com/bangladesh/politics/V0UrmlhqLzsgRzRP/",
+  "https://dailysangram.com/bangladesh/6z2g2efzi64SPpYP/",
+  "https://dailysangram.com/bangladesh/national/3eASbkhCzCjOXor0/",
+  "https://dailysangram.com/bangladesh/national/pqvxgXLZUNgweBPq/"
  ],
  "posts": [
   {
@@ -7113,10 +7113,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/court/jSwks210R1vBE8di/",
    "time": "2026-12-24T01:10:53.714615+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/6z2g2efzi64SPpYP/",
+   "time": "2026-12-24T01:20:46.508664+00:00"
   }
  ],
  "titles": [
-  "ফেনীতে মধ্যরাতে যুবলীগের মশাল মিছিল - MZamin",
   "বাসা, অফিসে ‘অভিযান’, দলীয় নেতা-কর্মীরা পুলিশের ভূমিকায় - MZamin",
   "পাকিস্তানের অভিযোগ উড়িয়ে দিল নয়াদিল্লি - MZamin",
   "টানা তৃতীয় দিনের মতো গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল বন্ধ, গাছ ফেলে ও টায়ার জ্বালিয়ে ব্যারিকেড - MZamin",
@@ -7415,7 +7418,8 @@
   "ডিজিটাল লেনদেনে সীমাবদ্ধতায় ই-কমার্স ব্যবসায়ীদের ভোগান্তি - MZamin",
   "আওয়ামী লীগের সহিংসতা শুরুতেই স্মার্টলি হ্যান্ডল করা উচিত ছিল : ডা. শফিকুর রহমান - MZamin",
   "শুধু শেখ হাসিনাকে ফাঁসিতে ঝুলালেই ফ্যাসিজমের অবসান হবে না : আইনমন্ত্রী",
-  "ট্রাইব্যুনালে মৃত্যুদণ্ডপ্রাপ্ত আসামীদের দেশে ফেরার আহ্বান চিফ প্রসিকিউটরের"
+  "ট্রাইব্যুনালে মৃত্যুদণ্ডপ্রাপ্ত আসামীদের দেশে ফেরার আহ্বান চিফ প্রসিকিউটরের",
+  "ফ্যাসিস্ট হাসিনার ডিসেম্বরে ফেরা নিয়ে নানা সমীকরণ"
  ],
  "seeded": [
   "dailysangram",
