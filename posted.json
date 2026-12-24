@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/yxSKe9jUAFZ7i4DU/",
-  "https://www.mzamin.com/article/68409",
   "https://www.mzamin.com/article/67857",
   "https://www.mzamin.com/article/67918",
   "https://www.mzamin.com/article/68659",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/country-news/0X3ALVtIa1JumnLh/",
   "https://www.mzamin.com/article/73177",
   "https://www.mzamin.com/article/73175",
-  "https://www.mzamin.com/article/73176"
+  "https://www.mzamin.com/article/73176",
+  "https://dailysangram.com/bangladesh/education-campus/yhTE5hOVzaYwywuQ/",
+  "https://www.mzamin.com/article/73178"
  ],
  "posts": [
   {
@@ -7205,10 +7205,13 @@
   {
    "url": "https://www.mzamin.com/article/73175",
    "time": "2026-12-24T14:02:21.799953+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/yhTE5hOVzaYwywuQ/",
+   "time": "2026-12-24T14:10:46.005982+00:00"
   }
  ],
  "titles": [
-  "২০২৮ সালের মধ্যে দেশব্যাপী ভূমি ডেটা ডিজিটালাইজেশন সম্পন্ন হবে: ভূমি প্রতিমন্ত্রী - MZamin",
   "ড. ইউনূসের চেয়ে তারেক রহমান শতগুণে ভালো দেশ চালাচ্ছেন: কাদের সিদ্দিকী - MZamin",
   "কালিয়াকৈরে গ্রামীণ অবকাঠামো উন্নয়নে ১৬ প্রকল্পে চেক দিলেন এমপি নাজমুন্নাহার",
   "মসজিদে ইমামতি করে পড়াশোনা, পটুয়াখালির মাইনুদ্দীনের মেডিকেল জয়",
@@ -7507,7 +7510,8 @@
   "প্রধানমন্ত্রীর ভারত সফর ১৪-২১ জানুয়ারির মধ্যে, আলোচনা চলছে - MZamin",
   "১৫ লাখ মানুষের স্বপ্নের বগা সেতু নির্মাণে ড. মাসুদের দীর্ঘদিনের প্রচেষ্টা সফল",
   "সোনা, রুপা ও পাম তেল দিয়ে সিএসইর কমোডিটি বাজার চালু হচ্ছে - MZamin",
-  "ঢাকায় ভিটামিন ‘এ’ প্লাস ক্যাম্পেইন ২৯শে ডিসেম্বর, লক্ষ্য ৫ লাখ ৫২ হাজার শিশু - MZamin"
+  "ঢাকায় ভিটামিন ‘এ’ প্লাস ক্যাম্পেইন ২৯শে ডিসেম্বর, লক্ষ্য ৫ লাখ ৫২ হাজার শিশু - MZamin",
+  "মাভাবিপ্রবিতে চালু হলো নতুন তিনটি অফিস"
  ],
  "seeded": [
   "dailysangram",
