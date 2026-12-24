@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68661",
   "https://www.mzamin.com/article/68704",
   "https://www.mzamin.com/article/67919",
   "https://www.mzamin.com/article/68410",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/73170",
   "https://www.mzamin.com/article/73171",
   "https://dailysangram.com/bangladesh/country-news/C8WvudvWrXBxBDMS/",
-  "https://www.mzamin.com/article/73172"
+  "https://www.mzamin.com/article/73172",
+  "https://www.mzamin.com/article/73173"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71008",
-   "time": "2026-12-17T13:30:44.071429+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71007",
-   "time": "2026-12-17T13:30:54.456523+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71006",
    "time": "2026-12-17T13:31:03.436866+00:00"
@@ -7209,10 +7201,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/C8WvudvWrXBxBDMS/",
    "time": "2026-12-24T13:10:43.438699+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73173",
+   "time": "2026-12-24T13:30:50.082088+00:00"
   }
  ],
  "titles": [
-  "নগদ ডলারের বিনিময় হার প্রকাশ করবে বাংলাদেশ ব্যাংক - MZamin",
   "৩১ ডিসেম্বরের মধ্যে রিটার্ন না দিলে অন্তত ৩ হাজার টাকা জরিমানা",
   "বুটেক্সের জন্মদিনে নীরব ক্যাম্পাস - MZamin",
   "বাংলাদেশের সঙ্গে আগ্রাসী আচরণ করলে দেশের মানুষ বসে থাকবে না: ড. হামিদ আযাদ",
@@ -7511,7 +7506,8 @@
   "সাইবার সুরক্ষা আইনের খসড়ায় নাগরিক সমাজের নানামুখী দাবি; ৭ দিনের মধ্যে লিখিত সুপারিশ চাইল সরকার - MZamin",
   "সাতক্ষীরা সীমান্তে বিএসএফের হঠাৎ ব্যাপক মহড়া, সতর্ক অবস্থানে বিজিবি-জামায়াত-বিএনপি",
   "এজিএম-এ রানার অটোমোবাইলসের ১০% নগদ লভ্যাংশ অনুমোদন - MZamin",
-  "শিক্ষার্থীদের আলোকিত মানুষ হতে হবে: অধ্যাপক এবিএম ফজলুল করীম"
+  "শিক্ষার্থীদের আলোকিত মানুষ হতে হবে: অধ্যাপক এবিএম ফজলুল করীম",
+  "ধর্মীয় ও নৈতিক শিক্ষায় শিশুদের গড়ে তোলার আহ্বান ধর্মমন্ত্রীর - MZamin"
  ],
  "seeded": [
   "dailysangram",
