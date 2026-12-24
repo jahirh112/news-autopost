@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/8hx4r4ahOe2uahym/",
-  "https://dailysangram.com/bangladesh/politics/ZD5MgP0rnHZ6dXIf/",
-  "https://dailysangram.com/bangladesh/politics/U7phkHVTJuw0I4RM/",
   "https://dailysangram.com/bangladesh/politics/HjlVamQSnZJxrxIf/",
   "https://dailysangram.com/bangladesh/politics/EVrMHCZWboSrerUg/",
   "https://dailysangram.com/bangladesh/national/s3hnJGZa9NiGv2KU/",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/crime/1zwwjKrYuQe51ET0/",
   "https://www.mzamin.com/article/73117",
   "https://dailysangram.com/bangladesh/politics/TeNstzqUGuEl2xab/",
-  "https://www.mzamin.com/article/73118"
+  "https://www.mzamin.com/article/73118",
+  "https://dailysangram.com/bangladesh/national/1AjTsyoWImUoShwX/",
+  "https://www.mzamin.com/article/73120",
+  "https://www.mzamin.com/article/73119"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70967",
-   "time": "2026-12-17T04:40:37.893019+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70969",
    "time": "2026-12-17T04:50:46.759969+00:00"
@@ -7153,12 +7149,21 @@
   {
    "url": "https://www.mzamin.com/article/73118",
    "time": "2026-12-24T04:30:56.684160+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/1AjTsyoWImUoShwX/",
+   "time": "2026-12-24T04:40:35.274381+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73120",
+   "time": "2026-12-24T04:40:45.657272+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73119",
+   "time": "2026-12-24T04:40:55.764735+00:00"
   }
  ],
  "titles": [
-  "দৈনিক সংগ্রামে সংবাদ প্রকাশের পর কালীগঞ্জে দুই কর্মচারীকে শোকজ",
-  "'জয় বাংলা' স্লোগান দিয়ে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রল বোমা নিক্ষেপ - MZamin",
-  "জাতিসংঘের অন্তর্বর্তী মহাসচিব হলেন ক্যাথরিন পোলার্ড",
   "চীনে আবারও শনাক্ত প্রাণঘাতী মার্স ভাইরাস, কতটা ভয়াবহ রোগ? - MZamin",
   "টেকেরহাটে ঢাকা-বরিশাল মহাসড়কে সীমিত পরিসরে চলছে পণ্যবাহী যান, বন্ধ যাত্রীবাহী বাস - MZamin",
   "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী - MZamin",
@@ -7455,7 +7460,10 @@
   "আকাশ নয়, শনিবার পেট্রাপোল-বেনাপোল সীমান্ত দিয়ে দেশে ফেরার ঘোষণা শেখ হাসিনার - MZamin",
   "দিনাজপুরে ১০ হাজার পিস ইয়াবাসহ দুই মাদক কারবারি গ্রেপ্তার, নগদ ৪ লাখ টাকা জব্দ",
   "হাসিনা নন, ভারতের কাছে বেশি গুরুত্বপূর্ণ হওয়া উচিত বাংলাদেশ - MZamin",
-  "ঘন কুয়াশায় বিপর্যস্ত দিল্লি, ৩৫ ফ্লাইট বাতিল, বিঘ্নিত ট্রেন চলাচলও - MZamin"
+  "ঘন কুয়াশায় বিপর্যস্ত দিল্লি, ৩৫ ফ্লাইট বাতিল, বিঘ্নিত ট্রেন চলাচলও - MZamin",
+  "পাঠ্যবই উৎসব উদ্বোধন করলেন প্রধানমন্ত্রী",
+  "চার ফুট বরফে চাপা কাশ্মীরের সোনমার্গ, বাড়ি-দোকানে যেতে বরফের ভিতর দিয়ে সুড়ঙ্গ করছেন স্থানীয়রা - MZamin",
+  "ফেনীতে মধ্যরাতে ছাত্রলীগের ব্যানারে মশাল মিছিল - MZamin"
  ],
  "seeded": [
   "dailysangram",
