@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68656",
-  "https://www.mzamin.com/article/68394",
   "https://www.mzamin.com/article/68365",
   "https://www.mzamin.com/article/68657",
   "https://www.mzamin.com/article/67787",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/73199",
   "https://www.mzamin.com/article/73198",
   "https://www.mzamin.com/article/73197",
-  "https://dailysangram.com/bangladesh/country-news/cF1BSCxIEky6n30g/"
+  "https://dailysangram.com/bangladesh/country-news/cF1BSCxIEky6n30g/",
+  "https://dailysangram.com/bangladesh/country-news/BhZWqNzofw1BRuaR/",
+  "https://www.mzamin.com/article/73205"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/immigrants/fjgxL3LXfbcmHP7E/",
-   "time": "2026-12-17T14:50:43.552812+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71035",
-   "time": "2026-12-17T14:50:55.425466+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/38qcDQ5EeHIFkHk5/",
    "time": "2026-12-17T15:11:07.981602+00:00"
@@ -7221,11 +7213,17 @@
   {
    "url": "https://www.mzamin.com/article/73197",
    "time": "2026-12-24T14:41:41.670646+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/BhZWqNzofw1BRuaR/",
+   "time": "2026-12-24T15:01:11.672653+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73205",
+   "time": "2026-12-24T15:01:56.222724+00:00"
   }
  ],
  "titles": [
-  "ঢাকা উত্তর বিএনপির নতুন কমিটিকে স্বাগত জানিয়ে মিছিল - MZamin",
-  "কেরানীগঞ্জে ককটেল বানাতে গিয়ে বিস্ফোরণ, যুবক আহত - MZamin",
   "কেরানীগঞ্জে বোমা তৈরির সময় ভয়াবহ বিস্ফোরণ, একজনের হাত-পা ও মুখমণ্ডল ক্ষতবিক্ষত - MZamin",
   "‘কমিউনিটিভিত্তিক স্কাউটিং’ চালুর আহ্বান প্রধানমন্ত্রীর",
   "দর্শনা সীমান্তে ড্রোন ঘিরে বিজিবির গুলী, পরদিন বিশেষ মহড়া",
@@ -7523,7 +7521,9 @@
   "জেএসডি সভাপতি আ স ম আবদুর রব আর নেই",
   "প্রধানমন্ত্রীর বাসভবন এলাকা থেকে ‘ভুয়া পুলিশ’ আটক - MZamin",
   "রমজানের আগে আরও ৪০ থেকে ৬০ লাখ পরিবার পাবে ফ্যামিলি কার্ড - MZamin",
-  "আ স ম আবদুর রব আর নেই - MZamin"
+  "আ স ম আবদুর রব আর নেই - MZamin",
+  "সময়মতো বই পৌঁছানোয় শিক্ষার্থীদের মধ্যে ফিরেছে স্বস্তি: গাসিক প্রশাসক শওকত হোসেন",
+  "পশ্চিমবঙ্গে সিঙ্গুরে টাটাদের ছেড়ে যাওয়া জমিতেই তৈরি হবে গাড়ি কারখানা - MZamin"
  ],
  "seeded": [
   "dailysangram",
