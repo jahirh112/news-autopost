@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68625",
   "https://www.mzamin.com/article/67866",
   "https://www.mzamin.com/article/68212",
   "https://dailysangram.com/economy/industry-commerce/uSJavjciOncLvNgl/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/6c3lpWbgtXXeHT8K/",
   "https://dailysangram.com/bangladesh/education-campus/PLwPm6JvnVJ6DheI/",
   "https://dailysangram.com/bangladesh/politics/f70qYeybxT5RFB87/",
-  "https://www.mzamin.com/article/73157"
+  "https://www.mzamin.com/article/73157",
+  "https://dailysangram.com/bangladesh/education-campus/gz0qrYnY8GzNrW78/"
  ],
  "posts": [
   {
@@ -7245,10 +7245,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/PLwPm6JvnVJ6DheI/",
    "time": "2026-12-24T09:41:23.190581+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/gz0qrYnY8GzNrW78/",
+   "time": "2026-12-24T09:50:49.743116+00:00"
   }
  ],
  "titles": [
-  "২০২৬ সালের সেরা ৭ বৈজ্ঞানিক আবিষ্কার - MZamin",
   "র‍্যাঙ্কিংয়ে বড় লাফ স্বর্ণার, শীর্ষে ফিরলেন মান্ধানা - MZamin",
   "হামের উপসর্গে প্রাণ গেলো আরও ৪ শিশুর - MZamin",
   "প্লে-অফ নিশ্চিত ফর্টিসের, আবাহনীও এগিয়ে - MZamin",
@@ -7547,7 +7550,8 @@
   "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার",
   "বক্সিং ডে টেস্ট শেষ রেনশর, কামিন্স-হ্যাজেলউডদের নিয়ে স্বস্তি - MZamin",
   "কুড়িগ্রামে \"দৈনিক ইত্তেফাকের\" প্রতিষ্ঠাবার্ষিকী পালিত",
-  "নতুন বইয়ের ঘ্রাণে মুখর তানযীমুল উম্মাহ আলিম মাদ্রাসা, শতভাগ পাসের ধারাবাহিক সাফল্য"
+  "নতুন বইয়ের ঘ্রাণে মুখর তানযীমুল উম্মাহ আলিম মাদ্রাসা, শতভাগ পাসের ধারাবাহিক সাফল্য",
+  "আদর্শ মানুষ গড়ার প্রত্যয়ে এগিয়ে চলছে ইন্টারন্যাশনাল পিস স্কুল"
  ],
  "seeded": [
   "dailysangram",
