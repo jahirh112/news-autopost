@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68695",
   "https://dailysangram.com/economy/bWbYBFtT4CPARELY/",
   "https://www.mzamin.com/article/68631",
   "https://www.mzamin.com/article/68764",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/capital/l3ippnwcBUkvSBfx/",
   "https://www.mzamin.com/article/73112",
   "https://www.mzamin.com/article/73113",
-  "https://www.mzamin.com/article/73110"
+  "https://www.mzamin.com/article/73110",
+  "https://www.mzamin.com/article/73114"
  ],
  "posts": [
   {
@@ -7145,10 +7145,13 @@
   {
    "url": "https://www.mzamin.com/article/73113",
    "time": "2026-12-24T03:00:55.557450+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73114",
+   "time": "2026-12-24T03:30:50.900039+00:00"
   }
  ],
  "titles": [
-  "সুন্দরবনের বনকর্মীদের রেশনিং ও দুর্গম ভাতার দাবি",
   "জোয়ারের বাঁধ ভেঙে স্বস্তির স্বপ্ন",
   "চট্টগ্রামের ঐতিহাসিক মাহফিলের ১ম দিনে মাওলানা মোশতাক ফয়েজী",
   "সিরাজগঞ্জে বৈদ্যুতিক খুঁটি থেকে তার চুরি, বিচ্ছিন্ন শতাধিক পরিবার - MZamin",
@@ -7447,7 +7450,8 @@
   "রিহ্যাব সদস্য ছাড়া হাউজিং ব্যবসা করতে দেয়া যাবে না",
   "চীন মৈত্রী সম্মেলন কেন্দ্রে ৫ দিনব্যাপী রিহ্যাব ফেয়ার আজ শুরু",
   "নির্ধারণ হয়নি ‘দায়’, তদন্ত প্রতিবেদনের খবর নেই - MZamin",
-  "নাটোরে উপড়ে ফেলেছে রেললাইন, উত্তরাঞ্চলের সঙ্গে যোগাযোগ বন্ধ, লালপুরে ফাঁকা গুলিবর্ষণ - MZamin"
+  "নাটোরে উপড়ে ফেলেছে রেললাইন, উত্তরাঞ্চলের সঙ্গে যোগাযোগ বন্ধ, লালপুরে ফাঁকা গুলিবর্ষণ - MZamin",
+  "ঢাকা-দিল্লি সম্পর্কের জট খোলার চেষ্টা - MZamin"
  ],
  "seeded": [
   "dailysangram",
