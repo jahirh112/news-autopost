@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68747",
-  "https://dailysangram.com/economy/banking-insurance/V9w0XoTSsgZ3/",
-  "https://dailysangram.com/bangladesh/national/5Yf2GFYZYCdbGPCL/",
   "https://dailysangram.com/international/69CXqu776w9Wl5cy/",
   "https://www.mzamin.com/article/68740",
   "https://www.mzamin.com/article/68726",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/73130",
   "https://dailysangram.com/international/asia/middle-east/xZZyo30iTmYd/",
   "https://dailysangram.com/bangladesh/national/94NfHN3WwPa2n0cC/",
-  "https://www.mzamin.com/article/73134"
+  "https://www.mzamin.com/article/73134",
+  "https://dailysangram.com/bangladesh/country-news/mM6ZjRrPcFacq1Py/",
+  "https://www.mzamin.com/article/73135",
+  "https://www.mzamin.com/article/73136"
  ],
  "posts": [
   {
@@ -7173,12 +7173,21 @@
   {
    "url": "https://www.mzamin.com/article/73134",
    "time": "2026-12-24T07:01:01.770736+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mM6ZjRrPcFacq1Py/",
+   "time": "2026-12-24T07:10:48.119535+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73135",
+   "time": "2026-12-24T07:10:58.582857+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73136",
+   "time": "2026-12-24T07:11:09.908463+00:00"
   }
  ],
  "titles": [
-  "বিয়ের মঞ্চে ‘জাস্টিস ফর হাদি’",
-  "শুটিংয়ে আহত সাবিলা নূর - MZamin",
-  "সিটির আপিল শুনানি শেষ, জানুয়ারিতেই আসতে পারে চূড়ান্ত রায় - MZamin",
   "ভোমরা সীমান্তে পরিদর্শনে জামায়াত নেতারা",
   "আধিপত্য বিস্তারকে কেন্দ্র করে গোপালগঞ্জে দু’পক্ষের সংঘর্ষ, নিহত ২ - MZamin",
   "অস্ট্রেলিয়া দলে ফিরলেন মারফি, জায়গা হলো না লায়নের - MZamin",
@@ -7475,7 +7484,10 @@
   "পাকিস্তানে বিদ্যমান ব্যবস্থার পরিবর্তন আনতেই হবে - MZamin",
   "প্রবাসীদের ড্রাইভিং লাইসেন্স দেয়া স্থগিত করল কুয়েত",
   "চীনের কাছ থেকে ২০টি জে-১০সিই যুদ্ধবিমান কিনতে বাংলাদেশের চুক্তি সই",
-  "হাসিনা ফিরবেন না, দণ্ডিতদের ফরেনার্স অ্যাক্টে গ্রেপ্তার করে ফেরত দেয়ার অনুরোধ চিফ প্রসিকিউটরের - MZamin"
+  "হাসিনা ফিরবেন না, দণ্ডিতদের ফরেনার্স অ্যাক্টে গ্রেপ্তার করে ফেরত দেয়ার অনুরোধ চিফ প্রসিকিউটরের - MZamin",
+  "লোকালয়সংলগ্ন সুন্দরবনে বাঘের পদচিহ্ন ও চোরাশিকারির ফাঁদ",
+  "ভারতকে সিদ্ধান্ত নিতে হবে বাংলাদেশ অথবা হাসিনার সঙ্গে সম্পর্ক - MZamin",
+  "নিজেকে গড়ে তোলো, দেশের জন্য কাজ করো: শিক্ষার্থীদের প্রতি প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
