@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68705",
   "https://www.mzamin.com/article/67928",
   "https://www.mzamin.com/article/68663",
   "https://dailysangram.com/bangladesh/national/lR3fqsjax1bRp5BN/",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/politics/HUcqS4cr3yGaQJAV/",
   "https://dailysangram.com/bangladesh/country-news/IXutsLjJT7oaPy6W/",
   "https://www.mzamin.com/article/73168",
-  "https://dailysangram.com/bangladesh/country-news/99diFMYxaI2HtSnl/"
+  "https://dailysangram.com/bangladesh/country-news/99diFMYxaI2HtSnl/",
+  "https://www.mzamin.com/article/73169"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71001",
-   "time": "2026-12-17T12:30:43.895706+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/r3SHPZRhborDf24w/",
    "time": "2026-12-17T12:40:42.171676+00:00"
@@ -7229,10 +7225,13 @@
   {
    "url": "https://www.mzamin.com/article/73168",
    "time": "2026-12-24T12:22:08.022120+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73169",
+   "time": "2026-12-24T12:30:47.184457+00:00"
   }
  ],
  "titles": [
-  "গাজীপুরে কাশিমপুর থানা নির্মাণে ৫৯ শতাংশ জমি দান করলেন মাহবুবুর রহমান",
   "ব্যাংক খাতে সাত ধরনের ঝুঁকি পেয়েছে জাতীয় সাইবার সুরক্ষা এজেন্সি - MZamin",
   "সব ব্যাংকের সম্পদ মান পর্যালোচনা করা হবে: গভর্নর",
   "গ্রীন ডেল্টা ইন্স্যুরেন্স পিএলসি’র মেরিন কার্গো বীমা ব্যবসার ওপর আরোপিত নিষেধাজ্ঞা প্রত্যাহার - MZamin",
@@ -7531,7 +7530,8 @@
   "মেহেদী হাসান ও জ ই মামুনকে গ্রেপ্তারে উদ্বেগ সিপিজের - MZamin",
   "পদত্যাগী মন্ত্রীদের দায়িত্বে থাকার নির্দেশ মালয়েশিয়ার রাজার - MZamin",
   "গাজীপুরে ঝুট ব্যবসার দ্বন্দ্বে শ্রমিকদল নেতা নিহত: গ্রেপ্তার ৮",
-  "শতভাগ নিশ্চিত না হওয়া পর্যন্ত পুরোপুরি চালু হবে না ডিজিটাল ব্যাংকিং: বাংলাদেশ ব্যাংক - MZamin"
+  "শতভাগ নিশ্চিত না হওয়া পর্যন্ত পুরোপুরি চালু হবে না ডিজিটাল ব্যাংকিং: বাংলাদেশ ব্যাংক - MZamin",
+  "সাইবার সুরক্ষা আইনের খসড়ায় নাগরিক সমাজের নানামুখী দাবি; ৭ দিনের মধ্যে লিখিত সুপারিশ চাইল সরকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
