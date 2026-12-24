@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68737",
-  "https://www.mzamin.com/article/68630",
-  "https://www.mzamin.com/article/68292",
   "https://www.mzamin.com/article/68671",
   "https://www.mzamin.com/article/68675",
   "https://www.mzamin.com/article/68290",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/73148",
   "https://www.mzamin.com/article/73150",
   "https://www.mzamin.com/article/73149",
-  "https://www.mzamin.com/article/73147"
+  "https://www.mzamin.com/article/73147",
+  "https://dailysangram.com/bangladesh/country-news/oIUiu3z7OwKhKwJX/",
+  "https://dailysangram.com/bangladesh/crime/xTLFvlwO1PC51zmU/",
+  "https://www.mzamin.com/article/73151"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/B8jEKzFEzMiDFX1K/",
-   "time": "2026-12-17T08:30:55.436774+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70985",
    "time": "2026-12-17T08:40:41.679070+00:00"
@@ -7213,11 +7209,17 @@
   {
    "url": "https://www.mzamin.com/article/73149",
    "time": "2026-12-24T08:21:02.472769+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/oIUiu3z7OwKhKwJX/",
+   "time": "2026-12-24T08:30:49.240082+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/xTLFvlwO1PC51zmU/",
+   "time": "2026-12-24T08:31:10.195399+00:00"
   }
  ],
  "titles": [
-  "মন্ত্রিসভায় সরকারি চাকরিতে প্রবেশের বয়স বাড়ানোর অনানুষ্ঠানিক প্রস্তাব",
-  "সন্ত্রাসবিরোধী ও বিস্ফোরক আইনের মামলায় জহিরুল ইসলাম মামুনকে আদালতে সোপর্দ, ১০ দিনের রিমান্ড আবেদন - MZamin",
   "নামজারি থেকে খতিয়ান-সব সেবা এক কেন্দ্রে, গাজীপুরে চালু ভূমিসেবা কেন্দ্র",
   "পিএসএলের অর্থের উৎস নিয়ে ক্লার্কের প্রশ্ন, ‘টাকা আসছে কোত্থেকে?’ - MZamin",
   "প্লেন চলাচল খাতে স্বচ্ছতা ও জবাবদিহি নিশ্চিতের নির্দেশ বিমানমন্ত্রীর - MZamin",
@@ -7515,7 +7517,9 @@
   "ফ্রান্সে বিদেশিদের ভাতা ও আবাসন-সহায়তায় নতুন শর্ত - MZamin",
   "স্টাফ কোর্স সম্পন্ন করে ‘পিএসসি’ অর্জন করলেন বাহিনীর প্রথম কর্মকর্তা - MZamin",
   "৯ ওভারে ৯ মেডেন, হ্যাটট্রিকসহ সজনার বিশ্বরেকর্ড - MZamin",
-  "বৃষ্টিভেজা এক অসমাপ্ত প্রেম, নিঃসঙ্গ কাউবয় ও হলিউডের এক কিংবদন্তির চিরবিদায় - MZamin"
+  "বৃষ্টিভেজা এক অসমাপ্ত প্রেম, নিঃসঙ্গ কাউবয় ও হলিউডের এক কিংবদন্তির চিরবিদায় - MZamin",
+  "রহনপুর মডেল সরকারি প্রাথমিক বিদ্যালয়ে বার্ষিক ফলাফল প্রকাশ ও নতুন বই বিতরণ",
+  "কুড়িগ্রামে সন্ত্রাসবিরোধী আইনে আটক-৩"
  ],
  "seeded": [
   "dailysangram",
