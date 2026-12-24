@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68627",
   "https://dailysangram.com/bangladesh/country-news/edvkFEKGr3nUgz2E/",
   "https://www.mzamin.com/article/67868",
   "https://www.mzamin.com/article/68273",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73153",
   "https://dailysangram.com/bangladesh/country-news/emqbtDhPcjds4vAy/",
   "https://www.mzamin.com/article/73154",
-  "https://www.mzamin.com/article/73155"
+  "https://www.mzamin.com/article/73155",
+  "https://dailysangram.com/bangladesh/crime/IHroiG4KEdNAWwQp/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70989",
-   "time": "2026-12-17T09:20:48.747924+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70992",
    "time": "2026-12-17T10:20:36.014319+00:00"
@@ -7233,10 +7229,13 @@
   {
    "url": "https://www.mzamin.com/article/73155",
    "time": "2026-12-24T09:10:42.860092+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/IHroiG4KEdNAWwQp/",
+   "time": "2026-12-24T09:30:57.479760+00:00"
   }
  ],
  "titles": [
-  "তারেক রহমানের প্রত্যাবর্তন দিবসে র‌্যালি করবে বিএনপি - MZamin",
   "জড়িতদের আইনের মুখোমুখি করা রাষ্ট্রের দায়িত্ব: অ্যাটর্নি জেনারেল - MZamin",
   "কৃষি গুচ্ছের ভর্তি পরীক্ষায় আসন প্রতি লড়বেন ১৯ জন - MZamin",
   "আমরা কারোর পক্ষে নই, সুষ্ঠু নির্বাচনের পক্ষে: গাজীপুরের পুলিশ সুপার জসিম উদ্দিন",
@@ -7535,7 +7534,8 @@
   "শতকোটি টাকার ক্ষতি ও বিপর্যয়ের শঙ্কায় চিংড়ি শিল্প",
   "পর্যটকশূন্য সাগরকন্যা, লকডাউনে ব্যবসায়িক ধস",
   "নরওয়েজিয়ান আইন, নতুন সাংবিধানিক চিন্তা - MZamin",
-  "বরগুনায় পুলিশের সঙ্গে আওয়ামী লীগের দফায় দফায় সংর্ঘষ, রণক্ষেত্র - MZamin"
+  "বরগুনায় পুলিশের সঙ্গে আওয়ামী লীগের দফায় দফায় সংর্ঘষ, রণক্ষেত্র - MZamin",
+  "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার"
  ],
  "seeded": [
   "dailysangram",
