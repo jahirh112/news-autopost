@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/9f3aZJp26YKMUY3M/",
   "https://www.mzamin.com/article/68664",
   "https://www.mzamin.com/article/68622",
   "https://www.mzamin.com/article/67864",
@@ -2999,29 +2998,10 @@
   "https://dailysangram.com/economy/industry-commerce/uSJavjciOncLvNgl/",
   "https://www.mzamin.com/article/73159",
   "https://www.mzamin.com/article/73161",
-  "https://www.mzamin.com/article/73162"
+  "https://www.mzamin.com/article/73162",
+  "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/R6AiimfRm2slfnsd/",
-   "time": "2026-12-17T10:50:43.457056+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/FHyUOOwyyCU4ETpO/",
-   "time": "2026-12-17T10:50:54.989768+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70995",
-   "time": "2026-12-17T10:51:06.223531+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/3dcJiMwQLUDp7CQ3/",
-   "time": "2026-12-17T11:00:55.632611+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Tl1mIXqIFQG08oWN/",
-   "time": "2026-12-17T11:01:08.414425+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/YIpqe7qBs5I3HXrq/",
    "time": "2026-12-17T11:10:40.045099+00:00"
@@ -7265,10 +7245,13 @@
   {
    "url": "https://www.mzamin.com/article/73159",
    "time": "2026-12-24T10:31:58.923252+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/",
+   "time": "2026-12-24T11:01:04.251832+00:00"
   }
  ],
  "titles": [
-  "‘শুধু একটা স্নাইপার এর অভাব ছিল’-মন্তব্য করা শিক্ষার্থীকে স্থায়ী বহিষ্কার - MZamin",
   "কেএমপির নতুন কমিশনার নাজমুল করিম খান",
   "শেখ হাসিনাকে বাংলাদেশ থেকে ট্রাভেল পাস নিতে হবে: জয়সোয়াল - MZamin",
   "নাগরপুরে ১০ ইউনিয়নে জামায়াত সমর্থিত চেয়ারম্যান প্রার্থী ঘোষণা, পাকুটিয়া উন্মুক্ত",
@@ -7567,7 +7550,8 @@
   "হুকুমের গোলাম ভিসি-প্রোভিসি কর্তৃক মব করে দলীয় ক্যাডারকে শিক্ষক নিয়োগ অবৈধ: সাদিক কায়েম",
   "ইংল্যান্ড সিরিজের বাকি দুই টেস্টেও নেই এনগিডি - MZamin",
   "এমএফএস ব্যবহারে গ্রামীণ পরিবারের আয় বাড়ে বছরে লাখ টাকা",
-  "সামাজিক যোগাযোগমাধ্যমে মতপ্রকাশের স্বাধীনতার নামে অনেক ক্ষেত্রে শালীনতা বজায় রাখা হচ্ছে না - MZamin"
+  "সামাজিক যোগাযোগমাধ্যমে মতপ্রকাশের স্বাধীনতার নামে অনেক ক্ষেত্রে শালীনতা বজায় রাখা হচ্ছে না - MZamin",
+  "কুমারখালীতে এক্সপ্লোরার্স ক্লাবের রচনা প্রতিযোগিতার পুরস্কার বিতরণ"
  ],
  "seeded": [
   "dailysangram",
