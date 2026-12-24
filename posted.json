@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/HbQ56TGSscTRuxlx/",
-  "https://www.mzamin.com/article/68706",
   "https://www.mzamin.com/article/68621",
   "https://www.mzamin.com/article/67860",
   "https://www.mzamin.com/article/67927",
@@ -2999,21 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/",
   "https://dailysangram.com/bangladesh/country-news/KUshcVw7YhwrKWdb/",
   "https://www.mzamin.com/article/73164",
-  "https://www.mzamin.com/article/73163"
+  "https://www.mzamin.com/article/73163",
+  "https://dailysangram.com/bangladesh/education-campus/DZnJ5buliuOFz8u9/",
+  "https://www.mzamin.com/article/73165"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/TppbQeyvgFstKqvu/",
-   "time": "2026-12-17T11:40:44.364851+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70998",
-   "time": "2026-12-17T11:40:58.465587+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/jnDzttcI3qR6i1Df/",
-   "time": "2026-12-17T11:41:10.868383+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/MMVBlt1oPWaF6BOW/",
    "time": "2026-12-17T12:00:53.127475+00:00"
@@ -7237,11 +7225,17 @@
   {
    "url": "https://www.mzamin.com/article/73163",
    "time": "2026-12-24T11:20:59.832862+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/DZnJ5buliuOFz8u9/",
+   "time": "2026-12-24T11:50:39.517915+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73165",
+   "time": "2026-12-24T11:50:49.298523+00:00"
   }
  ],
  "titles": [
-  "উপযুক্ত সময়ে ভারত সফর করবেন প্রধানমন্ত্রী: পররাষ্ট্র প্রতিমন্ত্রী - MZamin",
-  "সন্ত্রাসী কর্মকাণ্ডের মাধ্যমে দেশের অগ্রযাত্রাকে বাধাগ্রস্ত করতে দেয়া হবে না: দুলু - MZamin",
   "আইনজীবী অন্তর্ভুক্তির ভাইভায় অংশ নেবেন ব্যারিস্টার জাইমা রহমান - MZamin",
   "ফালাহ-ই-আম ট্রাস্টের উদ্যোগে মেধাবীদের শিক্ষাবৃত্তি, সনদপত্র ও উপহারসামগ্রী প্রদান",
   "ইউপি ভোটে সব কেন্দ্রে সিসি ক্যামেরা বসাতে ৪ সচিবকে ইসির চিঠি",
@@ -7539,7 +7533,9 @@
   "কুমারখালীতে এক্সপ্লোরার্স ক্লাবের রচনা প্রতিযোগিতার পুরস্কার বিতরণ",
   "খুলনায় বিনামূল্যে পাঠ্যপুস্তক বিতরণ উৎসব",
   "অর্থনীতি নিয়ে রাজনীতি করা উচিত নয়: ড. দেবপ্রিয় ভট্টাচার্য - MZamin",
-  "শেখ হাসিনার আলোচনা মানেই দেশের ক্ষতি, সময় নষ্ট: শামা ওবায়েদ - MZamin"
+  "শেখ হাসিনার আলোচনা মানেই দেশের ক্ষতি, সময় নষ্ট: শামা ওবায়েদ - MZamin",
+  "যোগ্যদের বাদ দিয়ে ছাত্রদল নেতাকে শিক্ষক নিয়োগ, নিয়োগ বাতিলসহ নিরপেক্ষ তদন্তের দাবি শিবিরের",
+  "রিশাদদের বিপক্ষে জয় দিয়ে বিবিএল অভিষেক মোস্তাফিজের - MZamin"
  ],
  "seeded": [
   "dailysangram",
