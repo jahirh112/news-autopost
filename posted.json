@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/EVrMHCZWboSrerUg/",
   "https://dailysangram.com/bangladesh/national/s3hnJGZa9NiGv2KU/",
   "https://www.mzamin.com/article/68739",
   "https://www.mzamin.com/article/68772",
@@ -2999,17 +2998,10 @@
   "https://dailysangram.com/bangladesh/national/1AjTsyoWImUoShwX/",
   "https://www.mzamin.com/article/73120",
   "https://www.mzamin.com/article/73119",
-  "https://www.mzamin.com/article/73121"
+  "https://www.mzamin.com/article/73121",
+  "https://dailysangram.com/bangladesh/national/CVpTNQaty2wPDLzf/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70969",
-   "time": "2026-12-17T04:50:46.759969+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70971",
-   "time": "2026-12-17T05:00:43.913673+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/hMDBDbq9ZLFRIOlX/",
    "time": "2026-12-17T05:00:55.244537+00:00"
@@ -7161,10 +7153,13 @@
   {
    "url": "https://www.mzamin.com/article/73119",
    "time": "2026-12-24T04:40:55.764735+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/CVpTNQaty2wPDLzf/",
+   "time": "2026-12-24T05:00:49.410634+00:00"
   }
  ],
  "titles": [
-  "চীনে আবারও শনাক্ত প্রাণঘাতী মার্স ভাইরাস, কতটা ভয়াবহ রোগ? - MZamin",
   "টেকেরহাটে ঢাকা-বরিশাল মহাসড়কে সীমিত পরিসরে চলছে পণ্যবাহী যান, বন্ধ যাত্রীবাহী বাস - MZamin",
   "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী - MZamin",
   "বৈরুত বন্দরে বিস্ফোরণ ঘটনায় অভিযুক্তদের বিরুদ্ধে অভিযোগপত্র - MZamin",
@@ -7463,7 +7458,8 @@
   "ঘন কুয়াশায় বিপর্যস্ত দিল্লি, ৩৫ ফ্লাইট বাতিল, বিঘ্নিত ট্রেন চলাচলও - MZamin",
   "পাঠ্যবই উৎসব উদ্বোধন করলেন প্রধানমন্ত্রী",
   "চার ফুট বরফে চাপা কাশ্মীরের সোনমার্গ, বাড়ি-দোকানে যেতে বরফের ভিতর দিয়ে সুড়ঙ্গ করছেন স্থানীয়রা - MZamin",
-  "ফেনীতে মধ্যরাতে ছাত্রলীগের ব্যানারে মশাল মিছিল - MZamin"
+  "ফেনীতে মধ্যরাতে ছাত্রলীগের ব্যানারে মশাল মিছিল - MZamin",
+  "ইউপি নির্বাচন: প্রথম ধাপে মনোনয়নপত্র জমার শেষ দিন আজ"
  ],
  "seeded": [
   "dailysangram",
