@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68730",
-  "https://www.mzamin.com/article/68629",
   "https://www.mzamin.com/article/68276",
   "https://www.mzamin.com/article/68669",
   "https://www.mzamin.com/article/68719",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/73151",
   "https://dailysangram.com/bangladesh/country-news/8pGs1SvzHkLzUYSl/",
   "https://dailysangram.com/bangladesh/country-news/aUaMGe0RW4ImaJu3/",
-  "https://www.mzamin.com/article/73152"
+  "https://www.mzamin.com/article/73152",
+  "https://dailysangram.com/economy/industry-commerce/ZEXzzKJE7ePFWFJm/",
+  "https://www.mzamin.com/article/73153"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70986",
-   "time": "2026-12-17T08:50:40.719967+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70987",
-   "time": "2026-12-17T08:50:51.937365+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70989",
    "time": "2026-12-17T09:20:48.747924+00:00"
@@ -7225,10 +7217,13 @@
   {
    "url": "https://www.mzamin.com/article/73152",
    "time": "2026-12-24T08:41:16.257667+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/industry-commerce/ZEXzzKJE7ePFWFJm/",
+   "time": "2026-12-24T08:50:54.775511+00:00"
   }
  ],
  "titles": [
-  "৫৯তম বিশ্ব ইজতেমায় নিরাপত্তায় কঠোর অবস্থানে জিএমপি, দুই পর্বে থাকছে ১৬ হাজার স্বেচ্ছাসেবক",
   "ফেসবুকে প্রধানমন্ত্রীকে আপত্তিকর মন্তব্য, শিক্ষার্থীকে স্থায়ী বহিষ্কার করল জাতীয় বিশ্ববিদ্যালয়",
   "কুড়িগ্রাম সীমান্তে বিএসএফের বাংকার খনন, বিজিবির পাল্টা বাংকার",
   "অপশক্তি দেশের স্বাধীনতা ও সার্বভৌমত্ব ভূলুণ্ঠিত করতে চেয়েছিল: প্রধানমন্ত্রী",
@@ -7527,7 +7522,8 @@
   "কুড়িগ্রামে সন্ত্রাসবিরোধী আইনে আটক-৩",
   "মোংলা বন্দরে মাত্র ২০ ঘণ্টায় ১ হাজার ১৫৪টি রিকন্ডিশন গাড়ি খালাস",
   "সাতলা-কোটালীপাড়া সড়ক কেটে খাল তৈরি, জনদুর্ভোগের খতিয়ান",
-  "শেখ হাসিনার আসার গুঞ্জনে ভোমরা সীমান্তে উত্তেজনা, আমদানি-রপ্তানি বন্ধ - MZamin"
+  "শেখ হাসিনার আসার গুঞ্জনে ভোমরা সীমান্তে উত্তেজনা, আমদানি-রপ্তানি বন্ধ - MZamin",
+  "শতকোটি টাকার ক্ষতি ও বিপর্যয়ের শঙ্কায় চিংড়ি শিল্প"
  ],
  "seeded": [
   "dailysangram",
