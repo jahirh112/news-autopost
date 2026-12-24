@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68671",
-  "https://www.mzamin.com/article/68675",
-  "https://www.mzamin.com/article/68290",
   "https://www.mzamin.com/article/68730",
   "https://www.mzamin.com/article/68629",
   "https://www.mzamin.com/article/68276",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/73147",
   "https://dailysangram.com/bangladesh/country-news/oIUiu3z7OwKhKwJX/",
   "https://dailysangram.com/bangladesh/crime/xTLFvlwO1PC51zmU/",
-  "https://www.mzamin.com/article/73151"
+  "https://www.mzamin.com/article/73151",
+  "https://dailysangram.com/bangladesh/country-news/8pGs1SvzHkLzUYSl/",
+  "https://dailysangram.com/bangladesh/country-news/aUaMGe0RW4ImaJu3/",
+  "https://www.mzamin.com/article/73152"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70985",
-   "time": "2026-12-17T08:40:41.679070+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70986",
    "time": "2026-12-17T08:50:40.719967+00:00"
@@ -7217,12 +7213,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/xTLFvlwO1PC51zmU/",
    "time": "2026-12-24T08:31:10.195399+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/8pGs1SvzHkLzUYSl/",
+   "time": "2026-12-24T08:40:43.916750+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/aUaMGe0RW4ImaJu3/",
+   "time": "2026-12-24T08:41:04.660540+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73152",
+   "time": "2026-12-24T08:41:16.257667+00:00"
   }
  ],
  "titles": [
-  "নামজারি থেকে খতিয়ান-সব সেবা এক কেন্দ্রে, গাজীপুরে চালু ভূমিসেবা কেন্দ্র",
-  "পিএসএলের অর্থের উৎস নিয়ে ক্লার্কের প্রশ্ন, ‘টাকা আসছে কোত্থেকে?’ - MZamin",
-  "প্লেন চলাচল খাতে স্বচ্ছতা ও জবাবদিহি নিশ্চিতের নির্দেশ বিমানমন্ত্রীর - MZamin",
   "৫৯তম বিশ্ব ইজতেমায় নিরাপত্তায় কঠোর অবস্থানে জিএমপি, দুই পর্বে থাকছে ১৬ হাজার স্বেচ্ছাসেবক",
   "ফেসবুকে প্রধানমন্ত্রীকে আপত্তিকর মন্তব্য, শিক্ষার্থীকে স্থায়ী বহিষ্কার করল জাতীয় বিশ্ববিদ্যালয়",
   "কুড়িগ্রাম সীমান্তে বিএসএফের বাংকার খনন, বিজিবির পাল্টা বাংকার",
@@ -7519,7 +7524,10 @@
   "৯ ওভারে ৯ মেডেন, হ্যাটট্রিকসহ সজনার বিশ্বরেকর্ড - MZamin",
   "বৃষ্টিভেজা এক অসমাপ্ত প্রেম, নিঃসঙ্গ কাউবয় ও হলিউডের এক কিংবদন্তির চিরবিদায় - MZamin",
   "রহনপুর মডেল সরকারি প্রাথমিক বিদ্যালয়ে বার্ষিক ফলাফল প্রকাশ ও নতুন বই বিতরণ",
-  "কুড়িগ্রামে সন্ত্রাসবিরোধী আইনে আটক-৩"
+  "কুড়িগ্রামে সন্ত্রাসবিরোধী আইনে আটক-৩",
+  "মোংলা বন্দরে মাত্র ২০ ঘণ্টায় ১ হাজার ১৫৪টি রিকন্ডিশন গাড়ি খালাস",
+  "সাতলা-কোটালীপাড়া সড়ক কেটে খাল তৈরি, জনদুর্ভোগের খতিয়ান",
+  "শেখ হাসিনার আসার গুঞ্জনে ভোমরা সীমান্তে উত্তেজনা, আমদানি-রপ্তানি বন্ধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
