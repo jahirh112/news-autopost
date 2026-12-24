@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68735",
-  "https://www.mzamin.com/article/68773",
-  "https://www.mzamin.com/article/68624",
-  "https://www.mzamin.com/article/68694",
-  "https://dailysangram.com/international/dS1dSfhYCgzk/",
   "https://dailysangram.com/bangladesh/national/pIxr794ZPETrMp8n/",
   "https://dailysangram.com/economy/WiLpZegPMC0Odvzt/",
   "https://www.mzamin.com/article/68747",
@@ -2999,13 +2994,14 @@
   "https://dailysangram.com/bangladesh/national/s07GfDN2yK2BFdX2/",
   "https://dailysangram.com/bangladesh/country-news/8edv7J95CSKR7Rmd/",
   "https://www.mzamin.com/article/73129",
-  "https://dailysangram.com/bangladesh/national/PgTWSWcGAj4tSW1k/"
+  "https://dailysangram.com/bangladesh/national/PgTWSWcGAj4tSW1k/",
+  "https://www.mzamin.com/article/73132",
+  "https://www.mzamin.com/article/73131",
+  "https://www.mzamin.com/article/73133",
+  "https://www.mzamin.com/article/73130",
+  "https://dailysangram.com/international/asia/middle-east/xZZyo30iTmYd/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70980",
-   "time": "2026-12-17T06:41:29.615787+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70979",
    "time": "2026-12-17T06:41:44.248313+00:00"
@@ -7153,14 +7149,29 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/PgTWSWcGAj4tSW1k/",
    "time": "2026-12-24T06:30:46.644468+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73132",
+   "time": "2026-12-24T06:40:43.692898+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73131",
+   "time": "2026-12-24T06:40:54.878433+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73133",
+   "time": "2026-12-24T06:41:05.622258+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73130",
+   "time": "2026-12-24T06:41:15.411056+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/asia/middle-east/xZZyo30iTmYd/",
+   "time": "2026-12-24T06:41:27.390957+00:00"
   }
  ],
  "titles": [
-  "শহীদ সোহরাওয়ার্দী মেডিকেলে সুযোগ পাওয়া গুরুদাসপুরের গোলাম মোর্শেদকে শিবিরের সংবর্ধনা",
-  "১৬ থেকে ৩০ বছর বয়সী নাগরিকদের বাধ্যতামূলক সামরিক ও আত্মরক্ষামূলক প্রশিক্ষণের নির্দেশনা চেয়ে হাইকোর্টে রিট - MZamin",
-  "বেরোবিতে চালু হচ্ছে চাইনিজ ও আরবি ভাষা শিক্ষা - MZamin",
-  "তুরস্কে রিচার্লিসন, নুসাকে নিয়ে আর্সেনাল-চেলসির কাড়াকাড়ি - MZamin",
-  "ব্যাংক খাতে সাইবার হামলা ঠেকাতে সমন্বিত পদক্ষেপ নেয়ার পরিকল্পনা - MZamin",
   "খুলনায় পিকআপভ্যান খাদে পড়ে নিহত ২",
   "ঝিনাইদহে ৩ দিনব্যাপী কৃষি প্রযুক্তি মেলার উদ্বোধন",
   "বিয়ের মঞ্চে ‘জাস্টিস ফর হাদি’",
@@ -7455,7 +7466,12 @@
   "জাতিসংঘের অন্তর্বর্তীকালীন মহাসচিবকে শপথ পড়ালেন খলিলুর রহমান",
   "গাজীপুরে উৎসবমুখর বই বিতরণ",
   "কাশিয়ানীতে নির্বাচন অফিসে পেট্রল বোমা নিক্ষেপ - MZamin",
-  "৫.১ মাত্রার ভূমিকম্পে কাঁপল দেশ"
+  "৫.১ মাত্রার ভূমিকম্পে কাঁপল দেশ",
+  "নির্বাসন, প্রত্যর্পণ এবং কূটনৈতিক বিচ্ছেদ: ভারত–বাংলাদেশ অচলাবস্থার ঐতিহাসিক নজির - MZamin",
+  "রোহিঙ্গা ক্যাম্পে ভয়াবহ আগুন - MZamin",
+  "সিঙ্গাপুরে বেপরোয়া ভারতীয় বাসচালক, গুলিতে নিহত - MZamin",
+  "পাকিস্তানে বিদ্যমান ব্যবস্থার পরিবর্তন আনতেই হবে - MZamin",
+  "প্রবাসীদের ড্রাইভিং লাইসেন্স দেয়া স্থগিত করল কুয়েত"
  ],
  "seeded": [
   "dailysangram",
