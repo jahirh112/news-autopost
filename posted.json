@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/TXvGkrwMYrpEuoft/",
-  "https://www.mzamin.com/article/68775",
-  "https://www.mzamin.com/article/68778",
   "https://www.mzamin.com/article/68774",
   "https://www.mzamin.com/article/68626",
   "https://dailysangram.com/economy/banking-insurance/qpfVMnz53YoZhOXf/",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/73123",
   "https://www.mzamin.com/article/73127",
   "https://www.mzamin.com/article/73126",
-  "https://dailysangram.com/bangladesh/crime/dUbduZqKnDuJxPOn/"
+  "https://dailysangram.com/bangladesh/crime/dUbduZqKnDuJxPOn/",
+  "https://dailysangram.com/bangladesh/country-news/GNJaydqGHrQql0zt/",
+  "https://dailysangram.com/bangladesh/country-news/CHfo0ctOgTIpGFWV/",
+  "https://www.mzamin.com/article/73128"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70975",
-   "time": "2026-12-17T06:00:52.356880+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70976",
    "time": "2026-12-17T06:10:55.157070+00:00"
@@ -7141,12 +7137,21 @@
   {
    "url": "https://www.mzamin.com/article/73126",
    "time": "2026-12-24T05:50:53.281363+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/GNJaydqGHrQql0zt/",
+   "time": "2026-12-24T06:00:56.192391+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/CHfo0ctOgTIpGFWV/",
+   "time": "2026-12-24T06:01:06.620928+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73128",
+   "time": "2026-12-24T06:01:16.839493+00:00"
   }
  ],
  "titles": [
-  "ফাইনাল বরিশালে আয়োজনের চেষ্টা থাকবে: ক্রীড়া প্রতিমন্ত্রী - MZamin",
-  "রাষ্ট্রের ইতিবাচক পরিবর্তনে তারুণ্যের শক্তিকে উৎসাহিত করতে সরকার সচেষ্ট: প্রধানমন্ত্রী - MZamin",
-  "মগবাজারে ফ্লাইওভারের ওপর থেকে ককটেল নিক্ষেপ - MZamin",
   "সাইবার হামলা নিয়ে আতঙ্কিত হওয়ার কিছু নেই: অর্থমন্ত্রী",
   "মোদি বললেন, ভারত সবকিছুর মালিক হয়ে গেলে বিশ্ব ক্রিকেটই মারা যাবে - MZamin",
   "দুই উপজেলায় ৭২ ঘণ্টা মোটরসাইকেল চলাচলে নিষেধাজ্ঞা",
@@ -7443,7 +7448,10 @@
   "ইউপি নির্বাচন: প্রথম ধাপে মনোনয়নপত্র জমার শেষ দিন আজ",
   "যানবাহনকে বিক্ষোভের হাতিয়ার হিসেবে ব্যবহার করা উচিত নয় - MZamin",
   "বাংলাদেশে তুরস্কের নতুন রাষ্ট্রদূত হচ্ছেন এনগিন আরিকান - MZamin",
-  "​দেশে ভূমিকম্প অনুভূত - MZamin"
+  "​দেশে ভূমিকম্প অনুভূত - MZamin",
+  "মধ্যরাতে টঙ্গীতে ছিন্নমূল মানুষের পাশে মেয়রপ্রার্থী ড. হাফিজুর রহমান",
+  "ভবদহ-বিলডাকাতিয়ার জলাবদ্ধতা নিরসনে ১ হাজার ৬৬ কোটি টাকার মেগা প্রকল্প",
+  "দৌলতদিয়ায় ফেরিতে ওঠার সময় ব্যারিকেড ভেঙে ঝুলে পড়ল ট্রাক - MZamin"
  ],
  "seeded": [
   "dailysangram",
