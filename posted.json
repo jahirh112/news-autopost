@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68789",
-  "https://www.mzamin.com/article/68738",
   "https://dailysangram.com/bangladesh/country-news/5q4ODFV54C87FEhe/",
   "https://www.mzamin.com/article/68725",
   "https://www.mzamin.com/article/68299",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/73145",
   "https://dailysangram.com/economy/corporate/F7TR6saEqT6i/",
   "https://www.mzamin.com/article/73144",
-  "https://www.mzamin.com/article/73143"
+  "https://www.mzamin.com/article/73143",
+  "https://dailysangram.com/economy/industry-commerce/Y0yr8lDgDXULGMva/",
+  "https://www.mzamin.com/article/73146"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/RjpQpTIh4iuZSydg/",
-   "time": "2026-12-17T08:10:43.184171+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70984",
-   "time": "2026-12-17T08:11:00.717235+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/yJmh6nyMBeoWL3kT/",
    "time": "2026-12-17T08:20:11.696334+00:00"
@@ -7205,11 +7197,17 @@
   {
    "url": "https://www.mzamin.com/article/73144",
    "time": "2026-12-24T08:08:54.983605+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/industry-commerce/Y0yr8lDgDXULGMva/",
+   "time": "2026-12-24T08:10:59.138354+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73146",
+   "time": "2026-12-24T08:11:10.782576+00:00"
   }
  ],
  "titles": [
-  "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে তদন্ত শুরু করলো বাংলাদেশ ব্যাংক - MZamin",
-  "৩২ বলেই সেঞ্চুরি, বিগ ব্যাশে রেকর্ডের ঝড় ফ্রেজার-ম্যাগার্কের - MZamin",
   "হাটহাজারীতে ২ কোটি ৮৫ লাখ টাকার সরকারি সম্পত্তি উদ্ধার, ৩৭ শতক খাসজমি দখলমুক্ত",
   "আবারো ‘ঘরছাড়া’ বার্সেলোনা - MZamin",
   "স্পিকারকে ২০২৭ সালের নববর্ষের প্রকাশনা উপহার দিল ভোলা শহর ছাত্রশিবির",
@@ -7507,7 +7505,9 @@
   "ইবিতে চাইনিজ-জাপানিজ ভাষা ইনস্ট্রাক্টরসহ ১৬ পদে নিয়োগ",
   "‘স্থানীয়দেরও যথাযথ পারিশ্রমিক দিন’, পিএসএল নিয়ে হারিস রউফ - MZamin",
   "ইন্ডাষ্ট্রিয়ালিষ্ট এন্ড বিজনেসমেন ওয়েল ফেয়ার ফাউন্ডেশনের ব্যবসায়ী সমাবেশ",
-  "পশ্চিমবঙ্গে ৪৬৪ টি মাদ্রাসা বন্ধ করলো বিজেপি সরকার - MZamin"
+  "পশ্চিমবঙ্গে ৪৬৪ টি মাদ্রাসা বন্ধ করলো বিজেপি সরকার - MZamin",
+  "রিহ্যাবে অচলাবস্থা, অনিশ্চয়তায় রিহ্যাব ফেয়ার",
+  "ফ্রান্সে বিদেশিদের ভাতা ও আবাসন-সহায়তায় নতুন শর্ত - MZamin"
  ],
  "seeded": [
   "dailysangram",
