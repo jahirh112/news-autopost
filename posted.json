@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67857",
-  "https://www.mzamin.com/article/67918",
   "https://www.mzamin.com/article/68659",
   "https://www.mzamin.com/article/68429",
   "https://www.mzamin.com/article/68407",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/73175",
   "https://www.mzamin.com/article/73176",
   "https://dailysangram.com/bangladesh/education-campus/yhTE5hOVzaYwywuQ/",
-  "https://www.mzamin.com/article/73178"
+  "https://www.mzamin.com/article/73178",
+  "https://www.mzamin.com/article/73193",
+  "https://www.mzamin.com/article/73192"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/9nIXLHcw7sgPXGZl/",
-   "time": "2026-12-17T14:20:49.366886+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/vhOOLFosFa9hj1Hb/",
-   "time": "2026-12-17T14:21:01.079718+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/5oNo6oPSqVuuJhkz/",
    "time": "2026-12-17T14:30:49.673514+00:00"
@@ -7209,11 +7201,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/yhTE5hOVzaYwywuQ/",
    "time": "2026-12-24T14:10:46.005982+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73193",
+   "time": "2026-12-24T14:20:46.256058+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73192",
+   "time": "2026-12-24T14:20:57.337085+00:00"
   }
  ],
  "titles": [
-  "ড. ইউনূসের চেয়ে তারেক রহমান শতগুণে ভালো দেশ চালাচ্ছেন: কাদের সিদ্দিকী - MZamin",
-  "কালিয়াকৈরে গ্রামীণ অবকাঠামো উন্নয়নে ১৬ প্রকল্পে চেক দিলেন এমপি নাজমুন্নাহার",
   "মসজিদে ইমামতি করে পড়াশোনা, পটুয়াখালির মাইনুদ্দীনের মেডিকেল জয়",
   "যুক্তরাষ্ট্রের আগেই মহাকাশে চীনের স্যাটেলাইট ক্ষেপণাস্ত্র পরীক্ষা - MZamin",
   "প্রথম হওয়া শিক্ষার্থী ভর্তি ছিলেন মডেল টেস্টে, অনিবন্ধিত কারও সাফল্য প্রচার না করার দাবি রেটিনার",
@@ -7511,7 +7509,9 @@
   "১৫ লাখ মানুষের স্বপ্নের বগা সেতু নির্মাণে ড. মাসুদের দীর্ঘদিনের প্রচেষ্টা সফল",
   "সোনা, রুপা ও পাম তেল দিয়ে সিএসইর কমোডিটি বাজার চালু হচ্ছে - MZamin",
   "ঢাকায় ভিটামিন ‘এ’ প্লাস ক্যাম্পেইন ২৯শে ডিসেম্বর, লক্ষ্য ৫ লাখ ৫২ হাজার শিশু - MZamin",
-  "মাভাবিপ্রবিতে চালু হলো নতুন তিনটি অফিস"
+  "মাভাবিপ্রবিতে চালু হলো নতুন তিনটি অফিস",
+  "পাচ দিনব্যাপী রিহ্যাব ফেয়ার ২০২৬-এর উদ্বোধন - MZamin",
+  "সচিবালয়ে প্রবেশ পাস দিতে পারবেন না যুগ্মসচিব-অতিরিক্ত সচিবরা - MZamin"
  ],
  "seeded": [
   "dailysangram",
