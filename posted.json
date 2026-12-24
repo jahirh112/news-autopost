@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68390",
-  "https://dailysangram.com/bangladesh/country-news/dMoI84TI4i5Iy88b/",
-  "https://www.mzamin.com/article/68356",
-  "https://www.mzamin.com/article/67783",
-  "https://www.mzamin.com/article/68653",
-  "https://dailysangram.com/bangladesh/country-news/etjIbM6wO3bpE0LO/",
-  "https://www.mzamin.com/article/67786",
-  "https://www.mzamin.com/article/68655",
   "https://www.mzamin.com/article/68362",
   "https://dailysangram.com/bangladesh/national/cGwzeFKu6sBCZKBs/",
   "https://dailysangram.com/bangladesh/politics/8YMgrILWnKIVlfrq/",
@@ -2999,33 +2991,17 @@
   "https://www.mzamin.com/article/73211",
   "https://www.mzamin.com/article/73212",
   "https://dailysangram.com/bangladesh/capital/ZdIRLPjFEmxagXag/",
-  "https://www.mzamin.com/article/73215"
+  "https://www.mzamin.com/article/73215",
+  "https://dailysangram.com/bangladesh/country-news/1Td9MeMNgRbfGQOR/",
+  "https://dailysangram.com/bangladesh/crime/vBnMgU9cGg96OJnj/",
+  "https://dailysangram.com/bangladesh/accidents/lwuM3QCYFF8Ucng8/",
+  "https://dailysangram.com/bangladesh/capital/NNmh9Cxe5GygB5Ac/",
+  "https://dailysangram.com/bangladesh/ewRCLzahYPCO8Aam/",
+  "https://dailysangram.com/bangladesh/national/XyOQIv9m8q6eM64F/",
+  "https://dailysangram.com/bangladesh/national/Z96lOyvEfJZjI3Lv/",
+  "https://dailysangram.com/bangladesh/capital/nau04ggj5Jq3rda1/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/AdLkNVDwF6V6Eu1o/",
-   "time": "2026-12-17T16:10:49.504536+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/K3g12oEAhOxXLHfI/",
-   "time": "2026-12-17T16:11:04.912293+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71279",
-   "time": "2026-12-17T16:11:30.806544+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71290",
-   "time": "2026-12-17T16:20:39.443490+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/oIZDd9MPkx6F2YC4/",
-   "time": "2026-12-17T16:20:52.871386+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71299",
-   "time": "2026-12-17T16:21:06.094540+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/zjeaDsvqiltig54p/",
    "time": "2026-12-17T16:30:57.277235+00:00"
@@ -7237,14 +7213,29 @@
   {
    "url": "https://www.mzamin.com/article/73215",
    "time": "2026-12-24T16:01:06.486563+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/1Td9MeMNgRbfGQOR/",
+   "time": "2026-12-24T16:20:50.835355+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/vBnMgU9cGg96OJnj/",
+   "time": "2026-12-24T16:21:08.016103+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/lwuM3QCYFF8Ucng8/",
+   "time": "2026-12-24T16:21:19.394771+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/NNmh9Cxe5GygB5Ac/",
+   "time": "2026-12-24T16:21:30.574847+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/ewRCLzahYPCO8Aam/",
+   "time": "2026-12-24T16:21:42.438097+00:00"
   }
  ],
  "titles": [
-  "হাসিনা স্বেচ্ছায় ফিরতে চাইলে বাংলাদেশ",
-  "বনবিভাগের অসাধু কর্মকর্তা কর্মচারীদের দুর্নীতিতে সুন্দরবনের দীর্ঘস্থায়ী ক্ষতি হচ্ছে  -- টিআইবি",
-  "কালেমা তাইয়্যেবা প্রদর্শনের সরকারি উদ্যোগকে অভিনন্দন",
-  "প্রতিকূলতাকে জয় করে লক্ষ্য নির্ধারণে শিক্ষার্থীদের এগিয়ে যেতে হবে",
-  "২৫ বছরে চট্টগ্রামকে বিশ্বমানের মহানগর হিসেবে গড়ে তোলার মহাপরিকল্পনা",
   "জৈন্তাপুরের নান্দনিক ডিবির হাওর পর্যটকদের জন্য এক অনন্য মেলবন্ধন",
   "চট্টগ্রাম বিশ্ববিদ্যালয়ে পোষ্য কোটা বাতিল",
   "দেশের মানুষ এবার হাসিনাকে লাল কার্ড দেখাবে: হুইপ দুলু - MZamin",
@@ -7539,7 +7530,12 @@
   "সাইবার হামলায় কোনো গ্রাহকের ব্যক্তিগত তথ্য বা অর্থের ক্ষতি হয়নি: নগদ - MZamin",
   "পশ্চিমা তেল কোম্পানিগুলোর মুনাফা ২০ হাজার কোটি ডলার ছাড়াতে পারে - MZamin",
   "আগামীকাল জিন্নাহর জন্মবার্ষিকীতে শাহবাগে আধিপত্যবাদবিরোধী কার্নিভাল ও গণআলোচনা",
-  "দক্ষিণে যোগাযোগের লাইফলাইন এখন ফরিদপুর - MZamin"
+  "দক্ষিণে যোগাযোগের লাইফলাইন এখন ফরিদপুর - MZamin",
+  "বিএসএফের গাড়ি মহড়ায় ভোমরা সীমান্তে বিজিবির ব্যারিকেড",
+  "তিনস্থানে কার্যক্রম নিষিদ্ধ আওয়ামী দুর্বৃত্তদের আগুন সন্ত্রাস ও ভাঙচুর",
+  "নাটোরে ট্রেনের ৫টি বগি লাইনচ্যুত",
+  "ফ্যাসিস্ট হাসিনার ফেরার ঘোষণা দেশকে সংঘাতের দিকে ঠেলে দেওয়ার চক্রান্ত",
+  "আজ খ্রীস্টান ধর্মাবলম্বীদের শুভ বড়দিন"
  ],
  "seeded": [
   "dailysangram",
