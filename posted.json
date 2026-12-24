@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/VEr3RIW2gOmrODAl/",
-  "https://www.mzamin.com/article/68376",
-  "https://dailysangram.com/bangladesh/country-news/fvSCylswkQrtJhXr/",
-  "https://www.mzamin.com/article/68401",
   "https://www.mzamin.com/article/68375",
   "https://www.mzamin.com/article/68656",
   "https://www.mzamin.com/article/68394",
@@ -2999,13 +2995,13 @@
   "https://dailysangram.com/bangladesh/country-news/k4IouOKVqcYn3RVC/",
   "https://www.mzamin.com/article/73194",
   "https://www.mzamin.com/article/73196",
-  "https://dailysangram.com/bangladesh/politics/X9YTlk3DxZyt1Y9i/"
+  "https://dailysangram.com/bangladesh/politics/X9YTlk3DxZyt1Y9i/",
+  "https://dailysangram.com/bangladesh/national/5lwNfYSpHk4A6JIK/",
+  "https://www.mzamin.com/article/73199",
+  "https://www.mzamin.com/article/73198",
+  "https://www.mzamin.com/article/73197"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/muNYSn9vhtlWVCqE/",
-   "time": "2026-12-17T14:40:44.431401+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/immigrants/fjgxL3LXfbcmHP7E/",
    "time": "2026-12-17T14:50:43.552812+00:00"
@@ -7209,13 +7205,25 @@
   {
    "url": "https://www.mzamin.com/article/73196",
    "time": "2026-12-24T14:31:26.756164+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/5lwNfYSpHk4A6JIK/",
+   "time": "2026-12-24T14:40:55.924452+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73199",
+   "time": "2026-12-24T14:41:19.027050+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73198",
+   "time": "2026-12-24T14:41:31.511659+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73197",
+   "time": "2026-12-24T14:41:41.670646+00:00"
   }
  ],
  "titles": [
-  "শ্রীপুরে জামায়াতের সাবেক সেক্রেটারি মাওলানা নুরুল আমিনের ইন্তেকাল",
-  "সাইবার হামলায় টাকা হারালে দায় ব্যাংক-আর্থিক প্রতিষ্ঠানের, গ্রাহকের নয় - MZamin",
-  "সচিবালয় সংলগ্ন ট্রাফিক বক্সে পেট্রোল বোমা নিক্ষেপ, আটক ১ - MZamin",
-  "পাঁচ লক্ষাধিক মানুষের জন্য অপর্যাপ্ত চিকিৎসা সেবা, ৮৯টি শূন্য পদ, আবাসন ও নিরাপত্তার সংকটÑপ্রয়োজন জরুরি রাষ্ট্রীয় উদ্যোগ - MZamin",
   "ঢাকা উত্তর বিএনপির নতুন কমিটিকে স্বাগত জানিয়ে মিছিল - MZamin",
   "কেরানীগঞ্জে ককটেল বানাতে গিয়ে বিস্ফোরণ, যুবক আহত - MZamin",
   "কেরানীগঞ্জে বোমা তৈরির সময় ভয়াবহ বিস্ফোরণ, একজনের হাত-পা ও মুখমণ্ডল ক্ষতবিক্ষত - MZamin",
@@ -7511,7 +7519,11 @@
   "‘সোনার অক্ষরে লেখা হবে তারেক রহমানের নাম’- কাদের সিদ্দিকী - MZamin",
   "তালার অদিতি রায় প্রমা ৪৭তম বিসিএসে নির্বাহী ম্যাজিস্ট্রেট",
   "বিজিএমইএর মিরপুর স্কুলের শিক্ষার্থীদের মাঝে নতুন পাঠ্যবই বিতরণ - MZamin",
-  "সাইবার সুরক্ষা (সংশোধন) আইনের খসড়া নিয়ে মতবিনিময় অনুষ্ঠিত - MZamin"
+  "সাইবার সুরক্ষা (সংশোধন) আইনের খসড়া নিয়ে মতবিনিময় অনুষ্ঠিত - MZamin",
+  "জেএসডি সভাপতি আ স ম আবদুর রব আর নেই",
+  "প্রধানমন্ত্রীর বাসভবন এলাকা থেকে ‘ভুয়া পুলিশ’ আটক - MZamin",
+  "রমজানের আগে আরও ৪০ থেকে ৬০ লাখ পরিবার পাবে ফ্যামিলি কার্ড - MZamin",
+  "আ স ম আবদুর রব আর নেই - MZamin"
  ],
  "seeded": [
   "dailysangram",
