@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68374",
   "https://www.mzamin.com/article/68300",
   "https://www.mzamin.com/article/68676",
   "https://dailysangram.com/economy/corporate/F7TR6saEqT6i/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/73136",
   "https://www.mzamin.com/article/73137",
   "https://www.mzamin.com/article/73139",
-  "https://www.mzamin.com/article/73138"
+  "https://www.mzamin.com/article/73138",
+  "https://www.mzamin.com/article/73140"
  ],
  "posts": [
   {
@@ -7193,10 +7193,13 @@
   {
    "url": "https://www.mzamin.com/article/73139",
    "time": "2026-12-24T07:31:07.241570+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73140",
+   "time": "2026-12-24T07:40:38.784942+00:00"
   }
  ],
  "titles": [
-  "অস্ট্রেলিয়া দলে ফিরলেন মারফি, জায়গা হলো না লায়নের - MZamin",
   "সুন্দরবনে অভয়ারণ্য কমছে, দখল-অনিয়ম বন্ধের দাবি টিআইবির - MZamin",
   "লকডাউনের সুযোগে গোপালগঞ্জে মহাসড়কের দু’পাশের গাছ কেটে নিচ্ছে ‘সংঘবদ্ধ চক্র’ - MZamin",
   "সাঘাটায় বিএনপি অফিসে অগ্নিসংযোগ - MZamin",
@@ -7495,7 +7498,8 @@
   "ভারতকে সিদ্ধান্ত নিতে হবে বাংলাদেশ অথবা হাসিনার সঙ্গে সম্পর্ক - MZamin",
   "নিজেকে গড়ে তোলো, দেশের জন্য কাজ করো: শিক্ষার্থীদের প্রতি প্রধানমন্ত্রী - MZamin",
   "যুক্তরাষ্ট্র-চীন বাণিজ্যযুদ্ধের বিরতি ১০ই জুলাই পর্যন্ত বাড়ালেন ট্রাম্প - MZamin",
-  "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে পেট্রলবোমা নি‌ক্ষেপ - MZamin"
+  "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে পেট্রলবোমা নি‌ক্ষেপ - MZamin",
+  "আর ৮ গোল দূরে রোনালদো, জিতলেন ৩৮তম ট্রফি - MZamin"
  ],
  "seeded": [
   "dailysangram",
