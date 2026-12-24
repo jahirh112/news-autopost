@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/corporate/F7TR6saEqT6i/",
-  "https://www.mzamin.com/article/68727",
   "https://www.mzamin.com/article/68372",
   "https://www.mzamin.com/article/68693",
   "https://dailysangram.com/economy/industry-commerce/Y0yr8lDgDXULGMva/",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73138",
   "https://www.mzamin.com/article/73140",
   "https://dailysangram.com/bangladesh/education-campus/xLRvUMVkSKVzh4Yj/",
-  "https://www.mzamin.com/article/73141"
+  "https://www.mzamin.com/article/73141",
+  "https://dailysangram.com/bangladesh/jobs/XqMwNpIlhNOCfsRp/",
+  "https://www.mzamin.com/article/73142"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/B3CiAEbCabcsqSPy/",
-   "time": "2026-12-17T08:00:48.764892+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/RjpQpTIh4iuZSydg/",
    "time": "2026-12-17T08:10:43.184171+00:00"
@@ -7193,10 +7189,13 @@
   {
    "url": "https://www.mzamin.com/article/73141",
    "time": "2026-12-24T07:51:09.345046+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/jobs/XqMwNpIlhNOCfsRp/",
+   "time": "2026-12-24T08:00:56.750905+00:00"
   }
  ],
  "titles": [
-  "সাঘাটায় বিএনপি অফিসে অগ্নিসংযোগ - MZamin",
   "বায়োফার্মা লিমিটেড ও বায়োগ্রুপ-এর এমডি ও সিইও ডা. লকিয়ত উল্যার ডাবল গোল্ড মেডেল অর্জন",
   "মোংলা বন্দরে সফটওয়্যারের মাধ্যমে জাহাজের সিরিয়াল প্রথা চালু - MZamin",
   "মেলবোর্ন টেস্টে ফিরছেন স্যান্টনার - MZamin",
@@ -7495,7 +7494,8 @@
   "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে পেট্রলবোমা নি‌ক্ষেপ - MZamin",
   "আর ৮ গোল দূরে রোনালদো, জিতলেন ৩৮তম ট্রফি - MZamin",
   "মহেশ্বরপাশা কৃষ্ণ মোহন উচ্চ বিদ্যালয় সরকারিকরণের জোর দাবি",
-  "চীন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই - MZamin"
+  "চীন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই - MZamin",
+  "ইবিতে চাইনিজ-জাপানিজ ভাষা ইনস্ট্রাক্টরসহ ১৬ পদে নিয়োগ"
  ],
  "seeded": [
   "dailysangram",
