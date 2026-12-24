@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68621",
-  "https://www.mzamin.com/article/67860",
   "https://www.mzamin.com/article/67927",
   "https://www.mzamin.com/article/69005",
   "https://www.mzamin.com/article/68708",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73164",
   "https://www.mzamin.com/article/73163",
   "https://dailysangram.com/bangladesh/education-campus/DZnJ5buliuOFz8u9/",
-  "https://www.mzamin.com/article/73165"
+  "https://www.mzamin.com/article/73165",
+  "https://www.mzamin.com/article/73167",
+  "https://www.mzamin.com/article/73166"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/MMVBlt1oPWaF6BOW/",
-   "time": "2026-12-17T12:00:53.127475+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70999",
    "time": "2026-12-17T12:01:08.284487+00:00"
@@ -7233,11 +7229,17 @@
   {
    "url": "https://www.mzamin.com/article/73165",
    "time": "2026-12-24T11:50:49.298523+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73167",
+   "time": "2026-12-24T12:00:46.440692+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73166",
+   "time": "2026-12-24T12:00:57.700747+00:00"
   }
  ],
  "titles": [
-  "আইনজীবী অন্তর্ভুক্তির ভাইভায় অংশ নেবেন ব্যারিস্টার জাইমা রহমান - MZamin",
-  "ফালাহ-ই-আম ট্রাস্টের উদ্যোগে মেধাবীদের শিক্ষাবৃত্তি, সনদপত্র ও উপহারসামগ্রী প্রদান",
   "ইউপি ভোটে সব কেন্দ্রে সিসি ক্যামেরা বসাতে ৪ সচিবকে ইসির চিঠি",
   "৫৯তম বিশ্ব ইজতেমা ঘিরে নিরাপত্তা জোরদার, ফেব্রুয়ারিতে সাদপন্থিদের আয়োজন নিয়ে বিতর্ক",
   "গাজীপুরে কাশিমপুর থানা নির্মাণে ৫৯ শতাংশ জমি দান করলেন মাহবুবুর রহমান",
@@ -7535,7 +7537,9 @@
   "অর্থনীতি নিয়ে রাজনীতি করা উচিত নয়: ড. দেবপ্রিয় ভট্টাচার্য - MZamin",
   "শেখ হাসিনার আলোচনা মানেই দেশের ক্ষতি, সময় নষ্ট: শামা ওবায়েদ - MZamin",
   "যোগ্যদের বাদ দিয়ে ছাত্রদল নেতাকে শিক্ষক নিয়োগ, নিয়োগ বাতিলসহ নিরপেক্ষ তদন্তের দাবি শিবিরের",
-  "রিশাদদের বিপক্ষে জয় দিয়ে বিবিএল অভিষেক মোস্তাফিজের - MZamin"
+  "রিশাদদের বিপক্ষে জয় দিয়ে বিবিএল অভিষেক মোস্তাফিজের - MZamin",
+  "মেহেদী হাসান ও জ ই মামুনকে গ্রেপ্তারে উদ্বেগ সিপিজের - MZamin",
+  "পদত্যাগী মন্ত্রীদের দায়িত্বে থাকার নির্দেশ মালয়েশিয়ার রাজার - MZamin"
  ],
  "seeded": [
   "dailysangram",
