@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68365",
-  "https://www.mzamin.com/article/68657",
-  "https://www.mzamin.com/article/67787",
-  "https://dailysangram.com/bangladesh/country-news/70FgxjoSto3nvBNv/",
   "https://dailysangram.com/bangladesh/national/hQNyd21ipbkw4dWD/",
   "https://www.mzamin.com/article/68393",
   "https://dailysangram.com/bangladesh/country-news/B1AhIbFy9fL8kvCn/",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/73197",
   "https://dailysangram.com/bangladesh/country-news/cF1BSCxIEky6n30g/",
   "https://dailysangram.com/bangladesh/country-news/BhZWqNzofw1BRuaR/",
-  "https://www.mzamin.com/article/73205"
+  "https://www.mzamin.com/article/73205",
+  "https://dailysangram.com/bangladesh/crime/28PrxgbCwPsolfY0/",
+  "https://dailysangram.com/bangladesh/country-news/rmsFA1jYNrRdNDHv/",
+  "https://www.mzamin.com/article/73210",
+  "https://www.mzamin.com/article/73209"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/38qcDQ5EeHIFkHk5/",
-   "time": "2026-12-17T15:11:07.981602+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/ICeZRzljlJOaThAQ/",
    "time": "2026-12-17T15:40:43.831923+00:00"
@@ -7221,13 +7217,25 @@
   {
    "url": "https://www.mzamin.com/article/73205",
    "time": "2026-12-24T15:01:56.222724+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/28PrxgbCwPsolfY0/",
+   "time": "2026-12-24T15:10:41.596683+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/rmsFA1jYNrRdNDHv/",
+   "time": "2026-12-24T15:10:52.978675+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73210",
+   "time": "2026-12-24T15:11:22.890190+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73209",
+   "time": "2026-12-24T15:11:33.141051+00:00"
   }
  ],
  "titles": [
-  "কেরানীগঞ্জে বোমা তৈরির সময় ভয়াবহ বিস্ফোরণ, একজনের হাত-পা ও মুখমণ্ডল ক্ষতবিক্ষত - MZamin",
-  "‘কমিউনিটিভিত্তিক স্কাউটিং’ চালুর আহ্বান প্রধানমন্ত্রীর",
-  "দর্শনা সীমান্তে ড্রোন ঘিরে বিজিবির গুলী, পরদিন বিশেষ মহড়া",
-  "গোপালগঞ্জে জনগণের অসুবিধা দূর করতে সরকার প্রয়োজনীয় ব্যবস্থা নেবে: তথ্য উপদেষ্টা",
   "অভিজাত মার্কেটের চাইতে ফুটপাতে বেচাকেনা বেশি",
   "বিভিন্ন স্থানে আ’লীগের নাশকতা, সড়কে প্রতিবন্ধকতা",
   "মেডিকেল ভর্তির সুযোগ পেলেন তারাগঞ্জের মাদরাসা শিক্ষার্থী আয়েশা",
@@ -7523,7 +7531,11 @@
   "রমজানের আগে আরও ৪০ থেকে ৬০ লাখ পরিবার পাবে ফ্যামিলি কার্ড - MZamin",
   "আ স ম আবদুর রব আর নেই - MZamin",
   "সময়মতো বই পৌঁছানোয় শিক্ষার্থীদের মধ্যে ফিরেছে স্বস্তি: গাসিক প্রশাসক শওকত হোসেন",
-  "পশ্চিমবঙ্গে সিঙ্গুরে টাটাদের ছেড়ে যাওয়া জমিতেই তৈরি হবে গাড়ি কারখানা - MZamin"
+  "পশ্চিমবঙ্গে সিঙ্গুরে টাটাদের ছেড়ে যাওয়া জমিতেই তৈরি হবে গাড়ি কারখানা - MZamin",
+  "গোবিন্দগঞ্জে মহাসড়ক অবরোধ করে আ’লীগের ককটেল বিস্ফোরণ, ৩০০ জনের বিরুদ্ধে মামলা, গ্রেপ্তার ৩",
+  "ফেনীতে প্রথম দফায় ১৩ ইউনিয়নে চেয়ারম্যান পদে ৬৭ প্রার্থীর মনোনয়নপত্র জমা",
+  "বিটিভিকে জনগণের মুখপাত্র হয়ে উঠতে হবে: প্রধানমন্ত্রী - MZamin",
+  "শেখ হাসিনার প্রত্যাবর্তনের কৌশল: বৈধতা ও রাজনৈতিক টিকে থাকার লড়াই - MZamin"
  ],
  "seeded": [
   "dailysangram",
