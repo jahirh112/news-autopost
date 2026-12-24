@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68664",
   "https://www.mzamin.com/article/68622",
   "https://www.mzamin.com/article/67864",
   "https://dailysangram.com/bangladesh/national/HbQ56TGSscTRuxlx/",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73159",
   "https://www.mzamin.com/article/73161",
   "https://www.mzamin.com/article/73162",
-  "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/"
+  "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/",
+  "https://dailysangram.com/bangladesh/country-news/KUshcVw7YhwrKWdb/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/YIpqe7qBs5I3HXrq/",
-   "time": "2026-12-17T11:10:40.045099+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70996",
    "time": "2026-12-17T11:10:50.855748+00:00"
@@ -7249,10 +7245,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/",
    "time": "2026-12-24T11:01:04.251832+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/KUshcVw7YhwrKWdb/",
+   "time": "2026-12-24T11:10:44.930116+00:00"
   }
  ],
  "titles": [
-  "কেএমপির নতুন কমিশনার নাজমুল করিম খান",
   "শেখ হাসিনাকে বাংলাদেশ থেকে ট্রাভেল পাস নিতে হবে: জয়সোয়াল - MZamin",
   "নাগরপুরে ১০ ইউনিয়নে জামায়াত সমর্থিত চেয়ারম্যান প্রার্থী ঘোষণা, পাকুটিয়া উন্মুক্ত",
   "উপযুক্ত সময়ে ভারত সফর করবেন প্রধানমন্ত্রী: পররাষ্ট্র প্রতিমন্ত্রী - MZamin",
@@ -7551,7 +7550,8 @@
   "ইংল্যান্ড সিরিজের বাকি দুই টেস্টেও নেই এনগিডি - MZamin",
   "এমএফএস ব্যবহারে গ্রামীণ পরিবারের আয় বাড়ে বছরে লাখ টাকা",
   "সামাজিক যোগাযোগমাধ্যমে মতপ্রকাশের স্বাধীনতার নামে অনেক ক্ষেত্রে শালীনতা বজায় রাখা হচ্ছে না - MZamin",
-  "কুমারখালীতে এক্সপ্লোরার্স ক্লাবের রচনা প্রতিযোগিতার পুরস্কার বিতরণ"
+  "কুমারখালীতে এক্সপ্লোরার্স ক্লাবের রচনা প্রতিযোগিতার পুরস্কার বিতরণ",
+  "খুলনায় বিনামূল্যে পাঠ্যপুস্তক বিতরণ উৎসব"
  ],
  "seeded": [
   "dailysangram",
