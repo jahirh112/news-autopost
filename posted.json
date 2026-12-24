@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/bWbYBFtT4CPARELY/",
   "https://www.mzamin.com/article/68631",
   "https://www.mzamin.com/article/68764",
   "https://dailysangram.com/bangladesh/politics/vecrpCRqgkA5CT4h/",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73112",
   "https://www.mzamin.com/article/73113",
   "https://www.mzamin.com/article/73110",
-  "https://www.mzamin.com/article/73114"
+  "https://www.mzamin.com/article/73114",
+  "https://www.mzamin.com/article/73115"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70964",
-   "time": "2026-12-17T03:50:38.792382+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70965",
    "time": "2026-12-17T04:20:39.219012+00:00"
@@ -7145,10 +7141,13 @@
   {
    "url": "https://www.mzamin.com/article/73114",
    "time": "2026-12-24T03:30:50.900039+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73115",
+   "time": "2026-12-24T03:50:45.389618+00:00"
   }
  ],
  "titles": [
-  "জোয়ারের বাঁধ ভেঙে স্বস্তির স্বপ্ন",
   "চট্টগ্রামের ঐতিহাসিক মাহফিলের ১ম দিনে মাওলানা মোশতাক ফয়েজী",
   "সিরাজগঞ্জে বৈদ্যুতিক খুঁটি থেকে তার চুরি, বিচ্ছিন্ন শতাধিক পরিবার - MZamin",
   "শীতকালীন ঝড়ে যুক্তরাষ্ট্রে বিদ্যুৎহীন লাখো মানুষ, বড়দিনের ভ্রমণে বিপর্যয়ের শঙ্কা - MZamin",
@@ -7447,7 +7446,8 @@
   "চীন মৈত্রী সম্মেলন কেন্দ্রে ৫ দিনব্যাপী রিহ্যাব ফেয়ার আজ শুরু",
   "নির্ধারণ হয়নি ‘দায়’, তদন্ত প্রতিবেদনের খবর নেই - MZamin",
   "নাটোরে উপড়ে ফেলেছে রেললাইন, উত্তরাঞ্চলের সঙ্গে যোগাযোগ বন্ধ, লালপুরে ফাঁকা গুলিবর্ষণ - MZamin",
-  "ঢাকা-দিল্লি সম্পর্কের জট খোলার চেষ্টা - MZamin"
+  "ঢাকা-দিল্লি সম্পর্কের জট খোলার চেষ্টা - MZamin",
+  "আকাশ নয়, শনিবার পেট্রাপোল-বেনাপোল সীমান্ত দিয়ে দেশে ফেরার ঘোষণা শেখ হাসিনার - MZamin"
  ],
  "seeded": [
   "dailysangram",
