@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68387",
   "https://www.mzamin.com/article/68355",
   "https://www.mzamin.com/article/67782",
   "https://dailysangram.com/bangladesh/country-news/UD0FUi4IxvT2tU9X/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/capital/CsHaWWWdk29SB990/",
   "https://dailysangram.com/bangladesh/PhIFrmztdN5S06Er/",
   "https://dailysangram.com/bangladesh/politics/3b9gvGpTN0q0uAxN/",
-  "https://dailysangram.com/bangladesh/capital/f2vtnKbTiBPNS1GP/"
+  "https://dailysangram.com/bangladesh/capital/f2vtnKbTiBPNS1GP/",
+  "https://dailysangram.com/bangladesh/country-news/Xm2aF2RusPXvU4ql/"
  ],
  "posts": [
   {
@@ -7233,10 +7233,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/PhIFrmztdN5S06Er/",
    "time": "2026-12-24T16:31:27.167120+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Xm2aF2RusPXvU4ql/",
+   "time": "2026-12-24T16:40:37.910972+00:00"
   }
  ],
  "titles": [
-  "প্রধানমন্ত্রীর স্বদেশ প্রত্যাবর্তনের বর্ষপূর্তি ঘিরে ক্রীড়াঙ্গনে বিশেষ আয়োজন - MZamin",
   "বাংলাদেশের স্থিতিশীলতা বিনষ্ট করার চেষ্টা চলছে - MZamin",
   "একই মাঠে ১০ দিনে ১৫ ম্যাচ, উইকেট নিয়ে শঙ্কা - MZamin",
   "দ্বিতীয় ধাপের তফসিল বৃহস্পতিবার, ভোট ৪ঠা ফেব্রুয়ারি - MZamin",
@@ -7535,7 +7538,8 @@
   "আজ খ্রীস্টান ধর্মাবলম্বীদের শুভ বড়দিন",
   "বাংলাদেশ এখনো নানা বহুমুখী চ্যালেঞ্জ মোকাবিলা করে অত্যন্ত কঠিন পরিস্থিতির মধ্য দিয়ে এগিয়ে যাচ্ছে বলে মন্তব্য করেছেন পররাষ্ট্র সচিব সালাহউদ্দিন নোমান চৌধুরী।",
   "২৪ দিনে ভবনের পরিকল্পনা ও নকশা অনুমোদনের আশ্বাস মন্ত্রীর",
-  "৫.১ মাত্রার ভূমিকম্প, কেঁপে উঠল রাজধানীসহ দেশ"
+  "৫.১ মাত্রার ভূমিকম্প, কেঁপে উঠল রাজধানীসহ দেশ",
+  "নতুন সভ্যতা গড়তে ঈমানি চেতনায় কুরআনন হাতে নিতে হবে মুসলিম যুবসমাজকে : অধ্যাপক মফিজুর রহমান"
  ],
  "seeded": [
   "dailysangram",
