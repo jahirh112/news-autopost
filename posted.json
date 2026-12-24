@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68619",
   "https://www.mzamin.com/article/67925",
   "https://www.mzamin.com/article/68661",
   "https://www.mzamin.com/article/68704",
@@ -2999,21 +2998,10 @@
   "https://www.mzamin.com/article/73169",
   "https://dailysangram.com/bangladesh/country-news/aRQ8xl0Hll7BjEjS/",
   "https://www.mzamin.com/article/73170",
-  "https://www.mzamin.com/article/73171"
+  "https://www.mzamin.com/article/73171",
+  "https://dailysangram.com/bangladesh/country-news/C8WvudvWrXBxBDMS/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/Wdsl3ex2mUD4OXd2/",
-   "time": "2026-12-17T13:00:49.883014+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71004",
-   "time": "2026-12-17T13:01:00.336052+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71003",
-   "time": "2026-12-17T13:01:11.166596+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/nGKOZ0asLtQAvffp/",
    "time": "2026-12-17T13:10:56.884585+00:00"
@@ -7233,10 +7221,13 @@
   {
    "url": "https://www.mzamin.com/article/73170",
    "time": "2026-12-24T12:41:03.261674+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/C8WvudvWrXBxBDMS/",
+   "time": "2026-12-24T13:10:43.438699+00:00"
   }
  ],
  "titles": [
-  "গ্রীন ডেল্টা ইন্স্যুরেন্স পিএলসি’র মেরিন কার্গো বীমা ব্যবসার ওপর আরোপিত নিষেধাজ্ঞা প্রত্যাহার - MZamin",
   "নগদ ডলারের বিনিময় হার প্রকাশ করবে বাংলাদেশ ব্যাংক - MZamin",
   "৩১ ডিসেম্বরের মধ্যে রিটার্ন না দিলে অন্তত ৩ হাজার টাকা জরিমানা",
   "বুটেক্সের জন্মদিনে নীরব ক্যাম্পাস - MZamin",
@@ -7535,7 +7526,8 @@
   "শতভাগ নিশ্চিত না হওয়া পর্যন্ত পুরোপুরি চালু হবে না ডিজিটাল ব্যাংকিং: বাংলাদেশ ব্যাংক - MZamin",
   "সাইবার সুরক্ষা আইনের খসড়ায় নাগরিক সমাজের নানামুখী দাবি; ৭ দিনের মধ্যে লিখিত সুপারিশ চাইল সরকার - MZamin",
   "সাতক্ষীরা সীমান্তে বিএসএফের হঠাৎ ব্যাপক মহড়া, সতর্ক অবস্থানে বিজিবি-জামায়াত-বিএনপি",
-  "এজিএম-এ রানার অটোমোবাইলসের ১০% নগদ লভ্যাংশ অনুমোদন - MZamin"
+  "এজিএম-এ রানার অটোমোবাইলসের ১০% নগদ লভ্যাংশ অনুমোদন - MZamin",
+  "শিক্ষার্থীদের আলোকিত মানুষ হতে হবে: অধ্যাপক এবিএম ফজলুল করীম"
  ],
  "seeded": [
   "dailysangram",
