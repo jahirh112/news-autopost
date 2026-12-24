@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69021",
-  "https://www.mzamin.com/article/69022",
-  "https://www.mzamin.com/article/69020",
-  "https://www.mzamin.com/article/68977",
-  "https://www.mzamin.com/article/69001",
-  "https://www.mzamin.com/article/68976",
-  "https://www.mzamin.com/article/68777",
-  "https://www.mzamin.com/article/68975",
-  "https://www.mzamin.com/article/69017",
-  "https://www.mzamin.com/article/68787",
   "https://www.mzamin.com/article/69016",
   "https://www.mzamin.com/article/69019",
   "https://www.mzamin.com/article/69018",
@@ -2999,37 +2989,19 @@
   "https://www.mzamin.com/article/73442",
   "https://www.mzamin.com/article/73434",
   "https://www.mzamin.com/article/73433",
-  "https://www.mzamin.com/article/73430"
+  "https://www.mzamin.com/article/73430",
+  "https://www.mzamin.com/article/73428",
+  "https://www.mzamin.com/article/73427",
+  "https://www.mzamin.com/article/73426",
+  "https://www.mzamin.com/article/73216",
+  "https://www.mzamin.com/article/73485",
+  "https://www.mzamin.com/article/73484",
+  "https://www.mzamin.com/article/73483",
+  "https://www.mzamin.com/article/73481",
+  "https://www.mzamin.com/article/73217",
+  "https://www.mzamin.com/article/73482"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71049",
-   "time": "2026-12-17T18:30:39.838881+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71048",
-   "time": "2026-12-17T18:30:54.740127+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71045",
-   "time": "2026-12-17T18:31:06.530355+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71044",
-   "time": "2026-12-17T18:31:18.817400+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71043",
-   "time": "2026-12-17T18:31:30.972810+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71042",
-   "time": "2026-12-17T18:31:42.402995+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71041",
-   "time": "2026-12-17T18:31:58.041594+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71040",
    "time": "2026-12-17T18:32:10.951767+00:00"
@@ -7241,17 +7213,41 @@
   {
    "url": "https://www.mzamin.com/article/73429",
    "time": "2026-12-24T18:25:27.175565+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73428",
+   "time": "2026-12-24T18:30:40.561111+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73427",
+   "time": "2026-12-24T18:30:49.826098+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73426",
+   "time": "2026-12-24T18:31:00.771919+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73216",
+   "time": "2026-12-24T18:31:13.901451+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73485",
+   "time": "2026-12-24T18:31:23.512389+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73484",
+   "time": "2026-12-24T18:31:33.039190+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73483",
+   "time": "2026-12-24T18:31:43.799532+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73481",
+   "time": "2026-12-24T18:31:54.993574+00:00"
   }
  ],
  "titles": [
-  "ফেসবুকে ‘পারমাণবিক টাইম বোমা’ প্রচারের অভিযোগে রূপপুর কর্মকর্তার এজাহার - MZamin",
-  "সিরাজগঞ্জে ৬ প্রতিষ্ঠানকে জরিমানা - MZamin",
-  "দোকান, কম দামে কিনতে ক্রেতার ভিড় - MZamin",
-  "সদরপুরে নিভে যাচ্ছে তাঁতের খটখট শব্দ - MZamin",
-  "প্রবাসী ছেলের মরদেহ ফেরত পেতে মায়ের আকুতি - MZamin",
-  "আমন্ত্রণ না জানানোয় মঞ্চেই ক্ষোভ ঝাড়লেন এমপি সরোয়ার - MZamin",
-  "কুমিল্লায় টহল পুলিশের ওপর নিষিদ্ধ ছাত্রলীগের হামলা, আহত ৩ - MZamin",
-  "হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন? - MZamin",
   "সিলেটে মন্ত্রী আরিফুল হকের বাসার সামনে ককটেল বিস্ফোরণ - MZamin",
   "৩১ ডিসেম্বর শেষ হচ্ছে বিশেষ ‘মেতিয়ে আঁ তঁসিওঁ’ সুবিধা, এরপর কী হবে বাংলাদেশি শ্রমিকদের? - MZamin",
   "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন? - MZamin",
@@ -7543,7 +7539,15 @@
   "খালেদা জিয়া ফেনীর মেয়ে ছিলেন বই উৎসবে শিক্ষার্থীকে প্রধানমন্ত্রী - MZamin",
   "ফেসবুকে প্রার্থী চেয়েও চেয়ারম্যান পদে কাউকে পেলো না এনসিপি - MZamin",
   "বিএনপিতে যোগ দিয়েও রক্ষা হলো না শ্রমিক লীগ নেতার - MZamin",
-  "মুকসুদপুর থানার কার্যক্রম চালুর দাবিতে স্মারকলিপি - MZamin"
+  "মুকসুদপুর থানার কার্যক্রম চালুর দাবিতে স্মারকলিপি - MZamin",
+  "রংপুর বিভাগে কুইক রেসপন্স টিমের অভিযানে গ্রেপ্তার ১৭৮ - MZamin",
+  "চবিতে পোষ্য কোটার ‘কবর’ দিলেন শিক্ষার্থীরা - MZamin",
+  "চুনারুঘাটে চেয়ারম্যানসহ আটক ৫ - MZamin",
+  "হাসিনার ছবি সংবলিত ব্যানার টাঙিয়ে বই বিতরণ, অতঃপর... - MZamin",
+  "সারা দেশে হাই অ্যালার্ট - MZamin",
+  "ইতিহাসের সাহসী কণ্ঠস্বরের বিদায় - MZamin",
+  "নতুন বইয়ের গন্ধে মাতোয়ারা দেশ - MZamin",
+  "ইতিহাসের পতাকা থেকে রাজনীতির সংকুল পথ - MZamin"
  ],
  "seeded": [
   "dailysangram",
