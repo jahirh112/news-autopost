@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/edvkFEKGr3nUgz2E/",
-  "https://www.mzamin.com/article/67868",
-  "https://www.mzamin.com/article/68273",
-  "https://www.mzamin.com/article/68666",
-  "https://www.mzamin.com/article/68718",
   "https://www.mzamin.com/article/68625",
   "https://www.mzamin.com/article/67866",
   "https://www.mzamin.com/article/68212",
@@ -2999,7 +2994,12 @@
   "https://dailysangram.com/bangladesh/country-news/emqbtDhPcjds4vAy/",
   "https://www.mzamin.com/article/73154",
   "https://www.mzamin.com/article/73155",
-  "https://dailysangram.com/bangladesh/crime/IHroiG4KEdNAWwQp/"
+  "https://dailysangram.com/bangladesh/crime/IHroiG4KEdNAWwQp/",
+  "https://www.mzamin.com/article/73156",
+  "https://dailysangram.com/bangladesh/country-news/6c3lpWbgtXXeHT8K/",
+  "https://dailysangram.com/bangladesh/education-campus/PLwPm6JvnVJ6DheI/",
+  "https://dailysangram.com/bangladesh/politics/f70qYeybxT5RFB87/",
+  "https://www.mzamin.com/article/73157"
  ],
  "posts": [
   {
@@ -7233,12 +7233,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/IHroiG4KEdNAWwQp/",
    "time": "2026-12-24T09:30:57.479760+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73156",
+   "time": "2026-12-24T09:40:43.894377+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/6c3lpWbgtXXeHT8K/",
+   "time": "2026-12-24T09:40:55.284137+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/PLwPm6JvnVJ6DheI/",
+   "time": "2026-12-24T09:41:23.190581+00:00"
   }
  ],
  "titles": [
-  "জড়িতদের আইনের মুখোমুখি করা রাষ্ট্রের দায়িত্ব: অ্যাটর্নি জেনারেল - MZamin",
-  "কৃষি গুচ্ছের ভর্তি পরীক্ষায় আসন প্রতি লড়বেন ১৯ জন - MZamin",
-  "আমরা কারোর পক্ষে নই, সুষ্ঠু নির্বাচনের পক্ষে: গাজীপুরের পুলিশ সুপার জসিম উদ্দিন",
   "২০২৬ সালের সেরা ৭ বৈজ্ঞানিক আবিষ্কার - MZamin",
   "র‍্যাঙ্কিংয়ে বড় লাফ স্বর্ণার, শীর্ষে ফিরলেন মান্ধানা - MZamin",
   "হামের উপসর্গে প্রাণ গেলো আরও ৪ শিশুর - MZamin",
@@ -7535,7 +7544,10 @@
   "পর্যটকশূন্য সাগরকন্যা, লকডাউনে ব্যবসায়িক ধস",
   "নরওয়েজিয়ান আইন, নতুন সাংবিধানিক চিন্তা - MZamin",
   "বরগুনায় পুলিশের সঙ্গে আওয়ামী লীগের দফায় দফায় সংর্ঘষ, রণক্ষেত্র - MZamin",
-  "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার"
+  "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার",
+  "বক্সিং ডে টেস্ট শেষ রেনশর, কামিন্স-হ্যাজেলউডদের নিয়ে স্বস্তি - MZamin",
+  "কুড়িগ্রামে \"দৈনিক ইত্তেফাকের\" প্রতিষ্ঠাবার্ষিকী পালিত",
+  "নতুন বইয়ের ঘ্রাণে মুখর তানযীমুল উম্মাহ আলিম মাদ্রাসা, শতভাগ পাসের ধারাবাহিক সাফল্য"
  ],
  "seeded": [
   "dailysangram",
