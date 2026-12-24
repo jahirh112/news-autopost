@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68300",
-  "https://www.mzamin.com/article/68676",
   "https://dailysangram.com/economy/corporate/F7TR6saEqT6i/",
   "https://www.mzamin.com/article/68727",
   "https://www.mzamin.com/article/68372",
@@ -2999,21 +2997,11 @@
   "https://www.mzamin.com/article/73137",
   "https://www.mzamin.com/article/73139",
   "https://www.mzamin.com/article/73138",
-  "https://www.mzamin.com/article/73140"
+  "https://www.mzamin.com/article/73140",
+  "https://dailysangram.com/bangladesh/education-campus/xLRvUMVkSKVzh4Yj/",
+  "https://www.mzamin.com/article/73141"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70981",
-   "time": "2026-12-17T07:40:47.757389+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70983",
-   "time": "2026-12-17T07:50:48.904396+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/KKMr8CFDGDe6iDqz/",
-   "time": "2026-12-17T07:51:00.472996+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/B3CiAEbCabcsqSPy/",
    "time": "2026-12-17T08:00:48.764892+00:00"
@@ -7197,11 +7185,17 @@
   {
    "url": "https://www.mzamin.com/article/73140",
    "time": "2026-12-24T07:40:38.784942+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/xLRvUMVkSKVzh4Yj/",
+   "time": "2026-12-24T07:50:59.301493+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73141",
+   "time": "2026-12-24T07:51:09.345046+00:00"
   }
  ],
  "titles": [
-  "সুন্দরবনে অভয়ারণ্য কমছে, দখল-অনিয়ম বন্ধের দাবি টিআইবির - MZamin",
-  "লকডাউনের সুযোগে গোপালগঞ্জে মহাসড়কের দু’পাশের গাছ কেটে নিচ্ছে ‘সংঘবদ্ধ চক্র’ - MZamin",
   "সাঘাটায় বিএনপি অফিসে অগ্নিসংযোগ - MZamin",
   "বায়োফার্মা লিমিটেড ও বায়োগ্রুপ-এর এমডি ও সিইও ডা. লকিয়ত উল্যার ডাবল গোল্ড মেডেল অর্জন",
   "মোংলা বন্দরে সফটওয়্যারের মাধ্যমে জাহাজের সিরিয়াল প্রথা চালু - MZamin",
@@ -7499,7 +7493,9 @@
   "নিজেকে গড়ে তোলো, দেশের জন্য কাজ করো: শিক্ষার্থীদের প্রতি প্রধানমন্ত্রী - MZamin",
   "যুক্তরাষ্ট্র-চীন বাণিজ্যযুদ্ধের বিরতি ১০ই জুলাই পর্যন্ত বাড়ালেন ট্রাম্প - MZamin",
   "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে পেট্রলবোমা নি‌ক্ষেপ - MZamin",
-  "আর ৮ গোল দূরে রোনালদো, জিতলেন ৩৮তম ট্রফি - MZamin"
+  "আর ৮ গোল দূরে রোনালদো, জিতলেন ৩৮তম ট্রফি - MZamin",
+  "মহেশ্বরপাশা কৃষ্ণ মোহন উচ্চ বিদ্যালয় সরকারিকরণের জোর দাবি",
+  "চীন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই - MZamin"
  ],
  "seeded": [
   "dailysangram",
