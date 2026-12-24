@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68622",
-  "https://www.mzamin.com/article/67864",
   "https://dailysangram.com/bangladesh/national/HbQ56TGSscTRuxlx/",
   "https://www.mzamin.com/article/68706",
   "https://www.mzamin.com/article/68621",
@@ -2999,25 +2997,11 @@
   "https://www.mzamin.com/article/73161",
   "https://www.mzamin.com/article/73162",
   "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/",
-  "https://dailysangram.com/bangladesh/country-news/KUshcVw7YhwrKWdb/"
+  "https://dailysangram.com/bangladesh/country-news/KUshcVw7YhwrKWdb/",
+  "https://www.mzamin.com/article/73164",
+  "https://www.mzamin.com/article/73163"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70996",
-   "time": "2026-12-17T11:10:50.855748+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/g4aIyVsjjx1NJKgN/",
-   "time": "2026-12-17T11:11:01.935557+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/3xJpQuRDQ6wURvo9/",
-   "time": "2026-12-17T11:20:37.620461+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/70997",
-   "time": "2026-12-17T11:20:48.674996+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/DT4PvpM3xSzhKTit/",
    "time": "2026-12-17T11:30:45.486909+00:00"
@@ -7249,11 +7233,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/KUshcVw7YhwrKWdb/",
    "time": "2026-12-24T11:10:44.930116+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73164",
+   "time": "2026-12-24T11:20:40.828395+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73163",
+   "time": "2026-12-24T11:20:59.832862+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনাকে বাংলাদেশ থেকে ট্রাভেল পাস নিতে হবে: জয়সোয়াল - MZamin",
-  "নাগরপুরে ১০ ইউনিয়নে জামায়াত সমর্থিত চেয়ারম্যান প্রার্থী ঘোষণা, পাকুটিয়া উন্মুক্ত",
   "উপযুক্ত সময়ে ভারত সফর করবেন প্রধানমন্ত্রী: পররাষ্ট্র প্রতিমন্ত্রী - MZamin",
   "সন্ত্রাসী কর্মকাণ্ডের মাধ্যমে দেশের অগ্রযাত্রাকে বাধাগ্রস্ত করতে দেয়া হবে না: দুলু - MZamin",
   "আইনজীবী অন্তর্ভুক্তির ভাইভায় অংশ নেবেন ব্যারিস্টার জাইমা রহমান - MZamin",
@@ -7551,7 +7541,9 @@
   "এমএফএস ব্যবহারে গ্রামীণ পরিবারের আয় বাড়ে বছরে লাখ টাকা",
   "সামাজিক যোগাযোগমাধ্যমে মতপ্রকাশের স্বাধীনতার নামে অনেক ক্ষেত্রে শালীনতা বজায় রাখা হচ্ছে না - MZamin",
   "কুমারখালীতে এক্সপ্লোরার্স ক্লাবের রচনা প্রতিযোগিতার পুরস্কার বিতরণ",
-  "খুলনায় বিনামূল্যে পাঠ্যপুস্তক বিতরণ উৎসব"
+  "খুলনায় বিনামূল্যে পাঠ্যপুস্তক বিতরণ উৎসব",
+  "অর্থনীতি নিয়ে রাজনীতি করা উচিত নয়: ড. দেবপ্রিয় ভট্টাচার্য - MZamin",
+  "শেখ হাসিনার আলোচনা মানেই দেশের ক্ষতি, সময় নষ্ট: শামা ওবায়েদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
