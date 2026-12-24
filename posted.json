@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/CGL8dtamxeSEaGRy/",
   "https://dailysangram.com/bangladesh/country-news/Z3bGwrAxgyzG/",
   "https://www.mzamin.com/article/68164",
   "https://dailysangram.com/bangladesh/country-news/hMFg1u0urVCE/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/national/3eASbkhCzCjOXor0/",
   "https://dailysangram.com/bangladesh/national/pqvxgXLZUNgweBPq/",
   "https://dailysangram.com/bangladesh/national/gU0AVZfLXYsv9j6n/",
-  "https://dailysangram.com/bangladesh/crime/EXWMsinO5oQk4uJp/"
+  "https://dailysangram.com/bangladesh/crime/EXWMsinO5oQk4uJp/",
+  "https://dailysangram.com/economy/banking-insurance/96CtCcTUbo9SW15y/"
  ],
  "posts": [
   {
@@ -7121,10 +7121,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/gU0AVZfLXYsv9j6n/",
    "time": "2026-12-24T01:30:50.071404+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/96CtCcTUbo9SW15y/",
+   "time": "2026-12-24T01:40:39.587706+00:00"
   }
  ],
  "titles": [
-  "পাকিস্তানের অভিযোগ উড়িয়ে দিল নয়াদিল্লি - MZamin",
   "টানা তৃতীয় দিনের মতো গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল বন্ধ, গাছ ফেলে ও টায়ার জ্বালিয়ে ব্যারিকেড - MZamin",
   "ইরানে বড় ধরনের হামলার পরিকল্পনা বাতিল করেছে নতুন ইসরাইল সরকার: নেতানিয়াহু - MZamin",
   "খলিফা হাফতারের স্থলাভিষিক্ত হয়ে পূর্ব লিবিয়ার সেনাপ্রধান হচ্ছেন সাদ্দাম হাফতার - MZamin",
@@ -7423,7 +7426,8 @@
   "শুধু শেখ হাসিনাকে ফাঁসিতে ঝুলালেই ফ্যাসিজমের অবসান হবে না : আইনমন্ত্রী",
   "ট্রাইব্যুনালে মৃত্যুদণ্ডপ্রাপ্ত আসামীদের দেশে ফেরার আহ্বান চিফ প্রসিকিউটরের",
   "ফ্যাসিস্ট হাসিনার ডিসেম্বরে ফেরা নিয়ে নানা সমীকরণ",
-  "আওয়ামী লীগের সহিংস তাণ্ডবে"
+  "আওয়ামী লীগের সহিংস তাণ্ডবে",
+  "সাইবার হামলায় ১৩ প্রতিষ্ঠানের সার্ভার ডাউন, ঝুঁকিমুক্ত হলেই চালু"
  ],
  "seeded": [
   "dailysangram",
