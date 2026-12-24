@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68372",
-  "https://www.mzamin.com/article/68693",
-  "https://dailysangram.com/economy/industry-commerce/Y0yr8lDgDXULGMva/",
-  "https://dailysangram.com/international/eMUjD4kzPU0k6QXe/",
   "https://www.mzamin.com/article/68789",
   "https://www.mzamin.com/article/68738",
   "https://dailysangram.com/bangladesh/country-news/5q4ODFV54C87FEhe/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/education-campus/xLRvUMVkSKVzh4Yj/",
   "https://www.mzamin.com/article/73141",
   "https://dailysangram.com/bangladesh/jobs/XqMwNpIlhNOCfsRp/",
-  "https://www.mzamin.com/article/73142"
+  "https://www.mzamin.com/article/73142",
+  "https://www.mzamin.com/article/73145",
+  "https://dailysangram.com/economy/corporate/F7TR6saEqT6i/",
+  "https://www.mzamin.com/article/73144",
+  "https://www.mzamin.com/article/73143"
  ],
  "posts": [
   {
@@ -7193,12 +7193,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/jobs/XqMwNpIlhNOCfsRp/",
    "time": "2026-12-24T08:00:56.750905+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73145",
+   "time": "2026-12-24T08:08:32.511449+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/corporate/F7TR6saEqT6i/",
+   "time": "2026-12-24T08:08:45.675765+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73144",
+   "time": "2026-12-24T08:08:54.983605+00:00"
   }
  ],
  "titles": [
-  "বায়োফার্মা লিমিটেড ও বায়োগ্রুপ-এর এমডি ও সিইও ডা. লকিয়ত উল্যার ডাবল গোল্ড মেডেল অর্জন",
-  "মোংলা বন্দরে সফটওয়্যারের মাধ্যমে জাহাজের সিরিয়াল প্রথা চালু - MZamin",
-  "মেলবোর্ন টেস্টে ফিরছেন স্যান্টনার - MZamin",
   "সাইবার হামলায় ক্ষয়ক্ষতি নিরূপণে ১২ ব্যাংকে তদন্ত শুরু করলো বাংলাদেশ ব্যাংক - MZamin",
   "৩২ বলেই সেঞ্চুরি, বিগ ব্যাশে রেকর্ডের ঝড় ফ্রেজার-ম্যাগার্কের - MZamin",
   "হাটহাজারীতে ২ কোটি ৮৫ লাখ টাকার সরকারি সম্পত্তি উদ্ধার, ৩৭ শতক খাসজমি দখলমুক্ত",
@@ -7495,7 +7504,10 @@
   "আর ৮ গোল দূরে রোনালদো, জিতলেন ৩৮তম ট্রফি - MZamin",
   "মহেশ্বরপাশা কৃষ্ণ মোহন উচ্চ বিদ্যালয় সরকারিকরণের জোর দাবি",
   "চীন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই - MZamin",
-  "ইবিতে চাইনিজ-জাপানিজ ভাষা ইনস্ট্রাক্টরসহ ১৬ পদে নিয়োগ"
+  "ইবিতে চাইনিজ-জাপানিজ ভাষা ইনস্ট্রাক্টরসহ ১৬ পদে নিয়োগ",
+  "‘স্থানীয়দেরও যথাযথ পারিশ্রমিক দিন’, পিএসএল নিয়ে হারিস রউফ - MZamin",
+  "ইন্ডাষ্ট্রিয়ালিষ্ট এন্ড বিজনেসমেন ওয়েল ফেয়ার ফাউন্ডেশনের ব্যবসায়ী সমাবেশ",
+  "পশ্চিমবঙ্গে ৪৬৪ টি মাদ্রাসা বন্ধ করলো বিজেপি সরকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
