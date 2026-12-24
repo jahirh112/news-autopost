@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/s3hnJGZa9NiGv2KU/",
   "https://www.mzamin.com/article/68739",
   "https://www.mzamin.com/article/68772",
   "https://www.mzamin.com/article/68749",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73120",
   "https://www.mzamin.com/article/73119",
   "https://www.mzamin.com/article/73121",
-  "https://dailysangram.com/bangladesh/national/CVpTNQaty2wPDLzf/"
+  "https://dailysangram.com/bangladesh/national/CVpTNQaty2wPDLzf/",
+  "https://www.mzamin.com/article/73122"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/R5PmyWAxf6YTAvhk/",
-   "time": "2026-12-17T05:10:54.812628+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/3L418c6IB17SjNxq/",
    "time": "2026-12-17T05:30:55.026367+00:00"
@@ -7149,10 +7145,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/CVpTNQaty2wPDLzf/",
    "time": "2026-12-24T05:00:49.410634+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73122",
+   "time": "2026-12-24T05:20:37.568142+00:00"
   }
  ],
  "titles": [
-  "টেকেরহাটে ঢাকা-বরিশাল মহাসড়কে সীমিত পরিসরে চলছে পণ্যবাহী যান, বন্ধ যাত্রীবাহী বাস - MZamin",
   "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী - MZamin",
   "বৈরুত বন্দরে বিস্ফোরণ ঘটনায় অভিযুক্তদের বিরুদ্ধে অভিযোগপত্র - MZamin",
   "ফাইনাল বরিশালে আয়োজনের চেষ্টা থাকবে: ক্রীড়া প্রতিমন্ত্রী - MZamin",
@@ -7451,7 +7450,8 @@
   "পাঠ্যবই উৎসব উদ্বোধন করলেন প্রধানমন্ত্রী",
   "চার ফুট বরফে চাপা কাশ্মীরের সোনমার্গ, বাড়ি-দোকানে যেতে বরফের ভিতর দিয়ে সুড়ঙ্গ করছেন স্থানীয়রা - MZamin",
   "ফেনীতে মধ্যরাতে ছাত্রলীগের ব্যানারে মশাল মিছিল - MZamin",
-  "ইউপি নির্বাচন: প্রথম ধাপে মনোনয়নপত্র জমার শেষ দিন আজ"
+  "ইউপি নির্বাচন: প্রথম ধাপে মনোনয়নপত্র জমার শেষ দিন আজ",
+  "যানবাহনকে বিক্ষোভের হাতিয়ার হিসেবে ব্যবহার করা উচিত নয় - MZamin"
  ],
  "seeded": [
   "dailysangram",
