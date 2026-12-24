@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/vecrpCRqgkA5CT4h/",
-  "https://dailysangram.com/bangladesh/politics/8kFjTBw1hvmjVl4b/",
   "https://dailysangram.com/bangladesh/politics/S97EYXE4lINoZI9Y/",
   "https://dailysangram.com/bangladesh/politics/8hx4r4ahOe2uahym/",
   "https://dailysangram.com/bangladesh/politics/ZD5MgP0rnHZ6dXIf/",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73114",
   "https://www.mzamin.com/article/73115",
   "https://www.mzamin.com/article/73116",
-  "https://dailysangram.com/bangladesh/crime/1zwwjKrYuQe51ET0/"
+  "https://dailysangram.com/bangladesh/crime/1zwwjKrYuQe51ET0/",
+  "https://www.mzamin.com/article/73117",
+  "https://dailysangram.com/bangladesh/politics/TeNstzqUGuEl2xab/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/70965",
-   "time": "2026-12-17T04:20:39.219012+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/70967",
    "time": "2026-12-17T04:40:37.893019+00:00"
@@ -7149,10 +7145,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/1zwwjKrYuQe51ET0/",
    "time": "2026-12-24T04:10:57.985086+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73117",
+   "time": "2026-12-24T04:20:42.821404+00:00"
   }
  ],
  "titles": [
-  "সিরাজগঞ্জে বৈদ্যুতিক খুঁটি থেকে তার চুরি, বিচ্ছিন্ন শতাধিক পরিবার - MZamin",
   "শীতকালীন ঝড়ে যুক্তরাষ্ট্রে বিদ্যুৎহীন লাখো মানুষ, বড়দিনের ভ্রমণে বিপর্যয়ের শঙ্কা - MZamin",
   "দৈনিক সংগ্রামে সংবাদ প্রকাশের পর কালীগঞ্জে দুই কর্মচারীকে শোকজ",
   "'জয় বাংলা' স্লোগান দিয়ে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রল বোমা নিক্ষেপ - MZamin",
@@ -7451,7 +7450,8 @@
   "নাটোরে উপড়ে ফেলেছে রেললাইন, উত্তরাঞ্চলের সঙ্গে যোগাযোগ বন্ধ, লালপুরে ফাঁকা গুলিবর্ষণ - MZamin",
   "ঢাকা-দিল্লি সম্পর্কের জট খোলার চেষ্টা - MZamin",
   "আকাশ নয়, শনিবার পেট্রাপোল-বেনাপোল সীমান্ত দিয়ে দেশে ফেরার ঘোষণা শেখ হাসিনার - MZamin",
-  "দিনাজপুরে ১০ হাজার পিস ইয়াবাসহ দুই মাদক কারবারি গ্রেপ্তার, নগদ ৪ লাখ টাকা জব্দ"
+  "দিনাজপুরে ১০ হাজার পিস ইয়াবাসহ দুই মাদক কারবারি গ্রেপ্তার, নগদ ৪ লাখ টাকা জব্দ",
+  "হাসিনা নন, ভারতের কাছে বেশি গুরুত্বপূর্ণ হওয়া উচিত বাংলাদেশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
