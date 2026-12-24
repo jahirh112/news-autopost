@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/67931",
-  "https://dailysangram.com/bangladesh/politics/ncnFQb0F1AJmKAxk/",
-  "https://dailysangram.com/bangladesh/politics/XFiwLmhpgRRM0ku7/",
   "https://dailysangram.com/bangladesh/politics/8JiJ7IkSTHk7ls9u/",
   "https://dailysangram.com/bangladesh/politics/9e6Ou1XUhvV8f4iU/",
   "https://www.mzamin.com/article/68130",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/73045",
   "https://www.mzamin.com/article/73105",
   "https://www.mzamin.com/article/73108",
-  "https://www.mzamin.com/article/73109"
+  "https://www.mzamin.com/article/73109",
+  "https://dailysangram.com/bangladesh/court/ShsVMSkXxALouyWQ/",
+  "https://dailysangram.com/bangladesh/court/jSwks210R1vBE8di/",
+  "https://dailysangram.com/bangladesh/politics/V0UrmlhqLzsgRzRP/"
  ],
  "posts": [
   {
@@ -7105,11 +7105,17 @@
   {
    "url": "https://www.mzamin.com/article/73108",
    "time": "2026-12-23T19:00:56.880428+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/ShsVMSkXxALouyWQ/",
+   "time": "2026-12-24T01:10:43.324324+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/jSwks210R1vBE8di/",
+   "time": "2026-12-24T01:10:53.714615+00:00"
   }
  ],
  "titles": [
-  "সন্তান লালনপালনে বছরে ৯ হাজার ডলার সহায়তার প্রস্তাব! - MZamin",
-  "সৌদি আরবের কাছে ১২০০ কোটি ডলারের ক্ষেপণাস্ত্র সতর্কীকরণ ব্যবস্থা বিক্রির অনুমোদন যুক্তরাষ্ট্রের - MZamin",
   "ফেনীতে মধ্যরাতে যুবলীগের মশাল মিছিল - MZamin",
   "বাসা, অফিসে ‘অভিযান’, দলীয় নেতা-কর্মীরা পুলিশের ভূমিকায় - MZamin",
   "পাকিস্তানের অভিযোগ উড়িয়ে দিল নয়াদিল্লি - MZamin",
@@ -7407,7 +7413,9 @@
   "রিয়াদের বিখ্যাত ফয়সলিয়া টাওয়ারে ড্রোন হামলা",
   "নালিতাবাড়ীতে আগুনে পুড়ে ৪ বছরের শিশুর মৃত্যু - MZamin",
   "ডিজিটাল লেনদেনে সীমাবদ্ধতায় ই-কমার্স ব্যবসায়ীদের ভোগান্তি - MZamin",
-  "আওয়ামী লীগের সহিংসতা শুরুতেই স্মার্টলি হ্যান্ডল করা উচিত ছিল : ডা. শফিকুর রহমান - MZamin"
+  "আওয়ামী লীগের সহিংসতা শুরুতেই স্মার্টলি হ্যান্ডল করা উচিত ছিল : ডা. শফিকুর রহমান - MZamin",
+  "শুধু শেখ হাসিনাকে ফাঁসিতে ঝুলালেই ফ্যাসিজমের অবসান হবে না : আইনমন্ত্রী",
+  "ট্রাইব্যুনালে মৃত্যুদণ্ডপ্রাপ্ত আসামীদের দেশে ফেরার আহ্বান চিফ প্রসিকিউটরের"
  ],
  "seeded": [
   "dailysangram",
