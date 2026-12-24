@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/S97EYXE4lINoZI9Y/",
   "https://dailysangram.com/bangladesh/politics/8hx4r4ahOe2uahym/",
   "https://dailysangram.com/bangladesh/politics/ZD5MgP0rnHZ6dXIf/",
   "https://dailysangram.com/bangladesh/politics/U7phkHVTJuw0I4RM/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/73116",
   "https://dailysangram.com/bangladesh/crime/1zwwjKrYuQe51ET0/",
   "https://www.mzamin.com/article/73117",
-  "https://dailysangram.com/bangladesh/politics/TeNstzqUGuEl2xab/"
+  "https://dailysangram.com/bangladesh/politics/TeNstzqUGuEl2xab/",
+  "https://www.mzamin.com/article/73118"
  ],
  "posts": [
   {
@@ -7149,10 +7149,13 @@
   {
    "url": "https://www.mzamin.com/article/73117",
    "time": "2026-12-24T04:20:42.821404+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73118",
+   "time": "2026-12-24T04:30:56.684160+00:00"
   }
  ],
  "titles": [
-  "শীতকালীন ঝড়ে যুক্তরাষ্ট্রে বিদ্যুৎহীন লাখো মানুষ, বড়দিনের ভ্রমণে বিপর্যয়ের শঙ্কা - MZamin",
   "দৈনিক সংগ্রামে সংবাদ প্রকাশের পর কালীগঞ্জে দুই কর্মচারীকে শোকজ",
   "'জয় বাংলা' স্লোগান দিয়ে খাদ্যমন্ত্রীর গ্রামের বাড়িতে পেট্রল বোমা নিক্ষেপ - MZamin",
   "জাতিসংঘের অন্তর্বর্তী মহাসচিব হলেন ক্যাথরিন পোলার্ড",
@@ -7451,7 +7454,8 @@
   "ঢাকা-দিল্লি সম্পর্কের জট খোলার চেষ্টা - MZamin",
   "আকাশ নয়, শনিবার পেট্রাপোল-বেনাপোল সীমান্ত দিয়ে দেশে ফেরার ঘোষণা শেখ হাসিনার - MZamin",
   "দিনাজপুরে ১০ হাজার পিস ইয়াবাসহ দুই মাদক কারবারি গ্রেপ্তার, নগদ ৪ লাখ টাকা জব্দ",
-  "হাসিনা নন, ভারতের কাছে বেশি গুরুত্বপূর্ণ হওয়া উচিত বাংলাদেশ - MZamin"
+  "হাসিনা নন, ভারতের কাছে বেশি গুরুত্বপূর্ণ হওয়া উচিত বাংলাদেশ - MZamin",
+  "ঘন কুয়াশায় বিপর্যস্ত দিল্লি, ৩৫ ফ্লাইট বাতিল, বিঘ্নিত ট্রেন চলাচলও - MZamin"
  ],
  "seeded": [
   "dailysangram",
