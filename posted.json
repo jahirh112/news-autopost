@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68393",
-  "https://dailysangram.com/bangladesh/country-news/B1AhIbFy9fL8kvCn/",
   "https://www.mzamin.com/article/67784",
   "https://www.mzamin.com/article/68654",
   "https://www.mzamin.com/article/68390",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/rmsFA1jYNrRdNDHv/",
   "https://www.mzamin.com/article/73210",
   "https://www.mzamin.com/article/73209",
-  "https://dailysangram.com/bangladesh/national/WoLaENTwox3E0uNZ/"
+  "https://dailysangram.com/bangladesh/national/WoLaENTwox3E0uNZ/",
+  "https://www.mzamin.com/article/73211",
+  "https://www.mzamin.com/article/73212"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71052",
-   "time": "2026-12-17T15:40:54.668993+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/QN4Xd79joVMmaTnu/",
    "time": "2026-12-17T16:00:56.711664+00:00"
@@ -7229,11 +7225,17 @@
   {
    "url": "https://www.mzamin.com/article/73209",
    "time": "2026-12-24T15:11:33.141051+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73211",
+   "time": "2026-12-24T15:50:40.663363+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73212",
+   "time": "2026-12-24T15:51:03.848095+00:00"
   }
  ],
  "titles": [
-  "অভিজাত মার্কেটের চাইতে ফুটপাতে বেচাকেনা বেশি",
-  "বিভিন্ন স্থানে আ’লীগের নাশকতা, সড়কে প্রতিবন্ধকতা",
   "মেডিকেল ভর্তির সুযোগ পেলেন তারাগঞ্জের মাদরাসা শিক্ষার্থী আয়েশা",
   "আগাম নির্বাচনের দাবি নাকচ করলেন আনোয়ার ইব্রাহিম",
   "হাসিনা স্বেচ্ছায় ফিরতে চাইলে বাংলাদেশ",
@@ -7531,7 +7533,9 @@
   "গোবিন্দগঞ্জে মহাসড়ক অবরোধ করে আ’লীগের ককটেল বিস্ফোরণ, ৩০০ জনের বিরুদ্ধে মামলা, গ্রেপ্তার ৩",
   "ফেনীতে প্রথম দফায় ১৩ ইউনিয়নে চেয়ারম্যান পদে ৬৭ প্রার্থীর মনোনয়নপত্র জমা",
   "বিটিভিকে জনগণের মুখপাত্র হয়ে উঠতে হবে: প্রধানমন্ত্রী - MZamin",
-  "শেখ হাসিনার প্রত্যাবর্তনের কৌশল: বৈধতা ও রাজনৈতিক টিকে থাকার লড়াই - MZamin"
+  "শেখ হাসিনার প্রত্যাবর্তনের কৌশল: বৈধতা ও রাজনৈতিক টিকে থাকার লড়াই - MZamin",
+  "সাইবার হামলায় কোনো গ্রাহকের ব্যক্তিগত তথ্য বা অর্থের ক্ষতি হয়নি: নগদ - MZamin",
+  "পশ্চিমা তেল কোম্পানিগুলোর মুনাফা ২০ হাজার কোটি ডলার ছাড়াতে পারে - MZamin"
  ],
  "seeded": [
   "dailysangram",
