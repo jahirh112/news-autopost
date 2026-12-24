@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68377",
-  "https://dailysangram.com/international/2IlX6UOBuz5UE9Xx/",
-  "https://www.mzamin.com/article/68628",
   "https://www.mzamin.com/article/68695",
   "https://dailysangram.com/economy/bWbYBFtT4CPARELY/",
   "https://www.mzamin.com/article/68631",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/bangladesh/politics/V7t27mGDZoOGMopT/",
   "https://dailysangram.com/bangladesh/politics/KJv5ISiu0VXdcCEg/",
   "https://dailysangram.com/bangladesh/politics/z8XtCtprQYEESx2E/",
-  "https://dailysangram.com/bangladesh/capital/l3ippnwcBUkvSBfx/"
+  "https://dailysangram.com/bangladesh/capital/l3ippnwcBUkvSBfx/",
+  "https://www.mzamin.com/article/73112",
+  "https://www.mzamin.com/article/73113",
+  "https://www.mzamin.com/article/73110"
  ],
  "posts": [
   {
@@ -7145,11 +7145,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/l3ippnwcBUkvSBfx/",
    "time": "2026-12-24T02:31:06.294003+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73112",
+   "time": "2026-12-24T03:00:46.540400+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73113",
+   "time": "2026-12-24T03:00:55.557450+00:00"
   }
  ],
  "titles": [
-  "বেনাপোল সীমান্তে বিজিবির চার রাউন্ড ফাঁকা গুলি",
-  "সরকারি সহায়তার বাইরে ৫৩ শতাংশ দরিদ্র পরিবারের নারী",
   "সুন্দরবনের বনকর্মীদের রেশনিং ও দুর্গম ভাতার দাবি",
   "জোয়ারের বাঁধ ভেঙে স্বস্তির স্বপ্ন",
   "চট্টগ্রামের ঐতিহাসিক মাহফিলের ১ম দিনে মাওলানা মোশতাক ফয়েজী",
@@ -7447,7 +7453,9 @@
   "ঈমান ও দ্বীনের জন্য আত্মোৎসর্গের মানসিকতা গড়ে তুলতে হবে",
   "রাজশাহীর সুলতানগঞ্জ নৌবন্দর অবশেষে চালু হতে যাচ্ছে",
   "রিহ্যাব সদস্য ছাড়া হাউজিং ব্যবসা করতে দেয়া যাবে না",
-  "চীন মৈত্রী সম্মেলন কেন্দ্রে ৫ দিনব্যাপী রিহ্যাব ফেয়ার আজ শুরু"
+  "চীন মৈত্রী সম্মেলন কেন্দ্রে ৫ দিনব্যাপী রিহ্যাব ফেয়ার আজ শুরু",
+  "নির্ধারণ হয়নি ‘দায়’, তদন্ত প্রতিবেদনের খবর নেই - MZamin",
+  "নাটোরে উপড়ে ফেলেছে রেললাইন, উত্তরাঞ্চলের সঙ্গে যোগাযোগ বন্ধ, লালপুরে ফাঁকা গুলিবর্ষণ - MZamin"
  ],
  "seeded": [
   "dailysangram",
