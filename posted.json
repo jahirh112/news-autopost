@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69312",
-  "https://www.mzamin.com/article/69353",
-  "https://www.mzamin.com/article/69310",
-  "https://www.mzamin.com/article/69351",
   "https://www.mzamin.com/article/69349",
   "https://www.mzamin.com/article/69371",
   "https://www.mzamin.com/article/69306",
@@ -2999,29 +2995,13 @@
   "https://www.mzamin.com/article/73808",
   "https://www.mzamin.com/article/73807",
   "https://www.mzamin.com/article/73805",
-  "https://www.mzamin.com/article/73803"
+  "https://www.mzamin.com/article/73803",
+  "https://www.mzamin.com/article/73853",
+  "https://www.mzamin.com/article/73852",
+  "https://www.mzamin.com/article/73851",
+  "https://www.mzamin.com/article/73850"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71405",
-   "time": "2026-12-18T18:32:34.013990+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71404",
-   "time": "2026-12-18T18:32:46.781084+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71402",
-   "time": "2026-12-18T18:40:43.570528+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71398",
-   "time": "2026-12-18T18:40:55.156799+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71397",
-   "time": "2026-12-18T18:41:05.432040+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71393",
    "time": "2026-12-18T18:41:14.537704+00:00"
@@ -7217,13 +7197,25 @@
   {
    "url": "https://www.mzamin.com/article/73579",
    "time": "2026-12-25T18:32:19.048358+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73853",
+   "time": "2026-12-25T18:40:35.673773+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73852",
+   "time": "2026-12-25T18:40:45.087678+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73851",
+   "time": "2026-12-25T18:40:54.451791+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73850",
+   "time": "2026-12-25T18:41:04.334469+00:00"
   }
  ],
  "titles": [
-  "ঋণের টাকায় বিদেশযাত্রা ফিরলো দুই ভাইয়ের নিথর দেহ - MZamin",
-  "মানবজমিন-এ সংবাদ প্রকাশের পর সরানো হলো নিম্নমানের ইট - MZamin",
-  "রিয়াদের বিখ্যাত ফয়সলিয়া টাওয়ারে ড্রোন হামলা",
-  "নালিতাবাড়ীতে আগুনে পুড়ে ৪ বছরের শিশুর মৃত্যু - MZamin",
   "ডিজিটাল লেনদেনে সীমাবদ্ধতায় ই-কমার্স ব্যবসায়ীদের ভোগান্তি - MZamin",
   "আওয়ামী লীগের সহিংসতা শুরুতেই স্মার্টলি হ্যান্ডল করা উচিত ছিল : ডা. শফিকুর রহমান - MZamin",
   "শুধু শেখ হাসিনাকে ফাঁসিতে ঝুলালেই ফ্যাসিজমের অবসান হবে না : আইনমন্ত্রী",
@@ -7519,7 +7511,11 @@
   "চিকিৎসক হওয়ার স্বপ্ন ডালিমের, খরচ জোগাতে দুশ্চিন্তায় ভ্যানচালক বাবা - MZamin",
   "১০ স্টাফের বিপরীতে ৪০ দালাল - MZamin",
   "বদলাচ্ছে বিয়ানীবাজার ভূমি অফিসের চিত্র - MZamin",
-  "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসা লক্ষ্য করে ককটেল নিক্ষেপ - MZamin"
+  "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসা লক্ষ্য করে ককটেল নিক্ষেপ - MZamin",
+  "উৎকণ্ঠার বিপরীতে কড়া নজরদারি - MZamin",
+  "বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড - MZamin",
+  "২৬ নয় এখন ২৮ - MZamin",
+  "শরীয়তপুরে আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপিকর্মী নিহত - MZamin"
  ],
  "seeded": [
   "dailysangram",
