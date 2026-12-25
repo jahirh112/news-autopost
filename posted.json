@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/wg2qs3dEpr2anZWJ/",
-  "https://www.mzamin.com/article/68329",
   "https://dailysangram.com/bangladesh/health/X8Z6M90Rq2AcKxAw/",
   "https://dailysangram.com/bangladesh/health/hEkCCdriACNzFaiv/",
   "https://dailysangram.com/bangladesh/health/MYMfzNlLEz8L9Y39/",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/national/inYYgLOK8UNa/",
   "https://dailysangram.com/bangladesh/country-news/2OGr5mnB4FUD/",
   "https://www.mzamin.com/article/73523",
-  "https://dailysangram.com/bangladesh/politics/CATc80I1C3Bn/"
+  "https://dailysangram.com/bangladesh/politics/CATc80I1C3Bn/",
+  "https://www.mzamin.com/article/73526",
+  "https://www.mzamin.com/article/73525"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71324",
-   "time": "2026-12-18T08:51:09.813020+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71327",
    "time": "2026-12-18T09:10:42.178967+00:00"
@@ -7257,10 +7253,13 @@
   {
    "url": "https://www.mzamin.com/article/73523",
    "time": "2026-12-25T08:50:58.328734+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73526",
+   "time": "2026-12-25T09:00:54.762721+00:00"
   }
  ],
  "titles": [
-  "বিদেশ থেকে উসকানি–নাশকতার নির্দেশনা দিচ্ছেন আওয়ামী লীগের পলাতক নেতারা - MZamin",
   "ডি থ্রি টি-টোয়েন্টি লড়াইয়ে  ছয় দল, কে কোন দলে? - MZamin",
   "ভারতের লাক্ষাদ্বীপ জুড়ে ক্ষোভের আগুন - MZamin",
   "আমিরাতে বন্ধুদের সঙ্গে ২৫ হাজার দিরহাম জিতলেন বাংলাদেশি প্রবাসী কাওসার - MZamin",
@@ -7559,7 +7558,8 @@
   "২০২৬ সালের ‘শীর্ষ স্বৈরাচার’ তালিকায় মোদি, আখুন্দজাদা সহ যারা আছেন - MZamin",
   "জনগণের ঐক্যই আমাদের সবচেয়ে বড় শক্তি: রাষ্ট্রপতি",
   "তেরখাদায় লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার",
-  "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - MZamin"
+  "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - MZamin",
+  "বড়দিন উপলক্ষে বঙ্গভবনে রাষ্ট্রপতির শুভেচ্ছা বিনিময় - MZamin"
  ],
  "seeded": [
   "dailysangram",
