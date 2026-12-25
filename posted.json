@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69371",
   "https://www.mzamin.com/article/69306",
   "https://www.mzamin.com/article/69348",
   "https://www.mzamin.com/article/69370",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/73852",
   "https://www.mzamin.com/article/73851",
   "https://www.mzamin.com/article/73850",
-  "https://www.mzamin.com/article/73855"
+  "https://www.mzamin.com/article/73855",
+  "https://dailysangram.com/bangladesh/education-campus/ZOnOhexLTBh1ObYm/"
  ],
  "posts": [
   {
@@ -7201,10 +7201,13 @@
   {
    "url": "https://www.mzamin.com/article/73850",
    "time": "2026-12-25T18:41:04.334469+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/ZOnOhexLTBh1ObYm/",
+   "time": "2026-12-25T19:10:56.348974+00:00"
   }
  ],
  "titles": [
-  "ডিজিটাল লেনদেনে সীমাবদ্ধতায় ই-কমার্স ব্যবসায়ীদের ভোগান্তি - MZamin",
   "আওয়ামী লীগের সহিংসতা শুরুতেই স্মার্টলি হ্যান্ডল করা উচিত ছিল : ডা. শফিকুর রহমান - MZamin",
   "শুধু শেখ হাসিনাকে ফাঁসিতে ঝুলালেই ফ্যাসিজমের অবসান হবে না : আইনমন্ত্রী",
   "ট্রাইব্যুনালে মৃত্যুদণ্ডপ্রাপ্ত আসামীদের দেশে ফেরার আহ্বান চিফ প্রসিকিউটরের",
@@ -7503,7 +7506,8 @@
   "উৎকণ্ঠার বিপরীতে কড়া নজরদারি - MZamin",
   "বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড - MZamin",
   "২৬ নয় এখন ২৮ - MZamin",
-  "শরীয়তপুরে আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপিকর্মী নিহত - MZamin"
+  "শরীয়তপুরে আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপিকর্মী নিহত - MZamin",
+  "গজনী সীমান্তে ইবি শিক্ষার্থীদের অস্ত্রের মুখে জিম্মি করে ছিনতাই, নিরাপত্তাহীনতায় পর্যটকরা"
  ],
  "seeded": [
   "dailysangram",
