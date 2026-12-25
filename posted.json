@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69046",
-  "https://www.mzamin.com/article/69048",
-  "https://www.mzamin.com/article/69047",
-  "https://dailysangram.com/bangladesh/politics/ptJ6Pwp7dtpp/",
   "https://dailysangram.com/international/bNh0t4vPM5jN/",
   "https://www.mzamin.com/article/69049",
   "https://www.mzamin.com/article/69050",
@@ -2999,21 +2995,13 @@
   "https://dailysangram.com/bangladesh/education-campus/HARlgp7trij9ZfAI/",
   "https://dailysangram.com/bangladesh/accidents/ywkLRmJx0X9AjHEu/",
   "https://dailysangram.com/bangladesh/politics/qa7L8bQl6Fhf26W9/",
-  "https://dailysangram.com/bangladesh/crime/8rBAyJj6N19vmGHd/"
+  "https://dailysangram.com/bangladesh/crime/8rBAyJj6N19vmGHd/",
+  "https://www.mzamin.com/article/73535",
+  "https://www.mzamin.com/article/73534",
+  "https://dailysangram.com/bangladesh/jobs/T5DKNnqSe9WFMhBh/",
+  "https://dailysangram.com/bangladesh/politics/WFr6nPv8WOQCOiw6/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/HJYaQZTYeMIzUV5I/",
-   "time": "2026-12-18T10:31:03.673364+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71334",
-   "time": "2026-12-18T10:31:14.309075+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71335",
-   "time": "2026-12-18T10:40:39.407585+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/4PhdfWioNlsCxvM2/",
    "time": "2026-12-18T10:50:44.365455+00:00"
@@ -7237,12 +7225,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/accidents/ywkLRmJx0X9AjHEu/",
    "time": "2026-12-25T10:30:53.054025+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73535",
+   "time": "2026-12-25T10:40:47.277795+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73534",
+   "time": "2026-12-25T10:40:58.654155+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/jobs/T5DKNnqSe9WFMhBh/",
+   "time": "2026-12-25T10:41:44.710207+00:00"
   }
  ],
  "titles": [
-  "ঢাকায় ই-রিকশার ভাড়া নির্ধারণ করল সরকার - MZamin",
-  "জাজিরায় ট্রাকে করে বালু ফেলে শরীয়তপুর-ঢাকা মহাসড়ক অবরোধ - MZamin",
-  "খুলনায় নাশকতার হাত থেকে রক্ষা পেল দুটি ট্রেন, সন্দেহভাজন আটক - MZamin",
   "বিশ্ববাজারে কমল জ্বালানি তেলের দাম",
   "মেডিকেলে চান্স পেয়ে বাবা-মায়ের স্বপ্ন পূরণ করলেন দিঘি",
   "চিপ নিষেধাজ্ঞা ও রাজনৈতিক চাপের ঝুঁকিতে মালয়েশিয়ার বিনিয়োগবাজার - MZamin",
@@ -7539,7 +7536,10 @@
   "শিবচরে মৃত ভিক্ষুকের ঘরে বস্তাভর্তি টাকা, মিলল ৮৪টি নতুন শাড়ি",
   "২০২৭ এর মার্চে বাংলাদেশে আসতে পারে ভারতীয় দল - MZamin",
   "বিআইইউর নতুন প্রক্টর বডি গঠন, প্রধান ড. আব্দুল মান্নান",
-  "ভূরুঙ্গামারীতে ট্রাকের চাকায় পিষ্ট হয়ে শিশুর মৃত্যু"
+  "ভূরুঙ্গামারীতে ট্রাকের চাকায় পিষ্ট হয়ে শিশুর মৃত্যু",
+  "গণতন্ত্র ও সার্বভৌমত্ব রক্ষায় আইনের সর্বোচ্চ প্রয়োগ হবে: আইনমন্ত্রী - MZamin",
+  "বন্ধ থাকা মসজিদ চালুকে কেন্দ্র করে হামলা, বিএনপি নেতা নিহত, পুলিশসহ আহত অর্ধ শতাধিক - MZamin",
+  "চাকরিচ্যুত সাংবাদিকদের পুনর্বহাল দাবি ডিইউজের"
  ],
  "seeded": [
   "dailysangram",
