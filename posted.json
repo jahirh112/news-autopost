@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69049",
-  "https://www.mzamin.com/article/69050",
   "https://www.mzamin.com/article/69051",
   "https://www.mzamin.com/article/69052",
   "https://www.mzamin.com/article/69053",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73534",
   "https://dailysangram.com/bangladesh/jobs/T5DKNnqSe9WFMhBh/",
   "https://dailysangram.com/bangladesh/politics/WFr6nPv8WOQCOiw6/",
-  "https://dailysangram.com/bangladesh/national/dJHSBQkNlcDD2gNF/"
+  "https://dailysangram.com/bangladesh/national/dJHSBQkNlcDD2gNF/",
+  "https://dailysangram.com/bangladesh/national/F0ktJ1hwZKvOt5B8/",
+  "https://www.mzamin.com/article/73536"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/EyrfOjdxhgcbVqPd/",
-   "time": "2026-12-18T11:00:56.017855+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/uhS2ZDxRmMYH3B1E/",
    "time": "2026-12-18T11:11:04.223444+00:00"
@@ -7225,10 +7221,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/dJHSBQkNlcDD2gNF/",
    "time": "2026-12-25T10:51:09.560299+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/F0ktJ1hwZKvOt5B8/",
+   "time": "2026-12-25T11:10:45.896466+00:00"
   }
  ],
  "titles": [
-  "মেডিকেলে চান্স পেয়ে বাবা-মায়ের স্বপ্ন পূরণ করলেন দিঘি",
   "চিপ নিষেধাজ্ঞা ও রাজনৈতিক চাপের ঝুঁকিতে মালয়েশিয়ার বিনিয়োগবাজার - MZamin",
   "বড়দিন ঘিরে গাজীপুরে পটকা-আতশবাজি ও ফানুস ওড়ানো নিষিদ্ধ",
   "পাঁচ বছরের জাতীয় ক্রীড়া পুরস্কার পাচ্ছেন ৩১ জন, অনুষ্ঠান ২৬ ডিসেম্বর - MZamin",
@@ -7527,7 +7526,8 @@
   "গণতন্ত্র ও সার্বভৌমত্ব রক্ষায় আইনের সর্বোচ্চ প্রয়োগ হবে: আইনমন্ত্রী - MZamin",
   "বন্ধ থাকা মসজিদ চালুকে কেন্দ্র করে হামলা, বিএনপি নেতা নিহত, পুলিশসহ আহত অর্ধ শতাধিক - MZamin",
   "চাকরিচ্যুত সাংবাদিকদের পুনর্বহাল দাবি ডিইউজের",
-  "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদানের প্রস্তুতি পরিদর্শন করলেন শিক্ষামন্ত্রী"
+  "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদানের প্রস্তুতি পরিদর্শন করলেন শিক্ষামন্ত্রী",
+  "বাংলাদেশের বিরুদ্ধে অঘোষিত যুদ্ধ পরিচালনা করছে ভারত: মাহমুদুর রহমান"
  ],
  "seeded": [
   "dailysangram",
