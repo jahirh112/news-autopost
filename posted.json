@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/health/7HYtg7zXqwItrc9k/",
-  "https://www.mzamin.com/article/68761",
   "https://www.mzamin.com/article/68328",
   "https://www.mzamin.com/article/69045",
   "https://www.mzamin.com/article/69044",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/73525",
   "https://www.mzamin.com/article/73528",
   "https://www.mzamin.com/article/73527",
-  "https://www.mzamin.com/article/73529"
+  "https://www.mzamin.com/article/73529",
+  "https://www.mzamin.com/article/73531",
+  "https://www.mzamin.com/article/73530"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/02NMIJbHxMFux21w/",
-   "time": "2026-12-18T09:50:42.027606+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/bYS53QLYPsWrdIB7/",
-   "time": "2026-12-18T10:01:14.142141+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71329",
    "time": "2026-12-18T10:01:40.950311+00:00"
@@ -7245,11 +7237,17 @@
   {
    "url": "https://www.mzamin.com/article/73527",
    "time": "2026-12-25T09:11:04.511422+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73531",
+   "time": "2026-12-25T10:01:09.628932+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73530",
+   "time": "2026-12-25T10:01:19.460527+00:00"
   }
  ],
  "titles": [
-  "আমিরাতে বন্ধুদের সঙ্গে ২৫ হাজার দিরহাম জিতলেন বাংলাদেশি প্রবাসী কাওসার - MZamin",
-  "ঝুট-সিন্ডিকেট নির্মূল, নির্ধারিত ডিপো চালু ও জড়িতদের গ্রেপ্তারের আহ্বান জাতীয় যুবশক্তির",
   "ঝুট ব্যবসার দ্বন্দ্বে গুলিতে ১ জন নিহতের পর বিএনপির দুই নেতার বিরুদ্ধে সাংগঠনিক ব্যবস্থা",
   "বাগাতিপাড়ায় জাতীয় ভিটামিন-এ প্লাস ক্যাম্পেইন অবহিতকরণ ও পরিকল্পনা সভা",
   "ঝিনাইদহ কলেজের সামনে মিলল ককটেল সদৃশ দুটি বস্তু উদ্ধার, উদ্ধার করল পুলিশ",
@@ -7547,7 +7545,9 @@
   "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - MZamin",
   "বড়দিন উপলক্ষে বঙ্গভবনে রাষ্ট্রপতির শুভেচ্ছা বিনিময় - MZamin",
   "বার্সায় মেসির রেকর্ডে এক ব্রাজিলিয়ানের হুমকি - MZamin",
-  "‘আমি চোটগ্রস্ত থাকতে চাই না’, পন্টিংয়ের সমালোচনার জবাবে কামিন্স - MZamin"
+  "‘আমি চোটগ্রস্ত থাকতে চাই না’, পন্টিংয়ের সমালোচনার জবাবে কামিন্স - MZamin",
+  "কঙ্গোয় ভয়াবহ বন্যায় নিহত অন্তত ১১৫, ক্ষতিগ্রস্ত ৫ হাজার ৬০০ পরিবার - MZamin",
+  "রিজওয়ানকে ছাড়িয়ে টি-টোয়েন্টিতে ইতিহাস গড়লেন ঈশান - MZamin"
  ],
  "seeded": [
   "dailysangram",
