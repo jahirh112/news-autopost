@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/YvId3gz7waeR/",
-  "https://www.mzamin.com/article/69069",
   "https://dailysangram.com/economy/markets/tCCnuame1tey/",
   "https://www.mzamin.com/article/69070",
   "https://www.mzamin.com/article/69071",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/1Z7WtijdfVhoQ0dC/",
   "https://www.mzamin.com/article/73544",
   "https://www.mzamin.com/article/73558",
-  "https://www.mzamin.com/article/73554"
+  "https://www.mzamin.com/article/73554",
+  "https://dailysangram.com/bangladesh/capital/NtpWI0n7fsVzbcRe/",
+  "https://www.mzamin.com/article/73587"
  ],
  "posts": [
   {
@@ -7185,10 +7185,13 @@
   {
    "url": "https://www.mzamin.com/article/73558",
    "time": "2026-12-25T14:20:39.496885+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/NtpWI0n7fsVzbcRe/",
+   "time": "2026-12-25T14:50:43.800003+00:00"
   }
  ],
  "titles": [
-  "এশিয়ায় আসছে বিশ্বচ্যাম্পিয়ন আর্জেন্টিনা,  যেখানে খেলবে প্রীতি ম্যাচ - MZamin",
   "নকলায় চেয়ারম্যান পদে মনোনয়ন জমা দিলেন সাংবাদিক রেজাউল হাসান সাফিত, চাইলেন ইউনিয়নবাসীর দোয়া",
   "রবিনসনের হাত ধরে ফিরলো ৬৭ বছরের রেকর্ড - MZamin",
   "এমইউজের সাবেক নির্বাহী সদস্য খলিলুর রহমান সুমন ব্রেন স্ট্রোকে আক্রান্ত",
@@ -7487,7 +7490,8 @@
   "দাউদকান্দিতে বই উৎসব - MZamin",
   "ঝিনাইদহ ফিটনেস ক্লাবের বর্ণাঢ্য র‍্যালি অনুষ্ঠিত",
   "যোগ্য পিতা-মাতার যোগ্য সন্তান তারেক রহমান দেশে ফিরে গণতন্ত্র প্রতিষ্ঠা করেছেন: হুইপ দুলু - MZamin",
-  "তাঁতীবাজারে দিনদুপুরে স্বর্ণের কারখানায় ডাকাতি, ৫০০ ভরি লুটের অভিযোগ - MZamin"
+  "তাঁতীবাজারে দিনদুপুরে স্বর্ণের কারখানায় ডাকাতি, ৫০০ ভরি লুটের অভিযোগ - MZamin",
+  "ঢাকায় পাকিস্তান হাইকমিশনে জিন্নাহর জন্মবার্ষিকী উদযাপন, বক্তব্য রাখেন ড. বিলালসহ বিশিষ্টজনেরা"
  ],
  "seeded": [
   "dailysangram",
