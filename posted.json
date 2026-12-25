@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/W7LqKW8QZJzf/",
-  "https://www.mzamin.com/article/69073",
-  "https://dailysangram.com/bangladesh/country-news/Ommg2on48OXg/",
   "https://dailysangram.com/bangladesh/country-news/qd8S7C4wKDAk/",
   "https://dailysangram.com/bangladesh/country-news/spd1hf43k00L/",
   "https://www.mzamin.com/article/69074",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/73588",
   "https://www.mzamin.com/article/73790",
   "https://dailysangram.com/bangladesh/politics/AxKksHU23PODfQbK/",
-  "https://dailysangram.com/bangladesh/country-news/z7MVD7BTCp1OdWhW/"
+  "https://dailysangram.com/bangladesh/country-news/z7MVD7BTCp1OdWhW/",
+  "https://dailysangram.com/bangladesh/capital/WTND3rBgbRFkeRwO/",
+  "https://dailysangram.com/bangladesh/politics/tpFOzKVpFnEX4VYZ/",
+  "https://www.mzamin.com/article/73822"
  ],
  "posts": [
   {
@@ -7189,10 +7189,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/z7MVD7BTCp1OdWhW/",
    "time": "2026-12-25T15:21:03.895272+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/WTND3rBgbRFkeRwO/",
+   "time": "2026-12-25T15:51:08.868579+00:00"
   }
  ],
  "titles": [
-  "বিদেশে বসে দেশকে অস্থিতিশীল করার চেষ্টা চালানো হলেও সরকার সব ধরনের সতর্কতামূলক ব্যবস্থা নিয়েছে: তথ্যমন্ত্রী - MZamin",
   "ইউপি নির্বাচন: খুলনায় বিএনপি ও জামায়াতের প্রার্থী চূড়ান্ত, কাল মনোনয়নপত্র দাখিল",
   "আইজেনকোটের সঙ্গে প্রথম বৈঠকের পর যা জানালেন ট্রাম্প - MZamin",
   "বাংলাদেশি পরিচয়ে সবাইকে ঐক্যবদ্ধ থাকার আহ্বান প্রধানমন্ত্রীর",
@@ -7491,7 +7494,8 @@
   "ঢাকায় পাকিস্তান হাইকমিশনে জিন্নাহর জন্মবার্ষিকী উদযাপন, বক্তব্য রাখেন ড. বিলালসহ বিশিষ্টজনেরা",
   "বিশ্ব আশেকে রাসুল সম্মেলন থেকে আত্মশুদ্ধির মাধ্যমে বিশ্বশান্তি প্রতিষ্ঠার আহ্বান - MZamin",
   "মিশিগান বিএনপি নেতা রবিনকে বিশ্বনাথে সংবর্ধনা - MZamin",
-  "বড়দিনে খ্রিস্টান সম্প্রদায়কে জিএমপি কমিশনারের শুভেচ্ছা"
+  "বড়দিনে খ্রিস্টান সম্প্রদায়কে জিএমপি কমিশনারের শুভেচ্ছা",
+  "সংবিধান সংশোধনে একতরফাই এগুচ্ছে সরকার, সংকটের আশঙ্কা"
  ],
  "seeded": [
   "dailysangram",
