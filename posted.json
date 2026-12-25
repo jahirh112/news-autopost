@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/accidents/mZtmNCt40iSv0eUM/",
-  "https://www.mzamin.com/article/68763",
   "https://dailysangram.com/bangladesh/accidents/r6RnYc3Dh971LWwd/",
   "https://dailysangram.com/bangladesh/accidents/mbyQzQCb77YGhiNa/",
   "https://www.mzamin.com/article/68762",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/HjqLllcawrvt/",
   "https://www.mzamin.com/article/73520",
   "https://www.mzamin.com/article/73521",
-  "https://dailysangram.com/bangladesh/country-news/0Zx2z14fnPXp/"
+  "https://dailysangram.com/bangladesh/country-news/0Zx2z14fnPXp/",
+  "https://www.mzamin.com/article/73522",
+  "https://dailysangram.com/bangladesh/national/inYYgLOK8UNa/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71322",
-   "time": "2026-12-18T08:30:59.025716+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/BcMBB2AK3rOO/",
-   "time": "2026-12-18T08:31:10.393867+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/aCFhYhHOQcxb/",
    "time": "2026-12-18T08:51:00.280469+00:00"
@@ -7253,11 +7245,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/0Zx2z14fnPXp/",
    "time": "2026-12-25T08:30:50.224727+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73522",
+   "time": "2026-12-25T08:40:47.450399+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/inYYgLOK8UNa/",
+   "time": "2026-12-25T08:41:06.915136+00:00"
   }
  ],
  "titles": [
-  "প্রথম সারির প্রার্থীদের বাদ, ঢাবিতে শিক্ষক নিয়োগের সুপারিশ পেলেন ছাত্রদল নেতা",
-  "জ্যোতিদের ব্যর্থতার বৃত্ত, হোয়াইটওয়াশ বাংলাদেশ - MZamin",
   "আমরা সত্যিকার অর্থেই একটি মানবিক দেশ গড়ে তুলতে চাই: ক্রীড়া প্রতিমন্ত্রী - MZamin",
   "ম্যারাডোনার মৃত্যুতে বড় রায়, কারাদণ্ড পেলেন যারা - MZamin",
   "বিদেশ থেকে উসকানি–নাশকতার নির্দেশনা দিচ্ছেন আওয়ামী লীগের পলাতক নেতারা - MZamin",
@@ -7555,7 +7553,9 @@
   "যেভাবে বাংলাদেশে আসার প্রস্তুতি শুরু করছে ইংল্যান্ডের বার্মি-আর্মি - MZamin",
   "গণরায়ের প্রতি সম্মান দেখিয়ে রাষ্ট্রীয় সংস্কার বাস্তবায়ন করতে হবে",
   "দক্ষিণ কোরিয়ায় ব্যয়বহুল বিবাহ বিচ্ছেদ, সাবেক স্ত্রীকে দিতে হবে ৭০ কোটি ডলার - MZamin",
-  "ঝিনাইদহে আগুনে পুড়ে যাওয়া পানের বরজ গড়ে দিলেন জামায়াত নেতাকর্মীরা"
+  "ঝিনাইদহে আগুনে পুড়ে যাওয়া পানের বরজ গড়ে দিলেন জামায়াত নেতাকর্মীরা",
+  "২০২৬ সালের ‘শীর্ষ স্বৈরাচার’ তালিকায় মোদি, আখুন্দজাদা সহ যারা আছেন - MZamin",
+  "জনগণের ঐক্যই আমাদের সবচেয়ে বড় শক্তি: রাষ্ট্রপতি"
  ],
  "seeded": [
   "dailysangram",
