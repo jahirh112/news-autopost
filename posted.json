@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69051",
   "https://www.mzamin.com/article/69052",
   "https://www.mzamin.com/article/69053",
   "https://www.mzamin.com/article/69054",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/politics/WFr6nPv8WOQCOiw6/",
   "https://dailysangram.com/bangladesh/national/dJHSBQkNlcDD2gNF/",
   "https://dailysangram.com/bangladesh/national/F0ktJ1hwZKvOt5B8/",
-  "https://www.mzamin.com/article/73536"
+  "https://www.mzamin.com/article/73536",
+  "https://www.mzamin.com/article/73537"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/uhS2ZDxRmMYH3B1E/",
-   "time": "2026-12-18T11:11:04.223444+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71337",
    "time": "2026-12-18T11:30:48.747472+00:00"
@@ -7225,10 +7221,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/F0ktJ1hwZKvOt5B8/",
    "time": "2026-12-25T11:10:45.896466+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73537",
+   "time": "2026-12-25T11:20:37.209169+00:00"
   }
  ],
  "titles": [
-  "চিপ নিষেধাজ্ঞা ও রাজনৈতিক চাপের ঝুঁকিতে মালয়েশিয়ার বিনিয়োগবাজার - MZamin",
   "বড়দিন ঘিরে গাজীপুরে পটকা-আতশবাজি ও ফানুস ওড়ানো নিষিদ্ধ",
   "পাঁচ বছরের জাতীয় ক্রীড়া পুরস্কার পাচ্ছেন ৩১ জন, অনুষ্ঠান ২৬ ডিসেম্বর - MZamin",
   "কুড়িগ্রামের ফুলবাড়ী ও কচাকাটায় ৫৪২ পিস ইয়াবা মোটরসাইকেলসহ গ্রেফতার ৪",
@@ -7527,7 +7526,8 @@
   "বন্ধ থাকা মসজিদ চালুকে কেন্দ্র করে হামলা, বিএনপি নেতা নিহত, পুলিশসহ আহত অর্ধ শতাধিক - MZamin",
   "চাকরিচ্যুত সাংবাদিকদের পুনর্বহাল দাবি ডিইউজের",
   "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদানের প্রস্তুতি পরিদর্শন করলেন শিক্ষামন্ত্রী",
-  "বাংলাদেশের বিরুদ্ধে অঘোষিত যুদ্ধ পরিচালনা করছে ভারত: মাহমুদুর রহমান"
+  "বাংলাদেশের বিরুদ্ধে অঘোষিত যুদ্ধ পরিচালনা করছে ভারত: মাহমুদুর রহমান",
+  "ঢাকার পিপি এরশাদ আলমকে আইন মন্ত্রণালয়ের শোকজ - MZamin"
  ],
  "seeded": [
   "dailysangram",
