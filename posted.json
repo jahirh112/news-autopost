@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69061",
-  "https://www.mzamin.com/article/69063",
   "https://www.mzamin.com/article/69066",
   "https://www.mzamin.com/article/69065",
   "https://www.mzamin.com/article/69064",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/politics/Yk6tYkjx2sRWk7lH/",
   "https://dailysangram.com/bangladesh/education-campus/pObaD6RjIxb6fqEy/",
   "https://dailysangram.com/bangladesh/country-news/8aHAxlUDTVZORAC1/",
-  "https://dailysangram.com/bangladesh/politics/DiJtLUQuTVce2AuK/"
+  "https://dailysangram.com/bangladesh/politics/DiJtLUQuTVce2AuK/",
+  "https://www.mzamin.com/article/73543",
+  "https://www.mzamin.com/article/73542"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/qmkwUYVGt4upU67S/",
-   "time": "2026-12-18T13:10:43.604516+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/9T14W557Cp3GKuIQ/",
-   "time": "2026-12-18T13:10:55.144597+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/FOokTBLb5VGOhsXI/",
    "time": "2026-12-18T13:20:57.128562+00:00"
@@ -7201,11 +7193,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/8aHAxlUDTVZORAC1/",
    "time": "2026-12-25T13:01:05.759293+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73543",
+   "time": "2026-12-25T13:20:38.830627+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73542",
+   "time": "2026-12-25T13:20:51.285387+00:00"
   }
  ],
  "titles": [
-  "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে স্প্রিং ২০২৭ থেকে পুনরায় ভর্তি শুরু",
-  "তা’লীমুল কুরআন ফাউন্ডেশনের প্যানেল উস্তায ক্বারী নুরুল আমিনের ইন্তেকাল",
   "বাড়লো সময়, দোকানপাট খোলা থাকবে ১০টা পর্যন্ত - MZamin",
   "কুমারখালীর মুন্নির মেডিকেলে ভর্তির সাফল্যে তাঁর বাসায় গিয়ে শুভেচ্ছা জানালেন এমপি আফজাল",
   "টিম বাসে গম্ভীরের গোপন ভিডিও ধারণ - MZamin",
@@ -7503,7 +7501,9 @@
   "সাংবাদিক জ ই মামুন ফের ৩ দিনের রিমান্ডে - MZamin",
   "রেড ক্রিসেন্টে এজিএম স্থগিত ও চেয়ারম্যানের বিরুদ্ধে ব্যবস্থা নেয়ার দাবি - MZamin",
   "মানারাত ইন্টারন্যাশনাল ইউনিভার্সিটিতে শিক্ষানুরাগী ও শুভানুধ্যায়ীদের সঙ্গে মতবিনিময় সভা অনুষ্ঠিত",
-  "ঝিনাইদহে অসহায়কে নিজ হাতে খাবার খাওয়ালেন ডিসি, বিতরণ করলেন কম্বল"
+  "ঝিনাইদহে অসহায়কে নিজ হাতে খাবার খাওয়ালেন ডিসি, বিতরণ করলেন কম্বল",
+  "দাউদকান্দিতে দ্বিতীয় রাউন্ডের ভিটামিন ‘এ’ ক্যাম্পেইনের প্রস্তুতি সভা অনুষ্ঠিত - MZamin",
+  "দাউদকান্দিতে বই উৎসব - MZamin"
  ],
  "seeded": [
   "dailysangram",
