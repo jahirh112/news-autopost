@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68330",
-  "https://dailysangram.com/bangladesh/capital/6RBxtKOdPzPa263K/",
   "https://dailysangram.com/bangladesh/capital/UVDyaxOIx9hNbggq/",
   "https://dailysangram.com/bangladesh/capital/Yp593lUHmLS3xUet/",
   "https://www.mzamin.com/article/68332",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/country-news/I8ZcGjkrOyE1/",
   "https://www.mzamin.com/article/73517",
   "https://www.mzamin.com/article/73516",
-  "https://www.mzamin.com/article/73518"
+  "https://www.mzamin.com/article/73518",
+  "https://www.mzamin.com/article/73519",
+  "https://dailysangram.com/bangladesh/country-news/HjqLllcawrvt/"
  ],
  "posts": [
   {
@@ -7265,11 +7265,17 @@
   {
    "url": "https://www.mzamin.com/article/73516",
    "time": "2026-12-25T07:01:15.401967+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73519",
+   "time": "2026-12-25T07:40:59.032737+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/HjqLllcawrvt/",
+   "time": "2026-12-25T07:41:12.543533+00:00"
   }
  ],
  "titles": [
-  "‘বিদ্বেষমূলক অপরাধের’ তদন্ত দাবি মুসলিম সংগঠনের - MZamin",
-  "আচরণবিধি ভাঙলেই কঠোর ব্যবস্থা, হুঁশিয়ারি ডিসি-এসপির",
   "হলিউডের বক্স অফিস আয় ১০০০ কোটি ডলার ছাড়াল - MZamin",
   "জামায়াত কি কিং মেকার - MZamin",
   "প্রথম সারির প্রার্থীদের বাদ, ঢাবিতে শিক্ষক নিয়োগের সুপারিশ পেলেন ছাত্রদল নেতা",
@@ -7567,7 +7573,9 @@
   "চুয়াডাঙ্গায় তিন স্থানে ককটেল বিস্ফোরণ, ছাত্রলীগ নেতার বাড়িতে আগুন - MZamin",
   "রেললাইনে গাছ ফেলে হাওড় এক্সপ্রেস উল্টে দেওয়ার চেষ্টা!",
   "‘রাজ্য’ সিনেমা নিয়ে শাকিব-পরিচালকের দ্বন্দ্বের গুঞ্জন - MZamin",
-  "হাসিনার দেশে ফেরার ঘোষণায় বেনাপোলে এসে চট্টগ্রামের দুই ছাত্রলীগ নেতা আটক - MZamin"
+  "হাসিনার দেশে ফেরার ঘোষণায় বেনাপোলে এসে চট্টগ্রামের দুই ছাত্রলীগ নেতা আটক - MZamin",
+  "যেভাবে বাংলাদেশে আসার প্রস্তুতি শুরু করছে ইংল্যান্ডের বার্মি-আর্মি - MZamin",
+  "গণরায়ের প্রতি সম্মান দেখিয়ে রাষ্ট্রীয় সংস্কার বাস্তবায়ন করতে হবে"
  ],
  "seeded": [
   "dailysangram",
