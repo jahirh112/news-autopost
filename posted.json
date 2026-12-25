@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69010",
   "https://www.mzamin.com/article/69009",
   "https://www.mzamin.com/article/69008",
   "https://www.mzamin.com/article/69007",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73490",
   "https://www.mzamin.com/article/73492",
   "https://www.mzamin.com/article/73491",
-  "https://www.mzamin.com/article/73493"
+  "https://www.mzamin.com/article/73493",
+  "https://www.mzamin.com/article/73494"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71309",
-   "time": "2026-12-18T04:10:39.869307+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71311",
    "time": "2026-12-18T04:20:37.695768+00:00"
@@ -7201,10 +7197,13 @@
   {
    "url": "https://www.mzamin.com/article/73493",
    "time": "2026-12-25T03:50:44.800863+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73494",
+   "time": "2026-12-25T04:10:45.972688+00:00"
   }
  ],
  "titles": [
-  "গভীর রাতে বেনাপোল দিয়ে ভারত থেকে ১২ ঘোড়া আমদানি - MZamin",
   "লাইফ সাপোর্টে রফিকুল ইসলাম মিয়া - MZamin",
   "হাসপাতালে জিমি লাই, মুক্তির আহ্বান বৃটেনের - MZamin",
   "ভারত-আফগানিস্তানের ‘সন্ত্রাসী যোগসাজশ’, সামরিক পদক্ষেপের হুঁশিয়ারি পাকিস্তানের - MZamin",
@@ -7503,7 +7502,8 @@
   "উত্তরবঙ্গের সঙ্গে সারাদেশের রেল যোগাযোগ স্বাভাবিক - MZamin",
   "বড়দিনের শান্তির প্রার্থনা পোপের - MZamin",
   "চেয়ারম্যান পদে ৬৩৬৫, সাধারণ সদস্য পদে ৩৯৮৬৫ - MZamin",
-  "প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর, রাষ্ট্রপতির ক্ষমতা কিছুটা বাড়বে - MZamin"
+  "প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর, রাষ্ট্রপতির ক্ষমতা কিছুটা বাড়বে - MZamin",
+  "সান্তা ক্লজ কেন লাল-সাদা পোশাক পরেন - MZamin"
  ],
  "seeded": [
   "dailysangram",
