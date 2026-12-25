@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/health/X8Z6M90Rq2AcKxAw/",
-  "https://dailysangram.com/bangladesh/health/hEkCCdriACNzFaiv/",
   "https://dailysangram.com/bangladesh/health/MYMfzNlLEz8L9Y39/",
   "https://dailysangram.com/bangladesh/health/7HYtg7zXqwItrc9k/",
   "https://www.mzamin.com/article/68761",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/73523",
   "https://dailysangram.com/bangladesh/politics/CATc80I1C3Bn/",
   "https://www.mzamin.com/article/73526",
-  "https://www.mzamin.com/article/73525"
+  "https://www.mzamin.com/article/73525",
+  "https://www.mzamin.com/article/73528",
+  "https://www.mzamin.com/article/73527"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71327",
-   "time": "2026-12-18T09:10:42.178967+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71325",
-   "time": "2026-12-18T09:10:52.941667+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/dDUARvUMFGOixq7I/",
    "time": "2026-12-18T09:30:49.210720+00:00"
@@ -7257,11 +7249,17 @@
   {
    "url": "https://www.mzamin.com/article/73526",
    "time": "2026-12-25T09:00:54.762721+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73528",
+   "time": "2026-12-25T09:10:54.816681+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73527",
+   "time": "2026-12-25T09:11:04.511422+00:00"
   }
  ],
  "titles": [
-  "ডি থ্রি টি-টোয়েন্টি লড়াইয়ে  ছয় দল, কে কোন দলে? - MZamin",
-  "ভারতের লাক্ষাদ্বীপ জুড়ে ক্ষোভের আগুন - MZamin",
   "আমিরাতে বন্ধুদের সঙ্গে ২৫ হাজার দিরহাম জিতলেন বাংলাদেশি প্রবাসী কাওসার - MZamin",
   "ঝুট-সিন্ডিকেট নির্মূল, নির্ধারিত ডিপো চালু ও জড়িতদের গ্রেপ্তারের আহ্বান জাতীয় যুবশক্তির",
   "ঝুট ব্যবসার দ্বন্দ্বে গুলিতে ১ জন নিহতের পর বিএনপির দুই নেতার বিরুদ্ধে সাংগঠনিক ব্যবস্থা",
@@ -7559,7 +7557,9 @@
   "জনগণের ঐক্যই আমাদের সবচেয়ে বড় শক্তি: রাষ্ট্রপতি",
   "তেরখাদায় লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার",
   "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - MZamin",
-  "বড়দিন উপলক্ষে বঙ্গভবনে রাষ্ট্রপতির শুভেচ্ছা বিনিময় - MZamin"
+  "বড়দিন উপলক্ষে বঙ্গভবনে রাষ্ট্রপতির শুভেচ্ছা বিনিময় - MZamin",
+  "বার্সায় মেসির রেকর্ডে এক ব্রাজিলিয়ানের হুমকি - MZamin",
+  "‘আমি চোটগ্রস্ত থাকতে চাই না’, পন্টিংয়ের সমালোচনার জবাবে কামিন্স - MZamin"
  ],
  "seeded": [
   "dailysangram",
