@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69066",
   "https://www.mzamin.com/article/69065",
   "https://www.mzamin.com/article/69064",
   "https://www.mzamin.com/article/69067",
@@ -2999,17 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/8aHAxlUDTVZORAC1/",
   "https://dailysangram.com/bangladesh/politics/DiJtLUQuTVce2AuK/",
   "https://www.mzamin.com/article/73543",
-  "https://www.mzamin.com/article/73542"
+  "https://www.mzamin.com/article/73542",
+  "https://dailysangram.com/bangladesh/country-news/73xGoUAPqy4gCQr9/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/FOokTBLb5VGOhsXI/",
-   "time": "2026-12-18T13:20:57.128562+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/XY2EGdsYn2L9mxoT/",
-   "time": "2026-12-18T13:30:44.629963+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/OwVFD7NJFy2udUFV/",
    "time": "2026-12-18T13:50:53.980242+00:00"
@@ -7201,10 +7193,13 @@
   {
    "url": "https://www.mzamin.com/article/73542",
    "time": "2026-12-25T13:20:51.285387+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/73xGoUAPqy4gCQr9/",
+   "time": "2026-12-25T13:30:45.547559+00:00"
   }
  ],
  "titles": [
-  "বাড়লো সময়, দোকানপাট খোলা থাকবে ১০টা পর্যন্ত - MZamin",
   "কুমারখালীর মুন্নির মেডিকেলে ভর্তির সাফল্যে তাঁর বাসায় গিয়ে শুভেচ্ছা জানালেন এমপি আফজাল",
   "টিম বাসে গম্ভীরের গোপন ভিডিও ধারণ - MZamin",
   "এশিয়ায় আসছে বিশ্বচ্যাম্পিয়ন আর্জেন্টিনা,  যেখানে খেলবে প্রীতি ম্যাচ - MZamin",
@@ -7503,7 +7498,8 @@
   "মানারাত ইন্টারন্যাশনাল ইউনিভার্সিটিতে শিক্ষানুরাগী ও শুভানুধ্যায়ীদের সঙ্গে মতবিনিময় সভা অনুষ্ঠিত",
   "ঝিনাইদহে অসহায়কে নিজ হাতে খাবার খাওয়ালেন ডিসি, বিতরণ করলেন কম্বল",
   "দাউদকান্দিতে দ্বিতীয় রাউন্ডের ভিটামিন ‘এ’ ক্যাম্পেইনের প্রস্তুতি সভা অনুষ্ঠিত - MZamin",
-  "দাউদকান্দিতে বই উৎসব - MZamin"
+  "দাউদকান্দিতে বই উৎসব - MZamin",
+  "ঝিনাইদহ ফিটনেস ক্লাবের বর্ণাঢ্য র‍্যালি অনুষ্ঠিত"
  ],
  "seeded": [
   "dailysangram",
