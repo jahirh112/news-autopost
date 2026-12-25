@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69015",
-  "https://www.mzamin.com/article/69014",
   "https://www.mzamin.com/article/69013",
   "https://www.mzamin.com/article/69012",
   "https://www.mzamin.com/article/69011",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73487",
   "https://www.mzamin.com/article/73486",
   "https://www.mzamin.com/article/73488",
-  "https://www.mzamin.com/article/73489"
+  "https://www.mzamin.com/article/73489",
+  "https://dailysangram.com/bangladesh/national/B2466uXZSG5R/",
+  "https://www.mzamin.com/article/73490"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71307",
-   "time": "2026-12-18T03:30:44.743191+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/6AVZWwhOiA80/",
    "time": "2026-12-18T03:50:52.828944+00:00"
@@ -7193,11 +7189,17 @@
   {
    "url": "https://www.mzamin.com/article/73488",
    "time": "2026-12-25T03:10:44.497929+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/B2466uXZSG5R/",
+   "time": "2026-12-25T03:30:51.556981+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73490",
+   "time": "2026-12-25T03:31:01.970199+00:00"
   }
  ],
  "titles": [
-  "১০ জানুয়ারি সাধারণ ছুটি ঘোষণা করে প্রজ্ঞাপন",
-  "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ - MZamin",
   "সংসদের আসনের অনুপাতে উচ্চকক্ষ, নাম হবে সিনেট - MZamin",
   "চীনে মার্স ভাইরাসে আক্রান্ত হওয়ার উৎস এখনো অজানা, বাড়ছে উদ্বেগ - MZamin",
   "অস্কারজয়ী হলিউড কিংবদন্তি ক্লিন্ট ইস্টউডের আর নেই - MZamin",
@@ -7495,7 +7497,9 @@
   "ইতিহাসের পতাকা থেকে রাজনীতির সংকুল পথ - MZamin",
   "জামায়াত-শিবির সমর্থক সন্দেহে গোপালগঞ্জে ইমামকে কুপিয়ে আহতের অভিযোগ - MZamin",
   "ইউরোপের শ্রমবাজারে নতুন বাস্তবতা, চ্যালেঞ্জে বাংলাদেশি কর্মীরা - MZamin",
-  "হাসিনার প্রত্যাবর্তন, নাকি নিয়তির পরিহাস? - MZamin"
+  "হাসিনার প্রত্যাবর্তন, নাকি নিয়তির পরিহাস? - MZamin",
+  "কেএনএফের সন্ত্রাসী হামলার ২২ দিনেও মুক্তি পাননি ৩ পনবন্দী",
+  "উত্তরবঙ্গের সঙ্গে সারাদেশের রেল যোগাযোগ স্বাভাবিক - MZamin"
  ],
  "seeded": [
   "dailysangram",
