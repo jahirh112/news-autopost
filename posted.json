@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69070",
-  "https://www.mzamin.com/article/69071",
   "https://www.mzamin.com/article/69072",
   "https://dailysangram.com/international/W7LqKW8QZJzf/",
   "https://www.mzamin.com/article/69073",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/73554",
   "https://dailysangram.com/bangladesh/capital/NtpWI0n7fsVzbcRe/",
   "https://www.mzamin.com/article/73587",
-  "https://www.mzamin.com/article/73588"
+  "https://www.mzamin.com/article/73588",
+  "https://www.mzamin.com/article/73790",
+  "https://dailysangram.com/bangladesh/politics/AxKksHU23PODfQbK/"
  ],
  "posts": [
   {
@@ -7193,10 +7193,13 @@
   {
    "url": "https://www.mzamin.com/article/73588",
    "time": "2026-12-25T14:57:49.436766+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73790",
+   "time": "2026-12-25T15:10:42.962355+00:00"
   }
  ],
  "titles": [
-  "রবিনসনের হাত ধরে ফিরলো ৬৭ বছরের রেকর্ড - MZamin",
   "এমইউজের সাবেক নির্বাহী সদস্য খলিলুর রহমান সুমন ব্রেন স্ট্রোকে আক্রান্ত",
   "বিদেশে বসে দেশকে অস্থিতিশীল করার চেষ্টা চালানো হলেও সরকার সব ধরনের সতর্কতামূলক ব্যবস্থা নিয়েছে: তথ্যমন্ত্রী - MZamin",
   "ইউপি নির্বাচন: খুলনায় বিএনপি ও জামায়াতের প্রার্থী চূড়ান্ত, কাল মনোনয়নপত্র দাখিল",
@@ -7495,7 +7498,8 @@
   "যোগ্য পিতা-মাতার যোগ্য সন্তান তারেক রহমান দেশে ফিরে গণতন্ত্র প্রতিষ্ঠা করেছেন: হুইপ দুলু - MZamin",
   "তাঁতীবাজারে দিনদুপুরে স্বর্ণের কারখানায় ডাকাতি, ৫০০ ভরি লুটের অভিযোগ - MZamin",
   "ঢাকায় পাকিস্তান হাইকমিশনে জিন্নাহর জন্মবার্ষিকী উদযাপন, বক্তব্য রাখেন ড. বিলালসহ বিশিষ্টজনেরা",
-  "বিশ্ব আশেকে রাসুল সম্মেলন থেকে আত্মশুদ্ধির মাধ্যমে বিশ্বশান্তি প্রতিষ্ঠার আহ্বান - MZamin"
+  "বিশ্ব আশেকে রাসুল সম্মেলন থেকে আত্মশুদ্ধির মাধ্যমে বিশ্বশান্তি প্রতিষ্ঠার আহ্বান - MZamin",
+  "মিশিগান বিএনপি নেতা রবিনকে বিশ্বনাথে সংবর্ধনা - MZamin"
  ],
  "seeded": [
   "dailysangram",
