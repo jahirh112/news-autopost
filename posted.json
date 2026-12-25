@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68767",
-  "https://www.mzamin.com/article/68349",
   "https://dailysangram.com/economy/739JyvD7vna1jrOs/",
   "https://dailysangram.com/bangladesh/crime/pA0be1kfJ2r6iscu/",
   "https://www.mzamin.com/article/68765",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73508",
   "https://www.mzamin.com/article/73507",
   "https://dailysangram.com/bangladesh/country-news/nm5x2micrkDP/",
-  "https://dailysangram.com/bangladesh/country-news/d2X4l96tJspG/"
+  "https://dailysangram.com/bangladesh/country-news/d2X4l96tJspG/",
+  "https://www.mzamin.com/article/73510",
+  "https://www.mzamin.com/article/73509"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/an7cbSMU4bkY/",
-   "time": "2026-12-18T06:10:37.475069+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/markets/74zBu2PvtADQ/",
    "time": "2026-12-18T07:00:52.699172+00:00"
@@ -7237,11 +7233,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/d2X4l96tJspG/",
    "time": "2026-12-25T06:01:24.512712+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73510",
+   "time": "2026-12-25T06:10:45.043417+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73509",
+   "time": "2026-12-25T06:10:58.260224+00:00"
   }
  ],
  "titles": [
-  "হাসিনার ঘোষণায় কলকাতা-ঢাকা ফ্লাইটের টিকিট কাটতে আওয়ামী লীগের ১৪০ নেতার তৎপরতা - MZamin",
-  "দশ বছর পরের বিশ্বে বাংলাদেশ কোথায় থাকবে? - MZamin",
   "বিশ্ববিদ্যালয়ভিত্তিক উদ্যোক্তা উন্নয়ন কার্যক্রমকে আরও টেকসই করার তাগিদ - MZamin",
   "সাইবার হামলা: হারানো ১০ লাখ টাকা ফিরে পেলেন শফিকুল আলম - MZamin",
   "জাতীয় নিরাপত্তার প্রশ্নে কোনো আপস নয় : প্রধানমন্ত্রী - MZamin",
@@ -7539,7 +7541,9 @@
   "সাইবার হামলার আশঙ্কায় অস্ট্রেলিয়ার সরকারি সেবা বন্ধ, চালু হবে নতুন বছরে - MZamin",
   "মার্কিন সেনা রাখতে রেকর্ড ১ হাজার কোটি ডলার ব্যয় করবে জাপান - MZamin",
   "খুলনা মহানগরী শ্রমিক কল্যাণ ফেডারেশনের সভাপতি ফারাজী, সাধারণ সম্পাদক মাহফুজ",
-  "গঙ্গার পানিবণ্টন চুক্তির ত্রিশ সালা মেয়াদ শেষ"
+  "গঙ্গার পানিবণ্টন চুক্তির ত্রিশ সালা মেয়াদ শেষ",
+  "বিমানবন্দরে আটকে দেয়া হলো চিত্রনায়িকা নুসরাত ফারিয়াকে - MZamin",
+  "আ স ম আবদুর রবের জানাজা কাল, অংশ নেবেন প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
