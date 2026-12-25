@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68999",
   "https://www.mzamin.com/article/68782",
   "https://www.mzamin.com/article/68781",
   "https://www.mzamin.com/article/68779",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73500",
   "https://dailysangram.com/economy/banking-insurance/NPt6roQqPCon/",
   "https://www.mzamin.com/article/73499",
-  "https://www.mzamin.com/article/73498"
+  "https://www.mzamin.com/article/73498",
+  "https://dailysangram.com/bangladesh/gzWDhuAf2fSE/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71315",
-   "time": "2026-12-18T05:10:48.031668+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71317",
    "time": "2026-12-18T06:00:49.082870+00:00"
@@ -7213,10 +7209,13 @@
   {
    "url": "https://www.mzamin.com/article/73499",
    "time": "2026-12-25T05:01:56.466319+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/gzWDhuAf2fSE/",
+   "time": "2026-12-25T05:10:44.582609+00:00"
   }
  ],
  "titles": [
-  "সরকার আইনশৃঙ্খলা রক্ষায় সম্পূর্ণ ব্যর্থতার পরিচয় দিয়েছে: গোলাম পরওয়ার",
   "মাধবপুরে বাস-ট্রাক সংঘর্ষে নিহত ২ - MZamin",
   "পাইকগাছায় জোড়া খুনের মামলা হলেও ৫ দিনে মেলেনি ক্লু",
   "শেখ হাসিনার গোপন অনুপ্রবেশ ভারত কি অনুমোদন করবে? - MZamin",
@@ -7515,7 +7514,8 @@
   "মালয়েশিয়ার সাবাহ রাজ্যকে নিজেদের দাবি করল ফিলিপাইন - MZamin",
   "যুক্তরাষ্ট্রে শীতকালীন ঝড়, বাতিল ১২৮৭টি ফ্লাইট, বিলম্বিত ৭১০০ - MZamin",
   "ব্যাংকিং খাত পুনরুদ্ধারে ৫ সদস্যের কমিটি গঠন",
-  "ঝড়-বৃষ্টিতে বিপর্যস্ত জনজীবন - MZamin"
+  "ঝড়-বৃষ্টিতে বিপর্যস্ত জনজীবন - MZamin",
+  "সীমান্তে বালুর বস্তার ব্যারিকেড দিলো বিএসএফ"
  ],
  "seeded": [
   "dailysangram",
