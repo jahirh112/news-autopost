@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68354",
-  "https://dailysangram.com/bangladesh/court/6GQx7X2M7J6z48Q9/",
-  "https://dailysangram.com/economy/agriculture/nTWSvoISIBbsRZCb/",
-  "https://dailysangram.com/bangladesh/court/qT7a71THzGYJDBsc/",
   "https://www.mzamin.com/article/68767",
   "https://www.mzamin.com/article/68349",
   "https://dailysangram.com/economy/739JyvD7vna1jrOs/",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/73502",
   "https://www.mzamin.com/article/73504",
   "https://www.mzamin.com/article/73505",
-  "https://www.mzamin.com/article/73506"
+  "https://www.mzamin.com/article/73506",
+  "https://www.mzamin.com/article/73508",
+  "https://www.mzamin.com/article/73507",
+  "https://dailysangram.com/bangladesh/country-news/nm5x2micrkDP/",
+  "https://dailysangram.com/bangladesh/country-news/d2X4l96tJspG/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71317",
-   "time": "2026-12-18T06:00:49.082870+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/an7cbSMU4bkY/",
    "time": "2026-12-18T06:10:37.475069+00:00"
@@ -7225,13 +7221,25 @@
   {
    "url": "https://www.mzamin.com/article/73504",
    "time": "2026-12-25T05:50:42.484150+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73508",
+   "time": "2026-12-25T06:00:53.354291+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73507",
+   "time": "2026-12-25T06:01:04.096804+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/nm5x2micrkDP/",
+   "time": "2026-12-25T06:01:13.290175+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/d2X4l96tJspG/",
+   "time": "2026-12-25T06:01:24.512712+00:00"
   }
  ],
  "titles": [
-  "চলমান রাজনৈতিক পরিস্থিতি নিয়ে কূটনৈতিকদের ব্রিফ করলেন হুমায়ুন কবির - MZamin",
-  "মাকে বালিশচাপা দিয়ে হত্যার অভিযোগ, ছেলে আটক - MZamin",
-  "সিলেটে রেলের বগিতে আগুন - MZamin",
-  "ভারত-শাসিত কাশ্মীর নিয়ে ভারতের ‘একতরফা’ আইন সংশোধন প্রত্যাখ্যান পাকিস্তানের - MZamin",
   "হাসিনার ঘোষণায় কলকাতা-ঢাকা ফ্লাইটের টিকিট কাটতে আওয়ামী লীগের ১৪০ নেতার তৎপরতা - MZamin",
   "দশ বছর পরের বিশ্বে বাংলাদেশ কোথায় থাকবে? - MZamin",
   "বিশ্ববিদ্যালয়ভিত্তিক উদ্যোক্তা উন্নয়ন কার্যক্রমকে আরও টেকসই করার তাগিদ - MZamin",
@@ -7527,7 +7535,11 @@
   "সীমান্তে বালুর বস্তার ব্যারিকেড দিলো বিএসএফ",
   "শরীয়তপুরে থেমে থাকা ঢাকাগামী দুই বাসে অগ্নিসংযোগ, একটি পুড়ে ছাই - MZamin",
   "দুর্ঘটনাগ্রস্ত খনিতে চার দিন ধরে উদ্ধারকাজ বন্ধ, স্বজনহারাদের পরিবারে চরম অনিশ্চয়তা - MZamin",
-  "সোমালি শরণার্থীদের ফেরত পাঠানোর উদ্যোগে স্থগিতাদেশ মার্কিন আদালতের - MZamin"
+  "সোমালি শরণার্থীদের ফেরত পাঠানোর উদ্যোগে স্থগিতাদেশ মার্কিন আদালতের - MZamin",
+  "সাইবার হামলার আশঙ্কায় অস্ট্রেলিয়ার সরকারি সেবা বন্ধ, চালু হবে নতুন বছরে - MZamin",
+  "মার্কিন সেনা রাখতে রেকর্ড ১ হাজার কোটি ডলার ব্যয় করবে জাপান - MZamin",
+  "খুলনা মহানগরী শ্রমিক কল্যাণ ফেডারেশনের সভাপতি ফারাজী, সাধারণ সম্পাদক মাহফুজ",
+  "গঙ্গার পানিবণ্টন চুক্তির ত্রিশ সালা মেয়াদ শেষ"
  ],
  "seeded": [
   "dailysangram",
