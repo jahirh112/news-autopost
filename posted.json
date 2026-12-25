@@ -1,19 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/UawDSc3dANEYbBqD/",
-  "https://dailysangram.com/bangladesh/politics/2YyLbeZKTlbvTFkJ/",
-  "https://dailysangram.com/bangladesh/national/3jQKV2I8koLjFpdN/",
-  "https://www.mzamin.com/article/69377",
-  "https://www.mzamin.com/article/69376",
-  "https://www.mzamin.com/article/69311",
-  "https://www.mzamin.com/article/69352",
-  "https://www.mzamin.com/article/69375",
-  "https://www.mzamin.com/article/69374",
-  "https://www.mzamin.com/article/69308",
-  "https://www.mzamin.com/article/69350",
-  "https://www.mzamin.com/article/69372",
-  "https://www.mzamin.com/article/69307",
-  "https://www.mzamin.com/article/69379",
   "https://www.mzamin.com/article/69312",
   "https://www.mzamin.com/article/69353",
   "https://www.mzamin.com/article/69310",
@@ -2999,41 +2985,23 @@
   "https://www.mzamin.com/article/73788",
   "https://www.mzamin.com/article/73590",
   "https://www.mzamin.com/article/73817",
-  "https://www.mzamin.com/article/73813"
+  "https://www.mzamin.com/article/73813",
+  "https://www.mzamin.com/article/73810",
+  "https://www.mzamin.com/article/73809",
+  "https://www.mzamin.com/article/73806",
+  "https://www.mzamin.com/article/73804",
+  "https://www.mzamin.com/article/73584",
+  "https://www.mzamin.com/article/73583",
+  "https://www.mzamin.com/article/73582",
+  "https://www.mzamin.com/article/73581",
+  "https://www.mzamin.com/article/73580",
+  "https://www.mzamin.com/article/73579",
+  "https://www.mzamin.com/article/73808",
+  "https://www.mzamin.com/article/73807",
+  "https://www.mzamin.com/article/73805",
+  "https://www.mzamin.com/article/73803"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71621",
-   "time": "2026-12-18T18:30:45.996911+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71620",
-   "time": "2026-12-18T18:30:59.940384+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71618",
-   "time": "2026-12-18T18:31:13.497530+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71605",
-   "time": "2026-12-18T18:31:26.431203+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71603",
-   "time": "2026-12-18T18:31:39.235146+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71409",
-   "time": "2026-12-18T18:31:52.992318+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71408",
-   "time": "2026-12-18T18:32:06.694206+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71406",
-   "time": "2026-12-18T18:32:20.648752+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71405",
    "time": "2026-12-18T18:32:34.013990+00:00"
@@ -7209,19 +7177,49 @@
   {
    "url": "https://www.mzamin.com/article/73811",
    "time": "2026-12-25T18:24:25.017485+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73810",
+   "time": "2026-12-25T18:30:41.735946+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73809",
+   "time": "2026-12-25T18:30:53.420491+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73806",
+   "time": "2026-12-25T18:31:04.874660+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73804",
+   "time": "2026-12-25T18:31:16.754010+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73584",
+   "time": "2026-12-25T18:31:29.357990+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73583",
+   "time": "2026-12-25T18:31:39.478441+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73582",
+   "time": "2026-12-25T18:31:49.891409+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73581",
+   "time": "2026-12-25T18:31:59.242696+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73580",
+   "time": "2026-12-25T18:32:09.331324+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73579",
+   "time": "2026-12-25T18:32:19.048358+00:00"
   }
  ],
  "titles": [
-  "কিশোরগঞ্জে সোয়া পাঁচ লাখ শিশু খাবে ভিটামিন ‘এ’ ক্যাপসুল - MZamin",
-  "আক্কেলপুরে ট্রাকের ধাক্কায় ঝরলো ২ প্রাণ - MZamin",
-  "ফেনী জেলা পরিষদে দুর্বৃত্তদের আগুন - MZamin",
-  "ফুলবাড়ীতে আগুন পোহাতে গিয়ে প্রাণ গেল বৃদ্ধার - MZamin",
-  "কর্ণফুলী ফিশমিল লিমিটেডকে ৫০ হাজার টাকা জরিমানা - MZamin",
-  "‘শিক্ষার মানকে এগিয়ে নিতে শিক্ষক ও অভিভাবকদের দায়িত্ব নিতে হবে’ - MZamin",
-  "রূপপুরের প্রথম অংশে পরীক্ষামূলক পরিচালনার অনুমতি চেয়ে আবেদন - MZamin",
-  "বাগেরহাটে ওলামা দল নেতার মনোনয়নপত্র ছিনতাই, বাড়িঘর ভাঙচুর ও লুটপাট - MZamin",
-  "মানিকগঞ্জে বিজয় মেলার গেটে ককটেল বিস্ফোরণ, আটক ২ - MZamin",
-  "চকরিয়ায় বস্তায় পাওয়া শিশুর খণ্ডিত মরদেহের পরিচয় শনাক্ত - MZamin",
   "ঋণের টাকায় বিদেশযাত্রা ফিরলো দুই ভাইয়ের নিথর দেহ - MZamin",
   "মানবজমিন-এ সংবাদ প্রকাশের পর সরানো হলো নিম্নমানের ইট - MZamin",
   "রিয়াদের বিখ্যাত ফয়সলিয়া টাওয়ারে ড্রোন হামলা",
@@ -7511,7 +7509,17 @@
   "পঞ্চগড়ের ১২শ’ শীতার্ত মানুষের মধ্যে শীতবস্ত্র বিতরণ - MZamin",
   "বোয়ালমারীতে জেলা মৎস্যজীবী লীগের আহ্বায়ক আটক - MZamin",
   "রায়পুরে ইউপি নির্বাচনে ৩ পদে ৬৭৬ প্রার্থী - MZamin",
-  "ঝিনাইদহ সদর উপজেলায় ৭০৩ প্রার্থীর মনোনয়নপত্র জমা - MZamin"
+  "ঝিনাইদহ সদর উপজেলায় ৭০৩ প্রার্থীর মনোনয়নপত্র জমা - MZamin",
+  "ব্রাহ্মণবাড়িয়া প্রেস ক্লাবের সুবর্ণ জয়ন্তীতে আন্তঃপ্রেস ক্লাব ফুটবল টুর্নামেন্ট - MZamin",
+  "আলীকদমে বিতর্কিত আওয়ামী লীগ তিন নেতার মনোনয়নপত্র দাখিল - MZamin",
+  "বন ক্যাডার ফরেস্ট্রি গ্র্যাজুয়েটদের জন্য নির্ধারণের আশ্বাস মিন্টুর - MZamin",
+  "গোয়াইনঘাটে জমি সংক্রান্ত বিরোধের জেরে বৃদ্ধ খুন, গ্রেপ্তার ২ - MZamin",
+  "মহম্মদপুরে পিআইও’র বিরুদ্ধে অভিযোগের পাহাড় - MZamin",
+  "টুঙ্গিপাড়া উপজেলা নির্বাচন অফিসের প্রধান ফটকে তালা, জনভোগান্তি - MZamin",
+  "চিকিৎসক হওয়ার স্বপ্ন ডালিমের, খরচ জোগাতে দুশ্চিন্তায় ভ্যানচালক বাবা - MZamin",
+  "১০ স্টাফের বিপরীতে ৪০ দালাল - MZamin",
+  "বদলাচ্ছে বিয়ানীবাজার ভূমি অফিসের চিত্র - MZamin",
+  "চট্টগ্রামে এমপি এরশাদ উল্লাহর বাসা লক্ষ্য করে ককটেল নিক্ষেপ - MZamin"
  ],
  "seeded": [
   "dailysangram",
