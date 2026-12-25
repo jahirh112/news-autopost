@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68781",
-  "https://www.mzamin.com/article/68779",
   "https://dailysangram.com/bangladesh/court/fehqc1j6IhgtIJJx/",
   "https://www.mzamin.com/article/68768",
   "https://dailysangram.com/international/E7PpTnxP4cWuOiUT/",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/73499",
   "https://www.mzamin.com/article/73498",
   "https://dailysangram.com/bangladesh/gzWDhuAf2fSE/",
-  "https://www.mzamin.com/article/73501"
+  "https://www.mzamin.com/article/73501",
+  "https://www.mzamin.com/article/73503",
+  "https://www.mzamin.com/article/73502"
  ],
  "posts": [
   {
@@ -7213,11 +7213,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/gzWDhuAf2fSE/",
    "time": "2026-12-25T05:10:44.582609+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73503",
+   "time": "2026-12-25T05:40:49.372968+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73502",
+   "time": "2026-12-25T05:41:01.082465+00:00"
   }
  ],
  "titles": [
-  "মাধবপুরে বাস-ট্রাক সংঘর্ষে নিহত ২ - MZamin",
-  "পাইকগাছায় জোড়া খুনের মামলা হলেও ৫ দিনে মেলেনি ক্লু",
   "শেখ হাসিনার গোপন অনুপ্রবেশ ভারত কি অনুমোদন করবে? - MZamin",
   "চলমান রাজনৈতিক পরিস্থিতি নিয়ে কূটনৈতিকদের ব্রিফ করলেন হুমায়ুন কবির - MZamin",
   "মাকে বালিশচাপা দিয়ে হত্যার অভিযোগ, ছেলে আটক - MZamin",
@@ -7515,7 +7521,9 @@
   "যুক্তরাষ্ট্রে শীতকালীন ঝড়, বাতিল ১২৮৭টি ফ্লাইট, বিলম্বিত ৭১০০ - MZamin",
   "ব্যাংকিং খাত পুনরুদ্ধারে ৫ সদস্যের কমিটি গঠন",
   "ঝড়-বৃষ্টিতে বিপর্যস্ত জনজীবন - MZamin",
-  "সীমান্তে বালুর বস্তার ব্যারিকেড দিলো বিএসএফ"
+  "সীমান্তে বালুর বস্তার ব্যারিকেড দিলো বিএসএফ",
+  "শরীয়তপুরে থেমে থাকা ঢাকাগামী দুই বাসে অগ্নিসংযোগ, একটি পুড়ে ছাই - MZamin",
+  "দুর্ঘটনাগ্রস্ত খনিতে চার দিন ধরে উদ্ধারকাজ বন্ধ, স্বজনহারাদের পরিবারে চরম অনিশ্চয়তা - MZamin"
  ],
  "seeded": [
   "dailysangram",
