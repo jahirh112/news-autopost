@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/jobs/T5DKNnqSe9WFMhBh/",
-  "https://www.mzamin.com/article/69042",
-  "https://www.mzamin.com/article/69041",
   "https://www.mzamin.com/article/69046",
   "https://www.mzamin.com/article/69048",
   "https://www.mzamin.com/article/69047",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/73532",
   "https://dailysangram.com/bangladesh/country-news/h9t2UDuleB4Fh2ln/",
   "https://www.mzamin.com/article/73533",
-  "https://dailysangram.com/bangladesh/education-campus/HARlgp7trij9ZfAI/"
+  "https://dailysangram.com/bangladesh/education-campus/HARlgp7trij9ZfAI/",
+  "https://dailysangram.com/bangladesh/accidents/ywkLRmJx0X9AjHEu/",
+  "https://dailysangram.com/bangladesh/politics/qa7L8bQl6Fhf26W9/",
+  "https://dailysangram.com/bangladesh/crime/8rBAyJj6N19vmGHd/"
  ],
  "posts": [
   {
@@ -7233,10 +7233,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/HARlgp7trij9ZfAI/",
    "time": "2026-12-25T10:21:05.516184+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/ywkLRmJx0X9AjHEu/",
+   "time": "2026-12-25T10:30:53.054025+00:00"
   }
  ],
  "titles": [
-  "ঋণ পরিশোধে ব্যর্থ, নিলামে অনন্ত-বর্ষা’র জমি-কারখানা - MZamin",
   "ঢাকায় ই-রিকশার ভাড়া নির্ধারণ করল সরকার - MZamin",
   "জাজিরায় ট্রাকে করে বালু ফেলে শরীয়তপুর-ঢাকা মহাসড়ক অবরোধ - MZamin",
   "খুলনায় নাশকতার হাত থেকে রক্ষা পেল দুটি ট্রেন, সন্দেহভাজন আটক - MZamin",
@@ -7535,7 +7538,8 @@
   "চীনে বিরল সাদা পান্ডা - MZamin",
   "শিবচরে মৃত ভিক্ষুকের ঘরে বস্তাভর্তি টাকা, মিলল ৮৪টি নতুন শাড়ি",
   "২০২৭ এর মার্চে বাংলাদেশে আসতে পারে ভারতীয় দল - MZamin",
-  "বিআইইউর নতুন প্রক্টর বডি গঠন, প্রধান ড. আব্দুল মান্নান"
+  "বিআইইউর নতুন প্রক্টর বডি গঠন, প্রধান ড. আব্দুল মান্নান",
+  "ভূরুঙ্গামারীতে ট্রাকের চাকায় পিষ্ট হয়ে শিশুর মৃত্যু"
  ],
  "seeded": [
   "dailysangram",
