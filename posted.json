@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69013",
-  "https://www.mzamin.com/article/69012",
   "https://www.mzamin.com/article/69011",
   "https://www.mzamin.com/article/69010",
   "https://www.mzamin.com/article/69009",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/73488",
   "https://www.mzamin.com/article/73489",
   "https://dailysangram.com/bangladesh/national/B2466uXZSG5R/",
-  "https://www.mzamin.com/article/73490"
+  "https://www.mzamin.com/article/73490",
+  "https://www.mzamin.com/article/73492",
+  "https://www.mzamin.com/article/73491"
  ],
  "posts": [
   {
@@ -7197,11 +7197,17 @@
   {
    "url": "https://www.mzamin.com/article/73490",
    "time": "2026-12-25T03:31:01.970199+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73492",
+   "time": "2026-12-25T03:40:41.479088+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73491",
+   "time": "2026-12-25T03:40:52.262294+00:00"
   }
  ],
  "titles": [
-  "সংসদের আসনের অনুপাতে উচ্চকক্ষ, নাম হবে সিনেট - MZamin",
-  "চীনে মার্স ভাইরাসে আক্রান্ত হওয়ার উৎস এখনো অজানা, বাড়ছে উদ্বেগ - MZamin",
   "অস্কারজয়ী হলিউড কিংবদন্তি ক্লিন্ট ইস্টউডের আর নেই - MZamin",
   "গভীর রাতে বেনাপোল দিয়ে ভারত থেকে ১২ ঘোড়া আমদানি - MZamin",
   "লাইফ সাপোর্টে রফিকুল ইসলাম মিয়া - MZamin",
@@ -7499,7 +7505,9 @@
   "ইউরোপের শ্রমবাজারে নতুন বাস্তবতা, চ্যালেঞ্জে বাংলাদেশি কর্মীরা - MZamin",
   "হাসিনার প্রত্যাবর্তন, নাকি নিয়তির পরিহাস? - MZamin",
   "কেএনএফের সন্ত্রাসী হামলার ২২ দিনেও মুক্তি পাননি ৩ পনবন্দী",
-  "উত্তরবঙ্গের সঙ্গে সারাদেশের রেল যোগাযোগ স্বাভাবিক - MZamin"
+  "উত্তরবঙ্গের সঙ্গে সারাদেশের রেল যোগাযোগ স্বাভাবিক - MZamin",
+  "বড়দিনের শান্তির প্রার্থনা পোপের - MZamin",
+  "চেয়ারম্যান পদে ৬৩৬৫, সাধারণ সদস্য পদে ৩৯৮৬৫ - MZamin"
  ],
  "seeded": [
   "dailysangram",
