@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69067",
-  "https://www.mzamin.com/article/69068",
   "https://dailysangram.com/international/YvId3gz7waeR/",
   "https://www.mzamin.com/article/69069",
   "https://dailysangram.com/economy/markets/tCCnuame1tey/",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/73542",
   "https://dailysangram.com/bangladesh/country-news/73xGoUAPqy4gCQr9/",
   "https://dailysangram.com/bangladesh/politics/1Z7WtijdfVhoQ0dC/",
-  "https://www.mzamin.com/article/73544"
+  "https://www.mzamin.com/article/73544",
+  "https://www.mzamin.com/article/73558",
+  "https://www.mzamin.com/article/73554"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/6RWVJAwdCnjgvEgw/",
-   "time": "2026-12-18T14:11:43.863123+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/OvUTzjb7hiDSTDNt/",
-   "time": "2026-12-18T14:11:54.549130+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71377",
    "time": "2026-12-18T14:30:50.176463+00:00"
@@ -7193,10 +7185,13 @@
   {
    "url": "https://www.mzamin.com/article/73544",
    "time": "2026-12-25T13:50:43.676824+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73558",
+   "time": "2026-12-25T14:20:39.496885+00:00"
   }
  ],
  "titles": [
-  "টিম বাসে গম্ভীরের গোপন ভিডিও ধারণ - MZamin",
   "এশিয়ায় আসছে বিশ্বচ্যাম্পিয়ন আর্জেন্টিনা,  যেখানে খেলবে প্রীতি ম্যাচ - MZamin",
   "নকলায় চেয়ারম্যান পদে মনোনয়ন জমা দিলেন সাংবাদিক রেজাউল হাসান সাফিত, চাইলেন ইউনিয়নবাসীর দোয়া",
   "রবিনসনের হাত ধরে ফিরলো ৬৭ বছরের রেকর্ড - MZamin",
@@ -7495,7 +7490,8 @@
   "দাউদকান্দিতে দ্বিতীয় রাউন্ডের ভিটামিন ‘এ’ ক্যাম্পেইনের প্রস্তুতি সভা অনুষ্ঠিত - MZamin",
   "দাউদকান্দিতে বই উৎসব - MZamin",
   "ঝিনাইদহ ফিটনেস ক্লাবের বর্ণাঢ্য র‍্যালি অনুষ্ঠিত",
-  "যোগ্য পিতা-মাতার যোগ্য সন্তান তারেক রহমান দেশে ফিরে গণতন্ত্র প্রতিষ্ঠা করেছেন: হুইপ দুলু - MZamin"
+  "যোগ্য পিতা-মাতার যোগ্য সন্তান তারেক রহমান দেশে ফিরে গণতন্ত্র প্রতিষ্ঠা করেছেন: হুইপ দুলু - MZamin",
+  "তাঁতীবাজারে দিনদুপুরে স্বর্ণের কারখানায় ডাকাতি, ৫০০ ভরি লুটের অভিযোগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
