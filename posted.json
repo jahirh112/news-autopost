@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68765",
-  "https://dailysangram.com/bangladesh/crime/jN2v6KkIs46NAKip/",
-  "https://www.mzamin.com/article/68336",
   "https://dailysangram.com/bangladesh/crime/d2baUc1RPPwvzUym/",
   "https://dailysangram.com/bangladesh/crime/p2mOCvFsAMGJJqcy/",
   "https://dailysangram.com/bangladesh/crime/vfUSLM4FaqQBMJPo/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/73510",
   "https://www.mzamin.com/article/73509",
   "https://www.mzamin.com/article/73511",
-  "https://dailysangram.com/bangladesh/politics/rGILtXmi0Mcq/"
+  "https://dailysangram.com/bangladesh/politics/rGILtXmi0Mcq/",
+  "https://www.mzamin.com/article/73513",
+  "https://www.mzamin.com/article/73512",
+  "https://www.mzamin.com/article/73514"
  ],
  "posts": [
   {
@@ -7245,11 +7245,17 @@
   {
    "url": "https://www.mzamin.com/article/73511",
    "time": "2026-12-25T06:20:39.068835+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73513",
+   "time": "2026-12-25T06:40:39.995271+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73512",
+   "time": "2026-12-25T06:40:50.359633+00:00"
   }
  ],
  "titles": [
-  "সাইবার হামলা: হারানো ১০ লাখ টাকা ফিরে পেলেন শফিকুল আলম - MZamin",
-  "জাতীয় নিরাপত্তার প্রশ্নে কোনো আপস নয় : প্রধানমন্ত্রী - MZamin",
   "ইরান যুদ্ধ নিয়ে সাক্ষ্য দিতে মার্কিন সিনেটে তলব পেন্টাগন প্রধানকে - MZamin",
   "গোপালগঞ্জের ১১ কলেজের পরীক্ষা কেন্দ্র খুলনায় নির্ধারণ - MZamin",
   "জাবির জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’ এ অগ্নিসংযোগ - MZamin",
@@ -7547,7 +7553,9 @@
   "গঙ্গার পানিবণ্টন চুক্তির ত্রিশ সালা মেয়াদ শেষ",
   "বিমানবন্দরে আটকে দেয়া হলো চিত্রনায়িকা নুসরাত ফারিয়াকে - MZamin",
   "আ স ম আবদুর রবের জানাজা কাল, অংশ নেবেন প্রধানমন্ত্রী - MZamin",
-  "গোপালগঞ্জে দিয়ে ১১ জেলার যান চলাচল শুরু - MZamin"
+  "গোপালগঞ্জে দিয়ে ১১ জেলার যান চলাচল শুরু - MZamin",
+  "তারেক রহমানের ঐতিহাসিক স্বদেশ প্রত্যাবর্তন দিবস আজ - MZamin",
+  "যেকোনো নৈরাজ্যকর পরিস্থিতি সৃষ্টি করতে চাইলে কঠোর হাতে দমন - MZamin"
  ],
  "seeded": [
   "dailysangram",
