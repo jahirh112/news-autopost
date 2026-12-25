@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69055",
-  "https://www.mzamin.com/article/69056",
-  "https://dailysangram.com/bangladesh/country-news/4sQWbHPOWrct/",
-  "https://dailysangram.com/bangladesh/country-news/iAmmuVvm6qfM/",
   "https://www.mzamin.com/article/69059",
   "https://dailysangram.com/bangladesh/country-news/RFXmLO8ie0g2/",
   "https://www.mzamin.com/article/69057",
@@ -2999,17 +2995,13 @@
   "https://www.mzamin.com/article/73537",
   "https://dailysangram.com/bangladesh/national/iWnnJ5dNK4KTjOfA/",
   "https://dailysangram.com/bangladesh/education-campus/5dM3LQuz1uNUmCTF/",
-  "https://dailysangram.com/bangladesh/politics/n0TyHC0i911BiYq4/"
+  "https://dailysangram.com/bangladesh/politics/n0TyHC0i911BiYq4/",
+  "https://dailysangram.com/bangladesh/country-news/IIKdHLfOKgxPJ1hw/",
+  "https://dailysangram.com/bangladesh/country-news/0TmknA3btG3fb8O0/",
+  "https://www.mzamin.com/article/73538",
+  "https://dailysangram.com/bangladesh/politics/cROdGNoau3vQtHM2/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/02KlDgd96jVZgf9c/",
-   "time": "2026-12-18T12:00:55.876341+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71339",
-   "time": "2026-12-18T12:01:05.926344+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71340",
    "time": "2026-12-18T12:10:45.579496+00:00"
@@ -7221,12 +7213,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/5dM3LQuz1uNUmCTF/",
    "time": "2026-12-25T11:50:42.825680+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/IIKdHLfOKgxPJ1hw/",
+   "time": "2026-12-25T12:00:51.352102+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/0TmknA3btG3fb8O0/",
+   "time": "2026-12-25T12:01:03.121521+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73538",
+   "time": "2026-12-25T12:01:13.579943+00:00"
   }
  ],
  "titles": [
-  "পাঁচ বছরের জাতীয় ক্রীড়া পুরস্কার পাচ্ছেন ৩১ জন, অনুষ্ঠান ২৬ ডিসেম্বর - MZamin",
-  "কুড়িগ্রামের ফুলবাড়ী ও কচাকাটায় ৫৪২ পিস ইয়াবা মোটরসাইকেলসহ গ্রেফতার ৪",
-  "মহেশপুরে গৃহবধূর রহস্যজনক মৃত্যুর শোক সইতে না পেরে প্রাণ গেল দাদার",
   "পদে থেকে ক্রীড়া পুরস্কার নেবেন না আমিনুল হক - MZamin",
   "এস আলম সংশ্লিষ্ট ৬৬৩ ব্যাংক হিসাব খুলে দেওয়ার নির্দেশ",
   "বিশ্ববিদ্যালয়গুলোকে মুক্তচিন্তা, মানবিকতা ও গবেষণার কেন্দ্র হতে হবে : রাষ্ট্রপতি",
@@ -7523,7 +7524,10 @@
   "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদানের প্রস্তুতি পরিদর্শন করলেন শিক্ষামন্ত্রী",
   "বাংলাদেশের বিরুদ্ধে অঘোষিত যুদ্ধ পরিচালনা করছে ভারত: মাহমুদুর রহমান",
   "ঢাকার পিপি এরশাদ আলমকে আইন মন্ত্রণালয়ের শোকজ - MZamin",
-  "স্বাধীনতার ইতিহাসে তাঁর অবদান চিরস্মরণীয় হয়ে থাকবে: ড. আমানুল্লাহ"
+  "স্বাধীনতার ইতিহাসে তাঁর অবদান চিরস্মরণীয় হয়ে থাকবে: ড. আমানুল্লাহ",
+  "জগন্নাথপুরে পাটলী ওয়েলফেয়ার ট্রাস্ট ইউকের উদ্যোগে বিনামূল্যে চিকিৎসা সেবা কার্যক্রম",
+  "তারাগঞ্জে দুই মাথা ও চার চোখবিশিষ্ট বাছুরের জন্ম, দেখতে মানুষের ভিড়",
+  "বিমানবন্দরে সোয়াট মোতায়েন, রাখা হয়েছে প্রিজন ভ্যান - MZamin"
  ],
  "seeded": [
   "dailysangram",
