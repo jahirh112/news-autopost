@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/d2baUc1RPPwvzUym/",
   "https://dailysangram.com/bangladesh/crime/p2mOCvFsAMGJJqcy/",
   "https://dailysangram.com/bangladesh/crime/vfUSLM4FaqQBMJPo/",
   "https://dailysangram.com/bangladesh/accidents/5alqREUPKVA8hRpk/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/politics/rGILtXmi0Mcq/",
   "https://www.mzamin.com/article/73513",
   "https://www.mzamin.com/article/73512",
-  "https://www.mzamin.com/article/73514"
+  "https://www.mzamin.com/article/73514",
+  "https://www.mzamin.com/article/73515"
  ],
  "posts": [
   {
@@ -7253,10 +7253,13 @@
   {
    "url": "https://www.mzamin.com/article/73512",
    "time": "2026-12-25T06:40:50.359633+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73515",
+   "time": "2026-12-25T06:50:40.043542+00:00"
   }
  ],
  "titles": [
-  "ইরান যুদ্ধ নিয়ে সাক্ষ্য দিতে মার্কিন সিনেটে তলব পেন্টাগন প্রধানকে - MZamin",
   "গোপালগঞ্জের ১১ কলেজের পরীক্ষা কেন্দ্র খুলনায় নির্ধারণ - MZamin",
   "জাবির জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’ এ অগ্নিসংযোগ - MZamin",
   "পদ্মা সেতু দিয়ে মোংলা বন্দরের আমদানী-রফতানী পণ্যবাহী পরিবহন বন্ধ",
@@ -7555,7 +7558,8 @@
   "আ স ম আবদুর রবের জানাজা কাল, অংশ নেবেন প্রধানমন্ত্রী - MZamin",
   "গোপালগঞ্জে দিয়ে ১১ জেলার যান চলাচল শুরু - MZamin",
   "তারেক রহমানের ঐতিহাসিক স্বদেশ প্রত্যাবর্তন দিবস আজ - MZamin",
-  "যেকোনো নৈরাজ্যকর পরিস্থিতি সৃষ্টি করতে চাইলে কঠোর হাতে দমন - MZamin"
+  "যেকোনো নৈরাজ্যকর পরিস্থিতি সৃষ্টি করতে চাইলে কঠোর হাতে দমন - MZamin",
+  "চুয়াডাঙ্গায় তিন স্থানে ককটেল বিস্ফোরণ, ছাত্রলীগ নেতার বাড়িতে আগুন - MZamin"
  ],
  "seeded": [
   "dailysangram",
