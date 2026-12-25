@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/court/fehqc1j6IhgtIJJx/",
-  "https://www.mzamin.com/article/68768",
-  "https://dailysangram.com/international/E7PpTnxP4cWuOiUT/",
   "https://www.mzamin.com/article/68354",
   "https://dailysangram.com/bangladesh/court/6GQx7X2M7J6z48Q9/",
   "https://dailysangram.com/economy/agriculture/nTWSvoISIBbsRZCb/",
@@ -2999,7 +2996,10 @@
   "https://dailysangram.com/bangladesh/gzWDhuAf2fSE/",
   "https://www.mzamin.com/article/73501",
   "https://www.mzamin.com/article/73503",
-  "https://www.mzamin.com/article/73502"
+  "https://www.mzamin.com/article/73502",
+  "https://www.mzamin.com/article/73504",
+  "https://www.mzamin.com/article/73505",
+  "https://www.mzamin.com/article/73506"
  ],
  "posts": [
   {
@@ -7221,10 +7221,13 @@
   {
    "url": "https://www.mzamin.com/article/73502",
    "time": "2026-12-25T05:41:01.082465+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73504",
+   "time": "2026-12-25T05:50:42.484150+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনার গোপন অনুপ্রবেশ ভারত কি অনুমোদন করবে? - MZamin",
   "চলমান রাজনৈতিক পরিস্থিতি নিয়ে কূটনৈতিকদের ব্রিফ করলেন হুমায়ুন কবির - MZamin",
   "মাকে বালিশচাপা দিয়ে হত্যার অভিযোগ, ছেলে আটক - MZamin",
   "সিলেটে রেলের বগিতে আগুন - MZamin",
@@ -7523,7 +7526,8 @@
   "ঝড়-বৃষ্টিতে বিপর্যস্ত জনজীবন - MZamin",
   "সীমান্তে বালুর বস্তার ব্যারিকেড দিলো বিএসএফ",
   "শরীয়তপুরে থেমে থাকা ঢাকাগামী দুই বাসে অগ্নিসংযোগ, একটি পুড়ে ছাই - MZamin",
-  "দুর্ঘটনাগ্রস্ত খনিতে চার দিন ধরে উদ্ধারকাজ বন্ধ, স্বজনহারাদের পরিবারে চরম অনিশ্চয়তা - MZamin"
+  "দুর্ঘটনাগ্রস্ত খনিতে চার দিন ধরে উদ্ধারকাজ বন্ধ, স্বজনহারাদের পরিবারে চরম অনিশ্চয়তা - MZamin",
+  "সোমালি শরণার্থীদের ফেরত পাঠানোর উদ্যোগে স্থগিতাদেশ মার্কিন আদালতের - MZamin"
  ],
  "seeded": [
   "dailysangram",
