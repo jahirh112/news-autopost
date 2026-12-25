@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69072",
   "https://dailysangram.com/international/W7LqKW8QZJzf/",
   "https://www.mzamin.com/article/69073",
   "https://dailysangram.com/bangladesh/country-news/Ommg2on48OXg/",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/73587",
   "https://www.mzamin.com/article/73588",
   "https://www.mzamin.com/article/73790",
-  "https://dailysangram.com/bangladesh/politics/AxKksHU23PODfQbK/"
+  "https://dailysangram.com/bangladesh/politics/AxKksHU23PODfQbK/",
+  "https://dailysangram.com/bangladesh/country-news/z7MVD7BTCp1OdWhW/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71403",
-   "time": "2026-12-18T15:20:49.907248+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71395",
-   "time": "2026-12-18T15:20:59.874459+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/lsDZ38uddrqYEbyV/",
    "time": "2026-12-18T15:21:12.344867+00:00"
@@ -7197,10 +7189,13 @@
   {
    "url": "https://www.mzamin.com/article/73790",
    "time": "2026-12-25T15:10:42.962355+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/z7MVD7BTCp1OdWhW/",
+   "time": "2026-12-25T15:21:03.895272+00:00"
   }
  ],
  "titles": [
-  "এমইউজের সাবেক নির্বাহী সদস্য খলিলুর রহমান সুমন ব্রেন স্ট্রোকে আক্রান্ত",
   "বিদেশে বসে দেশকে অস্থিতিশীল করার চেষ্টা চালানো হলেও সরকার সব ধরনের সতর্কতামূলক ব্যবস্থা নিয়েছে: তথ্যমন্ত্রী - MZamin",
   "ইউপি নির্বাচন: খুলনায় বিএনপি ও জামায়াতের প্রার্থী চূড়ান্ত, কাল মনোনয়নপত্র দাখিল",
   "আইজেনকোটের সঙ্গে প্রথম বৈঠকের পর যা জানালেন ট্রাম্প - MZamin",
@@ -7499,7 +7494,8 @@
   "তাঁতীবাজারে দিনদুপুরে স্বর্ণের কারখানায় ডাকাতি, ৫০০ ভরি লুটের অভিযোগ - MZamin",
   "ঢাকায় পাকিস্তান হাইকমিশনে জিন্নাহর জন্মবার্ষিকী উদযাপন, বক্তব্য রাখেন ড. বিলালসহ বিশিষ্টজনেরা",
   "বিশ্ব আশেকে রাসুল সম্মেলন থেকে আত্মশুদ্ধির মাধ্যমে বিশ্বশান্তি প্রতিষ্ঠার আহ্বান - MZamin",
-  "মিশিগান বিএনপি নেতা রবিনকে বিশ্বনাথে সংবর্ধনা - MZamin"
+  "মিশিগান বিএনপি নেতা রবিনকে বিশ্বনাথে সংবর্ধনা - MZamin",
+  "বড়দিনে খ্রিস্টান সম্প্রদায়কে জিএমপি কমিশনারের শুভেচ্ছা"
  ],
  "seeded": [
   "dailysangram",
