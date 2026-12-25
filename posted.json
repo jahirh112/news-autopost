@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69006",
-  "https://www.mzamin.com/article/69004",
-  "https://www.mzamin.com/article/69002",
-  "https://www.mzamin.com/article/69000",
   "https://www.mzamin.com/article/68999",
   "https://www.mzamin.com/article/68782",
   "https://www.mzamin.com/article/68781",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/73495",
   "https://dailysangram.com/bangladesh/country-news/83eOcYHGQQCY/",
   "https://www.mzamin.com/article/73497",
-  "https://www.mzamin.com/article/73496"
+  "https://www.mzamin.com/article/73496",
+  "https://www.mzamin.com/article/73500",
+  "https://dailysangram.com/economy/banking-insurance/NPt6roQqPCon/",
+  "https://www.mzamin.com/article/73499",
+  "https://www.mzamin.com/article/73498"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71313",
-   "time": "2026-12-18T05:00:42.893521+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71315",
    "time": "2026-12-18T05:10:48.031668+00:00"
@@ -7205,12 +7201,21 @@
   {
    "url": "https://www.mzamin.com/article/73496",
    "time": "2026-12-25T04:51:05.059778+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73500",
+   "time": "2026-12-25T05:01:33.534743+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/NPt6roQqPCon/",
+   "time": "2026-12-25T05:01:45.156014+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73499",
+   "time": "2026-12-25T05:01:56.466319+00:00"
   }
  ],
  "titles": [
-  "সামরিক বাহিনী কমান্ড ও স্টাফ কলেজের গ্র্যাজুয়েশন অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী",
-  "রমজানে পণ্যের সরবরাহে কঠোর সিদ্ধান্ত",
-  "পেরুতে ভয়াবহ ভূমিধসে নিহত অন্তত ২৩",
   "সরকার আইনশৃঙ্খলা রক্ষায় সম্পূর্ণ ব্যর্থতার পরিচয় দিয়েছে: গোলাম পরওয়ার",
   "মাধবপুরে বাস-ট্রাক সংঘর্ষে নিহত ২ - MZamin",
   "পাইকগাছায় জোড়া খুনের মামলা হলেও ৫ দিনে মেলেনি ক্লু",
@@ -7507,7 +7512,10 @@
   "কলকাতা থেকে বাংলাদেশে ফেরার পরিকল্পনা হাসিনার, প্রস্তুত বিকল্প পথও - MZamin",
   "সমরাস্ত্র কারখানা পরিদর্শন করলেন সেনাপ্রধান",
   "শ্রীপুরে রেললাইনে গাছের গুঁড়ি ফেলে নাশকতার চেষ্টা, বড় দুর্ঘটনা থেকে রক্ষা - MZamin",
-  "মালয়েশিয়ার সাবাহ রাজ্যকে নিজেদের দাবি করল ফিলিপাইন - MZamin"
+  "মালয়েশিয়ার সাবাহ রাজ্যকে নিজেদের দাবি করল ফিলিপাইন - MZamin",
+  "যুক্তরাষ্ট্রে শীতকালীন ঝড়, বাতিল ১২৮৭টি ফ্লাইট, বিলম্বিত ৭১০০ - MZamin",
+  "ব্যাংকিং খাত পুনরুদ্ধারে ৫ সদস্যের কমিটি গঠন",
+  "ঝড়-বৃষ্টিতে বিপর্যস্ত জনজীবন - MZamin"
  ],
  "seeded": [
   "dailysangram",
