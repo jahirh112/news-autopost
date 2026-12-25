@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/Bv36tRrkFQWQYTXC/",
-  "https://dailysangram.com/bangladesh/politics/KHp84Sk9pKiKs3ax/",
-  "https://www.mzamin.com/article/69109",
-  "https://www.mzamin.com/article/69108",
-  "https://dailysangram.com/bangladesh/national/R0zB5ZgSPk1VLTUN/",
-  "https://www.mzamin.com/article/69313",
-  "https://dailysangram.com/bangladesh/country-news/BwRsqWQZqv5ZlFVW/",
-  "https://www.mzamin.com/article/69319",
-  "https://dailysangram.com/bangladesh/national/Uzj1CbAjASxhPqN9/",
-  "https://www.mzamin.com/article/69318",
-  "https://dailysangram.com/bangladesh/education-campus/frk4IMvFasR27zZh/",
-  "https://dailysangram.com/bangladesh/education-campus/DWkkeH0t9yq0lOHL/",
   "https://www.mzamin.com/article/69329",
   "https://www.mzamin.com/article/69361",
   "https://www.mzamin.com/article/69373",
@@ -2999,65 +2987,21 @@
   "https://www.mzamin.com/article/73847",
   "https://www.mzamin.com/article/73841",
   "https://www.mzamin.com/article/73799",
-  "https://www.mzamin.com/article/73821"
+  "https://www.mzamin.com/article/73821",
+  "https://www.mzamin.com/article/73796",
+  "https://www.mzamin.com/article/73795",
+  "https://www.mzamin.com/article/73832",
+  "https://www.mzamin.com/article/73794",
+  "https://www.mzamin.com/article/73586",
+  "https://www.mzamin.com/article/73831",
+  "https://www.mzamin.com/article/73793",
+  "https://www.mzamin.com/article/73829",
+  "https://www.mzamin.com/article/73792",
+  "https://www.mzamin.com/article/73828",
+  "https://www.mzamin.com/article/73802",
+  "https://www.mzamin.com/article/73834"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71614",
-   "time": "2026-12-18T18:02:40.922353+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71608",
-   "time": "2026-12-18T18:02:51.412027+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71651",
-   "time": "2026-12-18T18:03:01.269393+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71613",
-   "time": "2026-12-18T18:03:16.191070+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71650",
-   "time": "2026-12-18T18:10:41.357578+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71612",
-   "time": "2026-12-18T18:10:52.698116+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71611",
-   "time": "2026-12-18T18:11:03.087893+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71648",
-   "time": "2026-12-18T18:11:13.087404+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71635",
-   "time": "2026-12-18T18:11:23.612425+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71607",
-   "time": "2026-12-18T18:11:34.794652+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71634",
-   "time": "2026-12-18T18:11:44.560602+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71606",
-   "time": "2026-12-18T18:11:55.884811+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71633",
-   "time": "2026-12-18T18:12:06.770991+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71604",
-   "time": "2026-12-18T18:12:16.690401+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71631",
    "time": "2026-12-18T18:20:39.957766+00:00"
@@ -7225,19 +7169,49 @@
   {
    "url": "https://www.mzamin.com/article/73838",
    "time": "2026-12-25T18:02:29.522129+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73796",
+   "time": "2026-12-25T18:10:44.779932+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73795",
+   "time": "2026-12-25T18:10:55.637922+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73832",
+   "time": "2026-12-25T18:11:06.727767+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73794",
+   "time": "2026-12-25T18:11:17.695918+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73586",
+   "time": "2026-12-25T18:11:28.504670+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73831",
+   "time": "2026-12-25T18:11:37.704680+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73793",
+   "time": "2026-12-25T18:11:50.187711+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73829",
+   "time": "2026-12-25T18:12:01.543400+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73792",
+   "time": "2026-12-25T18:12:12.320086+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73828",
+   "time": "2026-12-25T18:12:21.517478+00:00"
   }
  ],
  "titles": [
-  "দর্শনা-গেদে রুটে ট্রেন চলাচল বন্ধে ভারতকে চিঠি - MZamin",
-  "শুধু একজনের বিচারে ফ্যাসিবাদ বন্ধ হবে না, সহযোগীদেরও আইনের আওতায় আনা হবে: আইনমন্ত্রী - MZamin",
-  "ফরিদপুরে স্বস্তির সঙ্গে আছে শঙ্কাও - MZamin",
-  "করিমগঞ্জে মামলার সাক্ষী হওয়ায় কুপিয়ে জখম, চিকিৎসাধীন অবস্থায় মৃত্যু - MZamin",
-  "শুরুতে ধাক্কা খেলো ওয়ালটন - MZamin",
-  "অস্ট্রেলিয়ান লীগে অভিষেকে রিশাদের মুখোমুখি মোস্তাফিজ - MZamin",
-  "মুন্সীগঞ্জে ঘুষ নেয়ার সময় আটক রাজস্ব কর্মকর্তা - MZamin",
-  "কিংসের ওপর ফিফার নিষেধাজ্ঞা বেড়েই চলেছে - MZamin",
-  "আরিফকে ধরতে রাতভর তল্লাশি - MZamin",
-  "রিমান্ডে রায়হানের স্বীকারোক্তি বড় সাজ্জাদের নির্দেশে যুবদল নেতা মাসুদুল হত্যা - MZamin",
   "গোপালগঞ্জে পরীক্ষাকেন্দ্র ফেরত চেয়ে বিক্ষোভ - MZamin",
   "সাচনা-জামালগঞ্জ ফেরিঘাট সংস্কারে ইউএনও’র উদ্যোগ - MZamin",
   "কুষ্টিয়ায় অস্ত্র হাতে নিষিদ্ধ আওয়ামী লীগের ঝটিকা মিছিল - MZamin",
@@ -7527,7 +7501,17 @@
   "চৌগাছার ২২ কিলোমিটার সীমান্তে নজরদারি জোরদার - MZamin",
   "মৌলভীবাজার হোটেল শ্রমিক ইউনিয়নের সম্মেলন সম্পন্ন - MZamin",
   "কিংসের কষ্টার্জিত জয়, ছন্দে পুলিশ মোহামেডান - MZamin",
-  "পুঠিয়ায় আওয়ামী লীগের ২৫০ নেতাকর্মীর বিরুদ্ধে মামলা - MZamin"
+  "পুঠিয়ায় আওয়ামী লীগের ২৫০ নেতাকর্মীর বিরুদ্ধে মামলা - MZamin",
+  "রানা-তাসিবে স্বপ্ন, মুশফিকে ভরসা তালহার - MZamin",
+  "বালিকা প্রীতি বাস্কেটবলে জয়ী লাল দল - MZamin",
+  "জমি নিয়ে বিরোধে দুই পক্ষের সংঘর্ষ টেঁটাবিদ্ধসহ আহত ১৬ - MZamin",
+  "লোকজ খেলা ছড়িয়ে দিতে চায় সরকার: আমিনুল হক - MZamin",
+  "থার্ড টার্মিনালে উচ্ছ্বসিত যাত্রীরা - MZamin",
+  "তারেক রহমানের দেশে ফেরা দিবসে সিলেট জেলা বিএনপি’র র‌্যালি - MZamin",
+  "গৌরবের ওল্ড ট্রাফোর্ডে কেন পতনের সুর - MZamin",
+  "সুন্দরবনে ইঞ্জিনচালিত ট্রলারসহ ৫ জেলে আটক - MZamin",
+  "সেঞ্চুরিয়নের দুর্গে ইংল্যান্ডের পরীক্ষা, সিরিজ বাঁচাতে মরিয়া প্রোটিয়ারা - MZamin",
+  "খুলনায় অস্ত্র-গুলিসহ লবি বাহিনীর প্রধান গ্রেপ্তার - MZamin"
  ],
  "seeded": [
   "dailysangram",
