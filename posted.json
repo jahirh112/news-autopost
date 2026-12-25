@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/68328",
   "https://www.mzamin.com/article/69045",
   "https://www.mzamin.com/article/69044",
   "https://www.mzamin.com/article/69043",
@@ -2999,21 +2998,10 @@
   "https://www.mzamin.com/article/73527",
   "https://www.mzamin.com/article/73529",
   "https://www.mzamin.com/article/73531",
-  "https://www.mzamin.com/article/73530"
+  "https://www.mzamin.com/article/73530",
+  "https://www.mzamin.com/article/73532"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71329",
-   "time": "2026-12-18T10:01:40.950311+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/vmYpz9BUyjcdxN4m/",
-   "time": "2026-12-18T10:01:51.986959+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/TtWGPuvafuJpCv3Z/",
-   "time": "2026-12-18T10:02:05.895122+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71330",
    "time": "2026-12-18T10:10:49.967077+00:00"
@@ -7245,10 +7233,13 @@
   {
    "url": "https://www.mzamin.com/article/73530",
    "time": "2026-12-25T10:01:19.460527+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73532",
+   "time": "2026-12-25T10:10:40.018357+00:00"
   }
  ],
  "titles": [
-  "ঝুট ব্যবসার দ্বন্দ্বে গুলিতে ১ জন নিহতের পর বিএনপির দুই নেতার বিরুদ্ধে সাংগঠনিক ব্যবস্থা",
   "বাগাতিপাড়ায় জাতীয় ভিটামিন-এ প্লাস ক্যাম্পেইন অবহিতকরণ ও পরিকল্পনা সভা",
   "ঝিনাইদহ কলেজের সামনে মিলল ককটেল সদৃশ দুটি বস্তু উদ্ধার, উদ্ধার করল পুলিশ",
   "হাসিনাকে বাংলাদেশ সীমান্তে প্রবেশ আটকে দেয়ার খবর নাকচ করল ভারত - MZamin",
@@ -7547,7 +7538,8 @@
   "বার্সায় মেসির রেকর্ডে এক ব্রাজিলিয়ানের হুমকি - MZamin",
   "‘আমি চোটগ্রস্ত থাকতে চাই না’, পন্টিংয়ের সমালোচনার জবাবে কামিন্স - MZamin",
   "কঙ্গোয় ভয়াবহ বন্যায় নিহত অন্তত ১১৫, ক্ষতিগ্রস্ত ৫ হাজার ৬০০ পরিবার - MZamin",
-  "রিজওয়ানকে ছাড়িয়ে টি-টোয়েন্টিতে ইতিহাস গড়লেন ঈশান - MZamin"
+  "রিজওয়ানকে ছাড়িয়ে টি-টোয়েন্টিতে ইতিহাস গড়লেন ঈশান - MZamin",
+  "চীনে বিরল সাদা পান্ডা - MZamin"
  ],
  "seeded": [
   "dailysangram",
