@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69008",
   "https://www.mzamin.com/article/69007",
   "https://www.mzamin.com/article/68785",
   "https://www.mzamin.com/article/69006",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/73491",
   "https://www.mzamin.com/article/73493",
   "https://www.mzamin.com/article/73494",
-  "https://www.mzamin.com/article/73495"
+  "https://www.mzamin.com/article/73495",
+  "https://dailysangram.com/bangladesh/country-news/83eOcYHGQQCY/"
  ],
  "posts": [
   {
@@ -7197,10 +7197,13 @@
   {
    "url": "https://www.mzamin.com/article/73495",
    "time": "2026-12-25T04:20:32.710357+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/83eOcYHGQQCY/",
+   "time": "2026-12-25T04:40:45.326876+00:00"
   }
  ],
  "titles": [
-  "হাসপাতালে জিমি লাই, মুক্তির আহ্বান বৃটেনের - MZamin",
   "ভারত-আফগানিস্তানের ‘সন্ত্রাসী যোগসাজশ’, সামরিক পদক্ষেপের হুঁশিয়ারি পাকিস্তানের - MZamin",
   "রাস্তায় বালির বস্তা ফেলে অবরোধ, লাগানো হয়েছে কলাগাছ, চতুর্থ দিনেও বন্ধ দূরপাল্লার বাস - MZamin",
   "সামরিক বাহিনী কমান্ড ও স্টাফ কলেজের গ্র্যাজুয়েশন অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী",
@@ -7499,7 +7502,8 @@
   "চেয়ারম্যান পদে ৬৩৬৫, সাধারণ সদস্য পদে ৩৯৮৬৫ - MZamin",
   "প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর, রাষ্ট্রপতির ক্ষমতা কিছুটা বাড়বে - MZamin",
   "সান্তা ক্লজ কেন লাল-সাদা পোশাক পরেন - MZamin",
-  "কলকাতা থেকে বাংলাদেশে ফেরার পরিকল্পনা হাসিনার, প্রস্তুত বিকল্প পথও - MZamin"
+  "কলকাতা থেকে বাংলাদেশে ফেরার পরিকল্পনা হাসিনার, প্রস্তুত বিকল্প পথও - MZamin",
+  "সমরাস্ত্র কারখানা পরিদর্শন করলেন সেনাপ্রধান"
  ],
  "seeded": [
   "dailysangram",
