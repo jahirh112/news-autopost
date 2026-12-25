@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/Yp593lUHmLS3xUet/",
   "https://www.mzamin.com/article/68332",
   "https://dailysangram.com/bangladesh/accidents/mZtmNCt40iSv0eUM/",
   "https://www.mzamin.com/article/68763",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73518",
   "https://www.mzamin.com/article/73519",
   "https://dailysangram.com/bangladesh/country-news/HjqLllcawrvt/",
-  "https://www.mzamin.com/article/73520"
+  "https://www.mzamin.com/article/73520",
+  "https://www.mzamin.com/article/73521"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71320",
-   "time": "2026-12-18T08:10:43.049641+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/nE6A4OAjGCgp/",
    "time": "2026-12-18T08:17:39.726232+00:00"
@@ -7261,10 +7257,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/HjqLllcawrvt/",
    "time": "2026-12-25T07:41:12.543533+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73521",
+   "time": "2026-12-25T08:10:51.977773+00:00"
   }
  ],
  "titles": [
-  "হলিউডের বক্স অফিস আয় ১০০০ কোটি ডলার ছাড়াল - MZamin",
   "জামায়াত কি কিং মেকার - MZamin",
   "প্রথম সারির প্রার্থীদের বাদ, ঢাবিতে শিক্ষক নিয়োগের সুপারিশ পেলেন ছাত্রদল নেতা",
   "জ্যোতিদের ব্যর্থতার বৃত্ত, হোয়াইটওয়াশ বাংলাদেশ - MZamin",
@@ -7563,7 +7562,8 @@
   "‘রাজ্য’ সিনেমা নিয়ে শাকিব-পরিচালকের দ্বন্দ্বের গুঞ্জন - MZamin",
   "হাসিনার দেশে ফেরার ঘোষণায় বেনাপোলে এসে চট্টগ্রামের দুই ছাত্রলীগ নেতা আটক - MZamin",
   "যেভাবে বাংলাদেশে আসার প্রস্তুতি শুরু করছে ইংল্যান্ডের বার্মি-আর্মি - MZamin",
-  "গণরায়ের প্রতি সম্মান দেখিয়ে রাষ্ট্রীয় সংস্কার বাস্তবায়ন করতে হবে"
+  "গণরায়ের প্রতি সম্মান দেখিয়ে রাষ্ট্রীয় সংস্কার বাস্তবায়ন করতে হবে",
+  "দক্ষিণ কোরিয়ায় ব্যয়বহুল বিবাহ বিচ্ছেদ, সাবেক স্ত্রীকে দিতে হবে ৭০ কোটি ডলার - MZamin"
  ],
  "seeded": [
   "dailysangram",
