@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/PfnuvjWkf19y/",
-  "https://dailysangram.com/bangladesh/country-news/Ll3oxYp1XJDr/",
   "https://dailysangram.com/bangladesh/country-news/oheMZV4yAqo4/",
   "https://www.mzamin.com/article/69060",
   "https://www.mzamin.com/article/69062",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/aDlKXdrL78SezhZs/",
   "https://dailysangram.com/bangladesh/country-news/DwmvaQ4JpPi1aHhp/",
   "https://www.mzamin.com/article/73540",
-  "https://www.mzamin.com/article/73539"
+  "https://www.mzamin.com/article/73539",
+  "https://www.mzamin.com/article/73541",
+  "https://dailysangram.com/bangladesh/politics/Yk6tYkjx2sRWk7lH/"
  ],
  "posts": [
   {
@@ -7201,10 +7201,13 @@
   {
    "url": "https://www.mzamin.com/article/73540",
    "time": "2026-12-25T12:41:23.851045+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73541",
+   "time": "2026-12-25T12:50:38.805793+00:00"
   }
  ],
  "titles": [
-  "বিশ্ববিদ্যালয়গুলোকে মুক্তচিন্তা, মানবিকতা ও গবেষণার কেন্দ্র হতে হবে : রাষ্ট্রপতি",
   "জীবন্ত নরকে পরিণত হয়েছে ইউক্রেনের যে শহর - MZamin",
   "ভারতে বসে সন্ত্রাসীদের লেলিয়ে দেয়া ও গোপালগঞ্জের সহিংসতা ‘এক ধরনের মানবতাবিরোধী অপরাধ’: চিফ প্রসিকিউটর - MZamin",
   "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে স্প্রিং ২০২৭ থেকে পুনরায় ভর্তি শুরু",
@@ -7503,7 +7506,8 @@
   "তারাগঞ্জে দুই মাথা ও চার চোখবিশিষ্ট বাছুরের জন্ম, দেখতে মানুষের ভিড়",
   "বিমানবন্দরে সোয়াট মোতায়েন, রাখা হয়েছে প্রিজন ভ্যান - MZamin",
   "আন্তরিক লাইফ স্কুল ও ক্যাডেট মাদ্রাসায় প্যারেন্টস ডে, শতভাগ এ প্লাসপ্রাপ্তদের সংবর্ধনা",
-  "সাংবাদিক জ ই মামুন ফের ৩ দিনের রিমান্ডে - MZamin"
+  "সাংবাদিক জ ই মামুন ফের ৩ দিনের রিমান্ডে - MZamin",
+  "রেড ক্রিসেন্টে এজিএম স্থগিত ও চেয়ারম্যানের বিরুদ্ধে ব্যবস্থা নেয়ার দাবি - MZamin"
  ],
  "seeded": [
   "dailysangram",
