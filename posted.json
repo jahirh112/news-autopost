@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/yA25UGS17QvhmjtC/",
-  "https://www.mzamin.com/article/69078",
-  "https://www.mzamin.com/article/69079",
-  "https://dailysangram.com/bangladesh/national/py8W8qmSbsYk393X/",
-  "https://www.mzamin.com/article/69080",
   "https://dailysangram.com/bangladesh/politics/wLCQFd3nRq5t5CVp/",
   "https://www.mzamin.com/article/69081",
   "https://www.mzamin.com/article/69082",
@@ -2999,13 +2994,14 @@
   "https://dailysangram.com/bangladesh/politics/bLMWXHVJI2uqtYxD/",
   "https://dailysangram.com/economy/power-energy/HMKuhhIlzwmtjhX4/",
   "https://dailysangram.com/bangladesh/education-campus/okF7Bx4OICB6yWHW/",
-  "https://www.mzamin.com/article/73849"
+  "https://www.mzamin.com/article/73849",
+  "https://dailysangram.com/bangladesh/country-news/0FkNEMbYi5iEHRnB/",
+  "https://dailysangram.com/economy/agriculture/SRiUnj9iUBnmN0mc/",
+  "https://dailysangram.com/bangladesh/politics/BkpicIytTNBped6M/",
+  "https://dailysangram.com/bangladesh/capital/Jo19xFPwWj3hKNry/",
+  "https://dailysangram.com/bangladesh/capital/LUFG1yumvNzIkkju/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/markets/b7jFVP4fvXZji2EK/",
-   "time": "2026-12-18T16:20:43.833422+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/gvqRTqoUfCz2glbL/",
    "time": "2026-12-18T16:21:58.180683+00:00"
@@ -7217,11 +7213,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/okF7Bx4OICB6yWHW/",
    "time": "2026-12-25T16:10:52.324409+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/0FkNEMbYi5iEHRnB/",
+   "time": "2026-12-25T16:20:46.129552+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/agriculture/SRiUnj9iUBnmN0mc/",
+   "time": "2026-12-25T16:20:58.625655+00:00"
   }
  ],
  "titles": [
-  "সিলেট সীমান্তে ৪৬ লাখ টাকা মূল্যের চোরাই পণ্য জব্দ করেছে বিজিবি",
-  "টেকনাফে কোস্ট গার্ডের অভিযানে ৫১ ভুক্তভোগীকে উদ্ধার, আটক ১৯",
   "অপপ্রচারের প্রতিবাদ জানালেন খন্দকার মারুফ - MZamin",
   "খুদে উদ্ভাবকদের বিজ্ঞান মেলায় জুবাইদা রহমান - MZamin",
   "দৌলতদিয়ায় নদী শাসন প্রকল্পের অর্থ লোপাটের অভিযোগ - MZamin",
@@ -7519,7 +7521,9 @@
   "তারেক রহমানের স্বদেশ প্রত্যাবর্তনের বর্ষপূর্তিতে বিএনপির আনন্দ শোভাযাত্রা",
   "আনন্দনিকেতন ফাউন্ডেশনের প্রতিষ্ঠাবার্ষিকী উপলক্ষে মধুপুরে শিক্ষাসামগ্রী বিতরণ ও সাংস্কৃতিক আয়োজন - MZamin",
   "জ্বালানি তেলের কারচুপি রোধে সরকারের নতুন উদ্যোগ",
-  "নতুন পে-স্কেলে যুক্ত হচ্ছেন ৬ লাখ এমপিওভুক্ত শিক্ষক-কর্মচারী"
+  "নতুন পে-স্কেলে যুক্ত হচ্ছেন ৬ লাখ এমপিওভুক্ত শিক্ষক-কর্মচারী",
+  "আল্লাহ প্রদত্ত রিজিক ও পরিতৃপ্ত হৃদয়ই মুমিনের প্রকৃত সফলতা",
+  "রাজশাহী অঞ্চলে ধানের ন্যায্যমূল্য না পেয়ে কৃষকরা হতাশ"
  ],
  "seeded": [
   "dailysangram",
