@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/IHTzGjccIbHFtGVk/",
   "https://dailysangram.com/bangladesh/politics/eL1yV0bqiaydWmLk/",
   "https://www.mzamin.com/article/69084",
   "https://dailysangram.com/bangladesh/crime/VVlanWkx4YlR7ibm/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/capital/vbqosQd6dcgrB4BL/",
   "https://dailysangram.com/bangladesh/capital/26gi857YCLnAEBPK/",
   "https://dailysangram.com/bangladesh/politics/JlN8383Edgx6NOVp/",
-  "https://dailysangram.com/bangladesh/politics/tQdmjf3fGW24LmQt/"
+  "https://dailysangram.com/bangladesh/politics/tQdmjf3fGW24LmQt/",
+  "https://www.mzamin.com/article/73854"
  ],
  "posts": [
   {
@@ -7205,10 +7205,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/26gi857YCLnAEBPK/",
    "time": "2026-12-25T16:31:15.367087+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73854",
+   "time": "2026-12-25T17:40:46.554264+00:00"
   }
  ],
  "titles": [
-  "আরও এক দফা কমিয়ে নীতি সুদহার ৯ শতাংশ করল বাংলাদেশ ব্যাংক - MZamin",
   "খোকসায় চাঁদ মানব উন্নয়ন সংস্থার শীতবস্ত্র বিতরণ কার্যক্রমের উদ্বোধন",
   "ডিজিটাল লেনদেনে ফিরল ১০ ব্যাংক, গ্রাহকদের স্বস্তি",
   "পোশাকশ্রমিকদের বেতন দিতে বিশেষ ঋণ দেবে ব্যাংক",
@@ -7507,7 +7510,8 @@
   "রাজশাহী অঞ্চলে ধানের ন্যায্যমূল্য না পেয়ে কৃষকরা হতাশ",
   "শীতের ভরা মৌসুমেও সবজির দাম চড়া",
   "নাগরিক সংহতি পরিষদের আত্মপ্রকাশ",
-  "“কালেমা তাইয়্যেবা” প্রদর্শনের সরকারি নির্দেশনা থাকায় বেড়েছে মেটাল ও সাইনবোর্ড কারিগরদের ব্যস্ততা"
+  "“কালেমা তাইয়্যেবা” প্রদর্শনের সরকারি নির্দেশনা থাকায় বেড়েছে মেটাল ও সাইনবোর্ড কারিগরদের ব্যস্ততা",
+  "যে প্রত্যাবর্তনে বদলে গেল বাংলাদেশের রাজনৈতিক গতিপথ - MZamin"
  ],
  "seeded": [
   "dailysangram",
