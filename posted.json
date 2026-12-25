@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69007",
-  "https://www.mzamin.com/article/68785",
   "https://www.mzamin.com/article/69006",
   "https://www.mzamin.com/article/69004",
   "https://www.mzamin.com/article/69002",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73493",
   "https://www.mzamin.com/article/73494",
   "https://www.mzamin.com/article/73495",
-  "https://dailysangram.com/bangladesh/country-news/83eOcYHGQQCY/"
+  "https://dailysangram.com/bangladesh/country-news/83eOcYHGQQCY/",
+  "https://www.mzamin.com/article/73497",
+  "https://www.mzamin.com/article/73496"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71312",
-   "time": "2026-12-18T04:50:53.535075+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71313",
    "time": "2026-12-18T05:00:42.893521+00:00"
@@ -7201,11 +7197,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/83eOcYHGQQCY/",
    "time": "2026-12-25T04:40:45.326876+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73497",
+   "time": "2026-12-25T04:50:45.968736+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73496",
+   "time": "2026-12-25T04:51:05.059778+00:00"
   }
  ],
  "titles": [
-  "ভারত-আফগানিস্তানের ‘সন্ত্রাসী যোগসাজশ’, সামরিক পদক্ষেপের হুঁশিয়ারি পাকিস্তানের - MZamin",
-  "রাস্তায় বালির বস্তা ফেলে অবরোধ, লাগানো হয়েছে কলাগাছ, চতুর্থ দিনেও বন্ধ দূরপাল্লার বাস - MZamin",
   "সামরিক বাহিনী কমান্ড ও স্টাফ কলেজের গ্র্যাজুয়েশন অনুষ্ঠানে যোগ দিয়েছেন প্রধানমন্ত্রী",
   "রমজানে পণ্যের সরবরাহে কঠোর সিদ্ধান্ত",
   "পেরুতে ভয়াবহ ভূমিধসে নিহত অন্তত ২৩",
@@ -7503,7 +7505,9 @@
   "প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর, রাষ্ট্রপতির ক্ষমতা কিছুটা বাড়বে - MZamin",
   "সান্তা ক্লজ কেন লাল-সাদা পোশাক পরেন - MZamin",
   "কলকাতা থেকে বাংলাদেশে ফেরার পরিকল্পনা হাসিনার, প্রস্তুত বিকল্প পথও - MZamin",
-  "সমরাস্ত্র কারখানা পরিদর্শন করলেন সেনাপ্রধান"
+  "সমরাস্ত্র কারখানা পরিদর্শন করলেন সেনাপ্রধান",
+  "শ্রীপুরে রেললাইনে গাছের গুঁড়ি ফেলে নাশকতার চেষ্টা, বড় দুর্ঘটনা থেকে রক্ষা - MZamin",
+  "মালয়েশিয়ার সাবাহ রাজ্যকে নিজেদের দাবি করল ফিলিপাইন - MZamin"
  ],
  "seeded": [
   "dailysangram",
