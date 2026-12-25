@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/p2mOCvFsAMGJJqcy/",
-  "https://dailysangram.com/bangladesh/crime/vfUSLM4FaqQBMJPo/",
-  "https://dailysangram.com/bangladesh/accidents/5alqREUPKVA8hRpk/",
   "https://dailysangram.com/bangladesh/accidents/ytleq0fEvlNnPfvI/",
   "https://www.mzamin.com/article/68330",
   "https://dailysangram.com/bangladesh/capital/6RBxtKOdPzPa263K/",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/73513",
   "https://www.mzamin.com/article/73512",
   "https://www.mzamin.com/article/73514",
-  "https://www.mzamin.com/article/73515"
+  "https://www.mzamin.com/article/73515",
+  "https://dailysangram.com/bangladesh/country-news/I8ZcGjkrOyE1/",
+  "https://www.mzamin.com/article/73517",
+  "https://www.mzamin.com/article/73516"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/markets/74zBu2PvtADQ/",
-   "time": "2026-12-18T07:00:52.699172+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71318",
    "time": "2026-12-18T07:50:43.403655+00:00"
@@ -7257,12 +7253,21 @@
   {
    "url": "https://www.mzamin.com/article/73515",
    "time": "2026-12-25T06:50:40.043542+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/I8ZcGjkrOyE1/",
+   "time": "2026-12-25T07:00:52.492505+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73517",
+   "time": "2026-12-25T07:01:03.907708+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73516",
+   "time": "2026-12-25T07:01:15.401967+00:00"
   }
  ],
  "titles": [
-  "গোপালগঞ্জের ১১ কলেজের পরীক্ষা কেন্দ্র খুলনায় নির্ধারণ - MZamin",
-  "জাবির জুলাই স্মৃতিস্তম্ভ ‘অদম্য ২৪’ এ অগ্নিসংযোগ - MZamin",
-  "পদ্মা সেতু দিয়ে মোংলা বন্দরের আমদানী-রফতানী পণ্যবাহী পরিবহন বন্ধ",
   "‘বিদ্বেষমূলক অপরাধের’ তদন্ত দাবি মুসলিম সংগঠনের - MZamin",
   "আচরণবিধি ভাঙলেই কঠোর ব্যবস্থা, হুঁশিয়ারি ডিসি-এসপির",
   "হলিউডের বক্স অফিস আয় ১০০০ কোটি ডলার ছাড়াল - MZamin",
@@ -7559,7 +7564,10 @@
   "গোপালগঞ্জে দিয়ে ১১ জেলার যান চলাচল শুরু - MZamin",
   "তারেক রহমানের ঐতিহাসিক স্বদেশ প্রত্যাবর্তন দিবস আজ - MZamin",
   "যেকোনো নৈরাজ্যকর পরিস্থিতি সৃষ্টি করতে চাইলে কঠোর হাতে দমন - MZamin",
-  "চুয়াডাঙ্গায় তিন স্থানে ককটেল বিস্ফোরণ, ছাত্রলীগ নেতার বাড়িতে আগুন - MZamin"
+  "চুয়াডাঙ্গায় তিন স্থানে ককটেল বিস্ফোরণ, ছাত্রলীগ নেতার বাড়িতে আগুন - MZamin",
+  "রেললাইনে গাছ ফেলে হাওড় এক্সপ্রেস উল্টে দেওয়ার চেষ্টা!",
+  "‘রাজ্য’ সিনেমা নিয়ে শাকিব-পরিচালকের দ্বন্দ্বের গুঞ্জন - MZamin",
+  "হাসিনার দেশে ফেরার ঘোষণায় বেনাপোলে এসে চট্টগ্রামের দুই ছাত্রলীগ নেতা আটক - MZamin"
  ],
  "seeded": [
   "dailysangram",
