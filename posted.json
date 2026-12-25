@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69064",
   "https://www.mzamin.com/article/69067",
   "https://www.mzamin.com/article/69068",
   "https://dailysangram.com/international/YvId3gz7waeR/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/73543",
   "https://www.mzamin.com/article/73542",
   "https://dailysangram.com/bangladesh/country-news/73xGoUAPqy4gCQr9/",
-  "https://dailysangram.com/bangladesh/politics/1Z7WtijdfVhoQ0dC/"
+  "https://dailysangram.com/bangladesh/politics/1Z7WtijdfVhoQ0dC/",
+  "https://www.mzamin.com/article/73544"
  ],
  "posts": [
   {
@@ -7197,10 +7197,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/73xGoUAPqy4gCQr9/",
    "time": "2026-12-25T13:30:45.547559+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73544",
+   "time": "2026-12-25T13:50:43.676824+00:00"
   }
  ],
  "titles": [
-  "কুমারখালীর মুন্নির মেডিকেলে ভর্তির সাফল্যে তাঁর বাসায় গিয়ে শুভেচ্ছা জানালেন এমপি আফজাল",
   "টিম বাসে গম্ভীরের গোপন ভিডিও ধারণ - MZamin",
   "এশিয়ায় আসছে বিশ্বচ্যাম্পিয়ন আর্জেন্টিনা,  যেখানে খেলবে প্রীতি ম্যাচ - MZamin",
   "নকলায় চেয়ারম্যান পদে মনোনয়ন জমা দিলেন সাংবাদিক রেজাউল হাসান সাফিত, চাইলেন ইউনিয়নবাসীর দোয়া",
@@ -7499,7 +7502,8 @@
   "ঝিনাইদহে অসহায়কে নিজ হাতে খাবার খাওয়ালেন ডিসি, বিতরণ করলেন কম্বল",
   "দাউদকান্দিতে দ্বিতীয় রাউন্ডের ভিটামিন ‘এ’ ক্যাম্পেইনের প্রস্তুতি সভা অনুষ্ঠিত - MZamin",
   "দাউদকান্দিতে বই উৎসব - MZamin",
-  "ঝিনাইদহ ফিটনেস ক্লাবের বর্ণাঢ্য র‍্যালি অনুষ্ঠিত"
+  "ঝিনাইদহ ফিটনেস ক্লাবের বর্ণাঢ্য র‍্যালি অনুষ্ঠিত",
+  "যোগ্য পিতা-মাতার যোগ্য সন্তান তারেক রহমান দেশে ফিরে গণতন্ত্র প্রতিষ্ঠা করেছেন: হুইপ দুলু - MZamin"
  ],
  "seeded": [
   "dailysangram",
