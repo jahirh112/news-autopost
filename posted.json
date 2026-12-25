@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69053",
-  "https://www.mzamin.com/article/69054",
   "https://www.mzamin.com/article/69055",
   "https://www.mzamin.com/article/69056",
   "https://dailysangram.com/bangladesh/country-news/4sQWbHPOWrct/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/national/F0ktJ1hwZKvOt5B8/",
   "https://www.mzamin.com/article/73536",
   "https://www.mzamin.com/article/73537",
-  "https://dailysangram.com/bangladesh/national/iWnnJ5dNK4KTjOfA/"
+  "https://dailysangram.com/bangladesh/national/iWnnJ5dNK4KTjOfA/",
+  "https://dailysangram.com/bangladesh/education-campus/5dM3LQuz1uNUmCTF/",
+  "https://dailysangram.com/bangladesh/politics/n0TyHC0i911BiYq4/"
  ],
  "posts": [
   {
@@ -7217,10 +7217,13 @@
   {
    "url": "https://www.mzamin.com/article/73537",
    "time": "2026-12-25T11:20:37.209169+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/5dM3LQuz1uNUmCTF/",
+   "time": "2026-12-25T11:50:42.825680+00:00"
   }
  ],
  "titles": [
-  "বড়দিন ঘিরে গাজীপুরে পটকা-আতশবাজি ও ফানুস ওড়ানো নিষিদ্ধ",
   "পাঁচ বছরের জাতীয় ক্রীড়া পুরস্কার পাচ্ছেন ৩১ জন, অনুষ্ঠান ২৬ ডিসেম্বর - MZamin",
   "কুড়িগ্রামের ফুলবাড়ী ও কচাকাটায় ৫৪২ পিস ইয়াবা মোটরসাইকেলসহ গ্রেফতার ৪",
   "মহেশপুরে গৃহবধূর রহস্যজনক মৃত্যুর শোক সইতে না পেরে প্রাণ গেল দাদার",
@@ -7519,7 +7522,8 @@
   "চাকরিচ্যুত সাংবাদিকদের পুনর্বহাল দাবি ডিইউজের",
   "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদানের প্রস্তুতি পরিদর্শন করলেন শিক্ষামন্ত্রী",
   "বাংলাদেশের বিরুদ্ধে অঘোষিত যুদ্ধ পরিচালনা করছে ভারত: মাহমুদুর রহমান",
-  "ঢাকার পিপি এরশাদ আলমকে আইন মন্ত্রণালয়ের শোকজ - MZamin"
+  "ঢাকার পিপি এরশাদ আলমকে আইন মন্ত্রণালয়ের শোকজ - MZamin",
+  "স্বাধীনতার ইতিহাসে তাঁর অবদান চিরস্মরণীয় হয়ে থাকবে: ড. আমানুল্লাহ"
  ],
  "seeded": [
   "dailysangram",
