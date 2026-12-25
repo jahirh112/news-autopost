@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/739JyvD7vna1jrOs/",
   "https://dailysangram.com/bangladesh/crime/pA0be1kfJ2r6iscu/",
   "https://www.mzamin.com/article/68765",
   "https://dailysangram.com/bangladesh/crime/jN2v6KkIs46NAKip/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/nm5x2micrkDP/",
   "https://dailysangram.com/bangladesh/country-news/d2X4l96tJspG/",
   "https://www.mzamin.com/article/73510",
-  "https://www.mzamin.com/article/73509"
+  "https://www.mzamin.com/article/73509",
+  "https://www.mzamin.com/article/73511"
  ],
  "posts": [
   {
@@ -7241,10 +7241,13 @@
   {
    "url": "https://www.mzamin.com/article/73509",
    "time": "2026-12-25T06:10:58.260224+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73511",
+   "time": "2026-12-25T06:20:39.068835+00:00"
   }
  ],
  "titles": [
-  "বিশ্ববিদ্যালয়ভিত্তিক উদ্যোক্তা উন্নয়ন কার্যক্রমকে আরও টেকসই করার তাগিদ - MZamin",
   "সাইবার হামলা: হারানো ১০ লাখ টাকা ফিরে পেলেন শফিকুল আলম - MZamin",
   "জাতীয় নিরাপত্তার প্রশ্নে কোনো আপস নয় : প্রধানমন্ত্রী - MZamin",
   "ইরান যুদ্ধ নিয়ে সাক্ষ্য দিতে মার্কিন সিনেটে তলব পেন্টাগন প্রধানকে - MZamin",
@@ -7543,7 +7546,8 @@
   "খুলনা মহানগরী শ্রমিক কল্যাণ ফেডারেশনের সভাপতি ফারাজী, সাধারণ সম্পাদক মাহফুজ",
   "গঙ্গার পানিবণ্টন চুক্তির ত্রিশ সালা মেয়াদ শেষ",
   "বিমানবন্দরে আটকে দেয়া হলো চিত্রনায়িকা নুসরাত ফারিয়াকে - MZamin",
-  "আ স ম আবদুর রবের জানাজা কাল, অংশ নেবেন প্রধানমন্ত্রী - MZamin"
+  "আ স ম আবদুর রবের জানাজা কাল, অংশ নেবেন প্রধানমন্ত্রী - MZamin",
+  "গোপালগঞ্জে দিয়ে ১১ জেলার যান চলাচল শুরু - MZamin"
  ],
  "seeded": [
   "dailysangram",
