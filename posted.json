@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69045",
-  "https://www.mzamin.com/article/69044",
-  "https://www.mzamin.com/article/69043",
   "https://dailysangram.com/bangladesh/jobs/T5DKNnqSe9WFMhBh/",
   "https://www.mzamin.com/article/69042",
   "https://www.mzamin.com/article/69041",
@@ -2999,25 +2996,12 @@
   "https://www.mzamin.com/article/73529",
   "https://www.mzamin.com/article/73531",
   "https://www.mzamin.com/article/73530",
-  "https://www.mzamin.com/article/73532"
+  "https://www.mzamin.com/article/73532",
+  "https://dailysangram.com/bangladesh/country-news/h9t2UDuleB4Fh2ln/",
+  "https://www.mzamin.com/article/73533",
+  "https://dailysangram.com/bangladesh/education-campus/HARlgp7trij9ZfAI/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71330",
-   "time": "2026-12-18T10:10:49.967077+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71331",
-   "time": "2026-12-18T10:11:01.904995+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71333",
-   "time": "2026-12-18T10:20:46.293387+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71332",
-   "time": "2026-12-18T10:20:56.399515+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/HJYaQZTYeMIzUV5I/",
    "time": "2026-12-18T10:31:03.673364+00:00"
@@ -7237,12 +7221,21 @@
   {
    "url": "https://www.mzamin.com/article/73532",
    "time": "2026-12-25T10:10:40.018357+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/h9t2UDuleB4Fh2ln/",
+   "time": "2026-12-25T10:20:44.672283+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73533",
+   "time": "2026-12-25T10:20:55.367281+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/HARlgp7trij9ZfAI/",
+   "time": "2026-12-25T10:21:05.516184+00:00"
   }
  ],
  "titles": [
-  "বাগাতিপাড়ায় জাতীয় ভিটামিন-এ প্লাস ক্যাম্পেইন অবহিতকরণ ও পরিকল্পনা সভা",
-  "ঝিনাইদহ কলেজের সামনে মিলল ককটেল সদৃশ দুটি বস্তু উদ্ধার, উদ্ধার করল পুলিশ",
-  "হাসিনাকে বাংলাদেশ সীমান্তে প্রবেশ আটকে দেয়ার খবর নাকচ করল ভারত - MZamin",
   "ঋণ পরিশোধে ব্যর্থ, নিলামে অনন্ত-বর্ষা’র জমি-কারখানা - MZamin",
   "ঢাকায় ই-রিকশার ভাড়া নির্ধারণ করল সরকার - MZamin",
   "জাজিরায় ট্রাকে করে বালু ফেলে শরীয়তপুর-ঢাকা মহাসড়ক অবরোধ - MZamin",
@@ -7539,7 +7532,10 @@
   "‘আমি চোটগ্রস্ত থাকতে চাই না’, পন্টিংয়ের সমালোচনার জবাবে কামিন্স - MZamin",
   "কঙ্গোয় ভয়াবহ বন্যায় নিহত অন্তত ১১৫, ক্ষতিগ্রস্ত ৫ হাজার ৬০০ পরিবার - MZamin",
   "রিজওয়ানকে ছাড়িয়ে টি-টোয়েন্টিতে ইতিহাস গড়লেন ঈশান - MZamin",
-  "চীনে বিরল সাদা পান্ডা - MZamin"
+  "চীনে বিরল সাদা পান্ডা - MZamin",
+  "শিবচরে মৃত ভিক্ষুকের ঘরে বস্তাভর্তি টাকা, মিলল ৮৪টি নতুন শাড়ি",
+  "২০২৭ এর মার্চে বাংলাদেশে আসতে পারে ভারতীয় দল - MZamin",
+  "বিআইইউর নতুন প্রক্টর বডি গঠন, প্রধান ড. আব্দুল মান্নান"
  ],
  "seeded": [
   "dailysangram",
