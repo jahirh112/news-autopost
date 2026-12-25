@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69018",
   "https://www.mzamin.com/article/68786",
   "https://www.mzamin.com/article/69015",
   "https://www.mzamin.com/article/69014",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73217",
   "https://www.mzamin.com/article/73482",
   "https://www.mzamin.com/article/73487",
-  "https://www.mzamin.com/article/73486"
+  "https://www.mzamin.com/article/73486",
+  "https://www.mzamin.com/article/73488"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71305",
-   "time": "2026-12-18T03:10:33.160695+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71306",
    "time": "2026-12-18T03:20:31.531494+00:00"
@@ -7197,10 +7193,13 @@
   {
    "url": "https://www.mzamin.com/article/73486",
    "time": "2026-12-25T03:01:01.604112+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73488",
+   "time": "2026-12-25T03:10:44.497929+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন? - MZamin",
   "১০ জানুয়ারি সাধারণ ছুটি ঘোষণা করে প্রজ্ঞাপন",
   "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ - MZamin",
   "সংসদের আসনের অনুপাতে উচ্চকক্ষ, নাম হবে সিনেট - MZamin",
@@ -7499,7 +7498,8 @@
   "নতুন বইয়ের গন্ধে মাতোয়ারা দেশ - MZamin",
   "ইতিহাসের পতাকা থেকে রাজনীতির সংকুল পথ - MZamin",
   "জামায়াত-শিবির সমর্থক সন্দেহে গোপালগঞ্জে ইমামকে কুপিয়ে আহতের অভিযোগ - MZamin",
-  "ইউরোপের শ্রমবাজারে নতুন বাস্তবতা, চ্যালেঞ্জে বাংলাদেশি কর্মীরা - MZamin"
+  "ইউরোপের শ্রমবাজারে নতুন বাস্তবতা, চ্যালেঞ্জে বাংলাদেশি কর্মীরা - MZamin",
+  "হাসিনার প্রত্যাবর্তন, নাকি নিয়তির পরিহাস? - MZamin"
  ],
  "seeded": [
   "dailysangram",
