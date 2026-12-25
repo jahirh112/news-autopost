@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69016",
-  "https://www.mzamin.com/article/69019",
   "https://www.mzamin.com/article/69018",
   "https://www.mzamin.com/article/68786",
   "https://www.mzamin.com/article/69015",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73483",
   "https://www.mzamin.com/article/73481",
   "https://www.mzamin.com/article/73217",
-  "https://www.mzamin.com/article/73482"
+  "https://www.mzamin.com/article/73482",
+  "https://www.mzamin.com/article/73487",
+  "https://www.mzamin.com/article/73486"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71304",
-   "time": "2026-12-18T02:50:36.176199+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71305",
    "time": "2026-12-18T03:10:33.160695+00:00"
@@ -7193,11 +7189,17 @@
   {
    "url": "https://www.mzamin.com/article/73481",
    "time": "2026-12-24T18:31:54.993574+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73487",
+   "time": "2026-12-25T03:00:51.306314+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73486",
+   "time": "2026-12-25T03:01:01.604112+00:00"
   }
  ],
  "titles": [
-  "সিলেটে মন্ত্রী আরিফুল হকের বাসার সামনে ককটেল বিস্ফোরণ - MZamin",
-  "৩১ ডিসেম্বর শেষ হচ্ছে বিশেষ ‘মেতিয়ে আঁ তঁসিওঁ’ সুবিধা, এরপর কী হবে বাংলাদেশি শ্রমিকদের? - MZamin",
   "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন? - MZamin",
   "১০ জানুয়ারি সাধারণ ছুটি ঘোষণা করে প্রজ্ঞাপন",
   "দিল্লি-হাসিনা: প্রতিহিংসার আগুনে পুড়ছে বাংলাদেশ - MZamin",
@@ -7495,7 +7497,9 @@
   "সারা দেশে হাই অ্যালার্ট - MZamin",
   "ইতিহাসের সাহসী কণ্ঠস্বরের বিদায় - MZamin",
   "নতুন বইয়ের গন্ধে মাতোয়ারা দেশ - MZamin",
-  "ইতিহাসের পতাকা থেকে রাজনীতির সংকুল পথ - MZamin"
+  "ইতিহাসের পতাকা থেকে রাজনীতির সংকুল পথ - MZamin",
+  "জামায়াত-শিবির সমর্থক সন্দেহে গোপালগঞ্জে ইমামকে কুপিয়ে আহতের অভিযোগ - MZamin",
+  "ইউরোপের শ্রমবাজারে নতুন বাস্তবতা, চ্যালেঞ্জে বাংলাদেশি কর্মীরা - MZamin"
  ],
  "seeded": [
   "dailysangram",
