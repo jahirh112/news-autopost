@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69354",
-  "https://www.mzamin.com/article/69344",
-  "https://www.mzamin.com/article/69342",
-  "https://www.mzamin.com/article/69340",
-  "https://www.mzamin.com/article/69339",
   "https://www.mzamin.com/article/69336",
   "https://www.mzamin.com/article/69364",
   "https://www.mzamin.com/article/69113",
@@ -2999,13 +2994,14 @@
   "https://dailysangram.com/bangladesh/country-news/4S3NfqMViX0L/",
   "https://www.mzamin.com/article/73870",
   "https://www.mzamin.com/article/73871",
-  "https://www.mzamin.com/article/73872"
+  "https://www.mzamin.com/article/73872",
+  "https://www.mzamin.com/article/73877",
+  "https://www.mzamin.com/article/73874",
+  "https://www.mzamin.com/article/73873",
+  "https://www.mzamin.com/article/73876",
+  "https://www.mzamin.com/article/73875"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71667",
-   "time": "2026-12-19T05:20:40.893036+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71668",
    "time": "2026-12-19T05:40:42.626779+00:00"
@@ -7213,13 +7209,25 @@
   {
    "url": "https://www.mzamin.com/article/73872",
    "time": "2026-12-26T05:10:40.580145+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73877",
+   "time": "2026-12-26T05:30:50.316381+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73874",
+   "time": "2026-12-26T05:30:59.587235+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73873",
+   "time": "2026-12-26T05:31:10.372071+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73876",
+   "time": "2026-12-26T05:31:20.429150+00:00"
   }
  ],
  "titles": [
-  "চার ফুট বরফে চাপা কাশ্মীরের সোনমার্গ, বাড়ি-দোকানে যেতে বরফের ভিতর দিয়ে সুড়ঙ্গ করছেন স্থানীয়রা - MZamin",
-  "ফেনীতে মধ্যরাতে ছাত্রলীগের ব্যানারে মশাল মিছিল - MZamin",
-  "ইউপি নির্বাচন: প্রথম ধাপে মনোনয়নপত্র জমার শেষ দিন আজ",
-  "যানবাহনকে বিক্ষোভের হাতিয়ার হিসেবে ব্যবহার করা উচিত নয় - MZamin",
   "বাংলাদেশে তুরস্কের নতুন রাষ্ট্রদূত হচ্ছেন এনগিন আরিকান - MZamin",
   "​দেশে ভূমিকম্প অনুভূত - MZamin",
   "মধ্যরাতে টঙ্গীতে ছিন্নমূল মানুষের পাশে মেয়রপ্রার্থী ড. হাফিজুর রহমান",
@@ -7515,7 +7523,11 @@
   "ঢাবির ব্যবসায় শিক্ষা ইউনিটের ভর্তি পরীক্ষা আজ",
   "খুলনায় হত্যা মামলায় ‘বি কোম্পানির’ দুই সদস্য গ্রেপ্তার",
   "কেরানীগঞ্জ কেন্দ্রীয় কারাগারে অসুস্থ হয়ে হাজতির মৃত্যু - MZamin",
-  "ভাঙ্গায় বিএনপি কার্যালয়ে ভাঙচুর, অগ্নিসংযোগ, ২১ জেলায় যান চলাচল বন্ধ - MZamin"
+  "ভাঙ্গায় বিএনপি কার্যালয়ে ভাঙচুর, অগ্নিসংযোগ, ২১ জেলায় যান চলাচল বন্ধ - MZamin",
+  "কুয়েতে মার্কিন ঘাঁটিতে হামলার দায় স্বীকার ইরাকি গোষ্ঠীর - MZamin",
+  "কিউবার উপকূলে মার্কিন যুদ্ধজাহাজ, সামরিক হামলার আশঙ্কায় বাড়ছে উদ্বেগ - MZamin",
+  "ইয়েমেনের বন্দরে জ্বালানি খালাসের সময় জাহাজে বিমান হামলা - MZamin",
+  "মুক্তি পেল কুসুম শিকদারের ‘হাওয়ায় আনন্দ’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
