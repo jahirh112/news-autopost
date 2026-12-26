@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69413",
-  "https://www.mzamin.com/article/69412",
   "https://www.mzamin.com/article/69411",
   "https://www.mzamin.com/article/69414",
   "https://www.mzamin.com/article/69416",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/73912",
   "https://www.mzamin.com/article/73915",
   "https://www.mzamin.com/article/73916",
-  "https://www.mzamin.com/article/73914"
+  "https://www.mzamin.com/article/73914",
+  "https://dailysangram.com/bangladesh/national/pG8mj3MPlg2awvQQ/",
+  "https://www.mzamin.com/article/73917"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/9ktjO4cSAABUqtpu/",
-   "time": "2026-12-19T12:00:49.453144+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/FVsCHyy0eWA61cSD/",
-   "time": "2026-12-19T12:00:59.770722+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/crA7fIeavyqy9MTt/",
    "time": "2026-12-19T12:20:46.889052+00:00"
@@ -7201,11 +7193,17 @@
   {
    "url": "https://www.mzamin.com/article/73914",
    "time": "2026-12-26T11:51:12.302358+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/pG8mj3MPlg2awvQQ/",
+   "time": "2026-12-26T12:00:57.185235+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73917",
+   "time": "2026-12-26T12:01:08.126884+00:00"
   }
  ],
  "titles": [
-  "ইংল্যান্ড সিরিজের বাকি দুই টেস্টেও নেই এনগিডি - MZamin",
-  "এমএফএস ব্যবহারে গ্রামীণ পরিবারের আয় বাড়ে বছরে লাখ টাকা",
   "সামাজিক যোগাযোগমাধ্যমে মতপ্রকাশের স্বাধীনতার নামে অনেক ক্ষেত্রে শালীনতা বজায় রাখা হচ্ছে না - MZamin",
   "কুমারখালীতে এক্সপ্লোরার্স ক্লাবের রচনা প্রতিযোগিতার পুরস্কার বিতরণ",
   "খুলনায় বিনামূল্যে পাঠ্যপুস্তক বিতরণ উৎসব",
@@ -7503,7 +7501,9 @@
   "‘ইমরান খানের বিরুদ্ধে মামলাগুলোই ভুয়া’, বললেন ওয়াসিম আকরাম - MZamin",
   "ট্রেনিং ক্যাম্পে নির্যাতনে সেনার মৃত্যু, ব্যর্থতা স্বীকার করলেন জাপানের প্রতিরক্ষামন্ত্রী - MZamin",
   "ওষুধের মান নিশ্চিতে তদারকি জোরদারের আহ্বান - MZamin",
-  "শিক্ষকদের ন্যায্য দাবি পূরণে সরকার আন্তরিক: রিজভী - MZamin"
+  "শিক্ষকদের ন্যায্য দাবি পূরণে সরকার আন্তরিক: রিজভী - MZamin",
+  "ন্যায্য দাবিতে আর রাজপথে নামতে হবে না: শিক্ষামন্ত্রী",
+  "রোভার স্কাউটদের সৎ নাগরিক হিসেবে গড়ে ওঠার আহ্বান প্রেসিডেন্টের - MZamin"
  ],
  "seeded": [
   "dailysangram",
