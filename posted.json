@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69406",
-  "https://www.mzamin.com/article/69405",
   "https://www.mzamin.com/article/69407",
   "https://www.mzamin.com/article/69408",
   "https://www.mzamin.com/article/69409",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/73908",
   "https://dailysangram.com/bangladesh/politics/RNVAVLbDoVerYRB7/",
   "https://dailysangram.com/bangladesh/education-campus/v74Xe9GUpJ5AN3hy/",
-  "https://dailysangram.com/bangladesh/politics/R7Ik4XX82nMlVXR8/"
+  "https://dailysangram.com/bangladesh/politics/R7Ik4XX82nMlVXR8/",
+  "https://www.mzamin.com/article/73909",
+  "https://www.mzamin.com/article/73910"
  ],
  "posts": [
   {
@@ -7189,11 +7189,17 @@
   {
    "url": "https://www.mzamin.com/article/73908",
    "time": "2026-12-26T11:11:45.372901+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73909",
+   "time": "2026-12-26T11:20:40.339331+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73910",
+   "time": "2026-12-26T11:20:50.476721+00:00"
   }
  ],
  "titles": [
-  "বক্সিং ডে টেস্ট শেষ রেনশর, কামিন্স-হ্যাজেলউডদের নিয়ে স্বস্তি - MZamin",
-  "কুড়িগ্রামে \"দৈনিক ইত্তেফাকের\" প্রতিষ্ঠাবার্ষিকী পালিত",
   "নতুন বইয়ের ঘ্রাণে মুখর তানযীমুল উম্মাহ আলিম মাদ্রাসা, শতভাগ পাসের ধারাবাহিক সাফল্য",
   "আদর্শ মানুষ গড়ার প্রত্যয়ে এগিয়ে চলছে ইন্টারন্যাশনাল পিস স্কুল",
   "বাগাতিপাড়ায় ২৮ হাজার ২১৫ জন শিক্ষার্থী পেল নতুন বই",
@@ -7491,7 +7497,9 @@
   "গাজীপুরে জামায়াত নেতার বাসায় ৪০-৫০ জনের দল নিয়ে হামলা, ৫ লাখ টাকা চাঁদা দাবির অভিযোগ",
   "স্ত্রীর সম্পদ রক্ষায় এবার নিজের জীবনের নিরাপত্তা চাইলেন সাময়িক বরখাস্ত বিচারক",
   "গজারিয়ায় মুন্সীগঞ্জ স্কলারস ফাউন্ডেশনের বৃত্তি পরিক্ষা অনুষ্ঠিত",
-  "এলপিজির দাম বৃদ্ধি: দায় কার, বাস্তবতা কী? - MZamin"
+  "এলপিজির দাম বৃদ্ধি: দায় কার, বাস্তবতা কী? - MZamin",
+  "নাইজার সীমান্তে বোকো হারামের হামলায় চাদের ৫৬ সেনা নিহত - MZamin",
+  "প্রায় পরিত্যক্ত অবস্থা থেকে থার্ড টার্মিনাল উদ্বোধন করা হয়েছে-বিমান মন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
