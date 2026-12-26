@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/",
-  "https://dailysangram.com/bangladesh/crime/dmNCo2iOACfOzTTb/",
-  "https://www.mzamin.com/article/69437",
-  "https://www.mzamin.com/article/69436",
-  "https://dailysangram.com/bangladesh/national/J5L7vTjeJ7OK6sct/",
   "https://www.mzamin.com/article/69438",
   "https://dailysangram.com/bangladesh/national/LUqCqryJnZcCCGCZ/",
   "https://www.mzamin.com/article/69440",
@@ -2999,17 +2994,14 @@
   "https://www.mzamin.com/article/74180",
   "https://www.mzamin.com/article/74179",
   "https://dailysangram.com/bangladesh/national/mxIFejAXByHFYkOx/",
-  "https://dailysangram.com/bangladesh/capital/HIgUe5JcqkHkZ6pm/"
+  "https://dailysangram.com/bangladesh/capital/HIgUe5JcqkHkZ6pm/",
+  "https://dailysangram.com/bangladesh/country-news/0o2igwxnPB2CtBg8/",
+  "https://dailysangram.com/bangladesh/capital/R3dlDdkegIOJyPBH/",
+  "https://dailysangram.com/bangladesh/capital/qET5to7a2hpMzOAK/",
+  "https://dailysangram.com/bangladesh/politics/4sg1CzynoAmoy1Le/",
+  "https://dailysangram.com/bangladesh/capital/7XG3MXu1y4O1stwQ/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/ekmDXnMgi2PnsMpg/",
-   "time": "2026-12-19T16:30:50.606137+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/ERCJzHcuWp2yipM1/",
-   "time": "2026-12-19T16:31:06.406946+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/HKzkkeNlwHIX4dGC/",
    "time": "2026-12-19T16:40:47.353459+00:00"
@@ -7197,12 +7189,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/HIgUe5JcqkHkZ6pm/",
    "time": "2026-12-26T16:21:35.943017+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/0o2igwxnPB2CtBg8/",
+   "time": "2026-12-26T16:31:01.203521+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/R3dlDdkegIOJyPBH/",
+   "time": "2026-12-26T16:31:12.800427+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/qET5to7a2hpMzOAK/",
+   "time": "2026-12-26T16:31:23.819698+00:00"
   }
  ],
  "titles": [
-  "প্রধানমন্ত্রীর বাসভবন এলাকা থেকে ‘ভুয়া পুলিশ’ আটক - MZamin",
-  "রমজানের আগে আরও ৪০ থেকে ৬০ লাখ পরিবার পাবে ফ্যামিলি কার্ড - MZamin",
-  "আ স ম আবদুর রব আর নেই - MZamin",
   "সময়মতো বই পৌঁছানোয় শিক্ষার্থীদের মধ্যে ফিরেছে স্বস্তি: গাসিক প্রশাসক শওকত হোসেন",
   "পশ্চিমবঙ্গে সিঙ্গুরে টাটাদের ছেড়ে যাওয়া জমিতেই তৈরি হবে গাড়ি কারখানা - MZamin",
   "গোবিন্দগঞ্জে মহাসড়ক অবরোধ করে আ’লীগের ককটেল বিস্ফোরণ, ৩০০ জনের বিরুদ্ধে মামলা, গ্রেপ্তার ৩",
@@ -7499,7 +7500,10 @@
   "আইপিওর ৫০ শতাংশ দিয়ে ঋণ পরিশোধের সুযোগ, খেলাপি ঋণে নিষেধাজ্ঞা - MZamin",
   "বিএবির নতুন চেয়ারম্যান ইউসিবির শরিফ জহির - MZamin",
   "৩১ ক্রীড়া ব্যক্তিত্বকে সম্মাননা দিলেন প্রধানমন্ত্রী",
-  "দেশে এক কোটি শিশু পর্যাপ্ত পুষ্টিকর খাবারের অভাবে ভুগছে"
+  "দেশে এক কোটি শিশু পর্যাপ্ত পুষ্টিকর খাবারের অভাবে ভুগছে",
+  "সীমান্তজুড়ে বিশেষ সতর্কতা",
+  "রাষ্ট্রীয় মর্যাদায় আ স ম আবদুর রবকে শেষ শ্রদ্ধা",
+  "শেখ হাসিনা কিভাবে ফিরছেন তা স্পষ্ট নয়"
  ],
  "seeded": [
   "dailysangram",
