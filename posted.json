@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69364",
-  "https://www.mzamin.com/article/69113",
   "https://www.mzamin.com/article/69363",
   "https://www.mzamin.com/article/69111",
   "https://www.mzamin.com/article/69360",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73873",
   "https://www.mzamin.com/article/73876",
   "https://www.mzamin.com/article/73875",
-  "https://www.mzamin.com/article/73878"
+  "https://www.mzamin.com/article/73878",
+  "https://dailysangram.com/bangladesh/country-news/Es2PvLOfp2cp/",
+  "https://dailysangram.com/bangladesh/country-news/c1lSouRTBw8c/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71669",
-   "time": "2026-12-19T05:50:41.157880+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71670",
    "time": "2026-12-19T05:50:57.843153+00:00"
@@ -7225,10 +7221,13 @@
   {
    "url": "https://www.mzamin.com/article/73878",
    "time": "2026-12-26T05:40:40.331621+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Es2PvLOfp2cp/",
+   "time": "2026-12-26T05:50:48.747621+00:00"
   }
  ],
  "titles": [
-  "​দেশে ভূমিকম্প অনুভূত - MZamin",
   "মধ্যরাতে টঙ্গীতে ছিন্নমূল মানুষের পাশে মেয়রপ্রার্থী ড. হাফিজুর রহমান",
   "ভবদহ-বিলডাকাতিয়ার জলাবদ্ধতা নিরসনে ১ হাজার ৬৬ কোটি টাকার মেগা প্রকল্প",
   "দৌলতদিয়ায় ফেরিতে ওঠার সময় ব্যারিকেড ভেঙে ঝুলে পড়ল ট্রাক - MZamin",
@@ -7527,7 +7526,8 @@
   "কিউবার উপকূলে মার্কিন যুদ্ধজাহাজ, সামরিক হামলার আশঙ্কায় বাড়ছে উদ্বেগ - MZamin",
   "ইয়েমেনের বন্দরে জ্বালানি খালাসের সময় জাহাজে বিমান হামলা - MZamin",
   "মুক্তি পেল কুসুম শিকদারের ‘হাওয়ায় আনন্দ’ - MZamin",
-  "সিরাজগঞ্জে গভীর রাতে বাস ও প্রাইভেটকারে আগুন - MZamin"
+  "সিরাজগঞ্জে গভীর রাতে বাস ও প্রাইভেটকারে আগুন - MZamin",
+  "রাজনৈতিক অস্থিরতা ও সড়ক অবরোধে পর্যটন খাতে ধস"
  ],
  "seeded": [
   "dailysangram",
