@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69327",
-  "https://www.mzamin.com/article/69368",
   "https://www.mzamin.com/article/69303",
   "https://www.mzamin.com/article/69317",
   "https://www.mzamin.com/article/69367",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/73857",
   "https://www.mzamin.com/article/73859",
   "https://www.mzamin.com/article/73860",
-  "https://www.mzamin.com/article/73861"
+  "https://www.mzamin.com/article/73861",
+  "https://www.mzamin.com/article/73863",
+  "https://www.mzamin.com/article/73862"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71660",
-   "time": "2026-12-19T04:00:59.962386+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71662",
    "time": "2026-12-19T04:10:46.789157+00:00"
@@ -7197,11 +7193,17 @@
   {
    "url": "https://www.mzamin.com/article/73861",
    "time": "2026-12-26T03:51:09.385773+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73863",
+   "time": "2026-12-26T04:00:48.177014+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73862",
+   "time": "2026-12-26T04:00:58.311564+00:00"
   }
  ],
  "titles": [
-  "আওয়ামী লীগের সহিংস তাণ্ডবে",
-  "সাইবার হামলায় ১৩ প্রতিষ্ঠানের সার্ভার ডাউন, ঝুঁকিমুক্ত হলেই চালু",
   "হিলিতে জামায়াতে ইসলামীর প্রতিবাদী সমাবেশ আজ",
   "ঈমান ও দ্বীনের জন্য আত্মোৎসর্গের মানসিকতা গড়ে তুলতে হবে",
   "রাজশাহীর সুলতানগঞ্জ নৌবন্দর অবশেষে চালু হতে যাচ্ছে",
@@ -7499,7 +7501,9 @@
   "নাইজেরিয়ায় খাবারের আশায় ভিড়, পদদলিত হয়ে নিহত ১৯ - MZamin",
   "বিশ্ববাজারে হু হু করে বাড়ছে তামার দাম",
   "জম্মু-কাশ্মীরে তুষারধসে নিহত ৩, নিখোঁজ এক - MZamin",
-  "বিয়ে না হওয়া পর্যন্ত কন্যার ভরণপোষণের দায়িত্ব পিতারই - MZamin"
+  "বিয়ে না হওয়া পর্যন্ত কন্যার ভরণপোষণের দায়িত্ব পিতারই - MZamin",
+  "বেনাপোলে আমদানি-রপ্তানি স্বাভাবিক, চলাচল করছে পাসপোর্টধারী যাত্রীরা - MZamin",
+  "বিশ্বমিডিয়ায় বাংলাদেশ: দিল্লিতে হাসিনা, উত্তাপ বেনাপোলে! - MZamin"
  ],
  "seeded": [
   "dailysangram",
