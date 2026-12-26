@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69687",
-  "https://www.mzamin.com/article/69695",
-  "https://www.mzamin.com/article/69660",
-  "https://www.mzamin.com/article/69702",
-  "https://www.mzamin.com/article/69708",
-  "https://www.mzamin.com/article/69700",
-  "https://www.mzamin.com/article/69661",
-  "https://www.mzamin.com/article/69686",
-  "https://www.mzamin.com/article/69453",
   "https://www.mzamin.com/article/69685",
   "https://www.mzamin.com/article/69693",
   "https://www.mzamin.com/article/69684",
@@ -2999,7 +2990,16 @@
   "https://www.mzamin.com/article/74191",
   "https://www.mzamin.com/article/74187",
   "https://www.mzamin.com/article/74186",
-  "https://www.mzamin.com/article/74185"
+  "https://www.mzamin.com/article/74185",
+  "https://www.mzamin.com/article/74184",
+  "https://www.mzamin.com/article/74183",
+  "https://www.mzamin.com/article/74182",
+  "https://www.mzamin.com/article/74181",
+  "https://www.mzamin.com/article/74245",
+  "https://www.mzamin.com/article/74242",
+  "https://dailysangram.com/bangladesh/capital/FfoM0ksfdOGwusW6/",
+  "https://www.mzamin.com/article/74244",
+  "https://www.mzamin.com/article/74243"
  ],
  "posts": [
   {
@@ -7201,15 +7201,33 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/c0nRYZilWbhQ9Ymn/",
    "time": "2026-12-26T18:33:40.470510+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74184",
+   "time": "2026-12-26T18:40:37.536581+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74183",
+   "time": "2026-12-26T18:40:47.051682+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74182",
+   "time": "2026-12-26T18:41:57.169724+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74181",
+   "time": "2026-12-26T18:42:07.389682+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74245",
+   "time": "2026-12-26T18:42:37.065175+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74242",
+   "time": "2026-12-26T18:43:37.948424+00:00"
   }
  ],
  "titles": [
-  "ফুলবাড়ীতে অনার্স পরীক্ষার কেন্দ্র পুনর্বহালের দাবিতে বিক্ষোভ - MZamin",
-  "খালেদা জিয়া ফেনীর মেয়ে ছিলেন বই উৎসবে শিক্ষার্থীকে প্রধানমন্ত্রী - MZamin",
-  "ফেসবুকে প্রার্থী চেয়েও চেয়ারম্যান পদে কাউকে পেলো না এনসিপি - MZamin",
-  "বিএনপিতে যোগ দিয়েও রক্ষা হলো না শ্রমিক লীগ নেতার - MZamin",
-  "মুকসুদপুর থানার কার্যক্রম চালুর দাবিতে স্মারকলিপি - MZamin",
-  "রংপুর বিভাগে কুইক রেসপন্স টিমের অভিযানে গ্রেপ্তার ১৭৮ - MZamin",
   "চবিতে পোষ্য কোটার ‘কবর’ দিলেন শিক্ষার্থীরা - MZamin",
   "চুনারুঘাটে চেয়ারম্যানসহ আটক ৫ - MZamin",
   "হাসিনার ছবি সংবলিত ব্যানার টাঙিয়ে বই বিতরণ, অতঃপর... - MZamin",
@@ -7503,7 +7521,13 @@
   "‘গায়ে একবিন্দু রক্ত থাকতে হাসিনাকে ঢুকতে দেয়া হবে না’ - MZamin",
   "কলকাতায় বসে পটিয়ার ওসিকে ছাত্রলীগ নেতার হুমকি - MZamin",
   "সংসদ সদস্য পদ অপরাধের দায়মুক্তির সনদ নয়  --- মামুনুল হক",
-  "ফ্যাসিবাদের দোসর কর্মকর্তাদের বহাল থাকার অভিযোগ"
+  "ফ্যাসিবাদের দোসর কর্মকর্তাদের বহাল থাকার অভিযোগ",
+  "রাতের নীরবতায়ও জেগে আছে চৌগাছা সীমান্ত - MZamin",
+  "রায়পুরায় ফেরিতে আগুন দিয়েছে দুর্বৃত্তরা - MZamin",
+  "স্টেশনে মালামাল চুরির চেষ্টায় গ্রেপ্তার ৩ - MZamin",
+  "মির্জাপুরে ককটেলসদৃশ বস্তু উদ্ধার - MZamin",
+  "ভারতে বিদেশিদের রাজনৈতিক তৎপরতায় বিধিনিষেধ - MZamin",
+  "টোল প্লাজায় এলোপাতাড়ি গুলি, ভিডিও ভাইরাল - MZamin"
  ],
  "seeded": [
   "dailysangram",
