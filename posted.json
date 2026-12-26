@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/0kkjJluC7SBO/",
-  "https://www.mzamin.com/article/69391",
   "https://www.mzamin.com/article/69390",
   "https://www.mzamin.com/article/69392",
   "https://www.mzamin.com/article/69393",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/73890",
   "https://www.mzamin.com/article/73893",
   "https://www.mzamin.com/article/73892",
-  "https://www.mzamin.com/article/73891"
+  "https://www.mzamin.com/article/73891",
+  "https://www.mzamin.com/article/73895",
+  "https://www.mzamin.com/article/73894"
  ],
  "posts": [
   {
@@ -7209,10 +7209,13 @@
   {
    "url": "https://www.mzamin.com/article/73891",
    "time": "2026-12-26T08:51:10.688489+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73895",
+   "time": "2026-12-26T09:00:51.873109+00:00"
   }
  ],
  "titles": [
-  "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে পেট্রলবোমা নি‌ক্ষেপ - MZamin",
   "আর ৮ গোল দূরে রোনালদো, জিতলেন ৩৮তম ট্রফি - MZamin",
   "মহেশ্বরপাশা কৃষ্ণ মোহন উচ্চ বিদ্যালয় সরকারিকরণের জোর দাবি",
   "চীন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই - MZamin",
@@ -7511,7 +7514,8 @@
   "দ্রুততম ১০০ উইকেট নিয়ে হ্যাডলিকে ছুঁলেন জেমিসন - MZamin",
   "চার দশকের মাইলফলকে এরিস্টোফার্মার বার্ষিক বিক্রয় সম্মেলন ২০২৬ অনুষ্ঠিত - MZamin",
   "সংসদের দক্ষিণ প্লাজায় আ স ম রবের জানাজা অনুষ্ঠিত - MZamin",
-  "বেনাপোল চেকপোস্ট এলাকায় স্বেচ্ছাসেবক দলের বিক্ষোভ মিছিল - MZamin"
+  "বেনাপোল চেকপোস্ট এলাকায় স্বেচ্ছাসেবক দলের বিক্ষোভ মিছিল - MZamin",
+  "খেলাধুলাকে পেশা হিসেবে প্রতিষ্ঠিত করতে চায় সরকার : প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
