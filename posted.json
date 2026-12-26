@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69111",
   "https://www.mzamin.com/article/69360",
   "https://www.mzamin.com/article/69356",
   "https://www.mzamin.com/article/69355",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/73878",
   "https://dailysangram.com/bangladesh/country-news/Es2PvLOfp2cp/",
   "https://dailysangram.com/bangladesh/country-news/c1lSouRTBw8c/",
-  "https://www.mzamin.com/article/73879"
+  "https://www.mzamin.com/article/73879",
+  "https://dailysangram.com/economy/markets/fCa7zfmPKsed/"
  ],
  "posts": [
   {
@@ -7221,10 +7221,13 @@
   {
    "url": "https://www.mzamin.com/article/73879",
    "time": "2026-12-26T06:00:54.606705+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/markets/fCa7zfmPKsed/",
+   "time": "2026-12-26T06:10:49.915459+00:00"
   }
  ],
  "titles": [
-  "ভবদহ-বিলডাকাতিয়ার জলাবদ্ধতা নিরসনে ১ হাজার ৬৬ কোটি টাকার মেগা প্রকল্প",
   "দৌলতদিয়ায় ফেরিতে ওঠার সময় ব্যারিকেড ভেঙে ঝুলে পড়ল ট্রাক - MZamin",
   "জাতিসংঘের অন্তর্বর্তীকালীন মহাসচিবকে শপথ পড়ালেন খলিলুর রহমান",
   "গাজীপুরে উৎসবমুখর বই বিতরণ",
@@ -7523,7 +7526,8 @@
   "মুক্তি পেল কুসুম শিকদারের ‘হাওয়ায় আনন্দ’ - MZamin",
   "সিরাজগঞ্জে গভীর রাতে বাস ও প্রাইভেটকারে আগুন - MZamin",
   "রাজনৈতিক অস্থিরতা ও সড়ক অবরোধে পর্যটন খাতে ধস",
-  "জাতীয় ক্রীড়া পুরস্কার দিলেন প্রধানমন্ত্রী - MZamin"
+  "জাতীয় ক্রীড়া পুরস্কার দিলেন প্রধানমন্ত্রী - MZamin",
+  "রমজানের আগেই কমছে খেজুরের দাম"
  ],
  "seeded": [
   "dailysangram",
