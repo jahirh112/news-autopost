@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69325",
   "https://www.mzamin.com/article/69320",
   "https://www.mzamin.com/article/69387",
   "https://www.mzamin.com/article/69384",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73880",
   "https://dailysangram.com/bangladesh/country-news/lX2ko7OjEeAS/",
   "https://www.mzamin.com/article/73882",
-  "https://www.mzamin.com/article/73883"
+  "https://www.mzamin.com/article/73883",
+  "https://www.mzamin.com/article/73884"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71676",
-   "time": "2026-12-19T07:20:47.490744+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71677",
    "time": "2026-12-19T07:30:47.829535+00:00"
@@ -7201,10 +7197,13 @@
   {
    "url": "https://www.mzamin.com/article/73882",
    "time": "2026-12-26T07:00:46.147704+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73884",
+   "time": "2026-12-26T07:20:44.457009+00:00"
   }
  ],
  "titles": [
-  "গাজীপুরে উৎসবমুখর বই বিতরণ",
   "কাশিয়ানীতে নির্বাচন অফিসে পেট্রল বোমা নিক্ষেপ - MZamin",
   "৫.১ মাত্রার ভূমিকম্পে কাঁপল দেশ",
   "নির্বাসন, প্রত্যর্পণ এবং কূটনৈতিক বিচ্ছেদ: ভারত–বাংলাদেশ অচলাবস্থার ঐতিহাসিক নজির - MZamin",
@@ -7503,7 +7502,8 @@
   "জাতীয় ক্রীড়া পুরস্কার দিলেন প্রধানমন্ত্রী - MZamin",
   "রমজানের আগেই কমছে খেজুরের দাম",
   "৩টি উদ্দেশ্য থাকতে পারে শেখ হাসিনার ফেরার ঘোষণায় - MZamin",
-  "একটি পতাকা, একটি ইতিহাস—আ স ম আবদুর রবের বিদায় - MZamin"
+  "একটি পতাকা, একটি ইতিহাস—আ স ম আবদুর রবের বিদায় - MZamin",
+  "ভাঙ্গায় টোলপ্লাজা ও পুলিশ বক্সে আগুন - MZamin"
  ],
  "seeded": [
   "dailysangram",
