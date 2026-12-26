@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69421",
-  "https://www.mzamin.com/article/69424",
   "https://www.mzamin.com/article/69423",
   "https://dailysangram.com/bangladesh/country-news/7cMh6DlrnhmUq5qC/",
   "https://dailysangram.com/bangladesh/crime/bC61KgYzGVu7kMqK/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/djXR4qCgbQdiz3y1/",
   "https://dailysangram.com/bangladesh/politics/tU19kCAdwLktprba/",
   "https://dailysangram.com/bangladesh/country-news/rRGl5tuIhjx88to2/",
-  "https://dailysangram.com/bangladesh/politics/St5vcdN4zvm7LHOE/"
+  "https://dailysangram.com/bangladesh/politics/St5vcdN4zvm7LHOE/",
+  "https://dailysangram.com/bangladesh/education-campus/GWGVatmsXSoghb4I/",
+  "https://www.mzamin.com/article/73921"
  ],
  "posts": [
   {
@@ -7173,11 +7173,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/rRGl5tuIhjx88to2/",
    "time": "2026-12-26T13:30:22.211828+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/GWGVatmsXSoghb4I/",
+   "time": "2026-12-26T14:00:54.997146+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73921",
+   "time": "2026-12-26T14:01:06.481752+00:00"
   }
  ],
  "titles": [
-  "রিশাদদের বিপক্ষে জয় দিয়ে বিবিএল অভিষেক মোস্তাফিজের - MZamin",
-  "মেহেদী হাসান ও জ ই মামুনকে গ্রেপ্তারে উদ্বেগ সিপিজের - MZamin",
   "পদত্যাগী মন্ত্রীদের দায়িত্বে থাকার নির্দেশ মালয়েশিয়ার রাজার - MZamin",
   "গাজীপুরে ঝুট ব্যবসার দ্বন্দ্বে শ্রমিকদল নেতা নিহত: গ্রেপ্তার ৮",
   "শতভাগ নিশ্চিত না হওয়া পর্যন্ত পুরোপুরি চালু হবে না ডিজিটাল ব্যাংকিং: বাংলাদেশ ব্যাংক - MZamin",
@@ -7475,7 +7481,9 @@
   "শিক্ষকদের অবসরকালীন ভাতা পেতে আর কোনো ভোগান্তি হবে না: প্রধানমন্ত্রী - MZamin",
   "যুদ্ধের ক্ষত, মূল্যস্ফীতির চাপে দিশাহারা ইরানের মানুষ",
   "বিশ্বকাপের আগে জানুয়ারিতে বাংলাদেশে আসছে লঙ্কান মেয়েরা - MZamin",
-  "ঘর হারানো ৩৫ পরিবারের হাতে চাল, কম্বল তুলে দিলেন এমপি বাচ্চু"
+  "ঘর হারানো ৩৫ পরিবারের হাতে চাল, কম্বল তুলে দিলেন এমপি বাচ্চু",
+  "জাতীয় ক্রীড়া পুরস্কার পেলেন আনসার-ভিডিপির চার সদস্য",
+  "সাত বছরে ৯০টিরও বেশি দেশে বাংলাদেশের অনলাইন লার্নিং প্ল্যাটফর্ম ‘মজারু’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
