@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69430",
-  "https://www.mzamin.com/article/69432",
-  "https://www.mzamin.com/article/69434",
-  "https://www.mzamin.com/article/69433",
-  "https://dailysangram.com/bangladesh/politics/ciuG2R6rwEiolFD7/",
-  "https://dailysangram.com/bangladesh/politics/eOSJrjLW1spQ7zDJ/",
   "https://dailysangram.com/bangladesh/politics/06snPNMB7iOWPhjO/",
   "https://dailysangram.com/bangladesh/capital/BfsJn1DFtMBFIDqL/",
   "https://dailysangram.com/bangladesh/politics/ZA0vBCqHa3ziFnNm/",
@@ -2999,7 +2993,13 @@
   "https://www.mzamin.com/article/73924",
   "https://www.mzamin.com/article/73925",
   "https://www.mzamin.com/article/73926",
-  "https://dailysangram.com/bangladesh/politics/5CBFNAQRwHUQskzy/"
+  "https://dailysangram.com/bangladesh/politics/5CBFNAQRwHUQskzy/",
+  "https://www.mzamin.com/article/73932",
+  "https://www.mzamin.com/article/73931",
+  "https://www.mzamin.com/article/73930",
+  "https://www.mzamin.com/article/73928",
+  "https://www.mzamin.com/article/73927",
+  "https://www.mzamin.com/article/73929"
  ],
  "posts": [
   {
@@ -7169,15 +7169,33 @@
   {
    "url": "https://www.mzamin.com/article/73926",
    "time": "2026-12-26T15:01:19.314508+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73932",
+   "time": "2026-12-26T15:10:45.188345+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73931",
+   "time": "2026-12-26T15:10:55.995285+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73930",
+   "time": "2026-12-26T15:11:08.360923+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73928",
+   "time": "2026-12-26T15:11:18.999286+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73927",
+   "time": "2026-12-26T15:11:28.705534+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73929",
+   "time": "2026-12-26T15:11:39.009995+00:00"
   }
  ],
  "titles": [
-  "ধর্মীয় ও নৈতিক শিক্ষায় শিশুদের গড়ে তোলার আহ্বান ধর্মমন্ত্রীর - MZamin",
-  "প্রধানমন্ত্রীর ভারত সফর ১৪-২১ জানুয়ারির মধ্যে, আলোচনা চলছে - MZamin",
-  "১৫ লাখ মানুষের স্বপ্নের বগা সেতু নির্মাণে ড. মাসুদের দীর্ঘদিনের প্রচেষ্টা সফল",
-  "সোনা, রুপা ও পাম তেল দিয়ে সিএসইর কমোডিটি বাজার চালু হচ্ছে - MZamin",
-  "ঢাকায় ভিটামিন ‘এ’ প্লাস ক্যাম্পেইন ২৯শে ডিসেম্বর, লক্ষ্য ৫ লাখ ৫২ হাজার শিশু - MZamin",
-  "মাভাবিপ্রবিতে চালু হলো নতুন তিনটি অফিস",
   "পাচ দিনব্যাপী রিহ্যাব ফেয়ার ২০২৬-এর উদ্বোধন - MZamin",
   "সচিবালয়ে প্রবেশ পাস দিতে পারবেন না যুগ্মসচিব-অতিরিক্ত সচিবরা - MZamin",
   "‘সোনার অক্ষরে লেখা হবে তারেক রহমানের নাম’- কাদের সিদ্দিকী - MZamin",
@@ -7471,7 +7489,13 @@
   "প্রাণ গেলেও পরোয়া নেই, দেশে ফিরব: হাসিনার খোলাচিঠি - MZamin",
   "গলিয়ারা ইউপিতে যুবলীগ নেতাকে প্রার্থী করার অভিযোগ - MZamin",
   "সিটি ক্লাবের কাছেও হার আবাহনীর - MZamin",
-  "বেনাপোল সীমান্ত পরিদর্শনে যাচ্ছেন চিফ প্রসিকিউটর, যশোরে গণশুনানি রোববার - MZamin"
+  "বেনাপোল সীমান্ত পরিদর্শনে যাচ্ছেন চিফ প্রসিকিউটর, যশোরে গণশুনানি রোববার - MZamin",
+  "এআইয়ের কারণে বিলুপ্ত হতে পারে মানবিক বিভাগগুলো, শঙ্কা বাড়াচ্ছে চীনের ঘটনা - MZamin",
+  "১৬২ দিন পর মাঠে ফিরেই আবারো চোটে পড়লেন নাহিদ রানা - MZamin",
+  "বাপার ২৬তম বার্ষিক সাধারণ সভা অনুষ্ঠিত - MZamin",
+  "রিহ্যাব ফেয়ারে নানা অফারের ছড়াছড়ি - MZamin",
+  "রাজনৈতিক অস্থিরতায় আদায় হচ্ছে না ক্ষুদ্র ঋণ: সিডিএফ চেয়ারম্যান - MZamin",
+  "বগুড়া জেলা স্কুলের ১৯৯৬ ব্যাচের পুনর্মিলনী অনুষ্ঠিত - MZamin"
  ],
  "seeded": [
   "dailysangram",
