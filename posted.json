@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69357",
   "https://www.mzamin.com/article/69354",
   "https://www.mzamin.com/article/69344",
   "https://www.mzamin.com/article/69342",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/education-campus/L8rtS4Eo4cG8/",
   "https://dailysangram.com/bangladesh/country-news/4S3NfqMViX0L/",
   "https://www.mzamin.com/article/73870",
-  "https://www.mzamin.com/article/73871"
+  "https://www.mzamin.com/article/73871",
+  "https://www.mzamin.com/article/73872"
  ],
  "posts": [
   {
@@ -7213,10 +7213,13 @@
   {
    "url": "https://www.mzamin.com/article/73870",
    "time": "2026-12-26T04:51:33.585429+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73872",
+   "time": "2026-12-26T05:10:40.580145+00:00"
   }
  ],
  "titles": [
-  "পাঠ্যবই উৎসব উদ্বোধন করলেন প্রধানমন্ত্রী",
   "চার ফুট বরফে চাপা কাশ্মীরের সোনমার্গ, বাড়ি-দোকানে যেতে বরফের ভিতর দিয়ে সুড়ঙ্গ করছেন স্থানীয়রা - MZamin",
   "ফেনীতে মধ্যরাতে ছাত্রলীগের ব্যানারে মশাল মিছিল - MZamin",
   "ইউপি নির্বাচন: প্রথম ধাপে মনোনয়নপত্র জমার শেষ দিন আজ",
@@ -7515,7 +7518,8 @@
   "শেখ হাসিনাকে দেশে ফেরার অনুমতি দেবে না ভারত",
   "ঢাবির ব্যবসায় শিক্ষা ইউনিটের ভর্তি পরীক্ষা আজ",
   "খুলনায় হত্যা মামলায় ‘বি কোম্পানির’ দুই সদস্য গ্রেপ্তার",
-  "কেরানীগঞ্জ কেন্দ্রীয় কারাগারে অসুস্থ হয়ে হাজতির মৃত্যু - MZamin"
+  "কেরানীগঞ্জ কেন্দ্রীয় কারাগারে অসুস্থ হয়ে হাজতির মৃত্যু - MZamin",
+  "ভাঙ্গায় বিএনপি কার্যালয়ে ভাঙচুর, অগ্নিসংযোগ, ২১ জেলায় যান চলাচল বন্ধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
