@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69439",
   "https://dailysangram.com/bangladesh/politics/P6iPFXO3GNUNTIRw/",
   "https://dailysangram.com/bangladesh/national/kU9vGlnyekWfaUuq/",
   "https://www.mzamin.com/article/69446",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/capital/7XG3MXu1y4O1stwQ/",
   "https://dailysangram.com/bangladesh/capital/grNiKTHaDK3MjVsV/",
   "https://dailysangram.com/bangladesh/capital/STRLBipGjuLdPjyj/",
-  "https://www.mzamin.com/article/74236"
+  "https://www.mzamin.com/article/74236",
+  "https://dailysangram.com/bangladesh/capital/bxgwdpOotN1mPJjF/"
  ],
  "posts": [
   {
@@ -7181,10 +7181,13 @@
   {
    "url": "https://www.mzamin.com/article/74236",
    "time": "2026-12-26T16:41:07.686544+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/bxgwdpOotN1mPJjF/",
+   "time": "2026-12-26T17:40:45.484591+00:00"
   }
  ],
  "titles": [
-  "ফেনীতে প্রথম দফায় ১৩ ইউনিয়নে চেয়ারম্যান পদে ৬৭ প্রার্থীর মনোনয়নপত্র জমা",
   "বিটিভিকে জনগণের মুখপাত্র হয়ে উঠতে হবে: প্রধানমন্ত্রী - MZamin",
   "শেখ হাসিনার প্রত্যাবর্তনের কৌশল: বৈধতা ও রাজনৈতিক টিকে থাকার লড়াই - MZamin",
   "সাইবার হামলায় কোনো গ্রাহকের ব্যক্তিগত তথ্য বা অর্থের ক্ষতি হয়নি: নগদ - MZamin",
@@ -7483,7 +7486,8 @@
   "শেখ হাসিনা কিভাবে ফিরছেন তা স্পষ্ট নয়",
   "ফ্যামিলি কার্ডের তথ্য দিতে হবে সব পরিবারকে",
   "পশ্চিমবঙ্গে দুই আওয়ামী লীগ কর্মীকে গণধোলাই",
-  "নৈরাজ্যকর পরিস্থিতি শক্ত হাতে দমনের নির্দেশনা দেয়া হয়েছে: স্বরাষ্ট্রমন্ত্রী - MZamin"
+  "নৈরাজ্যকর পরিস্থিতি শক্ত হাতে দমনের নির্দেশনা দেয়া হয়েছে: স্বরাষ্ট্রমন্ত্রী - MZamin",
+  "ব্যাটারি চালিত অটো রিকশার ভাড়া নির্ধারণে কেউ বেজার কেউ খুশি"
  ],
  "seeded": [
   "dailysangram",
