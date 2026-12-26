@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69316",
-  "https://www.mzamin.com/article/69366",
   "https://www.mzamin.com/article/69115",
   "https://www.mzamin.com/article/69315",
   "https://www.mzamin.com/article/69365",
@@ -2999,25 +2997,11 @@
   "https://www.mzamin.com/article/73862",
   "https://www.mzamin.com/article/73864",
   "https://www.mzamin.com/article/73865",
-  "https://www.mzamin.com/article/73866"
+  "https://www.mzamin.com/article/73866",
+  "https://dailysangram.com/bangladesh/crime/pqN6D7xCvrIv/",
+  "https://www.mzamin.com/article/73867"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71663",
-   "time": "2026-12-19T04:20:54.687589+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/qbaL0tph2aFe/",
-   "time": "2026-12-19T04:30:47.200663+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71664",
-   "time": "2026-12-19T04:30:57.309321+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/immigrants/Qa0XBfjb6435/",
-   "time": "2026-12-19T04:31:09.486446+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/dCCPDOhC8EIQ/",
    "time": "2026-12-19T04:40:45.394672+00:00"
@@ -7205,11 +7189,17 @@
   {
    "url": "https://www.mzamin.com/article/73866",
    "time": "2026-12-26T04:20:47.187676+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/pqN6D7xCvrIv/",
+   "time": "2026-12-26T04:30:52.821751+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73867",
+   "time": "2026-12-26T04:31:08.433531+00:00"
   }
  ],
  "titles": [
-  "রাজশাহীর সুলতানগঞ্জ নৌবন্দর অবশেষে চালু হতে যাচ্ছে",
-  "রিহ্যাব সদস্য ছাড়া হাউজিং ব্যবসা করতে দেয়া যাবে না",
   "চীন মৈত্রী সম্মেলন কেন্দ্রে ৫ দিনব্যাপী রিহ্যাব ফেয়ার আজ শুরু",
   "নির্ধারণ হয়নি ‘দায়’, তদন্ত প্রতিবেদনের খবর নেই - MZamin",
   "নাটোরে উপড়ে ফেলেছে রেললাইন, উত্তরাঞ্চলের সঙ্গে যোগাযোগ বন্ধ, লালপুরে ফাঁকা গুলিবর্ষণ - MZamin",
@@ -7507,7 +7497,9 @@
   "বেনাপোলে আমদানি-রপ্তানি স্বাভাবিক, চলাচল করছে পাসপোর্টধারী যাত্রীরা - MZamin",
   "বিশ্বমিডিয়ায় বাংলাদেশ: দিল্লিতে হাসিনা, উত্তাপ বেনাপোলে! - MZamin",
   "বড়দিন উদ্‌যাপন নিষেধাজ্ঞা, মালদ্বীপের সমালোচনায় যুক্তরাষ্ট্র - MZamin",
-  "যুক্তরাষ্ট্রে পিতাসহ দুই ভাইবোনকে গুলি ভারতীয় বংশোদ্ভূত তরুণীর, ভাই নিহত - MZamin"
+  "যুক্তরাষ্ট্রে পিতাসহ দুই ভাইবোনকে গুলি ভারতীয় বংশোদ্ভূত তরুণীর, ভাই নিহত - MZamin",
+  "বাড্ডার সন্ত্রাসী ‘বেলু রুবেল’ গ্রেপ্তার",
+  "গত ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৪২ জনসহ গ্রেপ্তার ৪০৬ - MZamin"
  ],
  "seeded": [
   "dailysangram",
