@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69369",
-  "https://www.mzamin.com/article/69304",
   "https://www.mzamin.com/article/69327",
   "https://www.mzamin.com/article/69368",
   "https://www.mzamin.com/article/69303",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/economy/international-business/RlO8hPRBzOSV/",
   "https://www.mzamin.com/article/73858",
   "https://www.mzamin.com/article/73857",
-  "https://www.mzamin.com/article/73859"
+  "https://www.mzamin.com/article/73859",
+  "https://www.mzamin.com/article/73860",
+  "https://www.mzamin.com/article/73861"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71658",
-   "time": "2026-12-19T03:50:41.836129+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71659",
-   "time": "2026-12-19T03:50:52.836047+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71660",
    "time": "2026-12-19T04:00:59.962386+00:00"
@@ -7197,11 +7189,17 @@
   {
    "url": "https://dailysangram.com/economy/international-business/RlO8hPRBzOSV/",
    "time": "2026-12-26T03:20:44.064479+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73860",
+   "time": "2026-12-26T03:50:44.535348+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73861",
+   "time": "2026-12-26T03:51:09.385773+00:00"
   }
  ],
  "titles": [
-  "ট্রাইব্যুনালে মৃত্যুদণ্ডপ্রাপ্ত আসামীদের দেশে ফেরার আহ্বান চিফ প্রসিকিউটরের",
-  "ফ্যাসিস্ট হাসিনার ডিসেম্বরে ফেরা নিয়ে নানা সমীকরণ",
   "আওয়ামী লীগের সহিংস তাণ্ডবে",
   "সাইবার হামলায় ১৩ প্রতিষ্ঠানের সার্ভার ডাউন, ঝুঁকিমুক্ত হলেই চালু",
   "হিলিতে জামায়াতে ইসলামীর প্রতিবাদী সমাবেশ আজ",
@@ -7499,7 +7497,9 @@
   "শরীয়তপুরে আওয়ামী লীগের মিছিল থেকে ছোড়া ককটেলে বিএনপিকর্মী নিহত - MZamin",
   "গজনী সীমান্তে ইবি শিক্ষার্থীদের অস্ত্রের মুখে জিম্মি করে ছিনতাই, নিরাপত্তাহীনতায় পর্যটকরা",
   "নাইজেরিয়ায় খাবারের আশায় ভিড়, পদদলিত হয়ে নিহত ১৯ - MZamin",
-  "বিশ্ববাজারে হু হু করে বাড়ছে তামার দাম"
+  "বিশ্ববাজারে হু হু করে বাড়ছে তামার দাম",
+  "জম্মু-কাশ্মীরে তুষারধসে নিহত ৩, নিখোঁজ এক - MZamin",
+  "বিয়ে না হওয়া পর্যন্ত কন্যার ভরণপোষণের দায়িত্ব পিতারই - MZamin"
  ],
  "seeded": [
   "dailysangram",
