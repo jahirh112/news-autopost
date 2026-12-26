@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/UNWSmYVm8Abl/",
   "https://www.mzamin.com/article/69403",
   "https://dailysangram.com/bangladesh/court/N0SKhFlA7U0y/",
   "https://www.mzamin.com/article/69404",
@@ -2999,25 +2998,10 @@
   "https://dailysangram.com/bangladesh/politics/7cif4zB4wIfgKwjL/",
   "https://www.mzamin.com/article/73907",
   "https://dailysangram.com/bangladesh/country-news/yknLvDRO5AnWpX71/",
-  "https://dailysangram.com/bangladesh/politics/aP8MxHQYeWaH7zcU/"
+  "https://dailysangram.com/bangladesh/politics/aP8MxHQYeWaH7zcU/",
+  "https://dailysangram.com/bangladesh/country-news/mlEbN6cMBZYjUNlf/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/court/JNZzIT9ENyZZjSIp/",
-   "time": "2026-12-19T10:50:51.337487+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71693",
-   "time": "2026-12-19T10:51:03.563691+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71694",
-   "time": "2026-12-19T10:51:19.025422+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/f3jrtz83YkKVtN8T/",
-   "time": "2026-12-19T11:00:57.278803+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71698",
    "time": "2026-12-19T11:01:08.377139+00:00"
@@ -7225,10 +7209,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/yknLvDRO5AnWpX71/",
    "time": "2026-12-26T10:40:43.559587+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/mlEbN6cMBZYjUNlf/",
+   "time": "2026-12-26T11:00:53.979616+00:00"
   }
  ],
  "titles": [
-  "বরগুনায় পুলিশের সঙ্গে আওয়ামী লীগের দফায় দফায় সংর্ঘষ, রণক্ষেত্র - MZamin",
   "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার",
   "বক্সিং ডে টেস্ট শেষ রেনশর, কামিন্স-হ্যাজেলউডদের নিয়ে স্বস্তি - MZamin",
   "কুড়িগ্রামে \"দৈনিক ইত্তেফাকের\" প্রতিষ্ঠাবার্ষিকী পালিত",
@@ -7527,7 +7514,8 @@
   "জগন্নাথপুরে দারুল কিরাত মজিদিয়া ফুলতলী ট্রাস্ট সাপ্তাহিক শাখার পুরস্কার বিতরণী ও দোয়া মাহফিল",
   "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ সংগঠন ছাত্রলীগের ২ কর্মী নিহত",
   "গাজীপুরে জামায়াত নেতার বাসায় ৪০-৫০ জনের দল নিয়ে হামলা, ৫ লাখ টাকা চাঁদা দাবির অভিযোগ",
-  "স্ত্রীর সম্পদ রক্ষায় এবার নিজের জীবনের নিরাপত্তা চাইলেন সাময়িক বরখাস্ত বিচারক"
+  "স্ত্রীর সম্পদ রক্ষায় এবার নিজের জীবনের নিরাপত্তা চাইলেন সাময়িক বরখাস্ত বিচারক",
+  "গজারিয়ায় মুন্সীগঞ্জ স্কলারস ফাউন্ডেশনের বৃত্তি পরিক্ষা অনুষ্ঠিত"
  ],
  "seeded": [
   "dailysangram",
