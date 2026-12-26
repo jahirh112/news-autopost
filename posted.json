@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69360",
-  "https://www.mzamin.com/article/69356",
   "https://www.mzamin.com/article/69355",
   "https://www.mzamin.com/article/69334",
   "https://www.mzamin.com/article/69326",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/Es2PvLOfp2cp/",
   "https://dailysangram.com/bangladesh/country-news/c1lSouRTBw8c/",
   "https://www.mzamin.com/article/73879",
-  "https://dailysangram.com/economy/markets/fCa7zfmPKsed/"
+  "https://dailysangram.com/economy/markets/fCa7zfmPKsed/",
+  "https://www.mzamin.com/article/73881",
+  "https://www.mzamin.com/article/73880"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/WdUPcfN0YkFF/",
-   "time": "2026-12-19T06:31:15.667276+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71674",
-   "time": "2026-12-19T06:40:36.663308+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/MWjDLUVnLFMf/",
    "time": "2026-12-19T07:00:52.003361+00:00"
@@ -7213,10 +7205,13 @@
   {
    "url": "https://dailysangram.com/economy/markets/fCa7zfmPKsed/",
    "time": "2026-12-26T06:10:49.915459+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73881",
+   "time": "2026-12-26T06:40:43.428346+00:00"
   }
  ],
  "titles": [
-  "দৌলতদিয়ায় ফেরিতে ওঠার সময় ব্যারিকেড ভেঙে ঝুলে পড়ল ট্রাক - MZamin",
   "জাতিসংঘের অন্তর্বর্তীকালীন মহাসচিবকে শপথ পড়ালেন খলিলুর রহমান",
   "গাজীপুরে উৎসবমুখর বই বিতরণ",
   "কাশিয়ানীতে নির্বাচন অফিসে পেট্রল বোমা নিক্ষেপ - MZamin",
@@ -7515,7 +7510,8 @@
   "সিরাজগঞ্জে গভীর রাতে বাস ও প্রাইভেটকারে আগুন - MZamin",
   "রাজনৈতিক অস্থিরতা ও সড়ক অবরোধে পর্যটন খাতে ধস",
   "জাতীয় ক্রীড়া পুরস্কার দিলেন প্রধানমন্ত্রী - MZamin",
-  "রমজানের আগেই কমছে খেজুরের দাম"
+  "রমজানের আগেই কমছে খেজুরের দাম",
+  "৩টি উদ্দেশ্য থাকতে পারে শেখ হাসিনার ফেরার ঘোষণায় - MZamin"
  ],
  "seeded": [
   "dailysangram",
