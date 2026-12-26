@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/mIbWNTnoGGxL/",
-  "https://www.mzamin.com/article/69398",
-  "https://www.mzamin.com/article/69396",
   "https://dailysangram.com/bangladesh/country-news/LFFcpwlj7o4z/",
   "https://dailysangram.com/bangladesh/country-news/1pGVSdD1dxEF/",
   "https://www.mzamin.com/article/69399",
@@ -2999,17 +2996,12 @@
   "https://www.mzamin.com/article/73901",
   "https://dailysangram.com/bangladesh/capital/pg7ZpnfLLL1meVXS/",
   "https://www.mzamin.com/article/73903",
-  "https://www.mzamin.com/article/73902"
+  "https://www.mzamin.com/article/73902",
+  "https://dailysangram.com/bangladesh/crime/SjYp9Wsu0W2qvgeH/",
+  "https://www.mzamin.com/article/73905",
+  "https://www.mzamin.com/article/73904"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/71DaltFBhWJLq1Bu/",
-   "time": "2026-12-19T10:00:52.345708+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71691",
-   "time": "2026-12-19T10:01:03.093164+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71690",
    "time": "2026-12-19T10:01:13.813413+00:00"
@@ -7241,11 +7233,17 @@
   {
    "url": "https://www.mzamin.com/article/73902",
    "time": "2026-12-26T09:51:36.203837+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/SjYp9Wsu0W2qvgeH/",
+   "time": "2026-12-26T10:00:57.952907+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73905",
+   "time": "2026-12-26T10:01:07.944009+00:00"
   }
  ],
  "titles": [
-  "রহনপুর মডেল সরকারি প্রাথমিক বিদ্যালয়ে বার্ষিক ফলাফল প্রকাশ ও নতুন বই বিতরণ",
-  "কুড়িগ্রামে সন্ত্রাসবিরোধী আইনে আটক-৩",
   "মোংলা বন্দরে মাত্র ২০ ঘণ্টায় ১ হাজার ১৫৪টি রিকন্ডিশন গাড়ি খালাস",
   "সাতলা-কোটালীপাড়া সড়ক কেটে খাল তৈরি, জনদুর্ভোগের খতিয়ান",
   "শেখ হাসিনার আসার গুঞ্জনে ভোমরা সীমান্তে উত্তেজনা, আমদানি-রপ্তানি বন্ধ - MZamin",
@@ -7543,7 +7541,9 @@
   "পতিত ফ্যাসিস্টদের সকল নাশকতা মোকাবেলার ক্ষমতা আমাদের রয়েছে: বাণিজ্যমন্ত্রী - MZamin",
   "শাহজালাল বিমানবন্দরে দর্শনার্থী পাস বন্ধ",
   "গাজীপুরে হামলা চালিয়ে মারধর-ভাঙচুরের অভিযোগ, নিরাপত্তার দাবি - MZamin",
-  "মেডিকেলে ভর্তির সুযোগ পেয়েও দুশ্চিন্তায় বৃষ্টি, সামর্থ্য নেই শ্রমিক বাবার - MZamin"
+  "মেডিকেলে ভর্তির সুযোগ পেয়েও দুশ্চিন্তায় বৃষ্টি, সামর্থ্য নেই শ্রমিক বাবার - MZamin",
+  "এমপির তত্ত্বাবধানে মসজিদ পুড়িয়ে আলেমদের ওপর হামলা হয়েছে, তাকে বরখাস্ত করতে হবে: বাবুনগরী",
+  "যুদ্ধ ও মূল্যস্ফীতিতে অনিশ্চিত ইরানিদের ভবিষ্যৎ, ২০২৭ নিয়ে বাড়ছে শঙ্কা - MZamin"
  ],
  "seeded": [
   "dailysangram",
