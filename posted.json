@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/BfsJn1DFtMBFIDqL/",
-  "https://dailysangram.com/bangladesh/politics/ZA0vBCqHa3ziFnNm/",
-  "https://dailysangram.com/bangladesh/politics/whKRbua7TA6zF5Pa/",
   "https://dailysangram.com/bangladesh/education-campus/1a433h9Q1ltOgzH4/",
   "https://www.mzamin.com/article/69435",
   "https://dailysangram.com/bangladesh/country-news/qmXn7m3b18OcuKeL/",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/73928",
   "https://www.mzamin.com/article/73927",
   "https://www.mzamin.com/article/73929",
-  "https://www.mzamin.com/article/73941"
+  "https://www.mzamin.com/article/73941",
+  "https://www.mzamin.com/article/73944",
+  "https://www.mzamin.com/article/73943",
+  "https://www.mzamin.com/article/73942"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71962",
-   "time": "2026-12-19T15:40:42.370028+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/TJfDUniU1gYnPEKo/",
    "time": "2026-12-19T16:20:46.445968+00:00"
@@ -7181,12 +7177,21 @@
   {
    "url": "https://www.mzamin.com/article/73929",
    "time": "2026-12-26T15:11:39.009995+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73944",
+   "time": "2026-12-26T15:40:43.145291+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73943",
+   "time": "2026-12-26T15:40:53.092788+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73942",
+   "time": "2026-12-26T15:41:03.036844+00:00"
   }
  ],
  "titles": [
-  "পাচ দিনব্যাপী রিহ্যাব ফেয়ার ২০২৬-এর উদ্বোধন - MZamin",
-  "সচিবালয়ে প্রবেশ পাস দিতে পারবেন না যুগ্মসচিব-অতিরিক্ত সচিবরা - MZamin",
-  "‘সোনার অক্ষরে লেখা হবে তারেক রহমানের নাম’- কাদের সিদ্দিকী - MZamin",
   "তালার অদিতি রায় প্রমা ৪৭তম বিসিএসে নির্বাহী ম্যাজিস্ট্রেট",
   "বিজিএমইএর মিরপুর স্কুলের শিক্ষার্থীদের মাঝে নতুন পাঠ্যবই বিতরণ - MZamin",
   "সাইবার সুরক্ষা (সংশোধন) আইনের খসড়া নিয়ে মতবিনিময় অনুষ্ঠিত - MZamin",
@@ -7483,7 +7488,10 @@
   "বাপার ২৬তম বার্ষিক সাধারণ সভা অনুষ্ঠিত - MZamin",
   "রিহ্যাব ফেয়ারে নানা অফারের ছড়াছড়ি - MZamin",
   "রাজনৈতিক অস্থিরতায় আদায় হচ্ছে না ক্ষুদ্র ঋণ: সিডিএফ চেয়ারম্যান - MZamin",
-  "বগুড়া জেলা স্কুলের ১৯৯৬ ব্যাচের পুনর্মিলনী অনুষ্ঠিত - MZamin"
+  "বগুড়া জেলা স্কুলের ১৯৯৬ ব্যাচের পুনর্মিলনী অনুষ্ঠিত - MZamin",
+  "আশুগঞ্জকে ২-০ গোলে হারিয়ে সেমিফাইনালে নবীনগর প্রেসক্লাব - MZamin",
+  "দক্ষিণ সুদানে সামরিক হেলিকপ্টার বিধ্বস্ত, ১৫ আরোহীর সবাই নিহত - MZamin",
+  "বড়দিনের যুদ্ধবিরতি শেষ হতেই কিয়েভে রুশ ক্ষেপণাস্ত্র হামলা, নিহত ১ - MZamin"
  ],
  "seeded": [
   "dailysangram",
