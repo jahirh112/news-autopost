@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/education-campus/1a433h9Q1ltOgzH4/",
-  "https://www.mzamin.com/article/69435",
-  "https://dailysangram.com/bangladesh/country-news/qmXn7m3b18OcuKeL/",
-  "https://dailysangram.com/bangladesh/accidents/UPaxPMIQGCsnNYOB/",
   "https://dailysangram.com/bangladesh/country-news/mGG10VNj0QIK7bdv/",
   "https://dailysangram.com/bangladesh/crime/dmNCo2iOACfOzTTb/",
   "https://www.mzamin.com/article/69437",
@@ -2999,17 +2995,13 @@
   "https://www.mzamin.com/article/73941",
   "https://www.mzamin.com/article/73944",
   "https://www.mzamin.com/article/73943",
-  "https://www.mzamin.com/article/73942"
+  "https://www.mzamin.com/article/73942",
+  "https://www.mzamin.com/article/74180",
+  "https://www.mzamin.com/article/74179",
+  "https://dailysangram.com/bangladesh/national/mxIFejAXByHFYkOx/",
+  "https://dailysangram.com/bangladesh/capital/HIgUe5JcqkHkZ6pm/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/TJfDUniU1gYnPEKo/",
-   "time": "2026-12-19T16:20:46.445968+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/OxS4hspcTx5aozuv/",
-   "time": "2026-12-19T16:20:58.261398+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/ekmDXnMgi2PnsMpg/",
    "time": "2026-12-19T16:30:50.606137+00:00"
@@ -7189,13 +7181,25 @@
   {
    "url": "https://www.mzamin.com/article/73942",
    "time": "2026-12-26T15:41:03.036844+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74180",
+   "time": "2026-12-26T16:20:52.520584+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74179",
+   "time": "2026-12-26T16:21:11.518789+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/mxIFejAXByHFYkOx/",
+   "time": "2026-12-26T16:21:23.758729+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/HIgUe5JcqkHkZ6pm/",
+   "time": "2026-12-26T16:21:35.943017+00:00"
   }
  ],
  "titles": [
-  "তালার অদিতি রায় প্রমা ৪৭তম বিসিএসে নির্বাহী ম্যাজিস্ট্রেট",
-  "বিজিএমইএর মিরপুর স্কুলের শিক্ষার্থীদের মাঝে নতুন পাঠ্যবই বিতরণ - MZamin",
-  "সাইবার সুরক্ষা (সংশোধন) আইনের খসড়া নিয়ে মতবিনিময় অনুষ্ঠিত - MZamin",
-  "জেএসডি সভাপতি আ স ম আবদুর রব আর নেই",
   "প্রধানমন্ত্রীর বাসভবন এলাকা থেকে ‘ভুয়া পুলিশ’ আটক - MZamin",
   "রমজানের আগে আরও ৪০ থেকে ৬০ লাখ পরিবার পাবে ফ্যামিলি কার্ড - MZamin",
   "আ স ম আবদুর রব আর নেই - MZamin",
@@ -7491,7 +7495,11 @@
   "বগুড়া জেলা স্কুলের ১৯৯৬ ব্যাচের পুনর্মিলনী অনুষ্ঠিত - MZamin",
   "আশুগঞ্জকে ২-০ গোলে হারিয়ে সেমিফাইনালে নবীনগর প্রেসক্লাব - MZamin",
   "দক্ষিণ সুদানে সামরিক হেলিকপ্টার বিধ্বস্ত, ১৫ আরোহীর সবাই নিহত - MZamin",
-  "বড়দিনের যুদ্ধবিরতি শেষ হতেই কিয়েভে রুশ ক্ষেপণাস্ত্র হামলা, নিহত ১ - MZamin"
+  "বড়দিনের যুদ্ধবিরতি শেষ হতেই কিয়েভে রুশ ক্ষেপণাস্ত্র হামলা, নিহত ১ - MZamin",
+  "আইপিওর ৫০ শতাংশ দিয়ে ঋণ পরিশোধের সুযোগ, খেলাপি ঋণে নিষেধাজ্ঞা - MZamin",
+  "বিএবির নতুন চেয়ারম্যান ইউসিবির শরিফ জহির - MZamin",
+  "৩১ ক্রীড়া ব্যক্তিত্বকে সম্মাননা দিলেন প্রধানমন্ত্রী",
+  "দেশে এক কোটি শিশু পর্যাপ্ত পুষ্টিকর খাবারের অভাবে ভুগছে"
  ],
  "seeded": [
   "dailysangram",
