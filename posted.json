@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69115",
-  "https://www.mzamin.com/article/69315",
-  "https://www.mzamin.com/article/69365",
   "https://www.mzamin.com/article/69314",
   "https://www.mzamin.com/article/69302",
   "https://www.mzamin.com/article/69114",
@@ -2999,17 +2996,12 @@
   "https://www.mzamin.com/article/73865",
   "https://www.mzamin.com/article/73866",
   "https://dailysangram.com/bangladesh/crime/pqN6D7xCvrIv/",
-  "https://www.mzamin.com/article/73867"
+  "https://www.mzamin.com/article/73867",
+  "https://dailysangram.com/bangladesh/zP7kyutye53X/",
+  "https://www.mzamin.com/article/73868",
+  "https://www.mzamin.com/article/73869"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/dCCPDOhC8EIQ/",
-   "time": "2026-12-19T04:40:45.394672+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/OBVuVTKBvzEb/",
-   "time": "2026-12-19T04:40:57.092341+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/kC4XfVOUzPli/",
    "time": "2026-12-19T04:50:35.005453+00:00"
@@ -7197,12 +7189,21 @@
   {
    "url": "https://www.mzamin.com/article/73867",
    "time": "2026-12-26T04:31:08.433531+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/zP7kyutye53X/",
+   "time": "2026-12-26T04:40:38.084339+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73868",
+   "time": "2026-12-26T04:40:48.808586+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73869",
+   "time": "2026-12-26T04:41:00.149047+00:00"
   }
  ],
  "titles": [
-  "চীন মৈত্রী সম্মেলন কেন্দ্রে ৫ দিনব্যাপী রিহ্যাব ফেয়ার আজ শুরু",
-  "নির্ধারণ হয়নি ‘দায়’, তদন্ত প্রতিবেদনের খবর নেই - MZamin",
-  "নাটোরে উপড়ে ফেলেছে রেললাইন, উত্তরাঞ্চলের সঙ্গে যোগাযোগ বন্ধ, লালপুরে ফাঁকা গুলিবর্ষণ - MZamin",
   "ঢাকা-দিল্লি সম্পর্কের জট খোলার চেষ্টা - MZamin",
   "আকাশ নয়, শনিবার পেট্রাপোল-বেনাপোল সীমান্ত দিয়ে দেশে ফেরার ঘোষণা শেখ হাসিনার - MZamin",
   "দিনাজপুরে ১০ হাজার পিস ইয়াবাসহ দুই মাদক কারবারি গ্রেপ্তার, নগদ ৪ লাখ টাকা জব্দ",
@@ -7499,7 +7500,10 @@
   "বড়দিন উদ্‌যাপন নিষেধাজ্ঞা, মালদ্বীপের সমালোচনায় যুক্তরাষ্ট্র - MZamin",
   "যুক্তরাষ্ট্রে পিতাসহ দুই ভাইবোনকে গুলি ভারতীয় বংশোদ্ভূত তরুণীর, ভাই নিহত - MZamin",
   "বাড্ডার সন্ত্রাসী ‘বেলু রুবেল’ গ্রেপ্তার",
-  "গত ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৪২ জনসহ গ্রেপ্তার ৪০৬ - MZamin"
+  "গত ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৪২ জনসহ গ্রেপ্তার ৪০৬ - MZamin",
+  "বিজিবির সঙ্গে লাঠি হাতে সীমান্তে স্থানীয়রা",
+  "মার্কিন চিপ আইনে বিশ্ব অর্থনীতিতে বিশৃঙ্খলার আশঙ্কা চীনের - MZamin",
+  "সময় টেলিভিশনের সাবেক চেয়ারম্যান মোরশেদুল ইসলাম গ্রেপ্তার - MZamin"
  ],
  "seeded": [
   "dailysangram",
