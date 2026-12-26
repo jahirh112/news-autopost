@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/7cMh6DlrnhmUq5qC/",
   "https://dailysangram.com/bangladesh/crime/bC61KgYzGVu7kMqK/",
   "https://www.mzamin.com/article/69425",
   "https://dailysangram.com/bangladesh/crime/4jmVwyDXyV58ygVQ/",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/politics/St5vcdN4zvm7LHOE/",
   "https://dailysangram.com/bangladesh/education-campus/GWGVatmsXSoghb4I/",
   "https://www.mzamin.com/article/73921",
-  "https://dailysangram.com/bangladesh/politics/wzBTrchdB3gO82OS/"
+  "https://dailysangram.com/bangladesh/politics/wzBTrchdB3gO82OS/",
+  "https://www.mzamin.com/article/73922"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/hyg4GChZ2D38y8JY/",
-   "time": "2026-12-19T14:20:58.604731+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71723",
    "time": "2026-12-19T14:21:09.237294+00:00"
@@ -7177,10 +7173,13 @@
   {
    "url": "https://www.mzamin.com/article/73921",
    "time": "2026-12-26T14:01:06.481752+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73922",
+   "time": "2026-12-26T14:20:55.375611+00:00"
   }
  ],
  "titles": [
-  "পদত্যাগী মন্ত্রীদের দায়িত্বে থাকার নির্দেশ মালয়েশিয়ার রাজার - MZamin",
   "গাজীপুরে ঝুট ব্যবসার দ্বন্দ্বে শ্রমিকদল নেতা নিহত: গ্রেপ্তার ৮",
   "শতভাগ নিশ্চিত না হওয়া পর্যন্ত পুরোপুরি চালু হবে না ডিজিটাল ব্যাংকিং: বাংলাদেশ ব্যাংক - MZamin",
   "সাইবার সুরক্ষা আইনের খসড়ায় নাগরিক সমাজের নানামুখী দাবি; ৭ দিনের মধ্যে লিখিত সুপারিশ চাইল সরকার - MZamin",
@@ -7479,7 +7478,8 @@
   "বিশ্বকাপের আগে জানুয়ারিতে বাংলাদেশে আসছে লঙ্কান মেয়েরা - MZamin",
   "ঘর হারানো ৩৫ পরিবারের হাতে চাল, কম্বল তুলে দিলেন এমপি বাচ্চু",
   "জাতীয় ক্রীড়া পুরস্কার পেলেন আনসার-ভিডিপির চার সদস্য",
-  "সাত বছরে ৯০টিরও বেশি দেশে বাংলাদেশের অনলাইন লার্নিং প্ল্যাটফর্ম ‘মজারু’ - MZamin"
+  "সাত বছরে ৯০টিরও বেশি দেশে বাংলাদেশের অনলাইন লার্নিং প্ল্যাটফর্ম ‘মজারু’ - MZamin",
+  "পুরোনো ভুলের পুনরাবৃত্তি - MZamin"
  ],
  "seeded": [
   "dailysangram",
