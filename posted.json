@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69427",
-  "https://www.mzamin.com/article/69428",
-  "https://www.mzamin.com/article/69429",
-  "https://www.mzamin.com/article/69431",
   "https://www.mzamin.com/article/69430",
   "https://www.mzamin.com/article/69432",
   "https://www.mzamin.com/article/69434",
@@ -2999,21 +2995,13 @@
   "https://dailysangram.com/bangladesh/crime/tU0DkHsJ00580841/",
   "https://dailysangram.com/bangladesh/country-news/BTaCSvHjn1rya2rp/",
   "https://www.mzamin.com/article/73923",
-  "https://dailysangram.com/bangladesh/politics/3Dmq7ma0NiT7XnLl/"
+  "https://dailysangram.com/bangladesh/politics/3Dmq7ma0NiT7XnLl/",
+  "https://www.mzamin.com/article/73924",
+  "https://www.mzamin.com/article/73925",
+  "https://www.mzamin.com/article/73926",
+  "https://dailysangram.com/bangladesh/politics/5CBFNAQRwHUQskzy/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/ClfEsoy4I6XU7YOd/",
-   "time": "2026-12-19T14:50:51.319680+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/F85JusFUaJd1QvS7/",
-   "time": "2026-12-19T15:00:58.120493+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71935",
-   "time": "2026-12-19T15:01:09.797059+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/WIZ5L07gmqrIMoMc/",
    "time": "2026-12-19T15:20:58.675877+00:00"
@@ -7169,12 +7157,21 @@
   {
    "url": "https://www.mzamin.com/article/73923",
    "time": "2026-12-26T14:50:45.964131+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73924",
+   "time": "2026-12-26T15:00:51.418880+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73925",
+   "time": "2026-12-26T15:01:02.837888+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73926",
+   "time": "2026-12-26T15:01:19.314508+00:00"
   }
  ],
  "titles": [
-  "সাতক্ষীরা সীমান্তে বিএসএফের হঠাৎ ব্যাপক মহড়া, সতর্ক অবস্থানে বিজিবি-জামায়াত-বিএনপি",
-  "এজিএম-এ রানার অটোমোবাইলসের ১০% নগদ লভ্যাংশ অনুমোদন - MZamin",
-  "শিক্ষার্থীদের আলোকিত মানুষ হতে হবে: অধ্যাপক এবিএম ফজলুল করীম",
   "ধর্মীয় ও নৈতিক শিক্ষায় শিশুদের গড়ে তোলার আহ্বান ধর্মমন্ত্রীর - MZamin",
   "প্রধানমন্ত্রীর ভারত সফর ১৪-২১ জানুয়ারির মধ্যে, আলোচনা চলছে - MZamin",
   "১৫ লাখ মানুষের স্বপ্নের বগা সেতু নির্মাণে ড. মাসুদের দীর্ঘদিনের প্রচেষ্টা সফল",
@@ -7471,7 +7468,10 @@
   "পুরোনো ভুলের পুনরাবৃত্তি - MZamin",
   "গাজীপুরে ছাত্রলীগের যুগ্ম আহ্বায়ক ইরফান মুন্সী আনান গ্রেপ্তার",
   "গাজীপুরে ১৪ বছরের কিশোরী উদ্ধার, অপহরণের অভিযোগে যুবক গ্রেপ্তার",
-  "প্রাণ গেলেও পরোয়া নেই, দেশে ফিরব: হাসিনার খোলাচিঠি - MZamin"
+  "প্রাণ গেলেও পরোয়া নেই, দেশে ফিরব: হাসিনার খোলাচিঠি - MZamin",
+  "গলিয়ারা ইউপিতে যুবলীগ নেতাকে প্রার্থী করার অভিযোগ - MZamin",
+  "সিটি ক্লাবের কাছেও হার আবাহনীর - MZamin",
+  "বেনাপোল সীমান্ত পরিদর্শনে যাচ্ছেন চিফ প্রসিকিউটর, যশোরে গণশুনানি রোববার - MZamin"
  ],
  "seeded": [
   "dailysangram",
