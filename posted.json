@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69322",
   "https://www.mzamin.com/article/69321",
   "https://www.mzamin.com/article/69386",
   "https://www.mzamin.com/article/69385",
@@ -2999,29 +2998,10 @@
   "https://www.mzamin.com/article/73886",
   "https://dailysangram.com/economy/c3Jev0wlm9X4/",
   "https://www.mzamin.com/article/73887",
-  "https://www.mzamin.com/article/73888"
+  "https://www.mzamin.com/article/73888",
+  "https://www.mzamin.com/article/73889"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/W3XR0qvwXibe/",
-   "time": "2026-12-19T08:20:58.679658+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71681",
-   "time": "2026-12-19T08:21:06.944638+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/M0zrLzNVEFMz/",
-   "time": "2026-12-19T08:21:17.948570+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/XprZowRmWfSz/",
-   "time": "2026-12-19T08:21:27.898460+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71682",
-   "time": "2026-12-19T08:30:44.628204+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/4gkExbUs9HR9/",
    "time": "2026-12-19T08:30:55.036480+00:00"
@@ -7205,10 +7185,13 @@
   {
    "url": "https://www.mzamin.com/article/73888",
    "time": "2026-12-26T08:20:38.040778+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73889",
+   "time": "2026-12-26T08:30:46.399272+00:00"
   }
  ],
  "titles": [
-  "পাকিস্তানে বিদ্যমান ব্যবস্থার পরিবর্তন আনতেই হবে - MZamin",
   "প্রবাসীদের ড্রাইভিং লাইসেন্স দেয়া স্থগিত করল কুয়েত",
   "চীনের কাছ থেকে ২০টি জে-১০সিই যুদ্ধবিমান কিনতে বাংলাদেশের চুক্তি সই",
   "হাসিনা ফিরবেন না, দণ্ডিতদের ফরেনার্স অ্যাক্টে গ্রেপ্তার করে ফেরত দেয়ার অনুরোধ চিফ প্রসিকিউটরের - MZamin",
@@ -7507,7 +7490,8 @@
   "ভাঙ্গায় দেশীয় অস্ত্র ও ককটেল নিয়ে কার্যক্রম নিষিদ্ধ আ.লীগের অবস্থান, বিজিবির ওপর হামলা",
   "এশিয়ায় টানা তিন বছর খেলাপি ঋণের হারে শীর্ষে বাংলাদেশ",
   "গোপালগঞ্জে নাশকতা করে সরকারের পতন ঘটানো যাবে না: আইনমন্ত্রী - MZamin",
-  "স্ট্যানফোর্ডে বাংলাদেশি অধ্যাপকের বিনা মূল্যের এআই কোডিং অ্যাপ ‘ইউরি’ - MZamin"
+  "স্ট্যানফোর্ডে বাংলাদেশি অধ্যাপকের বিনা মূল্যের এআই কোডিং অ্যাপ ‘ইউরি’ - MZamin",
+  "ম্যানচেস্টার ইউনাইটেডের নজর এখন সেই মার্কিন স্ট্রাইকারে - MZamin"
  ],
  "seeded": [
   "dailysangram",
