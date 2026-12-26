@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69685",
   "https://www.mzamin.com/article/69693",
   "https://www.mzamin.com/article/69684",
   "https://www.mzamin.com/article/69692",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74242",
   "https://dailysangram.com/bangladesh/capital/FfoM0ksfdOGwusW6/",
   "https://www.mzamin.com/article/74244",
-  "https://www.mzamin.com/article/74243"
+  "https://www.mzamin.com/article/74243",
+  "https://www.mzamin.com/article/74247"
  ],
  "posts": [
   {
@@ -7225,10 +7225,13 @@
   {
    "url": "https://www.mzamin.com/article/74242",
    "time": "2026-12-26T18:43:37.948424+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74247",
+   "time": "2026-12-26T19:01:11.146852+00:00"
   }
  ],
  "titles": [
-  "চবিতে পোষ্য কোটার ‘কবর’ দিলেন শিক্ষার্থীরা - MZamin",
   "চুনারুঘাটে চেয়ারম্যানসহ আটক ৫ - MZamin",
   "হাসিনার ছবি সংবলিত ব্যানার টাঙিয়ে বই বিতরণ, অতঃপর... - MZamin",
   "সারা দেশে হাই অ্যালার্ট - MZamin",
@@ -7527,7 +7530,8 @@
   "স্টেশনে মালামাল চুরির চেষ্টায় গ্রেপ্তার ৩ - MZamin",
   "মির্জাপুরে ককটেলসদৃশ বস্তু উদ্ধার - MZamin",
   "ভারতে বিদেশিদের রাজনৈতিক তৎপরতায় বিধিনিষেধ - MZamin",
-  "টোল প্লাজায় এলোপাতাড়ি গুলি, ভিডিও ভাইরাল - MZamin"
+  "টোল প্লাজায় এলোপাতাড়ি গুলি, ভিডিও ভাইরাল - MZamin",
+  "ঢাকা আসছেন পাকিস্তান, নেপাল, মালদ্বীপসহ এশিয়ার ৫ মন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
