@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69392",
-  "https://www.mzamin.com/article/69393",
-  "https://www.mzamin.com/article/69394",
-  "https://www.mzamin.com/article/69395",
   "https://dailysangram.com/international/GrtibYfW1OsH/",
   "https://dailysangram.com/bangladesh/country-news/xG8FckdZ7jeu/",
   "https://dailysangram.com/bangladesh/country-news/aPhJi9Jvyxby/",
@@ -2999,17 +2995,13 @@
   "https://www.mzamin.com/article/73891",
   "https://www.mzamin.com/article/73895",
   "https://www.mzamin.com/article/73894",
-  "https://www.mzamin.com/article/73896"
+  "https://www.mzamin.com/article/73896",
+  "https://dailysangram.com/bangladesh/accidents/9chb3hrTc0D4gUT7/",
+  "https://www.mzamin.com/article/73898",
+  "https://www.mzamin.com/article/73899",
+  "https://www.mzamin.com/article/73897"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71685",
-   "time": "2026-12-19T09:10:53.614455+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71686",
-   "time": "2026-12-19T09:11:05.074912+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/CY7209efO8fN2V8T/",
    "time": "2026-12-19T09:50:43.992321+00:00"
@@ -7213,13 +7205,25 @@
   {
    "url": "https://www.mzamin.com/article/73896",
    "time": "2026-12-26T09:10:44.509651+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/9chb3hrTc0D4gUT7/",
+   "time": "2026-12-26T09:20:44.947754+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73898",
+   "time": "2026-12-26T09:20:54.990284+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73899",
+   "time": "2026-12-26T09:21:05.886541+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73897",
+   "time": "2026-12-26T09:21:15.652423+00:00"
   }
  ],
  "titles": [
-  "মহেশ্বরপাশা কৃষ্ণ মোহন উচ্চ বিদ্যালয় সরকারিকরণের জোর দাবি",
-  "চীন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই - MZamin",
-  "ইবিতে চাইনিজ-জাপানিজ ভাষা ইনস্ট্রাক্টরসহ ১৬ পদে নিয়োগ",
-  "‘স্থানীয়দেরও যথাযথ পারিশ্রমিক দিন’, পিএসএল নিয়ে হারিস রউফ - MZamin",
   "ইন্ডাষ্ট্রিয়ালিষ্ট এন্ড বিজনেসমেন ওয়েল ফেয়ার ফাউন্ডেশনের ব্যবসায়ী সমাবেশ",
   "পশ্চিমবঙ্গে ৪৬৪ টি মাদ্রাসা বন্ধ করলো বিজেপি সরকার - MZamin",
   "রিহ্যাবে অচলাবস্থা, অনিশ্চয়তায় রিহ্যাব ফেয়ার",
@@ -7515,7 +7519,11 @@
   "সংসদের দক্ষিণ প্লাজায় আ স ম রবের জানাজা অনুষ্ঠিত - MZamin",
   "বেনাপোল চেকপোস্ট এলাকায় স্বেচ্ছাসেবক দলের বিক্ষোভ মিছিল - MZamin",
   "খেলাধুলাকে পেশা হিসেবে প্রতিষ্ঠিত করতে চায় সরকার : প্রধানমন্ত্রী - MZamin",
-  "পরিবার, ভালোবাসা আর উৎসবের রঙে মেতেছেন ফুটবলাররা - MZamin"
+  "পরিবার, ভালোবাসা আর উৎসবের রঙে মেতেছেন ফুটবলাররা - MZamin",
+  "রাইড ভেঙে আহত শিশু ইকরার মৃত্যু, আরও দুই শিশু শঙ্কায়",
+  "ভেড়ামারায় ভয়াবহ অগ্নিকান্ডে ৮ দোকান পুড়ে ছাই - MZamin",
+  "ইসলামাবাদে আল জাজিরার ব্যুরো বন্ধের সিদ্ধান্ত, নিন্দা - MZamin",
+  "কুষ্টিয়ায় বাসের ধাক্কা, শিশুসহ নিহত ৪ - MZamin"
  ],
  "seeded": [
   "dailysangram",
