@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69314",
-  "https://www.mzamin.com/article/69302",
-  "https://www.mzamin.com/article/69114",
-  "https://www.mzamin.com/article/69362",
-  "https://www.mzamin.com/article/69359",
   "https://www.mzamin.com/article/69358",
   "https://www.mzamin.com/article/69357",
   "https://www.mzamin.com/article/69354",
@@ -2999,13 +2994,14 @@
   "https://www.mzamin.com/article/73867",
   "https://dailysangram.com/bangladesh/zP7kyutye53X/",
   "https://www.mzamin.com/article/73868",
-  "https://www.mzamin.com/article/73869"
+  "https://www.mzamin.com/article/73869",
+  "https://dailysangram.com/bangladesh/country-news/v9QHMEnmaGKK/",
+  "https://dailysangram.com/bangladesh/uZjUCC3wEDMD/",
+  "https://dailysangram.com/bangladesh/education-campus/L8rtS4Eo4cG8/",
+  "https://dailysangram.com/bangladesh/country-news/4S3NfqMViX0L/",
+  "https://www.mzamin.com/article/73870"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/kC4XfVOUzPli/",
-   "time": "2026-12-19T04:50:35.005453+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/0TbHp6Ddfzig/",
    "time": "2026-12-19T05:00:51.000134+00:00"
@@ -7201,14 +7197,29 @@
   {
    "url": "https://www.mzamin.com/article/73869",
    "time": "2026-12-26T04:41:00.149047+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/v9QHMEnmaGKK/",
+   "time": "2026-12-26T04:50:47.970238+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/uZjUCC3wEDMD/",
+   "time": "2026-12-26T04:51:00.033831+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/L8rtS4Eo4cG8/",
+   "time": "2026-12-26T04:51:10.938413+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/4S3NfqMViX0L/",
+   "time": "2026-12-26T04:51:22.520037+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73870",
+   "time": "2026-12-26T04:51:33.585429+00:00"
   }
  ],
  "titles": [
-  "ঢাকা-দিল্লি সম্পর্কের জট খোলার চেষ্টা - MZamin",
-  "আকাশ নয়, শনিবার পেট্রাপোল-বেনাপোল সীমান্ত দিয়ে দেশে ফেরার ঘোষণা শেখ হাসিনার - MZamin",
-  "দিনাজপুরে ১০ হাজার পিস ইয়াবাসহ দুই মাদক কারবারি গ্রেপ্তার, নগদ ৪ লাখ টাকা জব্দ",
-  "হাসিনা নন, ভারতের কাছে বেশি গুরুত্বপূর্ণ হওয়া উচিত বাংলাদেশ - MZamin",
-  "ঘন কুয়াশায় বিপর্যস্ত দিল্লি, ৩৫ ফ্লাইট বাতিল, বিঘ্নিত ট্রেন চলাচলও - MZamin",
   "পাঠ্যবই উৎসব উদ্বোধন করলেন প্রধানমন্ত্রী",
   "চার ফুট বরফে চাপা কাশ্মীরের সোনমার্গ, বাড়ি-দোকানে যেতে বরফের ভিতর দিয়ে সুড়ঙ্গ করছেন স্থানীয়রা - MZamin",
   "ফেনীতে মধ্যরাতে ছাত্রলীগের ব্যানারে মশাল মিছিল - MZamin",
@@ -7503,7 +7514,12 @@
   "গত ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৪২ জনসহ গ্রেপ্তার ৪০৬ - MZamin",
   "বিজিবির সঙ্গে লাঠি হাতে সীমান্তে স্থানীয়রা",
   "মার্কিন চিপ আইনে বিশ্ব অর্থনীতিতে বিশৃঙ্খলার আশঙ্কা চীনের - MZamin",
-  "সময় টেলিভিশনের সাবেক চেয়ারম্যান মোরশেদুল ইসলাম গ্রেপ্তার - MZamin"
+  "সময় টেলিভিশনের সাবেক চেয়ারম্যান মোরশেদুল ইসলাম গ্রেপ্তার - MZamin",
+  "নড়াইল থেকে সব রুটে বাস বন্ধ",
+  "শেখ হাসিনাকে দেশে ফেরার অনুমতি দেবে না ভারত",
+  "ঢাবির ব্যবসায় শিক্ষা ইউনিটের ভর্তি পরীক্ষা আজ",
+  "খুলনায় হত্যা মামলায় ‘বি কোম্পানির’ দুই সদস্য গ্রেপ্তার",
+  "কেরানীগঞ্জ কেন্দ্রীয় কারাগারে অসুস্থ হয়ে হাজতির মৃত্যু - MZamin"
  ],
  "seeded": [
   "dailysangram",
