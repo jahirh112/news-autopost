@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/9l4Hbtxqdbn7/",
-  "https://dailysangram.com/bangladesh/country-news/A0svpB8LxTfd/",
   "https://dailysangram.com/bangladesh/country-news/5DzDgUwmxOKp/",
   "https://www.mzamin.com/article/69400",
   "https://dailysangram.com/bangladesh/nGl1c6zLZ9Ol/",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/qo2hMoYdOhX3D28P/",
   "https://www.mzamin.com/article/73906",
   "https://dailysangram.com/bangladesh/country-news/qT5kqkOLPLdGGsiZ/",
-  "https://dailysangram.com/bangladesh/crime/45lObjBIFVBmVLKo/"
+  "https://dailysangram.com/bangladesh/crime/45lObjBIFVBmVLKo/",
+  "https://dailysangram.com/bangladesh/crime/Ou4N4oBRGqp5KDEg/",
+  "https://dailysangram.com/bangladesh/politics/Rp162cGhIvtn2asI/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Uj1suSF3tRyl3RR2/",
-   "time": "2026-12-19T10:20:46.850235+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/xBObmNXdhHFTieFI/",
    "time": "2026-12-19T10:20:58.234016+00:00"
@@ -7241,10 +7237,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/45lObjBIFVBmVLKo/",
    "time": "2026-12-26T10:11:27.099584+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/Ou4N4oBRGqp5KDEg/",
+   "time": "2026-12-26T10:20:44.004823+00:00"
   }
  ],
  "titles": [
-  "পর্যটকশূন্য সাগরকন্যা, লকডাউনে ব্যবসায়িক ধস",
   "নরওয়েজিয়ান আইন, নতুন সাংবিধানিক চিন্তা - MZamin",
   "বরগুনায় পুলিশের সঙ্গে আওয়ামী লীগের দফায় দফায় সংর্ঘষ, রণক্ষেত্র - MZamin",
   "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার",
@@ -7543,7 +7542,8 @@
   "সাতক্ষীরা সীমান্তে বিজিবির নিরাপত্তা জোরদার, অবৈধ অনুপ্রবেশ করলেই গ্রেফতার",
   "মানিকগঞ্জে ট্রলারে হামলা, ৭ বিএনপি নেতা-কর্মীকে কুপিয়ে জখম - MZamin",
   "জগন্নাথপুরে দারুল কিরাত মজিদিয়া ফুলতলী ট্রাস্ট সাপ্তাহিক শাখার পুরস্কার বিতরণী ও দোয়া মাহফিল",
-  "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ সংগঠন ছাত্রলীগের ২ কর্মী নিহত"
+  "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ সংগঠন ছাত্রলীগের ২ কর্মী নিহত",
+  "গাজীপুরে জামায়াত নেতার বাসায় ৪০-৫০ জনের দল নিয়ে হামলা, ৫ লাখ টাকা চাঁদা দাবির অভিযোগ"
  ],
  "seeded": [
   "dailysangram",
