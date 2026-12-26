@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/GrtibYfW1OsH/",
-  "https://dailysangram.com/bangladesh/country-news/xG8FckdZ7jeu/",
-  "https://dailysangram.com/bangladesh/country-news/aPhJi9Jvyxby/",
-  "https://dailysangram.com/bangladesh/country-news/Y46gX4kdwBTN/",
   "https://dailysangram.com/bangladesh/country-news/IuYrYOl0AEqv/",
   "https://dailysangram.com/bangladesh/country-news/XVN7FfU3VI6G/",
   "https://dailysangram.com/bangladesh/country-news/W2vzU7dMOJy8/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/accidents/9chb3hrTc0D4gUT7/",
   "https://www.mzamin.com/article/73898",
   "https://www.mzamin.com/article/73899",
-  "https://www.mzamin.com/article/73897"
+  "https://www.mzamin.com/article/73897",
+  "https://dailysangram.com/bangladesh/accidents/uF0ZUVlZllOSvwFf/",
+  "https://dailysangram.com/international/9GlBjSpHkjEAauBF/",
+  "https://www.mzamin.com/article/73900",
+  "https://www.mzamin.com/article/73901"
  ],
  "posts": [
   {
@@ -7221,13 +7221,25 @@
   {
    "url": "https://www.mzamin.com/article/73897",
    "time": "2026-12-26T09:21:15.652423+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/uF0ZUVlZllOSvwFf/",
+   "time": "2026-12-26T09:31:26.483415+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/9GlBjSpHkjEAauBF/",
+   "time": "2026-12-26T09:31:37.290772+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73900",
+   "time": "2026-12-26T09:31:48.630695+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73901",
+   "time": "2026-12-26T09:32:01.375360+00:00"
   }
  ],
  "titles": [
-  "ইন্ডাষ্ট্রিয়ালিষ্ট এন্ড বিজনেসমেন ওয়েল ফেয়ার ফাউন্ডেশনের ব্যবসায়ী সমাবেশ",
-  "পশ্চিমবঙ্গে ৪৬৪ টি মাদ্রাসা বন্ধ করলো বিজেপি সরকার - MZamin",
-  "রিহ্যাবে অচলাবস্থা, অনিশ্চয়তায় রিহ্যাব ফেয়ার",
-  "ফ্রান্সে বিদেশিদের ভাতা ও আবাসন-সহায়তায় নতুন শর্ত - MZamin",
   "স্টাফ কোর্স সম্পন্ন করে ‘পিএসসি’ অর্জন করলেন বাহিনীর প্রথম কর্মকর্তা - MZamin",
   "৯ ওভারে ৯ মেডেন, হ্যাটট্রিকসহ সজনার বিশ্বরেকর্ড - MZamin",
   "বৃষ্টিভেজা এক অসমাপ্ত প্রেম, নিঃসঙ্গ কাউবয় ও হলিউডের এক কিংবদন্তির চিরবিদায় - MZamin",
@@ -7523,7 +7535,11 @@
   "রাইড ভেঙে আহত শিশু ইকরার মৃত্যু, আরও দুই শিশু শঙ্কায়",
   "ভেড়ামারায় ভয়াবহ অগ্নিকান্ডে ৮ দোকান পুড়ে ছাই - MZamin",
   "ইসলামাবাদে আল জাজিরার ব্যুরো বন্ধের সিদ্ধান্ত, নিন্দা - MZamin",
-  "কুষ্টিয়ায় বাসের ধাক্কা, শিশুসহ নিহত ৪ - MZamin"
+  "কুষ্টিয়ায় বাসের ধাক্কা, শিশুসহ নিহত ৪ - MZamin",
+  "খোকসায় বাসচাপায় শিশুসহ নিহত ৫, আহত অন্তত ১০",
+  "বড়দিনে ব্রাজিলে বৃদ্ধাশ্রমে ভয়াবহ অগ্নিকাণ্ডে নিহত ১৩",
+  "তায়েজে নিরাপদ মানবিক করিডর খুলতে হুতিদের ওপর আন্তর্জাতিক চাপের আহ্বান - MZamin",
+  "পতিত ফ্যাসিস্টদের সকল নাশকতা মোকাবেলার ক্ষমতা আমাদের রয়েছে: বাণিজ্যমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
