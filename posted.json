@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69388",
-  "https://dailysangram.com/bangladesh/capital/cUDIY2H1oSVZcIiM/",
-  "https://www.mzamin.com/article/69389",
-  "https://dailysangram.com/bangladesh/FsGwU0aDk4P4/",
   "https://dailysangram.com/international/0kkjJluC7SBO/",
   "https://www.mzamin.com/article/69391",
   "https://www.mzamin.com/article/69390",
@@ -2999,7 +2995,11 @@
   "https://www.mzamin.com/article/73889",
   "https://dailysangram.com/bangladesh/country-news/r7AD8AW7OAIs/",
   "https://dailysangram.com/bangladesh/country-news/CwvgdZN7EJ4B/",
-  "https://dailysangram.com/bangladesh/country-news/eGWd7WTEEaTS/"
+  "https://dailysangram.com/bangladesh/country-news/eGWd7WTEEaTS/",
+  "https://www.mzamin.com/article/73890",
+  "https://www.mzamin.com/article/73893",
+  "https://www.mzamin.com/article/73892",
+  "https://www.mzamin.com/article/73891"
  ],
  "posts": [
   {
@@ -7193,13 +7193,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/eGWd7WTEEaTS/",
    "time": "2026-12-26T08:41:09.748676+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73890",
+   "time": "2026-12-26T08:50:39.933753+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73893",
+   "time": "2026-12-26T08:50:50.187071+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73892",
+   "time": "2026-12-26T08:51:00.545827+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73891",
+   "time": "2026-12-26T08:51:10.688489+00:00"
   }
  ],
  "titles": [
-  "লোকালয়সংলগ্ন সুন্দরবনে বাঘের পদচিহ্ন ও চোরাশিকারির ফাঁদ",
-  "ভারতকে সিদ্ধান্ত নিতে হবে বাংলাদেশ অথবা হাসিনার সঙ্গে সম্পর্ক - MZamin",
-  "নিজেকে গড়ে তোলো, দেশের জন্য কাজ করো: শিক্ষার্থীদের প্রতি প্রধানমন্ত্রী - MZamin",
-  "যুক্তরাষ্ট্র-চীন বাণিজ্যযুদ্ধের বিরতি ১০ই জুলাই পর্যন্ত বাড়ালেন ট্রাম্প - MZamin",
   "ব্যারিস্টার ফুয়াদের গ্রামের বাড়িতে পেট্রলবোমা নি‌ক্ষেপ - MZamin",
   "আর ৮ গোল দূরে রোনালদো, জিতলেন ৩৮তম ট্রফি - MZamin",
   "মহেশ্বরপাশা কৃষ্ণ মোহন উচ্চ বিদ্যালয় সরকারিকরণের জোর দাবি",
@@ -7495,7 +7507,11 @@
   "ম্যানচেস্টার ইউনাইটেডের নজর এখন সেই মার্কিন স্ট্রাইকারে - MZamin",
   "ইউপি নির্বাচনে কুষ্টিয়ায় ১২ কারাবন্দী মনোনয়নপত্র জমা",
   "গাজীপুরে চেকপোস্টে তল্লাশি জোরদার",
-  "চার বছর ধরে অন্ধকারে মদনপুরের ২২ হাজার মানুষ"
+  "চার বছর ধরে অন্ধকারে মদনপুরের ২২ হাজার মানুষ",
+  "দ্রুততম ১০০ উইকেট নিয়ে হ্যাডলিকে ছুঁলেন জেমিসন - MZamin",
+  "চার দশকের মাইলফলকে এরিস্টোফার্মার বার্ষিক বিক্রয় সম্মেলন ২০২৬ অনুষ্ঠিত - MZamin",
+  "সংসদের দক্ষিণ প্লাজায় আ স ম রবের জানাজা অনুষ্ঠিত - MZamin",
+  "বেনাপোল চেকপোস্ট এলাকায় স্বেচ্ছাসেবক দলের বিক্ষোভ মিছিল - MZamin"
  ],
  "seeded": [
   "dailysangram",
