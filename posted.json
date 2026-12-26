@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69323",
   "https://www.mzamin.com/article/69322",
   "https://www.mzamin.com/article/69321",
   "https://www.mzamin.com/article/69386",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/pkunWkeNh4iI/",
   "https://www.mzamin.com/article/73886",
   "https://dailysangram.com/economy/c3Jev0wlm9X4/",
-  "https://www.mzamin.com/article/73887"
+  "https://www.mzamin.com/article/73887",
+  "https://www.mzamin.com/article/73888"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71680",
-   "time": "2026-12-19T08:10:41.545627+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/W3XR0qvwXibe/",
    "time": "2026-12-19T08:20:58.679658+00:00"
@@ -7205,10 +7201,13 @@
   {
    "url": "https://www.mzamin.com/article/73887",
    "time": "2026-12-26T08:01:09.024292+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73888",
+   "time": "2026-12-26T08:20:38.040778+00:00"
   }
  ],
  "titles": [
-  "সিঙ্গাপুরে বেপরোয়া ভারতীয় বাসচালক, গুলিতে নিহত - MZamin",
   "পাকিস্তানে বিদ্যমান ব্যবস্থার পরিবর্তন আনতেই হবে - MZamin",
   "প্রবাসীদের ড্রাইভিং লাইসেন্স দেয়া স্থগিত করল কুয়েত",
   "চীনের কাছ থেকে ২০টি জে-১০সিই যুদ্ধবিমান কিনতে বাংলাদেশের চুক্তি সই",
@@ -7507,7 +7506,8 @@
   "কঠোরভাবে দুষ্টের দমন ও সর্বশক্তি দিয়ে শিষ্টের পালন সরকার ও রাষ্ট্রের সাংবিধানিক দায়িত্ব - MZamin",
   "ভাঙ্গায় দেশীয় অস্ত্র ও ককটেল নিয়ে কার্যক্রম নিষিদ্ধ আ.লীগের অবস্থান, বিজিবির ওপর হামলা",
   "এশিয়ায় টানা তিন বছর খেলাপি ঋণের হারে শীর্ষে বাংলাদেশ",
-  "গোপালগঞ্জে নাশকতা করে সরকারের পতন ঘটানো যাবে না: আইনমন্ত্রী - MZamin"
+  "গোপালগঞ্জে নাশকতা করে সরকারের পতন ঘটানো যাবে না: আইনমন্ত্রী - MZamin",
+  "স্ট্যানফোর্ডে বাংলাদেশি অধ্যাপকের বিনা মূল্যের এআই কোডিং অ্যাপ ‘ইউরি’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
