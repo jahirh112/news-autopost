@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69390",
   "https://www.mzamin.com/article/69392",
   "https://www.mzamin.com/article/69393",
   "https://www.mzamin.com/article/69394",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/73892",
   "https://www.mzamin.com/article/73891",
   "https://www.mzamin.com/article/73895",
-  "https://www.mzamin.com/article/73894"
+  "https://www.mzamin.com/article/73894",
+  "https://www.mzamin.com/article/73896"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71684",
-   "time": "2026-12-19T09:10:42.443090+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71685",
    "time": "2026-12-19T09:10:53.614455+00:00"
@@ -7213,10 +7209,13 @@
   {
    "url": "https://www.mzamin.com/article/73895",
    "time": "2026-12-26T09:00:51.873109+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73896",
+   "time": "2026-12-26T09:10:44.509651+00:00"
   }
  ],
  "titles": [
-  "আর ৮ গোল দূরে রোনালদো, জিতলেন ৩৮তম ট্রফি - MZamin",
   "মহেশ্বরপাশা কৃষ্ণ মোহন উচ্চ বিদ্যালয় সরকারিকরণের জোর দাবি",
   "চীন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ, চুক্তি সই - MZamin",
   "ইবিতে চাইনিজ-জাপানিজ ভাষা ইনস্ট্রাক্টরসহ ১৬ পদে নিয়োগ",
@@ -7515,7 +7514,8 @@
   "চার দশকের মাইলফলকে এরিস্টোফার্মার বার্ষিক বিক্রয় সম্মেলন ২০২৬ অনুষ্ঠিত - MZamin",
   "সংসদের দক্ষিণ প্লাজায় আ স ম রবের জানাজা অনুষ্ঠিত - MZamin",
   "বেনাপোল চেকপোস্ট এলাকায় স্বেচ্ছাসেবক দলের বিক্ষোভ মিছিল - MZamin",
-  "খেলাধুলাকে পেশা হিসেবে প্রতিষ্ঠিত করতে চায় সরকার : প্রধানমন্ত্রী - MZamin"
+  "খেলাধুলাকে পেশা হিসেবে প্রতিষ্ঠিত করতে চায় সরকার : প্রধানমন্ত্রী - MZamin",
+  "পরিবার, ভালোবাসা আর উৎসবের রঙে মেতেছেন ফুটবলাররা - MZamin"
  ],
  "seeded": [
   "dailysangram",
