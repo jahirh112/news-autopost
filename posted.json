@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/7poqCW2RE30q/",
-  "https://www.mzamin.com/article/69402",
   "https://dailysangram.com/bangladesh/politics/UNWSmYVm8Abl/",
   "https://www.mzamin.com/article/69403",
   "https://dailysangram.com/bangladesh/court/N0SKhFlA7U0y/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/7GeYGUY1M4EdxgyA/",
   "https://dailysangram.com/bangladesh/politics/LiEF5BZES6x0K6DN/",
   "https://dailysangram.com/bangladesh/politics/7cif4zB4wIfgKwjL/",
-  "https://www.mzamin.com/article/73907"
+  "https://www.mzamin.com/article/73907",
+  "https://dailysangram.com/bangladesh/country-news/yknLvDRO5AnWpX71/",
+  "https://dailysangram.com/bangladesh/politics/aP8MxHQYeWaH7zcU/"
  ],
  "posts": [
   {
@@ -7221,10 +7221,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/Ou4N4oBRGqp5KDEg/",
    "time": "2026-12-26T10:20:44.004823+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/yknLvDRO5AnWpX71/",
+   "time": "2026-12-26T10:40:43.559587+00:00"
   }
  ],
  "titles": [
-  "নরওয়েজিয়ান আইন, নতুন সাংবিধানিক চিন্তা - MZamin",
   "বরগুনায় পুলিশের সঙ্গে আওয়ামী লীগের দফায় দফায় সংর্ঘষ, রণক্ষেত্র - MZamin",
   "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার",
   "বক্সিং ডে টেস্ট শেষ রেনশর, কামিন্স-হ্যাজেলউডদের নিয়ে স্বস্তি - MZamin",
@@ -7523,7 +7526,8 @@
   "মানিকগঞ্জে ট্রলারে হামলা, ৭ বিএনপি নেতা-কর্মীকে কুপিয়ে জখম - MZamin",
   "জগন্নাথপুরে দারুল কিরাত মজিদিয়া ফুলতলী ট্রাস্ট সাপ্তাহিক শাখার পুরস্কার বিতরণী ও দোয়া মাহফিল",
   "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ সংগঠন ছাত্রলীগের ২ কর্মী নিহত",
-  "গাজীপুরে জামায়াত নেতার বাসায় ৪০-৫০ জনের দল নিয়ে হামলা, ৫ লাখ টাকা চাঁদা দাবির অভিযোগ"
+  "গাজীপুরে জামায়াত নেতার বাসায় ৪০-৫০ জনের দল নিয়ে হামলা, ৫ লাখ টাকা চাঁদা দাবির অভিযোগ",
+  "স্ত্রীর সম্পদ রক্ষায় এবার নিজের জীবনের নিরাপত্তা চাইলেন সাময়িক বরখাস্ত বিচারক"
  ],
  "seeded": [
   "dailysangram",
