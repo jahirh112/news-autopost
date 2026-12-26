@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69416",
-  "https://www.mzamin.com/article/69415",
   "https://www.mzamin.com/article/69417",
   "https://dailysangram.com/bangladesh/politics/5L6KvGK0I2Sz/",
   "https://www.mzamin.com/article/69418",
@@ -2999,17 +2997,11 @@
   "https://dailysangram.com/bangladesh/national/pG8mj3MPlg2awvQQ/",
   "https://www.mzamin.com/article/73917",
   "https://www.mzamin.com/article/73918",
-  "https://dailysangram.com/bangladesh/politics/QoiqPOjRgZ7P2kuQ/"
+  "https://dailysangram.com/bangladesh/politics/QoiqPOjRgZ7P2kuQ/",
+  "https://dailysangram.com/bangladesh/national/t05FKCT3PdcfqcxC/",
+  "https://www.mzamin.com/article/73919"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/crA7fIeavyqy9MTt/",
-   "time": "2026-12-19T12:20:46.889052+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/TOT1wD9aaudWc7yy/",
-   "time": "2026-12-19T12:20:58.898514+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71706",
    "time": "2026-12-19T12:21:12.892776+00:00"
@@ -7205,11 +7197,17 @@
   {
    "url": "https://www.mzamin.com/article/73918",
    "time": "2026-12-26T12:10:48.192537+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/t05FKCT3PdcfqcxC/",
+   "time": "2026-12-26T12:20:47.981066+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73919",
+   "time": "2026-12-26T12:20:57.109212+00:00"
   }
  ],
  "titles": [
-  "কুমারখালীতে এক্সপ্লোরার্স ক্লাবের রচনা প্রতিযোগিতার পুরস্কার বিতরণ",
-  "খুলনায় বিনামূল্যে পাঠ্যপুস্তক বিতরণ উৎসব",
   "অর্থনীতি নিয়ে রাজনীতি করা উচিত নয়: ড. দেবপ্রিয় ভট্টাচার্য - MZamin",
   "শেখ হাসিনার আলোচনা মানেই দেশের ক্ষতি, সময় নষ্ট: শামা ওবায়েদ - MZamin",
   "যোগ্যদের বাদ দিয়ে ছাত্রদল নেতাকে শিক্ষক নিয়োগ, নিয়োগ বাতিলসহ নিরপেক্ষ তদন্তের দাবি শিবিরের",
@@ -7507,7 +7505,9 @@
   "শিক্ষকদের ন্যায্য দাবি পূরণে সরকার আন্তরিক: রিজভী - MZamin",
   "ন্যায্য দাবিতে আর রাজপথে নামতে হবে না: শিক্ষামন্ত্রী",
   "রোভার স্কাউটদের সৎ নাগরিক হিসেবে গড়ে ওঠার আহ্বান প্রেসিডেন্টের - MZamin",
-  "তুরস্ক থেকে রুশ এস-৪০০ কেনার পরিকল্পনা অস্বীকার ইন্দোনেশিয়ার - MZamin"
+  "তুরস্ক থেকে রুশ এস-৪০০ কেনার পরিকল্পনা অস্বীকার ইন্দোনেশিয়ার - MZamin",
+  "ফ্যাসিস্টদের লুটপাট থেকে শিক্ষকদের কল্যাণ তহবিলও রেহাই পায়নি: প্রধানমন্ত্রী",
+  "শিক্ষকদের অবসরকালীন ভাতা পেতে আর কোনো ভোগান্তি হবে না: প্রধানমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
