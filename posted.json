@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/IuYrYOl0AEqv/",
-  "https://dailysangram.com/bangladesh/country-news/XVN7FfU3VI6G/",
-  "https://dailysangram.com/bangladesh/country-news/W2vzU7dMOJy8/",
   "https://dailysangram.com/bangladesh/country-news/mIbWNTnoGGxL/",
   "https://www.mzamin.com/article/69398",
   "https://www.mzamin.com/article/69396",
@@ -2999,17 +2996,12 @@
   "https://dailysangram.com/bangladesh/accidents/uF0ZUVlZllOSvwFf/",
   "https://dailysangram.com/international/9GlBjSpHkjEAauBF/",
   "https://www.mzamin.com/article/73900",
-  "https://www.mzamin.com/article/73901"
+  "https://www.mzamin.com/article/73901",
+  "https://dailysangram.com/bangladesh/capital/pg7ZpnfLLL1meVXS/",
+  "https://www.mzamin.com/article/73903",
+  "https://www.mzamin.com/article/73902"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/CY7209efO8fN2V8T/",
-   "time": "2026-12-19T09:50:43.992321+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71689",
-   "time": "2026-12-19T09:50:57.055718+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/71DaltFBhWJLq1Bu/",
    "time": "2026-12-19T10:00:52.345708+00:00"
@@ -7237,12 +7229,21 @@
   {
    "url": "https://www.mzamin.com/article/73901",
    "time": "2026-12-26T09:32:01.375360+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/pg7ZpnfLLL1meVXS/",
+   "time": "2026-12-26T09:50:45.519687+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73903",
+   "time": "2026-12-26T09:51:24.940598+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73902",
+   "time": "2026-12-26T09:51:36.203837+00:00"
   }
  ],
  "titles": [
-  "স্টাফ কোর্স সম্পন্ন করে ‘পিএসসি’ অর্জন করলেন বাহিনীর প্রথম কর্মকর্তা - MZamin",
-  "৯ ওভারে ৯ মেডেন, হ্যাটট্রিকসহ সজনার বিশ্বরেকর্ড - MZamin",
-  "বৃষ্টিভেজা এক অসমাপ্ত প্রেম, নিঃসঙ্গ কাউবয় ও হলিউডের এক কিংবদন্তির চিরবিদায় - MZamin",
   "রহনপুর মডেল সরকারি প্রাথমিক বিদ্যালয়ে বার্ষিক ফলাফল প্রকাশ ও নতুন বই বিতরণ",
   "কুড়িগ্রামে সন্ত্রাসবিরোধী আইনে আটক-৩",
   "মোংলা বন্দরে মাত্র ২০ ঘণ্টায় ১ হাজার ১৫৪টি রিকন্ডিশন গাড়ি খালাস",
@@ -7539,7 +7540,10 @@
   "খোকসায় বাসচাপায় শিশুসহ নিহত ৫, আহত অন্তত ১০",
   "বড়দিনে ব্রাজিলে বৃদ্ধাশ্রমে ভয়াবহ অগ্নিকাণ্ডে নিহত ১৩",
   "তায়েজে নিরাপদ মানবিক করিডর খুলতে হুতিদের ওপর আন্তর্জাতিক চাপের আহ্বান - MZamin",
-  "পতিত ফ্যাসিস্টদের সকল নাশকতা মোকাবেলার ক্ষমতা আমাদের রয়েছে: বাণিজ্যমন্ত্রী - MZamin"
+  "পতিত ফ্যাসিস্টদের সকল নাশকতা মোকাবেলার ক্ষমতা আমাদের রয়েছে: বাণিজ্যমন্ত্রী - MZamin",
+  "শাহজালাল বিমানবন্দরে দর্শনার্থী পাস বন্ধ",
+  "গাজীপুরে হামলা চালিয়ে মারধর-ভাঙচুরের অভিযোগ, নিরাপত্তার দাবি - MZamin",
+  "মেডিকেলে ভর্তির সুযোগ পেয়েও দুশ্চিন্তায় বৃষ্টি, সামর্থ্য নেই শ্রমিক বাবার - MZamin"
  ],
  "seeded": [
   "dailysangram",
