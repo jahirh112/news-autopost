@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69403",
-  "https://dailysangram.com/bangladesh/court/N0SKhFlA7U0y/",
-  "https://www.mzamin.com/article/69404",
-  "https://dailysangram.com/bangladesh/politics/YUEzMhM6GveX/",
   "https://www.mzamin.com/article/69406",
   "https://www.mzamin.com/article/69405",
   "https://www.mzamin.com/article/69407",
@@ -2999,37 +2995,13 @@
   "https://www.mzamin.com/article/73907",
   "https://dailysangram.com/bangladesh/country-news/yknLvDRO5AnWpX71/",
   "https://dailysangram.com/bangladesh/politics/aP8MxHQYeWaH7zcU/",
-  "https://dailysangram.com/bangladesh/country-news/mlEbN6cMBZYjUNlf/"
+  "https://dailysangram.com/bangladesh/country-news/mlEbN6cMBZYjUNlf/",
+  "https://www.mzamin.com/article/73908",
+  "https://dailysangram.com/bangladesh/politics/RNVAVLbDoVerYRB7/",
+  "https://dailysangram.com/bangladesh/education-campus/v74Xe9GUpJ5AN3hy/",
+  "https://dailysangram.com/bangladesh/politics/R7Ik4XX82nMlVXR8/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71698",
-   "time": "2026-12-19T11:01:08.377139+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71695",
-   "time": "2026-12-19T11:01:18.495901+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/vboqnMHXgUALLkEY/",
-   "time": "2026-12-19T11:01:29.401809+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/court/BXX1BN0BaTioVD4W/",
-   "time": "2026-12-19T11:01:41.461631+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71697",
-   "time": "2026-12-19T11:01:50.331132+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/QosHGx3Myd6xe7cm/",
-   "time": "2026-12-19T11:10:49.017137+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71700",
-   "time": "2026-12-19T11:10:57.799337+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71702",
    "time": "2026-12-19T11:30:48.580429+00:00"
@@ -7213,10 +7185,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mlEbN6cMBZYjUNlf/",
    "time": "2026-12-26T11:00:53.979616+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73908",
+   "time": "2026-12-26T11:11:45.372901+00:00"
   }
  ],
  "titles": [
-  "খুলনা সিটি কলেজ থেকে ককটেলসদৃশ দু’টি বস্তু উদ্ধার",
   "বক্সিং ডে টেস্ট শেষ রেনশর, কামিন্স-হ্যাজেলউডদের নিয়ে স্বস্তি - MZamin",
   "কুড়িগ্রামে \"দৈনিক ইত্তেফাকের\" প্রতিষ্ঠাবার্ষিকী পালিত",
   "নতুন বইয়ের ঘ্রাণে মুখর তানযীমুল উম্মাহ আলিম মাদ্রাসা, শতভাগ পাসের ধারাবাহিক সাফল্য",
@@ -7515,7 +7490,8 @@
   "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ সংগঠন ছাত্রলীগের ২ কর্মী নিহত",
   "গাজীপুরে জামায়াত নেতার বাসায় ৪০-৫০ জনের দল নিয়ে হামলা, ৫ লাখ টাকা চাঁদা দাবির অভিযোগ",
   "স্ত্রীর সম্পদ রক্ষায় এবার নিজের জীবনের নিরাপত্তা চাইলেন সাময়িক বরখাস্ত বিচারক",
-  "গজারিয়ায় মুন্সীগঞ্জ স্কলারস ফাউন্ডেশনের বৃত্তি পরিক্ষা অনুষ্ঠিত"
+  "গজারিয়ায় মুন্সীগঞ্জ স্কলারস ফাউন্ডেশনের বৃত্তি পরিক্ষা অনুষ্ঠিত",
+  "এলপিজির দাম বৃদ্ধি: দায় কার, বাস্তবতা কী? - MZamin"
  ],
  "seeded": [
   "dailysangram",
