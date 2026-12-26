@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69387",
-  "https://www.mzamin.com/article/69384",
   "https://www.mzamin.com/article/69383",
   "https://www.mzamin.com/article/69324",
   "https://www.mzamin.com/article/69323",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/73882",
   "https://www.mzamin.com/article/73883",
   "https://www.mzamin.com/article/73884",
-  "https://www.mzamin.com/article/73885"
+  "https://www.mzamin.com/article/73885",
+  "https://dailysangram.com/bangladesh/country-news/pkunWkeNh4iI/",
+  "https://www.mzamin.com/article/73886"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71679",
-   "time": "2026-12-19T07:40:34.910160+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71678",
-   "time": "2026-12-19T07:40:44.958686+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/71680",
    "time": "2026-12-19T08:10:41.545627+00:00"
@@ -7201,10 +7193,13 @@
   {
    "url": "https://www.mzamin.com/article/73885",
    "time": "2026-12-26T07:30:55.233075+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/pkunWkeNh4iI/",
+   "time": "2026-12-26T07:50:37.207561+00:00"
   }
  ],
  "titles": [
-  "৫.১ মাত্রার ভূমিকম্পে কাঁপল দেশ",
   "নির্বাসন, প্রত্যর্পণ এবং কূটনৈতিক বিচ্ছেদ: ভারত–বাংলাদেশ অচলাবস্থার ঐতিহাসিক নজির - MZamin",
   "রোহিঙ্গা ক্যাম্পে ভয়াবহ আগুন - MZamin",
   "সিঙ্গাপুরে বেপরোয়া ভারতীয় বাসচালক, গুলিতে নিহত - MZamin",
@@ -7503,7 +7498,8 @@
   "৩টি উদ্দেশ্য থাকতে পারে শেখ হাসিনার ফেরার ঘোষণায় - MZamin",
   "একটি পতাকা, একটি ইতিহাস—আ স ম আবদুর রবের বিদায় - MZamin",
   "ভাঙ্গায় টোলপ্লাজা ও পুলিশ বক্সে আগুন - MZamin",
-  "কঠোরভাবে দুষ্টের দমন ও সর্বশক্তি দিয়ে শিষ্টের পালন সরকার ও রাষ্ট্রের সাংবিধানিক দায়িত্ব - MZamin"
+  "কঠোরভাবে দুষ্টের দমন ও সর্বশক্তি দিয়ে শিষ্টের পালন সরকার ও রাষ্ট্রের সাংবিধানিক দায়িত্ব - MZamin",
+  "ভাঙ্গায় দেশীয় অস্ত্র ও ককটেল নিয়ে কার্যক্রম নিষিদ্ধ আ.লীগের অবস্থান, বিজিবির ওপর হামলা"
  ],
  "seeded": [
   "dailysangram",
