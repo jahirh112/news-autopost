@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/WuPUgcr7g5na/",
-  "https://www.mzamin.com/article/69410",
-  "https://dailysangram.com/bangladesh/Lq2Uvpgr9RhU/",
   "https://www.mzamin.com/article/69413",
   "https://www.mzamin.com/article/69412",
   "https://www.mzamin.com/article/69411",
@@ -2999,17 +2996,12 @@
   "https://www.mzamin.com/article/73911",
   "https://dailysangram.com/bangladesh/country-news/MLG7SP7mCONK5gbB/",
   "https://www.mzamin.com/article/73913",
-  "https://www.mzamin.com/article/73912"
+  "https://www.mzamin.com/article/73912",
+  "https://www.mzamin.com/article/73915",
+  "https://www.mzamin.com/article/73916",
+  "https://www.mzamin.com/article/73914"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/71705",
-   "time": "2026-12-19T11:50:42.600470+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/71704",
-   "time": "2026-12-19T11:50:53.221277+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/9ktjO4cSAABUqtpu/",
    "time": "2026-12-19T12:00:49.453144+00:00"
@@ -7197,12 +7189,21 @@
   {
    "url": "https://www.mzamin.com/article/73912",
    "time": "2026-12-26T11:41:09.146694+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73915",
+   "time": "2026-12-26T11:50:52.852342+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73916",
+   "time": "2026-12-26T11:51:03.675958+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73914",
+   "time": "2026-12-26T11:51:12.302358+00:00"
   }
  ],
  "titles": [
-  "গাকৃবি হাই স্কুলে আগাম বই বিতরণ উৎসবের উদ্বোধন করলেন ভিসি",
-  "সিয়ামের মৃত্যুতে ফের উত্তপ্ত টেকেরহাট, ষষ্ঠ দিনেও অবরোধ - MZamin",
-  "হুকুমের গোলাম ভিসি-প্রোভিসি কর্তৃক মব করে দলীয় ক্যাডারকে শিক্ষক নিয়োগ অবৈধ: সাদিক কায়েম",
   "ইংল্যান্ড সিরিজের বাকি দুই টেস্টেও নেই এনগিডি - MZamin",
   "এমএফএস ব্যবহারে গ্রামীণ পরিবারের আয় বাড়ে বছরে লাখ টাকা",
   "সামাজিক যোগাযোগমাধ্যমে মতপ্রকাশের স্বাধীনতার নামে অনেক ক্ষেত্রে শালীনতা বজায় রাখা হচ্ছে না - MZamin",
@@ -7499,7 +7500,10 @@
   "প্রায় পরিত্যক্ত অবস্থা থেকে থার্ড টার্মিনাল উদ্বোধন করা হয়েছে-বিমান মন্ত্রী - MZamin",
   "সড়কের গাছ কেটে নৈরাজ্যকারীদের বিরুদ্ধে আইনগত ব্যবস্থা প্রক্রিয়াধীন: প্রতিমন্ত্রী শেখ ফরিদুল ইসলাম",
   "এমপি বানিয়ে সাকিবের ক্রিকেট ক্যারিয়ার শেষ করে দেয়া হয়েছে: স্পিকার - MZamin",
-  "‘ইমরান খানের বিরুদ্ধে মামলাগুলোই ভুয়া’, বললেন ওয়াসিম আকরাম - MZamin"
+  "‘ইমরান খানের বিরুদ্ধে মামলাগুলোই ভুয়া’, বললেন ওয়াসিম আকরাম - MZamin",
+  "ট্রেনিং ক্যাম্পে নির্যাতনে সেনার মৃত্যু, ব্যর্থতা স্বীকার করলেন জাপানের প্রতিরক্ষামন্ত্রী - MZamin",
+  "ওষুধের মান নিশ্চিতে তদারকি জোরদারের আহ্বান - MZamin",
+  "শিক্ষকদের ন্যায্য দাবি পূরণে সরকার আন্তরিক: রিজভী - MZamin"
  ],
  "seeded": [
   "dailysangram",
