@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69425",
-  "https://dailysangram.com/bangladesh/crime/4jmVwyDXyV58ygVQ/",
   "https://dailysangram.com/bangladesh/country-news/lgFZ9v5SgY8CHjN0/",
   "https://www.mzamin.com/article/69426",
   "https://www.mzamin.com/article/69427",
@@ -2999,21 +2997,11 @@
   "https://www.mzamin.com/article/73921",
   "https://dailysangram.com/bangladesh/politics/wzBTrchdB3gO82OS/",
   "https://www.mzamin.com/article/73922",
-  "https://dailysangram.com/bangladesh/crime/byCoRxPCz5hTLWDs/"
+  "https://dailysangram.com/bangladesh/crime/byCoRxPCz5hTLWDs/",
+  "https://dailysangram.com/bangladesh/crime/tU0DkHsJ00580841/",
+  "https://dailysangram.com/bangladesh/country-news/BTaCSvHjn1rya2rp/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/DGkSgpyKrICLKzrR/",
-   "time": "2026-12-19T14:30:55.735020+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/TusHLVSY91r6Qjs1/",
-   "time": "2026-12-19T14:31:06.752983+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/media/2mGNBLax2NmS/",
-   "time": "2026-12-19T14:40:43.696447+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/ClfEsoy4I6XU7YOd/",
    "time": "2026-12-19T14:50:51.319680+00:00"
@@ -7173,10 +7161,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/byCoRxPCz5hTLWDs/",
    "time": "2026-12-26T14:30:49.383758+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/tU0DkHsJ00580841/",
+   "time": "2026-12-26T14:41:44.651456+00:00"
   }
  ],
  "titles": [
-  "শতভাগ নিশ্চিত না হওয়া পর্যন্ত পুরোপুরি চালু হবে না ডিজিটাল ব্যাংকিং: বাংলাদেশ ব্যাংক - MZamin",
   "সাইবার সুরক্ষা আইনের খসড়ায় নাগরিক সমাজের নানামুখী দাবি; ৭ দিনের মধ্যে লিখিত সুপারিশ চাইল সরকার - MZamin",
   "সাতক্ষীরা সীমান্তে বিএসএফের হঠাৎ ব্যাপক মহড়া, সতর্ক অবস্থানে বিজিবি-জামায়াত-বিএনপি",
   "এজিএম-এ রানার অটোমোবাইলসের ১০% নগদ লভ্যাংশ অনুমোদন - MZamin",
@@ -7475,7 +7466,8 @@
   "জাতীয় ক্রীড়া পুরস্কার পেলেন আনসার-ভিডিপির চার সদস্য",
   "সাত বছরে ৯০টিরও বেশি দেশে বাংলাদেশের অনলাইন লার্নিং প্ল্যাটফর্ম ‘মজারু’ - MZamin",
   "পুরোনো ভুলের পুনরাবৃত্তি - MZamin",
-  "গাজীপুরে ছাত্রলীগের যুগ্ম আহ্বায়ক ইরফান মুন্সী আনান গ্রেপ্তার"
+  "গাজীপুরে ছাত্রলীগের যুগ্ম আহ্বায়ক ইরফান মুন্সী আনান গ্রেপ্তার",
+  "গাজীপুরে ১৪ বছরের কিশোরী উদ্ধার, অপহরণের অভিযোগে যুবক গ্রেপ্তার"
  ],
  "seeded": [
   "dailysangram",
