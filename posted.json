@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69383",
-  "https://www.mzamin.com/article/69324",
   "https://www.mzamin.com/article/69323",
   "https://www.mzamin.com/article/69322",
   "https://www.mzamin.com/article/69321",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/73884",
   "https://www.mzamin.com/article/73885",
   "https://dailysangram.com/bangladesh/country-news/pkunWkeNh4iI/",
-  "https://www.mzamin.com/article/73886"
+  "https://www.mzamin.com/article/73886",
+  "https://dailysangram.com/economy/c3Jev0wlm9X4/",
+  "https://www.mzamin.com/article/73887"
  ],
  "posts": [
   {
@@ -7197,11 +7197,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/pkunWkeNh4iI/",
    "time": "2026-12-26T07:50:37.207561+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/c3Jev0wlm9X4/",
+   "time": "2026-12-26T08:00:56.597955+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/73887",
+   "time": "2026-12-26T08:01:09.024292+00:00"
   }
  ],
  "titles": [
-  "নির্বাসন, প্রত্যর্পণ এবং কূটনৈতিক বিচ্ছেদ: ভারত–বাংলাদেশ অচলাবস্থার ঐতিহাসিক নজির - MZamin",
-  "রোহিঙ্গা ক্যাম্পে ভয়াবহ আগুন - MZamin",
   "সিঙ্গাপুরে বেপরোয়া ভারতীয় বাসচালক, গুলিতে নিহত - MZamin",
   "পাকিস্তানে বিদ্যমান ব্যবস্থার পরিবর্তন আনতেই হবে - MZamin",
   "প্রবাসীদের ড্রাইভিং লাইসেন্স দেয়া স্থগিত করল কুয়েত",
@@ -7499,7 +7505,9 @@
   "একটি পতাকা, একটি ইতিহাস—আ স ম আবদুর রবের বিদায় - MZamin",
   "ভাঙ্গায় টোলপ্লাজা ও পুলিশ বক্সে আগুন - MZamin",
   "কঠোরভাবে দুষ্টের দমন ও সর্বশক্তি দিয়ে শিষ্টের পালন সরকার ও রাষ্ট্রের সাংবিধানিক দায়িত্ব - MZamin",
-  "ভাঙ্গায় দেশীয় অস্ত্র ও ককটেল নিয়ে কার্যক্রম নিষিদ্ধ আ.লীগের অবস্থান, বিজিবির ওপর হামলা"
+  "ভাঙ্গায় দেশীয় অস্ত্র ও ককটেল নিয়ে কার্যক্রম নিষিদ্ধ আ.লীগের অবস্থান, বিজিবির ওপর হামলা",
+  "এশিয়ায় টানা তিন বছর খেলাপি ঋণের হারে শীর্ষে বাংলাদেশ",
+  "গোপালগঞ্জে নাশকতা করে সরকারের পতন ঘটানো যাবে না: আইনমন্ত্রী - MZamin"
  ],
  "seeded": [
   "dailysangram",
