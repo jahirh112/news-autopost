@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/P6iPFXO3GNUNTIRw/",
-  "https://dailysangram.com/bangladesh/national/kU9vGlnyekWfaUuq/",
   "https://www.mzamin.com/article/69446",
   "https://dailysangram.com/bangladesh/national/roaM8vbZHQv0raLB/",
   "https://www.mzamin.com/article/69445",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/capital/grNiKTHaDK3MjVsV/",
   "https://dailysangram.com/bangladesh/capital/STRLBipGjuLdPjyj/",
   "https://www.mzamin.com/article/74236",
-  "https://dailysangram.com/bangladesh/capital/bxgwdpOotN1mPJjF/"
+  "https://dailysangram.com/bangladesh/capital/bxgwdpOotN1mPJjF/",
+  "https://dailysangram.com/bangladesh/national/hM71kOqFX5lkzh34/",
+  "https://dailysangram.com/bangladesh/country-news/K9stA1lwiYs173sv/"
  ],
  "posts": [
   {
@@ -7185,11 +7185,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/bxgwdpOotN1mPJjF/",
    "time": "2026-12-26T17:40:45.484591+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/hM71kOqFX5lkzh34/",
+   "time": "2026-12-26T17:50:44.754880+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/K9stA1lwiYs173sv/",
+   "time": "2026-12-26T17:50:55.835571+00:00"
   }
  ],
  "titles": [
-  "বিটিভিকে জনগণের মুখপাত্র হয়ে উঠতে হবে: প্রধানমন্ত্রী - MZamin",
-  "শেখ হাসিনার প্রত্যাবর্তনের কৌশল: বৈধতা ও রাজনৈতিক টিকে থাকার লড়াই - MZamin",
   "সাইবার হামলায় কোনো গ্রাহকের ব্যক্তিগত তথ্য বা অর্থের ক্ষতি হয়নি: নগদ - MZamin",
   "পশ্চিমা তেল কোম্পানিগুলোর মুনাফা ২০ হাজার কোটি ডলার ছাড়াতে পারে - MZamin",
   "আগামীকাল জিন্নাহর জন্মবার্ষিকীতে শাহবাগে আধিপত্যবাদবিরোধী কার্নিভাল ও গণআলোচনা",
@@ -7487,7 +7493,9 @@
   "ফ্যামিলি কার্ডের তথ্য দিতে হবে সব পরিবারকে",
   "পশ্চিমবঙ্গে দুই আওয়ামী লীগ কর্মীকে গণধোলাই",
   "নৈরাজ্যকর পরিস্থিতি শক্ত হাতে দমনের নির্দেশনা দেয়া হয়েছে: স্বরাষ্ট্রমন্ত্রী - MZamin",
-  "ব্যাটারি চালিত অটো রিকশার ভাড়া নির্ধারণে কেউ বেজার কেউ খুশি"
+  "ব্যাটারি চালিত অটো রিকশার ভাড়া নির্ধারণে কেউ বেজার কেউ খুশি",
+  "স্বপ্ন পূরণের অপেক্ষায় বাউফলসহ দক্ষিণাঞ্চলের মানুষ",
+  "শূরা সদস্যদের তাকওয়ার জ্ঞান ও প্রজ্ঞায় উৎকর্ষ  সাধন করতে হবে   --মুজিবুর রহমান এমপি"
  ],
  "seeded": [
   "dailysangram",
