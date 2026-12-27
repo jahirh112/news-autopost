@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69814",
-  "https://www.mzamin.com/article/69813",
-  "https://dailysangram.com/bangladesh/country-news/mGLVAmr9fcgVgoPe/",
   "https://dailysangram.com/bangladesh/national/OHBxYQV9fzIUrOi3/",
   "https://dailysangram.com/bangladesh/politics/AKY7UMnMwHyoeR4s/",
   "https://www.mzamin.com/article/69817",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/capital/PFVnAdfKIYhxZ2K4/",
   "https://dailysangram.com/bangladesh/capital/46LhPt7SHLCekN73/",
   "https://dailysangram.com/bangladesh/capital/tnX5uSCSeMWX5ZNN/",
-  "https://dailysangram.com/economy/power-energy/gB7wISphE1h3ZCrL/"
+  "https://dailysangram.com/economy/power-energy/gB7wISphE1h3ZCrL/",
+  "https://dailysangram.com/bangladesh/national/oruiYQHltnkvDOMb/",
+  "https://dailysangram.com/bangladesh/national/HE5QbQU1vuqdN8vj/",
+  "https://dailysangram.com/bangladesh/capital/2T2fJUF2VNdjXToL/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/oRxcRtuElikUcaQh/",
-   "time": "2026-12-20T17:01:21.141136+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72302",
    "time": "2026-12-20T18:01:05.284887+00:00"
@@ -7253,12 +7249,21 @@
   {
    "url": "https://dailysangram.com/economy/power-energy/gB7wISphE1h3ZCrL/",
    "time": "2026-12-27T17:01:07.426879+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/oruiYQHltnkvDOMb/",
+   "time": "2026-12-27T17:10:44.700914+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/HE5QbQU1vuqdN8vj/",
+   "time": "2026-12-27T17:10:55.743784+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/2T2fJUF2VNdjXToL/",
+   "time": "2026-12-27T17:11:06.281489+00:00"
   }
  ],
  "titles": [
-  "খুলনায় অস্ত্র-গুলিসহ লবি বাহিনীর প্রধান গ্রেপ্তার - MZamin",
-  "বিকেএসপি’র গোল উৎসব - MZamin",
-  "চুয়াডাঙ্গায় কেরু চিনিকলের ২০২৬-২৭ আখমাড়াই মৌসুমের উদ্বোধন - MZamin",
   "সিলেট অঞ্চলে জামায়াতের থানা-উপজেলা আমীর- সেক্রেটারিদের ওরিয়েন্টেশন - MZamin",
   "ইতিহাস গড়ে ঈশান বললেন ‘কাল অন্য কেউ করবে’ - MZamin",
   "জকিগঞ্জে মিছিলের সময় যুবলীগ, ছাত্রলীগের ১৪ নেতাকর্মী গ্রেপ্তার - MZamin",
@@ -7555,7 +7560,10 @@
   "দেশে মোবাইল অ্যাক্সেসরিজ ও স্মার্টওয়াচ উৎপাদনে শুল্ক-কর রেয়াত অনুমোদন",
   "গুরুতর মানবাধিকার লঙ্ঘনের কারণে হাসিনার পাশে নেই পশ্চিমা বিশ্ব --আইসিজি",
   "হাসিনার ফেরা নিয়ে ভারতের কৌশলী কূটনীতি",
-  "বাণিজ্যিক উৎপাদনের পথে আরও এক ধাপ এগিয়ে রূপপুর"
+  "বাণিজ্যিক উৎপাদনের পথে আরও এক ধাপ এগিয়ে রূপপুর",
+  "জনগণের রায়ে ক্ষমতাচ্যুত হয়ে ফের ক্ষমতা দখলের চেষ্টা অন্যায় দাবি: রাষ্ট্রপতি",
+  "গঙ্গা চুক্তির কার্যকারিতা শেষ হতে চার দিন বাকি ১ জানুয়ারির পর ঢাকা-দিল্লীর সম্পর্ক কোন পথে",
+  "গার্মেন্টস শ্রমিকদের মূল মজুরি পুনর্নির্ধারণ  ৯ শতাংশ ইনক্রিমেন্ট বহাল ও ছাঁটাই বন্ধের দাবি"
  ],
  "seeded": [
   "dailysangram",
