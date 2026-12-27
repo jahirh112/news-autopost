@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69744",
-  "https://www.mzamin.com/article/69746",
-  "https://www.mzamin.com/article/69745",
   "https://www.mzamin.com/article/69748",
   "https://www.mzamin.com/article/69747",
   "https://dailysangram.com/bangladesh/capital/npjp0unqLaNg/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/74269",
   "https://www.mzamin.com/article/74272",
   "https://www.mzamin.com/article/74271",
-  "https://dailysangram.com/bangladesh/country-news/kCQGJ3XGLttM/"
+  "https://dailysangram.com/bangladesh/country-news/kCQGJ3XGLttM/",
+  "https://dailysangram.com/bangladesh/nBh8ooRq17Uf/",
+  "https://dailysangram.com/bangladesh/country-news/LJXskippGRmA/",
+  "https://www.mzamin.com/article/74273"
  ],
  "posts": [
   {
@@ -7265,12 +7265,21 @@
   {
    "url": "https://www.mzamin.com/article/74271",
    "time": "2026-12-27T06:50:52.186719+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/nBh8ooRq17Uf/",
+   "time": "2026-12-27T07:00:48.824056+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/LJXskippGRmA/",
+   "time": "2026-12-27T07:00:57.322734+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74273",
+   "time": "2026-12-27T07:01:08.717602+00:00"
   }
  ],
  "titles": [
-  "মার্কিন সেনা রাখতে রেকর্ড ১ হাজার কোটি ডলার ব্যয় করবে জাপান - MZamin",
-  "খুলনা মহানগরী শ্রমিক কল্যাণ ফেডারেশনের সভাপতি ফারাজী, সাধারণ সম্পাদক মাহফুজ",
-  "গঙ্গার পানিবণ্টন চুক্তির ত্রিশ সালা মেয়াদ শেষ",
   "বিমানবন্দরে আটকে দেয়া হলো চিত্রনায়িকা নুসরাত ফারিয়াকে - MZamin",
   "আ স ম আবদুর রবের জানাজা কাল, অংশ নেবেন প্রধানমন্ত্রী - MZamin",
   "গোপালগঞ্জে দিয়ে ১১ জেলার যান চলাচল শুরু - MZamin",
@@ -7567,7 +7576,10 @@
   "গুথুমার চৌধুরী বাড়ি থেকে বিশ্ববাংলার বেতারতরঙ্গ - MZamin",
   "চবি’র প্রবেশপথে বালু ফেলে ছাত্রলীগের সড়ক অবরোধের চেষ্টা - MZamin",
   "ময়মনসিংহে আওয়ামী লীগের মহাসড়ক অবরোধ, বিএনপি কার্যালয়ে অগ্নিসংযোগ - MZamin",
-  "অনলাইন নিউজ পোর্টালের অফিস থেকে আটক ১৬ - MZamin"
+  "অনলাইন নিউজ পোর্টালের অফিস থেকে আটক ১৬ - MZamin",
+  "প্রত্যর্পণ ছাড়া হাসিনাকে দেশে ফেরানো হবে না, দিল্লিকে বার্তা ঢাকার",
+  "বাংলাদেশ নৌ স্কাউটসের প্রেসিডেন্ট’স অ্যাওয়ার্ড পেলেন খুলনার অহনা",
+  "ট্রাম্প কি কিউবা আক্রমণ করবেন, এখনই কেন? - MZamin"
  ],
  "seeded": [
   "dailysangram",
