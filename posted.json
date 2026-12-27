@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69691",
   "https://www.mzamin.com/article/69690",
   "https://www.mzamin.com/article/69448",
   "https://www.mzamin.com/article/69689",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/74247",
   "https://www.mzamin.com/article/74249",
   "https://www.mzamin.com/article/74248",
-  "https://dailysangram.com/international/U6mHuzCZZZvD/"
+  "https://dailysangram.com/international/U6mHuzCZZZvD/",
+  "https://www.mzamin.com/article/74250"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72002",
-   "time": "2026-12-20T03:20:38.062692+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72003",
    "time": "2026-12-20T03:30:59.925712+00:00"
@@ -7233,10 +7229,13 @@
   {
    "url": "https://dailysangram.com/international/U6mHuzCZZZvD/",
    "time": "2026-12-27T03:10:44.041284+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74250",
+   "time": "2026-12-27T03:30:42.937451+00:00"
   }
  ],
  "titles": [
-  "হাসিনার ছবি সংবলিত ব্যানার টাঙিয়ে বই বিতরণ, অতঃপর... - MZamin",
   "সারা দেশে হাই অ্যালার্ট - MZamin",
   "ইতিহাসের সাহসী কণ্ঠস্বরের বিদায় - MZamin",
   "নতুন বইয়ের গন্ধে মাতোয়ারা দেশ - MZamin",
@@ -7535,7 +7534,8 @@
   "ভারতে বিদেশিদের রাজনৈতিক তৎপরতায় বিধিনিষেধ - MZamin",
   "টোল প্লাজায় এলোপাতাড়ি গুলি, ভিডিও ভাইরাল - MZamin",
   "ঢাকা আসছেন পাকিস্তান, নেপাল, মালদ্বীপসহ এশিয়ার ৫ মন্ত্রী - MZamin",
-  "ইরাকজুড়ে ‘হাই অ্যালার্ট’ জারি"
+  "ইরাকজুড়ে ‘হাই অ্যালার্ট’ জারি",
+  "আ.লীগ নেতা-কর্মীদের কিছুতেই যশোরে ঢুকতে দেবে না সরকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
