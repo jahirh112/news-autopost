@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/01iCsT5R5NyAHgn7/",
   "https://www.mzamin.com/article/69814",
   "https://www.mzamin.com/article/69813",
   "https://dailysangram.com/bangladesh/country-news/mGLVAmr9fcgVgoPe/",
@@ -2999,21 +2998,10 @@
   "https://dailysangram.com/bangladesh/national/W8om69NGta7R7OZz/",
   "https://dailysangram.com/bangladesh/capital/PFVnAdfKIYhxZ2K4/",
   "https://dailysangram.com/bangladesh/capital/46LhPt7SHLCekN73/",
-  "https://dailysangram.com/bangladesh/capital/tnX5uSCSeMWX5ZNN/"
+  "https://dailysangram.com/bangladesh/capital/tnX5uSCSeMWX5ZNN/",
+  "https://dailysangram.com/economy/power-energy/gB7wISphE1h3ZCrL/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/fEhpWVINv7DMKqtM/",
-   "time": "2026-12-20T16:51:46.421598+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/court/btaQBbaRnICCKnwT/",
-   "time": "2026-12-20T17:00:55.912145+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/A0cGMMh8UQ4pXkZb/",
-   "time": "2026-12-20T17:01:09.256039+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/oRxcRtuElikUcaQh/",
    "time": "2026-12-20T17:01:21.141136+00:00"
@@ -7261,10 +7249,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/46LhPt7SHLCekN73/",
    "time": "2026-12-27T16:51:06.702311+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/power-energy/gB7wISphE1h3ZCrL/",
+   "time": "2026-12-27T17:01:07.426879+00:00"
   }
  ],
  "titles": [
-  "সেঞ্চুরিয়নের দুর্গে ইংল্যান্ডের পরীক্ষা, সিরিজ বাঁচাতে মরিয়া প্রোটিয়ারা - MZamin",
   "খুলনায় অস্ত্র-গুলিসহ লবি বাহিনীর প্রধান গ্রেপ্তার - MZamin",
   "বিকেএসপি’র গোল উৎসব - MZamin",
   "চুয়াডাঙ্গায় কেরু চিনিকলের ২০২৬-২৭ আখমাড়াই মৌসুমের উদ্বোধন - MZamin",
@@ -7563,7 +7554,8 @@
   "ভাঙ্গায় পুলিশের টহল দলের ওপর হামলা, আহত ১২ - MZamin",
   "দেশে মোবাইল অ্যাক্সেসরিজ ও স্মার্টওয়াচ উৎপাদনে শুল্ক-কর রেয়াত অনুমোদন",
   "গুরুতর মানবাধিকার লঙ্ঘনের কারণে হাসিনার পাশে নেই পশ্চিমা বিশ্ব --আইসিজি",
-  "হাসিনার ফেরা নিয়ে ভারতের কৌশলী কূটনীতি"
+  "হাসিনার ফেরা নিয়ে ভারতের কৌশলী কূটনীতি",
+  "বাণিজ্যিক উৎপাদনের পথে আরও এক ধাপ এগিয়ে রূপপুর"
  ],
  "seeded": [
   "dailysangram",
