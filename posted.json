@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69806",
   "https://www.mzamin.com/article/69808",
   "https://www.mzamin.com/article/69809",
   "https://dailysangram.com/bangladesh/country-news/8i8fcIrLkti1qUr9/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74571",
   "https://dailysangram.com/bangladesh/crime/LGEat0UHYqkdtUsf/",
   "https://dailysangram.com/bangladesh/politics/rzowaZBSvQPbfHXq/",
-  "https://www.mzamin.com/article/74596"
+  "https://www.mzamin.com/article/74596",
+  "https://www.mzamin.com/article/74600"
  ],
  "posts": [
   {
@@ -7257,10 +7257,13 @@
   {
    "url": "https://www.mzamin.com/article/74596",
    "time": "2026-12-27T15:40:45.620294+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74600",
+   "time": "2026-12-27T15:50:37.225815+00:00"
   }
  ],
  "titles": [
-  "বালিকা প্রীতি বাস্কেটবলে জয়ী লাল দল - MZamin",
   "জমি নিয়ে বিরোধে দুই পক্ষের সংঘর্ষ টেঁটাবিদ্ধসহ আহত ১৬ - MZamin",
   "লোকজ খেলা ছড়িয়ে দিতে চায় সরকার: আমিনুল হক - MZamin",
   "থার্ড টার্মিনালে উচ্ছ্বসিত যাত্রীরা - MZamin",
@@ -7559,7 +7562,8 @@
   "হাদির রক্তের মধ্য দিয়েই বাংলাদেশকে রক্ষা করার সংগ্রাম এগিয়ে নিতে হবে",
   "বিচারকদের আবাসন ও যানবাহনের নিরাপত্তা নিশ্চিতের অনুরোধ - MZamin",
   "পাবনায় বিএনপি নেতাকে কুপিয়ে হত্যা",
-  "আগের চেয়েও শক্তিশালীভাবে পারমাণবিক কার্যক্রম চালাবে ইরান - MZamin"
+  "আগের চেয়েও শক্তিশালীভাবে পারমাণবিক কার্যক্রম চালাবে ইরান - MZamin",
+  "নিজ দলে শুদ্ধি অভিযান পরিচালনার আহ্বান - MZamin"
  ],
  "seeded": [
   "dailysangram",
