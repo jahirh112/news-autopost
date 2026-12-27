@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69812",
-  "https://dailysangram.com/bangladesh/national/HFSrZS71dYhcNJcR/",
-  "https://www.mzamin.com/article/69810",
-  "https://www.mzamin.com/article/69811",
   "https://dailysangram.com/bangladesh/country-news/01iCsT5R5NyAHgn7/",
   "https://www.mzamin.com/article/69814",
   "https://www.mzamin.com/article/69813",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/country-news/UB42cvinT2xtcacE/",
   "https://www.mzamin.com/article/74637",
   "https://dailysangram.com/bangladesh/politics/Tuh6zgrUGIlG9mq5/",
-  "https://dailysangram.com/bangladesh/politics/rhCC2V5j7OQNQliy/"
+  "https://dailysangram.com/bangladesh/politics/rhCC2V5j7OQNQliy/",
+  "https://dailysangram.com/bangladesh/national/W8om69NGta7R7OZz/",
+  "https://dailysangram.com/bangladesh/capital/PFVnAdfKIYhxZ2K4/",
+  "https://dailysangram.com/bangladesh/capital/46LhPt7SHLCekN73/",
+  "https://dailysangram.com/bangladesh/capital/tnX5uSCSeMWX5ZNN/"
  ],
  "posts": [
   {
@@ -7249,12 +7249,21 @@
   {
    "url": "https://www.mzamin.com/article/74637",
    "time": "2026-12-27T16:40:58.077971+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/W8om69NGta7R7OZz/",
+   "time": "2026-12-27T16:50:45.338063+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/PFVnAdfKIYhxZ2K4/",
+   "time": "2026-12-27T16:50:56.210401+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/46LhPt7SHLCekN73/",
+   "time": "2026-12-27T16:51:06.702311+00:00"
   }
  ],
  "titles": [
-  "তারেক রহমানের দেশে ফেরা দিবসে সিলেট জেলা বিএনপি’র র‌্যালি - MZamin",
-  "গৌরবের ওল্ড ট্রাফোর্ডে কেন পতনের সুর - MZamin",
-  "সুন্দরবনে ইঞ্জিনচালিত ট্রলারসহ ৫ জেলে আটক - MZamin",
   "সেঞ্চুরিয়নের দুর্গে ইংল্যান্ডের পরীক্ষা, সিরিজ বাঁচাতে মরিয়া প্রোটিয়ারা - MZamin",
   "খুলনায় অস্ত্র-গুলিসহ লবি বাহিনীর প্রধান গ্রেপ্তার - MZamin",
   "বিকেএসপি’র গোল উৎসব - MZamin",
@@ -7551,7 +7560,10 @@
   "নিজ দলে শুদ্ধি অভিযান পরিচালনার আহ্বান - MZamin",
   "ছাত্রশিবিরের কেন্দ্রীয় কার্যকরী পরিষদের শেষ অধিবেশন",
   "গণমাধ্যমে ‘প্রত্যর্পণ’ না করার ইঙ্গিত শেখ হাসিনাকে নিয়ে দোটানায় ভারত?",
-  "ভাঙ্গায় পুলিশের টহল দলের ওপর হামলা, আহত ১২ - MZamin"
+  "ভাঙ্গায় পুলিশের টহল দলের ওপর হামলা, আহত ১২ - MZamin",
+  "দেশে মোবাইল অ্যাক্সেসরিজ ও স্মার্টওয়াচ উৎপাদনে শুল্ক-কর রেয়াত অনুমোদন",
+  "গুরুতর মানবাধিকার লঙ্ঘনের কারণে হাসিনার পাশে নেই পশ্চিমা বিশ্ব --আইসিজি",
+  "হাসিনার ফেরা নিয়ে ভারতের কৌশলী কূটনীতি"
  ],
  "seeded": [
   "dailysangram",
