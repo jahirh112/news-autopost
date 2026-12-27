@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69781",
-  "https://www.mzamin.com/article/69780",
-  "https://www.mzamin.com/article/69784",
-  "https://www.mzamin.com/article/69785",
   "https://www.mzamin.com/article/69786",
   "https://www.mzamin.com/article/69787",
   "https://dailysangram.com/bangladesh/crime/OxZUNMMFU3eSn0G5/",
@@ -2999,17 +2995,13 @@
   "https://www.mzamin.com/article/74307",
   "https://dailysangram.com/bangladesh/politics/ziWxwqj8Ot8vLN7R/",
   "https://www.mzamin.com/article/74306",
-  "https://www.mzamin.com/article/74308"
+  "https://www.mzamin.com/article/74308",
+  "https://dailysangram.com/bangladesh/country-news/xHtCcLLqh5zIZVbx/",
+  "https://www.mzamin.com/article/74309",
+  "https://dailysangram.com/bangladesh/politics/zbPTXsxksEVVxhuM/",
+  "https://dailysangram.com/bangladesh/politics/inzgYjJqthw5YQlm/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/Koin7qiwCHLlHt0O/",
-   "time": "2026-12-20T12:41:01.038715+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/BL2DvxHXHCTrLn8F/",
-   "time": "2026-12-20T12:50:55.255107+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72058",
    "time": "2026-12-20T12:51:09.160655+00:00"
@@ -7241,11 +7233,17 @@
   {
    "url": "https://www.mzamin.com/article/74308",
    "time": "2026-12-27T12:40:43.804857+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/xHtCcLLqh5zIZVbx/",
+   "time": "2026-12-27T12:50:49.527507+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74309",
+   "time": "2026-12-27T12:50:59.713707+00:00"
   }
  ],
  "titles": [
-  "বিশ্ব আশেকে রাসুল সম্মেলন থেকে আত্মশুদ্ধির মাধ্যমে বিশ্বশান্তি প্রতিষ্ঠার আহ্বান - MZamin",
-  "মিশিগান বিএনপি নেতা রবিনকে বিশ্বনাথে সংবর্ধনা - MZamin",
   "বড়দিনে খ্রিস্টান সম্প্রদায়কে জিএমপি কমিশনারের শুভেচ্ছা",
   "সংবিধান সংশোধনে একতরফাই এগুচ্ছে সরকার, সংকটের আশঙ্কা",
   "আওয়ামী লীগের বিরুদ্ধে প্রতিরোধ গড়ে তোলার ঘোষণা ছাত্রশিবিরের",
@@ -7543,7 +7541,9 @@
   "দেশের ৬৪ জেলায় পারফর্মিং আর্টস কলেজ প্রতিষ্ঠা করবে জাতীয় বিশ্ববিদ্যালয়",
   "মিতব্যায়ী বোলিংয়ে আবারো শিকার ধরলেন মোস্তাফিজ - MZamin",
   "মালদ্বীপে কৃতী প্রবাসীদের সম্মাননা দিলো বাংলাদেশ হাইকমিশন - MZamin",
-  "এমপি গিয়াস কাদেরের গাড়িবহরে আওয়ামী লীগের হামলা, পুলিশের গাড়ি ভাঙচুর - MZamin"
+  "এমপি গিয়াস কাদেরের গাড়িবহরে আওয়ামী লীগের হামলা, পুলিশের গাড়ি ভাঙচুর - MZamin",
+  "২০ বছর পর দেশে গণতান্ত্রিক সরকার এসেছে: ববি হাজ্জাজ",
+  "নিক্সন চৌধুরীর সহযোগীকে আটক করে পুলিশে দিল জবি ছাত্রদল - MZamin"
  ],
  "seeded": [
   "dailysangram",
