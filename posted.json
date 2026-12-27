@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69750",
   "https://dailysangram.com/bangladesh/capital/xexTk88iI6Kq/",
   "https://dailysangram.com/bangladesh/7f6Thn65wDfX/",
   "https://www.mzamin.com/article/69751",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74276",
   "https://www.mzamin.com/article/74275",
   "https://www.mzamin.com/article/74274",
-  "https://dailysangram.com/bangladesh/luRCFCAvWsA2/"
+  "https://dailysangram.com/bangladesh/luRCFCAvWsA2/",
+  "https://www.mzamin.com/article/74277"
  ],
  "posts": [
   {
@@ -7293,10 +7293,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/luRCFCAvWsA2/",
    "time": "2026-12-27T07:11:18.341245+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74277",
+   "time": "2026-12-27T07:20:37.786742+00:00"
   }
  ],
  "titles": [
-  "যেকোনো নৈরাজ্যকর পরিস্থিতি সৃষ্টি করতে চাইলে কঠোর হাতে দমন - MZamin",
   "চুয়াডাঙ্গায় তিন স্থানে ককটেল বিস্ফোরণ, ছাত্রলীগ নেতার বাড়িতে আগুন - MZamin",
   "রেললাইনে গাছ ফেলে হাওড় এক্সপ্রেস উল্টে দেওয়ার চেষ্টা!",
   "‘রাজ্য’ সিনেমা নিয়ে শাকিব-পরিচালকের দ্বন্দ্বের গুঞ্জন - MZamin",
@@ -7595,7 +7598,8 @@
   "হাটহাজারীতে সড়ক অবরোধ, ছাত্রদল-ছাত্রলীগ সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি - MZamin",
   "কলকাতায় ফিরে সংবাদ সম্মেলন করতে পারেন হাসিনা, সংবর্ধনা দিতে সীমান্তে মঞ্চ, আরও যেসব প্রস্তুতি - MZamin",
   "তিনি কীভাবে আসবেন, ভিসা-ট্রাভেল ডকুমেন্ট কোথায়? - MZamin",
-  "চট্টগ্রামে শীতার্তদের মধ্যে কম্বল বিতরণ করল রোটারি ক্লাব অব চিটাগং খুলশী সেন্ট্রাল"
+  "চট্টগ্রামে শীতার্তদের মধ্যে কম্বল বিতরণ করল রোটারি ক্লাব অব চিটাগং খুলশী সেন্ট্রাল",
+  "অভিনেত্রী তানজিন তিশার জামিন বাতিল, গ্রেপ্তারি পরোয়ানা জারি - MZamin"
  ],
  "seeded": [
   "dailysangram",
