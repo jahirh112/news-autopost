@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69797",
-  "https://dailysangram.com/bangladesh/politics/MzkKvsjmyDPe6jbg/",
-  "https://dailysangram.com/international/td7cLKu9c4iKZ5kB/",
   "https://www.mzamin.com/article/69800",
   "https://dailysangram.com/international/bnQeJ4bOuOU5U8pX/",
   "https://www.mzamin.com/article/69801",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/74342",
   "https://www.mzamin.com/article/74341",
   "https://dailysangram.com/bangladesh/politics/xmCmwBwWpY3kqsLT/",
-  "https://www.mzamin.com/article/74350"
+  "https://www.mzamin.com/article/74350",
+  "https://www.mzamin.com/article/74351",
+  "https://dailysangram.com/bangladesh/politics/HUcCkzGYUh55msrc/",
+  "https://dailysangram.com/bangladesh/national/Xaenuze8WXV44GN8/"
  ],
  "posts": [
   {
@@ -7261,10 +7261,13 @@
   {
    "url": "https://www.mzamin.com/article/74350",
    "time": "2026-12-27T14:50:47.082129+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74351",
+   "time": "2026-12-27T15:00:57.604469+00:00"
   }
  ],
  "titles": [
-  "বার আউলিয়া কলেজের গভর্নিং বডির সভাপতি হলেন স্বাধীন - MZamin",
   "চৌগাছার ২২ কিলোমিটার সীমান্তে নজরদারি জোরদার - MZamin",
   "মৌলভীবাজার হোটেল শ্রমিক ইউনিয়নের সম্মেলন সম্পন্ন - MZamin",
   "কিংসের কষ্টার্জিত জয়, ছন্দে পুলিশ মোহামেডান - MZamin",
@@ -7563,7 +7566,8 @@
   "দেশের আইনশৃঙ্খলা পরিস্থিতির অবনতিতে সিএসসির গভীর উদ্বেগ",
   "‘ভালো শিক্ষার্থী হলেই চলবে না, ভালো মানুষ হতে হবে’ - MZamin",
   "‘শিক্ষার প্রকৃত সাফল্য জিপিএ নয়, বরং মনুষ্যত্ব ও দায়িত্ববোধের জাগরণ’ - MZamin",
-  "দুই দশক পর ফের অ্যামচেম বিজনেস অ্যাওয়ার্ড শুরু - MZamin"
+  "দুই দশক পর ফের অ্যামচেম বিজনেস অ্যাওয়ার্ড শুরু - MZamin",
+  "ঢাকায় ফিরলেন দীনেশ ত্রিবেদী - MZamin"
  ],
  "seeded": [
   "dailysangram",
