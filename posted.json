@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69758",
   "https://www.mzamin.com/article/69759",
   "https://www.mzamin.com/article/69762",
   "https://www.mzamin.com/article/69761",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/74284",
   "https://www.mzamin.com/article/74286",
   "https://www.mzamin.com/article/74287",
-  "https://dailysangram.com/bangladesh/politics/UfHjzETRlBYW/"
+  "https://dailysangram.com/bangladesh/politics/UfHjzETRlBYW/",
+  "https://dailysangram.com/bangladesh/country-news/c0XshW6jgvH1/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/cgRrvmd11ZrW/",
-   "time": "2026-12-20T08:31:07.742396+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Jnk5oicDtmEM/",
-   "time": "2026-12-20T08:40:46.686981+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72026",
    "time": "2026-12-20T08:40:58.128541+00:00"
@@ -7305,10 +7297,13 @@
   {
    "url": "https://www.mzamin.com/article/74287",
    "time": "2026-12-27T08:30:46.146465+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/c0XshW6jgvH1/",
+   "time": "2026-12-27T08:40:45.744151+00:00"
   }
  ],
  "titles": [
-  "বড়দিন উপলক্ষে বঙ্গভবনে রাষ্ট্রপতির শুভেচ্ছা বিনিময় - MZamin",
   "বার্সায় মেসির রেকর্ডে এক ব্রাজিলিয়ানের হুমকি - MZamin",
   "‘আমি চোটগ্রস্ত থাকতে চাই না’, পন্টিংয়ের সমালোচনার জবাবে কামিন্স - MZamin",
   "কঙ্গোয় ভয়াবহ বন্যায় নিহত অন্তত ১১৫, ক্ষতিগ্রস্ত ৫ হাজার ৬০০ পরিবার - MZamin",
@@ -7607,7 +7602,8 @@
   "জামালগঞ্জে দু‘পক্ষের সংঘর্ষে নিহত ২, আহত অর্ধশতাধিক - MZamin",
   "রাজবাড়ীতে গাছ ফেলে ঢাকা-খুলনা মহাসড়ক অবরোধের চেষ্টা - MZamin",
   "সেবা নবজাগরণে বিপ্লবের সুর - MZamin",
-  "প্রত্যর্পণ ছাড়া শেখ হাসিনার ফেরার সুযোগ নেই, দিল্লিকে চিঠি ঢাকার - MZamin"
+  "প্রত্যর্পণ ছাড়া শেখ হাসিনার ফেরার সুযোগ নেই, দিল্লিকে চিঠি ঢাকার - MZamin",
+  "বিশৃঙ্খলা সৃষ্টির চেষ্টা করলে কাউকে ছাড় নয়"
  ],
  "seeded": [
   "dailysangram",
