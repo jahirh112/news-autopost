@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70077",
   "https://www.mzamin.com/article/70042",
   "https://www.mzamin.com/article/69827",
   "https://www.mzamin.com/article/70078",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74349",
   "https://www.mzamin.com/article/74634",
   "https://www.mzamin.com/article/74633",
-  "https://dailysangram.com/bangladesh/country-news/H3cIWISEjF5l/"
+  "https://dailysangram.com/bangladesh/country-news/H3cIWISEjF5l/",
+  "https://www.mzamin.com/article/74641"
  ],
  "posts": [
   {
@@ -7261,10 +7261,13 @@
   {
    "url": "https://www.mzamin.com/article/74635",
    "time": "2026-12-27T18:40:57.078693+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74641",
+   "time": "2026-12-27T19:10:45.638591+00:00"
   }
  ],
  "titles": [
-  "মুক্তি পেল কুসুম শিকদারের ‘হাওয়ায় আনন্দ’ - MZamin",
   "সিরাজগঞ্জে গভীর রাতে বাস ও প্রাইভেটকারে আগুন - MZamin",
   "রাজনৈতিক অস্থিরতা ও সড়ক অবরোধে পর্যটন খাতে ধস",
   "জাতীয় ক্রীড়া পুরস্কার দিলেন প্রধানমন্ত্রী - MZamin",
@@ -7563,7 +7566,8 @@
   "ছেলেকে না পেয়ে বাবা-মাকে গ্রেপ্তার, জামিনে ফিরে বাবার মৃত্যু - MZamin",
   "সিআইটিএফ পরিদর্শন করলেন জাপানের অনারারি কনসাল ইসরাফিল খসরু - MZamin",
   "মৌলভীবাজারে ছাত্রশিবিরের বিক্ষোভ - MZamin",
-  "মুক্তাগাছায় তাণ্ডব - MZamin"
+  "মুক্তাগাছায় তাণ্ডব - MZamin",
+  "যশোরের আইনশৃঙ্খলা নিয়ন্ত্রণে সেনা মোতায়েনের সিদ্ধান্ত - MZamin"
  ],
  "seeded": [
   "dailysangram",
