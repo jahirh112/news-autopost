@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69759",
   "https://www.mzamin.com/article/69762",
   "https://www.mzamin.com/article/69761",
   "https://dailysangram.com/bangladesh/country-news/AhVtKvJpiDGY/",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/74286",
   "https://www.mzamin.com/article/74287",
   "https://dailysangram.com/bangladesh/politics/UfHjzETRlBYW/",
-  "https://dailysangram.com/bangladesh/country-news/c0XshW6jgvH1/"
+  "https://dailysangram.com/bangladesh/country-news/c0XshW6jgvH1/",
+  "https://www.mzamin.com/article/74288"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72026",
-   "time": "2026-12-20T08:40:58.128541+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/AHVdNSuFnpUc/",
-   "time": "2026-12-20T08:50:42.107030+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72028",
    "time": "2026-12-20T09:00:59.907284+00:00"
@@ -7301,10 +7293,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/c0XshW6jgvH1/",
    "time": "2026-12-27T08:40:45.744151+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74288",
+   "time": "2026-12-27T08:50:42.084037+00:00"
   }
  ],
  "titles": [
-  "বার্সায় মেসির রেকর্ডে এক ব্রাজিলিয়ানের হুমকি - MZamin",
   "‘আমি চোটগ্রস্ত থাকতে চাই না’, পন্টিংয়ের সমালোচনার জবাবে কামিন্স - MZamin",
   "কঙ্গোয় ভয়াবহ বন্যায় নিহত অন্তত ১১৫, ক্ষতিগ্রস্ত ৫ হাজার ৬০০ পরিবার - MZamin",
   "রিজওয়ানকে ছাড়িয়ে টি-টোয়েন্টিতে ইতিহাস গড়লেন ঈশান - MZamin",
@@ -7603,7 +7598,8 @@
   "রাজবাড়ীতে গাছ ফেলে ঢাকা-খুলনা মহাসড়ক অবরোধের চেষ্টা - MZamin",
   "সেবা নবজাগরণে বিপ্লবের সুর - MZamin",
   "প্রত্যর্পণ ছাড়া শেখ হাসিনার ফেরার সুযোগ নেই, দিল্লিকে চিঠি ঢাকার - MZamin",
-  "বিশৃঙ্খলা সৃষ্টির চেষ্টা করলে কাউকে ছাড় নয়"
+  "বিশৃঙ্খলা সৃষ্টির চেষ্টা করলে কাউকে ছাড় নয়",
+  "হিম্মত থাকলে বাংলাদেশে প্রবেশ করুক শেখ হাসিনা, ফাঁসির দড়িতে ঝুলুক: নাহিদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
