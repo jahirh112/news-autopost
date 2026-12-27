@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70049",
-  "https://www.mzamin.com/article/70048",
-  "https://www.mzamin.com/article/70072",
-  "https://www.mzamin.com/article/70096",
-  "https://www.mzamin.com/article/70047",
-  "https://www.mzamin.com/article/70094",
-  "https://www.mzamin.com/article/70046",
-  "https://www.mzamin.com/article/69843",
-  "https://www.mzamin.com/article/70093",
-  "https://www.mzamin.com/article/70045",
-  "https://www.mzamin.com/article/70092",
-  "https://www.mzamin.com/article/70070",
   "https://www.mzamin.com/article/69841",
   "https://www.mzamin.com/article/70044",
   "https://www.mzamin.com/article/70091",
@@ -2999,49 +2987,21 @@
   "https://www.mzamin.com/article/74583",
   "https://www.mzamin.com/article/74339",
   "https://www.mzamin.com/article/74588",
-  "https://www.mzamin.com/article/74587"
+  "https://www.mzamin.com/article/74587",
+  "https://www.mzamin.com/article/74584",
+  "https://www.mzamin.com/article/74578",
+  "https://www.mzamin.com/article/74577",
+  "https://www.mzamin.com/article/74576",
+  "https://www.mzamin.com/article/74575",
+  "https://www.mzamin.com/article/74574",
+  "https://www.mzamin.com/article/74573",
+  "https://www.mzamin.com/article/74568",
+  "https://www.mzamin.com/article/74566",
+  "https://www.mzamin.com/article/74565",
+  "https://www.mzamin.com/article/74572",
+  "https://www.mzamin.com/article/74567"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72309",
-   "time": "2026-12-20T18:30:40.757966+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72308",
-   "time": "2026-12-20T18:30:49.244031+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72307",
-   "time": "2026-12-20T18:30:59.546499+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72306",
-   "time": "2026-12-20T18:31:09.481364+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72097",
-   "time": "2026-12-20T18:31:20.046467+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72096",
-   "time": "2026-12-20T18:31:29.271685+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72095",
-   "time": "2026-12-20T18:31:38.998294+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72090",
-   "time": "2026-12-20T18:31:49.632558+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72089",
-   "time": "2026-12-20T18:32:00.294379+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72088",
-   "time": "2026-12-20T18:32:10.617932+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72087",
    "time": "2026-12-20T18:40:43.930443+00:00"
@@ -7269,19 +7229,49 @@
   {
    "url": "https://www.mzamin.com/article/74585",
    "time": "2026-12-27T18:23:10.585537+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74584",
+   "time": "2026-12-27T18:30:43.493605+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74578",
+   "time": "2026-12-27T18:30:54.253470+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74577",
+   "time": "2026-12-27T18:31:50.907176+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74576",
+   "time": "2026-12-27T18:32:01.725806+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74575",
+   "time": "2026-12-27T18:32:12.620272+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74574",
+   "time": "2026-12-27T18:32:23.310117+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74573",
+   "time": "2026-12-27T18:32:35.365141+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74568",
+   "time": "2026-12-27T18:33:46.555239+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74566",
+   "time": "2026-12-27T18:33:57.443433+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74565",
+   "time": "2026-12-27T18:34:07.875008+00:00"
   }
  ],
  "titles": [
-  "গত ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ সংগঠনের ৪২ জনসহ গ্রেপ্তার ৪০৬ - MZamin",
-  "বিজিবির সঙ্গে লাঠি হাতে সীমান্তে স্থানীয়রা",
-  "মার্কিন চিপ আইনে বিশ্ব অর্থনীতিতে বিশৃঙ্খলার আশঙ্কা চীনের - MZamin",
-  "সময় টেলিভিশনের সাবেক চেয়ারম্যান মোরশেদুল ইসলাম গ্রেপ্তার - MZamin",
-  "নড়াইল থেকে সব রুটে বাস বন্ধ",
-  "শেখ হাসিনাকে দেশে ফেরার অনুমতি দেবে না ভারত",
-  "ঢাবির ব্যবসায় শিক্ষা ইউনিটের ভর্তি পরীক্ষা আজ",
-  "খুলনায় হত্যা মামলায় ‘বি কোম্পানির’ দুই সদস্য গ্রেপ্তার",
-  "কেরানীগঞ্জ কেন্দ্রীয় কারাগারে অসুস্থ হয়ে হাজতির মৃত্যু - MZamin",
-  "ভাঙ্গায় বিএনপি কার্যালয়ে ভাঙচুর, অগ্নিসংযোগ, ২১ জেলায় যান চলাচল বন্ধ - MZamin",
   "কুয়েতে মার্কিন ঘাঁটিতে হামলার দায় স্বীকার ইরাকি গোষ্ঠীর - MZamin",
   "কিউবার উপকূলে মার্কিন যুদ্ধজাহাজ, সামরিক হামলার আশঙ্কায় বাড়ছে উদ্বেগ - MZamin",
   "ইয়েমেনের বন্দরে জ্বালানি খালাসের সময় জাহাজে বিমান হামলা - MZamin",
@@ -7571,7 +7561,17 @@
   "সীতাকুণ্ডে ৫৯ হাজার শিশুকে ভিটামিন ‘এ’ খাওয়ানো হবে - MZamin",
   "দৌলতদিয়ায় নদী শাসন প্রকল্পের অর্থ লোপাটের অভিযোগ - MZamin",
   "সিলেট স্টেশন ক্লাব লিমিটেডের বার্ষিক নির্বাচন সম্পন্ন - MZamin",
-  "‘নাশকতা প্রতিহতের জন্য আমরা প্রস্তুত’ - MZamin"
+  "‘নাশকতা প্রতিহতের জন্য আমরা প্রস্তুত’ - MZamin",
+  "দৌলতপুরে পিস্তল-গুলিসহ যুবক গ্রেপ্তার - MZamin",
+  "সিরাজগঞ্জে খাদ্যগুদাম কর্মকর্তাকে স্ট্যান্ড রিলিজ - MZamin",
+  "সিরাজগঞ্জের আওয়ামী লীগ নেত্রী ঢাকায় গ্রেপ্তার - MZamin",
+  "শ্রমিকলীগ নেতার পক্ষ নিয়ে যুবদলের দুই গ্রুপের সংঘর্ষ, আহত ৭ - MZamin",
+  "মিরসরাইয়ে যুবদল নেতা বাবলু হত্যায় দুই আসামি গ্রেপ্তার - MZamin",
+  "তিস্তামুখ-বাহাদুরাবাদে সেতুর দাবিতে মানবপ্রাচীর - MZamin",
+  "ছাত্রলীগ কর্মীকে থানায় সোপর্দ - MZamin",
+  "শরণখোলায় বিএনপি’র সাধারণ সম্পাদককে হত্যার হুমকি - MZamin",
+  "সিলেটে ব্যাংক থেকে উধাও হওয়া ৩৪ লাখ টাকা ফেরতের দাবি - MZamin",
+  "ছেলেকে না পেয়ে বাবা-মাকে গ্রেপ্তার, জামিনে ফিরে বাবার মৃত্যু - MZamin"
  ],
  "seeded": [
   "dailysangram",
