@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69469",
-  "https://www.mzamin.com/article/69468",
-  "https://www.mzamin.com/article/69467",
-  "https://www.mzamin.com/article/69464",
   "https://www.mzamin.com/article/69463",
   "https://www.mzamin.com/article/69740",
   "https://www.mzamin.com/article/69739",
@@ -2999,17 +2995,13 @@
   "https://www.mzamin.com/article/74264",
   "https://www.mzamin.com/article/74262",
   "https://www.mzamin.com/article/74265",
-  "https://www.mzamin.com/article/74263"
+  "https://www.mzamin.com/article/74263",
+  "https://dailysangram.com/bangladesh/country-news/XOAGy74dOQsD/",
+  "https://www.mzamin.com/article/74266",
+  "https://dailysangram.com/international/5jFRecvujZA5/",
+  "https://dailysangram.com/bangladesh/politics/WqwYVoQjdXT8/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72016",
-   "time": "2026-12-20T06:10:44.702695+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72017",
-   "time": "2026-12-20T06:10:55.440170+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72015",
    "time": "2026-12-20T06:11:07.565217+00:00"
@@ -7245,11 +7237,17 @@
   {
    "url": "https://www.mzamin.com/article/74265",
    "time": "2026-12-27T05:41:27.761540+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/XOAGy74dOQsD/",
+   "time": "2026-12-27T06:10:44.512457+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74266",
+   "time": "2026-12-27T06:10:54.353411+00:00"
   }
  ],
  "titles": [
-  "যুক্তরাষ্ট্রে শীতকালীন ঝড়, বাতিল ১২৮৭টি ফ্লাইট, বিলম্বিত ৭১০০ - MZamin",
-  "ব্যাংকিং খাত পুনরুদ্ধারে ৫ সদস্যের কমিটি গঠন",
   "ঝড়-বৃষ্টিতে বিপর্যস্ত জনজীবন - MZamin",
   "সীমান্তে বালুর বস্তার ব্যারিকেড দিলো বিএসএফ",
   "শরীয়তপুরে থেমে থাকা ঢাকাগামী দুই বাসে অগ্নিসংযোগ, একটি পুড়ে ছাই - MZamin",
@@ -7547,7 +7545,9 @@
   "পলাতক দণ্ডপ্রাপ্ত আসামি হাসিনা প্রবেশ করলে গ্রেপ্তার করা হবে: চিফ প্রসিকিউটর",
   "ইরাকে উত্তেজনা চরমে, সেনা মোতায়েন, মার্কিন দূতাবাস ঘিরে সতর্কবার্তা - MZamin",
   "ছবিতে বৈরুত বিমানবন্দর অবরুদ্ধ - MZamin",
-  "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের ১২ সদস্যের দলের বেনাপোল সীমান্ত পরিদর্শন - MZamin"
+  "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের ১২ সদস্যের দলের বেনাপোল সীমান্ত পরিদর্শন - MZamin",
+  "রাজশাহী স্টেশনে দাঁড়িয়ে থাকা ট্রেনে পেট্রোলবোমা নিক্ষেপ, আটক ১",
+  "রাবেয়া খাতুনের ৯২তম জন্মদিন উপলক্ষে তিন দিনব্যাপী বইমেলা - MZamin"
  ],
  "seeded": [
   "dailysangram",
