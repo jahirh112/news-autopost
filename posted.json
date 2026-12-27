@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69692",
   "https://www.mzamin.com/article/69691",
   "https://www.mzamin.com/article/69690",
   "https://www.mzamin.com/article/69448",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74243",
   "https://www.mzamin.com/article/74247",
   "https://www.mzamin.com/article/74249",
-  "https://www.mzamin.com/article/74248"
+  "https://www.mzamin.com/article/74248",
+  "https://dailysangram.com/international/U6mHuzCZZZvD/"
  ],
  "posts": [
   {
@@ -7229,10 +7229,13 @@
   {
    "url": "https://www.mzamin.com/article/74247",
    "time": "2026-12-26T19:01:11.146852+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/U6mHuzCZZZvD/",
+   "time": "2026-12-27T03:10:44.041284+00:00"
   }
  ],
  "titles": [
-  "চুনারুঘাটে চেয়ারম্যানসহ আটক ৫ - MZamin",
   "হাসিনার ছবি সংবলিত ব্যানার টাঙিয়ে বই বিতরণ, অতঃপর... - MZamin",
   "সারা দেশে হাই অ্যালার্ট - MZamin",
   "ইতিহাসের সাহসী কণ্ঠস্বরের বিদায় - MZamin",
@@ -7531,7 +7534,8 @@
   "মির্জাপুরে ককটেলসদৃশ বস্তু উদ্ধার - MZamin",
   "ভারতে বিদেশিদের রাজনৈতিক তৎপরতায় বিধিনিষেধ - MZamin",
   "টোল প্লাজায় এলোপাতাড়ি গুলি, ভিডিও ভাইরাল - MZamin",
-  "ঢাকা আসছেন পাকিস্তান, নেপাল, মালদ্বীপসহ এশিয়ার ৫ মন্ত্রী - MZamin"
+  "ঢাকা আসছেন পাকিস্তান, নেপাল, মালদ্বীপসহ এশিয়ার ৫ মন্ত্রী - MZamin",
+  "ইরাকজুড়ে ‘হাই অ্যালার্ট’ জারি"
  ],
  "seeded": [
   "dailysangram",
