@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69472",
-  "https://www.mzamin.com/article/69675",
-  "https://www.mzamin.com/article/69674",
-  "https://www.mzamin.com/article/69671",
-  "https://www.mzamin.com/article/69470",
   "https://www.mzamin.com/article/69469",
   "https://www.mzamin.com/article/69468",
   "https://www.mzamin.com/article/69467",
@@ -2999,13 +2994,14 @@
   "https://www.mzamin.com/article/74258",
   "https://www.mzamin.com/article/74259",
   "https://www.mzamin.com/article/74261",
-  "https://www.mzamin.com/article/74260"
+  "https://www.mzamin.com/article/74260",
+  "https://dailysangram.com/bangladesh/court/fIWWlOxmtDaf/",
+  "https://www.mzamin.com/article/74264",
+  "https://www.mzamin.com/article/74262",
+  "https://www.mzamin.com/article/74265",
+  "https://www.mzamin.com/article/74263"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72012",
-   "time": "2026-12-20T05:40:37.914760+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/ODgRZM001coc/",
    "time": "2026-12-20T05:50:51.890508+00:00"
@@ -7241,13 +7237,25 @@
   {
    "url": "https://www.mzamin.com/article/74260",
    "time": "2026-12-27T05:31:06.474618+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/fIWWlOxmtDaf/",
+   "time": "2026-12-27T05:40:49.626001+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74264",
+   "time": "2026-12-27T05:41:01.690934+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74262",
+   "time": "2026-12-27T05:41:14.877511+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74265",
+   "time": "2026-12-27T05:41:27.761540+00:00"
   }
  ],
  "titles": [
-  "কলকাতা থেকে বাংলাদেশে ফেরার পরিকল্পনা হাসিনার, প্রস্তুত বিকল্প পথও - MZamin",
-  "সমরাস্ত্র কারখানা পরিদর্শন করলেন সেনাপ্রধান",
-  "শ্রীপুরে রেললাইনে গাছের গুঁড়ি ফেলে নাশকতার চেষ্টা, বড় দুর্ঘটনা থেকে রক্ষা - MZamin",
-  "মালয়েশিয়ার সাবাহ রাজ্যকে নিজেদের দাবি করল ফিলিপাইন - MZamin",
   "যুক্তরাষ্ট্রে শীতকালীন ঝড়, বাতিল ১২৮৭টি ফ্লাইট, বিলম্বিত ৭১০০ - MZamin",
   "ব্যাংকিং খাত পুনরুদ্ধারে ৫ সদস্যের কমিটি গঠন",
   "ঝড়-বৃষ্টিতে বিপর্যস্ত জনজীবন - MZamin",
@@ -7543,7 +7551,11 @@
   "যশোর-বেনাপোল সড়কে সাঁজোয়া যান নিয়ে সেনাবাহিনীর টহল - MZamin",
   "শাহরুখ খানকে হত্যার হুমকি, পুরস্কার ২৫ লাখ রুপি - MZamin",
   "লেবাননের দক্ষিণে ইসরাইলি হামলায় হিজবুল্লাহর চিফ অব স্টাফ বিলাল আবু ঈসা নিহত - MZamin",
-  "চলে গেলেন বাংলা ব্রডকাস্ট সাংবাদিকতার জাদুকর - MZamin"
+  "চলে গেলেন বাংলা ব্রডকাস্ট সাংবাদিকতার জাদুকর - MZamin",
+  "পলাতক দণ্ডপ্রাপ্ত আসামি হাসিনা প্রবেশ করলে গ্রেপ্তার করা হবে: চিফ প্রসিকিউটর",
+  "ইরাকে উত্তেজনা চরমে, সেনা মোতায়েন, মার্কিন দূতাবাস ঘিরে সতর্কবার্তা - MZamin",
+  "ছবিতে বৈরুত বিমানবন্দর অবরুদ্ধ - MZamin",
+  "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের ১২ সদস্যের দলের বেনাপোল সীমান্ত পরিদর্শন - MZamin"
  ],
  "seeded": [
   "dailysangram",
