@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69805",
-  "https://www.mzamin.com/article/69803",
   "https://www.mzamin.com/article/69807",
   "https://www.mzamin.com/article/69806",
   "https://www.mzamin.com/article/69808",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/immigrants/CmAazIWfpwoTeSch/",
   "https://www.mzamin.com/article/74570",
   "https://www.mzamin.com/article/74569",
-  "https://www.mzamin.com/article/74571"
+  "https://www.mzamin.com/article/74571",
+  "https://dailysangram.com/bangladesh/crime/LGEat0UHYqkdtUsf/",
+  "https://dailysangram.com/bangladesh/politics/rzowaZBSvQPbfHXq/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72305",
-   "time": "2026-12-20T15:20:45.303675+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72304",
    "time": "2026-12-20T15:20:55.460575+00:00"
@@ -7261,10 +7257,13 @@
   {
    "url": "https://www.mzamin.com/article/74570",
    "time": "2026-12-27T15:11:34.423117+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/LGEat0UHYqkdtUsf/",
+   "time": "2026-12-27T15:20:49.093498+00:00"
   }
  ],
  "titles": [
-  "পুঠিয়ায় আওয়ামী লীগের ২৫০ নেতাকর্মীর বিরুদ্ধে মামলা - MZamin",
   "রানা-তাসিবে স্বপ্ন, মুশফিকে ভরসা তালহার - MZamin",
   "বালিকা প্রীতি বাস্কেটবলে জয়ী লাল দল - MZamin",
   "জমি নিয়ে বিরোধে দুই পক্ষের সংঘর্ষ টেঁটাবিদ্ধসহ আহত ১৬ - MZamin",
@@ -7563,7 +7562,8 @@
   "ঢাকায় ফিরলেন দীনেশ ত্রিবেদী - MZamin",
   "জাতীয় প্রেসক্লাবের সভাপতি কাদের গনি ও সাধারণ সম্পাদক আইয়ুব ভূইয়া",
   "হাদির রক্তের মধ্য দিয়েই বাংলাদেশকে রক্ষা করার সংগ্রাম এগিয়ে নিতে হবে",
-  "বিচারকদের আবাসন ও যানবাহনের নিরাপত্তা নিশ্চিতের অনুরোধ - MZamin"
+  "বিচারকদের আবাসন ও যানবাহনের নিরাপত্তা নিশ্চিতের অনুরোধ - MZamin",
+  "পাবনায় বিএনপি নেতাকে কুপিয়ে হত্যা"
  ],
  "seeded": [
   "dailysangram",
