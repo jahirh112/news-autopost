@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69778",
-  "https://www.mzamin.com/article/69779",
-  "https://dailysangram.com/bangladesh/politics/hpVr14moSLob/",
-  "https://dailysangram.com/bangladesh/country-news/ZwzViF9qKZJ3/",
   "https://dailysangram.com/bangladesh/country-news/qhKnj6xGzNcq/",
   "https://dailysangram.com/bangladesh/country-news/itpV29CfwgZB/",
   "https://dailysangram.com/bangladesh/country-news/C2a2dCtpWHvI/",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/74302",
   "https://dailysangram.com/bangladesh/accidents/dMZWgPyTFvNruM6K/",
   "https://www.mzamin.com/article/74303",
-  "https://dailysangram.com/bangladesh/crime/0F2tGk9Y1GBtmGVk/"
+  "https://dailysangram.com/bangladesh/crime/0F2tGk9Y1GBtmGVk/",
+  "https://dailysangram.com/bangladesh/country-news/yXMyMlafVdQUF3oK/",
+  "https://dailysangram.com/bangladesh/country-news/f3TGp8mD605Qloyn/",
+  "https://dailysangram.com/bangladesh/immigrants/ZAV3DJxxcmGyq0dU/",
+  "https://www.mzamin.com/article/74304"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/EJC8HCCjPs3GbqJa/",
-   "time": "2026-12-20T12:10:43.137909+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72053",
    "time": "2026-12-20T12:20:48.124885+00:00"
@@ -7237,12 +7233,21 @@
   {
    "url": "https://www.mzamin.com/article/74303",
    "time": "2026-12-27T12:01:10.282997+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/yXMyMlafVdQUF3oK/",
+   "time": "2026-12-27T12:10:49.762182+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/f3TGp8mD605Qloyn/",
+   "time": "2026-12-27T12:11:01.926784+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/immigrants/ZAV3DJxxcmGyq0dU/",
+   "time": "2026-12-27T12:12:08.687980+00:00"
   }
  ],
  "titles": [
-  "ঝিনাইদহে অসহায়কে নিজ হাতে খাবার খাওয়ালেন ডিসি, বিতরণ করলেন কম্বল",
-  "দাউদকান্দিতে দ্বিতীয় রাউন্ডের ভিটামিন ‘এ’ ক্যাম্পেইনের প্রস্তুতি সভা অনুষ্ঠিত - MZamin",
-  "দাউদকান্দিতে বই উৎসব - MZamin",
   "ঝিনাইদহ ফিটনেস ক্লাবের বর্ণাঢ্য র‍্যালি অনুষ্ঠিত",
   "যোগ্য পিতা-মাতার যোগ্য সন্তান তারেক রহমান দেশে ফিরে গণতন্ত্র প্রতিষ্ঠা করেছেন: হুইপ দুলু - MZamin",
   "তাঁতীবাজারে দিনদুপুরে স্বর্ণের কারখানায় ডাকাতি, ৫০০ ভরি লুটের অভিযোগ - MZamin",
@@ -7539,7 +7544,10 @@
   "পদ্মা-যমুনা সেতুর নিরাপত্তা জোরদার, সাঁজোয়া যান মোতায়েন : আইএসপিআর",
   "প্রাথমিক বৃত্তি পরীক্ষায় বসছে ৬ লাখ ৮৫ হাজার পরীক্ষার্থী - MZamin",
   "দিঘলিয়ায় নাতীর গলায় ফাঁস লাগিয়ে আত্নহত্যার খবরে দাদার মৃত্যু",
-  "রাশিয়ার জব্দকৃত সম্পদ ইউক্রেনের কাজে লাগানোর আহ্বান বৃটিশ প্রধানমন্ত্রীর - MZamin"
+  "রাশিয়ার জব্দকৃত সম্পদ ইউক্রেনের কাজে লাগানোর আহ্বান বৃটিশ প্রধানমন্ত্রীর - MZamin",
+  "বেনাপোল-পেট্রাপোল বন্দরে আমদানি-রপ্তানি বন্ধ, সীমান্তে বাড়তি নিরাপত্তা",
+  "এক টুকরো স্বপ্নের সামনে দারিদ্র্যের পাহাড়, মেডিকেলে ভর্তি অনিশ্চিত আয়েশার",
+  "লিসবনে প্রবাসী অধিকার বাস্তবায়ন পরিষদের মতবিনিময় সভা: দ্বৈত নাগরিকদের পূর্ণ নাগরিক অধিকারের দাবি"
  ],
  "seeded": [
   "dailysangram",
