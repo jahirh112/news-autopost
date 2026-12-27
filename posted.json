@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69681",
-  "https://www.mzamin.com/article/69680",
-  "https://www.mzamin.com/article/69679",
-  "https://www.mzamin.com/article/69678",
   "https://www.mzamin.com/article/69677",
   "https://www.mzamin.com/article/69676",
   "https://www.mzamin.com/article/69673",
@@ -2999,25 +2995,13 @@
   "https://www.mzamin.com/article/74256",
   "https://dailysangram.com/bangladesh/media/rnlNhqY3sSl5/",
   "https://dailysangram.com/bangladesh/country-news/GYJtzX5VdU9B/",
-  "https://dailysangram.com/bangladesh/national/8jGILal2eFZ1/"
+  "https://dailysangram.com/bangladesh/national/8jGILal2eFZ1/",
+  "https://dailysangram.com/bangladesh/country-news/Ay7ThXsVEdbU/",
+  "https://dailysangram.com/bangladesh/country-news/Uj5l7KlVp9cp/",
+  "https://dailysangram.com/bangladesh/country-news/zDgmBxpiIBFy/",
+  "https://www.mzamin.com/article/74257"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/19QEavuURQuJ/",
-   "time": "2026-12-20T04:41:07.919628+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/mXtYVTkNk4fo/",
-   "time": "2026-12-20T04:41:20.267927+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72008",
-   "time": "2026-12-20T04:50:43.665544+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72009",
-   "time": "2026-12-20T04:50:54.054960+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/avcbtWywDBdV/",
    "time": "2026-12-20T05:00:53.490661+00:00"
@@ -7241,13 +7225,25 @@
   {
    "url": "https://dailysangram.com/bangladesh/media/rnlNhqY3sSl5/",
    "time": "2026-12-27T04:40:54.198568+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Ay7ThXsVEdbU/",
+   "time": "2026-12-27T04:50:48.876116+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Uj5l7KlVp9cp/",
+   "time": "2026-12-27T04:50:59.541690+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/zDgmBxpiIBFy/",
+   "time": "2026-12-27T04:51:10.641490+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74257",
+   "time": "2026-12-27T04:51:21.455016+00:00"
   }
  ],
  "titles": [
-  "হাসিনার প্রত্যাবর্তন, নাকি নিয়তির পরিহাস? - MZamin",
-  "কেএনএফের সন্ত্রাসী হামলার ২২ দিনেও মুক্তি পাননি ৩ পনবন্দী",
-  "উত্তরবঙ্গের সঙ্গে সারাদেশের রেল যোগাযোগ স্বাভাবিক - MZamin",
-  "বড়দিনের শান্তির প্রার্থনা পোপের - MZamin",
   "চেয়ারম্যান পদে ৬৩৬৫, সাধারণ সদস্য পদে ৩৯৮৬৫ - MZamin",
   "প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর, রাষ্ট্রপতির ক্ষমতা কিছুটা বাড়বে - MZamin",
   "সান্তা ক্লজ কেন লাল-সাদা পোশাক পরেন - MZamin",
@@ -7543,7 +7539,11 @@
   "ওবায়দুল কাদেরের গ্রামের বাড়িতে অগ্নিসংযোগ - MZamin",
   "হিজবুল্লাহর শীর্ষ সামরিক কমান্ডারকে হত্যার দাবি ইসরাইলের - MZamin",
   "রিয়াদে প্রাণঘাতী ক্ষেপণাস্ত্র হামলা, সৌদি আরবে হামলা বন্ধ হুতিদের প্রতি দাবি পাকিস্তানের - MZamin",
-  "জাতীয় প্রেস ক্লাব নির্বাচনে ভোটগ্রহণ শুরু"
+  "জাতীয় প্রেস ক্লাব নির্বাচনে ভোটগ্রহণ শুরু",
+  "বিকল্প পথে চলবে মোংলা কমিউটার",
+  "মডেল ভিলেজ হিসেবে গড়ে উঠছে শুশুয়ার চর, উদ্বোধন হলো হেলথ ক্লিনিক",
+  "খুলনায় মহিলা লীগ নেত্রীর বাড়ি থেকে বোমা উদ্ধার",
+  "যশোর-বেনাপোল সড়কে সাঁজোয়া যান নিয়ে সেনাবাহিনীর টহল - MZamin"
  ],
  "seeded": [
   "dailysangram",
