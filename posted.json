@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69763",
-  "https://www.mzamin.com/article/69764",
   "https://dailysangram.com/bangladesh/country-news/LrzCPLKWEHhE/",
   "https://dailysangram.com/bangladesh/national/CWfGLulfMUhb/",
   "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/",
@@ -2999,21 +2997,11 @@
   "https://www.mzamin.com/article/74289",
   "https://www.mzamin.com/article/74290",
   "https://www.mzamin.com/article/74291",
-  "https://www.mzamin.com/article/74292"
+  "https://www.mzamin.com/article/74292",
+  "https://www.mzamin.com/article/74293",
+  "https://www.mzamin.com/article/74294"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/3P0SdqZ5NO3PWRMN/",
-   "time": "2026-12-20T09:50:47.475197+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/oMj7lhkdzs9fN1q9/",
-   "time": "2026-12-20T09:50:59.273205+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72036",
-   "time": "2026-12-20T09:51:10.220576+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mwP4cZd26QmVg44Z/",
    "time": "2026-12-20T10:00:55.401124+00:00"
@@ -7281,10 +7269,13 @@
   {
    "url": "https://www.mzamin.com/article/74292",
    "time": "2026-12-27T09:20:40.674471+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74293",
+   "time": "2026-12-27T09:51:37.552062+00:00"
   }
  ],
  "titles": [
-  "শিবচরে মৃত ভিক্ষুকের ঘরে বস্তাভর্তি টাকা, মিলল ৮৪টি নতুন শাড়ি",
   "২০২৭ এর মার্চে বাংলাদেশে আসতে পারে ভারতীয় দল - MZamin",
   "বিআইইউর নতুন প্রক্টর বডি গঠন, প্রধান ড. আব্দুল মান্নান",
   "ভূরুঙ্গামারীতে ট্রাকের চাকায় পিষ্ট হয়ে শিশুর মৃত্যু",
@@ -7583,7 +7574,8 @@
   "শেখ হাসিনাকে সম্মান ও নিরাপত্তার আশ্বাস শুভেন্দু অধিকারীর - MZamin",
   "রেকর্ডের পথে হালান্দ, সিটির দুশ্চিন্তা দোনারুম্মা - MZamin",
   "রানাকে নিয়ে স্বস্তির খবর দিলেন কোচ - MZamin",
-  "রুটের পর বিশ্ব টেস্ট চ্যাম্পিয়নশিপে ইতিহাস গড়লেন স্মিথ - MZamin"
+  "রুটের পর বিশ্ব টেস্ট চ্যাম্পিয়নশিপে ইতিহাস গড়লেন স্মিথ - MZamin",
+  "মুক্তাগাছা থানায় ঢুকে হামলা-ভাঙচুর আওয়ামী লীগ নেতাকর্মীদের - MZamin"
  ],
  "seeded": [
   "dailysangram",
