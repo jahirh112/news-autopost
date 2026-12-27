@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69786",
-  "https://www.mzamin.com/article/69787",
   "https://dailysangram.com/bangladesh/crime/OxZUNMMFU3eSn0G5/",
   "https://www.mzamin.com/article/69788",
   "https://www.mzamin.com/article/69789",
@@ -2999,21 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/xHtCcLLqh5zIZVbx/",
   "https://www.mzamin.com/article/74309",
   "https://dailysangram.com/bangladesh/politics/zbPTXsxksEVVxhuM/",
-  "https://dailysangram.com/bangladesh/politics/inzgYjJqthw5YQlm/"
+  "https://dailysangram.com/bangladesh/politics/inzgYjJqthw5YQlm/",
+  "https://dailysangram.com/bangladesh/country-news/VaQIb688Fnrmgz1o/",
+  "https://www.mzamin.com/article/74310"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72058",
-   "time": "2026-12-20T12:51:09.160655+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72057",
-   "time": "2026-12-20T12:51:20.910998+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/environment/Vu3Dom6YD83DMBiN/",
-   "time": "2026-12-20T12:51:34.058747+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/OmGUzp8MsbPwsTlq/",
    "time": "2026-12-20T13:01:19.799409+00:00"
@@ -7241,11 +7229,17 @@
   {
    "url": "https://www.mzamin.com/article/74309",
    "time": "2026-12-27T12:50:59.713707+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/VaQIb688Fnrmgz1o/",
+   "time": "2026-12-27T13:00:50.644993+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74310",
+   "time": "2026-12-27T13:01:00.672152+00:00"
   }
  ],
  "titles": [
-  "বড়দিনে খ্রিস্টান সম্প্রদায়কে জিএমপি কমিশনারের শুভেচ্ছা",
-  "সংবিধান সংশোধনে একতরফাই এগুচ্ছে সরকার, সংকটের আশঙ্কা",
   "আওয়ামী লীগের বিরুদ্ধে প্রতিরোধ গড়ে তোলার ঘোষণা ছাত্রশিবিরের",
   "থাইল্যান্ডের দ্বীপ থেকে বাংলাদেশীসহ ২৪০ বিদেশী উদ্ধার",
   "হাসিনার ফেরার ঘোষণায় সর্বোচ্চ সতর্ক আইনশৃঙ্খলা বাহিনীর",
@@ -7543,7 +7537,9 @@
   "মালদ্বীপে কৃতী প্রবাসীদের সম্মাননা দিলো বাংলাদেশ হাইকমিশন - MZamin",
   "এমপি গিয়াস কাদেরের গাড়িবহরে আওয়ামী লীগের হামলা, পুলিশের গাড়ি ভাঙচুর - MZamin",
   "২০ বছর পর দেশে গণতান্ত্রিক সরকার এসেছে: ববি হাজ্জাজ",
-  "নিক্সন চৌধুরীর সহযোগীকে আটক করে পুলিশে দিল জবি ছাত্রদল - MZamin"
+  "নিক্সন চৌধুরীর সহযোগীকে আটক করে পুলিশে দিল জবি ছাত্রদল - MZamin",
+  "তালায় এক বছরে ৯৩ কোটি টাকার বেশি উন্নয়ন বরাদ্দের চিত্র তুলে ধরলেন এমপি ইজ্জত উল্লাহ",
+  "হাটহাজারীতে নূরানী বোর্ডের কেন্দ্রীয় সনদ পরীক্ষার ফল প্রকাশ - MZamin"
  ],
  "seeded": [
   "dailysangram",
