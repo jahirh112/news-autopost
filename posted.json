@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69841",
-  "https://www.mzamin.com/article/70044",
-  "https://www.mzamin.com/article/70091",
-  "https://www.mzamin.com/article/70043",
-  "https://www.mzamin.com/article/70090",
-  "https://www.mzamin.com/article/70089",
-  "https://www.mzamin.com/article/70088",
-  "https://www.mzamin.com/article/70080",
-  "https://www.mzamin.com/article/69826",
   "https://www.mzamin.com/article/70079",
   "https://www.mzamin.com/article/70077",
   "https://www.mzamin.com/article/70042",
@@ -2999,29 +2990,18 @@
   "https://www.mzamin.com/article/74566",
   "https://www.mzamin.com/article/74565",
   "https://www.mzamin.com/article/74572",
-  "https://www.mzamin.com/article/74567"
+  "https://www.mzamin.com/article/74567",
+  "https://www.mzamin.com/article/74561",
+  "https://www.mzamin.com/article/74558",
+  "https://www.mzamin.com/article/74635",
+  "https://www.mzamin.com/article/74564",
+  "https://www.mzamin.com/article/74562",
+  "https://www.mzamin.com/article/74559",
+  "https://www.mzamin.com/article/74349",
+  "https://www.mzamin.com/article/74634",
+  "https://www.mzamin.com/article/74633"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72087",
-   "time": "2026-12-20T18:40:43.930443+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72086",
-   "time": "2026-12-20T18:40:55.769653+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72363",
-   "time": "2026-12-20T18:41:05.755298+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72360",
-   "time": "2026-12-20T18:41:17.777925+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72359",
-   "time": "2026-12-20T18:41:28.454159+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72365",
    "time": "2026-12-21T03:00:50.264857+00:00"
@@ -7269,12 +7249,21 @@
   {
    "url": "https://www.mzamin.com/article/74565",
    "time": "2026-12-27T18:34:07.875008+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74561",
+   "time": "2026-12-27T18:40:37.194998+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74558",
+   "time": "2026-12-27T18:40:46.879844+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74635",
+   "time": "2026-12-27T18:40:57.078693+00:00"
   }
  ],
  "titles": [
-  "কুয়েতে মার্কিন ঘাঁটিতে হামলার দায় স্বীকার ইরাকি গোষ্ঠীর - MZamin",
-  "কিউবার উপকূলে মার্কিন যুদ্ধজাহাজ, সামরিক হামলার আশঙ্কায় বাড়ছে উদ্বেগ - MZamin",
-  "ইয়েমেনের বন্দরে জ্বালানি খালাসের সময় জাহাজে বিমান হামলা - MZamin",
   "মুক্তি পেল কুসুম শিকদারের ‘হাওয়ায় আনন্দ’ - MZamin",
   "সিরাজগঞ্জে গভীর রাতে বাস ও প্রাইভেটকারে আগুন - MZamin",
   "রাজনৈতিক অস্থিরতা ও সড়ক অবরোধে পর্যটন খাতে ধস",
@@ -7571,7 +7560,10 @@
   "ছাত্রলীগ কর্মীকে থানায় সোপর্দ - MZamin",
   "শরণখোলায় বিএনপি’র সাধারণ সম্পাদককে হত্যার হুমকি - MZamin",
   "সিলেটে ব্যাংক থেকে উধাও হওয়া ৩৪ লাখ টাকা ফেরতের দাবি - MZamin",
-  "ছেলেকে না পেয়ে বাবা-মাকে গ্রেপ্তার, জামিনে ফিরে বাবার মৃত্যু - MZamin"
+  "ছেলেকে না পেয়ে বাবা-মাকে গ্রেপ্তার, জামিনে ফিরে বাবার মৃত্যু - MZamin",
+  "সিআইটিএফ পরিদর্শন করলেন জাপানের অনারারি কনসাল ইসরাফিল খসরু - MZamin",
+  "মৌলভীবাজারে ছাত্রশিবিরের বিক্ষোভ - MZamin",
+  "মুক্তাগাছায় তাণ্ডব - MZamin"
  ],
  "seeded": [
   "dailysangram",
