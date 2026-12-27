@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/",
-  "https://www.mzamin.com/article/69765",
-  "https://www.mzamin.com/article/69766",
-  "https://dailysangram.com/bangladesh/country-news/gYpIhcBIjV0x/",
   "https://dailysangram.com/bangladesh/country-news/EB77kmbRPpDF/",
   "https://dailysangram.com/bangladesh/country-news/dAs3qXNujKlU/",
   "https://www.mzamin.com/article/69767",
@@ -2999,17 +2995,13 @@
   "https://www.mzamin.com/article/74293",
   "https://www.mzamin.com/article/74294",
   "https://www.mzamin.com/article/74295",
-  "https://dailysangram.com/bangladesh/national/XhM2sBr9hH5WsGJT/"
+  "https://dailysangram.com/bangladesh/national/XhM2sBr9hH5WsGJT/",
+  "https://dailysangram.com/bangladesh/country-news/jCIOtRAH9eTiw8dk/",
+  "https://www.mzamin.com/article/74297",
+  "https://www.mzamin.com/article/74296",
+  "https://www.mzamin.com/article/74298"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/bGTaVzB9Kf5EmmD8/",
-   "time": "2026-12-20T10:20:43.412186+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/bFuoTEwhSunZCzYE/",
-   "time": "2026-12-20T10:20:54.730290+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/LBHHZDyn4viC5OBS/",
    "time": "2026-12-20T10:40:44.655528+00:00"
@@ -7257,12 +7249,21 @@
   {
    "url": "https://www.mzamin.com/article/74295",
    "time": "2026-12-27T10:10:42.674084+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/jCIOtRAH9eTiw8dk/",
+   "time": "2026-12-27T10:20:46.255285+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74297",
+   "time": "2026-12-27T10:20:56.838461+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74296",
+   "time": "2026-12-27T10:21:23.026955+00:00"
   }
  ],
  "titles": [
-  "বিআইইউর নতুন প্রক্টর বডি গঠন, প্রধান ড. আব্দুল মান্নান",
-  "ভূরুঙ্গামারীতে ট্রাকের চাকায় পিষ্ট হয়ে শিশুর মৃত্যু",
-  "গণতন্ত্র ও সার্বভৌমত্ব রক্ষায় আইনের সর্বোচ্চ প্রয়োগ হবে: আইনমন্ত্রী - MZamin",
   "বন্ধ থাকা মসজিদ চালুকে কেন্দ্র করে হামলা, বিএনপি নেতা নিহত, পুলিশসহ আহত অর্ধ শতাধিক - MZamin",
   "চাকরিচ্যুত সাংবাদিকদের পুনর্বহাল দাবি ডিইউজের",
   "শিক্ষকদের অবসর ও কল্যাণ সুবিধার অর্থ প্রদানের প্রস্তুতি পরিদর্শন করলেন শিক্ষামন্ত্রী",
@@ -7559,7 +7560,10 @@
   "রানাকে নিয়ে স্বস্তির খবর দিলেন কোচ - MZamin",
   "রুটের পর বিশ্ব টেস্ট চ্যাম্পিয়নশিপে ইতিহাস গড়লেন স্মিথ - MZamin",
   "মুক্তাগাছা থানায় ঢুকে হামলা-ভাঙচুর আওয়ামী লীগ নেতাকর্মীদের - MZamin",
-  "ডনাল্ড ট্রাম্পের ধারণা, গ্রিনল্যান্ড এখন যুক্তরাষ্ট্রের! - MZamin"
+  "ডনাল্ড ট্রাম্পের ধারণা, গ্রিনল্যান্ড এখন যুক্তরাষ্ট্রের! - MZamin",
+  "ভূরুঙ্গামারী সীমান্তে পুলিশের  নিরাপত্তা জোরদার, চেক পোস্ট বসিয়ে চলছে তল্লাশি",
+  "পশ্চিমবঙ্গ রাজ্য পুলিশের কাছে কিছু নির্দেশিকা এসেছে: শুভেন্দু - MZamin",
+  "‘সন্তানরা আতঙ্কিত হয়ে পড়েছিল’, ভক্তদের আচরণে ক্ষুব্ধ কোহলি - MZamin"
  ],
  "seeded": [
   "dailysangram",
