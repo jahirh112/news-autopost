@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/iMjQkaUfTB2J6XMT/",
-  "https://www.mzamin.com/article/69794",
   "https://www.mzamin.com/article/69795",
   "https://dailysangram.com/bangladesh/national/w8AIBG1Cw5ErFVWz/",
   "https://dailysangram.com/bangladesh/country-news/FXZHnD1BgJM5aA7a/",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/bangladesh/politics/wTt9ZjI6zW5N2dAu/",
   "https://www.mzamin.com/article/74312",
   "https://www.mzamin.com/article/74316",
-  "https://dailysangram.com/bangladesh/country-news/osx0BYuiYC2aBIZi/"
+  "https://dailysangram.com/bangladesh/country-news/osx0BYuiYC2aBIZi/",
+  "https://dailysangram.com/bangladesh/country-news/3fMyRoT5x7QYA5c0/",
+  "https://www.mzamin.com/article/74317"
  ],
  "posts": [
   {
@@ -7237,11 +7237,17 @@
   {
    "url": "https://www.mzamin.com/article/74316",
    "time": "2026-12-27T13:31:00.304984+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/3fMyRoT5x7QYA5c0/",
+   "time": "2026-12-27T13:40:46.625763+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74317",
+   "time": "2026-12-27T13:41:01.759716+00:00"
   }
  ],
  "titles": [
-  "জ্বালানি তেলের কারচুপি রোধে সরকারের নতুন উদ্যোগ",
-  "নতুন পে-স্কেলে যুক্ত হচ্ছেন ৬ লাখ এমপিওভুক্ত শিক্ষক-কর্মচারী",
   "আল্লাহ প্রদত্ত রিজিক ও পরিতৃপ্ত হৃদয়ই মুমিনের প্রকৃত সফলতা",
   "রাজশাহী অঞ্চলে ধানের ন্যায্যমূল্য না পেয়ে কৃষকরা হতাশ",
   "শীতের ভরা মৌসুমেও সবজির দাম চড়া",
@@ -7539,7 +7545,9 @@
   "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের ককটেল-গুলি, ডিবি পুলিশের কর্মকর্তা নিহত - MZamin",
   "রমজানে সরকারি অফিস ৯টা থেকে সাড়ে ৩টা - MZamin",
   "তারেক রহমানের নেতৃত্বে সমৃদ্ধির পথে এগোচ্ছে দেশ : খন্দকার মারুফ - MZamin",
-  "২৭ ট্রেনের যাত্রা বাতিল - MZamin"
+  "২৭ ট্রেনের যাত্রা বাতিল - MZamin",
+  "আধুনিকতার চাপে কমছে শিল-পাটার ব্যবহার, ৬৮ বছর বয়সে জীবিকার সংকটে সুশীল",
+  "নিজস্ব প্রযুক্তিতে তৈরি আলঝেইমারের ওষুধ অনুমোদন কিউবার - MZamin"
  ],
  "seeded": [
   "dailysangram",
