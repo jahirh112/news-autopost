@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/xexTk88iI6Kq/",
-  "https://dailysangram.com/bangladesh/7f6Thn65wDfX/",
-  "https://www.mzamin.com/article/69751",
   "https://dailysangram.com/bangladesh/country-news/moQEUIVEUPKa/",
   "https://dailysangram.com/bangladesh/country-news/E9YidJUfqQOp/",
   "https://dailysangram.com/bangladesh/country-news/tlZsqF6F0HKg/",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/74275",
   "https://www.mzamin.com/article/74274",
   "https://dailysangram.com/bangladesh/luRCFCAvWsA2/",
-  "https://www.mzamin.com/article/74277"
+  "https://www.mzamin.com/article/74277",
+  "https://dailysangram.com/bangladesh/country-news/AsfDCohQPEgX/",
+  "https://www.mzamin.com/article/74279",
+  "https://www.mzamin.com/article/74278"
  ],
  "posts": [
   {
@@ -7289,12 +7289,21 @@
   {
    "url": "https://www.mzamin.com/article/74277",
    "time": "2026-12-27T07:20:37.786742+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/AsfDCohQPEgX/",
+   "time": "2026-12-27T07:30:54.939081+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74279",
+   "time": "2026-12-27T07:31:05.693950+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74278",
+   "time": "2026-12-27T07:31:15.273702+00:00"
   }
  ],
  "titles": [
-  "চুয়াডাঙ্গায় তিন স্থানে ককটেল বিস্ফোরণ, ছাত্রলীগ নেতার বাড়িতে আগুন - MZamin",
-  "রেললাইনে গাছ ফেলে হাওড় এক্সপ্রেস উল্টে দেওয়ার চেষ্টা!",
-  "‘রাজ্য’ সিনেমা নিয়ে শাকিব-পরিচালকের দ্বন্দ্বের গুঞ্জন - MZamin",
   "হাসিনার দেশে ফেরার ঘোষণায় বেনাপোলে এসে চট্টগ্রামের দুই ছাত্রলীগ নেতা আটক - MZamin",
   "যেভাবে বাংলাদেশে আসার প্রস্তুতি শুরু করছে ইংল্যান্ডের বার্মি-আর্মি - MZamin",
   "গণরায়ের প্রতি সম্মান দেখিয়ে রাষ্ট্রীয় সংস্কার বাস্তবায়ন করতে হবে",
@@ -7591,7 +7600,10 @@
   "কলকাতায় ফিরে সংবাদ সম্মেলন করতে পারেন হাসিনা, সংবর্ধনা দিতে সীমান্তে মঞ্চ, আরও যেসব প্রস্তুতি - MZamin",
   "তিনি কীভাবে আসবেন, ভিসা-ট্রাভেল ডকুমেন্ট কোথায়? - MZamin",
   "চট্টগ্রামে শীতার্তদের মধ্যে কম্বল বিতরণ করল রোটারি ক্লাব অব চিটাগং খুলশী সেন্ট্রাল",
-  "অভিনেত্রী তানজিন তিশার জামিন বাতিল, গ্রেপ্তারি পরোয়ানা জারি - MZamin"
+  "অভিনেত্রী তানজিন তিশার জামিন বাতিল, গ্রেপ্তারি পরোয়ানা জারি - MZamin",
+  "থমথমে বেনাপোল সীমান্ত, ড্রোন উড়িয়ে চলছে নজরদারি",
+  "পশ্চিমবঙ্গে এনকাউন্টারের প্রতিবাদে ক্ষোভ সব মহলে, ট্রাক চালকরা ধর্মঘটে - MZamin",
+  "ভাঙ্গায় থমথমে পরিস্থিতি, এক্সপ্রেসওয়ে টহল দিচ্ছে সেনাবাহিনী - MZamin"
  ],
  "seeded": [
   "dailysangram",
