@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/IlKj0Rbiam0DP7NY/",
   "https://dailysangram.com/bangladesh/politics/R1EI43KPC9TlXyf8/",
   "https://dailysangram.com/bangladesh/country-news/SwVx8ZIiV6hWeWe5/",
   "https://www.mzamin.com/article/69799",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/74321",
   "https://www.mzamin.com/article/74322",
   "https://dailysangram.com/bangladesh/politics/OEPgaKh5mK3PkEHs/",
-  "https://dailysangram.com/bangladesh/politics/bA3U0X5lg3AKYLDp/"
+  "https://dailysangram.com/bangladesh/politics/bA3U0X5lg3AKYLDp/",
+  "https://dailysangram.com/bangladesh/health/ZJ53x2ME1ae5OMTD/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72081",
-   "time": "2026-12-20T14:10:44.778977+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/iXkHxyj7YLg7ZFSh/",
    "time": "2026-12-20T14:30:51.505707+00:00"
@@ -7261,10 +7257,13 @@
   {
    "url": "https://www.mzamin.com/article/74322",
    "time": "2026-12-27T14:00:53.857111+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/health/ZJ53x2ME1ae5OMTD/",
+   "time": "2026-12-27T14:20:46.249142+00:00"
   }
  ],
  "titles": [
-  "কেউ সংখ্যালঘু নন সবাই বাংলাদেশি- প্রেসিডেন্ট - MZamin",
   "আওয়ামী লীগ নেতার বিএনপিতে যোগদান, বাংলাবান্ধা-পঞ্চগড় মহাসড়ক অবরোধ - MZamin",
   "তারকার আগমন, সাফল্যের আক্ষেপ, ফিক্সিংয়ের অন্ধকারে দেশের ফুটবল - MZamin",
   "নারী লীগে বিশ্বকাপ খেলা নাইজেরিয়ান - MZamin",
@@ -7563,7 +7562,8 @@
   "সোমবার পর্দা নামছে রিহ্যাব ফেয়ারের - MZamin",
   "ফিটনেস নিয়ে কড়াকড়ি বিসিবি’র - MZamin",
   "জাগপার সম্মেলনে জামায়াত আমীরকে আমন্ত্রণ - MZamin",
-  "হাসিনা বাংলাদেশে ঢুকতে পারবে না, তাকে প্রত্যর্পণ চুক্তির মাধ্যমেই আসতে হবে: হুমায়ুন - MZamin"
+  "হাসিনা বাংলাদেশে ঢুকতে পারবে না, তাকে প্রত্যর্পণ চুক্তির মাধ্যমেই আসতে হবে: হুমায়ুন - MZamin",
+  "হাম উপসর্গে আরও ৫ শিশুর মৃত্যু, নতুন আক্রান্ত ১১৩৭"
  ],
  "seeded": [
   "dailysangram",
