@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69793",
-  "https://www.mzamin.com/article/69792",
   "https://dailysangram.com/bangladesh/national/iMjQkaUfTB2J6XMT/",
   "https://www.mzamin.com/article/69794",
   "https://www.mzamin.com/article/69795",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/74313",
   "https://www.mzamin.com/article/74311",
   "https://dailysangram.com/bangladesh/politics/wTt9ZjI6zW5N2dAu/",
-  "https://www.mzamin.com/article/74312"
+  "https://www.mzamin.com/article/74312",
+  "https://www.mzamin.com/article/74316",
+  "https://dailysangram.com/bangladesh/country-news/osx0BYuiYC2aBIZi/"
  ],
  "posts": [
   {
@@ -7233,10 +7233,13 @@
   {
    "url": "https://www.mzamin.com/article/74311",
    "time": "2026-12-27T13:22:12.144337+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74316",
+   "time": "2026-12-27T13:31:00.304984+00:00"
   }
  ],
  "titles": [
-  "আনন্দনিকেতন ফাউন্ডেশনের প্রতিষ্ঠাবার্ষিকী উপলক্ষে মধুপুরে শিক্ষাসামগ্রী বিতরণ ও সাংস্কৃতিক আয়োজন - MZamin",
   "জ্বালানি তেলের কারচুপি রোধে সরকারের নতুন উদ্যোগ",
   "নতুন পে-স্কেলে যুক্ত হচ্ছেন ৬ লাখ এমপিওভুক্ত শিক্ষক-কর্মচারী",
   "আল্লাহ প্রদত্ত রিজিক ও পরিতৃপ্ত হৃদয়ই মুমিনের প্রকৃত সফলতা",
@@ -7535,7 +7538,8 @@
   "‘আওয়ামী লীগ জনগণের জন্য নয় ক্ষমতা ও টাকার জন্য রাজনীতি করেছে’ - MZamin",
   "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের ককটেল-গুলি, ডিবি পুলিশের কর্মকর্তা নিহত - MZamin",
   "রমজানে সরকারি অফিস ৯টা থেকে সাড়ে ৩টা - MZamin",
-  "তারেক রহমানের নেতৃত্বে সমৃদ্ধির পথে এগোচ্ছে দেশ : খন্দকার মারুফ - MZamin"
+  "তারেক রহমানের নেতৃত্বে সমৃদ্ধির পথে এগোচ্ছে দেশ : খন্দকার মারুফ - MZamin",
+  "২৭ ট্রেনের যাত্রা বাতিল - MZamin"
  ],
  "seeded": [
   "dailysangram",
