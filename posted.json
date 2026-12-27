@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/BPBTXdYMYzZq/",
-  "https://www.mzamin.com/article/69773",
-  "https://www.mzamin.com/article/69771",
-  "https://dailysangram.com/bangladesh/ksgsh3ONn6Tp/",
   "https://www.mzamin.com/article/69774",
   "https://www.mzamin.com/article/69775",
   "https://dailysangram.com/bangladesh/country-news/3NREnvXExWqH/",
@@ -2999,17 +2995,13 @@
   "https://dailysangram.com/bangladesh/national/dj6bBqPR1MF1zs9L/",
   "https://www.mzamin.com/article/74300",
   "https://www.mzamin.com/article/74301",
-  "https://dailysangram.com/bangladesh/politics/AQKZ9kikLOkErkx9/"
+  "https://dailysangram.com/bangladesh/politics/AQKZ9kikLOkErkx9/",
+  "https://dailysangram.com/bangladesh/education-campus/GEywh55ndyAeLg6i/",
+  "https://dailysangram.com/bangladesh/crime/vxyG0oHWlf6oqj2T/",
+  "https://dailysangram.com/bangladesh/politics/J6WoDU5xuLzsGvLW/",
+  "https://dailysangram.com/bangladesh/politics/SjUs1VCZKbQ22lJ3/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/bQLKFX3SSISiDTHb/",
-   "time": "2026-12-20T10:50:48.203196+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72040",
-   "time": "2026-12-20T10:50:57.162409+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72041",
    "time": "2026-12-20T10:51:06.489003+00:00"
@@ -7273,11 +7265,17 @@
   {
    "url": "https://www.mzamin.com/article/74301",
    "time": "2026-12-27T10:41:16.879559+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/GEywh55ndyAeLg6i/",
+   "time": "2026-12-27T10:50:49.612744+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/vxyG0oHWlf6oqj2T/",
+   "time": "2026-12-27T10:50:59.588968+00:00"
   }
  ],
  "titles": [
-  "স্বাধীনতার ইতিহাসে তাঁর অবদান চিরস্মরণীয় হয়ে থাকবে: ড. আমানুল্লাহ",
-  "জগন্নাথপুরে পাটলী ওয়েলফেয়ার ট্রাস্ট ইউকের উদ্যোগে বিনামূল্যে চিকিৎসা সেবা কার্যক্রম",
   "তারাগঞ্জে দুই মাথা ও চার চোখবিশিষ্ট বাছুরের জন্ম, দেখতে মানুষের ভিড়",
   "বিমানবন্দরে সোয়াট মোতায়েন, রাখা হয়েছে প্রিজন ভ্যান - MZamin",
   "আন্তরিক লাইফ স্কুল ও ক্যাডেট মাদ্রাসায় প্যারেন্টস ডে, শতভাগ এ প্লাসপ্রাপ্তদের সংবর্ধনা",
@@ -7575,7 +7573,9 @@
   "৮ বছরের স্বস্তি ভেঙে সুন্দরবনে দস্যুদের প্রত্যাবর্তন",
   "খালেদা জিয়া গণতন্ত্রের অতন্দ্র প্রহরী : জুবাইদা রহমান",
   "ইসিবি প্রধানকে ‘ঔপনিবেশিক ও বর্ণবাদী’ বললেন মুলতান মালিক - MZamin",
-  "সিলেটে মাজার এলাকায় ‘মুসল্লি বেশে’ ছাত্রলীগের অভিনব কায়দায় মিছিল - MZamin"
+  "সিলেটে মাজার এলাকায় ‘মুসল্লি বেশে’ ছাত্রলীগের অভিনব কায়দায় মিছিল - MZamin",
+  "দেশব্যাপী নিষিদ্ধ আওয়ামী লীগের নৈরাজ্যের প্রতিবাদে ইবিতে শিবিরের অবস্থান কর্মসূচি ও বিক্ষোভ",
+  "ডুমুরিয়ায় বসতবাড়ির সামনে থেকে দুটি ককটেল উদ্ধার"
  ],
  "seeded": [
   "dailysangram",
