@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69760",
   "https://www.mzamin.com/article/69763",
   "https://www.mzamin.com/article/69764",
   "https://dailysangram.com/bangladesh/country-news/LrzCPLKWEHhE/",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/74288",
   "https://www.mzamin.com/article/74289",
   "https://www.mzamin.com/article/74290",
-  "https://www.mzamin.com/article/74291"
+  "https://www.mzamin.com/article/74291",
+  "https://www.mzamin.com/article/74292"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72031",
-   "time": "2026-12-20T09:20:44.791324+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72032",
    "time": "2026-12-20T09:20:55.822752+00:00"
@@ -7301,10 +7297,13 @@
   {
    "url": "https://www.mzamin.com/article/74291",
    "time": "2026-12-27T09:10:41.683405+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74292",
+   "time": "2026-12-27T09:20:40.674471+00:00"
   }
  ],
  "titles": [
-  "চীনে বিরল সাদা পান্ডা - MZamin",
   "শিবচরে মৃত ভিক্ষুকের ঘরে বস্তাভর্তি টাকা, মিলল ৮৪টি নতুন শাড়ি",
   "২০২৭ এর মার্চে বাংলাদেশে আসতে পারে ভারতীয় দল - MZamin",
   "বিআইইউর নতুন প্রক্টর বডি গঠন, প্রধান ড. আব্দুল মান্নান",
@@ -7603,7 +7602,8 @@
   "হিম্মত থাকলে বাংলাদেশে প্রবেশ করুক শেখ হাসিনা, ফাঁসির দড়িতে ঝুলুক: নাহিদ - MZamin",
   "শেখ হাসিনাকে সম্মান ও নিরাপত্তার আশ্বাস শুভেন্দু অধিকারীর - MZamin",
   "রেকর্ডের পথে হালান্দ, সিটির দুশ্চিন্তা দোনারুম্মা - MZamin",
-  "রানাকে নিয়ে স্বস্তির খবর দিলেন কোচ - MZamin"
+  "রানাকে নিয়ে স্বস্তির খবর দিলেন কোচ - MZamin",
+  "রুটের পর বিশ্ব টেস্ট চ্যাম্পিয়নশিপে ইতিহাস গড়লেন স্মিথ - MZamin"
  ],
  "seeded": [
   "dailysangram",
