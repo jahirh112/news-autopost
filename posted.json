@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/OxZUNMMFU3eSn0G5/",
-  "https://www.mzamin.com/article/69788",
-  "https://www.mzamin.com/article/69789",
-  "https://dailysangram.com/bangladesh/country-news/Idfa1rKKgZHMEz3W/",
-  "https://www.mzamin.com/article/69791",
-  "https://www.mzamin.com/article/69790",
   "https://www.mzamin.com/article/69793",
   "https://www.mzamin.com/article/69792",
   "https://dailysangram.com/bangladesh/national/iMjQkaUfTB2J6XMT/",
@@ -2999,17 +2993,15 @@
   "https://dailysangram.com/bangladesh/politics/zbPTXsxksEVVxhuM/",
   "https://dailysangram.com/bangladesh/politics/inzgYjJqthw5YQlm/",
   "https://dailysangram.com/bangladesh/country-news/VaQIb688Fnrmgz1o/",
-  "https://www.mzamin.com/article/74310"
+  "https://www.mzamin.com/article/74310",
+  "https://www.mzamin.com/article/74315",
+  "https://www.mzamin.com/article/74314",
+  "https://www.mzamin.com/article/74313",
+  "https://www.mzamin.com/article/74311",
+  "https://dailysangram.com/bangladesh/politics/wTt9ZjI6zW5N2dAu/",
+  "https://www.mzamin.com/article/74312"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72060",
-   "time": "2026-12-20T13:10:46.009991+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72061",
-   "time": "2026-12-20T13:20:51.063146+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72072",
    "time": "2026-12-20T13:50:42.266238+00:00"
@@ -7225,13 +7217,25 @@
   {
    "url": "https://www.mzamin.com/article/74310",
    "time": "2026-12-27T13:01:00.672152+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74315",
+   "time": "2026-12-27T13:20:38.326141+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74314",
+   "time": "2026-12-27T13:20:48.783576+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74313",
+   "time": "2026-12-27T13:21:01.524984+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74311",
+   "time": "2026-12-27T13:22:12.144337+00:00"
   }
  ],
  "titles": [
-  "আওয়ামী লীগের বিরুদ্ধে প্রতিরোধ গড়ে তোলার ঘোষণা ছাত্রশিবিরের",
-  "থাইল্যান্ডের দ্বীপ থেকে বাংলাদেশীসহ ২৪০ বিদেশী উদ্ধার",
-  "হাসিনার ফেরার ঘোষণায় সর্বোচ্চ সতর্ক আইনশৃঙ্খলা বাহিনীর",
-  "তারেক রহমানের স্বদেশ প্রত্যাবর্তনের বর্ষপূর্তিতে বিএনপির আনন্দ শোভাযাত্রা",
   "আনন্দনিকেতন ফাউন্ডেশনের প্রতিষ্ঠাবার্ষিকী উপলক্ষে মধুপুরে শিক্ষাসামগ্রী বিতরণ ও সাংস্কৃতিক আয়োজন - MZamin",
   "জ্বালানি তেলের কারচুপি রোধে সরকারের নতুন উদ্যোগ",
   "নতুন পে-স্কেলে যুক্ত হচ্ছেন ৬ লাখ এমপিওভুক্ত শিক্ষক-কর্মচারী",
@@ -7527,7 +7531,11 @@
   "২০ বছর পর দেশে গণতান্ত্রিক সরকার এসেছে: ববি হাজ্জাজ",
   "নিক্সন চৌধুরীর সহযোগীকে আটক করে পুলিশে দিল জবি ছাত্রদল - MZamin",
   "তালায় এক বছরে ৯৩ কোটি টাকার বেশি উন্নয়ন বরাদ্দের চিত্র তুলে ধরলেন এমপি ইজ্জত উল্লাহ",
-  "হাটহাজারীতে নূরানী বোর্ডের কেন্দ্রীয় সনদ পরীক্ষার ফল প্রকাশ - MZamin"
+  "হাটহাজারীতে নূরানী বোর্ডের কেন্দ্রীয় সনদ পরীক্ষার ফল প্রকাশ - MZamin",
+  "‘আওয়ামী লীগ জনগণের জন্য নয় ক্ষমতা ও টাকার জন্য রাজনীতি করেছে’ - MZamin",
+  "যশোরে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের ককটেল-গুলি, ডিবি পুলিশের কর্মকর্তা নিহত - MZamin",
+  "রমজানে সরকারি অফিস ৯টা থেকে সাড়ে ৩টা - MZamin",
+  "তারেক রহমানের নেতৃত্বে সমৃদ্ধির পথে এগোচ্ছে দেশ : খন্দকার মারুফ - MZamin"
  ],
  "seeded": [
   "dailysangram",
