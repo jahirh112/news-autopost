@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69448",
   "https://www.mzamin.com/article/69689",
   "https://www.mzamin.com/article/69694",
   "https://www.mzamin.com/article/69452",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/74248",
   "https://dailysangram.com/international/U6mHuzCZZZvD/",
   "https://www.mzamin.com/article/74250",
-  "https://www.mzamin.com/article/74251"
+  "https://www.mzamin.com/article/74251",
+  "https://www.mzamin.com/article/74252"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72005",
-   "time": "2026-12-20T03:50:36.052025+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72006",
    "time": "2026-12-20T04:10:39.437890+00:00"
@@ -7229,10 +7225,13 @@
   {
    "url": "https://www.mzamin.com/article/74250",
    "time": "2026-12-27T03:30:42.937451+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74252",
+   "time": "2026-12-27T03:50:36.256757+00:00"
   }
  ],
  "titles": [
-  "সারা দেশে হাই অ্যালার্ট - MZamin",
   "ইতিহাসের সাহসী কণ্ঠস্বরের বিদায় - MZamin",
   "নতুন বইয়ের গন্ধে মাতোয়ারা দেশ - MZamin",
   "ইতিহাসের পতাকা থেকে রাজনীতির সংকুল পথ - MZamin",
@@ -7531,7 +7530,8 @@
   "টোল প্লাজায় এলোপাতাড়ি গুলি, ভিডিও ভাইরাল - MZamin",
   "ঢাকা আসছেন পাকিস্তান, নেপাল, মালদ্বীপসহ এশিয়ার ৫ মন্ত্রী - MZamin",
   "ইরাকজুড়ে ‘হাই অ্যালার্ট’ জারি",
-  "আ.লীগ নেতা-কর্মীদের কিছুতেই যশোরে ঢুকতে দেবে না সরকার - MZamin"
+  "আ.লীগ নেতা-কর্মীদের কিছুতেই যশোরে ঢুকতে দেবে না সরকার - MZamin",
+  "দেশে ফিরলেই শেখ হাসিনাকে গ্রেপ্তারের দাবি কেনেডির - MZamin"
  ],
  "seeded": [
   "dailysangram",
