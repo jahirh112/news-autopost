@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69809",
   "https://dailysangram.com/bangladesh/country-news/8i8fcIrLkti1qUr9/",
   "https://dailysangram.com/bangladesh/education-campus/zKl65UHiCiMEVoV8/",
   "https://dailysangram.com/bangladesh/politics/egFasPcbFFzxdrzb/",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/politics/rzowaZBSvQPbfHXq/",
   "https://www.mzamin.com/article/74596",
   "https://www.mzamin.com/article/74600",
-  "https://www.mzamin.com/article/74627"
+  "https://www.mzamin.com/article/74627",
+  "https://dailysangram.com/bangladesh/capital/tHInijmNfdB4APQy/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/2BlIma9O24Fzqv1I/",
-   "time": "2026-12-20T16:30:56.589190+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/environment/mYczLYyxWXeU5uwH/",
    "time": "2026-12-20T16:31:08.654222+00:00"
@@ -7245,10 +7241,13 @@
   {
    "url": "https://www.mzamin.com/article/74600",
    "time": "2026-12-27T15:50:37.225815+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/tHInijmNfdB4APQy/",
+   "time": "2026-12-27T16:30:51.914248+00:00"
   }
  ],
  "titles": [
-  "জমি নিয়ে বিরোধে দুই পক্ষের সংঘর্ষ টেঁটাবিদ্ধসহ আহত ১৬ - MZamin",
   "লোকজ খেলা ছড়িয়ে দিতে চায় সরকার: আমিনুল হক - MZamin",
   "থার্ড টার্মিনালে উচ্ছ্বসিত যাত্রীরা - MZamin",
   "তারেক রহমানের দেশে ফেরা দিবসে সিলেট জেলা বিএনপি’র র‌্যালি - MZamin",
@@ -7547,7 +7546,8 @@
   "বিচারকদের আবাসন ও যানবাহনের নিরাপত্তা নিশ্চিতের অনুরোধ - MZamin",
   "পাবনায় বিএনপি নেতাকে কুপিয়ে হত্যা",
   "আগের চেয়েও শক্তিশালীভাবে পারমাণবিক কার্যক্রম চালাবে ইরান - MZamin",
-  "নিজ দলে শুদ্ধি অভিযান পরিচালনার আহ্বান - MZamin"
+  "নিজ দলে শুদ্ধি অভিযান পরিচালনার আহ্বান - MZamin",
+  "ছাত্রশিবিরের কেন্দ্রীয় কার্যকরী পরিষদের শেষ অধিবেশন"
  ],
  "seeded": [
   "dailysangram",
