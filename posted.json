@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/C2a2dCtpWHvI/",
-  "https://dailysangram.com/bangladesh/capital/1XI7BjxUPyUy/",
-  "https://www.mzamin.com/article/69783",
   "https://www.mzamin.com/article/69782",
   "https://www.mzamin.com/article/69781",
   "https://www.mzamin.com/article/69780",
@@ -2999,17 +2996,12 @@
   "https://dailysangram.com/bangladesh/immigrants/ZAV3DJxxcmGyq0dU/",
   "https://www.mzamin.com/article/74304",
   "https://dailysangram.com/bangladesh/education-campus/HcKM0pbF6HyGRIwR/",
-  "https://www.mzamin.com/article/74305"
+  "https://www.mzamin.com/article/74305",
+  "https://www.mzamin.com/article/74307",
+  "https://dailysangram.com/bangladesh/politics/ziWxwqj8Ot8vLN7R/",
+  "https://www.mzamin.com/article/74306"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/O4vBjDRLfXSu1VMk/",
-   "time": "2026-12-20T12:30:50.336141+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72056",
-   "time": "2026-12-20T12:31:01.894707+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72054",
    "time": "2026-12-20T12:31:11.195474+00:00"
@@ -7249,10 +7241,13 @@
   {
    "url": "https://www.mzamin.com/article/74305",
    "time": "2026-12-27T12:20:53.119918+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74307",
+   "time": "2026-12-27T12:30:58.404833+00:00"
   }
  ],
  "titles": [
-  "তাঁতীবাজারে দিনদুপুরে স্বর্ণের কারখানায় ডাকাতি, ৫০০ ভরি লুটের অভিযোগ - MZamin",
   "ঢাকায় পাকিস্তান হাইকমিশনে জিন্নাহর জন্মবার্ষিকী উদযাপন, বক্তব্য রাখেন ড. বিলালসহ বিশিষ্টজনেরা",
   "বিশ্ব আশেকে রাসুল সম্মেলন থেকে আত্মশুদ্ধির মাধ্যমে বিশ্বশান্তি প্রতিষ্ঠার আহ্বান - MZamin",
   "মিশিগান বিএনপি নেতা রবিনকে বিশ্বনাথে সংবর্ধনা - MZamin",
@@ -7551,7 +7546,8 @@
   "এক টুকরো স্বপ্নের সামনে দারিদ্র্যের পাহাড়, মেডিকেলে ভর্তি অনিশ্চিত আয়েশার",
   "লিসবনে প্রবাসী অধিকার বাস্তবায়ন পরিষদের মতবিনিময় সভা: দ্বৈত নাগরিকদের পূর্ণ নাগরিক অধিকারের দাবি",
   "দেশের ৬৪ জেলায় পারফর্মিং আর্টস কলেজ প্রতিষ্ঠা করবে জাতীয় বিশ্ববিদ্যালয়",
-  "মিতব্যায়ী বোলিংয়ে আবারো শিকার ধরলেন মোস্তাফিজ - MZamin"
+  "মিতব্যায়ী বোলিংয়ে আবারো শিকার ধরলেন মোস্তাফিজ - MZamin",
+  "মালদ্বীপে কৃতী প্রবাসীদের সম্মাননা দিলো বাংলাদেশ হাইকমিশন - MZamin"
  ],
  "seeded": [
   "dailysangram",
