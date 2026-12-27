@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69815",
-  "https://dailysangram.com/bangladesh/education-campus/sfW0jXdXY1PusBCA/",
-  "https://www.mzamin.com/article/69819",
-  "https://www.mzamin.com/article/69818",
   "https://dailysangram.com/bangladesh/country-news/0jH83z26zHYscvra/",
   "https://www.mzamin.com/article/69828",
   "https://www.mzamin.com/article/69829",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/international/asia/HQx7m8MfFvblkOWI/",
   "https://dailysangram.com/bangladesh/national/Oc7s8WOUIlph1UU6/",
   "https://dailysangram.com/bangladesh/politics/ZeyKdfAl1onEYn6r/",
-  "https://dailysangram.com/bangladesh/capital/It36hxqVwoteyG07/"
+  "https://dailysangram.com/bangladesh/capital/It36hxqVwoteyG07/",
+  "https://www.mzamin.com/article/74640",
+  "https://dailysangram.com/bangladesh/capital/6XwZtkzVHNfyPuCt/",
+  "https://dailysangram.com/bangladesh/politics/98Dw8WPm4bI3FVHR/",
+  "https://dailysangram.com/bangladesh/capital/TzjjRjxwZU0SjuyP/"
  ],
  "posts": [
   {
@@ -7261,11 +7261,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/2T2fJUF2VNdjXToL/",
    "time": "2026-12-27T17:11:06.281489+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74640",
+   "time": "2026-12-27T17:40:48.773193+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/6XwZtkzVHNfyPuCt/",
+   "time": "2026-12-27T17:41:00.437227+00:00"
   }
  ],
  "titles": [
-  "সিলেট অঞ্চলে জামায়াতের থানা-উপজেলা আমীর- সেক্রেটারিদের ওরিয়েন্টেশন - MZamin",
-  "ইতিহাস গড়ে ঈশান বললেন ‘কাল অন্য কেউ করবে’ - MZamin",
   "জকিগঞ্জে মিছিলের সময় যুবলীগ, ছাত্রলীগের ১৪ নেতাকর্মী গ্রেপ্তার - MZamin",
   "ফেসবুকে পোস্ট দিয়ে লোহাগড়া উপজেলা স্বেচ্ছাসেবক লীগ সভাপতির পদত্যাগ - MZamin",
   "পঞ্চগড়ের ১২শ’ শীতার্ত মানুষের মধ্যে শীতবস্ত্র বিতরণ - MZamin",
@@ -7563,7 +7569,9 @@
   "বাণিজ্যিক উৎপাদনের পথে আরও এক ধাপ এগিয়ে রূপপুর",
   "জনগণের রায়ে ক্ষমতাচ্যুত হয়ে ফের ক্ষমতা দখলের চেষ্টা অন্যায় দাবি: রাষ্ট্রপতি",
   "গঙ্গা চুক্তির কার্যকারিতা শেষ হতে চার দিন বাকি ১ জানুয়ারির পর ঢাকা-দিল্লীর সম্পর্ক কোন পথে",
-  "গার্মেন্টস শ্রমিকদের মূল মজুরি পুনর্নির্ধারণ  ৯ শতাংশ ইনক্রিমেন্ট বহাল ও ছাঁটাই বন্ধের দাবি"
+  "গার্মেন্টস শ্রমিকদের মূল মজুরি পুনর্নির্ধারণ  ৯ শতাংশ ইনক্রিমেন্ট বহাল ও ছাঁটাই বন্ধের দাবি",
+  "১২ বছরের সম্পর্কে ইতি টানলেন বান্নাহ-সানিয়া - MZamin",
+  "রিহ্যাব ফেয়ারে দুই সেমিনার"
  ],
  "seeded": [
   "dailysangram",
