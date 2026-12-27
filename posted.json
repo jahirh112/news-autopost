@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69451",
-  "https://www.mzamin.com/article/69670",
-  "https://www.mzamin.com/article/69449",
-  "https://www.mzamin.com/article/69682",
   "https://www.mzamin.com/article/69681",
   "https://www.mzamin.com/article/69680",
   "https://www.mzamin.com/article/69679",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/74252",
   "https://www.mzamin.com/article/74254",
   "https://www.mzamin.com/article/74253",
-  "https://www.mzamin.com/article/74255"
+  "https://www.mzamin.com/article/74255",
+  "https://www.mzamin.com/article/74256",
+  "https://dailysangram.com/bangladesh/media/rnlNhqY3sSl5/",
+  "https://dailysangram.com/bangladesh/country-news/GYJtzX5VdU9B/",
+  "https://dailysangram.com/bangladesh/national/8jGILal2eFZ1/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/ezt8BdiAaTF7/",
-   "time": "2026-12-20T04:40:56.166295+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/19QEavuURQuJ/",
    "time": "2026-12-20T04:41:07.919628+00:00"
@@ -7237,11 +7233,17 @@
   {
    "url": "https://www.mzamin.com/article/74255",
    "time": "2026-12-27T04:20:58.468342+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74256",
+   "time": "2026-12-27T04:40:43.630471+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/media/rnlNhqY3sSl5/",
+   "time": "2026-12-27T04:40:54.198568+00:00"
   }
  ],
  "titles": [
-  "জামায়াত-শিবির সমর্থক সন্দেহে গোপালগঞ্জে ইমামকে কুপিয়ে আহতের অভিযোগ - MZamin",
-  "ইউরোপের শ্রমবাজারে নতুন বাস্তবতা, চ্যালেঞ্জে বাংলাদেশি কর্মীরা - MZamin",
   "হাসিনার প্রত্যাবর্তন, নাকি নিয়তির পরিহাস? - MZamin",
   "কেএনএফের সন্ত্রাসী হামলার ২২ দিনেও মুক্তি পাননি ৩ পনবন্দী",
   "উত্তরবঙ্গের সঙ্গে সারাদেশের রেল যোগাযোগ স্বাভাবিক - MZamin",
@@ -7539,7 +7541,9 @@
   "দেশে ফিরলেই শেখ হাসিনাকে গ্রেপ্তারের দাবি কেনেডির - MZamin",
   "তেল আবিবে নতুন সরকারের বিরুদ্ধে নেতানিয়াহুর সমাবেশ, সহিংসতা - MZamin",
   "ওবায়দুল কাদেরের গ্রামের বাড়িতে অগ্নিসংযোগ - MZamin",
-  "হিজবুল্লাহর শীর্ষ সামরিক কমান্ডারকে হত্যার দাবি ইসরাইলের - MZamin"
+  "হিজবুল্লাহর শীর্ষ সামরিক কমান্ডারকে হত্যার দাবি ইসরাইলের - MZamin",
+  "রিয়াদে প্রাণঘাতী ক্ষেপণাস্ত্র হামলা, সৌদি আরবে হামলা বন্ধ হুতিদের প্রতি দাবি পাকিস্তানের - MZamin",
+  "জাতীয় প্রেস ক্লাব নির্বাচনে ভোটগ্রহণ শুরু"
  ],
  "seeded": [
   "dailysangram",
