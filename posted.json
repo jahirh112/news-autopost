@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69800",
-  "https://dailysangram.com/international/bnQeJ4bOuOU5U8pX/",
-  "https://www.mzamin.com/article/69801",
-  "https://www.mzamin.com/article/69802",
-  "https://www.mzamin.com/article/69804",
   "https://www.mzamin.com/article/69805",
   "https://www.mzamin.com/article/69803",
   "https://www.mzamin.com/article/69807",
@@ -2999,25 +2994,14 @@
   "https://www.mzamin.com/article/74350",
   "https://www.mzamin.com/article/74351",
   "https://dailysangram.com/bangladesh/politics/HUcCkzGYUh55msrc/",
-  "https://dailysangram.com/bangladesh/national/Xaenuze8WXV44GN8/"
+  "https://dailysangram.com/bangladesh/national/Xaenuze8WXV44GN8/",
+  "https://dailysangram.com/bangladesh/national/djE27j74Mq7xdZp6/",
+  "https://dailysangram.com/bangladesh/immigrants/CmAazIWfpwoTeSch/",
+  "https://www.mzamin.com/article/74570",
+  "https://www.mzamin.com/article/74569",
+  "https://www.mzamin.com/article/74571"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/zxpW3piVdzwJ433o/",
-   "time": "2026-12-20T15:01:31.568383+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72100",
-   "time": "2026-12-20T15:01:41.813924+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/pFVyfFKDExgxHd4a/",
-   "time": "2026-12-20T15:10:42.425253+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72303",
-   "time": "2026-12-20T15:10:52.117677+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72305",
    "time": "2026-12-20T15:20:45.303675+00:00"
@@ -7265,12 +7249,21 @@
   {
    "url": "https://www.mzamin.com/article/74351",
    "time": "2026-12-27T15:00:57.604469+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/djE27j74Mq7xdZp6/",
+   "time": "2026-12-27T15:11:12.807300+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/immigrants/CmAazIWfpwoTeSch/",
+   "time": "2026-12-27T15:11:24.352435+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74570",
+   "time": "2026-12-27T15:11:34.423117+00:00"
   }
  ],
  "titles": [
-  "চৌগাছার ২২ কিলোমিটার সীমান্তে নজরদারি জোরদার - MZamin",
-  "মৌলভীবাজার হোটেল শ্রমিক ইউনিয়নের সম্মেলন সম্পন্ন - MZamin",
-  "কিংসের কষ্টার্জিত জয়, ছন্দে পুলিশ মোহামেডান - MZamin",
   "পুঠিয়ায় আওয়ামী লীগের ২৫০ নেতাকর্মীর বিরুদ্ধে মামলা - MZamin",
   "রানা-তাসিবে স্বপ্ন, মুশফিকে ভরসা তালহার - MZamin",
   "বালিকা প্রীতি বাস্কেটবলে জয়ী লাল দল - MZamin",
@@ -7567,7 +7560,10 @@
   "‘ভালো শিক্ষার্থী হলেই চলবে না, ভালো মানুষ হতে হবে’ - MZamin",
   "‘শিক্ষার প্রকৃত সাফল্য জিপিএ নয়, বরং মনুষ্যত্ব ও দায়িত্ববোধের জাগরণ’ - MZamin",
   "দুই দশক পর ফের অ্যামচেম বিজনেস অ্যাওয়ার্ড শুরু - MZamin",
-  "ঢাকায় ফিরলেন দীনেশ ত্রিবেদী - MZamin"
+  "ঢাকায় ফিরলেন দীনেশ ত্রিবেদী - MZamin",
+  "জাতীয় প্রেসক্লাবের সভাপতি কাদের গনি ও সাধারণ সম্পাদক আইয়ুব ভূইয়া",
+  "হাদির রক্তের মধ্য দিয়েই বাংলাদেশকে রক্ষা করার সংগ্রাম এগিয়ে নিতে হবে",
+  "বিচারকদের আবাসন ও যানবাহনের নিরাপত্তা নিশ্চিতের অনুরোধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
