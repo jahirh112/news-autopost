@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/3NREnvXExWqH/",
   "https://dailysangram.com/bangladesh/country-news/mVmdbn8Zcx8P/",
   "https://www.mzamin.com/article/69777",
   "https://www.mzamin.com/article/69776",
@@ -2999,21 +2998,10 @@
   "https://dailysangram.com/bangladesh/politics/J6WoDU5xuLzsGvLW/",
   "https://dailysangram.com/bangladesh/politics/SjUs1VCZKbQ22lJ3/",
   "https://dailysangram.com/bangladesh/crime/oroX3mk9O7JV7cZt/",
-  "https://dailysangram.com/bangladesh/country-news/DeEzFh63F24hhaqO/"
+  "https://dailysangram.com/bangladesh/country-news/DeEzFh63F24hhaqO/",
+  "https://dailysangram.com/bangladesh/national/GMGVYtxADduZELYZ/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/TUkMClKat5eyEeOm/",
-   "time": "2026-12-20T11:11:02.068823+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72045",
-   "time": "2026-12-20T11:20:45.729848+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72044",
-   "time": "2026-12-20T11:20:54.180696+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72049",
    "time": "2026-12-20T11:30:46.542485+00:00"
@@ -7265,10 +7253,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/DeEzFh63F24hhaqO/",
    "time": "2026-12-27T11:01:01.108837+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/GMGVYtxADduZELYZ/",
+   "time": "2026-12-27T11:20:58.784691+00:00"
   }
  ],
  "titles": [
-  "আন্তরিক লাইফ স্কুল ও ক্যাডেট মাদ্রাসায় প্যারেন্টস ডে, শতভাগ এ প্লাসপ্রাপ্তদের সংবর্ধনা",
   "সাংবাদিক জ ই মামুন ফের ৩ দিনের রিমান্ডে - MZamin",
   "রেড ক্রিসেন্টে এজিএম স্থগিত ও চেয়ারম্যানের বিরুদ্ধে ব্যবস্থা নেয়ার দাবি - MZamin",
   "মানারাত ইন্টারন্যাশনাল ইউনিভার্সিটিতে শিক্ষানুরাগী ও শুভানুধ্যায়ীদের সঙ্গে মতবিনিময় সভা অনুষ্ঠিত",
@@ -7567,7 +7558,8 @@
   "দেশব্যাপী নিষিদ্ধ আওয়ামী লীগের নৈরাজ্যের প্রতিবাদে ইবিতে শিবিরের অবস্থান কর্মসূচি ও বিক্ষোভ",
   "ডুমুরিয়ায় বসতবাড়ির সামনে থেকে দুটি ককটেল উদ্ধার",
   "খুলনায় হাতবোমা বিস্ফোরণে দুইজন আহত, ব্যাগে শেখ হাসিনাকে স্বাগত জানিয়ে লেখা ব্যানার",
-  "ঘেরের ঢেউয়ে ক্ষয়িষ্ণু গ্রামীণ সড়ক, পাইকগাছায় সংকটের মুখে যোগাযোগব্যবস্থা"
+  "ঘেরের ঢেউয়ে ক্ষয়িষ্ণু গ্রামীণ সড়ক, পাইকগাছায় সংকটের মুখে যোগাযোগব্যবস্থা",
+  "পদ্মা-যমুনা সেতুর নিরাপত্তা জোরদার, সাঁজোয়া যান মোতায়েন : আইএসপিআর"
  ],
  "seeded": [
   "dailysangram",
