@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/SgT77afNMDvWaOkS/",
   "https://www.mzamin.com/article/69797",
   "https://dailysangram.com/bangladesh/politics/MzkKvsjmyDPe6jbg/",
   "https://dailysangram.com/international/td7cLKu9c4iKZ5kB/",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/national/hc7suEhTpxrPmZGI/",
   "https://www.mzamin.com/article/74342",
   "https://www.mzamin.com/article/74341",
-  "https://dailysangram.com/bangladesh/politics/xmCmwBwWpY3kqsLT/"
+  "https://dailysangram.com/bangladesh/politics/xmCmwBwWpY3kqsLT/",
+  "https://www.mzamin.com/article/74350"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/GN1BCebrHP07swL2/",
-   "time": "2026-12-20T14:50:43.819947+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/zxpW3piVdzwJ433o/",
    "time": "2026-12-20T15:01:31.568383+00:00"
@@ -7261,10 +7257,13 @@
   {
    "url": "https://www.mzamin.com/article/74341",
    "time": "2026-12-27T14:41:15.685683+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74350",
+   "time": "2026-12-27T14:50:47.082129+00:00"
   }
  ],
  "titles": [
-  "বিএনপি’র কেন্দ্রীয় কার্যালয়ের সামনে বিস্ফোরণ - MZamin",
   "বার আউলিয়া কলেজের গভর্নিং বডির সভাপতি হলেন স্বাধীন - MZamin",
   "চৌগাছার ২২ কিলোমিটার সীমান্তে নজরদারি জোরদার - MZamin",
   "মৌলভীবাজার হোটেল শ্রমিক ইউনিয়নের সম্মেলন সম্পন্ন - MZamin",
@@ -7563,7 +7562,8 @@
   "হাম উপসর্গে আরও ৫ শিশুর মৃত্যু, নতুন আক্রান্ত ১১৩৭",
   "দেশের আইনশৃঙ্খলা পরিস্থিতির অবনতিতে সিএসসির গভীর উদ্বেগ",
   "‘ভালো শিক্ষার্থী হলেই চলবে না, ভালো মানুষ হতে হবে’ - MZamin",
-  "‘শিক্ষার প্রকৃত সাফল্য জিপিএ নয়, বরং মনুষ্যত্ব ও দায়িত্ববোধের জাগরণ’ - MZamin"
+  "‘শিক্ষার প্রকৃত সাফল্য জিপিএ নয়, বরং মনুষ্যত্ব ও দায়িত্ববোধের জাগরণ’ - MZamin",
+  "দুই দশক পর ফের অ্যামচেম বিজনেস অ্যাওয়ার্ড শুরু - MZamin"
  ],
  "seeded": [
   "dailysangram",
