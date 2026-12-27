@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69466",
-  "https://www.mzamin.com/article/69738",
-  "https://www.mzamin.com/article/69743",
   "https://www.mzamin.com/article/69744",
   "https://www.mzamin.com/article/69746",
   "https://www.mzamin.com/article/69745",
@@ -2999,7 +2996,10 @@
   "https://www.mzamin.com/article/74267",
   "https://www.mzamin.com/article/74268",
   "https://www.mzamin.com/article/74270",
-  "https://www.mzamin.com/article/74269"
+  "https://www.mzamin.com/article/74269",
+  "https://www.mzamin.com/article/74272",
+  "https://www.mzamin.com/article/74271",
+  "https://dailysangram.com/bangladesh/country-news/kCQGJ3XGLttM/"
  ],
  "posts": [
   {
@@ -7257,11 +7257,17 @@
   {
    "url": "https://www.mzamin.com/article/74269",
    "time": "2026-12-27T06:40:58.080647+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74272",
+   "time": "2026-12-27T06:50:42.747496+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74271",
+   "time": "2026-12-27T06:50:52.186719+00:00"
   }
  ],
  "titles": [
-  "সোমালি শরণার্থীদের ফেরত পাঠানোর উদ্যোগে স্থগিতাদেশ মার্কিন আদালতের - MZamin",
-  "সাইবার হামলার আশঙ্কায় অস্ট্রেলিয়ার সরকারি সেবা বন্ধ, চালু হবে নতুন বছরে - MZamin",
   "মার্কিন সেনা রাখতে রেকর্ড ১ হাজার কোটি ডলার ব্যয় করবে জাপান - MZamin",
   "খুলনা মহানগরী শ্রমিক কল্যাণ ফেডারেশনের সভাপতি ফারাজী, সাধারণ সম্পাদক মাহফুজ",
   "গঙ্গার পানিবণ্টন চুক্তির ত্রিশ সালা মেয়াদ শেষ",
@@ -7559,7 +7565,9 @@
   "শেখ হাসিনার বাংলাদেশে ফেরার প্রস্তুতি, কৌশল চূড়ান্ত, সীমান্তে সর্বোচ্চ সতর্কতা - MZamin",
   "রিয়াদে হুতিদের ক্ষেপণাস্ত্রের ধ্বংসাবশেষ পড়ে নিহত ২, বাংলাদেশিসহ আহত ২৪ - MZamin",
   "গুথুমার চৌধুরী বাড়ি থেকে বিশ্ববাংলার বেতারতরঙ্গ - MZamin",
-  "চবি’র প্রবেশপথে বালু ফেলে ছাত্রলীগের সড়ক অবরোধের চেষ্টা - MZamin"
+  "চবি’র প্রবেশপথে বালু ফেলে ছাত্রলীগের সড়ক অবরোধের চেষ্টা - MZamin",
+  "ময়মনসিংহে আওয়ামী লীগের মহাসড়ক অবরোধ, বিএনপি কার্যালয়ে অগ্নিসংযোগ - MZamin",
+  "অনলাইন নিউজ পোর্টালের অফিস থেকে আটক ১৬ - MZamin"
  ],
  "seeded": [
   "dailysangram",
