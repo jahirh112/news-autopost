@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69748",
-  "https://www.mzamin.com/article/69747",
-  "https://dailysangram.com/bangladesh/capital/npjp0unqLaNg/",
-  "https://www.mzamin.com/article/69749",
   "https://www.mzamin.com/article/69750",
   "https://dailysangram.com/bangladesh/capital/xexTk88iI6Kq/",
   "https://dailysangram.com/bangladesh/7f6Thn65wDfX/",
@@ -2999,7 +2995,11 @@
   "https://dailysangram.com/bangladesh/country-news/kCQGJ3XGLttM/",
   "https://dailysangram.com/bangladesh/nBh8ooRq17Uf/",
   "https://dailysangram.com/bangladesh/country-news/LJXskippGRmA/",
-  "https://www.mzamin.com/article/74273"
+  "https://www.mzamin.com/article/74273",
+  "https://www.mzamin.com/article/74276",
+  "https://www.mzamin.com/article/74275",
+  "https://www.mzamin.com/article/74274",
+  "https://dailysangram.com/bangladesh/luRCFCAvWsA2/"
  ],
  "posts": [
   {
@@ -7277,13 +7277,25 @@
   {
    "url": "https://www.mzamin.com/article/74273",
    "time": "2026-12-27T07:01:08.717602+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74276",
+   "time": "2026-12-27T07:10:47.228963+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74275",
+   "time": "2026-12-27T07:10:55.660313+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74274",
+   "time": "2026-12-27T07:11:06.316944+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/luRCFCAvWsA2/",
+   "time": "2026-12-27T07:11:18.341245+00:00"
   }
  ],
  "titles": [
-  "বিমানবন্দরে আটকে দেয়া হলো চিত্রনায়িকা নুসরাত ফারিয়াকে - MZamin",
-  "আ স ম আবদুর রবের জানাজা কাল, অংশ নেবেন প্রধানমন্ত্রী - MZamin",
-  "গোপালগঞ্জে দিয়ে ১১ জেলার যান চলাচল শুরু - MZamin",
-  "তারেক রহমানের ঐতিহাসিক স্বদেশ প্রত্যাবর্তন দিবস আজ - MZamin",
   "যেকোনো নৈরাজ্যকর পরিস্থিতি সৃষ্টি করতে চাইলে কঠোর হাতে দমন - MZamin",
   "চুয়াডাঙ্গায় তিন স্থানে ককটেল বিস্ফোরণ, ছাত্রলীগ নেতার বাড়িতে আগুন - MZamin",
   "রেললাইনে গাছ ফেলে হাওড় এক্সপ্রেস উল্টে দেওয়ার চেষ্টা!",
@@ -7579,7 +7591,11 @@
   "অনলাইন নিউজ পোর্টালের অফিস থেকে আটক ১৬ - MZamin",
   "প্রত্যর্পণ ছাড়া হাসিনাকে দেশে ফেরানো হবে না, দিল্লিকে বার্তা ঢাকার",
   "বাংলাদেশ নৌ স্কাউটসের প্রেসিডেন্ট’স অ্যাওয়ার্ড পেলেন খুলনার অহনা",
-  "ট্রাম্প কি কিউবা আক্রমণ করবেন, এখনই কেন? - MZamin"
+  "ট্রাম্প কি কিউবা আক্রমণ করবেন, এখনই কেন? - MZamin",
+  "হাটহাজারীতে সড়ক অবরোধ, ছাত্রদল-ছাত্রলীগ সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি - MZamin",
+  "কলকাতায় ফিরে সংবাদ সম্মেলন করতে পারেন হাসিনা, সংবর্ধনা দিতে সীমান্তে মঞ্চ, আরও যেসব প্রস্তুতি - MZamin",
+  "তিনি কীভাবে আসবেন, ভিসা-ট্রাভেল ডকুমেন্ট কোথায়? - MZamin",
+  "চট্টগ্রামে শীতার্তদের মধ্যে কম্বল বিতরণ করল রোটারি ক্লাব অব চিটাগং খুলশী সেন্ট্রাল"
  ],
  "seeded": [
   "dailysangram",
