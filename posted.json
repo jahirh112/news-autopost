@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69807",
   "https://www.mzamin.com/article/69806",
   "https://www.mzamin.com/article/69808",
   "https://www.mzamin.com/article/69809",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/74569",
   "https://www.mzamin.com/article/74571",
   "https://dailysangram.com/bangladesh/crime/LGEat0UHYqkdtUsf/",
-  "https://dailysangram.com/bangladesh/politics/rzowaZBSvQPbfHXq/"
+  "https://dailysangram.com/bangladesh/politics/rzowaZBSvQPbfHXq/",
+  "https://www.mzamin.com/article/74596"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72327",
-   "time": "2026-12-20T15:30:46.724624+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72355",
    "time": "2026-12-20T16:10:40.173348+00:00"
@@ -7257,10 +7253,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/LGEat0UHYqkdtUsf/",
    "time": "2026-12-27T15:20:49.093498+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74596",
+   "time": "2026-12-27T15:40:45.620294+00:00"
   }
  ],
  "titles": [
-  "রানা-তাসিবে স্বপ্ন, মুশফিকে ভরসা তালহার - MZamin",
   "বালিকা প্রীতি বাস্কেটবলে জয়ী লাল দল - MZamin",
   "জমি নিয়ে বিরোধে দুই পক্ষের সংঘর্ষ টেঁটাবিদ্ধসহ আহত ১৬ - MZamin",
   "লোকজ খেলা ছড়িয়ে দিতে চায় সরকার: আমিনুল হক - MZamin",
@@ -7559,7 +7558,8 @@
   "জাতীয় প্রেসক্লাবের সভাপতি কাদের গনি ও সাধারণ সম্পাদক আইয়ুব ভূইয়া",
   "হাদির রক্তের মধ্য দিয়েই বাংলাদেশকে রক্ষা করার সংগ্রাম এগিয়ে নিতে হবে",
   "বিচারকদের আবাসন ও যানবাহনের নিরাপত্তা নিশ্চিতের অনুরোধ - MZamin",
-  "পাবনায় বিএনপি নেতাকে কুপিয়ে হত্যা"
+  "পাবনায় বিএনপি নেতাকে কুপিয়ে হত্যা",
+  "আগের চেয়েও শক্তিশালীভাবে পারমাণবিক কার্যক্রম চালাবে ইরান - MZamin"
  ],
  "seeded": [
   "dailysangram",
