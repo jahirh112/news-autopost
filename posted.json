@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/mVmdbn8Zcx8P/",
   "https://www.mzamin.com/article/69777",
   "https://www.mzamin.com/article/69776",
   "https://dailysangram.com/bangladesh/capital/7wkQ9L17O2sd/",
@@ -2999,29 +2998,10 @@
   "https://dailysangram.com/bangladesh/politics/SjUs1VCZKbQ22lJ3/",
   "https://dailysangram.com/bangladesh/crime/oroX3mk9O7JV7cZt/",
   "https://dailysangram.com/bangladesh/country-news/DeEzFh63F24hhaqO/",
-  "https://dailysangram.com/bangladesh/national/GMGVYtxADduZELYZ/"
+  "https://dailysangram.com/bangladesh/national/GMGVYtxADduZELYZ/",
+  "https://www.mzamin.com/article/74302"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72049",
-   "time": "2026-12-20T11:30:46.542485+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72047",
-   "time": "2026-12-20T11:30:58.902765+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72046",
-   "time": "2026-12-20T11:31:09.616454+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72050",
-   "time": "2026-12-20T11:40:50.120556+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72051",
-   "time": "2026-12-20T11:41:02.013289+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/JRweuCPCKKBRzmBi/",
    "time": "2026-12-20T11:51:01.289656+00:00"
@@ -7257,10 +7237,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/GMGVYtxADduZELYZ/",
    "time": "2026-12-27T11:20:58.784691+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74302",
+   "time": "2026-12-27T11:41:02.223463+00:00"
   }
  ],
  "titles": [
-  "সাংবাদিক জ ই মামুন ফের ৩ দিনের রিমান্ডে - MZamin",
   "রেড ক্রিসেন্টে এজিএম স্থগিত ও চেয়ারম্যানের বিরুদ্ধে ব্যবস্থা নেয়ার দাবি - MZamin",
   "মানারাত ইন্টারন্যাশনাল ইউনিভার্সিটিতে শিক্ষানুরাগী ও শুভানুধ্যায়ীদের সঙ্গে মতবিনিময় সভা অনুষ্ঠিত",
   "ঝিনাইদহে অসহায়কে নিজ হাতে খাবার খাওয়ালেন ডিসি, বিতরণ করলেন কম্বল",
@@ -7559,7 +7542,8 @@
   "ডুমুরিয়ায় বসতবাড়ির সামনে থেকে দুটি ককটেল উদ্ধার",
   "খুলনায় হাতবোমা বিস্ফোরণে দুইজন আহত, ব্যাগে শেখ হাসিনাকে স্বাগত জানিয়ে লেখা ব্যানার",
   "ঘেরের ঢেউয়ে ক্ষয়িষ্ণু গ্রামীণ সড়ক, পাইকগাছায় সংকটের মুখে যোগাযোগব্যবস্থা",
-  "পদ্মা-যমুনা সেতুর নিরাপত্তা জোরদার, সাঁজোয়া যান মোতায়েন : আইএসপিআর"
+  "পদ্মা-যমুনা সেতুর নিরাপত্তা জোরদার, সাঁজোয়া যান মোতায়েন : আইএসপিআর",
+  "প্রাথমিক বৃত্তি পরীক্ষায় বসছে ৬ লাখ ৮৫ হাজার পরীক্ষার্থী - MZamin"
  ],
  "seeded": [
   "dailysangram",
