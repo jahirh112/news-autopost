@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69753",
-  "https://www.mzamin.com/article/69756",
   "https://www.mzamin.com/article/69755",
   "https://dailysangram.com/bangladesh/country-news/lxxBt7avwxyS/",
   "https://www.mzamin.com/article/69757",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/Qs7VvIzgVizt/",
   "https://www.mzamin.com/article/74283",
   "https://www.mzamin.com/article/74282",
-  "https://dailysangram.com/bangladesh/politics/QmokVIvlC987/"
+  "https://dailysangram.com/bangladesh/politics/QmokVIvlC987/",
+  "https://www.mzamin.com/article/74285",
+  "https://www.mzamin.com/article/74284"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/lQJLMz1Y0riW/",
-   "time": "2026-12-20T08:00:57.647196+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/bctdVqm4rXfS/",
    "time": "2026-12-20T08:10:46.317507+00:00"
@@ -7313,11 +7309,17 @@
   {
    "url": "https://www.mzamin.com/article/74282",
    "time": "2026-12-27T07:51:22.557859+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74285",
+   "time": "2026-12-27T08:00:49.581309+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74284",
+   "time": "2026-12-27T08:00:59.280522+00:00"
   }
  ],
  "titles": [
-  "২০২৬ সালের ‘শীর্ষ স্বৈরাচার’ তালিকায় মোদি, আখুন্দজাদা সহ যারা আছেন - MZamin",
-  "জনগণের ঐক্যই আমাদের সবচেয়ে বড় শক্তি: রাষ্ট্রপতি",
   "তেরখাদায় লবি বাহিনীর প্রধানসহ আটক ২, অস্ত্র-গুলি উদ্ধার",
   "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - MZamin",
   "বড়দিন উপলক্ষে বঙ্গভবনে রাষ্ট্রপতির শুভেচ্ছা বিনিময় - MZamin",
@@ -7615,7 +7617,9 @@
   "দিনাজপুরে পুলিশের শান্তি-সম্প্রীতি সমাবেশ ও র‍্যালি",
   "১০ দফা দাবিতে প্রধানমন্ত্রীর কাছে খুলনা মহানগরী জামায়াতে স্মারকলিপি",
   "মুকসুদপুরে সড়ক অবরোধ, দূরপাল্লার বাস বন্ধ - MZamin",
-  "মধ্যরাতে হাসনাত আব্দুল্লাহর ‘খেলা শেষ’ স্ট্যাটাস, মাহফুজের ‘ঢাকা পরিকল্পনা’ নিয়ে সতর্কবার্তা - MZamin"
+  "মধ্যরাতে হাসনাত আব্দুল্লাহর ‘খেলা শেষ’ স্ট্যাটাস, মাহফুজের ‘ঢাকা পরিকল্পনা’ নিয়ে সতর্কবার্তা - MZamin",
+  "জামালগঞ্জে দু‘পক্ষের সংঘর্ষে নিহত ২, আহত অর্ধশতাধিক - MZamin",
+  "রাজবাড়ীতে গাছ ফেলে ঢাকা-খুলনা মহাসড়ক অবরোধের চেষ্টা - MZamin"
  ],
  "seeded": [
   "dailysangram",
