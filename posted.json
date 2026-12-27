@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69777",
-  "https://www.mzamin.com/article/69776",
-  "https://dailysangram.com/bangladesh/capital/7wkQ9L17O2sd/",
   "https://www.mzamin.com/article/69778",
   "https://www.mzamin.com/article/69779",
   "https://dailysangram.com/bangladesh/politics/hpVr14moSLob/",
@@ -2999,21 +2996,12 @@
   "https://dailysangram.com/bangladesh/crime/oroX3mk9O7JV7cZt/",
   "https://dailysangram.com/bangladesh/country-news/DeEzFh63F24hhaqO/",
   "https://dailysangram.com/bangladesh/national/GMGVYtxADduZELYZ/",
-  "https://www.mzamin.com/article/74302"
+  "https://www.mzamin.com/article/74302",
+  "https://dailysangram.com/bangladesh/accidents/dMZWgPyTFvNruM6K/",
+  "https://www.mzamin.com/article/74303",
+  "https://dailysangram.com/bangladesh/crime/0F2tGk9Y1GBtmGVk/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/JRweuCPCKKBRzmBi/",
-   "time": "2026-12-20T11:51:01.289656+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/xodLgyM3PGWNFrQy/",
-   "time": "2026-12-20T12:00:57.831520+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Kkh8NUoTmQ6bxnjA/",
-   "time": "2026-12-20T12:01:08.745517+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/EJC8HCCjPs3GbqJa/",
    "time": "2026-12-20T12:10:43.137909+00:00"
@@ -7241,11 +7229,17 @@
   {
    "url": "https://www.mzamin.com/article/74302",
    "time": "2026-12-27T11:41:02.223463+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/accidents/dMZWgPyTFvNruM6K/",
+   "time": "2026-12-27T12:00:54.869896+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74303",
+   "time": "2026-12-27T12:01:10.282997+00:00"
   }
  ],
  "titles": [
-  "রেড ক্রিসেন্টে এজিএম স্থগিত ও চেয়ারম্যানের বিরুদ্ধে ব্যবস্থা নেয়ার দাবি - MZamin",
-  "মানারাত ইন্টারন্যাশনাল ইউনিভার্সিটিতে শিক্ষানুরাগী ও শুভানুধ্যায়ীদের সঙ্গে মতবিনিময় সভা অনুষ্ঠিত",
   "ঝিনাইদহে অসহায়কে নিজ হাতে খাবার খাওয়ালেন ডিসি, বিতরণ করলেন কম্বল",
   "দাউদকান্দিতে দ্বিতীয় রাউন্ডের ভিটামিন ‘এ’ ক্যাম্পেইনের প্রস্তুতি সভা অনুষ্ঠিত - MZamin",
   "দাউদকান্দিতে বই উৎসব - MZamin",
@@ -7543,7 +7537,9 @@
   "খুলনায় হাতবোমা বিস্ফোরণে দুইজন আহত, ব্যাগে শেখ হাসিনাকে স্বাগত জানিয়ে লেখা ব্যানার",
   "ঘেরের ঢেউয়ে ক্ষয়িষ্ণু গ্রামীণ সড়ক, পাইকগাছায় সংকটের মুখে যোগাযোগব্যবস্থা",
   "পদ্মা-যমুনা সেতুর নিরাপত্তা জোরদার, সাঁজোয়া যান মোতায়েন : আইএসপিআর",
-  "প্রাথমিক বৃত্তি পরীক্ষায় বসছে ৬ লাখ ৮৫ হাজার পরীক্ষার্থী - MZamin"
+  "প্রাথমিক বৃত্তি পরীক্ষায় বসছে ৬ লাখ ৮৫ হাজার পরীক্ষার্থী - MZamin",
+  "দিঘলিয়ায় নাতীর গলায় ফাঁস লাগিয়ে আত্নহত্যার খবরে দাদার মৃত্যু",
+  "রাশিয়ার জব্দকৃত সম্পদ ইউক্রেনের কাজে লাগানোর আহ্বান বৃটিশ প্রধানমন্ত্রীর - MZamin"
  ],
  "seeded": [
   "dailysangram",
