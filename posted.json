@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69689",
-  "https://www.mzamin.com/article/69694",
   "https://www.mzamin.com/article/69452",
   "https://www.mzamin.com/article/69451",
   "https://www.mzamin.com/article/69670",
@@ -2999,7 +2997,9 @@
   "https://dailysangram.com/international/U6mHuzCZZZvD/",
   "https://www.mzamin.com/article/74250",
   "https://www.mzamin.com/article/74251",
-  "https://www.mzamin.com/article/74252"
+  "https://www.mzamin.com/article/74252",
+  "https://www.mzamin.com/article/74254",
+  "https://www.mzamin.com/article/74253"
  ],
  "posts": [
   {
@@ -7229,11 +7229,17 @@
   {
    "url": "https://www.mzamin.com/article/74252",
    "time": "2026-12-27T03:50:36.256757+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74254",
+   "time": "2026-12-27T04:00:44.475292+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74253",
+   "time": "2026-12-27T04:00:54.889570+00:00"
   }
  ],
  "titles": [
-  "ইতিহাসের সাহসী কণ্ঠস্বরের বিদায় - MZamin",
-  "নতুন বইয়ের গন্ধে মাতোয়ারা দেশ - MZamin",
   "ইতিহাসের পতাকা থেকে রাজনীতির সংকুল পথ - MZamin",
   "জামায়াত-শিবির সমর্থক সন্দেহে গোপালগঞ্জে ইমামকে কুপিয়ে আহতের অভিযোগ - MZamin",
   "ইউরোপের শ্রমবাজারে নতুন বাস্তবতা, চ্যালেঞ্জে বাংলাদেশি কর্মীরা - MZamin",
@@ -7531,7 +7537,9 @@
   "ঢাকা আসছেন পাকিস্তান, নেপাল, মালদ্বীপসহ এশিয়ার ৫ মন্ত্রী - MZamin",
   "ইরাকজুড়ে ‘হাই অ্যালার্ট’ জারি",
   "আ.লীগ নেতা-কর্মীদের কিছুতেই যশোরে ঢুকতে দেবে না সরকার - MZamin",
-  "দেশে ফিরলেই শেখ হাসিনাকে গ্রেপ্তারের দাবি কেনেডির - MZamin"
+  "দেশে ফিরলেই শেখ হাসিনাকে গ্রেপ্তারের দাবি কেনেডির - MZamin",
+  "তেল আবিবে নতুন সরকারের বিরুদ্ধে নেতানিয়াহুর সমাবেশ, সহিংসতা - MZamin",
+  "ওবায়দুল কাদেরের গ্রামের বাড়িতে অগ্নিসংযোগ - MZamin"
  ],
  "seeded": [
   "dailysangram",
