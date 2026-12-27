@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/LrzCPLKWEHhE/",
-  "https://dailysangram.com/bangladesh/national/CWfGLulfMUhb/",
   "https://dailysangram.com/bangladesh/country-news/ZfEQktydShQx/",
   "https://www.mzamin.com/article/69765",
   "https://www.mzamin.com/article/69766",
@@ -2999,29 +2997,11 @@
   "https://www.mzamin.com/article/74291",
   "https://www.mzamin.com/article/74292",
   "https://www.mzamin.com/article/74293",
-  "https://www.mzamin.com/article/74294"
+  "https://www.mzamin.com/article/74294",
+  "https://www.mzamin.com/article/74295",
+  "https://dailysangram.com/bangladesh/national/XhM2sBr9hH5WsGJT/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/mwP4cZd26QmVg44Z/",
-   "time": "2026-12-20T10:00:55.401124+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72037",
-   "time": "2026-12-20T10:01:06.832205+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/court/zRLOWAKA5FtPKsTH/",
-   "time": "2026-12-20T10:01:17.255226+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/G7M7Lko9jCIwBQaf/",
-   "time": "2026-12-20T10:01:27.680476+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/yRWPdPElcXbfynjv/",
-   "time": "2026-12-20T10:10:43.546617+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/bGTaVzB9Kf5EmmD8/",
    "time": "2026-12-20T10:20:43.412186+00:00"
@@ -7273,10 +7253,13 @@
   {
    "url": "https://www.mzamin.com/article/74293",
    "time": "2026-12-27T09:51:37.552062+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74295",
+   "time": "2026-12-27T10:10:42.674084+00:00"
   }
  ],
  "titles": [
-  "২০২৭ এর মার্চে বাংলাদেশে আসতে পারে ভারতীয় দল - MZamin",
   "বিআইইউর নতুন প্রক্টর বডি গঠন, প্রধান ড. আব্দুল মান্নান",
   "ভূরুঙ্গামারীতে ট্রাকের চাকায় পিষ্ট হয়ে শিশুর মৃত্যু",
   "গণতন্ত্র ও সার্বভৌমত্ব রক্ষায় আইনের সর্বোচ্চ প্রয়োগ হবে: আইনমন্ত্রী - MZamin",
@@ -7575,7 +7558,8 @@
   "রেকর্ডের পথে হালান্দ, সিটির দুশ্চিন্তা দোনারুম্মা - MZamin",
   "রানাকে নিয়ে স্বস্তির খবর দিলেন কোচ - MZamin",
   "রুটের পর বিশ্ব টেস্ট চ্যাম্পিয়নশিপে ইতিহাস গড়লেন স্মিথ - MZamin",
-  "মুক্তাগাছা থানায় ঢুকে হামলা-ভাঙচুর আওয়ামী লীগ নেতাকর্মীদের - MZamin"
+  "মুক্তাগাছা থানায় ঢুকে হামলা-ভাঙচুর আওয়ামী লীগ নেতাকর্মীদের - MZamin",
+  "ডনাল্ড ট্রাম্পের ধারণা, গ্রিনল্যান্ড এখন যুক্তরাষ্ট্রের! - MZamin"
  ],
  "seeded": [
   "dailysangram",
