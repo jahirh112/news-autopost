@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/lxxBt7avwxyS/",
-  "https://www.mzamin.com/article/69757",
   "https://www.mzamin.com/article/69758",
   "https://www.mzamin.com/article/69759",
   "https://www.mzamin.com/article/69762",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/politics/QmokVIvlC987/",
   "https://www.mzamin.com/article/74285",
   "https://www.mzamin.com/article/74284",
-  "https://www.mzamin.com/article/74286"
+  "https://www.mzamin.com/article/74286",
+  "https://www.mzamin.com/article/74287",
+  "https://dailysangram.com/bangladesh/politics/UfHjzETRlBYW/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72025",
-   "time": "2026-12-20T08:25:10.150590+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/cgRrvmd11ZrW/",
    "time": "2026-12-20T08:31:07.742396+00:00"
@@ -7305,10 +7301,13 @@
   {
    "url": "https://www.mzamin.com/article/74286",
    "time": "2026-12-27T08:10:36.409583+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74287",
+   "time": "2026-12-27T08:30:46.146465+00:00"
   }
  ],
  "titles": [
-  "মানিকগঞ্জে মমতাজের বাউল কমপ্লেক্সে হামলা, ভাঙচুর ও অগ্নিসংযোগ - MZamin",
   "বড়দিন উপলক্ষে বঙ্গভবনে রাষ্ট্রপতির শুভেচ্ছা বিনিময় - MZamin",
   "বার্সায় মেসির রেকর্ডে এক ব্রাজিলিয়ানের হুমকি - MZamin",
   "‘আমি চোটগ্রস্ত থাকতে চাই না’, পন্টিংয়ের সমালোচনার জবাবে কামিন্স - MZamin",
@@ -7607,7 +7606,8 @@
   "মধ্যরাতে হাসনাত আব্দুল্লাহর ‘খেলা শেষ’ স্ট্যাটাস, মাহফুজের ‘ঢাকা পরিকল্পনা’ নিয়ে সতর্কবার্তা - MZamin",
   "জামালগঞ্জে দু‘পক্ষের সংঘর্ষে নিহত ২, আহত অর্ধশতাধিক - MZamin",
   "রাজবাড়ীতে গাছ ফেলে ঢাকা-খুলনা মহাসড়ক অবরোধের চেষ্টা - MZamin",
-  "সেবা নবজাগরণে বিপ্লবের সুর - MZamin"
+  "সেবা নবজাগরণে বিপ্লবের সুর - MZamin",
+  "প্রত্যর্পণ ছাড়া শেখ হাসিনার ফেরার সুযোগ নেই, দিল্লিকে চিঠি ঢাকার - MZamin"
  ],
  "seeded": [
   "dailysangram",
