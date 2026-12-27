@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/8i8fcIrLkti1qUr9/",
-  "https://dailysangram.com/bangladesh/education-campus/zKl65UHiCiMEVoV8/",
-  "https://dailysangram.com/bangladesh/politics/egFasPcbFFzxdrzb/",
-  "https://dailysangram.com/bangladesh/education-campus/G1G3uZPj1nnQmYln/",
   "https://www.mzamin.com/article/69812",
   "https://dailysangram.com/bangladesh/national/HFSrZS71dYhcNJcR/",
   "https://www.mzamin.com/article/69810",
@@ -2999,13 +2995,13 @@
   "https://www.mzamin.com/article/74596",
   "https://www.mzamin.com/article/74600",
   "https://www.mzamin.com/article/74627",
-  "https://dailysangram.com/bangladesh/capital/tHInijmNfdB4APQy/"
+  "https://dailysangram.com/bangladesh/capital/tHInijmNfdB4APQy/",
+  "https://dailysangram.com/bangladesh/country-news/UB42cvinT2xtcacE/",
+  "https://www.mzamin.com/article/74637",
+  "https://dailysangram.com/bangladesh/politics/Tuh6zgrUGIlG9mq5/",
+  "https://dailysangram.com/bangladesh/politics/rhCC2V5j7OQNQliy/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/environment/mYczLYyxWXeU5uwH/",
-   "time": "2026-12-20T16:31:08.654222+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/fEhpWVINv7DMKqtM/",
    "time": "2026-12-20T16:51:46.421598+00:00"
@@ -7245,11 +7241,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/capital/tHInijmNfdB4APQy/",
    "time": "2026-12-27T16:30:51.914248+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/UB42cvinT2xtcacE/",
+   "time": "2026-12-27T16:40:44.724555+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74637",
+   "time": "2026-12-27T16:40:58.077971+00:00"
   }
  ],
  "titles": [
-  "লোকজ খেলা ছড়িয়ে দিতে চায় সরকার: আমিনুল হক - MZamin",
-  "থার্ড টার্মিনালে উচ্ছ্বসিত যাত্রীরা - MZamin",
   "তারেক রহমানের দেশে ফেরা দিবসে সিলেট জেলা বিএনপি’র র‌্যালি - MZamin",
   "গৌরবের ওল্ড ট্রাফোর্ডে কেন পতনের সুর - MZamin",
   "সুন্দরবনে ইঞ্জিনচালিত ট্রলারসহ ৫ জেলে আটক - MZamin",
@@ -7547,7 +7549,9 @@
   "পাবনায় বিএনপি নেতাকে কুপিয়ে হত্যা",
   "আগের চেয়েও শক্তিশালীভাবে পারমাণবিক কার্যক্রম চালাবে ইরান - MZamin",
   "নিজ দলে শুদ্ধি অভিযান পরিচালনার আহ্বান - MZamin",
-  "ছাত্রশিবিরের কেন্দ্রীয় কার্যকরী পরিষদের শেষ অধিবেশন"
+  "ছাত্রশিবিরের কেন্দ্রীয় কার্যকরী পরিষদের শেষ অধিবেশন",
+  "গণমাধ্যমে ‘প্রত্যর্পণ’ না করার ইঙ্গিত শেখ হাসিনাকে নিয়ে দোটানায় ভারত?",
+  "ভাঙ্গায় পুলিশের টহল দলের ওপর হামলা, আহত ১২ - MZamin"
  ],
  "seeded": [
   "dailysangram",
