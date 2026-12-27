@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69676",
   "https://www.mzamin.com/article/69673",
   "https://www.mzamin.com/article/69672",
   "https://www.mzamin.com/article/69472",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/Uj5l7KlVp9cp/",
   "https://dailysangram.com/bangladesh/country-news/zDgmBxpiIBFy/",
   "https://www.mzamin.com/article/74257",
-  "https://www.mzamin.com/article/74258"
+  "https://www.mzamin.com/article/74258",
+  "https://www.mzamin.com/article/74259"
  ],
  "posts": [
   {
@@ -7233,10 +7233,13 @@
   {
    "url": "https://www.mzamin.com/article/74257",
    "time": "2026-12-27T04:51:21.455016+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74259",
+   "time": "2026-12-27T05:20:34.781159+00:00"
   }
  ],
  "titles": [
-  "চেয়ারম্যান পদে ৬৩৬৫, সাধারণ সদস্য পদে ৩৯৮৬৫ - MZamin",
   "প্রধানমন্ত্রী পদে সর্বোচ্চ ১০ বছর, রাষ্ট্রপতির ক্ষমতা কিছুটা বাড়বে - MZamin",
   "সান্তা ক্লজ কেন লাল-সাদা পোশাক পরেন - MZamin",
   "কলকাতা থেকে বাংলাদেশে ফেরার পরিকল্পনা হাসিনার, প্রস্তুত বিকল্প পথও - MZamin",
@@ -7535,7 +7538,8 @@
   "বিকল্প পথে চলবে মোংলা কমিউটার",
   "মডেল ভিলেজ হিসেবে গড়ে উঠছে শুশুয়ার চর, উদ্বোধন হলো হেলথ ক্লিনিক",
   "খুলনায় মহিলা লীগ নেত্রীর বাড়ি থেকে বোমা উদ্ধার",
-  "যশোর-বেনাপোল সড়কে সাঁজোয়া যান নিয়ে সেনাবাহিনীর টহল - MZamin"
+  "যশোর-বেনাপোল সড়কে সাঁজোয়া যান নিয়ে সেনাবাহিনীর টহল - MZamin",
+  "শাহরুখ খানকে হত্যার হুমকি, পুরস্কার ২৫ লাখ রুপি - MZamin"
  ],
  "seeded": [
   "dailysangram",
