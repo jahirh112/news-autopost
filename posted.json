@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/R1EI43KPC9TlXyf8/",
-  "https://dailysangram.com/bangladesh/country-news/SwVx8ZIiV6hWeWe5/",
-  "https://www.mzamin.com/article/69799",
   "https://www.mzamin.com/article/69798",
   "https://dailysangram.com/bangladesh/capital/SgT77afNMDvWaOkS/",
   "https://www.mzamin.com/article/69797",
@@ -2999,21 +2996,12 @@
   "https://www.mzamin.com/article/74322",
   "https://dailysangram.com/bangladesh/politics/OEPgaKh5mK3PkEHs/",
   "https://dailysangram.com/bangladesh/politics/bA3U0X5lg3AKYLDp/",
-  "https://dailysangram.com/bangladesh/health/ZJ53x2ME1ae5OMTD/"
+  "https://dailysangram.com/bangladesh/health/ZJ53x2ME1ae5OMTD/",
+  "https://dailysangram.com/bangladesh/national/hc7suEhTpxrPmZGI/",
+  "https://www.mzamin.com/article/74342",
+  "https://www.mzamin.com/article/74341"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/iXkHxyj7YLg7ZFSh/",
-   "time": "2026-12-20T14:30:51.505707+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72091",
-   "time": "2026-12-20T14:31:08.682681+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/aW7Wt0e34e6BbmbF/",
-   "time": "2026-12-20T14:40:41.229031+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/GN1BCebrHP07swL2/",
    "time": "2026-12-20T14:50:43.819947+00:00"
@@ -7261,12 +7249,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/health/ZJ53x2ME1ae5OMTD/",
    "time": "2026-12-27T14:20:46.249142+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/hc7suEhTpxrPmZGI/",
+   "time": "2026-12-27T14:40:48.674062+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74342",
+   "time": "2026-12-27T14:41:02.694075+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74341",
+   "time": "2026-12-27T14:41:15.685683+00:00"
   }
  ],
  "titles": [
-  "আওয়ামী লীগ নেতার বিএনপিতে যোগদান, বাংলাবান্ধা-পঞ্চগড় মহাসড়ক অবরোধ - MZamin",
-  "তারকার আগমন, সাফল্যের আক্ষেপ, ফিক্সিংয়ের অন্ধকারে দেশের ফুটবল - MZamin",
-  "নারী লীগে বিশ্বকাপ খেলা নাইজেরিয়ান - MZamin",
   "বিএনপি’র কেন্দ্রীয় কার্যালয়ের সামনে বিস্ফোরণ - MZamin",
   "বার আউলিয়া কলেজের গভর্নিং বডির সভাপতি হলেন স্বাধীন - MZamin",
   "চৌগাছার ২২ কিলোমিটার সীমান্তে নজরদারি জোরদার - MZamin",
@@ -7563,7 +7560,10 @@
   "ফিটনেস নিয়ে কড়াকড়ি বিসিবি’র - MZamin",
   "জাগপার সম্মেলনে জামায়াত আমীরকে আমন্ত্রণ - MZamin",
   "হাসিনা বাংলাদেশে ঢুকতে পারবে না, তাকে প্রত্যর্পণ চুক্তির মাধ্যমেই আসতে হবে: হুমায়ুন - MZamin",
-  "হাম উপসর্গে আরও ৫ শিশুর মৃত্যু, নতুন আক্রান্ত ১১৩৭"
+  "হাম উপসর্গে আরও ৫ শিশুর মৃত্যু, নতুন আক্রান্ত ১১৩৭",
+  "দেশের আইনশৃঙ্খলা পরিস্থিতির অবনতিতে সিএসসির গভীর উদ্বেগ",
+  "‘ভালো শিক্ষার্থী হলেই চলবে না, ভালো মানুষ হতে হবে’ - MZamin",
+  "‘শিক্ষার প্রকৃত সাফল্য জিপিএ নয়, বরং মনুষ্যত্ব ও দায়িত্ববোধের জাগরণ’ - MZamin"
  ],
  "seeded": [
   "dailysangram",
