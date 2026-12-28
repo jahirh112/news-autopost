@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70184",
-  "https://dailysangram.com/bangladesh/country-news/rapYo4Ea4c4AhwEP/",
   "https://www.mzamin.com/article/70186",
   "https://www.mzamin.com/article/70185",
   "https://dailysangram.com/bangladesh/country-news/oPEBvz0Ax9o4VrXa/",
@@ -2999,17 +2997,11 @@
   "https://www.mzamin.com/article/74713",
   "https://dailysangram.com/bangladesh/country-news/WKYXtQAOJqemL8vN/",
   "https://dailysangram.com/bangladesh/crime/XyOvJFH9k8YxW1MA/",
-  "https://dailysangram.com/bangladesh/country-news/Tg5SEtqHD02q775D/"
+  "https://dailysangram.com/bangladesh/country-news/Tg5SEtqHD02q775D/",
+  "https://www.mzamin.com/article/74714",
+  "https://dailysangram.com/bangladesh/country-news/WnLhD4nxMaJ05lMw/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/GOqGLhSscMp4tjwA/",
-   "time": "2026-12-21T12:40:45.192537+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/yjim8BPua6mrHHKF/",
-   "time": "2026-12-21T12:40:59.122061+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/",
    "time": "2026-12-21T12:50:47.770805+00:00"
@@ -7297,10 +7289,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/crime/XyOvJFH9k8YxW1MA/",
    "time": "2026-12-28T12:32:31.267252+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74714",
+   "time": "2026-12-28T12:40:42.478840+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনা কিভাবে ফিরছেন তা স্পষ্ট নয়",
   "ফ্যামিলি কার্ডের তথ্য দিতে হবে সব পরিবারকে",
   "পশ্চিমবঙ্গে দুই আওয়ামী লীগ কর্মীকে গণধোলাই",
   "নৈরাজ্যকর পরিস্থিতি শক্ত হাতে দমনের নির্দেশনা দেয়া হয়েছে: স্বরাষ্ট্রমন্ত্রী - MZamin",
@@ -7599,7 +7594,8 @@
   "হস্তক্ষেপমুক্ত এফওপিএল চালুর তাগিদ - MZamin",
   "সাইবার হামলায় ঝুঁকিতে ব্যাংক-আর্থিক খাত, বড় চ্যালেঞ্জ ডেটা সুরক্ষা - MZamin",
   "চিলমারীতে ৫০ কেজির বাঘাইড় ৭৫ হাজারে বিক্রি",
-  "প্রতিদ্বন্দ্বী চেয়ারম্যান পদপ্রার্থীকে প্রাণনাশের হুমকির অভিযোগ বিএনপি নেতার বিরুদ্ধে"
+  "প্রতিদ্বন্দ্বী চেয়ারম্যান পদপ্রার্থীকে প্রাণনাশের হুমকির অভিযোগ বিএনপি নেতার বিরুদ্ধে",
+  "শেষ হলো রিহ্যাব ফেয়ার, ক্রেতাদের আগ্রহে নতুন আশার আলো - MZamin"
  ],
  "seeded": [
   "dailysangram",
