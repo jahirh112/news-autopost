@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70066",
   "https://www.mzamin.com/article/69853",
   "https://www.mzamin.com/article/69852",
   "https://www.mzamin.com/article/69849",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74642",
   "https://dailysangram.com/bangladesh/country-news/GLfpfmyQDB4e/",
   "https://www.mzamin.com/article/74643",
-  "https://www.mzamin.com/article/74644"
+  "https://www.mzamin.com/article/74644",
+  "https://dailysangram.com/bangladesh/immigrants/QoFpyH2fdcfD/"
  ],
  "posts": [
   {
@@ -7277,10 +7277,13 @@
   {
    "url": "https://www.mzamin.com/article/74643",
    "time": "2026-12-28T02:00:50.738528+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/immigrants/QoFpyH2fdcfD/",
+   "time": "2026-12-28T02:28:17.782042+00:00"
   }
  ],
  "titles": [
-  "রমজানের আগেই কমছে খেজুরের দাম",
   "৩টি উদ্দেশ্য থাকতে পারে শেখ হাসিনার ফেরার ঘোষণায় - MZamin",
   "একটি পতাকা, একটি ইতিহাস—আ স ম আবদুর রবের বিদায় - MZamin",
   "ভাঙ্গায় টোলপ্লাজা ও পুলিশ বক্সে আগুন - MZamin",
@@ -7579,7 +7582,8 @@
   "যশোরের আইনশৃঙ্খলা নিয়ন্ত্রণে সেনা মোতায়েনের সিদ্ধান্ত - MZamin",
   "সব রাজনৈতিক দলের সঙ্গে বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক - MZamin",
   "যশোরে মধ্যরাতেও গোলাগুলি ও বোমা বিস্ফোরণ, গুলিবিদ্ধ একাধিক",
-  "বাংলাদেশ-ভারতের কোটি কোটি মানুষের চোখ এখন পেট্রাপোল সীমান্তে! - MZamin"
+  "বাংলাদেশ-ভারতের কোটি কোটি মানুষের চোখ এখন পেট্রাপোল সীমান্তে! - MZamin",
+  "স্থায়ী অ্যালামনাই অ্যাসোসিয়েশনের প্রত্যয়"
  ],
  "seeded": [
   "dailysangram",
