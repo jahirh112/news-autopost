@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/3iyfJ5Rmy8Fz/",
-  "https://dailysangram.com/bangladesh/national/eQKR3kvpdAzV/",
-  "https://www.mzamin.com/article/70125",
   "https://www.mzamin.com/article/70124",
   "https://dailysangram.com/international/dsGAXVMe1X1K/",
   "https://dailysangram.com/bangladesh/country-news/rK5A5scMh3vW/",
@@ -2999,25 +2996,12 @@
   "https://www.mzamin.com/article/74655",
   "https://www.mzamin.com/article/74656",
   "https://dailysangram.com/bangladesh/country-news/qQXwHTA7cDhy/",
-  "https://www.mzamin.com/article/74657"
+  "https://www.mzamin.com/article/74657",
+  "https://www.mzamin.com/article/74660",
+  "https://www.mzamin.com/article/74659",
+  "https://www.mzamin.com/article/74658"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/RoALZYQkVpG5/",
-   "time": "2026-12-21T04:41:08.157812+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72375",
-   "time": "2026-12-21T04:41:20.078741+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72376",
-   "time": "2026-12-21T04:51:01.309386+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/immigrants/9aVnHNrcBgo0/",
-   "time": "2026-12-21T04:51:22.149882+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/banking-insurance/itBZbIArpNly/",
    "time": "2026-12-21T05:00:59.475406+00:00"
@@ -7297,11 +7281,17 @@
   {
    "url": "https://www.mzamin.com/article/74657",
    "time": "2026-12-28T04:40:53.029580+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74660",
+   "time": "2026-12-28T04:51:15.938057+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74659",
+   "time": "2026-12-28T04:51:28.650311+00:00"
   }
  ],
  "titles": [
-  "পরিবার, ভালোবাসা আর উৎসবের রঙে মেতেছেন ফুটবলাররা - MZamin",
-  "রাইড ভেঙে আহত শিশু ইকরার মৃত্যু, আরও দুই শিশু শঙ্কায়",
   "ভেড়ামারায় ভয়াবহ অগ্নিকান্ডে ৮ দোকান পুড়ে ছাই - MZamin",
   "ইসলামাবাদে আল জাজিরার ব্যুরো বন্ধের সিদ্ধান্ত, নিন্দা - MZamin",
   "কুষ্টিয়ায় বাসের ধাক্কা, শিশুসহ নিহত ৪ - MZamin",
@@ -7599,7 +7589,9 @@
   "মানিকগঞ্জে উপজেলা চেয়ারম্যানের বাড়িতে আগুন, পুড়লো ৩ যানবাহন - MZamin",
   "কলকাতা বিমানবন্দর ছাড়ল কনভয় - MZamin",
   "যশোর শহরে মোড়ে মোড়ে সেনাবাহিনী",
-  "বেনাপোলে মোড়ে মোড়ে তল্লাশি চৌকি - MZamin"
+  "বেনাপোলে মোড়ে মোড়ে তল্লাশি চৌকি - MZamin",
+  "পাকিস্তানে ৫.৬ মাত্রার ভূমিকম্প, কেঁপে উঠল পেশোয়ারসহ বিভিন্ন এলাকা - MZamin",
+  "প্রধানমন্ত্রীর সর্বদলীয় বৈঠকে যাচ্ছে এনসিপির  প্রতিনিধি দল - MZamin"
  ],
  "seeded": [
   "dailysangram",
