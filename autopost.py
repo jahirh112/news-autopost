@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 দেশচিত্র পেজের অটো নিউজ পোস্টার (আপগ্রেডেড ভার্সন)
-বাংলাদেশের 15টি সংবাদপত্র (RSS + Scraping) -> Gemini (রিরাইট) -> ছবিসহ Facebook Page
+বাংলাদেশের 16টি সংবাদপত্র (RSS + Scraping) -> Gemini (রিরাইট) -> ছবিসহ Facebook Page
 
 Secrets (GitHub Actions থেকে আসে):
   FB_PAGE_ID, FB_PAGE_TOKEN, AI_API_KEY
@@ -28,6 +28,20 @@ try:
     HAS_PIL = True
 except ImportError:
     HAS_PIL = False
+
+# Cloudflare / 403 এড়াতে Chrome TLS ইমপার্সোনেশনের জন্য curl_cffi (থাকলে স্বয়ংক্রিয়ভাবে চালু হবে)
+try:
+    from curl_cffi import requests as cffi_requests
+    HAS_CFFI = True
+except ImportError:
+    HAS_CFFI = False
+
+# Google News RSS ফলব্যাক লিংক থেকে আসল পত্রিকার URL বের করার জন্য googlenewsdecoder
+try:
+    from googlenewsdecoder import gnewsdecoder
+    HAS_GNDECODER = True
+except ImportError:
+    HAS_GNDECODER = False
 
 # ------------------------- সেটিংস (এখানে বদলাতে পারবেন) -------------------------
 SOURCES = [
@@ -88,6 +102,7 @@ SOURCES = [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*যুগান্তর\\s*$",
+        "google_news_domain": "jugantor.com",
     },
     {
         "id": "kalerkantho",
@@ -100,6 +115,7 @@ SOURCES = [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*কালের কণ্ঠ\\s*$",
+        "google_news_domain": "kalerkantho.com",
     },
     {
         "id": "ittefaq",
@@ -112,6 +128,7 @@ SOURCES = [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*(?:দৈনিক\\s*)?ইত্তেফাক\\s*$",
+        "google_news_domain": "ittefaq.com.bd",
     },
     {
         "id": "samakal",
@@ -125,18 +142,21 @@ SOURCES = [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*সমকাল\\s*$",
+        "google_news_domain": "samakal.com",
     },
     {
         "id": "dailynayadiganta",
         "name": "দৈনিক নয়া দিগন্ত",
         "type": "rss",
         "feeds": [
+            "https://dailynayadiganta.com/rss.xml",
             "https://www.dailynayadiganta.com/rss.xml",
         ],
         "skip_paths": [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*(?:দৈনিক\\s*)?নয়া\\s*দিগন্ত\\s*$",
+        "google_news_domain": "dailynayadiganta.com",
     },
     {
         "id": "dailystar_bn",
@@ -144,11 +164,13 @@ SOURCES = [
         "type": "rss",
         "feeds": [
             "https://bangla.thedailystar.net/rss.xml",
+            "https://bangla.thedailystar.net/bangladesh/rss.xml",
         ],
         "skip_paths": [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*The Daily Star\\s*$",
+        "google_news_domain": "bangla.thedailystar.net",
     },
     {
         "id": "bbc_bn",
@@ -172,6 +194,7 @@ SOURCES = [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*bdnews24\\.com\\s*$",
+        "google_news_domain": "bangla.bdnews24.com",
     },
     {
         "id": "jagonews24",
@@ -196,6 +219,7 @@ SOURCES = [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*Bangla\\s*Tribune\\s*$",
+        "google_news_domain": "banglatribune.com",
     },
     {
         "id": "banglanews24",
@@ -208,19 +232,34 @@ SOURCES = [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*Banglanews24\\s*$",
+        "google_news_domain": "banglanews24.com",
     },
     {
         "id": "dhakapost",
         "name": "ঢাকা পোস্ট",
         "type": "rss",
         "feeds": [
-            "https://www.thedhakapost.com/rss",
+            "https://www.dhakapost.com/rss/rss.xml",
             "https://www.dhakapost.com/rss",
         ],
         "skip_paths": [
             "/politics/",
         ],
         "title_strip_re": "\\s*[|\\-]\\s*ঢাকা পোস্ট\\s*$",
+        "google_news_domain": "dhakapost.com",
+    },
+    {
+        "id": "ntvbd",
+        "name": "এনটিভি অনলাইন",
+        "type": "rss",
+        "feeds": [
+            "https://www.ntvbd.com/rssfeeds/rss.xml",
+        ],
+        "skip_paths": [
+            "/politics/",
+        ],
+        "title_strip_re": "\\s*[|\\-]\\s*NTV\\s*(?:Online|News)?\\s*$",
+        "google_news_domain": "ntvbd.com",
     },
 ]
 
@@ -236,6 +275,8 @@ REQUIRE_IMAGE = True          # ছবি না পাওয়া গেলে
 PUT_LINK_IN_COMMENT = False   # True হলে খবরের লিংক প্রথম কমেন্টে বসবে
 SEED_NEW_SOURCES = True      # নতুন যুক্ত পত্রিকার পুরোনো খবর প্রথম রানে বাদ দেবে
 SKIP_POLITICS = True         # RSS লিংকে রাজনীতির পথ থাকলে বাদ দেবে
+USE_CURL_CFFI = True            # True হলে 403 এড়াতে Chrome TLS ব্যবহার করবে
+USE_GOOGLE_NEWS_FALLBACK = True  # সরাসরি RSS 403 হলে Google News বাংলা RSS ব্যবহার করবে
 
 # সীমা: ফেসবুক ঘনঘন বেশি পোস্টকে স্প্যাম ধরতে পারে
 MAX_POSTS_PER_RUN = int(os.getenv("MAX_POSTS_PER_RUN") or 10)
@@ -288,7 +329,10 @@ PROMPT = """তুমি একটি বাংলা নিউজ ফেসব�
 
 # ----------------------------------- নেটওয়ার্ক -----------------------------------
 def make_session():
-    s = requests.Session()
+    if USE_CURL_CFFI and HAS_CFFI:
+        s = cffi_requests.Session(impersonate="chrome")
+    else:
+        s = requests.Session()
     s.headers.update({
         "User-Agent": BROWSER_UA,
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -300,22 +344,48 @@ def make_session():
 SESSION = make_session()
 
 
-def get(url, referer=None, accept=None, timeout=25):
+def get(url, referer=None, accept=None, timeout=25, use_plain=False):
     headers = {}
     if referer:
         headers["Referer"] = referer
     if accept:
         headers["Accept"] = accept
-    r = SESSION.get(url, headers=headers, timeout=timeout, allow_redirects=True)
+    if use_plain:
+        r = requests.get(url, headers={"User-Agent": BROWSER_UA, **headers}, timeout=timeout, allow_redirects=True)
+    else:
+        r = SESSION.get(url, headers=headers, timeout=timeout, allow_redirects=True)
     r.raise_for_status()
     return r
 
 
 def get_text(url, timeout=25):
     r = get(url, timeout=timeout)
-    if not r.encoding or r.encoding.lower() in ("iso-8859-1", "latin-1"):
-        r.encoding = r.apparent_encoding or "utf-8"
-    return r.text
+    enc = (getattr(r, "encoding", None) or "").lower()
+    if not enc or enc in ("iso-8859-1", "latin-1"):
+        apparent = getattr(r, "apparent_encoding", None) or "utf-8"
+        try:
+            r.encoding = apparent
+        except Exception:
+            return r.content.decode("utf-8", errors="replace")
+    try:
+        return r.text
+    except Exception:
+        return r.content.decode("utf-8", errors="replace")
+
+
+def decode_google_news_url(url):
+    """news.google.com/rss/articles/... থেকে আসল পত্রিকার লিংক বের করে।"""
+    if "news.google.com/" not in url:
+        return url
+    if HAS_GNDECODER:
+        try:
+            res = gnewsdecoder(url, interval=1, timeout=15)
+            decoded = res.get("decoded_url") if isinstance(res, dict) else None
+            if (res.get("status") or res.get("success")) and decoded and decoded.startswith("http"):
+                return decoded
+        except Exception as e:
+            print(f"  ! Google News লিংক ডিকোড ব্যর্থ: {e}")
+    return None
 
 
 def canon(u, src=None):
@@ -401,6 +471,36 @@ def parse_rss_feed(xml_bytes, feed_url):
     return items
 
 
+def collect_from_google_news(src):
+    domain = src.get("google_news_domain")
+    if not domain or not USE_GOOGLE_NEWS_FALLBACK:
+        return [], {}
+    gnews_url = (
+        f"https://news.google.com/rss/search?q=site:{domain}&hl=bn&gl=BD&ceid=BD:bn"
+    )
+    rss_meta = {}
+    try:
+        r = get(
+            gnews_url,
+            accept="application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+            timeout=20,
+            use_plain=True,
+        )
+        parsed = parse_rss_feed(r.content, gnews_url)
+        links = []
+        for u, meta in parsed[:40]:
+            if u not in rss_meta:
+                meta["from_gnews"] = True
+                rss_meta[u] = meta
+                links.append(u)
+        if links:
+            print(f"  Google News ফলব্যাক ({domain}): {len(links)}টি খবর")
+            return links, rss_meta
+    except Exception as e:
+        print(f"  ✘ Google News ফলব্যাক ({domain}) ব্যর্থ: {e}")
+    return [], rss_meta
+
+
 def collect_from_rss(src):
     rss_meta = {}
     for feed_url in src.get("feeds", []):
@@ -422,6 +522,13 @@ def collect_from_rss(src):
             print(f"  RSS {feed_url}: ০টি খবর, পরের ফিড দেখছি")
         except Exception as e:
             print(f"  ✘ RSS {feed_url} আনা যায়নি: {e}")
+
+    # সরাসরি RSS ব্যর্থ হলে Google News বাংলা RSS ফলব্যাক চেষ্টা
+    g_links, g_meta = collect_from_google_news(src)
+    if g_links:
+        rss_meta.update(g_meta)
+        return [g_links], rss_meta
+
     print(f"  ← {src['name']}: কোনো RSS ফিড কাজ করেনি")
     return [[]], rss_meta
 
@@ -896,7 +1003,11 @@ def main():
         token = resolve_page_token(page_id, token)
         check_token_matches_page(page_id, token)
 
-    print(f"পোস্ট মোড: {POST_MODE} | ছবি বাধ্যতামূলক: {REQUIRE_IMAGE} | Pillow: {HAS_PIL}")
+    print(
+        f"পোস্ট মোড: {POST_MODE} | ছবি বাধ্যতামূলক: {REQUIRE_IMAGE} | "
+        f"Pillow: {HAS_PIL} | curl_cffi: {HAS_CFFI and USE_CURL_CFFI} | "
+        f"GoogleNewsDecoder: {HAS_GNDECODER}"
+    )
     state, first_run = load_state()
     state.setdefault("titles", [])
     seen = set(state["seen"])
@@ -912,13 +1023,18 @@ def main():
     )
 
     per_source, src_of, rss_meta_map = [], {}, {}
+    working_sources = set()
     for src in SOURCES:
         print(f"\n{src['name']} ({src['type']}):")
         page_lists, meta_map = collect_links(src)
         rss_meta_map.update(meta_map)
+        count = 0
         for links in page_lists:
             for u in links:
                 src_of.setdefault(u, src)
+                count += 1
+        if count > 0:
+            working_sources.add(src["id"])
         per_source.append(interleave(page_lists))
 
     # সব পত্রিকা থেকে পালা করে বাছাই: প্রতিটি পত্রিকা সমান সুযোগ পাবে
@@ -930,7 +1046,9 @@ def main():
     ]
     print(f"\nমোট নতুন লিংক: {len(candidates)}, পোস্টযোগ্য: {len(postable)}, ড্রাই রান: {dry}")
     if new_sources:
-        print(f"নতুন যুক্ত পত্রিকা {new_sources}: এই রানে শুধু দেখা হিসেবে সেভ হবে ({len(seed_urls)}টি লিংক), পরের রান থেকে পোস্ট হবে।")
+        active_new = [sid for sid in new_sources if sid in working_sources]
+        if active_new:
+            print(f"নতুন সক্রিয় পত্রিকা {active_new}: এই রানে শুধু দেখা হিসেবে সেভ হবে ({len(seed_urls)}টি লিংক), পরের রান থেকেই পোস্ট শুরু হবে।")
 
     if first_run and not candidates:
         print("কোনো লিংক পাওয়া যায়নি, স্টেট তৈরি করছি না।")
@@ -947,14 +1065,28 @@ def main():
     handled = set()
     fail_streak = 0
 
-    for url in postable:
+    for raw_url in postable:
         if posted >= limit:
             break
-        handled.add(url)
-        src = src_of[url]
+        handled.add(raw_url)
+        src = src_of[raw_url]
+        meta = rss_meta_map.get(raw_url)
+
+        # Google News ফলব্যাক লিংক হলে আসল পত্রিকার URL বের করি
+        url = raw_url
+        if "news.google.com/" in raw_url:
+            decoded = decode_google_news_url(raw_url)
+            if not decoded:
+                print(f"\n→ [{src['name']}] Google News লিংক ডিকোড করা যায়নি, বাদ")
+                continue
+            if decoded in seen or is_skipped_url(decoded, src):
+                print(f"\n→ [{src['name']}] ডিকোডেড লিংক আগেই দেখা বা বাদ: {decoded}")
+                continue
+            url = decoded
+
         print(f"\n→ [{src['name']}] {url}")
         try:
-            title, desc, body, img_candidates = read_article(url, src, rss_meta_map.get(url))
+            title, desc, body, img_candidates = read_article(url, src, meta)
             if len(desc) + len(body) < 80:
                 print("  খবরের লেখা খুব কম, বাদ")
                 continue
@@ -1011,7 +1143,9 @@ def main():
             recent_titles.append(title)
             state["titles"] = recent_titles[-300:]
             state["posts"].append({"url": url, "source": src["id"], "time": datetime.now(timezone.utc).isoformat()})
-            state["seen"].append(url)
+            state["seen"].append(raw_url)
+            if url != raw_url:
+                state["seen"].append(url)
             save_state(state)
             time.sleep(5)
 
@@ -1020,7 +1154,10 @@ def main():
         for u in candidates:
             if u not in keep_for_next and u not in state["seen"]:
                 state["seen"].append(u)
-        state["seeded"] = sorted({s["id"] for s in SOURCES} if first_run else seeded | set(new_sources))
+        # শুধু যেসব সোর্স থেকে সত্যিই অন্তত ১টি লিংক পাওয়া গেছে সেগুলোই seeded হবে!
+        state["seeded"] = sorted(
+            working_sources if first_run else (seeded | (set(new_sources) & working_sources))
+        )
         save_state(state)
     print(f"\nশেষ। এই রানে পোস্ট: {posted}")
 
