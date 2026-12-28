@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70186",
-  "https://www.mzamin.com/article/70185",
-  "https://dailysangram.com/bangladesh/country-news/oPEBvz0Ax9o4VrXa/",
   "https://dailysangram.com/bangladesh/country-news/lwmnjDHfXM9U5noW/",
   "https://dailysangram.com/bangladesh/country-news/ppnsCirSHftzaaYj/",
   "https://www.mzamin.com/article/70188",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/crime/XyOvJFH9k8YxW1MA/",
   "https://dailysangram.com/bangladesh/country-news/Tg5SEtqHD02q775D/",
   "https://www.mzamin.com/article/74714",
-  "https://dailysangram.com/bangladesh/country-news/WnLhD4nxMaJ05lMw/"
+  "https://dailysangram.com/bangladesh/country-news/WnLhD4nxMaJ05lMw/",
+  "https://www.mzamin.com/article/74715",
+  "https://dailysangram.com/bangladesh/country-news/XGNDbaUX4wg8b3an/",
+  "https://dailysangram.com/bangladesh/country-news/Ib09emi1yPge2pAK/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/",
-   "time": "2026-12-21T12:50:47.770805+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/mAL2FRFnzwc9VuzO/",
    "time": "2026-12-21T13:10:45.848133+00:00"
@@ -7293,10 +7289,13 @@
   {
    "url": "https://www.mzamin.com/article/74714",
    "time": "2026-12-28T12:40:42.478840+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74715",
+   "time": "2026-12-28T12:50:47.567500+00:00"
   }
  ],
  "titles": [
-  "ফ্যামিলি কার্ডের তথ্য দিতে হবে সব পরিবারকে",
   "পশ্চিমবঙ্গে দুই আওয়ামী লীগ কর্মীকে গণধোলাই",
   "নৈরাজ্যকর পরিস্থিতি শক্ত হাতে দমনের নির্দেশনা দেয়া হয়েছে: স্বরাষ্ট্রমন্ত্রী - MZamin",
   "ব্যাটারি চালিত অটো রিকশার ভাড়া নির্ধারণে কেউ বেজার কেউ খুশি",
@@ -7595,7 +7594,8 @@
   "সাইবার হামলায় ঝুঁকিতে ব্যাংক-আর্থিক খাত, বড় চ্যালেঞ্জ ডেটা সুরক্ষা - MZamin",
   "চিলমারীতে ৫০ কেজির বাঘাইড় ৭৫ হাজারে বিক্রি",
   "প্রতিদ্বন্দ্বী চেয়ারম্যান পদপ্রার্থীকে প্রাণনাশের হুমকির অভিযোগ বিএনপি নেতার বিরুদ্ধে",
-  "শেষ হলো রিহ্যাব ফেয়ার, ক্রেতাদের আগ্রহে নতুন আশার আলো - MZamin"
+  "শেষ হলো রিহ্যাব ফেয়ার, ক্রেতাদের আগ্রহে নতুন আশার আলো - MZamin",
+  "কনটেন্ট নির্বাচনে জুরি বোর্ডের নেতৃত্বে অমিতাভ রেজা চৌধুরী, সময় বাড়ল ১০ জানুয়ারি পর্যন্ত - MZamin"
  ],
  "seeded": [
   "dailysangram",
