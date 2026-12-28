@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70159",
-  "https://www.mzamin.com/article/70160",
   "https://www.mzamin.com/article/70161",
   "https://dailysangram.com/bangladesh/politics/KDZsGye0ArscH8WO/",
   "https://www.mzamin.com/article/70162",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/74698",
   "https://www.mzamin.com/article/74696",
   "https://www.mzamin.com/article/74697",
-  "https://dailysangram.com/bangladesh/national/7NXJp6BExDqGh38m/"
+  "https://dailysangram.com/bangladesh/national/7NXJp6BExDqGh38m/",
+  "https://www.mzamin.com/article/74700",
+  "https://www.mzamin.com/article/74699"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/jDpGXfvfv5k1bJnl/",
-   "time": "2026-12-21T10:01:05.952320+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/UZgRJQlLGjqMrGQG/",
    "time": "2026-12-21T10:10:45.273253+00:00"
@@ -7313,10 +7309,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/7NXJp6BExDqGh38m/",
    "time": "2026-12-28T10:00:56.450480+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74700",
+   "time": "2026-12-28T10:10:11.777475+00:00"
   }
  ],
  "titles": [
-  "প্রাণ গেলেও পরোয়া নেই, দেশে ফিরব: হাসিনার খোলাচিঠি - MZamin",
   "গলিয়ারা ইউপিতে যুবলীগ নেতাকে প্রার্থী করার অভিযোগ - MZamin",
   "সিটি ক্লাবের কাছেও হার আবাহনীর - MZamin",
   "বেনাপোল সীমান্ত পরিদর্শনে যাচ্ছেন চিফ প্রসিকিউটর, যশোরে গণশুনানি রোববার - MZamin",
@@ -7615,7 +7614,8 @@
   "বাংলাদেশের মানুষ শেখ হাসিনার ফাঁসি কার্যকর করা দেখার অপেক্ষা করছে: হুইপ দুলু - MZamin",
   "বাংলা একাডেমি মহাপরিচালক অধ্যাপক আজমের বিদায়, রাশেদুল হক মল্লিককে বরণ - MZamin",
   "আপাতত টিকে গেল মালয়েশিয়ার আনোয়ার ইব্রাহিম সরকার - MZamin",
-  "হাসিনাকে দেশে ফেরাতে ও ফ্যাসিবাদ রুখতে সর্বদলীয় বৈঠকে ৫ দফা সিদ্ধান্ত"
+  "হাসিনাকে দেশে ফেরাতে ও ফ্যাসিবাদ রুখতে সর্বদলীয় বৈঠকে ৫ দফা সিদ্ধান্ত",
+  "জামায়াত অফিসে আগুন - MZamin"
  ],
  "seeded": [
   "dailysangram",
