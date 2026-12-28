@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69845",
   "https://www.mzamin.com/article/69837",
   "https://www.mzamin.com/article/69836",
   "https://www.mzamin.com/article/69835",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/74645",
   "https://www.mzamin.com/article/74646",
   "https://dailysangram.com/bangladesh/country-news/uwg0K3F2aOhZ/",
-  "https://www.mzamin.com/article/74647"
+  "https://www.mzamin.com/article/74647",
+  "https://www.mzamin.com/article/74648"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72367",
-   "time": "2026-12-21T03:20:37.413812+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72368",
    "time": "2026-12-21T03:20:48.117455+00:00"
@@ -7285,10 +7281,13 @@
   {
    "url": "https://www.mzamin.com/article/74647",
    "time": "2026-12-28T03:10:53.878267+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74648",
+   "time": "2026-12-28T03:20:39.338527+00:00"
   }
  ],
  "titles": [
-  "ভাঙ্গায় দেশীয় অস্ত্র ও ককটেল নিয়ে কার্যক্রম নিষিদ্ধ আ.লীগের অবস্থান, বিজিবির ওপর হামলা",
   "এশিয়ায় টানা তিন বছর খেলাপি ঋণের হারে শীর্ষে বাংলাদেশ",
   "গোপালগঞ্জে নাশকতা করে সরকারের পতন ঘটানো যাবে না: আইনমন্ত্রী - MZamin",
   "স্ট্যানফোর্ডে বাংলাদেশি অধ্যাপকের বিনা মূল্যের এআই কোডিং অ্যাপ ‘ইউরি’ - MZamin",
@@ -7587,7 +7586,8 @@
   "বেনাপোল বন্দর এলাকায় ককটেল বিস্ফোরণ - MZamin",
   "যশোরে সেনা মোতায়েন - MZamin",
   "একটা গুলি করলে আমরা ২০টা গুলি করব: খুলনার ডিআইজি ​",
-  "কলকাতার নিউটাউন থেকে আওয়ামী লীগ নেতা-কর্মীরা রওনা দিয়েছেন পেট্রাপোলের দিকে - MZamin"
+  "কলকাতার নিউটাউন থেকে আওয়ামী লীগ নেতা-কর্মীরা রওনা দিয়েছেন পেট্রাপোলের দিকে - MZamin",
+  "ঢাকা-ময়মনসিংহ মহাসড়কের কয়েক জায়গায় আওয়ামী লীগের নেতা-কর্মীদের অবস্থান, যানবাহন ভাঙচুর - MZamin"
  ],
  "seeded": [
   "dailysangram",
