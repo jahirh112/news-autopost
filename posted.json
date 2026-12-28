@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/O4tF6o84isns/",
-  "https://www.mzamin.com/article/70134",
-  "https://dailysangram.com/bangladesh/country-news/BxZq1XT9HZHK/",
   "https://dailysangram.com/bangladesh/capital/ha2lXG8noDZV/",
   "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
   "https://www.mzamin.com/article/70136",
@@ -2999,13 +2996,12 @@
   "https://dailysangram.com/bangladesh/national/ZCdRwuBYQCC1/",
   "https://www.mzamin.com/article/74666",
   "https://www.mzamin.com/article/74665",
-  "https://www.mzamin.com/article/74667"
+  "https://www.mzamin.com/article/74667",
+  "https://www.mzamin.com/article/74670",
+  "https://www.mzamin.com/article/74669",
+  "https://www.mzamin.com/article/74668"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/S3hFOeKC5eZK/",
-   "time": "2026-12-21T05:50:43.957643+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72383",
    "time": "2026-12-21T06:00:53.225380+00:00"
@@ -7285,12 +7281,21 @@
   {
    "url": "https://www.mzamin.com/article/74666",
    "time": "2026-12-28T05:41:17.017554+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74670",
+   "time": "2026-12-28T05:50:49.383656+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74669",
+   "time": "2026-12-28T05:51:00.896097+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74668",
+   "time": "2026-12-28T05:51:12.726934+00:00"
   }
  ],
  "titles": [
-  "মেডিকেলে ভর্তির সুযোগ পেয়েও দুশ্চিন্তায় বৃষ্টি, সামর্থ্য নেই শ্রমিক বাবার - MZamin",
-  "এমপির তত্ত্বাবধানে মসজিদ পুড়িয়ে আলেমদের ওপর হামলা হয়েছে, তাকে বরখাস্ত করতে হবে: বাবুনগরী",
-  "যুদ্ধ ও মূল্যস্ফীতিতে অনিশ্চিত ইরানিদের ভবিষ্যৎ, ২০২৭ নিয়ে বাড়ছে শঙ্কা - MZamin",
   "সাতক্ষীরা সীমান্তে বিজিবির নিরাপত্তা জোরদার, অবৈধ অনুপ্রবেশ করলেই গ্রেফতার",
   "মানিকগঞ্জে ট্রলারে হামলা, ৭ বিএনপি নেতা-কর্মীকে কুপিয়ে জখম - MZamin",
   "জগন্নাথপুরে দারুল কিরাত মজিদিয়া ফুলতলী ট্রাস্ট সাপ্তাহিক শাখার পুরস্কার বিতরণী ও দোয়া মাহফিল",
@@ -7587,7 +7592,10 @@
   "হাসিনা অথবা বাংলাদেশ, সিদ্ধান্ত ভারতের: ড্যানিলোভিচ - MZamin",
   "সেনা সদস্যদের ভার্টিক্যাল বেতন স্কেলের অনুমোদন দিল সরকার",
   "পুলিশের ওপর হামলা কোনোভাবেই বরদাশত করা হবে না: আইজিপি",
-  "নড়াইলে আওয়ামী লীগের সঙ্গে বিএনপি-জামায়াত নেতাকর্মীদের ধাওয়া-পাল্টা ধাওয়া - MZamin"
+  "নড়াইলে আওয়ামী লীগের সঙ্গে বিএনপি-জামায়াত নেতাকর্মীদের ধাওয়া-পাল্টা ধাওয়া - MZamin",
+  "পেট্রাপোলে পৌঁছেছেন হাসিনা - MZamin",
+  "এই মুহূর্তে বেনাপোল - MZamin",
+  "ঢাকার সড়কে স্বস্তি, মনে আতঙ্ক - MZamin"
  ],
  "seeded": [
   "dailysangram",
