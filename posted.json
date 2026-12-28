@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70147",
-  "https://www.mzamin.com/article/70150",
-  "https://www.mzamin.com/article/70149",
-  "https://dailysangram.com/bangladesh/politics/Pmjl7W0cgTox/",
-  "https://www.mzamin.com/article/70151",
-  "https://www.mzamin.com/article/70152",
   "https://dailysangram.com/bangladesh/country-news/tnPa7RslJzTh/",
   "https://dailysangram.com/bangladesh/national/qyZc2v6nzmMS/",
   "https://www.mzamin.com/article/70153",
@@ -2999,29 +2993,15 @@
   "https://www.mzamin.com/article/74685",
   "https://www.mzamin.com/article/74682",
   "https://www.mzamin.com/article/74684",
-  "https://www.mzamin.com/article/74686"
+  "https://www.mzamin.com/article/74686",
+  "https://www.mzamin.com/article/74687",
+  "https://dailysangram.com/bangladesh/country-news/8mBT2cPcZwbH/",
+  "https://dailysangram.com/bangladesh/country-news/7dpRjKGXio96/",
+  "https://dailysangram.com/bangladesh/country-news/l9umqr31kdjH/",
+  "https://dailysangram.com/bangladesh/politics/lD7VRslYIQ3J/",
+  "https://dailysangram.com/bangladesh/country-news/CJwyLVZxNbkK/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/banking-insurance/jcah5vpTooFD/",
-   "time": "2026-12-21T08:20:48.972481+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/2bhQwICRlpxi/",
-   "time": "2026-12-21T08:20:59.387868+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72397",
-   "time": "2026-12-21T08:30:47.595479+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72398",
-   "time": "2026-12-21T08:30:59.192539+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72399",
-   "time": "2026-12-21T08:31:10.845798+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72401",
    "time": "2026-12-21T08:51:29.718595+00:00"
@@ -7317,13 +7297,25 @@
   {
    "url": "https://www.mzamin.com/article/74686",
    "time": "2026-12-28T08:20:41.767120+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74687",
+   "time": "2026-12-28T08:30:51.256970+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/8mBT2cPcZwbH/",
+   "time": "2026-12-28T08:31:02.978767+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/7dpRjKGXio96/",
+   "time": "2026-12-28T08:31:13.951540+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/l9umqr31kdjH/",
+   "time": "2026-12-28T08:31:24.926685+00:00"
   }
  ],
  "titles": [
-  "রোভার স্কাউটদের সৎ নাগরিক হিসেবে গড়ে ওঠার আহ্বান প্রেসিডেন্টের - MZamin",
-  "তুরস্ক থেকে রুশ এস-৪০০ কেনার পরিকল্পনা অস্বীকার ইন্দোনেশিয়ার - MZamin",
-  "ফ্যাসিস্টদের লুটপাট থেকে শিক্ষকদের কল্যাণ তহবিলও রেহাই পায়নি: প্রধানমন্ত্রী",
-  "শিক্ষকদের অবসরকালীন ভাতা পেতে আর কোনো ভোগান্তি হবে না: প্রধানমন্ত্রী - MZamin",
   "যুদ্ধের ক্ষত, মূল্যস্ফীতির চাপে দিশাহারা ইরানের মানুষ",
   "বিশ্বকাপের আগে জানুয়ারিতে বাংলাদেশে আসছে লঙ্কান মেয়েরা - MZamin",
   "ঘর হারানো ৩৫ পরিবারের হাতে চাল, কম্বল তুলে দিলেন এমপি বাচ্চু",
@@ -7619,7 +7611,11 @@
   "রাশফোর্ড-ফার্নান্দেজের ইতিহাস, জয়ে স্বস্তি ইউনাইটেডের - MZamin",
   "বাংলাদেশের মানচিত্র ও অখণ্ডতা নিয়ে চক্রান্তে লিপ্ত হয়েছে একটি প্রতিবেশী রাষ্ট্র - MZamin",
   "জুলাই প্রশ্নে সব দল এক - MZamin",
-  "কিউবায় হামলা চালিয়েছে যুক্তরাষ্ট্র: ট্রাম্প - MZamin"
+  "কিউবায় হামলা চালিয়েছে যুক্তরাষ্ট্র: ট্রাম্প - MZamin",
+  "কলকাতার পথে কনভয়, হাসিনার দুঃখ প্রকাশ - MZamin",
+  "শ্রীপুরে জামায়াতের হুঁশিয়ারি, ‘নাশকতাকারীদের ছাড় দেওয়া হবে না’",
+  "খুলনা মহানগর বিএনপির বিক্ষোভ",
+  "গাজীপুরে শেখ হাসিনার প্রতিকৃতিতে জুতা নিক্ষেপ এনসিপির"
  ],
  "seeded": [
   "dailysangram",
