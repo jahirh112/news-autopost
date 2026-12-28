@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70128",
   "https://www.mzamin.com/article/70127",
   "https://www.mzamin.com/article/70130",
   "https://www.mzamin.com/article/70129",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/national/Wc6VAn5sUvXT/",
   "https://www.mzamin.com/article/74661",
   "https://dailysangram.com/bangladesh/country-news/P3IbNHVibQE9/",
-  "https://www.mzamin.com/article/74662"
+  "https://www.mzamin.com/article/74662",
+  "https://dailysangram.com/bangladesh/UQ7Cxn46adUR/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/o1iWHwJm9sbY/",
-   "time": "2026-12-21T05:20:44.876810+00:00"
-  },
   {
    "url": "https://dailysangram.com/international/KKek7BHv5Lgg/",
    "time": "2026-12-21T05:20:54.916592+00:00"
@@ -7285,10 +7281,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/P3IbNHVibQE9/",
    "time": "2026-12-28T05:11:06.577452+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/UQ7Cxn46adUR/",
+   "time": "2026-12-28T05:20:41.581798+00:00"
   }
  ],
  "titles": [
-  "খোকসায় বাসচাপায় শিশুসহ নিহত ৫, আহত অন্তত ১০",
   "বড়দিনে ব্রাজিলে বৃদ্ধাশ্রমে ভয়াবহ অগ্নিকাণ্ডে নিহত ১৩",
   "তায়েজে নিরাপদ মানবিক করিডর খুলতে হুতিদের ওপর আন্তর্জাতিক চাপের আহ্বান - MZamin",
   "পতিত ফ্যাসিস্টদের সকল নাশকতা মোকাবেলার ক্ষমতা আমাদের রয়েছে: বাণিজ্যমন্ত্রী - MZamin",
@@ -7587,7 +7586,8 @@
   "প্রধানমন্ত্রীর সর্বদলীয় বৈঠকে যাচ্ছে এনসিপির  প্রতিনিধি দল - MZamin",
   "সর্বদলীয় বৈঠকে যোগ দিতে যমুনায় তারেক রহমান",
   "পেট্রাপোলে সভাস্থলের কাছে যেতে দেয়া হচ্ছে না আওয়ামী লীগের নেতাকর্মীদের - MZamin",
-  "গোপালগঞ্জে সংঘর্ষে নিহত ৩"
+  "গোপালগঞ্জে সংঘর্ষে নিহত ৩",
+  "বেনাপোল সীমান্তে ১৩ প্লাটুন আনসার মোতায়েন"
  ],
  "seeded": [
   "dailysangram",
