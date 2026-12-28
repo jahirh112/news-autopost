@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70170",
   "https://dailysangram.com/bangladesh/accidents/GtSd5RtcP2SkwZcc/",
   "https://www.mzamin.com/article/70176",
   "https://www.mzamin.com/article/70173",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74707",
   "https://dailysangram.com/bangladesh/politics/rRMz5gkO658Xa6nn/",
   "https://dailysangram.com/bangladesh/politics/UPiH7g0djpUAo3rV/",
-  "https://www.mzamin.com/article/74708"
+  "https://www.mzamin.com/article/74708",
+  "https://dailysangram.com/bangladesh/education-campus/qlO7Uwr4b6GWUE3y/"
  ],
  "posts": [
   {
@@ -7297,10 +7297,13 @@
   {
    "url": "https://www.mzamin.com/article/74707",
    "time": "2026-12-28T11:01:16.692727+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/qlO7Uwr4b6GWUE3y/",
+   "time": "2026-12-28T11:30:51.338609+00:00"
   }
  ],
  "titles": [
-  "বগুড়া জেলা স্কুলের ১৯৯৬ ব্যাচের পুনর্মিলনী অনুষ্ঠিত - MZamin",
   "আশুগঞ্জকে ২-০ গোলে হারিয়ে সেমিফাইনালে নবীনগর প্রেসক্লাব - MZamin",
   "দক্ষিণ সুদানে সামরিক হেলিকপ্টার বিধ্বস্ত, ১৫ আরোহীর সবাই নিহত - MZamin",
   "বড়দিনের যুদ্ধবিরতি শেষ হতেই কিয়েভে রুশ ক্ষেপণাস্ত্র হামলা, নিহত ১ - MZamin",
@@ -7599,7 +7602,8 @@
   "সর্বদলীয় বৈঠকের যৌথ বিবৃতিতে যা যা রয়েছে",
   "শেখ হাসিনাকে কেন্দ্র করে নরেন্দ্র মোদি কার্যত ‘আগুন নিয়ে খেলছেন’",
   "বিগ ব্যাশ লীগে মালিকানা বদলের পথে মোস্তাফিজের দল - MZamin",
-  "হাসিনা প্রশ্নে ড্যানিলোভিচের কোন পরামর্শ গ্রহণ করল ভারত? - MZamin"
+  "হাসিনা প্রশ্নে ড্যানিলোভিচের কোন পরামর্শ গ্রহণ করল ভারত? - MZamin",
+  "কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহারের ক্ষেত্রে শিক্ষার্থীদের সতর্ক হওয়ার আহ্বান শিক্ষা মন্ত্রীর"
  ],
  "seeded": [
   "dailysangram",
