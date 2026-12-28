@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69849",
   "https://www.mzamin.com/article/69848",
   "https://www.mzamin.com/article/69845",
   "https://www.mzamin.com/article/69837",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/74644",
   "https://dailysangram.com/bangladesh/immigrants/QoFpyH2fdcfD/",
   "https://www.mzamin.com/article/74645",
-  "https://www.mzamin.com/article/74646"
+  "https://www.mzamin.com/article/74646",
+  "https://dailysangram.com/bangladesh/country-news/uwg0K3F2aOhZ/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72365",
-   "time": "2026-12-21T03:00:50.264857+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72364",
-   "time": "2026-12-21T03:01:01.974601+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72366",
    "time": "2026-12-21T03:10:44.140553+00:00"
@@ -7289,10 +7281,13 @@
   {
    "url": "https://www.mzamin.com/article/74646",
    "time": "2026-12-28T02:50:50.877474+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/uwg0K3F2aOhZ/",
+   "time": "2026-12-28T03:00:59.268361+00:00"
   }
  ],
  "titles": [
-  "ভাঙ্গায় টোলপ্লাজা ও পুলিশ বক্সে আগুন - MZamin",
   "কঠোরভাবে দুষ্টের দমন ও সর্বশক্তি দিয়ে শিষ্টের পালন সরকার ও রাষ্ট্রের সাংবিধানিক দায়িত্ব - MZamin",
   "ভাঙ্গায় দেশীয় অস্ত্র ও ককটেল নিয়ে কার্যক্রম নিষিদ্ধ আ.লীগের অবস্থান, বিজিবির ওপর হামলা",
   "এশিয়ায় টানা তিন বছর খেলাপি ঋণের হারে শীর্ষে বাংলাদেশ",
@@ -7591,7 +7586,8 @@
   "বাংলাদেশ-ভারতের কোটি কোটি মানুষের চোখ এখন পেট্রাপোল সীমান্তে! - MZamin",
   "স্থায়ী অ্যালামনাই অ্যাসোসিয়েশনের প্রত্যয়",
   "বেনাপোল বন্দর এলাকায় ককটেল বিস্ফোরণ - MZamin",
-  "যশোরে সেনা মোতায়েন - MZamin"
+  "যশোরে সেনা মোতায়েন - MZamin",
+  "একটা গুলি করলে আমরা ২০টা গুলি করব: খুলনার ডিআইজি ​"
  ],
  "seeded": [
   "dailysangram",
