@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70153",
   "https://dailysangram.com/bangladesh/country-news/R8VxBYI4YBfT/",
   "https://dailysangram.com/bangladesh/country-news/v6G5v7p1M4Ll/",
   "https://dailysangram.com/international/EmzNLMaR3R9j/",
@@ -2999,17 +2998,10 @@
   "https://dailysangram.com/bangladesh/politics/lD7VRslYIQ3J/",
   "https://dailysangram.com/bangladesh/country-news/CJwyLVZxNbkK/",
   "https://www.mzamin.com/article/74689",
-  "https://www.mzamin.com/article/74688"
+  "https://www.mzamin.com/article/74688",
+  "https://www.mzamin.com/article/74690"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72401",
-   "time": "2026-12-21T08:51:29.718595+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72403",
-   "time": "2026-12-21T09:00:51.839894+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72404",
    "time": "2026-12-21T09:01:05.210825+00:00"
@@ -7313,10 +7305,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/country-news/l9umqr31kdjH/",
    "time": "2026-12-28T08:31:24.926685+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74690",
+   "time": "2026-12-28T09:00:56.606839+00:00"
   }
  ],
  "titles": [
-  "যুদ্ধের ক্ষত, মূল্যস্ফীতির চাপে দিশাহারা ইরানের মানুষ",
   "বিশ্বকাপের আগে জানুয়ারিতে বাংলাদেশে আসছে লঙ্কান মেয়েরা - MZamin",
   "ঘর হারানো ৩৫ পরিবারের হাতে চাল, কম্বল তুলে দিলেন এমপি বাচ্চু",
   "জাতীয় ক্রীড়া পুরস্কার পেলেন আনসার-ভিডিপির চার সদস্য",
@@ -7615,7 +7610,8 @@
   "কলকাতার পথে কনভয়, হাসিনার দুঃখ প্রকাশ - MZamin",
   "শ্রীপুরে জামায়াতের হুঁশিয়ারি, ‘নাশকতাকারীদের ছাড় দেওয়া হবে না’",
   "খুলনা মহানগর বিএনপির বিক্ষোভ",
-  "গাজীপুরে শেখ হাসিনার প্রতিকৃতিতে জুতা নিক্ষেপ এনসিপির"
+  "গাজীপুরে শেখ হাসিনার প্রতিকৃতিতে জুতা নিক্ষেপ এনসিপির",
+  "টি-টোয়েন্টির ভারসাম্য নিয়ে ভোগলের প্রশ্ন - MZamin"
  ],
  "seeded": [
   "dailysangram",
