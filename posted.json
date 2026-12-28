@@ -3481,33 +3481,16 @@
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1Z3Q2JnMjNKM2lER21CYUNUZ1k2R3UtNVR0STNwTExWVmZCNVczRm16WU50WUtaSWUyVDZCaHp6d0lOeVZYVE5LcEIzSmp2ZkNxTzNiUWkxX2I0VW1oZjRTd2dNS2JST09CZUx1WUNVQ0JDT2VSb2FTV1FYaDh5RTVjODNfNGE5OFc0NHJOdw",
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzFVSUw3UzRHRjB1UXFMa0RITktaWjduVGV1NVdBRkFVWXBKSVlNM2Rwd2dhNXdYeG92NFNJeUVOZGlCZW1FWTZTTjl5bFBHdFZiSE1nVmZMcEpOZHFZNFFqM3dJSXpmMHNvVXM3a05CWmlDNnlSQzVWSVRGZlNWMy1FOXJZVnhj",
   "https://www.mzamin.com/article/75001",
-  "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1kLWhzOVhvUENCQzhqeVpjTE9icF81Z0tkMlRUdW5RcGc5TVFNLVZYcDlZRzl5WFZmcUtUbGNB"
+  "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1kLWhzOVhvUENCQzhqeVpjTE9icF81Z0tkMlRUdW5RcGc5TVFNLVZYcDlZRzl5WFZmcUtUbGNB",
+  "https://www.dhakapost.com/country/508772",
+  "https://www.prothomalo.com/bangladesh/district/rgxlf7b0q5",
+  "https://www.prothomalo.com/politics/kaakraaile-jaatiiyy-paarttir-kaaryaalyye-bhaangcur-o-aagun",
+  "https://www.jagonews24.com/politics/news/1194999",
+  "https://www.prothomalo.com/bangladesh/district/ejyiqsbyuy",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5bnF3WnFJNktaNFU3RTFzbmdHYXo0aWJuS0RhcGwzYXB0RF9WYVhHYVY3Tlk2UWxFS3hjVF9vRFk3R0N0NmVDTWRxWGNIdHdtRWRuaEQ5YWw0SHZsVm00MHdwLXBKMjZMTngwZkJB",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE44aHVpdEQ4al94V29KWlJoUzYwZVo0QW5Wa2VYQ3pXUC15SU9ULTJRV1I1eGstUVZPWVp0c3MtamE2cGNOcjl6VGlnc3ZPdnI0MDVaTldPVHBjVzdFSFZvUlFRNm50aThNMHdkNkJvUQ"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72683",
-   "time": "2026-12-21T18:22:21.453843+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72682",
-   "time": "2026-12-21T18:23:07.524803+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72472",
-   "time": "2026-12-21T18:23:35.207504+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72470",
-   "time": "2026-12-21T18:24:18.451853+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72469",
-   "time": "2026-12-21T18:24:44.193359+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72736",
-   "time": "2026-12-21T18:25:32.494772+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72741",
    "time": "2026-12-22T01:40:40.807169+00:00"
@@ -7912,11 +7895,19 @@
    "url": "https://www.prothomalo.com/video/entertainment/dhna57u2ep",
    "source": "prothomalo",
    "time": "2026-12-28T18:21:12.874315+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/508772",
+   "source": "dhakapost",
+   "time": "2026-12-28T18:30:55.248036+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/rgxlf7b0q5",
+   "source": "prothomalo",
+   "time": "2026-12-28T18:31:05.076416+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনার বাংলাদেশে ফেরার প্রস্তুতি, কৌশল চূড়ান্ত, সীমান্তে সর্বোচ্চ সতর্কতা - MZamin",
-  "রিয়াদে হুতিদের ক্ষেপণাস্ত্রের ধ্বংসাবশেষ পড়ে নিহত ২, বাংলাদেশিসহ আহত ২৪ - MZamin",
   "গুথুমার চৌধুরী বাড়ি থেকে বিশ্ববাংলার বেতারতরঙ্গ - MZamin",
   "চবি’র প্রবেশপথে বালু ফেলে ছাত্রলীগের সড়ক অবরোধের চেষ্টা - MZamin",
   "ময়মনসিংহে আওয়ামী লীগের মহাসড়ক অবরোধ, বিএনপি কার্যালয়ে অগ্নিসংযোগ - MZamin",
@@ -8214,7 +8205,9 @@
   "এবার বিওএ মহাসচিব ও সহসভাপতির পদত্যাগ",
   "লাউয়াছড়ার গহিনে খাসিয়া পুঞ্জি: প্রকৃতি, বিশ্বাস আর টিকে থাকার গল্প",
   "বরিশালে শেখ হাসিনার ফুফাতো ভাইদের দুই বাড়িতে আগুন-ভাঙচুর",
-  "তটিনীকে নিয়ে কী বললেন ইয়াশ রোহান?"
+  "তটিনীকে নিয়ে কী বললেন ইয়াশ রোহান?",
+  "কার্যক্রম নিষিদ্ধ আ. লীগের অফিস দখল করে এনসিপির কার্যালয় ঘোষণা",
+  "রাজশাহীতে ভেজালের ভিড়ে খাঁটি গুড় তৈরির লড়াই"
  ],
  "seeded": [
   "banglanews24",
