@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/lwmnjDHfXM9U5noW/",
   "https://dailysangram.com/bangladesh/country-news/ppnsCirSHftzaaYj/",
   "https://www.mzamin.com/article/70188",
   "https://dailysangram.com/bangladesh/country-news/Qq0iZ56uQhLdyKlD/",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/country-news/WnLhD4nxMaJ05lMw/",
   "https://www.mzamin.com/article/74715",
   "https://dailysangram.com/bangladesh/country-news/XGNDbaUX4wg8b3an/",
-  "https://dailysangram.com/bangladesh/country-news/Ib09emi1yPge2pAK/"
+  "https://dailysangram.com/bangladesh/country-news/Ib09emi1yPge2pAK/",
+  "https://dailysangram.com/bangladesh/country-news/JZOjugXvsFjUpOMO/"
  ],
  "posts": [
   {
@@ -7293,10 +7293,13 @@
   {
    "url": "https://www.mzamin.com/article/74715",
    "time": "2026-12-28T12:50:47.567500+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/JZOjugXvsFjUpOMO/",
+   "time": "2026-12-28T13:00:56.776349+00:00"
   }
  ],
  "titles": [
-  "পশ্চিমবঙ্গে দুই আওয়ামী লীগ কর্মীকে গণধোলাই",
   "নৈরাজ্যকর পরিস্থিতি শক্ত হাতে দমনের নির্দেশনা দেয়া হয়েছে: স্বরাষ্ট্রমন্ত্রী - MZamin",
   "ব্যাটারি চালিত অটো রিকশার ভাড়া নির্ধারণে কেউ বেজার কেউ খুশি",
   "স্বপ্ন পূরণের অপেক্ষায় বাউফলসহ দক্ষিণাঞ্চলের মানুষ",
@@ -7595,7 +7598,8 @@
   "চিলমারীতে ৫০ কেজির বাঘাইড় ৭৫ হাজারে বিক্রি",
   "প্রতিদ্বন্দ্বী চেয়ারম্যান পদপ্রার্থীকে প্রাণনাশের হুমকির অভিযোগ বিএনপি নেতার বিরুদ্ধে",
   "শেষ হলো রিহ্যাব ফেয়ার, ক্রেতাদের আগ্রহে নতুন আশার আলো - MZamin",
-  "কনটেন্ট নির্বাচনে জুরি বোর্ডের নেতৃত্বে অমিতাভ রেজা চৌধুরী, সময় বাড়ল ১০ জানুয়ারি পর্যন্ত - MZamin"
+  "কনটেন্ট নির্বাচনে জুরি বোর্ডের নেতৃত্বে অমিতাভ রেজা চৌধুরী, সময় বাড়ল ১০ জানুয়ারি পর্যন্ত - MZamin",
+  "সীমান্তে নিরাপত্তা জোরদারে মাদরা বিজিবি ক্যাম্প পরিদর্শন করলেন এমপি ইজ্জত উল্লাহ"
  ],
  "seeded": [
   "dailysangram",
