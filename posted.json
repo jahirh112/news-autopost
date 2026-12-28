@@ -3637,7 +3637,12 @@
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WV2pOblpyNjJWaVFZS29MVFZkTWJvMm5YQWxVS0tSdlRueDY4NUlTLTJMaU15NjVJVm42ejlXOVQwa0tMZUhySkVrYW5lMzJCaUE0VmNNVQ",
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XanZlZTJpVGEzOHdKajU5N21vTm1sVEtRQXlqdGRvZUJYVDFSVTFRQ0lZNVVQcUg0bWpFUjFldllpbno2OTNQY3o4N21BY3pvYzBuUWNPQm0xQXQxdlE",
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lR3IxU2VrVzNNekh5S01oLUhOVmdxcGJwY0VjS1B6Ql8yTFJMNjhGY1A5UkY1eEN3bEdSejZQOE8zMFE5UDFKVTFXVy0tYVJQZk1ZOGdMcDd1U25UQ0E",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IcFNFZUNyYnAtcHM3bkl2Qkdkc3FZdnJEd2RXMnV6RGIyUXN4WXpNdDhldXF1MzQtSmpYdFkzOW4tVmhCSXZGUkprX3VxY0RvMi1QcjVuYlJQUTI1RjZ2anY1b3FUUUZFVHRIMmV5TEQ3ZENS"
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IcFNFZUNyYnAtcHM3bkl2Qkdkc3FZdnJEd2RXMnV6RGIyUXN4WXpNdDhldXF1MzQtSmpYdFkzOW4tVmhCSXZGUkprX3VxY0RvMi1QcjVuYlJQUTI1RjZ2anY1b3FUUUZFVHRIMmV5TEQ3ZENS",
+  "https://www.dhakapost.com/country/508781",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE5RY2R5RnNNUjF6dkJYRVl0UmhOcGFTakJyMGpHZ0w1YUV5QUpyTDhmWUhWZzRUVVB3S2M4bzMyX0FmVG5MbXJ2NFVJbTNqb3hCdGZ5MVhoYnhBRHBYRWFKdDZtZXBfTW1XNFptYUExOGFWQQ",
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qb00xdFg4cFVkTElBWWVUTUhXR0x1X2dPWkJJRmJKQ3JZdzVBODlDd21pVmRjODJrTzAwM1Q2TE5LcElHTURiUFpsWldrWTVsZUtLX0Z6MA",
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NSVo5VkZiUmV4OWVfSzB5ZUtUTENwWS1YdXBBeGRGZ001Zk1BYXZaNjFRTEVoeXZYRTJiMko5RktsMkVuZk9pdjh6RWpfZkw1T0Y5eC1JWQ",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jYlJ0bEJkQVFnMjZjdGJuekRQbjRFckpuanBRME51anE2SXdlaHh4OVR4alBoV3NvVzREN0pPQ2ZXRWVVNWZTRDVGN0g0dDA1UDVfZEhLRmQ"
  ],
  "posts": [
   {
@@ -8139,10 +8144,14 @@
    "url": "https://www.ntvbd.com/bangladesh/news-1859117",
    "source": "ntvbd",
    "time": "2026-12-28T22:50:48.321723+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/508781",
+   "source": "dhakapost",
+   "time": "2026-12-28T23:11:02.833767+00:00"
   }
  ],
  "titles": [
-  "১০ দফা দাবিতে প্রধানমন্ত্রীর কাছে খুলনা মহানগরী জামায়াতে স্মারকলিপি",
   "মুকসুদপুরে সড়ক অবরোধ, দূরপাল্লার বাস বন্ধ - MZamin",
   "মধ্যরাতে হাসনাত আব্দুল্লাহর ‘খেলা শেষ’ স্ট্যাটাস, মাহফুজের ‘ঢাকা পরিকল্পনা’ নিয়ে সতর্কবার্তা - MZamin",
   "জামালগঞ্জে দু‘পক্ষের সংঘর্ষে নিহত ২, আহত অর্ধশতাধিক - MZamin",
@@ -8441,7 +8450,8 @@
   "চাঁপাইনবাবগঞ্জে বুলডোজার দিয়ে আ. লীগ অফিস ও সাবেক এমপির বাড়ি ভাঙচুর",
   "মাশরাফির বাবাও গ্রেফতার",
   "পিরোজপুরে ছাত্রদলের ১০ নেতাকর্মীর বহিষ্কারাদেশ প্রত্যাহার",
-  "হাসিনার অবৈধভাবে বাংলাদেশে প্রবেশের চেষ্টায় সহায়তার তীব্র নিন্দা সর্বদলীয় বৈঠকে"
+  "হাসিনার অবৈধভাবে বাংলাদেশে প্রবেশের চেষ্টায় সহায়তার তীব্র নিন্দা সর্বদলীয় বৈঠকে",
+  "‘ছেলেকে কার কাছে রেখে গেলে’, বাবলার মরদেহের পাশে স্ত্রীর আহাজারি"
  ],
  "seeded": [
   "banglanews24",
