@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70124",
-  "https://dailysangram.com/international/dsGAXVMe1X1K/",
-  "https://dailysangram.com/bangladesh/country-news/rK5A5scMh3vW/",
-  "https://www.mzamin.com/article/70126",
   "https://www.mzamin.com/article/70128",
   "https://www.mzamin.com/article/70127",
   "https://www.mzamin.com/article/70130",
@@ -2999,25 +2995,13 @@
   "https://www.mzamin.com/article/74657",
   "https://www.mzamin.com/article/74660",
   "https://www.mzamin.com/article/74659",
-  "https://www.mzamin.com/article/74658"
+  "https://www.mzamin.com/article/74658",
+  "https://dailysangram.com/bangladesh/national/Wc6VAn5sUvXT/",
+  "https://www.mzamin.com/article/74661",
+  "https://dailysangram.com/bangladesh/country-news/P3IbNHVibQE9/",
+  "https://www.mzamin.com/article/74662"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/banking-insurance/itBZbIArpNly/",
-   "time": "2026-12-21T05:00:59.475406+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/banking-insurance/N4Mg0OIjRnMs/",
-   "time": "2026-12-21T05:01:14.074033+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72377",
-   "time": "2026-12-21T05:01:25.827208+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72378",
-   "time": "2026-12-21T05:10:49.626939+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/o1iWHwJm9sbY/",
    "time": "2026-12-21T05:20:44.876810+00:00"
@@ -7289,12 +7273,21 @@
   {
    "url": "https://www.mzamin.com/article/74659",
    "time": "2026-12-28T04:51:28.650311+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/Wc6VAn5sUvXT/",
+   "time": "2026-12-28T05:10:46.390392+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74661",
+   "time": "2026-12-28T05:10:56.685987+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/P3IbNHVibQE9/",
+   "time": "2026-12-28T05:11:06.577452+00:00"
   }
  ],
  "titles": [
-  "ভেড়ামারায় ভয়াবহ অগ্নিকান্ডে ৮ দোকান পুড়ে ছাই - MZamin",
-  "ইসলামাবাদে আল জাজিরার ব্যুরো বন্ধের সিদ্ধান্ত, নিন্দা - MZamin",
-  "কুষ্টিয়ায় বাসের ধাক্কা, শিশুসহ নিহত ৪ - MZamin",
   "খোকসায় বাসচাপায় শিশুসহ নিহত ৫, আহত অন্তত ১০",
   "বড়দিনে ব্রাজিলে বৃদ্ধাশ্রমে ভয়াবহ অগ্নিকাণ্ডে নিহত ১৩",
   "তায়েজে নিরাপদ মানবিক করিডর খুলতে হুতিদের ওপর আন্তর্জাতিক চাপের আহ্বান - MZamin",
@@ -7591,7 +7584,10 @@
   "যশোর শহরে মোড়ে মোড়ে সেনাবাহিনী",
   "বেনাপোলে মোড়ে মোড়ে তল্লাশি চৌকি - MZamin",
   "পাকিস্তানে ৫.৬ মাত্রার ভূমিকম্প, কেঁপে উঠল পেশোয়ারসহ বিভিন্ন এলাকা - MZamin",
-  "প্রধানমন্ত্রীর সর্বদলীয় বৈঠকে যাচ্ছে এনসিপির  প্রতিনিধি দল - MZamin"
+  "প্রধানমন্ত্রীর সর্বদলীয় বৈঠকে যাচ্ছে এনসিপির  প্রতিনিধি দল - MZamin",
+  "সর্বদলীয় বৈঠকে যোগ দিতে যমুনায় তারেক রহমান",
+  "পেট্রাপোলে সভাস্থলের কাছে যেতে দেয়া হচ্ছে না আওয়ামী লীগের নেতাকর্মীদের - MZamin",
+  "গোপালগঞ্জে সংঘর্ষে নিহত ৩"
  ],
  "seeded": [
   "dailysangram",
