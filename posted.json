@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70168",
-  "https://www.mzamin.com/article/70167",
-  "https://www.mzamin.com/article/70169",
-  "https://dailysangram.com/international/OsUltVRwNhUMmJ01/",
   "https://www.mzamin.com/article/70172",
   "https://www.mzamin.com/article/70171",
   "https://www.mzamin.com/article/70170",
@@ -2999,29 +2995,13 @@
   "https://www.mzamin.com/article/74704",
   "https://dailysangram.com/bangladesh/court/48kkGvJeGx88uC25/",
   "https://www.mzamin.com/article/74705",
-  "https://dailysangram.com/bangladesh/national/pXICCaMyTtKS39hE/"
+  "https://dailysangram.com/bangladesh/national/pXICCaMyTtKS39hE/",
+  "https://dailysangram.com/international/2PYViTpc6wkOiCHt/",
+  "https://www.mzamin.com/article/74706",
+  "https://www.mzamin.com/article/74707",
+  "https://dailysangram.com/bangladesh/politics/rRMz5gkO658Xa6nn/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/health/5bcnIIOJy207QVcS/",
-   "time": "2026-12-21T10:50:52.981898+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72415",
-   "time": "2026-12-21T10:51:03.089331+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72418",
-   "time": "2026-12-21T11:00:54.274474+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72417",
-   "time": "2026-12-21T11:01:04.615147+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72416",
-   "time": "2026-12-21T11:01:14.165044+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72420",
    "time": "2026-12-21T11:31:34.656517+00:00"
@@ -7305,12 +7285,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/national/pXICCaMyTtKS39hE/",
    "time": "2026-12-28T10:50:47.857318+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/2PYViTpc6wkOiCHt/",
+   "time": "2026-12-28T11:00:55.489864+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74706",
+   "time": "2026-12-28T11:01:06.374954+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74707",
+   "time": "2026-12-28T11:01:16.692727+00:00"
   }
  ],
  "titles": [
-  "বাপার ২৬তম বার্ষিক সাধারণ সভা অনুষ্ঠিত - MZamin",
-  "রিহ্যাব ফেয়ারে নানা অফারের ছড়াছড়ি - MZamin",
-  "রাজনৈতিক অস্থিরতায় আদায় হচ্ছে না ক্ষুদ্র ঋণ: সিডিএফ চেয়ারম্যান - MZamin",
   "বগুড়া জেলা স্কুলের ১৯৯৬ ব্যাচের পুনর্মিলনী অনুষ্ঠিত - MZamin",
   "আশুগঞ্জকে ২-০ গোলে হারিয়ে সেমিফাইনালে নবীনগর প্রেসক্লাব - MZamin",
   "দক্ষিণ সুদানে সামরিক হেলিকপ্টার বিধ্বস্ত, ১৫ আরোহীর সবাই নিহত - MZamin",
@@ -7607,7 +7596,10 @@
   "সেঞ্চুরিয়ন টেস্টে দর্শককে ব্যাট দিয়ে আঘাত, শাস্তির মুখে মার্করাম - MZamin",
   "শেখ হাসিনার প্রত্যাবর্তনে ভারতের সহযোগিতার নিন্দা - MZamin",
   "টেকনাফে বিএনপি কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগ, পুড়ে ছাই এনসিপি নেতার বাড়ি - MZamin",
-  "সর্বদলীয় বৈঠকের যৌথ বিবৃতিতে যা যা রয়েছে"
+  "সর্বদলীয় বৈঠকের যৌথ বিবৃতিতে যা যা রয়েছে",
+  "শেখ হাসিনাকে কেন্দ্র করে নরেন্দ্র মোদি কার্যত ‘আগুন নিয়ে খেলছেন’",
+  "বিগ ব্যাশ লীগে মালিকানা বদলের পথে মোস্তাফিজের দল - MZamin",
+  "হাসিনা প্রশ্নে ড্যানিলোভিচের কোন পরামর্শ গ্রহণ করল ভারত? - MZamin"
  ],
  "seeded": [
   "dailysangram",
