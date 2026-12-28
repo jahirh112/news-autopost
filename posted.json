@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70145",
-  "https://dailysangram.com/bangladesh/crime/OioiIZAuZoHG/",
   "https://dailysangram.com/bangladesh/country-news/mI5ObPH7pb4y/",
   "https://dailysangram.com/bangladesh/country-news/mvg25gnZOehZ/",
   "https://dailysangram.com/bangladesh/country-news/sF9pDEcNeQyd/",
@@ -2999,25 +2997,11 @@
   "https://dailysangram.com/bangladesh/l7XkRzYuNHcf/",
   "https://www.mzamin.com/article/74678",
   "https://www.mzamin.com/article/74680",
-  "https://www.mzamin.com/article/74679"
+  "https://www.mzamin.com/article/74679",
+  "https://www.mzamin.com/article/74681",
+  "https://dailysangram.com/bangladesh/country-news/rMWa3ILWFW7C/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/banking-insurance/6LVwDv4CAruq/",
-   "time": "2026-12-21T07:50:42.075252+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/fN22hrQjxoRC/",
-   "time": "2026-12-21T07:51:04.340821+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/mnpnU9TR3cdA/",
-   "time": "2026-12-21T07:51:14.763509+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/EG8Jtmn9acd6/",
-   "time": "2026-12-21T07:51:24.479508+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/banking-insurance/jcah5vpTooFD/",
    "time": "2026-12-21T08:20:48.972481+00:00"
@@ -7309,10 +7293,13 @@
   {
    "url": "https://www.mzamin.com/article/74679",
    "time": "2026-12-28T07:40:54.330182+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74681",
+   "time": "2026-12-28T07:51:49.460112+00:00"
   }
  ],
  "titles": [
-  "এমপি বানিয়ে সাকিবের ক্রিকেট ক্যারিয়ার শেষ করে দেয়া হয়েছে: স্পিকার - MZamin",
   "‘ইমরান খানের বিরুদ্ধে মামলাগুলোই ভুয়া’, বললেন ওয়াসিম আকরাম - MZamin",
   "ট্রেনিং ক্যাম্পে নির্যাতনে সেনার মৃত্যু, ব্যর্থতা স্বীকার করলেন জাপানের প্রতিরক্ষামন্ত্রী - MZamin",
   "ওষুধের মান নিশ্চিতে তদারকি জোরদারের আহ্বান - MZamin",
@@ -7611,7 +7598,8 @@
   "সীমান্ত থেকে পালাচ্ছেন ক্ষমতাচ্যুত শেখ হাসিনা",
   "পেট্রাপোল থেকে দিল্লি ফিরে যাচ্ছেন হাসিনা - MZamin",
   "বাংলাদেশে ভারতীয় নাগরিকদের চলাচল সীমিত রাখার পরামর্শ দিল্লির - MZamin",
-  "সেশন চার্জের নামে পুনঃভর্তি ফি আদায় স্থগিত করলেন হাইকোর্ট - MZamin"
+  "সেশন চার্জের নামে পুনঃভর্তি ফি আদায় স্থগিত করলেন হাইকোর্ট - MZamin",
+  "কিশোরগঞ্জে আওয়ামী লীগের মিছিল থেকে গুলি, বিএনপির ১৭ জন গুলিবিদ্ধ - MZamin"
  ],
  "seeded": [
   "dailysangram",
