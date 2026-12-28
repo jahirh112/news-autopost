@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70063",
   "https://www.mzamin.com/article/69850",
   "https://www.mzamin.com/article/69844",
   "https://www.mzamin.com/article/70119",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74651",
   "https://dailysangram.com/bangladesh/national/Bspur13xZ3oOtWvw/",
   "https://www.mzamin.com/article/74653",
-  "https://www.mzamin.com/article/74652"
+  "https://www.mzamin.com/article/74652",
+  "https://www.mzamin.com/article/74654"
  ],
  "posts": [
   {
@@ -7301,10 +7301,13 @@
   {
    "url": "https://www.mzamin.com/article/74652",
    "time": "2026-12-28T04:01:06.088465+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74654",
+   "time": "2026-12-28T04:10:43.133509+00:00"
   }
  ],
  "titles": [
-  "দ্রুততম ১০০ উইকেট নিয়ে হ্যাডলিকে ছুঁলেন জেমিসন - MZamin",
   "চার দশকের মাইলফলকে এরিস্টোফার্মার বার্ষিক বিক্রয় সম্মেলন ২০২৬ অনুষ্ঠিত - MZamin",
   "সংসদের দক্ষিণ প্লাজায় আ স ম রবের জানাজা অনুষ্ঠিত - MZamin",
   "বেনাপোল চেকপোস্ট এলাকায় স্বেচ্ছাসেবক দলের বিক্ষোভ মিছিল - MZamin",
@@ -7603,7 +7606,8 @@
   "রাজবাড়ীতে বিএনপির সমাবেশে হামলা, ইউনিয়ন সভাপতি নিহত - MZamin",
   "সময় আসবে এমন ইঁদুরের গর্তও পাবা না পালানোর জন্য: নিষিদ্ধ আ’লীগকে মাওলানা সাঈদী",
   "গোলাগুলিতে ‘২ জন নিহতের’ দাবি, আওয়ামী লীগের ৫০ নেতা-কর্মী আহত - MZamin",
-  "চবিতে ছাত্রদল- নিষিদ্ধ ছাত্রলীগের সংঘর্ষ, নিহত ২ - MZamin"
+  "চবিতে ছাত্রদল- নিষিদ্ধ ছাত্রলীগের সংঘর্ষ, নিহত ২ - MZamin",
+  "হাসিনার পেট্রাপোল যাত্রা নিয়ে নানা জল্পনা - MZamin"
  ],
  "seeded": [
   "dailysangram",
