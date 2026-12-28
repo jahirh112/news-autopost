@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/EmzNLMaR3R9j/",
   "https://www.mzamin.com/article/70154",
   "https://dailysangram.com/bangladesh/country-news/Gv4e6MFHw0EC/",
   "https://dailysangram.com/bangladesh/country-news/L6VR98OQO7yU/",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74688",
   "https://www.mzamin.com/article/74690",
   "https://www.mzamin.com/article/74691",
-  "https://dailysangram.com/bangladesh/politics/eL8XoD1PzIepExtn/"
+  "https://dailysangram.com/bangladesh/politics/eL8XoD1PzIepExtn/",
+  "https://www.mzamin.com/article/74692"
  ],
  "posts": [
   {
@@ -7309,10 +7309,13 @@
   {
    "url": "https://www.mzamin.com/article/74691",
    "time": "2026-12-28T09:10:42.225710+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74692",
+   "time": "2026-12-28T09:20:34.874817+00:00"
   }
  ],
  "titles": [
-  "ঘর হারানো ৩৫ পরিবারের হাতে চাল, কম্বল তুলে দিলেন এমপি বাচ্চু",
   "জাতীয় ক্রীড়া পুরস্কার পেলেন আনসার-ভিডিপির চার সদস্য",
   "সাত বছরে ৯০টিরও বেশি দেশে বাংলাদেশের অনলাইন লার্নিং প্ল্যাটফর্ম ‘মজারু’ - MZamin",
   "পুরোনো ভুলের পুনরাবৃত্তি - MZamin",
@@ -7611,7 +7614,8 @@
   "খুলনা মহানগর বিএনপির বিক্ষোভ",
   "গাজীপুরে শেখ হাসিনার প্রতিকৃতিতে জুতা নিক্ষেপ এনসিপির",
   "টি-টোয়েন্টির ভারসাম্য নিয়ে ভোগলের প্রশ্ন - MZamin",
-  "খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষে নাগরিক স্মরণসভা শুরু - MZamin"
+  "খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষে নাগরিক স্মরণসভা শুরু - MZamin",
+  "সাত বছরেও ধোয়া হয়নি, সেই তোয়ালে নিয়েই ব্লান্ডেলের উদযাপন - MZamin"
  ],
  "seeded": [
   "dailysangram",
