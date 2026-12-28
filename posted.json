@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69837",
-  "https://www.mzamin.com/article/69836",
   "https://www.mzamin.com/article/69835",
   "https://www.mzamin.com/article/70068",
   "https://www.mzamin.com/article/70067",
@@ -2999,13 +2997,11 @@
   "https://www.mzamin.com/article/74646",
   "https://dailysangram.com/bangladesh/country-news/uwg0K3F2aOhZ/",
   "https://www.mzamin.com/article/74647",
-  "https://www.mzamin.com/article/74648"
+  "https://www.mzamin.com/article/74648",
+  "https://dailysangram.com/bangladesh/national/YhbOBLCsV60e4mso/",
+  "https://www.mzamin.com/article/74649"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72368",
-   "time": "2026-12-21T03:20:48.117455+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72370",
    "time": "2026-12-21T03:40:36.588918+00:00"
@@ -7285,11 +7281,17 @@
   {
    "url": "https://www.mzamin.com/article/74648",
    "time": "2026-12-28T03:20:39.338527+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/YhbOBLCsV60e4mso/",
+   "time": "2026-12-28T03:30:45.115138+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74649",
+   "time": "2026-12-28T03:31:39.487008+00:00"
   }
  ],
  "titles": [
-  "এশিয়ায় টানা তিন বছর খেলাপি ঋণের হারে শীর্ষে বাংলাদেশ",
-  "গোপালগঞ্জে নাশকতা করে সরকারের পতন ঘটানো যাবে না: আইনমন্ত্রী - MZamin",
   "স্ট্যানফোর্ডে বাংলাদেশি অধ্যাপকের বিনা মূল্যের এআই কোডিং অ্যাপ ‘ইউরি’ - MZamin",
   "ম্যানচেস্টার ইউনাইটেডের নজর এখন সেই মার্কিন স্ট্রাইকারে - MZamin",
   "ইউপি নির্বাচনে কুষ্টিয়ায় ১২ কারাবন্দী মনোনয়নপত্র জমা",
@@ -7587,7 +7589,9 @@
   "যশোরে সেনা মোতায়েন - MZamin",
   "একটা গুলি করলে আমরা ২০টা গুলি করব: খুলনার ডিআইজি ​",
   "কলকাতার নিউটাউন থেকে আওয়ামী লীগ নেতা-কর্মীরা রওনা দিয়েছেন পেট্রাপোলের দিকে - MZamin",
-  "ঢাকা-ময়মনসিংহ মহাসড়কের কয়েক জায়গায় আওয়ামী লীগের নেতা-কর্মীদের অবস্থান, যানবাহন ভাঙচুর - MZamin"
+  "ঢাকা-ময়মনসিংহ মহাসড়কের কয়েক জায়গায় আওয়ামী লীগের নেতা-কর্মীদের অবস্থান, যানবাহন ভাঙচুর - MZamin",
+  "প্রধানমন্ত্রীর আহ্বান আর বিরোধী দলীয় নেতার প্রস্তাবে আজ সর্বদলীয় বৈঠক",
+  "গোপালগঞ্জ ও নড়াইলের মাঝে কালনা সেতু এলাকায় গোলাগুলি, আহত ২০ - MZamin"
  ],
  "seeded": [
   "dailysangram",
