@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/R8VxBYI4YBfT/",
-  "https://dailysangram.com/bangladesh/country-news/v6G5v7p1M4Ll/",
   "https://dailysangram.com/international/EmzNLMaR3R9j/",
   "https://www.mzamin.com/article/70154",
   "https://dailysangram.com/bangladesh/country-news/Gv4e6MFHw0EC/",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/country-news/CJwyLVZxNbkK/",
   "https://www.mzamin.com/article/74689",
   "https://www.mzamin.com/article/74688",
-  "https://www.mzamin.com/article/74690"
+  "https://www.mzamin.com/article/74690",
+  "https://www.mzamin.com/article/74691",
+  "https://dailysangram.com/bangladesh/politics/eL8XoD1PzIepExtn/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72404",
-   "time": "2026-12-21T09:01:05.210825+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72405",
    "time": "2026-12-21T09:20:50.611627+00:00"
@@ -7309,10 +7305,13 @@
   {
    "url": "https://www.mzamin.com/article/74690",
    "time": "2026-12-28T09:00:56.606839+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74691",
+   "time": "2026-12-28T09:10:42.225710+00:00"
   }
  ],
  "titles": [
-  "বিশ্বকাপের আগে জানুয়ারিতে বাংলাদেশে আসছে লঙ্কান মেয়েরা - MZamin",
   "ঘর হারানো ৩৫ পরিবারের হাতে চাল, কম্বল তুলে দিলেন এমপি বাচ্চু",
   "জাতীয় ক্রীড়া পুরস্কার পেলেন আনসার-ভিডিপির চার সদস্য",
   "সাত বছরে ৯০টিরও বেশি দেশে বাংলাদেশের অনলাইন লার্নিং প্ল্যাটফর্ম ‘মজারু’ - MZamin",
@@ -7611,7 +7610,8 @@
   "শ্রীপুরে জামায়াতের হুঁশিয়ারি, ‘নাশকতাকারীদের ছাড় দেওয়া হবে না’",
   "খুলনা মহানগর বিএনপির বিক্ষোভ",
   "গাজীপুরে শেখ হাসিনার প্রতিকৃতিতে জুতা নিক্ষেপ এনসিপির",
-  "টি-টোয়েন্টির ভারসাম্য নিয়ে ভোগলের প্রশ্ন - MZamin"
+  "টি-টোয়েন্টির ভারসাম্য নিয়ে ভোগলের প্রশ্ন - MZamin",
+  "খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষে নাগরিক স্মরণসভা শুরু - MZamin"
  ],
  "seeded": [
   "dailysangram",
