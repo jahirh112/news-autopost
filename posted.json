@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/accidents/GtSd5RtcP2SkwZcc/",
-  "https://www.mzamin.com/article/70176",
   "https://www.mzamin.com/article/70173",
   "https://www.mzamin.com/article/70177",
   "https://www.mzamin.com/article/70175",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/politics/rRMz5gkO658Xa6nn/",
   "https://dailysangram.com/bangladesh/politics/UPiH7g0djpUAo3rV/",
   "https://www.mzamin.com/article/74708",
-  "https://dailysangram.com/bangladesh/education-campus/qlO7Uwr4b6GWUE3y/"
+  "https://dailysangram.com/bangladesh/education-campus/qlO7Uwr4b6GWUE3y/",
+  "https://www.mzamin.com/article/74710",
+  "https://www.mzamin.com/article/74709"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72421",
-   "time": "2026-12-21T11:40:42.489441+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72422",
    "time": "2026-12-21T12:00:55.729779+00:00"
@@ -7293,11 +7289,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/qlO7Uwr4b6GWUE3y/",
    "time": "2026-12-28T11:30:51.338609+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74710",
+   "time": "2026-12-28T11:50:45.830116+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74709",
+   "time": "2026-12-28T11:50:55.982231+00:00"
   }
  ],
  "titles": [
-  "আশুগঞ্জকে ২-০ গোলে হারিয়ে সেমিফাইনালে নবীনগর প্রেসক্লাব - MZamin",
-  "দক্ষিণ সুদানে সামরিক হেলিকপ্টার বিধ্বস্ত, ১৫ আরোহীর সবাই নিহত - MZamin",
   "বড়দিনের যুদ্ধবিরতি শেষ হতেই কিয়েভে রুশ ক্ষেপণাস্ত্র হামলা, নিহত ১ - MZamin",
   "আইপিওর ৫০ শতাংশ দিয়ে ঋণ পরিশোধের সুযোগ, খেলাপি ঋণে নিষেধাজ্ঞা - MZamin",
   "বিএবির নতুন চেয়ারম্যান ইউসিবির শরিফ জহির - MZamin",
@@ -7595,7 +7597,9 @@
   "শেখ হাসিনাকে কেন্দ্র করে নরেন্দ্র মোদি কার্যত ‘আগুন নিয়ে খেলছেন’",
   "বিগ ব্যাশ লীগে মালিকানা বদলের পথে মোস্তাফিজের দল - MZamin",
   "হাসিনা প্রশ্নে ড্যানিলোভিচের কোন পরামর্শ গ্রহণ করল ভারত? - MZamin",
-  "কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহারের ক্ষেত্রে শিক্ষার্থীদের সতর্ক হওয়ার আহ্বান শিক্ষা মন্ত্রীর"
+  "কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহারের ক্ষেত্রে শিক্ষার্থীদের সতর্ক হওয়ার আহ্বান শিক্ষা মন্ত্রীর",
+  "সিজেএফবি অ্যাওয়ার্ড পেলেন মাহবুবুল খালিদ - MZamin",
+  "পদ্মা ও যমুনা সেতুর নিরাপত্তায় সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা প্রদান - MZamin"
  ],
  "seeded": [
   "dailysangram",
