@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/mI5ObPH7pb4y/",
   "https://dailysangram.com/bangladesh/country-news/mvg25gnZOehZ/",
   "https://dailysangram.com/bangladesh/country-news/sF9pDEcNeQyd/",
   "https://www.mzamin.com/article/70146",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74680",
   "https://www.mzamin.com/article/74679",
   "https://www.mzamin.com/article/74681",
-  "https://dailysangram.com/bangladesh/country-news/rMWa3ILWFW7C/"
+  "https://dailysangram.com/bangladesh/country-news/rMWa3ILWFW7C/",
+  "https://dailysangram.com/bangladesh/LgUvGu9fS52N/"
  ],
  "posts": [
   {
@@ -7297,10 +7297,13 @@
   {
    "url": "https://www.mzamin.com/article/74681",
    "time": "2026-12-28T07:51:49.460112+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/LgUvGu9fS52N/",
+   "time": "2026-12-28T08:00:46.958209+00:00"
   }
  ],
  "titles": [
-  "‘ইমরান খানের বিরুদ্ধে মামলাগুলোই ভুয়া’, বললেন ওয়াসিম আকরাম - MZamin",
   "ট্রেনিং ক্যাম্পে নির্যাতনে সেনার মৃত্যু, ব্যর্থতা স্বীকার করলেন জাপানের প্রতিরক্ষামন্ত্রী - MZamin",
   "ওষুধের মান নিশ্চিতে তদারকি জোরদারের আহ্বান - MZamin",
   "শিক্ষকদের ন্যায্য দাবি পূরণে সরকার আন্তরিক: রিজভী - MZamin",
@@ -7599,7 +7602,8 @@
   "পেট্রাপোল থেকে দিল্লি ফিরে যাচ্ছেন হাসিনা - MZamin",
   "বাংলাদেশে ভারতীয় নাগরিকদের চলাচল সীমিত রাখার পরামর্শ দিল্লির - MZamin",
   "সেশন চার্জের নামে পুনঃভর্তি ফি আদায় স্থগিত করলেন হাইকোর্ট - MZamin",
-  "কিশোরগঞ্জে আওয়ামী লীগের মিছিল থেকে গুলি, বিএনপির ১৭ জন গুলিবিদ্ধ - MZamin"
+  "কিশোরগঞ্জে আওয়ামী লীগের মিছিল থেকে গুলি, বিএনপির ১৭ জন গুলিবিদ্ধ - MZamin",
+  "হাসিনা জাতে মাতাল তালে ঠিক, সবাইরে ফালাইয়া দিল্লী চলে যাইতেছে"
  ],
  "seeded": [
   "dailysangram",
