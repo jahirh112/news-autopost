@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/dc3Aqc3mratB/",
-  "https://dailysangram.com/bangladesh/court/Hi17EOf8yvzI/",
   "https://www.mzamin.com/article/70145",
   "https://dailysangram.com/bangladesh/crime/OioiIZAuZoHG/",
   "https://dailysangram.com/bangladesh/country-news/mI5ObPH7pb4y/",
@@ -2999,7 +2997,9 @@
   "https://www.mzamin.com/article/74677",
   "https://dailysangram.com/bangladesh/national/Bn7ZxhtedXsuz4nO/",
   "https://dailysangram.com/bangladesh/l7XkRzYuNHcf/",
-  "https://www.mzamin.com/article/74678"
+  "https://www.mzamin.com/article/74678",
+  "https://www.mzamin.com/article/74680",
+  "https://www.mzamin.com/article/74679"
  ],
  "posts": [
   {
@@ -7301,11 +7301,17 @@
   {
    "url": "https://www.mzamin.com/article/74678",
    "time": "2026-12-28T07:30:58.732242+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74680",
+   "time": "2026-12-28T07:40:44.766822+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74679",
+   "time": "2026-12-28T07:40:54.330182+00:00"
   }
  ],
  "titles": [
-  "প্রায় পরিত্যক্ত অবস্থা থেকে থার্ড টার্মিনাল উদ্বোধন করা হয়েছে-বিমান মন্ত্রী - MZamin",
-  "সড়কের গাছ কেটে নৈরাজ্যকারীদের বিরুদ্ধে আইনগত ব্যবস্থা প্রক্রিয়াধীন: প্রতিমন্ত্রী শেখ ফরিদুল ইসলাম",
   "এমপি বানিয়ে সাকিবের ক্রিকেট ক্যারিয়ার শেষ করে দেয়া হয়েছে: স্পিকার - MZamin",
   "‘ইমরান খানের বিরুদ্ধে মামলাগুলোই ভুয়া’, বললেন ওয়াসিম আকরাম - MZamin",
   "ট্রেনিং ক্যাম্পে নির্যাতনে সেনার মৃত্যু, ব্যর্থতা স্বীকার করলেন জাপানের প্রতিরক্ষামন্ত্রী - MZamin",
@@ -7603,7 +7609,9 @@
   "পলাতক সাবেক মন্ত্রী-সংসদ সদস্যরা নির্লজ্জের মতো দেশ দখলের আহ্বান জানাচ্ছে - MZamin",
   "বিপদে পড়লেই ঐক্যের ডাক, কিন্তু সরকার ঐক্য ও জুলাই কোনোটাই ধারণ করে না: নাবিলা ইদ্রিস",
   "সীমান্ত থেকে পালাচ্ছেন ক্ষমতাচ্যুত শেখ হাসিনা",
-  "পেট্রাপোল থেকে দিল্লি ফিরে যাচ্ছেন হাসিনা - MZamin"
+  "পেট্রাপোল থেকে দিল্লি ফিরে যাচ্ছেন হাসিনা - MZamin",
+  "বাংলাদেশে ভারতীয় নাগরিকদের চলাচল সীমিত রাখার পরামর্শ দিল্লির - MZamin",
+  "সেশন চার্জের নামে পুনঃভর্তি ফি আদায় স্থগিত করলেন হাইকোর্ট - MZamin"
  ],
  "seeded": [
   "dailysangram",
