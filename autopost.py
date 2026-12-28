@@ -145,20 +145,6 @@ SOURCES = [
         "google_news_domain": "samakal.com",
     },
     {
-        "id": "dailynayadiganta",
-        "name": "দৈনিক নয়া দিগন্ত",
-        "type": "rss",
-        "feeds": [
-            "https://dailynayadiganta.com/rss.xml",
-            "https://www.dailynayadiganta.com/rss.xml",
-        ],
-        "skip_paths": [
-            "/politics/",
-        ],
-        "title_strip_re": "\\s*[|\\-]\\s*(?:দৈনিক\\s*)?নয়া\\s*দিগন্ত\\s*$",
-        "google_news_domain": "dailynayadiganta.com",
-    },
-    {
         "id": "dailystar_bn",
         "name": "দ্য ডেইলি স্টার বাংলা",
         "type": "rss",
