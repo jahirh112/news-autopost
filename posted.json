@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/Qq0iZ56uQhLdyKlD/",
-  "https://dailysangram.com/bangladesh/country-news/R5RXNjJpYlnP8El4/",
-  "https://www.mzamin.com/article/70187",
-  "https://dailysangram.com/bangladesh/country-news/UVNAB1D1nSKH6iic/",
-  "https://dailysangram.com/bangladesh/national/7wfBM6YMPFePsFJX/",
   "https://www.mzamin.com/article/70189",
   "https://dailysangram.com/bangladesh/capital/mX1Vd0p6sP9vKMdw/",
   "https://dailysangram.com/bangladesh/capital/FNPe7U5q4TF58LYS/",
@@ -2999,7 +2994,12 @@
   "https://dailysangram.com/bangladesh/country-news/Ib09emi1yPge2pAK/",
   "https://dailysangram.com/bangladesh/country-news/JZOjugXvsFjUpOMO/",
   "https://www.mzamin.com/article/74716",
-  "https://dailysangram.com/bangladesh/politics/mU8ZgS5Q35aX0fuZ/"
+  "https://dailysangram.com/bangladesh/politics/mU8ZgS5Q35aX0fuZ/",
+  "https://www.mzamin.com/article/74721",
+  "https://www.mzamin.com/article/74720",
+  "https://www.mzamin.com/article/74719",
+  "https://www.mzamin.com/article/74717",
+  "https://www.mzamin.com/article/74718"
  ],
  "posts": [
   {
@@ -7297,13 +7297,25 @@
   {
    "url": "https://www.mzamin.com/article/74716",
    "time": "2026-12-28T13:10:45.213281+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74721",
+   "time": "2026-12-28T13:20:37.031123+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74720",
+   "time": "2026-12-28T13:20:58.945151+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74719",
+   "time": "2026-12-28T13:21:07.243484+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74717",
+   "time": "2026-12-28T13:21:17.052899+00:00"
   }
  ],
  "titles": [
-  "ব্যাটারি চালিত অটো রিকশার ভাড়া নির্ধারণে কেউ বেজার কেউ খুশি",
-  "স্বপ্ন পূরণের অপেক্ষায় বাউফলসহ দক্ষিণাঞ্চলের মানুষ",
-  "শূরা সদস্যদের তাকওয়ার জ্ঞান ও প্রজ্ঞায় উৎকর্ষ  সাধন করতে হবে   --মুজিবুর রহমান এমপি",
-  "চাঁপাইনবাবগঞ্জে পুলিশের সঙ্গে আওয়ামী লীগ নেতাকর্মীদের সংঘর্ষে আহত ৭ পুলিশ - MZamin",
   "খুলনায় বাস চলাচল বন্ধ ভোগান্তিতে যাত্রীরা - MZamin",
   "জীবনের সেরা প্রাপ্তি কারও কাছে অনুপ্রেরণা - MZamin",
   "স্বর্ণের কারখানা লুট, কর্মচারীকে গ্রেপ্তারে মিললো ১০৩ ভরি স্বর্ণ, ৮৫ ভরি রুপা - MZamin",
@@ -7599,7 +7611,11 @@
   "শেষ হলো রিহ্যাব ফেয়ার, ক্রেতাদের আগ্রহে নতুন আশার আলো - MZamin",
   "কনটেন্ট নির্বাচনে জুরি বোর্ডের নেতৃত্বে অমিতাভ রেজা চৌধুরী, সময় বাড়ল ১০ জানুয়ারি পর্যন্ত - MZamin",
   "সীমান্তে নিরাপত্তা জোরদারে মাদরা বিজিবি ক্যাম্প পরিদর্শন করলেন এমপি ইজ্জত উল্লাহ",
-  "প্রধানমন্ত্রীর সঙ্গে দক্ষিণ এশিয়ার ৫ দেশের মন্ত্রীদের পৃথক সাক্ষাৎ - MZamin"
+  "প্রধানমন্ত্রীর সঙ্গে দক্ষিণ এশিয়ার ৫ দেশের মন্ত্রীদের পৃথক সাক্ষাৎ - MZamin",
+  "মামলা ছাড়াই খেলাপি ঋণ অবলোপনের সুযোগ দিলো বাংলাদেশ ব্যাংক - MZamin",
+  "পুঁজিবাজারে বাজারে আসছে দুই কোম্পানি - MZamin",
+  "রমজানে নিত্যপণ্যের পর্যাপ্ত মজুত রয়েছে, দাম সহনীয় রাখতে সমন্বিত উদ্যোগ নেয়া হবে: বাণিজ্যমন্ত্রী - MZamin",
+  "সপ্তাহে ডিম দুই দিন, দুধ-ফল এক দিন, মাছ-মাংস নেই বললেই চলে: জরিপ - MZamin"
  ],
  "seeded": [
   "dailysangram",
