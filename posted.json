@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/mvg25gnZOehZ/",
-  "https://dailysangram.com/bangladesh/country-news/sF9pDEcNeQyd/",
-  "https://www.mzamin.com/article/70146",
-  "https://www.mzamin.com/article/70148",
   "https://dailysangram.com/bangladesh/country-news/gHcUURN9PCEs/",
   "https://www.mzamin.com/article/70147",
   "https://www.mzamin.com/article/70150",
@@ -2999,7 +2995,11 @@
   "https://www.mzamin.com/article/74679",
   "https://www.mzamin.com/article/74681",
   "https://dailysangram.com/bangladesh/country-news/rMWa3ILWFW7C/",
-  "https://dailysangram.com/bangladesh/LgUvGu9fS52N/"
+  "https://dailysangram.com/bangladesh/LgUvGu9fS52N/",
+  "https://www.mzamin.com/article/74683",
+  "https://www.mzamin.com/article/74685",
+  "https://www.mzamin.com/article/74682",
+  "https://www.mzamin.com/article/74684"
  ],
  "posts": [
   {
@@ -7301,12 +7301,21 @@
   {
    "url": "https://dailysangram.com/bangladesh/LgUvGu9fS52N/",
    "time": "2026-12-28T08:00:46.958209+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74683",
+   "time": "2026-12-28T08:10:44.626772+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74685",
+   "time": "2026-12-28T08:10:56.224065+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74682",
+   "time": "2026-12-28T08:11:07.606418+00:00"
   }
  ],
  "titles": [
-  "ট্রেনিং ক্যাম্পে নির্যাতনে সেনার মৃত্যু, ব্যর্থতা স্বীকার করলেন জাপানের প্রতিরক্ষামন্ত্রী - MZamin",
-  "ওষুধের মান নিশ্চিতে তদারকি জোরদারের আহ্বান - MZamin",
-  "শিক্ষকদের ন্যায্য দাবি পূরণে সরকার আন্তরিক: রিজভী - MZamin",
   "ন্যায্য দাবিতে আর রাজপথে নামতে হবে না: শিক্ষামন্ত্রী",
   "রোভার স্কাউটদের সৎ নাগরিক হিসেবে গড়ে ওঠার আহ্বান প্রেসিডেন্টের - MZamin",
   "তুরস্ক থেকে রুশ এস-৪০০ কেনার পরিকল্পনা অস্বীকার ইন্দোনেশিয়ার - MZamin",
@@ -7603,7 +7612,10 @@
   "বাংলাদেশে ভারতীয় নাগরিকদের চলাচল সীমিত রাখার পরামর্শ দিল্লির - MZamin",
   "সেশন চার্জের নামে পুনঃভর্তি ফি আদায় স্থগিত করলেন হাইকোর্ট - MZamin",
   "কিশোরগঞ্জে আওয়ামী লীগের মিছিল থেকে গুলি, বিএনপির ১৭ জন গুলিবিদ্ধ - MZamin",
-  "হাসিনা জাতে মাতাল তালে ঠিক, সবাইরে ফালাইয়া দিল্লী চলে যাইতেছে"
+  "হাসিনা জাতে মাতাল তালে ঠিক, সবাইরে ফালাইয়া দিল্লী চলে যাইতেছে",
+  "রাশফোর্ড-ফার্নান্দেজের ইতিহাস, জয়ে স্বস্তি ইউনাইটেডের - MZamin",
+  "বাংলাদেশের মানচিত্র ও অখণ্ডতা নিয়ে চক্রান্তে লিপ্ত হয়েছে একটি প্রতিবেশী রাষ্ট্র - MZamin",
+  "জুলাই প্রশ্নে সব দল এক - MZamin"
  ],
  "seeded": [
   "dailysangram",
