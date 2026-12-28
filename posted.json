@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70127",
-  "https://www.mzamin.com/article/70130",
-  "https://www.mzamin.com/article/70129",
-  "https://www.mzamin.com/article/70132",
   "https://www.mzamin.com/article/70131",
   "https://www.mzamin.com/article/70133",
   "https://www.mzamin.com/article/70135",
@@ -2999,25 +2995,13 @@
   "https://www.mzamin.com/article/74661",
   "https://dailysangram.com/bangladesh/country-news/P3IbNHVibQE9/",
   "https://www.mzamin.com/article/74662",
-  "https://dailysangram.com/bangladesh/UQ7Cxn46adUR/"
+  "https://dailysangram.com/bangladesh/UQ7Cxn46adUR/",
+  "https://dailysangram.com/bangladesh/national/bnRvmz7jMRPu/",
+  "https://www.mzamin.com/article/74664",
+  "https://dailysangram.com/bangladesh/national/kOZmjmhguHB6/",
+  "https://www.mzamin.com/article/74663"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/international/KKek7BHv5Lgg/",
-   "time": "2026-12-21T05:20:54.916592+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/n68jWyJjG6T8/",
-   "time": "2026-12-21T05:21:10.526472+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72379",
-   "time": "2026-12-21T05:21:56.246160+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72380",
-   "time": "2026-12-21T05:31:25.064068+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72381",
    "time": "2026-12-21T05:40:41.612535+00:00"
@@ -7285,11 +7269,17 @@
   {
    "url": "https://dailysangram.com/bangladesh/UQ7Cxn46adUR/",
    "time": "2026-12-28T05:20:41.581798+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/bnRvmz7jMRPu/",
+   "time": "2026-12-28T05:31:43.599734+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74664",
+   "time": "2026-12-28T05:31:52.192004+00:00"
   }
  ],
  "titles": [
-  "বড়দিনে ব্রাজিলে বৃদ্ধাশ্রমে ভয়াবহ অগ্নিকাণ্ডে নিহত ১৩",
-  "তায়েজে নিরাপদ মানবিক করিডর খুলতে হুতিদের ওপর আন্তর্জাতিক চাপের আহ্বান - MZamin",
   "পতিত ফ্যাসিস্টদের সকল নাশকতা মোকাবেলার ক্ষমতা আমাদের রয়েছে: বাণিজ্যমন্ত্রী - MZamin",
   "শাহজালাল বিমানবন্দরে দর্শনার্থী পাস বন্ধ",
   "গাজীপুরে হামলা চালিয়ে মারধর-ভাঙচুরের অভিযোগ, নিরাপত্তার দাবি - MZamin",
@@ -7587,7 +7577,9 @@
   "সর্বদলীয় বৈঠকে যোগ দিতে যমুনায় তারেক রহমান",
   "পেট্রাপোলে সভাস্থলের কাছে যেতে দেয়া হচ্ছে না আওয়ামী লীগের নেতাকর্মীদের - MZamin",
   "গোপালগঞ্জে সংঘর্ষে নিহত ৩",
-  "বেনাপোল সীমান্তে ১৩ প্লাটুন আনসার মোতায়েন"
+  "বেনাপোল সীমান্তে ১৩ প্লাটুন আনসার মোতায়েন",
+  "বিজিবির নাম ও পোশাকে আসছে পরিবর্তন, বদলে হচ্ছে আগের নামে বিডিআর",
+  "হাসিনা অথবা বাংলাদেশ, সিদ্ধান্ত ভারতের: ড্যানিলোভিচ - MZamin"
  ],
  "seeded": [
   "dailysangram",
