@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69852",
   "https://www.mzamin.com/article/69849",
   "https://www.mzamin.com/article/69848",
   "https://www.mzamin.com/article/69845",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74643",
   "https://www.mzamin.com/article/74644",
   "https://dailysangram.com/bangladesh/immigrants/QoFpyH2fdcfD/",
-  "https://www.mzamin.com/article/74645"
+  "https://www.mzamin.com/article/74645",
+  "https://www.mzamin.com/article/74646"
  ],
  "posts": [
   {
@@ -7285,10 +7285,13 @@
   {
    "url": "https://www.mzamin.com/article/74645",
    "time": "2026-12-28T02:40:41.106781+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74646",
+   "time": "2026-12-28T02:50:50.877474+00:00"
   }
  ],
  "titles": [
-  "একটি পতাকা, একটি ইতিহাস—আ স ম আবদুর রবের বিদায় - MZamin",
   "ভাঙ্গায় টোলপ্লাজা ও পুলিশ বক্সে আগুন - MZamin",
   "কঠোরভাবে দুষ্টের দমন ও সর্বশক্তি দিয়ে শিষ্টের পালন সরকার ও রাষ্ট্রের সাংবিধানিক দায়িত্ব - MZamin",
   "ভাঙ্গায় দেশীয় অস্ত্র ও ককটেল নিয়ে কার্যক্রম নিষিদ্ধ আ.লীগের অবস্থান, বিজিবির ওপর হামলা",
@@ -7587,7 +7590,8 @@
   "যশোরে মধ্যরাতেও গোলাগুলি ও বোমা বিস্ফোরণ, গুলিবিদ্ধ একাধিক",
   "বাংলাদেশ-ভারতের কোটি কোটি মানুষের চোখ এখন পেট্রাপোল সীমান্তে! - MZamin",
   "স্থায়ী অ্যালামনাই অ্যাসোসিয়েশনের প্রত্যয়",
-  "বেনাপোল বন্দর এলাকায় ককটেল বিস্ফোরণ - MZamin"
+  "বেনাপোল বন্দর এলাকায় ককটেল বিস্ফোরণ - MZamin",
+  "যশোরে সেনা মোতায়েন - MZamin"
  ],
  "seeded": [
   "dailysangram",
