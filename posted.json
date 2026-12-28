@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70174",
-  "https://dailysangram.com/bangladesh/capital/4G9W9YZustNVWVsf/",
   "https://www.mzamin.com/article/70182",
   "https://www.mzamin.com/article/70183",
   "https://www.mzamin.com/article/70181",
@@ -2999,21 +2997,11 @@
   "https://www.mzamin.com/article/74709",
   "https://dailysangram.com/bangladesh/capital/jyyDgIVGTiSAFe3J/",
   "https://dailysangram.com/bangladesh/education-campus/NrXXCWq6H0TzCLpH/",
-  "https://www.mzamin.com/article/74711"
+  "https://www.mzamin.com/article/74711",
+  "https://www.mzamin.com/article/74712",
+  "https://dailysangram.com/bangladesh/politics/ep2hBnc4521miihK/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72423",
-   "time": "2026-12-21T12:10:55.959976+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72424",
-   "time": "2026-12-21T12:11:07.970383+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72426",
-   "time": "2026-12-21T12:20:45.807414+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/CZXQa3qnLK4RbkwI/",
    "time": "2026-12-21T12:31:34.417998+00:00"
@@ -7301,10 +7289,13 @@
   {
    "url": "https://www.mzamin.com/article/74711",
    "time": "2026-12-28T12:10:49.334716+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74712",
+   "time": "2026-12-28T12:20:45.281337+00:00"
   }
  ],
  "titles": [
-  "৩১ ক্রীড়া ব্যক্তিত্বকে সম্মাননা দিলেন প্রধানমন্ত্রী",
   "দেশে এক কোটি শিশু পর্যাপ্ত পুষ্টিকর খাবারের অভাবে ভুগছে",
   "সীমান্তজুড়ে বিশেষ সতর্কতা",
   "রাষ্ট্রীয় মর্যাদায় আ স ম আবদুর রবকে শেষ শ্রদ্ধা",
@@ -7603,7 +7594,8 @@
   "পদ্মা ও যমুনা সেতুর নিরাপত্তায় সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা প্রদান - MZamin",
   "খাদ্যপ্যাকেটে বাধ্যতামূলক সতর্কবার্তা চালুর তাগিদ",
   "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে ভর্তি মেলা শুরু",
-  "হৃদরোগ চিকিৎসায় ২০২৬: নতুন আশার আলো, বাংলাদেশের সম্ভাবনা ও আগামীর পথ - MZamin"
+  "হৃদরোগ চিকিৎসায় ২০২৬: নতুন আশার আলো, বাংলাদেশের সম্ভাবনা ও আগামীর পথ - MZamin",
+  "হস্তক্ষেপমুক্ত এফওপিএল চালুর তাগিদ - MZamin"
  ],
  "seeded": [
   "dailysangram",
