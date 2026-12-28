@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70163",
   "https://www.mzamin.com/article/70166",
   "https://www.mzamin.com/article/70165",
   "https://www.mzamin.com/article/70164",
@@ -2999,13 +2998,10 @@
   "https://dailysangram.com/bangladesh/country-news/ovT57aQFjiUJJ8xR/",
   "https://www.mzamin.com/article/74701",
   "https://www.mzamin.com/article/74702",
-  "https://www.mzamin.com/article/74703"
+  "https://www.mzamin.com/article/74703",
+  "https://www.mzamin.com/article/74704"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72413",
-   "time": "2026-12-21T10:30:47.880160+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72412",
    "time": "2026-12-21T10:31:03.123595+00:00"
@@ -7309,10 +7305,13 @@
   {
    "url": "https://www.mzamin.com/article/74702",
    "time": "2026-12-28T10:21:07.126792+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74704",
+   "time": "2026-12-28T10:30:49.995625+00:00"
   }
  ],
  "titles": [
-  "এআইয়ের কারণে বিলুপ্ত হতে পারে মানবিক বিভাগগুলো, শঙ্কা বাড়াচ্ছে চীনের ঘটনা - MZamin",
   "১৬২ দিন পর মাঠে ফিরেই আবারো চোটে পড়লেন নাহিদ রানা - MZamin",
   "বাপার ২৬তম বার্ষিক সাধারণ সভা অনুষ্ঠিত - MZamin",
   "রিহ্যাব ফেয়ারে নানা অফারের ছড়াছড়ি - MZamin",
@@ -7611,7 +7610,8 @@
   "জামায়াত অফিসে আগুন - MZamin",
   "পেট্রাপোলে ভারতীয় ইমিগ্রেশন থেকেই ফেরত গেলেন শেখ হাসিনা",
   "সেঞ্চুরিয়ন টেস্টে দর্শককে ব্যাট দিয়ে আঘাত, শাস্তির মুখে মার্করাম - MZamin",
-  "শেখ হাসিনার প্রত্যাবর্তনে ভারতের সহযোগিতার নিন্দা - MZamin"
+  "শেখ হাসিনার প্রত্যাবর্তনে ভারতের সহযোগিতার নিন্দা - MZamin",
+  "টেকনাফে বিএনপি কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগ, পুড়ে ছাই এনসিপি নেতার বাড়ি - MZamin"
  ],
  "seeded": [
   "dailysangram",
