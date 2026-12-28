@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/ha2lXG8noDZV/",
-  "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
-  "https://www.mzamin.com/article/70136",
   "https://dailysangram.com/bangladesh/national/QsmIhIqsHxzE/",
   "https://www.mzamin.com/article/70137",
   "https://dailysangram.com/bangladesh/national/Bpd36bylVONl/",
@@ -2999,17 +2996,12 @@
   "https://www.mzamin.com/article/74667",
   "https://www.mzamin.com/article/74670",
   "https://www.mzamin.com/article/74669",
-  "https://www.mzamin.com/article/74668"
+  "https://www.mzamin.com/article/74668",
+  "https://dailysangram.com/bangladesh/country-news/4I7YZW6ML8MD/",
+  "https://dailysangram.com/bangladesh/country-news/54xBobLrw55J/",
+  "https://www.mzamin.com/article/74671"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72384",
-   "time": "2026-12-21T06:20:39.114677+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/efuizHwOUXKL/",
-   "time": "2026-12-21T06:30:50.952629+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72385",
    "time": "2026-12-21T06:31:30.837273+00:00"
@@ -7289,12 +7281,21 @@
   {
    "url": "https://www.mzamin.com/article/74668",
    "time": "2026-12-28T05:51:12.726934+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/4I7YZW6ML8MD/",
+   "time": "2026-12-28T06:30:48.991865+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/54xBobLrw55J/",
+   "time": "2026-12-28T06:30:59.864057+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74671",
+   "time": "2026-12-28T06:31:08.940375+00:00"
   }
  ],
  "titles": [
-  "সাতক্ষীরা সীমান্তে বিজিবির নিরাপত্তা জোরদার, অবৈধ অনুপ্রবেশ করলেই গ্রেফতার",
-  "মানিকগঞ্জে ট্রলারে হামলা, ৭ বিএনপি নেতা-কর্মীকে কুপিয়ে জখম - MZamin",
-  "জগন্নাথপুরে দারুল কিরাত মজিদিয়া ফুলতলী ট্রাস্ট সাপ্তাহিক শাখার পুরস্কার বিতরণী ও দোয়া মাহফিল",
   "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ সংগঠন ছাত্রলীগের ২ কর্মী নিহত",
   "গাজীপুরে জামায়াত নেতার বাসায় ৪০-৫০ জনের দল নিয়ে হামলা, ৫ লাখ টাকা চাঁদা দাবির অভিযোগ",
   "স্ত্রীর সম্পদ রক্ষায় এবার নিজের জীবনের নিরাপত্তা চাইলেন সাময়িক বরখাস্ত বিচারক",
@@ -7591,7 +7592,10 @@
   "নড়াইলে আওয়ামী লীগের সঙ্গে বিএনপি-জামায়াত নেতাকর্মীদের ধাওয়া-পাল্টা ধাওয়া - MZamin",
   "পেট্রাপোলে পৌঁছেছেন হাসিনা - MZamin",
   "এই মুহূর্তে বেনাপোল - MZamin",
-  "ঢাকার সড়কে স্বস্তি, মনে আতঙ্ক - MZamin"
+  "ঢাকার সড়কে স্বস্তি, মনে আতঙ্ক - MZamin",
+  "ঝিনাইদহে পৃথক সড়ক দুর্ঘটনায় ২ জনের মৃত্যু",
+  "সাতক্ষীরায় জামায়াতের বিক্ষোভ মিছিল",
+  "আজই দেশে ফিরতে চাই: শেখ হাসিনা - MZamin"
  ],
  "seeded": [
   "dailysangram",
