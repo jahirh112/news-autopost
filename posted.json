@@ -3313,21 +3313,14 @@
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4bU5PbUVQZElfR1JZbHA5UUZHLVBsMTg3dlRfc1F5NzA1VE5BZGxZdGI3ZWNyd1RORmM0cWc3U2R3Q294TDJvc3A0VVl0Q3lzNXJTc296VDlNQTJTdnZXNjRpNkpqNXc",
   "https://www.prothomalo.com/business/market/yge1cyf41s",
   "https://news.google.com/rss/articles/CBMi8wRBVV95cUxNUWxtT1Q5TzRXU09YVkFfNkYzak9oYXUwZFFhNm5BNnVjWG1fU0ZiQ0lZWk00enZSdjhnM2NsZk81OXhuaVBrdTNGWDAyTXdDRWJSRG8zZUZ4WDBCM1UzWWlCZlR5d1ZuLTFPX1plMFpfM016WU5ENWdIaW1MRGpUdWtQUjgydWc0ell0X3ItczVoaHdvTk5janlUSDBFeFl2dXZJVkNlT3lHYjNfRy1JNHFISGVPdVZHLTRLMTE4LUQwenU3c19wU3E0Qkpramh0a05zcldNVWh2aEV3UE1Ja3hhc2RhSzNkY0MyZl95UFMwWk1qbzZRdGlfNEYwRkFuR2kzUW9aSVJ1aks3YkpDQ1RqMVlEMFMwN1RqckZXdHBGQ0Z6VUVnbVhXbHJGbUN0YlNBaHRmazFOLXBMbXR3Ml95U1pUTUJ1OFNad3d3eEFzMzNUYmRMZzNRRlFUaHVwcG9hY3J3RGpyMVB2SHBhMEItQWxmemF3aEdBSlItYTlCaGZkcVBaZHpPSksxOXNyM1pINnpGakVDcWNBVjg1OTNoZ1BaS3YtU0J6VXJqWFFFM1dyYy1yelk0aUNNX21hcGRHQk5oc29OVHNSeDNUSGYzMWo3TWZIYVRvY3dsTG5TVGl4VWhqVE11QXMzM0hoLXA1UmpkVkNvQkZ6ZWhNdkNIcHQ3X2tSNkdBaGFGTFRqdWVVdGlDRW0zMmNsRzl6ODBVcUJyS3ItM1p6cHg2OHNFR19QZDNlNFhJNUllUmVUWVhhWVZ6RnJ4dXgwQl9Vd01oenZPU0NZaFhaUjN3M3poOHhSWndkb3dNYmFreEltQ0k",
-  "https://www.jagonews24.com/country/news/1194968"
+  "https://www.jagonews24.com/country/news/1194968",
+  "https://www.dhakapost.com/sports/508751",
+  "https://www.jagonews24.com/sports/cricket/1194971",
+  "https://www.prothomalo.com/bangladesh/capital/2qvnucfhky",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUN3dhdjMtRzNISlgtMHhlRmIzQzd6clFoaTBiV1NzX2QxOU9MbThLSzczUW5OX1k2WWZ3QnZ1Mm9mZllGWTFReGpkX2JJMkpQM0hfMVFKbkJCcFRs",
+  "https://www.jagonews24.com/international/news/1194970"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72672",
-   "time": "2026-12-21T15:22:01.579584+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72681",
-   "time": "2026-12-21T15:30:54.050480+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72680",
-   "time": "2026-12-21T15:31:43.080177+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72694",
    "time": "2026-12-21T15:50:42.822995+00:00"
@@ -7650,10 +7643,14 @@
    "url": "https://www.dhakapost.com/sports/508745",
    "source": "dhakapost",
    "time": "2026-12-28T15:11:29.900373+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/508751",
+   "source": "dhakapost",
+   "time": "2026-12-28T15:31:38.488887+00:00"
   }
  ],
  "titles": [
-  "মাছ ধরতে গিয়ে নিখোঁজ পরে মরদেহ উদ্ধার - MZamin",
   "যে পালিয়ে গেছে তার ফিরে আশার আলোচনা হাস্যকর - MZamin",
   "শিক্ষক সংকটে হতাশা, নতুন বই ও পেনশনে স্বস্তি - MZamin",
   "বানিয়াচংয়ে নিখোঁজ মাছুমের উদ্ধার দাবিতে মানববন্ধন - MZamin",
@@ -7952,7 +7949,8 @@
   "সংগ্রাম ও সাফল্যের গল্প নিয়ে রংপুরে এক মঞ্চে নারী উদ্যোক্তারা",
   "মাশরাফি বিন মর্তুজা ও তার বাবা গ্রেপ্তার",
   "রাজশাহীতে জাতীয় পার্টির কার্যালয়ে আগুন ও ভাঙচুর",
-  "দায়িত্ব ছাড়লেন অস্ট্রেলিয়ার প্রধান কোচ"
+  "দায়িত্ব ছাড়লেন অস্ট্রেলিয়ার প্রধান কোচ",
+  "হ্যাটট্রিক হারের পরও প্লে-অফের আশা মোসাদ্দেকের"
  ],
  "seeded": [
   "banglanews24",
