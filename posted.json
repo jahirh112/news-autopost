@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70119",
-  "https://www.mzamin.com/article/69834",
   "https://dailysangram.com/bangladesh/national/3iyfJ5Rmy8Fz/",
   "https://dailysangram.com/bangladesh/national/eQKR3kvpdAzV/",
   "https://www.mzamin.com/article/70125",
@@ -2999,29 +2997,11 @@
   "https://www.mzamin.com/article/74652",
   "https://www.mzamin.com/article/74654",
   "https://www.mzamin.com/article/74655",
-  "https://www.mzamin.com/article/74656"
+  "https://www.mzamin.com/article/74656",
+  "https://dailysangram.com/bangladesh/country-news/qQXwHTA7cDhy/",
+  "https://www.mzamin.com/article/74657"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/2MgPls5ICBQq/",
-   "time": "2026-12-21T04:31:06.119047+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/GLvKOyN1KDSJ/",
-   "time": "2026-12-21T04:31:16.090556+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72373",
-   "time": "2026-12-21T04:31:26.210845+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/MmYSZNwMxBpd/",
-   "time": "2026-12-21T04:40:45.812200+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72374",
-   "time": "2026-12-21T04:40:57.097631+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/RoALZYQkVpG5/",
    "time": "2026-12-21T04:41:08.157812+00:00"
@@ -7309,11 +7289,17 @@
   {
    "url": "https://www.mzamin.com/article/74656",
    "time": "2026-12-28T04:30:54.848706+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/qQXwHTA7cDhy/",
+   "time": "2026-12-28T04:40:44.594431+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74657",
+   "time": "2026-12-28T04:40:53.029580+00:00"
   }
  ],
  "titles": [
-  "বেনাপোল চেকপোস্ট এলাকায় স্বেচ্ছাসেবক দলের বিক্ষোভ মিছিল - MZamin",
-  "খেলাধুলাকে পেশা হিসেবে প্রতিষ্ঠিত করতে চায় সরকার : প্রধানমন্ত্রী - MZamin",
   "পরিবার, ভালোবাসা আর উৎসবের রঙে মেতেছেন ফুটবলাররা - MZamin",
   "রাইড ভেঙে আহত শিশু ইকরার মৃত্যু, আরও দুই শিশু শঙ্কায়",
   "ভেড়ামারায় ভয়াবহ অগ্নিকান্ডে ৮ দোকান পুড়ে ছাই - MZamin",
@@ -7611,7 +7597,9 @@
   "চবিতে ছাত্রদল- নিষিদ্ধ ছাত্রলীগের সংঘর্ষ, নিহত ২ - MZamin",
   "হাসিনার পেট্রাপোল যাত্রা নিয়ে নানা জল্পনা - MZamin",
   "মানিকগঞ্জে উপজেলা চেয়ারম্যানের বাড়িতে আগুন, পুড়লো ৩ যানবাহন - MZamin",
-  "কলকাতা বিমানবন্দর ছাড়ল কনভয় - MZamin"
+  "কলকাতা বিমানবন্দর ছাড়ল কনভয় - MZamin",
+  "যশোর শহরে মোড়ে মোড়ে সেনাবাহিনী",
+  "বেনাপোলে মোড়ে মোড়ে তল্লাশি চৌকি - MZamin"
  ],
  "seeded": [
   "dailysangram",
