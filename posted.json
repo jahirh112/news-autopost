@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70161",
-  "https://dailysangram.com/bangladesh/politics/KDZsGye0ArscH8WO/",
-  "https://www.mzamin.com/article/70162",
-  "https://dailysangram.com/bangladesh/court/c9aO2F7AVvcKxscV/",
   "https://www.mzamin.com/article/70163",
   "https://www.mzamin.com/article/70166",
   "https://www.mzamin.com/article/70165",
@@ -2999,25 +2995,13 @@
   "https://www.mzamin.com/article/74697",
   "https://dailysangram.com/bangladesh/national/7NXJp6BExDqGh38m/",
   "https://www.mzamin.com/article/74700",
-  "https://www.mzamin.com/article/74699"
+  "https://www.mzamin.com/article/74699",
+  "https://dailysangram.com/bangladesh/country-news/ovT57aQFjiUJJ8xR/",
+  "https://www.mzamin.com/article/74701",
+  "https://www.mzamin.com/article/74702",
+  "https://www.mzamin.com/article/74703"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/UZgRJQlLGjqMrGQG/",
-   "time": "2026-12-21T10:10:45.273253+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/5qpjq888QdHwmvyf/",
-   "time": "2026-12-21T10:10:55.091289+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/QFaxRXMJlG1b87jj/",
-   "time": "2026-12-21T10:11:05.719621+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72410",
-   "time": "2026-12-21T10:11:16.709822+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72413",
    "time": "2026-12-21T10:30:47.880160+00:00"
@@ -7313,12 +7297,21 @@
   {
    "url": "https://www.mzamin.com/article/74700",
    "time": "2026-12-28T10:10:11.777475+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/ovT57aQFjiUJJ8xR/",
+   "time": "2026-12-28T10:20:41.137450+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74701",
+   "time": "2026-12-28T10:20:52.444058+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74702",
+   "time": "2026-12-28T10:21:07.126792+00:00"
   }
  ],
  "titles": [
-  "গলিয়ারা ইউপিতে যুবলীগ নেতাকে প্রার্থী করার অভিযোগ - MZamin",
-  "সিটি ক্লাবের কাছেও হার আবাহনীর - MZamin",
-  "বেনাপোল সীমান্ত পরিদর্শনে যাচ্ছেন চিফ প্রসিকিউটর, যশোরে গণশুনানি রোববার - MZamin",
   "এআইয়ের কারণে বিলুপ্ত হতে পারে মানবিক বিভাগগুলো, শঙ্কা বাড়াচ্ছে চীনের ঘটনা - MZamin",
   "১৬২ দিন পর মাঠে ফিরেই আবারো চোটে পড়লেন নাহিদ রানা - MZamin",
   "বাপার ২৬তম বার্ষিক সাধারণ সভা অনুষ্ঠিত - MZamin",
@@ -7615,7 +7608,10 @@
   "বাংলা একাডেমি মহাপরিচালক অধ্যাপক আজমের বিদায়, রাশেদুল হক মল্লিককে বরণ - MZamin",
   "আপাতত টিকে গেল মালয়েশিয়ার আনোয়ার ইব্রাহিম সরকার - MZamin",
   "হাসিনাকে দেশে ফেরাতে ও ফ্যাসিবাদ রুখতে সর্বদলীয় বৈঠকে ৫ দফা সিদ্ধান্ত",
-  "জামায়াত অফিসে আগুন - MZamin"
+  "জামায়াত অফিসে আগুন - MZamin",
+  "পেট্রাপোলে ভারতীয় ইমিগ্রেশন থেকেই ফেরত গেলেন শেখ হাসিনা",
+  "সেঞ্চুরিয়ন টেস্টে দর্শককে ব্যাট দিয়ে আঘাত, শাস্তির মুখে মার্করাম - MZamin",
+  "শেখ হাসিনার প্রত্যাবর্তনে ভারতের সহযোগিতার নিন্দা - MZamin"
  ],
  "seeded": [
   "dailysangram",
