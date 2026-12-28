@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/QsmIhIqsHxzE/",
-  "https://www.mzamin.com/article/70137",
-  "https://dailysangram.com/bangladesh/national/Bpd36bylVONl/",
   "https://www.mzamin.com/article/70139",
   "https://www.mzamin.com/article/70138",
   "https://www.mzamin.com/article/70142",
@@ -2999,13 +2996,12 @@
   "https://www.mzamin.com/article/74668",
   "https://dailysangram.com/bangladesh/country-news/4I7YZW6ML8MD/",
   "https://dailysangram.com/bangladesh/country-news/54xBobLrw55J/",
-  "https://www.mzamin.com/article/74671"
+  "https://www.mzamin.com/article/74671",
+  "https://www.mzamin.com/article/74673",
+  "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
+  "https://www.mzamin.com/article/74672"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72385",
-   "time": "2026-12-21T06:31:30.837273+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72386",
    "time": "2026-12-21T07:21:36.729138+00:00"
@@ -7293,11 +7289,17 @@
   {
    "url": "https://www.mzamin.com/article/74671",
    "time": "2026-12-28T06:31:08.940375+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74673",
+   "time": "2026-12-28T06:40:42.207948+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
+   "time": "2026-12-28T06:41:54.116002+00:00"
   }
  ],
  "titles": [
-  "মাদারীপুরে বোমা বানাতে গিয়ে নিষিদ্ধ সংগঠন ছাত্রলীগের ২ কর্মী নিহত",
-  "গাজীপুরে জামায়াত নেতার বাসায় ৪০-৫০ জনের দল নিয়ে হামলা, ৫ লাখ টাকা চাঁদা দাবির অভিযোগ",
   "স্ত্রীর সম্পদ রক্ষায় এবার নিজের জীবনের নিরাপত্তা চাইলেন সাময়িক বরখাস্ত বিচারক",
   "গজারিয়ায় মুন্সীগঞ্জ স্কলারস ফাউন্ডেশনের বৃত্তি পরিক্ষা অনুষ্ঠিত",
   "এলপিজির দাম বৃদ্ধি: দায় কার, বাস্তবতা কী? - MZamin",
@@ -7595,7 +7597,9 @@
   "ঢাকার সড়কে স্বস্তি, মনে আতঙ্ক - MZamin",
   "ঝিনাইদহে পৃথক সড়ক দুর্ঘটনায় ২ জনের মৃত্যু",
   "সাতক্ষীরায় জামায়াতের বিক্ষোভ মিছিল",
-  "আজই দেশে ফিরতে চাই: শেখ হাসিনা - MZamin"
+  "আজই দেশে ফিরতে চাই: শেখ হাসিনা - MZamin",
+  "শুরু হয়েছে রিহ্যাব মেলা-২০২৬ - MZamin",
+  "শীত ও বৃষ্টি নিয়ে যে বার্তা দিল আবহাওয়া অফিস"
  ],
  "seeded": [
   "dailysangram",
