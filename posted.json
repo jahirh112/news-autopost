@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/mX1Vd0p6sP9vKMdw/",
   "https://dailysangram.com/bangladesh/capital/FNPe7U5q4TF58LYS/",
   "https://dailysangram.com/bangladesh/national/Cf0GztVeWzHxDIzS/",
   "https://www.mzamin.com/article/70204",
@@ -2999,17 +2998,10 @@
   "https://www.mzamin.com/article/74719",
   "https://www.mzamin.com/article/74717",
   "https://www.mzamin.com/article/74718",
-  "https://www.mzamin.com/article/74722"
+  "https://www.mzamin.com/article/74722",
+  "https://www.mzamin.com/article/74723"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/iZV2OKqFmgVzGMSn/",
-   "time": "2026-12-21T13:31:03.377989+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72428",
-   "time": "2026-12-21T13:40:38.905001+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72427",
    "time": "2026-12-21T13:40:51.685875+00:00"
@@ -7313,10 +7305,13 @@
   {
    "url": "https://www.mzamin.com/article/74722",
    "time": "2026-12-28T13:30:51.733386+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74723",
+   "time": "2026-12-28T13:40:41.150927+00:00"
   }
  ],
  "titles": [
-  "জীবনের সেরা প্রাপ্তি কারও কাছে অনুপ্রেরণা - MZamin",
   "স্বর্ণের কারখানা লুট, কর্মচারীকে গ্রেপ্তারে মিললো ১০৩ ভরি স্বর্ণ, ৮৫ ভরি রুপা - MZamin",
   "সোনারগাঁয়ে অস্ত্রের মুখে দেড় কোটি টাকার মালামাল লুট - MZamin",
   "‘খেলাধুলা চলাকালীনই জাতীয় পুরস্কার দিন অবসরের পর তদবির বাড়ে’ - MZamin",
@@ -7615,7 +7610,8 @@
   "পুঁজিবাজারে বাজারে আসছে দুই কোম্পানি - MZamin",
   "রমজানে নিত্যপণ্যের পর্যাপ্ত মজুত রয়েছে, দাম সহনীয় রাখতে সমন্বিত উদ্যোগ নেয়া হবে: বাণিজ্যমন্ত্রী - MZamin",
   "সপ্তাহে ডিম দুই দিন, দুধ-ফল এক দিন, মাছ-মাংস নেই বললেই চলে: জরিপ - MZamin",
-  "সার্বিয়ার নতুন প্রেসিডেন্ট কে এই রাদোমির সাইচিচ? - MZamin"
+  "সার্বিয়ার নতুন প্রেসিডেন্ট কে এই রাদোমির সাইচিচ? - MZamin",
+  "জাতীয় পার্টির কার্যালয় ভাঙচুর - MZamin"
  ],
  "seeded": [
   "dailysangram",
