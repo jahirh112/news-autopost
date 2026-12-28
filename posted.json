@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70182",
-  "https://www.mzamin.com/article/70183",
-  "https://www.mzamin.com/article/70181",
-  "https://www.mzamin.com/article/70178",
   "https://www.mzamin.com/article/70184",
   "https://dailysangram.com/bangladesh/country-news/rapYo4Ea4c4AhwEP/",
   "https://www.mzamin.com/article/70186",
@@ -2999,17 +2995,13 @@
   "https://dailysangram.com/bangladesh/education-campus/NrXXCWq6H0TzCLpH/",
   "https://www.mzamin.com/article/74711",
   "https://www.mzamin.com/article/74712",
-  "https://dailysangram.com/bangladesh/politics/ep2hBnc4521miihK/"
+  "https://dailysangram.com/bangladesh/politics/ep2hBnc4521miihK/",
+  "https://www.mzamin.com/article/74713",
+  "https://dailysangram.com/bangladesh/country-news/WKYXtQAOJqemL8vN/",
+  "https://dailysangram.com/bangladesh/crime/XyOvJFH9k8YxW1MA/",
+  "https://dailysangram.com/bangladesh/country-news/Tg5SEtqHD02q775D/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/CZXQa3qnLK4RbkwI/",
-   "time": "2026-12-21T12:31:34.417998+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/yjK6REdJJtQAXjQL/",
-   "time": "2026-12-21T12:31:48.185728+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/GOqGLhSscMp4tjwA/",
    "time": "2026-12-21T12:40:45.192537+00:00"
@@ -7293,12 +7285,21 @@
   {
    "url": "https://www.mzamin.com/article/74712",
    "time": "2026-12-28T12:20:45.281337+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74713",
+   "time": "2026-12-28T12:30:55.223123+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/WKYXtQAOJqemL8vN/",
+   "time": "2026-12-28T12:31:06.053127+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/XyOvJFH9k8YxW1MA/",
+   "time": "2026-12-28T12:32:31.267252+00:00"
   }
  ],
  "titles": [
-  "দেশে এক কোটি শিশু পর্যাপ্ত পুষ্টিকর খাবারের অভাবে ভুগছে",
-  "সীমান্তজুড়ে বিশেষ সতর্কতা",
-  "রাষ্ট্রীয় মর্যাদায় আ স ম আবদুর রবকে শেষ শ্রদ্ধা",
   "শেখ হাসিনা কিভাবে ফিরছেন তা স্পষ্ট নয়",
   "ফ্যামিলি কার্ডের তথ্য দিতে হবে সব পরিবারকে",
   "পশ্চিমবঙ্গে দুই আওয়ামী লীগ কর্মীকে গণধোলাই",
@@ -7595,7 +7596,10 @@
   "খাদ্যপ্যাকেটে বাধ্যতামূলক সতর্কবার্তা চালুর তাগিদ",
   "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে ভর্তি মেলা শুরু",
   "হৃদরোগ চিকিৎসায় ২০২৬: নতুন আশার আলো, বাংলাদেশের সম্ভাবনা ও আগামীর পথ - MZamin",
-  "হস্তক্ষেপমুক্ত এফওপিএল চালুর তাগিদ - MZamin"
+  "হস্তক্ষেপমুক্ত এফওপিএল চালুর তাগিদ - MZamin",
+  "সাইবার হামলায় ঝুঁকিতে ব্যাংক-আর্থিক খাত, বড় চ্যালেঞ্জ ডেটা সুরক্ষা - MZamin",
+  "চিলমারীতে ৫০ কেজির বাঘাইড় ৭৫ হাজারে বিক্রি",
+  "প্রতিদ্বন্দ্বী চেয়ারম্যান পদপ্রার্থীকে প্রাণনাশের হুমকির অভিযোগ বিএনপি নেতার বিরুদ্ধে"
  ],
  "seeded": [
   "dailysangram",
