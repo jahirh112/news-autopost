@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69827",
   "https://www.mzamin.com/article/70078",
   "https://www.mzamin.com/article/70069",
   "https://www.mzamin.com/article/70066",
@@ -2999,7 +2998,8 @@
   "https://www.mzamin.com/article/74633",
   "https://dailysangram.com/bangladesh/country-news/H3cIWISEjF5l/",
   "https://www.mzamin.com/article/74641",
-  "https://www.mzamin.com/article/74642"
+  "https://www.mzamin.com/article/74642",
+  "https://dailysangram.com/bangladesh/country-news/GLfpfmyQDB4e/"
  ],
  "posts": [
   {
@@ -7269,10 +7269,13 @@
   {
    "url": "https://www.mzamin.com/article/74642",
    "time": "2026-12-28T00:20:39.650090+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/GLfpfmyQDB4e/",
+   "time": "2026-12-28T00:30:48.670551+00:00"
   }
  ],
  "titles": [
-  "রাজনৈতিক অস্থিরতা ও সড়ক অবরোধে পর্যটন খাতে ধস",
   "জাতীয় ক্রীড়া পুরস্কার দিলেন প্রধানমন্ত্রী - MZamin",
   "রমজানের আগেই কমছে খেজুরের দাম",
   "৩টি উদ্দেশ্য থাকতে পারে শেখ হাসিনার ফেরার ঘোষণায় - MZamin",
@@ -7571,7 +7574,8 @@
   "মৌলভীবাজারে ছাত্রশিবিরের বিক্ষোভ - MZamin",
   "মুক্তাগাছায় তাণ্ডব - MZamin",
   "যশোরের আইনশৃঙ্খলা নিয়ন্ত্রণে সেনা মোতায়েনের সিদ্ধান্ত - MZamin",
-  "সব রাজনৈতিক দলের সঙ্গে বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক - MZamin"
+  "সব রাজনৈতিক দলের সঙ্গে বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক - MZamin",
+  "যশোরে মধ্যরাতেও গোলাগুলি ও বোমা বিস্ফোরণ, গুলিবিদ্ধ একাধিক"
  ],
  "seeded": [
   "dailysangram",
