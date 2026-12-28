@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70175",
   "https://www.mzamin.com/article/70174",
   "https://dailysangram.com/bangladesh/capital/4G9W9YZustNVWVsf/",
   "https://www.mzamin.com/article/70182",
@@ -2999,13 +2998,10 @@
   "https://www.mzamin.com/article/74710",
   "https://www.mzamin.com/article/74709",
   "https://dailysangram.com/bangladesh/capital/jyyDgIVGTiSAFe3J/",
-  "https://dailysangram.com/bangladesh/education-campus/NrXXCWq6H0TzCLpH/"
+  "https://dailysangram.com/bangladesh/education-campus/NrXXCWq6H0TzCLpH/",
+  "https://www.mzamin.com/article/74711"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72425",
-   "time": "2026-12-21T12:10:45.150527+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72423",
    "time": "2026-12-21T12:10:55.959976+00:00"
@@ -7301,10 +7297,13 @@
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/NrXXCWq6H0TzCLpH/",
    "time": "2026-12-28T12:01:20.114908+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74711",
+   "time": "2026-12-28T12:10:49.334716+00:00"
   }
  ],
  "titles": [
-  "বিএবির নতুন চেয়ারম্যান ইউসিবির শরিফ জহির - MZamin",
   "৩১ ক্রীড়া ব্যক্তিত্বকে সম্মাননা দিলেন প্রধানমন্ত্রী",
   "দেশে এক কোটি শিশু পর্যাপ্ত পুষ্টিকর খাবারের অভাবে ভুগছে",
   "সীমান্তজুড়ে বিশেষ সতর্কতা",
@@ -7603,7 +7602,8 @@
   "সিজেএফবি অ্যাওয়ার্ড পেলেন মাহবুবুল খালিদ - MZamin",
   "পদ্মা ও যমুনা সেতুর নিরাপত্তায় সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা প্রদান - MZamin",
   "খাদ্যপ্যাকেটে বাধ্যতামূলক সতর্কবার্তা চালুর তাগিদ",
-  "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে ভর্তি মেলা শুরু"
+  "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে ভর্তি মেলা শুরু",
+  "হৃদরোগ চিকিৎসায় ২০২৬: নতুন আশার আলো, বাংলাদেশের সম্ভাবনা ও আগামীর পথ - MZamin"
  ],
  "seeded": [
   "dailysangram",
