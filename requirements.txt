@@ -1,3 +1,8 @@
 requests
 beautifulsoup4
 yt-dlp[default]
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+Pillow>=10.0.0
+curl-cffi>=0.7.0
+googlenewsdecoder>=0.1.7
