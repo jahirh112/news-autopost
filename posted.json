@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/69850",
-  "https://www.mzamin.com/article/69844",
   "https://www.mzamin.com/article/70119",
   "https://www.mzamin.com/article/69834",
   "https://dailysangram.com/bangladesh/national/3iyfJ5Rmy8Fz/",
@@ -2999,13 +2997,11 @@
   "https://dailysangram.com/bangladesh/national/Bspur13xZ3oOtWvw/",
   "https://www.mzamin.com/article/74653",
   "https://www.mzamin.com/article/74652",
-  "https://www.mzamin.com/article/74654"
+  "https://www.mzamin.com/article/74654",
+  "https://www.mzamin.com/article/74655",
+  "https://www.mzamin.com/article/74656"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72372",
-   "time": "2026-12-21T04:20:42.823377+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/2MgPls5ICBQq/",
    "time": "2026-12-21T04:31:06.119047+00:00"
@@ -7305,11 +7301,17 @@
   {
    "url": "https://www.mzamin.com/article/74654",
    "time": "2026-12-28T04:10:43.133509+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74655",
+   "time": "2026-12-28T04:30:46.108302+00:00"
+  },
+  {
+   "url": "https://www.mzamin.com/article/74656",
+   "time": "2026-12-28T04:30:54.848706+00:00"
   }
  ],
  "titles": [
-  "চার দশকের মাইলফলকে এরিস্টোফার্মার বার্ষিক বিক্রয় সম্মেলন ২০২৬ অনুষ্ঠিত - MZamin",
-  "সংসদের দক্ষিণ প্লাজায় আ স ম রবের জানাজা অনুষ্ঠিত - MZamin",
   "বেনাপোল চেকপোস্ট এলাকায় স্বেচ্ছাসেবক দলের বিক্ষোভ মিছিল - MZamin",
   "খেলাধুলাকে পেশা হিসেবে প্রতিষ্ঠিত করতে চায় সরকার : প্রধানমন্ত্রী - MZamin",
   "পরিবার, ভালোবাসা আর উৎসবের রঙে মেতেছেন ফুটবলাররা - MZamin",
@@ -7607,7 +7609,9 @@
   "সময় আসবে এমন ইঁদুরের গর্তও পাবা না পালানোর জন্য: নিষিদ্ধ আ’লীগকে মাওলানা সাঈদী",
   "গোলাগুলিতে ‘২ জন নিহতের’ দাবি, আওয়ামী লীগের ৫০ নেতা-কর্মী আহত - MZamin",
   "চবিতে ছাত্রদল- নিষিদ্ধ ছাত্রলীগের সংঘর্ষ, নিহত ২ - MZamin",
-  "হাসিনার পেট্রাপোল যাত্রা নিয়ে নানা জল্পনা - MZamin"
+  "হাসিনার পেট্রাপোল যাত্রা নিয়ে নানা জল্পনা - MZamin",
+  "মানিকগঞ্জে উপজেলা চেয়ারম্যানের বাড়িতে আগুন, পুড়লো ৩ যানবাহন - MZamin",
+  "কলকাতা বিমানবন্দর ছাড়ল কনভয় - MZamin"
  ],
  "seeded": [
   "dailysangram",
