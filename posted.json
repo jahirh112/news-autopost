@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70067",
   "https://www.mzamin.com/article/70065",
   "https://www.mzamin.com/article/70064",
   "https://www.mzamin.com/article/70063",
@@ -2999,7 +2998,8 @@
   "https://dailysangram.com/bangladesh/national/YhbOBLCsV60e4mso/",
   "https://www.mzamin.com/article/74649",
   "https://www.mzamin.com/article/74650",
-  "https://www.mzamin.com/article/74651"
+  "https://www.mzamin.com/article/74651",
+  "https://dailysangram.com/bangladesh/national/Bspur13xZ3oOtWvw/"
  ],
  "posts": [
   {
@@ -7289,10 +7289,13 @@
   {
    "url": "https://www.mzamin.com/article/74651",
    "time": "2026-12-28T03:40:53.497778+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/Bspur13xZ3oOtWvw/",
+   "time": "2026-12-28T03:50:41.825395+00:00"
   }
  ],
  "titles": [
-  "ইউপি নির্বাচনে কুষ্টিয়ায় ১২ কারাবন্দী মনোনয়নপত্র জমা",
   "গাজীপুরে চেকপোস্টে তল্লাশি জোরদার",
   "চার বছর ধরে অন্ধকারে মদনপুরের ২২ হাজার মানুষ",
   "দ্রুততম ১০০ উইকেট নিয়ে হ্যাডলিকে ছুঁলেন জেমিসন - MZamin",
@@ -7591,7 +7594,8 @@
   "প্রধানমন্ত্রীর আহ্বান আর বিরোধী দলীয় নেতার প্রস্তাবে আজ সর্বদলীয় বৈঠক",
   "গোপালগঞ্জ ও নড়াইলের মাঝে কালনা সেতু এলাকায় গোলাগুলি, আহত ২০ - MZamin",
   "লেবাননের বৈরুতের উপকণ্ঠে পরপর তিনটি বিস্ফোরণ, ধ্বংস একাধিক ভবন - MZamin",
-  "রাজবাড়ীতে বিএনপির সমাবেশে হামলা, ইউনিয়ন সভাপতি নিহত - MZamin"
+  "রাজবাড়ীতে বিএনপির সমাবেশে হামলা, ইউনিয়ন সভাপতি নিহত - MZamin",
+  "সময় আসবে এমন ইঁদুরের গর্তও পাবা না পালানোর জন্য: নিষিদ্ধ আ’লীগকে মাওলানা সাঈদী"
  ],
  "seeded": [
   "dailysangram",
