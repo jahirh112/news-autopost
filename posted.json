@@ -4968,13 +4968,13 @@
   "https://www.jagonews24.com/campus/news/1195366",
   "https://www.dhakapost.com/sports/509019",
   "https://www.jagonews24.com/country/news/1195368",
-  "https://www.jagonews24.com/economy/news/1195367"
+  "https://www.jagonews24.com/economy/news/1195367",
+  "https://www.prothomalo.com/video/bangladesh/s0xrt76alk",
+  "https://www.dhakapost.com/economy/509026",
+  "https://nagorik.prothomalo.com/durporobash/uk5vzdgpoy",
+  "https://www.jagonews24.com/national/news/1195371"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72883",
-   "time": "2026-12-22T16:00:59.934521+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72929",
    "time": "2026-12-22T16:20:41.321222+00:00"
@@ -10202,12 +10202,24 @@
    "url": "https://www.dhakapost.com/sports/509019",
    "source": "dhakapost",
    "time": "2026-12-29T15:52:50.595904+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/s0xrt76alk",
+   "source": "prothomalo",
+   "time": "2026-12-29T16:01:50.292082+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/economy/509026",
+   "source": "dhakapost",
+   "time": "2026-12-29T16:03:11.852413+00:00"
+  },
+  {
+   "url": "https://nagorik.prothomalo.com/durporobash/uk5vzdgpoy",
+   "source": "prothomalo",
+   "time": "2026-12-29T16:03:43.710855+00:00"
   }
  ],
  "titles": [
-  "নিষিদ্ধ ছাত্রলীগের পক্ষের পোস্টে লাভ রিঅ্যাকশন দেওয়ায় শিক্ষার্থীকে পুলিশে সোপর্দ",
-  "হৃদয়ের ‘আউট’ নিয়ে বন্ধ ছিল খেলা",
-  "প্রায় সাড়ে ৩১ কোটি টাকার ইয়াবা উদ্ধার করেছে বিজিবি",
   "আমার ভাইয়ের জীবন নষ্ট করছে ছাত্রলীগ নেতা ইব্রাহিম, সবার আগে তাকে ধরুন: কালনাতে নিহতের বোন",
   "বরিশালে নানক-আমুর বাড়িতে হামলা, এক্সকাভেটর দিয়ে ভাঙচুর ও আগুন",
   "বিয়ের দিনে বর এলেন না, অসুস্থ হয়ে কনের মায়ের মৃত্যু",
@@ -10504,7 +10516,10 @@
   "বড় ব্যবধানের জয়ে সিরিজ সমতায় ফিরল প্রোটিয়ারা",
   "ঢাকায় ৩২টি বাস রুট, ২০২৭ সালে যাতায়াত ব্যবস্থায় কী পরিবর্তন আসবে?",
   "কৃষিগুচ্ছ ভর্তি পরীক্ষায় জালিয়াতি ঠেকাতে ওএমআরে নতুন ব্যবস্থা",
-  "লড়াই করে ম্যাচ হারায় সন্তুষ্ট সুজন"
+  "লড়াই করে ম্যাচ হারায় সন্তুষ্ট সুজন",
+  "সেনাবাহিনী, পুলিশ ও বিজিবির সমন্বয়ে সারা দেশে যৌথ অভিযান শুরু",
+  "একই দিনে দুই বছরের এজিএম করল বেস্ট হোল্ডিংস",
+  "কুয়েতে শীতের আগমনে বদলে যায় প্রকৃতি, পরিবেশ"
  ],
  "seeded": [
   "banglanews24",
