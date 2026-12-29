@@ -4608,13 +4608,10 @@
   "https://news.google.com/rss/articles/CBMiggRBVV95cUxQLXZoOEwzWXZ5SE85T19ieUgwZjhWeDk3UUhuMUhIclB3TlhSNkVHRTZSYWJMOVkySFV5LVljamF1SDgwdTJkM1R0QkNsS2dtOGdLdE04YmptMldnNXBrWVI4c2diaktvUXVtWlBsN3QxMVlpRjBwNGRJZnlPT1ZTVUZOd0ZZZ0tFS2NrNUR0OEhTZ3V5UFI5WW9OemZGclZzY2F3NGlKOTNyOG0tazdMOC1NTjFJNGhUd2hIczhrX0hyb0ZoZm1SX0dwc2ZWaWdvWE1KUm9XVkwxa2pJdEFtY3RpNENLRG1UOGVOYy12dlFSMGVUcDlhd05KZHFWQUdlYzUxUVFQQjRqaFRISzlIMWVBSmVIS040SWhBREwtSjQ4eGlzcDRCeU1ZT1NqaWFqbnVXQ0k1bFZGUHl1c3JhaHU0c1l6TzZEcVpTek9GejFsdkU4aWVCTlpWY2pLcUZ3STBveWVOVmpuMjNSV0pBanAwek9BMUdOUFU0S3V3WFNtODVuZXlFakktNXBoZjVfUExqX0VaMlVqNHZRTHZ5UmwteDcxLWhDYWRnYi1ndF85Y1JsbnFlVTVmM0t4U3R4Sml4M1FUSGVqU0hpLTIzVUd2RGhNaXZwTktWU1R4d3pZU2dNdjVPLXdOREtoYVVLbFFrT2psQ3pkeDR0dFRMbUZn",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4a2RhOGNUS1V1SWd4NnA3RTZKQllNZy1UcUl6eUNYajd4WUFSTktVREZlSUpocFRad09FZUw3UTA0NWcxcGtfNmhCc2luTVRXbENIMnNR",
   "https://www.prothomalo.com/religion/islam/qrkz0p87dn",
-  "https://www.mzamin.com/article/75064"
+  "https://www.mzamin.com/article/75064",
+  "https://www.prothomalo.com/video/bangladesh/dht2l50p6h"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72801",
-   "time": "2026-12-22T11:40:37.758333+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/aLRczJjXx7d5vRgY/",
    "time": "2026-12-22T11:50:46.984731+00:00"
@@ -9806,10 +9803,14 @@
    "url": "https://www.prothomalo.com/sports/other-sports/cub6zw7zei",
    "source": "prothomalo",
    "time": "2026-12-29T11:11:33.019785+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/dht2l50p6h",
+   "source": "prothomalo",
+   "time": "2026-12-29T11:40:44.960851+00:00"
   }
  ],
  "titles": [
-  "কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহারের ক্ষেত্রে শিক্ষার্থীদের সতর্ক হওয়ার আহ্বান শিক্ষা মন্ত্রীর",
   "সিজেএফবি অ্যাওয়ার্ড পেলেন মাহবুবুল খালিদ - MZamin",
   "পদ্মা ও যমুনা সেতুর নিরাপত্তায় সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা প্রদান - MZamin",
   "খাদ্যপ্যাকেটে বাধ্যতামূলক সতর্কবার্তা চালুর তাগিদ",
@@ -10108,7 +10109,8 @@
   "বগুড়ায় সাংবাদিকদের সাথে শ্রমিক নেতা গোলাম রব্বানীর মতবিনিময় সভা",
   "সাবেক প্রতিমন্ত্রী সেলিমা রহমানের জানাজায় অংশ নিলেন রাষ্ট্রপতি ও প্রধানমন্ত্রী",
   "শেখ হাসিনার বাতিল পাসপোর্টেই ভারতের সিল, জানত না ইমিগ্রেশন!",
-  "২৫ পয়সার পাঁপড় বেলা হাতেই এখন হকির স্টিক, গোল করছেন একের পর এক"
+  "২৫ পয়সার পাঁপড় বেলা হাতেই এখন হকির স্টিক, গোল করছেন একের পর এক",
+  "মাহিয়া মাহির স্বামীর গাড়ির শোরুমে হামলা, আগুন দেওয়া হলো রেস্টুরেন্টেও"
  ],
  "seeded": [
   "banglanews24",
