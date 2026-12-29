@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/court/YHJs3Ggf5s9TTT5g/",
-  "https://dailysangram.com/bangladesh/politics/z6fClMya4PSYmzha/",
-  "https://dailysangram.com/bangladesh/crime/ROdSXoWew4CQENrW/",
-  "https://dailysangram.com/bangladesh/country-news/oqVt6567tIsrLl00/",
-  "https://dailysangram.com/bangladesh/politics/qMi7gchFMd3D1rRP/",
-  "https://dailysangram.com/bangladesh/capital/yraJT6fOsXVw4Kao/",
-  "https://dailysangram.com/bangladesh/capital/csBASxRfejB1ZFsF/",
   "https://dailysangram.com/bangladesh/court/wcIxtRROZZIQrGmB/",
   "https://dailysangram.com/bangladesh/crime/Cbgk5k9mepMqUMGJ/",
   "https://dailysangram.com/bangladesh/politics/DjpBkxVIYVJ4X5LP/",
@@ -4999,17 +4992,16 @@
   "https://www.bondhushava.com/activities/iwek9bchfg",
   "https://www.prothomalo.com/bangladesh/district/trk4o6f6n9",
   "https://www.dhakapost.com/country/509035",
-  "https://dailysangram.com/bangladesh/politics/jm6J40UXOrXTrLBI/"
+  "https://dailysangram.com/bangladesh/politics/jm6J40UXOrXTrLBI/",
+  "https://www.prothomalo.com/bangladesh/xvpppkipzo",
+  "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSGlCb0hHOWxEQ2huQ21lSi1TZmV2MTVoeF85dTVoVUNvTWV2c1VNUjBQdFFuZDlxcHBZUU1qRXBpaWZXejN6ZEx2UjhmYUtxNzZ3QkxyNzdRMTN5YUhrYll4S0JMMW9XNWdoTFBYRldHSC1zeThWVk5oRlhRZ0FSYXM0SjlSQlVXYnFqMzVwdXNUX09CSHFwNXljOWlRdmVDZDREMmxiU0FDcEFlZlhnU3dvQWdFSmlQb3otRnBnRXM4amtKWml3ZHdXUlRGMVQ4MnpMbUU0Xy1YMWRURG9QNE0wZWZQaURSVXFaODBodVJLUFRQR3JYdnIxYnFzR09XcjBOajVjTHpNRmE4R1p6RXg5UWJiaEd6VURSNlA3MDl6ZWZld1pIZEFnMlpjb0w3NXIzbXhVaTJXLUJUUzI4blRmaEd3UFlPRkZwOEVTSTlRR3ZYUkMzbDdqSHp3ak5Sbl9XMA",
+  "https://bangla.bdnews24.com/tube/news/%E0%A6%95%E0%A6%AC%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A6%93-%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%BE%E0%A6%A4_9fd9c64a8.html",
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SQXhIVE9zdlFCaXRVOHFQZUxOWW5veHZfanJaVVlCR08wVjZSZlg0SmZEZlprTlNtbEdfYnhvVThwcllWQ0YxbDBLTEc1Zm5YN3k4",
+  "https://www.jugantor.com/national/1205581",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DSG43QjJ1NzhHbnhWRllOZWZaWTY3aW9sbkJDWTN2Zzc1QmhqY1VEbWctYl9ZbXNDNjlWZm4zMm9BdG9BdlpVc0FZNHhHVFl4QWNyR2wyNHB6d1N6WjNFd0VqRF9EQkhKcEgw",
+  "https://www.prothomalo.com/bangladesh/district/ycjqzyf2lh"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/w7GQBJO15hmKNlKu/",
-   "time": "2026-12-22T17:11:55.308764+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/k8m9NU4agzTqPJ0r/",
-   "time": "2026-12-22T17:12:06.926137+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72928",
    "time": "2026-12-22T18:00:55.200416+00:00"
@@ -10332,12 +10324,24 @@
    "url": "https://www.dhakapost.com/country/509035",
    "source": "dhakapost",
    "time": "2026-12-29T17:11:25.536613+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/xvpppkipzo",
+   "source": "prothomalo",
+   "time": "2026-12-29T17:20:49.871951+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/tube/news/%E0%A6%95%E0%A6%AC%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A6%93-%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%BE%E0%A6%A4_9fd9c64a8.html",
+   "source": "bdnews24",
+   "time": "2026-12-29T17:21:25.489178+00:00"
+  },
+  {
+   "url": "https://www.jugantor.com/national/1205581",
+   "source": "jugantor",
+   "time": "2026-12-29T17:21:36.674445+00:00"
   }
  ],
  "titles": [
-  "প্রশাসন-পুলিশ ক্যাডারে নিয়োগে ৩০০ নম্বরের বিশেষ বিসিএস পরীক্ষা",
-  "বাংলাদেশের পাটপণ্য রপ্তানিকারকদের ওপর ভারতের নতুন শুল্ক, বহাল থাকছে আগেরটিও",
-  "২০৩০ সালে মিসরের সিসি সত্যিই ক্ষমতা ছাড়বেন?",
   "শেখ হাসিনার পেট্রাপোলে আসা নিয়ে যা বলল ভারত",
   "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের ধাওয়া করছিলেন, বাসের ধাক্কায় প্রাণ গেল যুবদল নেতার",
   "মাহিয়া মাহির সন্তানের পিতৃপরিচয় নিয়ে প্রশ্ন রাষ্ট্রপক্ষের, আদালতে প্রতিবাদ",
@@ -10634,7 +10638,10 @@
   "টানা ৪ হারে মাহমুদউল্লাহদের বিদায়",
   "নাটোর বন্ধুসভার পাঠচক্রে কবি নজরুলের ‘বিদ্রোহী’",
   "বিএনপির মশালমিছিলে ট্রাক ঢুকে নিহত ১, আহত ১০",
-  "যশোরে এবার ডিবির ওসি প্রত্যাহার"
+  "যশোরে এবার ডিবির ওসি প্রত্যাহার",
+  "রাজনৈতিক দলগুলোকে সহিংসতা বন্ধের আহ্বান সুজনের",
+  "কবর দেওয়ার জায়গাও নেই সাতক্ষীরার প্রতাপনগরে",
+  "২০৫০ সালের মধ্যে কমতে পারে আবাদি জমির ৩০ শতাংশ"
  ],
  "seeded": [
   "banglanews24",
