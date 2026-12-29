@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70520",
-  "https://www.mzamin.com/article/70519",
-  "https://dailysangram.com/economy/banking-insurance/6GGyZiAlHxHAqLLd/",
-  "https://www.mzamin.com/article/70522",
   "https://www.mzamin.com/article/70521",
   "https://www.mzamin.com/article/70523",
   "https://dailysangram.com/bangladesh/national/M76VtKrSliy4RgAw/",
@@ -4999,13 +4995,13 @@
   "https://www.mzamin.com/article/75374",
   "https://www.jagonews24.com/country/news/1195386",
   "https://news.google.com/rss/articles/CBMickFVX3lxTE5LTzJjVG00elFfMVJkZWItME1ZdXh2SE1RQkp0dUozWUJHTWt6N1VhT1BQdjZqcVVKUGZoQUV5VnZ2Q2hPZlZFb1JBTVN3OWYybUlNMmR6WG9JTHBCNnJkUVNWUDRaTjZIczhaWWVZZXByZw",
-  "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2YnJheHFZMWxKQVd6SldJNlJpUXlmRl9DLWcxY25QVXExcVN2dngxWmVHeFhNMEdobU52bjVpU1h2M0NL"
+  "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2YnJheHFZMWxKQVd6SldJNlJpUXlmRl9DLWcxY25QVXExcVN2dngxWmVHeFhNMEdobU52bjVpU1h2M0NL",
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JQno2cE9hTE9vYk5kV1JLUkx1WVZfU1dyamFza19rN2NUYUF3VWpXbzd0b0ViX1Y4VGFRYl95ZXI1QTRzZml1blNVT0duaEVCWUtSV28teWxpUi1qSXc",
+  "https://bangla.bdnews24.com/bangladesh/vmkrovxq79",
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kTFBGUnY0XzlQS3hrNTJDMHNPSEdoX0IzeG12bU9LODEwbVdvYUIxZmd6TnVRY0pINjRYb1YzOHJPUXdXNkJuLXNaSTFSY0h6",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE9iZmt0d1JnUnNNanBwamo1bEEwd2UtTDJxdW5BTXVxd3BMVFRnanVqX0JaQ1VmVng3a0x3bkZfdDY3cTY1Tk14QkVHT3lSc2g4QVF4OU1tWW9DVHZlSWxabllvd1BGMnhCaU1oM2h6NTR0dw"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72942",
-   "time": "2026-12-22T18:40:55.944493+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72946",
    "time": "2026-12-23T02:00:45.194190+00:00"
@@ -10220,10 +10216,14 @@
    "url": "https://dailysangram.com/sports/cricket/xdilZHzbGMLB/",
    "source": "dailysangram",
    "time": "2026-12-29T18:31:05.599106+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/bangladesh/vmkrovxq79",
+   "source": "bdnews24",
+   "time": "2026-12-29T18:50:52.554585+00:00"
   }
  ],
  "titles": [
-  "বরিশালে শেখ হাসিনার ফুফাতো ভাইদের দুই বাড়িতে আগুন-ভাঙচুর",
   "তটিনীকে নিয়ে কী বললেন ইয়াশ রোহান?",
   "কার্যক্রম নিষিদ্ধ আ. লীগের অফিস দখল করে এনসিপির কার্যালয় ঘোষণা",
   "রাজশাহীতে ভেজালের ভিড়ে খাঁটি গুড় তৈরির লড়াই",
@@ -10522,7 +10522,8 @@
   "কুইজ বিজয়ীরা পেলেন ঢাকা–ইস্তাম্বুল–ঢাকা এয়ার টিকিটসহ নানা পুরস্কার",
   "বাণিজ্য সহজ করতে ৩ ডিজিটাল প্লাটফর্ম চালু",
   "প্রবাসী বাংলাদেশিদের বিনিয়োগ ও অংশগ্রহণে এগিয়ে আসতে হবে : অর্থমন্ত্রী",
-  "জাতীয় ক্রিকেট দলের হেড কোচের পদত্যাগ"
+  "জাতীয় ক্রিকেট দলের হেড কোচের পদত্যাগ",
+  "ভিটামিন এ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড চলছে, লক্ষ্য সোয়া ২ কোটি শিশু"
  ],
  "seeded": [
   "banglanews24",
