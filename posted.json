@@ -3921,25 +3921,29 @@
   "https://www.jagonews24.com/national/news/1195064",
   "https://www.jagonews24.com/economy/news/1195063",
   "https://news.google.com/rss/articles/CBMilwNBVV95cUxQZUVOX29VWGdqTzlVQlMxOC1KanJsUTlrbUpIM3J4M19Sb1NIY1dKYlIzRkc0Yk5sVE1LV3E5MWpXNTNTNjFtUUViY1BzejB3YVpjSXZHMktpakRPRmFfUjM0d0taN2hxbHFnUm1LcXVZbXA0TTJnaHNJTUtYY1N3R3g3N1FuOUJjY3FfRFdiUS1nWndQODlMTE93YkxZN0VVbmNnZV9ORWhCUklXY2NYYmJkUFFJbU1KeFFDaGFzVVM4andQc29pMWhGUktfd1FNaDY5RzJmb1hOYlVaMWVHMlB6Tlg2cVhVdm45akZfM3RudTg2dEhYZWhVSFNGT0I4SFVxSnJOYkVKVlBjWVZfS1d2aWtQQTVSVXMzWE9JZG1QcjhOazlISWd3UlRwUGswWnkzamJLZzF2N3UwVjhySFpsZUpNdEd6NjRUYUxOLUpXOUR2WHRHejBETnJEd0dENEI2OXJUYnlVUV9Jc0NyZzQyWjRjQ0tSYmF6b1p5djRzUHNtRFFsWmRvNzUxM1pRSjBmVTUzdw",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxVEVPWWRDTGlSVFFEeHptZEEyeDliX3N6MVZBMmZpQXlyVmFPcnRpS2JfTGJZT3llak5VTEZULVY3b25rQ0liZjBQSjRLWEtpYVo3R1lidlM0aHgtWGxsQS03VDFlMlVSZkJHUjFpcXNWUjFWTlZiNURIS2U"
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxVEVPWWRDTGlSVFFEeHptZEEyeDliX3N6MVZBMmZpQXlyVmFPcnRpS2JfTGJZT3llak5VTEZULVY3b25rQ0liZjBQSjRLWEtpYVo3R1lidlM0aHgtWGxsQS03VDFlMlVSZkJHUjFpcXNWUjFWTlZiNURIS2U",
+  "https://dailysangram.com/bangladesh/national/p9xZSYjYSoiM/",
+  "https://www.prothomalo.com/opinion/column/tq5fgjr1cn",
+  "https://www.dhakapost.com/lifestyle/508839",
+  "https://dailysangram.com/international/18oeV0z2lsZS/",
+  "https://www.prothomalo.com/world/usa/p4wvko2x4e",
+  "https://www.dhakapost.com/country/508838",
+  "https://www.haal.fashion/celeb/style/2oi6tt68tq",
+  "https://www.dhakapost.com/sports/508837",
+  "https://www.dhakapost.com/national/508835",
+  "https://www.dhakapost.com/entertainment/508834",
+  "https://www.jagonews24.com/country/news/1195081",
+  "https://www.jagonews24.com/country/news/1195080",
+  "https://www.mzamin.com/article/75030",
+  "https://www.jagonews24.com/feature/news/1195078",
+  "https://www.jagonews24.com/national/news/1195077",
+  "https://www.dhakapost.com/national/508836",
+  "https://dailysangram.com/bangladesh/politics/XPF3ULFoVASJ/",
+  "https://www.jagonews24.com/jago-jobs/news/1195076",
+  "https://www.jagonews24.com/literature/news/1195075",
+  "https://www.dhakapost.com/politics/508833"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/7gPfsBwmu8Sv/",
-   "time": "2026-12-22T05:10:54.404640+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/dSisJtKLGZDV/",
-   "time": "2026-12-22T05:11:15.191901+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/6Fr0AzYVHwt2/",
-   "time": "2026-12-22T05:11:27.411553+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72757",
-   "time": "2026-12-22T05:11:37.948977+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72758",
    "time": "2026-12-22T05:20:43.704383+00:00"
@@ -8820,19 +8824,59 @@
    "url": "https://www.dhakapost.com/sports/508827",
    "source": "dhakapost",
    "time": "2026-12-29T04:53:14.801845+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/p9xZSYjYSoiM/",
+   "source": "dailysangram",
+   "time": "2026-12-29T05:11:14.000480+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/column/tq5fgjr1cn",
+   "source": "prothomalo",
+   "time": "2026-12-29T05:11:23.878929+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/lifestyle/508839",
+   "source": "dhakapost",
+   "time": "2026-12-29T05:11:32.754548+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/18oeV0z2lsZS/",
+   "source": "dailysangram",
+   "time": "2026-12-29T05:11:42.537438+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/usa/p4wvko2x4e",
+   "source": "prothomalo",
+   "time": "2026-12-29T05:11:51.745252+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/508838",
+   "source": "dhakapost",
+   "time": "2026-12-29T05:12:00.878265+00:00"
+  },
+  {
+   "url": "https://www.haal.fashion/celeb/style/2oi6tt68tq",
+   "source": "prothomalo",
+   "time": "2026-12-29T05:12:10.836056+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/508837",
+   "source": "dhakapost",
+   "time": "2026-12-29T05:12:19.678141+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/508835",
+   "source": "dhakapost",
+   "time": "2026-12-29T05:12:28.804476+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/508834",
+   "source": "dhakapost",
+   "time": "2026-12-29T05:12:37.778953+00:00"
   }
  ],
  "titles": [
-  "হারের ম্যাচে ৩০ রানে এক উইকেট মোস্তাফিজের - MZamin",
-  "দেশের ৭০ শতাংশ পরিবার পুষ্টিকর খাবার কিনতে পারছে না: গবেষণা - MZamin",
-  "বিএনপি নেতার বিরুদ্ধে ভিক্ষুকের টাকা হাতিয়ে নেয়ার অভিযোগ - MZamin",
-  "কলকাতা থেকে উনি রওনা দেবেন আর ঢুকে যাবেন এত সোজা: রিজভী - MZamin",
-  "সেতু না থাকায়... - MZamin",
-  "ছোট পর্দায় আজকের খেলা - MZamin",
-  "ফ্যাসিবাদ যেন আর ফিরে আসতে না পারে, সবাইকে সজাগ থাকতে হবে: প্রেসিডেন্ট - MZamin",
-  "সিটির জয়ে হালান্দের নতুন কীর্তি দোনারুম্মাকে নিয়ে দুশ্চিন্তা - MZamin",
-  "বিকল্প রাস্তা ছাড়াই স্লুইস গেট দুর্ভোগে ৪০ হাজার মানুষ - MZamin",
-  "বছরের সেরা সাত আবিষ্কার - MZamin",
   "দৌলতপুর সীমান্ত দিয়ে হানিফসহ আওয়ামী লীগ নেতাদের প্রবেশের গুঞ্জন - MZamin",
   "বাধ্যতামূলক অবসর ও রাজনৈতিক নিয়োগ নিয়ে নানা বিতর্ক - MZamin",
   "সীতাকুণ্ডে ৫৯ হাজার শিশুকে ভিটামিন ‘এ’ খাওয়ানো হবে - MZamin",
@@ -9122,7 +9166,17 @@
   "চাপের মুখে যুক্তরাষ্ট্রের সঙ্গে কিউবা আলোচনা করবে না",
   "রাশমিকা–দীপিকাকে টপকে যাচ্ছেন, ১ হাজার কোটির খুব কাছে এই নায়িকা",
   "ডেঙ্গু নিয়ন্ত্রণে ব্যর্থতার পুনরাবৃত্তি নয়, প্রস্তুতির শুরু হোক এখনই",
-  "সেঞ্চুরি নয়, ম্যাচ জিততে না পারায় আক্ষেপ আকবরের"
+  "সেঞ্চুরি নয়, ম্যাচ জিততে না পারায় আক্ষেপ আকবরের",
+  "দীনেশ ত্রিবেদীকে পররাষ্ট্র মন্ত্রণালয়ে তলব",
+  "২০২৭ সালে বিশ্ব অর্থনীতিতে কি ধস নামবে, কেন এমন আশঙ্কা করা হচ্ছে",
+  "আপনি কি রাতের খাবারের পরপরই ঘুমিয়ে পড়েন?",
+  "মালয়েশিয়ার উপপ্রধানমন্ত্রীর পদ হারালেন জাহিদ হামিদি",
+  "কিউবায় মার্কিন হামলার তীব্র নিন্দা, অবিলম্বে অভিযান বন্ধের আহ্বান জানালেন নিউইয়র্কের মেয়র মামদানি",
+  "কাপাসিয়ায় ট্রাকের পেছনে মোটরসাইকেলের ধাক্কা, নিহত ২",
+  "পুরোনো ট্রেন্ডেই নতুন ফ্যাশন, বছরজুড়ে লেপার্ড প্রিন্টের দাপট",
+  "বিশ্ব নেতাদের ‘যুদ্ধ বন্ধের’ আহ্বান জানালেন রোনালদো",
+  "তুরস্কের সঙ্গে অত্যাধুনিক টি-১২৯ অ্যাটাক হেলিকপ্টার কেনার চুক্তি আজ",
+  "কাবিলার সেই ‘রোকেয়া’ একজন নয়, তিনজন!"
  ],
  "seeded": [
   "banglanews24",
