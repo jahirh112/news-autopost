@@ -4847,17 +4847,12 @@
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lSzNYQ19jY1dLeC1DSkhwZFl2SW9nX3pvVlpzZzlRQ1RvZmhTLWR6ejE5VTNJak5XdXZxLUE4TUhCZTBCLVMzOVRSajFuLTloaTFrR2hVMFl5MzFlVV9Cb2pnMWF6MVlreWcw",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOMEI2eXVfeFRZeWtqc1QxMlNRYUdaSFNnQzZMRjdnaUpOX3gwYzJmRDZscnhtOFktVUlncnBwdURtWjBzZVNLT0MydHJZYWttUHlEdGFTY1drbUdMejRSc0t5VDgtZ25q",
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zX2lQU3gyRnJaZHpEdk9fWHVIM0I2U1hteXZBZ0hydlNpRXdvQTE0QV9wVlFXTG1sdUFkTWJiekc4YlZsTTdqUzJpNTZvNDlvbC1VVHp2bkJseHcxaHowRzdxd2VJMkpreE5hSlVjT05qTjFRVEoyTA",
-  "https://www.mzamin.com/article/75072"
+  "https://www.mzamin.com/article/75072",
+  "https://www.prothomalo.com/bangladesh/frhagh301m",
+  "https://www.dhakapost.com/education/509002",
+  "https://www.jagonews24.com/country/news/1195332"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72820",
-   "time": "2026-12-22T14:01:10.704960+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72819",
-   "time": "2026-12-22T14:01:19.761172+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/j2SmSOzzy3YqVhsP/",
    "time": "2026-12-22T14:30:54.481394+00:00"
@@ -10029,11 +10024,19 @@
    "url": "https://www.prothomalo.com/bangladesh/cqmcx9p3ag",
    "source": "prothomalo",
    "time": "2026-12-29T13:50:54.443355+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/frhagh301m",
+   "source": "prothomalo",
+   "time": "2026-12-29T14:11:07.409910+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/education/509002",
+   "source": "dhakapost",
+   "time": "2026-12-29T14:11:16.130526+00:00"
   }
  ],
  "titles": [
-  "রাজধানীতে ছাত্রশিবিরের বিশাল বিক্ষোভ মিছিল",
-  "আন্তর্জাতিক শিক্ষাবিদদের মিলনমেলায় সিইউএসটির প্রথম সমাবর্তন",
   "ভাঙচুরের পর আগুন দেওয়া হলো কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কার্যালয়ে",
   "Daily Naya Diganta (দৈনিক নয়া দিগন্ত)",
   "কিউবাসহ আট দেশে ট্রাম্পের হামলা, যুদ্ধ থামানোর প্রতিশ্রুতির কী হলো?",
@@ -10331,7 +10334,9 @@
   "রোবোটিক সার্জারি চিকিৎসা খাতে অগ্রগতির উজ্জ্বল দৃষ্টান্ত : ডা. শাহাদাত",
   "কিউবায় সামরিক স্থাপনা নয়, চুলা তৈরি ও মাছ ধরার নৌকা মেরামতের কারখানায় হামলা চালিয়েছে যুক্তরাষ্ট্র",
   "যশোরের এসপি ও কোতোয়ালি থানার ওসিকে প্রত্যাহার",
-  "সাড়ে তিন কেজি ওজনের লোহার ‘হালো ব্রেস’ মাথায় নিয়ে ঘুরছেন সম্রাট"
+  "সাড়ে তিন কেজি ওজনের লোহার ‘হালো ব্রেস’ মাথায় নিয়ে ঘুরছেন সম্রাট",
+  "‘জুলাই পাঠাগার’ ব্যানারের ওপর সাদা কাগজে লেখা ‘চুরির টাকা ফেরত দে’",
+  "কারিগরি শিক্ষা বোর্ডের ২০২৭ সালের বর্ষপঞ্জি প্রকাশ, ছুটি ১৫৯ দিন"
  ],
  "seeded": [
   "banglanews24",
