@@ -4145,13 +4145,15 @@
   "https://www.prothomalo.com/entertainment/dhallywood/9b2ax1gnwb",
   "https://news.google.com/rss/articles/CBMixwRBVV95cUxQLWhCaFR5T1RaTExOZC0zOTYzakJyMmk5UzhmVjBzaFhaOExqbVBRWEpQdTZqbE02M1h2WjVxejlWQUF4dmRVTEZIbjNIX2FXeDZHeE5wazFJRm1YQjAtRWhKQnJkbWphV0FrOUM5ZU5sNkpKV2JwbXN3cWdEU3BxcnlMZkxJYV9NMnFPTmh4bmNEcjNOWnVkMWpMUlEyck5NNnYwQ1kxejdSbXI0a1Y2bkYxMm1vS2IwSUl4cVhRTDNuUXl0bzY0cFAzTTVuQWhPRTQ2eW4xU1R0S3BvNHFIREwzYXdtUldqdlRvbFZjTl9JSVllWVdRbU16UHZYUWNLMFdoZC1nWEFfREQzUEV3REFfZUxtNmN5SjZhSnAxSWtaeU1uX0dNbE92XzVhQmJwelc0bUtXN29mZjN1NTQyMXI5TkdZWTBXbGs4WjRZRnFsdXo1U1llRzB6Y3FNQUFBaGNZQkdEVFZYQUhzWmcwVTFYd0R0RVdjRnhBY1RPSHJvVTZEbGRDRDE4UHdINXR1LTQ0T2V4Z0FmTVZoM0lkUVpKNTItenJpaUszcHJLdXlKZXFlN3VNMTZXandaQnV6azNwdFJhb3JoMFNYUlRGRDB3aW5oTlVHVjNyem56QXl1dU95NkFLNlh3Y19xRzVMeUdCeWZsQ2xXNnNUYktZMS1GSGhkLUVTY2R6bVVGcm5BNzJFM01Jd3NDYjRlRjBfVGEySjhadUt4anF6M3o2ZkhpemRud0g0NzRCQ08yRjQxZFYwaldB",
   "https://www.dhakapost.com/politics/508913",
-  "https://www.jagonews24.com/politics/news/1195178"
+  "https://www.jagonews24.com/politics/news/1195178",
+  "https://www.prothomalo.com/bangladesh/district/xzjx280pqg",
+  "https://www.dhakapost.com/campus/508923",
+  "https://www.prothomalo.com/bangladesh/z1l2raq5mi",
+  "https://www.dhakapost.com/sports/508922",
+  "https://www.jagonews24.com/country/news/1195202",
+  "https://www.jagonews24.com/country/news/1195201"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72787",
-   "time": "2026-12-22T09:10:44.343977+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72791",
    "time": "2026-12-22T09:51:00.218351+00:00"
@@ -9320,13 +9322,29 @@
    "url": "https://www.prothomalo.com/world/asia/tdjazvcz89",
    "source": "prothomalo",
    "time": "2026-12-29T09:02:50.568435+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/xzjx280pqg",
+   "source": "prothomalo",
+   "time": "2026-12-29T09:11:29.447540+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/508923",
+   "source": "dhakapost",
+   "time": "2026-12-29T09:11:37.889689+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/z1l2raq5mi",
+   "source": "prothomalo",
+   "time": "2026-12-29T09:11:46.604604+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/508922",
+   "source": "dhakapost",
+   "time": "2026-12-29T09:11:55.177726+00:00"
   }
  ],
  "titles": [
-  "খুলনা মহানগর বিএনপির বিক্ষোভ",
-  "গাজীপুরে শেখ হাসিনার প্রতিকৃতিতে জুতা নিক্ষেপ এনসিপির",
-  "টি-টোয়েন্টির ভারসাম্য নিয়ে ভোগলের প্রশ্ন - MZamin",
-  "খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষে নাগরিক স্মরণসভা শুরু - MZamin",
   "সাত বছরেও ধোয়া হয়নি, সেই তোয়ালে নিয়েই ব্লান্ডেলের উদযাপন - MZamin",
   "সিলেট কারাগারে বন্দিদের মিছিলের চেষ্টা - MZamin",
   "বাংলাদেশের মানুষ শেখ হাসিনার ফাঁসি কার্যকর করা দেখার অপেক্ষা করছে: হুইপ দুলু - MZamin",
@@ -9622,7 +9640,11 @@
   "মোবাইল ফোন তল্লাশি, আওয়ামী লীগের সময়ের সঙ্গে বর্তমান পরিস্থিতি এক নয়",
   "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে বিটিভিতে বিশেষ আয়োজন",
   "চাকরিচ্যুত টেলিযোগাযোগ কর্মকর্তাকে পেট্রাপোলে দেখা গেল কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা–কর্মীদের সঙ্গে",
-  "বিশ্বে কোরীয় খাবারের জয়জয়কার, অথচ কদর হারাচ্ছে দক্ষিণ কোরিয়াতেই"
+  "বিশ্বে কোরীয় খাবারের জয়জয়কার, অথচ কদর হারাচ্ছে দক্ষিণ কোরিয়াতেই",
+  "মেয়েকে নিয়ে যাচ্ছিলেন বিদ্যালয়ে, সাঁকো পার হতে গিয়ে নদে পড়ে মায়ের মৃত্যু",
+  "ইবি শিক্ষিকা রুনা হত্যা মামলার আসামি শিক্ষার্থীদের হাতে আটক",
+  "সার্বভৌম রাষ্ট্রে নিরাপত্তা শুধু সীমান্ত \nসুরক্ষার মধ্যে সীমাবদ্ধ নয়: স্বরাষ্ট্রমন্ত্রী",
+  "হৃদয়বিদারক দৃশ্য, ধ্বংসস্তূপের পাশে ধুলোয় পড়ে আছে বিজয় মেডেল ও ট্রফি"
  ],
  "seeded": [
   "banglanews24",
