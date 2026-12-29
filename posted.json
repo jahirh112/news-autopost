@@ -4529,17 +4529,11 @@
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RN1JBMUVUTmlTYzFsSmtsZ3ZYX25DaFlIazg3VHQ4SkJHN2FqTVQ3V1RBeXp1VVhqWTI0d1BwSnVucWhMdTJOQTl6U2VscFpLYVlkRHhqQ0JrQQ",
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JUm85VVFUalZNMEprSFZja2dvSmJsd2RtcHdIakFpNGtEWGgzSmM4V2NwOEk4Ny03OXhEbXladFJOYld6eGphd1VfRjBxOEo0dVo5SmRURWZXSkxQaExtWjZUd1l4UGdzd050R1I4RWtpVWtMMWRmMA",
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2SU81X0Voc28yZjhud3BPMGQ1cUVHcjMtd1hOX0JSNjBwVmVrb2FMcmlpOENTZng5eDJjZVBpbkR6bllzSlpOeklESFMyZV9SNWc",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CS3hqcHo4V2twZG11aXJYSmRpZmJud0dLQndfYzNWeTBQaVRjdWk5ZkhVbEhTOUUxV24tY082VEV3djVqbXR1akdMaENvdkRqM2FBMENvcWRxaVJBS3ozcTZNZUFfeEtvRDNWSW53"
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CS3hqcHo4V2twZG11aXJYSmRpZmJud0dLQndfYzNWeTBQaVRjdWk5ZkhVbEhTOUUxV24tY082VEV3djVqbXR1akdMaENvdkRqM2FBMENvcWRxaVJBS3ozcTZNZUFfeEtvRDNWSW53",
+  "https://dailysangram.com/bangladesh/country-news/NzHN7EeSZXfvqY5m/",
+  "https://www.dhakapost.com/politics/508950"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/N3NwbZGTrvXnL4D6/",
-   "time": "2026-12-22T11:00:58.367092+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72797",
-   "time": "2026-12-22T11:01:08.110758+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72798",
    "time": "2026-12-22T11:01:18.492763+00:00"
@@ -9743,10 +9737,14 @@
    "url": "https://www.dhakapost.com/country/508947",
    "source": "dhakapost",
    "time": "2026-12-29T10:41:03.736940+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/NzHN7EeSZXfvqY5m/",
+   "source": "dailysangram",
+   "time": "2026-12-29T11:01:07.807324+00:00"
   }
  ],
  "titles": [
-  "সর্বদলীয় বৈঠকের যৌথ বিবৃতিতে যা যা রয়েছে",
   "শেখ হাসিনাকে কেন্দ্র করে নরেন্দ্র মোদি কার্যত ‘আগুন নিয়ে খেলছেন’",
   "বিগ ব্যাশ লীগে মালিকানা বদলের পথে মোস্তাফিজের দল - MZamin",
   "হাসিনা প্রশ্নে ড্যানিলোভিচের কোন পরামর্শ গ্রহণ করল ভারত? - MZamin",
@@ -10045,7 +10043,8 @@
   "খালেদা জিয়ার স্মরণসভায় প্রধানমন্ত্রী",
   "দেশে প্রায় প্রতি আট পরিবারের একটি ৭ দিনে অন্তত এক বেলা না খেয়ে থাকে",
   "৭ জেলায় সহিংসতায় নিহত ১৪",
-  "ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের"
+  "ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের",
+  "বগুড়ায় সাংবাদিকদের সাথে শ্রমিক নেতা গোলাম রব্বানীর মতবিনিময় সভা"
  ],
  "seeded": [
   "banglanews24",
