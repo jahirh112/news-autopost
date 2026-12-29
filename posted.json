@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/IKxGYRwjCEXRH3wb/",
-  "https://dailysangram.com/bangladesh/national/i27llN6RR1fnQtdd/",
-  "https://dailysangram.com/bangladesh/capital/LeLYbSTyCknxUGks/",
-  "https://www.mzamin.com/article/70471",
   "https://dailysangram.com/bangladesh/court/YHJs3Ggf5s9TTT5g/",
   "https://dailysangram.com/bangladesh/politics/z6fClMya4PSYmzha/",
   "https://dailysangram.com/bangladesh/crime/ROdSXoWew4CQENrW/",
@@ -4999,13 +4995,13 @@
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yeHozeVk3QVlsdUJsd1FvWko3RWtoM1ZLTEhVRTVreGJJRTJMQlJnbHJQaU9KWnZIUGF1T3d5c3FIWUNEellLVW9jalBrZVdBY2R0VmJwOA",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yVUppcFpqY2s0eDY2QVYtaWs3V0FZT2pPbXlaNE9HcTNKM3l1U2pHLU1WRURGWGlFdnhFaEw1b3VOMDRVdTNSY0tmRVFxN3hzSjFlVlhFcVR4c2pxZEE4bml5em0zT3Z2dlVCRkxB",
   "https://www.prothomalo.com/business/industry/3q0igkg3pq",
-  "https://www.dhakapost.com/sports/509036"
+  "https://www.dhakapost.com/sports/509036",
+  "https://www.bondhushava.com/activities/iwek9bchfg",
+  "https://www.prothomalo.com/bangladesh/district/trk4o6f6n9",
+  "https://www.dhakapost.com/country/509035",
+  "https://dailysangram.com/bangladesh/politics/jm6J40UXOrXTrLBI/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/cVzhBVLA0HcOkSgY/",
-   "time": "2026-12-22T17:11:02.851756+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/w7GQBJO15hmKNlKu/",
    "time": "2026-12-22T17:11:55.308764+00:00"
@@ -10321,12 +10317,24 @@
    "url": "https://www.dhakapost.com/sports/509036",
    "source": "dhakapost",
    "time": "2026-12-29T17:01:37.397782+00:00"
+  },
+  {
+   "url": "https://www.bondhushava.com/activities/iwek9bchfg",
+   "source": "prothomalo",
+   "time": "2026-12-29T17:10:56.218777+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/trk4o6f6n9",
+   "source": "prothomalo",
+   "time": "2026-12-29T17:11:05.464118+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509035",
+   "source": "dhakapost",
+   "time": "2026-12-29T17:11:25.536613+00:00"
   }
  ],
  "titles": [
-  "আকবরের ৯৫ রানের ইনিংসের পরও হারল ফরচুন",
-  "আগামীকাল ৬ থেকে ৫৯ মাস বয়সী শিশুদের ভিটামিন ‘এ’ খাওয়ানো হবে",
-  "রংপুরে জাপার কার্যালয়ে ভাঙচুর-অগ্নিসংযোগ, আ.লীগ নেতার বাড়িতে হামলা",
   "প্রশাসন-পুলিশ ক্যাডারে নিয়োগে ৩০০ নম্বরের বিশেষ বিসিএস পরীক্ষা",
   "বাংলাদেশের পাটপণ্য রপ্তানিকারকদের ওপর ভারতের নতুন শুল্ক, বহাল থাকছে আগেরটিও",
   "২০৩০ সালে মিসরের সিসি সত্যিই ক্ষমতা ছাড়বেন?",
@@ -10623,7 +10631,10 @@
   "ইসরায়েলি হামলায় হিজবুল্লাহর সামরিক প্রধান নিহত",
   "আপসহীন বেগম জিয়া রাজপথের সংগ্রাম থেকে রাষ্ট্রীয় মঞ্চে",
   "এবার চা–শিল্পের জন্য ১৫০০ কোটি টাকার তহবিল আসছে",
-  "টানা ৪ হারে মাহমুদউল্লাহদের বিদায়"
+  "টানা ৪ হারে মাহমুদউল্লাহদের বিদায়",
+  "নাটোর বন্ধুসভার পাঠচক্রে কবি নজরুলের ‘বিদ্রোহী’",
+  "বিএনপির মশালমিছিলে ট্রাক ঢুকে নিহত ১, আহত ১০",
+  "যশোরে এবার ডিবির ওসি প্রত্যাহার"
  ],
  "seeded": [
   "banglanews24",
