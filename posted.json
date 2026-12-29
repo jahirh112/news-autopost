@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70537",
-  "https://www.mzamin.com/article/70538",
-  "https://www.mzamin.com/article/70536",
-  "https://dailysangram.com/bangladesh/national/fagiZkSxk66a0It9/",
-  "https://www.mzamin.com/article/70542",
-  "https://dailysangram.com/bangladesh/national/4Kx3UYXVssbnTm8I/",
   "https://www.mzamin.com/article/70543",
   "https://dailysangram.com/bangladesh/national/8MDF1sM7xXscHSE7/",
   "https://dailysangram.com/bangladesh/country-news/dKoZt95zLbF7zjoi/",
@@ -4999,7 +4993,13 @@
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41ZDc2OUpUV1k3NjEtTnNtNnFsT001emVPRHNDUmtQSVVHRVlWTURpaG1VOFN1MTRKY0xaaGFpMzZwMmM3VUQ2QUVoaUtrM2YyaTRsTg",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xb1RXenVQNXBkdHRKMUcyZEpXMlgzb0RLMGw3RVRxaDZzZ2lVYUNJUHkwa2VsU25uZUd5cUtkQ0JDSm9vUVJBSENLQzdPYWk5cV9GMjBESlByc2F1TUFJQ0tWeFdYNTNVbUE0Q1lR",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpV1U4SVZqR0c4dkJxYUxWazJBZE95UU1vMU14RDVzV2xFZWc0ZldWMTRiX3lsdWRvRmhCbDVuLUJaVmVIcDVWMGUwQjlscUJxTWNpSUp6ZDFFNWloeWlna1lzd3llTTJOM1hBWmNB",
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZY19vMGlVTTB0ZWh5SzItc3JjVlhZdDM2dEtyYzlVV2czYUZuSGFtdjh2ZDF1anVXM2FwQldISGx6ZUJRXy1JbFJQb0c5QXJDXzVTNnJ5TUh4ZVBWNnNsRENHOHU5eUpQdWRv"
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZY19vMGlVTTB0ZWh5SzItc3JjVlhZdDM2dEtyYzlVV2czYUZuSGFtdjh2ZDF1anVXM2FwQldISGx6ZUJRXy1JbFJQb0c5QXJDXzVTNnJ5TUh4ZVBWNnNsRENHOHU5eUpQdWRv",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOaHRfSW9oT2liSkN6S3JsQ3lSMmZaZ2QtRXJXWTVfeFdhcE1yQksxVWNWMkMwVHlCQlhTY29hN2lkTWNKMllJcC05YThwT29RamFNS0xGc2k",
+  "https://bangla.bdnews24.com/health/me48mbdgda",
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wY3VSSVRPcW1uZXJQTm5NT2o1WU5aYmt4czFvQ19jUThxVnZiTXRrbVpIYmZPNHZPNHkxb3h5cUdpSXUxN2tWUWZzMXB4MWpOZ1lFSG93",
+  "https://bangla.bdnews24.com/tube/185ygcni9d",
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xS1JqVW92NzRpWkMtdjF4OERpN3RiX1BHNHJhcDdZbjFPSE5BMk5aYlBXVDFjSDRpMkREZEd3c1FuQm1lNFEwcHE3cUluTXRvdV9NcUxn",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWg0RHZKSmt1U01MOWVuaHRJOHpWSWthWHVuVzZUY1hCdXlHN0VEejdJNUdXV0lJUEpwRXY2TWV6cmFYanVHaUhENjRFMWJxeWtHM1ZKZzhjQklmM2tMLTV2eXVxM29oQ2FNY0ZiVENiUmNXTk00a0JIUTBwYVBPM1JPYXBobEYy"
  ],
  "posts": [
   {
@@ -10246,11 +10246,19 @@
    "url": "https://www.ntvbd.com/bangladesh/news-1859505",
    "source": "ntvbd",
    "time": "2026-12-29T19:11:11.391161+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/health/me48mbdgda",
+   "source": "bdnews24",
+   "time": "2026-12-29T19:20:51.541179+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/tube/185ygcni9d",
+   "source": "bdnews24",
+   "time": "2026-12-29T19:21:08.319073+00:00"
   }
  ],
  "titles": [
-  "৫২তম বিশেষ বিসিএসে প্রশাসন-পুলিশ ক্যাডারে ৭০০ কর্মকর্তা নিয়োগ",
-  "মাশরাফি গোপালগঞ্জে সন্ত্রাসী কর্মকাণ্ডে গিয়েছিলেন, দাবি ডিবির",
   "আওয়ামী লীগকে কেন্দ্র করে রাজনৈতিক অস্থিরতা-সংঘাতের দিকে এগোচ্ছে বাংলাদেশ?",
   "মাশরাফির বিরুদ্ধে সন্ত্রাসী কর্মকাণ্ডে অর্থ জোগান ও সংগঠক হিসেবে ভূমিকা রাখার অভিযোগ",
   "ঢাবিতে ‘প্রপদ’–এর কার্যালয়ে তালা দিলেন ছাত্রশক্তির নেতা-কর্মীরা",
@@ -10548,7 +10556,9 @@
   "বান্দরবানের রুমার ৪ ইউনিয়নের নির্বাচন স্থগিত",
   "গোপালগঞ্জে পরীক্ষাকেন্দ্র বহাল রাখার দাবি",
   "৯ শিক্ষাপ্রতিষ্ঠানের শিক্ষক-কর্মচারীদের বিষয়ে ঢাকা বোর্ডের বড় সিদ্ধান্ত",
-  "মিথ‍্যা মামলা, কারাবরণ ও মুক্তি—মাঝে দীর্ঘ আইনি লড়াই"
+  "মিথ‍্যা মামলা, কারাবরণ ও মুক্তি—মাঝে দীর্ঘ আইনি লড়াই",
+  "হামের উপসর্গ নিয়ে আরও ৩ মৃত্যু, প্রাণহানি ১৫০০ ছাড়াল",
+  "এখন ‘অল ফোর্স অলআউট অপারেশন’ হবে: সালাহউদ্দিন আহমদ"
  ],
  "seeded": [
   "banglanews24",
