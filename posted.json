@@ -4648,33 +4648,11 @@
   "https://www.prothomalo.com/education/examination/no0q8aniqo",
   "https://www.dhakapost.com/sports/508982",
   "https://www.jagonews24.com/country/news/1195301",
-  "https://dailysangram.com/bangladesh/country-news/Ruw7FlHoJrKKJJvC/"
+  "https://dailysangram.com/bangladesh/country-news/Ruw7FlHoJrKKJJvC/",
+  "https://www.prothomalo.com/technology/8lrwn2sycx",
+  "https://dailysangram.com/bangladesh/capital/YAeJ3w6uNkuQPd9e/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/PLm8lEx1jrQwY8EB/",
-   "time": "2026-12-22T12:51:11.478878+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72813",
-   "time": "2026-12-22T12:51:32.145386+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72812",
-   "time": "2026-12-22T12:51:43.182780+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72811",
-   "time": "2026-12-22T12:51:53.876016+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/sZwmOFeNp0mJdseg/",
-   "time": "2026-12-22T13:00:55.923257+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/thzSJztnYF9LgiBM/",
-   "time": "2026-12-22T13:01:06.352831+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/wiLIb7E9UhQmw0EK/",
    "time": "2026-12-22T13:10:44.194771+00:00"
@@ -9849,10 +9827,14 @@
    "url": "https://dailysangram.com/bangladesh/country-news/Ruw7FlHoJrKKJJvC/",
    "source": "dailysangram",
    "time": "2026-12-29T12:50:59.825890+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/technology/8lrwn2sycx",
+   "source": "prothomalo",
+   "time": "2026-12-29T13:01:18.690283+00:00"
   }
  ],
  "titles": [
-  "কনটেন্ট নির্বাচনে জুরি বোর্ডের নেতৃত্বে অমিতাভ রেজা চৌধুরী, সময় বাড়ল ১০ জানুয়ারি পর্যন্ত - MZamin",
   "সীমান্তে নিরাপত্তা জোরদারে মাদরা বিজিবি ক্যাম্প পরিদর্শন করলেন এমপি ইজ্জত উল্লাহ",
   "প্রধানমন্ত্রীর সঙ্গে দক্ষিণ এশিয়ার ৫ দেশের মন্ত্রীদের পৃথক সাক্ষাৎ - MZamin",
   "মামলা ছাড়াই খেলাপি ঋণ অবলোপনের সুযোগ দিলো বাংলাদেশ ব্যাংক - MZamin",
@@ -10151,7 +10133,8 @@
   "চাঁদা না পেয়ে খুলনায় স্কয়ার ডায়াগনস্টিক সেন্টারে হামলা, ভাঙচুর",
   "প্রাইভেটে এইচএসসি পরীক্ষা দিতে চাইলে মানতে হবে যেসব শর্ত",
   "ম্যানসিটি ছাড়ার কথা ভাবছেন চেরকি",
-  "ভিটামিন-এ প্লাস ক্যাপসুল খেতে বাদ পড়েনি বাগাতিপাড়ার ভ্রাম্যমাণ বেদে পল্লীর শিশুরা"
+  "ভিটামিন-এ প্লাস ক্যাপসুল খেতে বাদ পড়েনি বাগাতিপাড়ার ভ্রাম্যমাণ বেদে পল্লীর শিশুরা",
+  "এক ওয়েবসাইটেই পাওয়া যাচ্ছে ওমরাহ ও সৌদি ভ্রমণের সব সেবা"
  ],
  "seeded": [
   "banglanews24",
