@@ -4106,7 +4106,11 @@
   "https://www.jagonews24.com/country/news/1195152",
   "https://www.dhakapost.com/politics/508885",
   "https://www.jagonews24.com/politics/news/1195144",
-  "https://www.dhakapost.com/politics/508881"
+  "https://www.dhakapost.com/politics/508881",
+  "https://www.prothomalo.com/bangladesh/9z92h4ybp8",
+  "https://www.prothomalo.com/bangladesh/np7926ry8v",
+  "https://www.jagonews24.com/politics/news/1195155",
+  "https://www.jagonews24.com/politics/news/1195153"
  ],
  "posts": [
   {
@@ -9259,11 +9263,19 @@
    "url": "https://www.prothomalo.com/sports/football/1wp065jks4",
    "source": "prothomalo",
    "time": "2026-12-29T07:41:15.979422+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/9z92h4ybp8",
+   "source": "prothomalo",
+   "time": "2026-12-29T07:50:51.809874+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/np7926ry8v",
+   "source": "prothomalo",
+   "time": "2026-12-29T07:51:00.804890+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশে ভারতীয় নাগরিকদের চলাচল সীমিত রাখার পরামর্শ দিল্লির - MZamin",
-  "সেশন চার্জের নামে পুনঃভর্তি ফি আদায় স্থগিত করলেন হাইকোর্ট - MZamin",
   "কিশোরগঞ্জে আওয়ামী লীগের মিছিল থেকে গুলি, বিএনপির ১৭ জন গুলিবিদ্ধ - MZamin",
   "হাসিনা জাতে মাতাল তালে ঠিক, সবাইরে ফালাইয়া দিল্লী চলে যাইতেছে",
   "রাশফোর্ড-ফার্নান্দেজের ইতিহাস, জয়ে স্বস্তি ইউনাইটেডের - MZamin",
@@ -9561,7 +9573,9 @@
   "ঢাকা দক্ষিণ সিটি কর্পোরেশনে নিয়োগ বিজ্ঞপ্তি, নেবে ১,৮১০ জন",
   "বেনাপোলে যাত্রী পারাপার বন্ধ থাকায় লম্বা লাইন, আমদানি–রপ্তানি বাণিজ্য শুরু",
   "শিশুদের সুস্বাস্থ্য নিশ্চিত করতে পুষ্টি এবং স্বাস্থ্যসেবার বিকল্প নেই",
-  "মেসি–রোনালদোদের জাদু আগেই দেখিয়ে গেছেন পেলে"
+  "মেসি–রোনালদোদের জাদু আগেই দেখিয়ে গেছেন পেলে",
+  "ভারতকে স্পষ্ট বার্তা দেওয়া হয়েছে, প্রত্যর্পণ ছাড়া সন্ত্রাসী শেখ হাসিনাকে ফিরিয়ে নেব না: হুমায়ুন কবির",
+  "জনগণ ঐক্যবদ্ধভাবে বিতাড়িত ফ্যাসিবাদী চক্রের ষড়যন্ত্র রুখে দিয়েছে: প্রধানমন্ত্রী"
  ],
  "seeded": [
   "banglanews24",
