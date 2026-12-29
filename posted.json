@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70526",
-  "https://dailysangram.com/bangladesh/country-news/N3nwt34jVyuzV9uQ/",
-  "https://www.mzamin.com/article/70527",
-  "https://dailysangram.com/bangladesh/country-news/mMvyeuUavuTitB2U/",
-  "https://www.mzamin.com/article/70528",
   "https://dailysangram.com/bangladesh/court/vpgsp85BzFH8Eqso/",
   "https://www.mzamin.com/article/70529",
   "https://dailysangram.com/bangladesh/country-news/A2njLPjYyfgX5Yso/",
@@ -4999,7 +4994,12 @@
   "https://bangla.bdnews24.com/samagrabangladesh/y604a81ftz",
   "https://news.google.com/rss/articles/CBMickFVX3lxTE4tR20wa1JuTUtUdG1lTmphY3R3LTZrdXRpM0JhME9OVk13am5KMDJCT0lDaHlLOUcwcVgzZ2hWUHp3VWpZN3ItVUZFcDdqWTJvaFNmOTRqSDdNNjQyNXJVcFhpMm1vU0hkcEpqVU9PbldxZw",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvY3pvU2xFQ2J0NTJWNVluVnVTeXlweTFsYXdTSTRLbXhjbU1fYVh0dTZpTVgxQU1VRTY3alV0b3Y5V1NManVKQWl3OE81TkZnRXJF",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zNDZQQkd1YVM1Uk5JZjdObzFYNjQ0NkI2QUNmVHpIQWc3Ul9mbTIwXy1zZzZwcDlxdk5MQ192WHUzeVBhR01VM2VIRUN4cXpRMllMTkVXS3BSN2c"
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zNDZQQkd1YVM1Uk5JZjdObzFYNjQ0NkI2QUNmVHpIQWc3Ul9mbTIwXy1zZzZwcDlxdk5MQ192WHUzeVBhR01VM2VIRUN4cXpRMllMTkVXS3BSN2c",
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1TVA1emNST0RuN0h5cUZGdlU2NWFfVHdOalVBSFo4TWltTWl6eXNjWG90QXRCZEFBb3dpTEhqMmdDbHEtU21sNlZkZkhNTXpMVHFxR1B3",
+  "https://bangla.bdnews24.com/tube/yunz5yuwnf",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NSmctNDlTbC1zNDFYc1BaMTNJNExNVnp3UEVFdjMyaXkxZHk1SXB0bTZVbzZjQjluSTFUbnVpQzNnQmdTNUFfbmNtR0xaMlV4NzZtbjhURUE",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92UDItY1JqVU5iTnAwYjk5bFJXbVdvSlZzWGNkdnJIclcxN200RjdqejdLem9iS3h6UHR3VHpUZkFfMFpDcnBwQmtlNERVLXliMVpZeUpIWjE",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE12aU10OVNNbVZMTmZtR3I5cHBCMzcybHlDeUxrOHVyU0pVSDZJcGZTWHhFajRuQXdVbzlwQWhaSVNLNFBvZzczVWtZOFFvdFdJRGFfbE40U0MzekllcllnZDdVLUZCbGRpYlB3QkNDeU5zWFZiZW0taUpZSQ"
  ],
  "posts": [
   {
@@ -10231,10 +10231,14 @@
    "url": "https://bangla.bdnews24.com/samagrabangladesh/y604a81ftz",
    "source": "bdnews24",
    "time": "2026-12-29T18:56:24.748556+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/tube/yunz5yuwnf",
+   "source": "bdnews24",
+   "time": "2026-12-29T19:01:04.610793+00:00"
   }
  ],
  "titles": [
-  "রাজশাহীতে ভেজালের ভিড়ে খাঁটি গুড় তৈরির লড়াই",
   "‘আমলনামা’র জয়জয়কার, পুরস্কার পেলেন জয়া থেকে তটিনী, আর কারা",
   "শামীমের ৬০ রানের পর আকবরের ৯৫, তবু ডি থ্রিতে আলো ছড়াতে পারছেন না তারকারা",
   "৫২তম বিশেষ বিসিএসে প্রশাসন-পুলিশ ক্যাডারে ৭০০ কর্মকর্তা নিয়োগ",
@@ -10533,7 +10537,8 @@
   "জাতীয় ক্রিকেট দলের হেড কোচের পদত্যাগ",
   "ভিটামিন এ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড চলছে, লক্ষ্য সোয়া ২ কোটি শিশু",
   "বাংলাদেশের তীব্র নিন্দা ও প্রতিবাদ, ভারত যা বলল",
-  "বান্দরবানের রুমার ৪ ইউনিয়নের নির্বাচন স্থগিত"
+  "বান্দরবানের রুমার ৪ ইউনিয়নের নির্বাচন স্থগিত",
+  "গোপালগঞ্জে পরীক্ষাকেন্দ্র বহাল রাখার দাবি"
  ],
  "seeded": [
   "banglanews24",
