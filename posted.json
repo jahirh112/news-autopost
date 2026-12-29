@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/LCxn0p6eQj34w5DY/",
-  "https://dailysangram.com/bangladesh/national/5PWM1GPZBR6KSVTh/",
   "https://dailysangram.com/bangladesh/capital/IKxGYRwjCEXRH3wb/",
   "https://dailysangram.com/bangladesh/national/i27llN6RR1fnQtdd/",
   "https://dailysangram.com/bangladesh/capital/LeLYbSTyCknxUGks/",
@@ -4999,17 +4997,11 @@
   "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0SG5vbFdJb3hXMVhSRU04UUw0Yll2cmFqVWgzS0xmRlBac3pneVF4dVlPSHlXR2JnUE1pMFRnVl9wUDVyVEViYTZWNnlyQkkyODIyX3RnSXV4TmdIRkU3c05JZWZWQlY3SHVuS1BMZE9kbmtXY3c",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SMnRMVDltNGFablFwTUItRHVRdkxkUnJlOXlQVWY5RGVvZGtCRFN6SjZsYTJMLVUtUkF5ejJBc2g0MjB4QVlJb0xsYXZ1MDVNOTdCRmxDRm9lQzlWNlk1U2I5ZVdIUk4wZ2FMSXlR",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yeHozeVk3QVlsdUJsd1FvWko3RWtoM1ZLTEhVRTVreGJJRTJMQlJnbHJQaU9KWnZIUGF1T3d5c3FIWUNEellLVW9jalBrZVdBY2R0VmJwOA",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yVUppcFpqY2s0eDY2QVYtaWs3V0FZT2pPbXlaNE9HcTNKM3l1U2pHLU1WRURGWGlFdnhFaEw1b3VOMDRVdTNSY0tmRVFxN3hzSjFlVlhFcVR4c2pxZEE4bml5em0zT3Z2dlVCRkxB"
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yVUppcFpqY2s0eDY2QVYtaWs3V0FZT2pPbXlaNE9HcTNKM3l1U2pHLU1WRURGWGlFdnhFaEw1b3VOMDRVdTNSY0tmRVFxN3hzSjFlVlhFcVR4c2pxZEE4bml5em0zT3Z2dlVCRkxB",
+  "https://www.prothomalo.com/business/industry/3q0igkg3pq",
+  "https://www.dhakapost.com/sports/509036"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/94CijWHXTmfSYc4l/",
-   "time": "2026-12-22T17:01:04.772155+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/78avQrpPJHzNjFWV/",
-   "time": "2026-12-22T17:01:39.890348+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/cVzhBVLA0HcOkSgY/",
    "time": "2026-12-22T17:11:02.851756+00:00"
@@ -10319,11 +10311,19 @@
    "url": "https://dailysangram.com/bangladesh/national/ESNp6rJcubCxzTvM/",
    "source": "dailysangram",
    "time": "2026-12-29T16:51:33.409617+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/industry/3q0igkg3pq",
+   "source": "prothomalo",
+   "time": "2026-12-29T17:01:05.006118+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509036",
+   "source": "dhakapost",
+   "time": "2026-12-29T17:01:37.397782+00:00"
   }
  ],
  "titles": [
-  "যশোরে অগ্নিসংযোগ, ভাঙচুর ও লুটপাটের ঘটনায় থানায় একাধিক অভিযোগ",
-  "ছেলেকে চিনতে পারছেন না, কী হয়েছে জন আব্রাহামের মায়ের?",
   "আকবরের ৯৫ রানের ইনিংসের পরও হারল ফরচুন",
   "আগামীকাল ৬ থেকে ৫৯ মাস বয়সী শিশুদের ভিটামিন ‘এ’ খাওয়ানো হবে",
   "রংপুরে জাপার কার্যালয়ে ভাঙচুর-অগ্নিসংযোগ, আ.লীগ নেতার বাড়িতে হামলা",
@@ -10621,7 +10621,9 @@
   "জনপ্রতি বেতন ৮ ডলার, অস্ত্রোপচার মুঠোফোনের আলোয়, কেমন দেশ কিউবা?",
   "নেটিজেনদের কটাক্ষের জবাব দিলেন বিজয়",
   "ইসরায়েলি হামলায় হিজবুল্লাহর সামরিক প্রধান নিহত",
-  "আপসহীন বেগম জিয়া রাজপথের সংগ্রাম থেকে রাষ্ট্রীয় মঞ্চে"
+  "আপসহীন বেগম জিয়া রাজপথের সংগ্রাম থেকে রাষ্ট্রীয় মঞ্চে",
+  "এবার চা–শিল্পের জন্য ১৫০০ কোটি টাকার তহবিল আসছে",
+  "টানা ৪ হারে মাহমুদউল্লাহদের বিদায়"
  ],
  "seeded": [
   "banglanews24",
