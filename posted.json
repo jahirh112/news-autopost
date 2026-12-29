@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/cTFxsIeSo0twMe4n/",
-  "https://dailysangram.com/bangladesh/crime/SIM01qELyqeJdDJS/",
-  "https://dailysangram.com/bangladesh/country-news/Am0A3IHFPW3IIGdb/",
-  "https://www.mzamin.com/article/70568",
   "https://dailysangram.com/bangladesh/country-news/GvWo1MVjA9oDY2fQ/",
   "https://dailysangram.com/bangladesh/crime/h91dZa6GIuMrv5Mj/",
   "https://dailysangram.com/bangladesh/national/iHfQsr4QeABSDsh2/",
@@ -4999,7 +4995,11 @@
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Bckc0WkVncnlhM042YXlscE5JMU5TTFVQRVVCQ1pOdnhOaGc3MWtRUG1WOU44LUNHaEhYUjhkSkw2UWs0NS1rUkV0ZlplS0Z5OWRv",
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZMTNwZWs3UENvSXJEYy1mOGVOUjhydDNwOXpfZGR5eW8tckI4QkpGczRwWnlJWWE5M0lNam04cUd1RXlueFl3NkdONjFoZmNxYWc",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZNTd0SFhsb1FJUk80U1k2dTBMQTBhSTVuTmVBREpHSXFZMnZscC1lTW9reUtRQWZZVlNBcEFsSnJ0cnppckhqRDAzVG9JSko5Vjhtc3UtTmh4cDI2OGZSVnBGX3lxdFlPV1E",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHT1FQRFJzeVNydkpoeHNDR182Q3RnT05nVldjb0ZOa296UXNsOVhXVVNDY3c5bUJ5Rm4yeGdxaUNidUd1bzdvdFpBbmZQNWhEa3dRRXktSFI4Q0N1NnNhUDdmeEVPWFUzN3B5NmhKbW9Gc2Vf"
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHT1FQRFJzeVNydkpoeHNDR182Q3RnT05nVldjb0ZOa296UXNsOVhXVVNDY3c5bUJ5Rm4yeGdxaUNidUd1bzdvdFpBbmZQNWhEa3dRRXktSFI4Q0N1NnNhUDdmeEVPWFUzN3B5NmhKbW9Gc2Vf",
+  "https://www.prothomalo.com/business/aje68a7uzh",
+  "https://www.dhakapost.com/country/509043",
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSUNoamo1b0FTeGNYZ3c0UGxPaGNkRTdBZnpWZTRIYWFfLUZobDgwVHltLTdrYWZBUVFDN2hsQnJBYzN2ZmJrR2xKdFc5Qi1QbXJ0MTdOR3MzbTJldm1xbHlGNVZPM2J5ZjJMMm9YanBmTmc",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE84MWVMX29qc0k0dXJzSWlBYlZLUmVsQnowMVUtTHI4UUdYelBVLXNES1hMd3dNclh5NEo5aGlVVDhWck8teHh1bGptWDlRamRYU1E4d3dzVVZCTWx5amRxVTcxN196Ym5rdkMw"
  ],
  "posts": [
   {
@@ -10266,10 +10266,14 @@
    "url": "https://www.dhakapost.com/country/509042",
    "source": "dhakapost",
    "time": "2026-12-29T20:01:08.697324+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/aje68a7uzh",
+   "source": "prothomalo",
+   "time": "2026-12-29T20:30:58.910657+00:00"
   }
  ],
  "titles": [
-  "ঢাবিতে ‘প্রপদ’–এর কার্যালয়ে তালা দিলেন ছাত্রশক্তির নেতা-কর্মীরা",
   "শেখ হাসিনার ফুফাতো ভাই শেখ ফজলুর রহমানসহ দুজন ৭ দিনের রিমান্ডে",
   "গোপালগঞ্জ থেকে ফেরার পথে আটক ১৩, মিলল অস্ত্র-বোমা",
   "৭ জেলায় সহিংসতায় নিহত ১৪",
@@ -10568,7 +10572,8 @@
   "হামের উপসর্গ নিয়ে আরও ৩ মৃত্যু, প্রাণহানি ১৫০০ ছাড়াল",
   "এখন ‘অল ফোর্স অলআউট অপারেশন’ হবে: সালাহউদ্দিন আহমদ",
   "শেখ হাসিনার স্বেচ্ছায় ফেরার প্রক্রিয়াকে যৌক্তিক মনে করে ভারত",
-  "ভোলায় কার্যক্রম নিষিদ্ধ আ. লীগের কার্যালয়ে টানানো হল এনসিপির ব্যানার"
+  "ভোলায় কার্যক্রম নিষিদ্ধ আ. লীগের কার্যালয়ে টানানো হল এনসিপির ব্যানার",
+  "পোশাকশ্রমিকের ন্যূনতম মজুরি বাড়ল ৪ হাজার ৫০০ টাকা, প্রজ্ঞাপন জারি"
  ],
  "seeded": [
   "banglanews24",
