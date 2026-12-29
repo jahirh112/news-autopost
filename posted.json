@@ -4962,7 +4962,13 @@
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tR2pldUxYaGczcE96Z2Z5d0JnX1BNQ01jMTVmR3I3V3dJWmtTekw4RWNwOG5tZ25aQk5BZ2VjRmdIckpWT1c2NHllTERhRnE5WFdGUTMwMkFkRUU",
   "https://www.jagonews24.com/social-media/news/1195365",
   "https://www.jagonews24.com/politics/news/1195363",
-  "https://www.jagonews24.com/politics/news/1195362"
+  "https://www.jagonews24.com/politics/news/1195362",
+  "https://www.dhakapost.com/sports/509021",
+  "https://www.dhakapost.com/video/509020",
+  "https://www.jagonews24.com/campus/news/1195366",
+  "https://www.dhakapost.com/sports/509019",
+  "https://www.jagonews24.com/country/news/1195368",
+  "https://www.jagonews24.com/economy/news/1195367"
  ],
  "posts": [
   {
@@ -10176,13 +10182,29 @@
    "url": "https://www.jagonews24.com/social-media/news/1195365",
    "source": "jagonews24",
    "time": "2026-12-29T15:41:19.267716+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509021",
+   "source": "dhakapost",
+   "time": "2026-12-29T15:50:52.960288+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/video/509020",
+   "source": "dhakapost",
+   "time": "2026-12-29T15:52:30.272132+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/campus/news/1195366",
+   "source": "jagonews24",
+   "time": "2026-12-29T15:52:40.449735+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509019",
+   "source": "dhakapost",
+   "time": "2026-12-29T15:52:50.595904+00:00"
   }
  ],
  "titles": [
-  "যুক্তরাষ্ট্রের গোপন নথিতে কেন রবীন্দ্রনাথের নাম উঠেছিল",
-  "১২৫ টাকা ছাড়াল নগদ ডলারের দর : খোলাবাজার নয়, বৈধ পথে কেনার পরামর্শ",
-  "ধ্বংসস্তূপে আটকে পড়া ১২১ মার্কিন সেনা, ২৫ বছর পরও ভুলতে পারেননি দর্শক",
-  "সিরাজগঞ্জে বিএনপি-আ.লীগ সংঘর্ষে আহত ১২",
   "নিষিদ্ধ ছাত্রলীগের পক্ষের পোস্টে লাভ রিঅ্যাকশন দেওয়ায় শিক্ষার্থীকে পুলিশে সোপর্দ",
   "হৃদয়ের ‘আউট’ নিয়ে বন্ধ ছিল খেলা",
   "প্রায় সাড়ে ৩১ কোটি টাকার ইয়াবা উদ্ধার করেছে বিজিবি",
@@ -10478,7 +10500,11 @@
   "বিগ বসের বদ্ধ ঘর থেকে নেপালের খোলা আকাশের নিচে মনামী, দেখুন ১০ ছবি",
   "চট্টগ্রামে তিন তারকা হোটেল বন্ধ করে দিলেন এনসিপির নেতা-কর্মীরা",
   "বিদেশে যাওয়ার আবেদন নাকচ, প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা নিতে প্রধানমন্ত্রীর নির্দেশ",
-  "হত্যার হুমকি পেয়েও দায়িত্ব পালনে পিছপা হইনি: প্রেস মিনিস্টার সাইদুর"
+  "হত্যার হুমকি পেয়েও দায়িত্ব পালনে পিছপা হইনি: প্রেস মিনিস্টার সাইদুর",
+  "বড় ব্যবধানের জয়ে সিরিজ সমতায় ফিরল প্রোটিয়ারা",
+  "ঢাকায় ৩২টি বাস রুট, ২০২৭ সালে যাতায়াত ব্যবস্থায় কী পরিবর্তন আসবে?",
+  "কৃষিগুচ্ছ ভর্তি পরীক্ষায় জালিয়াতি ঠেকাতে ওএমআরে নতুন ব্যবস্থা",
+  "লড়াই করে ম্যাচ হারায় সন্তুষ্ট সুজন"
  ],
  "seeded": [
   "banglanews24",
