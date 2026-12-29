@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/GvWo1MVjA9oDY2fQ/",
   "https://dailysangram.com/bangladesh/crime/h91dZa6GIuMrv5Mj/",
   "https://dailysangram.com/bangladesh/national/iHfQsr4QeABSDsh2/",
   "https://dailysangram.com/bangladesh/education-campus/S5RalOH6Y5SL66L2/",
@@ -4999,7 +4998,8 @@
   "https://www.prothomalo.com/business/aje68a7uzh",
   "https://www.dhakapost.com/country/509043",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSUNoamo1b0FTeGNYZ3c0UGxPaGNkRTdBZnpWZTRIYWFfLUZobDgwVHltLTdrYWZBUVFDN2hsQnJBYzN2ZmJrR2xKdFc5Qi1QbXJ0MTdOR3MzbTJldm1xbHlGNVZPM2J5ZjJMMm9YanBmTmc",
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE84MWVMX29qc0k0dXJzSWlBYlZLUmVsQnowMVUtTHI4UUdYelBVLXNES1hMd3dNclh5NEo5aGlVVDhWck8teHh1bGptWDlRamRYU1E4d3dzVVZCTWx5amRxVTcxN196Ym5rdkMw"
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE84MWVMX29qc0k0dXJzSWlBYlZLUmVsQnowMVUtTHI4UUdYelBVLXNES1hMd3dNclh5NEo5aGlVVDhWck8teHh1bGptWDlRamRYU1E4d3dzVVZCTWx5amRxVTcxN196Ym5rdkMw",
+  "https://www.prothomalo.com/bangladesh/mjy7h8mfj4"
  ],
  "posts": [
   {
@@ -10271,10 +10271,14 @@
    "url": "https://www.prothomalo.com/business/aje68a7uzh",
    "source": "prothomalo",
    "time": "2026-12-29T20:30:58.910657+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/mjy7h8mfj4",
+   "source": "prothomalo",
+   "time": "2026-12-29T20:40:47.634477+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনার ফুফাতো ভাই শেখ ফজলুর রহমানসহ দুজন ৭ দিনের রিমান্ডে",
   "গোপালগঞ্জ থেকে ফেরার পথে আটক ১৩, মিলল অস্ত্র-বোমা",
   "৭ জেলায় সহিংসতায় নিহত ১৪",
   "এবার কিউবায় যুক্তরাষ্ট্রের হামলা",
@@ -10573,7 +10577,8 @@
   "এখন ‘অল ফোর্স অলআউট অপারেশন’ হবে: সালাহউদ্দিন আহমদ",
   "শেখ হাসিনার স্বেচ্ছায় ফেরার প্রক্রিয়াকে যৌক্তিক মনে করে ভারত",
   "ভোলায় কার্যক্রম নিষিদ্ধ আ. লীগের কার্যালয়ে টানানো হল এনসিপির ব্যানার",
-  "পোশাকশ্রমিকের ন্যূনতম মজুরি বাড়ল ৪ হাজার ৫০০ টাকা, প্রজ্ঞাপন জারি"
+  "পোশাকশ্রমিকের ন্যূনতম মজুরি বাড়ল ৪ হাজার ৫০০ টাকা, প্রজ্ঞাপন জারি",
+  "আওয়ামী লীগের যাত্রাবাড়ীর এক নেতাকে পুলিশে দিল জগন্নাথ বিশ্ববিদ্যালয় ছাত্রদল"
  ],
  "seeded": [
   "banglanews24",
