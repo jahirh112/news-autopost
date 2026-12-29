@@ -4639,17 +4639,11 @@
   "https://www.prothomalo.com/bangladesh/district/byxika8enh",
   "https://www.jagonews24.com/national/news/1195283",
   "https://dailysangram.com/bangladesh/national/qvrqswOICvt5B1NF/",
-  "https://www.prothomalo.com/lifestyle/health/lzqt3xqt2v"
+  "https://www.prothomalo.com/lifestyle/health/lzqt3xqt2v",
+  "https://www.prothomalo.com/video/bangladesh/atnior9s9q",
+  "https://www.prothomalo.com/politics/zu82uf4y1v"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72808",
-   "time": "2026-12-22T12:20:40.659979+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72807",
-   "time": "2026-12-22T12:20:51.238516+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/OMx7Sks0vw8iXkBK/",
    "time": "2026-12-22T12:40:44.901392+00:00"
@@ -9834,10 +9828,14 @@
    "url": "https://www.prothomalo.com/lifestyle/health/lzqt3xqt2v",
    "source": "prothomalo",
    "time": "2026-12-29T12:11:12.989797+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/atnior9s9q",
+   "source": "prothomalo",
+   "time": "2026-12-29T12:21:15.340392+00:00"
   }
  ],
  "titles": [
-  "হৃদরোগ চিকিৎসায় ২০২৬: নতুন আশার আলো, বাংলাদেশের সম্ভাবনা ও আগামীর পথ - MZamin",
   "হস্তক্ষেপমুক্ত এফওপিএল চালুর তাগিদ - MZamin",
   "সাইবার হামলায় ঝুঁকিতে ব্যাংক-আর্থিক খাত, বড় চ্যালেঞ্জ ডেটা সুরক্ষা - MZamin",
   "চিলমারীতে ৫০ কেজির বাঘাইড় ৭৫ হাজারে বিক্রি",
@@ -10136,7 +10134,8 @@
   "ঢাকা বিশ্ববিদ্যালয়ে সাদা দলের নতুন কমিটি ঘোষণা",
   "ভোজনরসিক নজরুল",
   "আয়কর রিটার্ন দাখিলের সময় বাড়ানোর তথ্যটি সঠিক নয়: এনবিআর",
-  "ডায়াবেটিস চিকিৎসায় নতুন নির্দেশিকা, বাংলাদেশের জন্য কী বার্তা?"
+  "ডায়াবেটিস চিকিৎসায় নতুন নির্দেশিকা, বাংলাদেশের জন্য কী বার্তা?",
+  "বর পালিয়ে যাওয়ার খবর শুনে কনের মা অসুস্থ, পরে মৃত্যু"
  ],
  "seeded": [
   "banglanews24",
