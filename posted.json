@@ -3941,17 +3941,23 @@
   "https://dailysangram.com/bangladesh/politics/XPF3ULFoVASJ/",
   "https://www.jagonews24.com/jago-jobs/news/1195076",
   "https://www.jagonews24.com/literature/news/1195075",
-  "https://www.dhakapost.com/politics/508833"
+  "https://www.dhakapost.com/politics/508833",
+  "https://www.prothomalo.com/world/middle-east/fmso6wl7zy",
+  "https://www.dhakapost.com/religion/508845",
+  "https://dailysangram.com/international/6oXtAdr2f338/",
+  "https://www.haal.fashion/arrangement/event/0ejp7cxi6z",
+  "https://www.dhakapost.com/education/508844",
+  "https://www.bondhushava.com/publications/fnyk8jqzmx",
+  "https://www.dhakapost.com/tourism/508843",
+  "https://www.prothomalo.com/technology/artificial-intelligence/pfgsjl9plu",
+  "https://www.dhakapost.com/jobs-career/508842",
+  "https://www.prothomalo.com/business/economics/x75e44xfp5",
+  "https://www.jagonews24.com/entertainment/news/1195087",
+  "https://www.jagonews24.com/sports/football/1195086",
+  "https://www.jagonews24.com/country/news/1195085",
+  "https://www.jagonews24.com/national/news/1195084"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72758",
-   "time": "2026-12-22T05:20:43.704383+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/aiAw6Nkt6OKH/",
-   "time": "2026-12-22T05:20:56.032943+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72759",
    "time": "2026-12-22T05:30:42.283927+00:00"
@@ -8874,19 +8880,59 @@
    "url": "https://www.dhakapost.com/entertainment/508834",
    "source": "dhakapost",
    "time": "2026-12-29T05:12:37.778953+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/middle-east/fmso6wl7zy",
+   "source": "prothomalo",
+   "time": "2026-12-29T05:20:52.430489+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/religion/508845",
+   "source": "dhakapost",
+   "time": "2026-12-29T05:21:08.279234+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/6oXtAdr2f338/",
+   "source": "dailysangram",
+   "time": "2026-12-29T05:21:17.549336+00:00"
+  },
+  {
+   "url": "https://www.haal.fashion/arrangement/event/0ejp7cxi6z",
+   "source": "prothomalo",
+   "time": "2026-12-29T05:21:26.833714+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/education/508844",
+   "source": "dhakapost",
+   "time": "2026-12-29T05:21:37.368345+00:00"
+  },
+  {
+   "url": "https://www.bondhushava.com/publications/fnyk8jqzmx",
+   "source": "prothomalo",
+   "time": "2026-12-29T05:21:46.717238+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/tourism/508843",
+   "source": "dhakapost",
+   "time": "2026-12-29T05:21:56.566981+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/technology/artificial-intelligence/pfgsjl9plu",
+   "source": "prothomalo",
+   "time": "2026-12-29T05:22:06.589766+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/508842",
+   "source": "dhakapost",
+   "time": "2026-12-29T05:22:16.513558+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/x75e44xfp5",
+   "source": "prothomalo",
+   "time": "2026-12-29T05:22:25.539618+00:00"
   }
  ],
  "titles": [
-  "দৌলতপুর সীমান্ত দিয়ে হানিফসহ আওয়ামী লীগ নেতাদের প্রবেশের গুঞ্জন - MZamin",
-  "বাধ্যতামূলক অবসর ও রাজনৈতিক নিয়োগ নিয়ে নানা বিতর্ক - MZamin",
-  "সীতাকুণ্ডে ৫৯ হাজার শিশুকে ভিটামিন ‘এ’ খাওয়ানো হবে - MZamin",
-  "দৌলতদিয়ায় নদী শাসন প্রকল্পের অর্থ লোপাটের অভিযোগ - MZamin",
-  "সিলেট স্টেশন ক্লাব লিমিটেডের বার্ষিক নির্বাচন সম্পন্ন - MZamin",
-  "‘নাশকতা প্রতিহতের জন্য আমরা প্রস্তুত’ - MZamin",
-  "দৌলতপুরে পিস্তল-গুলিসহ যুবক গ্রেপ্তার - MZamin",
-  "সিরাজগঞ্জে খাদ্যগুদাম কর্মকর্তাকে স্ট্যান্ড রিলিজ - MZamin",
-  "সিরাজগঞ্জের আওয়ামী লীগ নেত্রী ঢাকায় গ্রেপ্তার - MZamin",
-  "শ্রমিকলীগ নেতার পক্ষ নিয়ে যুবদলের দুই গ্রুপের সংঘর্ষ, আহত ৭ - MZamin",
   "মিরসরাইয়ে যুবদল নেতা বাবলু হত্যায় দুই আসামি গ্রেপ্তার - MZamin",
   "তিস্তামুখ-বাহাদুরাবাদে সেতুর দাবিতে মানবপ্রাচীর - MZamin",
   "ছাত্রলীগ কর্মীকে থানায় সোপর্দ - MZamin",
@@ -9176,7 +9222,17 @@
   "পুরোনো ট্রেন্ডেই নতুন ফ্যাশন, বছরজুড়ে লেপার্ড প্রিন্টের দাপট",
   "বিশ্ব নেতাদের ‘যুদ্ধ বন্ধের’ আহ্বান জানালেন রোনালদো",
   "তুরস্কের সঙ্গে অত্যাধুনিক টি-১২৯ অ্যাটাক হেলিকপ্টার কেনার চুক্তি আজ",
-  "কাবিলার সেই ‘রোকেয়া’ একজন নয়, তিনজন!"
+  "কাবিলার সেই ‘রোকেয়া’ একজন নয়, তিনজন!",
+  "গাজায় ইসরায়েলি হামলায় নিহতের সংখ্যা ৭৫ হাজার ছাড়াল",
+  "নামাজের সময়সূচি - ২৯ ডিসেম্বর ২০২৬",
+  "বাংলাদেশ ভ্রমণে যুক্তরাজ্যের নতুন সতর্কতা",
+  "চারুকলায় জয়নুল উৎসব: লোকজ শিল্পের রঙে ফিরল গ্রামীণ মেলার আমেজ",
+  "৫৫তম শীতকালীন ক্রীড়া প্রতিযোগিতা নিয়ে মাউশির বিশেষ নির্দেশনা",
+  "খুলনা বন্ধুসভার প্রকাশনা ‘প্রতিবিম্ব’র মোড়ক উন্মোচন",
+  "তুরস্কের শহরে শহরে বিড়ালের রাজত্ব",
+  "সন্তান লালনপালনের পরামর্শ দিতে এআই অ্যাপ তৈরি করছে বেজোস একাডেমি",
+  "এসিআই মোটরসে চাকরির বিজ্ঞপ্তি, পাবেন প্রভিডেন্ট ফান্ড-গ্র্যাচুইটি",
+  "দেশে ৬৫% পুরুষের আছে জমির মালিকানা, নারীর ক্ষেত্র এ হার ১৪ শতাংশ"
  ],
  "seeded": [
   "banglanews24",
