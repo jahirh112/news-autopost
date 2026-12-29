@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70425",
-  "https://www.mzamin.com/article/70194",
-  "https://www.mzamin.com/article/70233",
-  "https://www.mzamin.com/article/70437",
-  "https://www.mzamin.com/article/70234",
-  "https://www.mzamin.com/article/70193",
   "https://www.mzamin.com/article/70232",
   "https://www.mzamin.com/article/70230",
   "https://www.mzamin.com/article/70229",
@@ -4999,7 +4993,13 @@
   "https://dailysangram.com/bangladesh/capital/rSMzXInccT3dUNkS/",
   "https://www.mzamin.com/article/75129",
   "https://www.mzamin.com/article/75128",
-  "https://dailysangram.com/bangladesh/wGHNmipD6jYN0bDM/"
+  "https://dailysangram.com/bangladesh/wGHNmipD6jYN0bDM/",
+  "https://www.prothomalo.com/bangladesh/capital/z5lg8onmf4",
+  "https://www.prothomalo.com/bangladesh/capital/xul7j4lc7l",
+  "https://www.jagonews24.com/economy/news/1195379",
+  "https://www.jagonews24.com/sports/cricket/1195378",
+  "https://news.google.com/rss/articles/CBMikAhBVV95cUxPMXktVzBKVlRuajJlR2E5QVVncWVrUEF0SWdTOWtKQnQ5X3JlQ0oyMk9tbmhiR3BEczE0elVUTS1OXzhBaEN2a0tjb2p1bEFGWk43OXN5RVRXZF9VcFFvSFVxaFREenJyRWoyS3YzbHd3cThSN2p1Rm5aaDgtX0RDaHkxRHY4MkVYVGxvYVpLZDRvMUxxV3V3RTZCVngtSjByZWF3UlF4YllzOGlZM1RRZGhaOVFTeVZBR1ZQcTBVRldFQnB6RWdCa2tPR2R4aDhVMkVrSy1NQVdFU0hwMEdvellrRGEtejdHLUFESE1xLUVWR1oxZ2pyNWdHR1Y5blUydENBQ09SYVM4bWpHT3doQjNZNFpWZTZmZDJOeUxxSWNyUjhYRDNBV2JTTUgtTFlxSHA4QklGdTFPdWpVSEdyb1FHbGRZWXJMLVd3X3BEZzBFeG5Lc3Z5ZlM1THlhazR6cU01TXJUQ1gtbGEwMDVVc2tHRmY3aGRMb3E2dlVVcG1CZENwalM0QmhtS2hoRGN3OEFzM1ppa1JRM3VrejlueGxzMTRqMEFuM0pzQmVVV3lDeDNXQXdMYzNlenFpaENGekpkZGZCZ20tYlZWWktHX2FMZWVUQ0dRT2xMa1p0aEMxZTdiRkkyaXhVZnFOVjBoS2JWQ0hUWXBOX3k5T1JFenROeHRra1o1X2g5XzNjWThvbEdkQmE0eklfeU1GWVh2MThIbW5aZGRsV0FyNlBBak5hbVFnUHJNXzd3NDhOT1pnaG9PdWdjLU9DX2gxVXdKdlZ1azZlTEN3Tmk3RGJ2M1hiVGI1dm9pOUVyUjY0YjZBa0g1Y2JOUzVJYUdOdjhFdDZxb21YQ3I1Sm1OWlBRRUUtVEJjZWhFUWNrQk82bEoxWmZrSmphUHl6d0tfRUk5ajFBaGxqaER5WWhPUzUtU0dHbXI0cWp0OHlzUHp3OFc1blVRREtuWXhPVjNCYkkzVXo0MWswbkhJVXRCY21mSjdmQmo5eXFuaC1XSmtOQ3F1V1dvXy10RU1oOC02ZVFkampZZElYcDFMbWF3c2JBX0Z0TFM5MnpKSW4yVlRjV0tqY2JEYVJaaEttdXlvVUlTbjhqMkdDVHhISUVaY3hnSmlFbDM2UWYxeFNXeHUtV3pZZHNyWDRUTzd0QmlaWWktNnhINmlyY2FNeHIwQTQ4TlktTUh1WnR4RzA4NXI3bkdJUWs1aFZwQXpCb3V0VG01emcwc0RSNmZzazdxWWhObzgtMm1zQTd3NzhRaGVGQlRrQndUUDdlc2hnWmh1UXkwelZadVFEbHJLNXBnTXRPZ1ZxYklHdllid0htTkJMSGF5T2lpSWZDR0NkRXlPZmN5VTlvU3BpMm9FcTBkNGpHRA",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HYzlKWVFPR3JQeFNHek54M2RPZHZDTVNtQWZvX3EwY3M2TDdiTWE1ZWlPelFZczByM0dGdzRrcDI0RFRWa2RTS2FPcXg1eUtib2Q0bVhYNG4wNTRZZWpBWGhWZ2hkZ1pqd0xYR3ZB"
  ],
  "posts": [
   {
@@ -10339,11 +10339,19 @@
    "url": "https://www.jugantor.com/national/1205581",
    "source": "jugantor",
    "time": "2026-12-29T17:21:36.674445+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/capital/z5lg8onmf4",
+   "source": "prothomalo",
+   "time": "2026-12-29T17:40:48.711367+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/capital/xul7j4lc7l",
+   "source": "prothomalo",
+   "time": "2026-12-29T17:41:01.015624+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনার পেট্রাপোলে আসা নিয়ে যা বলল ভারত",
-  "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের ধাওয়া করছিলেন, বাসের ধাক্কায় প্রাণ গেল যুবদল নেতার",
   "মাহিয়া মাহির সন্তানের পিতৃপরিচয় নিয়ে প্রশ্ন রাষ্ট্রপক্ষের, আদালতে প্রতিবাদ",
   "এসেই ককটেল বিস্ফোরণ ঘটান তাঁরা, এরপর মিষ্টির দুই দোকানে ভাঙচুর, ক্যাশবাক্স লুট",
   "২০২৬ সালে ইলন মাস্কের সম্পদ সবচেয়ে বেশি বেড়েছে, বাড়ল কত",
@@ -10641,7 +10649,9 @@
   "যশোরে এবার ডিবির ওসি প্রত্যাহার",
   "রাজনৈতিক দলগুলোকে সহিংসতা বন্ধের আহ্বান সুজনের",
   "কবর দেওয়ার জায়গাও নেই সাতক্ষীরার প্রতাপনগরে",
-  "২০৫০ সালের মধ্যে কমতে পারে আবাদি জমির ৩০ শতাংশ"
+  "২০৫০ সালের মধ্যে কমতে পারে আবাদি জমির ৩০ শতাংশ",
+  "যশোর ও নড়াইলে আওয়ামী লীগের হামলায় আহতদের দেখতে ঢাকা মেডিকেলে প্রতিমন্ত্রী অমিত",
+  "ডিএমপির গণবিজ্ঞপ্তি জারি: থার্টি ফার্স্ট নাইটে যা করা যাবে না"
  ],
  "seeded": [
   "banglanews24",
