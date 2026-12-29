@@ -4110,13 +4110,11 @@
   "https://www.prothomalo.com/bangladesh/9z92h4ybp8",
   "https://www.prothomalo.com/bangladesh/np7926ry8v",
   "https://www.jagonews24.com/politics/news/1195155",
-  "https://www.jagonews24.com/politics/news/1195153"
+  "https://www.jagonews24.com/politics/news/1195153",
+  "https://www.prothomalo.com/world/usa/kiubaayy-ttraamp-prshaasner-aaksmik-haamlaa",
+  "https://www.dhakapost.com/politics/508895"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Ve3TXPr8962U/",
-   "time": "2026-12-22T08:00:57.231223+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72780",
    "time": "2026-12-22T08:11:48.131340+00:00"
@@ -9273,10 +9271,14 @@
    "url": "https://www.prothomalo.com/bangladesh/np7926ry8v",
    "source": "prothomalo",
    "time": "2026-12-29T07:51:00.804890+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/usa/kiubaayy-ttraamp-prshaasner-aaksmik-haamlaa",
+   "source": "prothomalo",
+   "time": "2026-12-29T08:01:01.823307+00:00"
   }
  ],
  "titles": [
-  "কিশোরগঞ্জে আওয়ামী লীগের মিছিল থেকে গুলি, বিএনপির ১৭ জন গুলিবিদ্ধ - MZamin",
   "হাসিনা জাতে মাতাল তালে ঠিক, সবাইরে ফালাইয়া দিল্লী চলে যাইতেছে",
   "রাশফোর্ড-ফার্নান্দেজের ইতিহাস, জয়ে স্বস্তি ইউনাইটেডের - MZamin",
   "বাংলাদেশের মানচিত্র ও অখণ্ডতা নিয়ে চক্রান্তে লিপ্ত হয়েছে একটি প্রতিবেশী রাষ্ট্র - MZamin",
@@ -9575,7 +9577,8 @@
   "শিশুদের সুস্বাস্থ্য নিশ্চিত করতে পুষ্টি এবং স্বাস্থ্যসেবার বিকল্প নেই",
   "মেসি–রোনালদোদের জাদু আগেই দেখিয়ে গেছেন পেলে",
   "ভারতকে স্পষ্ট বার্তা দেওয়া হয়েছে, প্রত্যর্পণ ছাড়া সন্ত্রাসী শেখ হাসিনাকে ফিরিয়ে নেব না: হুমায়ুন কবির",
-  "জনগণ ঐক্যবদ্ধভাবে বিতাড়িত ফ্যাসিবাদী চক্রের ষড়যন্ত্র রুখে দিয়েছে: প্রধানমন্ত্রী"
+  "জনগণ ঐক্যবদ্ধভাবে বিতাড়িত ফ্যাসিবাদী চক্রের ষড়যন্ত্র রুখে দিয়েছে: প্রধানমন্ত্রী",
+  "কিউবার ড্রোন কতটা শক্তিশালী"
  ],
  "seeded": [
   "banglanews24",
