@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/BQaYAgjQ15xmyvSn/",
-  "https://dailysangram.com/bangladesh/national/9n7e96h9WNO7wljE/",
-  "https://www.mzamin.com/article/70621",
   "https://dailysangram.com/bangladesh/national/h8OrP76rZJvsvyil/",
   "https://dailysangram.com/bangladesh/national/6iOX4RtTqVbWo8na/",
   "https://dailysangram.com/bangladesh/capital/as3y4ko73RZ0lnrw/",
@@ -4999,7 +4996,10 @@
   "https://www.prothomalo.com/bangladesh/t1xl5gdzck",
   "https://news.google.com/rss/articles/CBMickFVX3lxTE1nc3dHOEo1ZVZNbjQ2MV9aeE1BcjZoWEhDNDBjMWtnUzREcy1oWFhyVjBYd0txWU1oVlBYdzhHYU1CbHN4aDZUaFpmLVotRjl2SktjYzlXdGVJQm1iQzRNcU9zYUtsNTM1SXpmVHR3UEU4dw",
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iMFdXdUZSRlRsUkpLc0VWUC1xYVVSTkh3OUJiUWhBbDE4WUZHNzJaZWNlUzRYdVlQdThmbF9NTTM5YnBmeVlXUkNqT09lMF8zczhOSk01WHpobGs3STh6YzNqMkJvN0tVQlhEd2M5UGdaWFRaTHc",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMzlwN1dXZXQ1WEo1d3B0MFRjeGpFQm9CMERCWTJmSnlkWDhOSG1fSnlrcF9WdjNsakJhTkJCUW95ZHcxc2ppYjZWRGQxYXNRRVNpMnZzVE41YXZYRGtNMXJ0RHBXLWJwcXB5cW9n"
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMzlwN1dXZXQ1WEo1d3B0MFRjeGpFQm9CMERCWTJmSnlkWDhOSG1fSnlrcF9WdjNsakJhTkJCUW95ZHcxc2ppYjZWRGQxYXNRRVNpMnZzVE41YXZYRGtNMXJ0RHBXLWJwcXB5cW9n",
+  "https://www.dhakapost.com/campus/509045",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Uc1NPM0dQQnVJUjNMRl8zbzNXOGhoUzh3QnBuMVJ6OXBYRlRIb0g4bktXeHVka1RaTG1Qd2JnTkFPaHQtVVJoUzUxRnpnc2pZcFkyN3o3NG8",
+  "https://bangla.bdnews24.com/stocks/q9h6hyetuo"
  ],
  "posts": [
   {
@@ -10291,11 +10291,19 @@
    "url": "https://www.prothomalo.com/bangladesh/t1xl5gdzck",
    "source": "prothomalo",
    "time": "2026-12-29T21:20:51.752284+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/509045",
+   "source": "dhakapost",
+   "time": "2026-12-29T21:30:56.429054+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/stocks/q9h6hyetuo",
+   "source": "bdnews24",
+   "time": "2026-12-29T21:31:07.532715+00:00"
   }
  ],
  "titles": [
-  "বিশ্বজুড়ে ঘরে নগদ টাকা ও খাবার রাখার নির্দেশ",
-  "২ লাখের নিচে নামল স্বর্ণের ভরি",
   "চাঁপাইনবাবগঞ্জে বুলডোজার দিয়ে আ. লীগ অফিস ও সাবেক এমপির বাড়ি ভাঙচুর",
   "মাশরাফির বাবাও গ্রেফতার",
   "পিরোজপুরে ছাত্রদলের ১০ নেতাকর্মীর বহিষ্কারাদেশ প্রত্যাহার",
@@ -10593,7 +10601,9 @@
   "আওয়ামী লীগের যাত্রাবাড়ীর এক নেতাকে পুলিশে দিল জগন্নাথ বিশ্ববিদ্যালয় ছাত্রদল",
   "দুর্যোগে গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী: গবেষণা",
   "প্রতিবন্ধকতা সরিয়ে চার জেলায় সড়ক যোগাযোগ সচল করেছে বিজিবি",
-  "দেশের ৭৫ কারাগারে সতর্কতা, দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ"
+  "দেশের ৭৫ কারাগারে সতর্কতা, দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ",
+  "জাবিতে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিল ছাত্রদল",
+  "ডিএসইতে কারিগরি জটিলতায় ৪ ঘণ্টা পর লেনদেন নিষ্পত্তি"
  ],
  "seeded": [
   "banglanews24",
