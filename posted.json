@@ -4850,7 +4850,14 @@
   "https://www.mzamin.com/article/75072",
   "https://www.prothomalo.com/bangladesh/frhagh301m",
   "https://www.dhakapost.com/education/509002",
-  "https://www.jagonews24.com/country/news/1195332"
+  "https://www.jagonews24.com/country/news/1195332",
+  "https://www.prothomalo.com/sports/cricket/rvftssmg8o",
+  "https://www.prothomalo.com/world/usa/wn85gkpf5v",
+  "https://dailysangram.com/bangladesh/country-news/1lfY4wnTaOdzs5c3/",
+  "https://www.jagonews24.com/country/news/1195337",
+  "https://www.dhakapost.com/politics/509005",
+  "https://www.mzamin.com/article/75076",
+  "https://dailysangram.com/bangladesh/politics/LF2OwC0oUxY7W2u3/"
  ],
  "posts": [
   {
@@ -10034,11 +10041,19 @@
    "url": "https://www.dhakapost.com/education/509002",
    "source": "dhakapost",
    "time": "2026-12-29T14:11:16.130526+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/cricket/rvftssmg8o",
+   "source": "prothomalo",
+   "time": "2026-12-29T14:22:16.284392+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/usa/wn85gkpf5v",
+   "source": "prothomalo",
+   "time": "2026-12-29T14:22:26.992144+00:00"
   }
  ],
  "titles": [
-  "ভাঙচুরের পর আগুন দেওয়া হলো কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কার্যালয়ে",
-  "Daily Naya Diganta (দৈনিক নয়া দিগন্ত)",
   "কিউবাসহ আট দেশে ট্রাম্পের হামলা, যুদ্ধ থামানোর প্রতিশ্রুতির কী হলো?",
   "হিন্দু ধর্মীয় কল্যাণ ট্রাস্টে দলাদলি পরিহারের তাগিদ সংসদীয় কমিটির",
   "দেশ-বিদেশ থেকে ছুটে আসছেন প্রাক্তন শিক্ষার্থীরা",
@@ -10336,7 +10351,9 @@
   "যশোরের এসপি ও কোতোয়ালি থানার ওসিকে প্রত্যাহার",
   "সাড়ে তিন কেজি ওজনের লোহার ‘হালো ব্রেস’ মাথায় নিয়ে ঘুরছেন সম্রাট",
   "‘জুলাই পাঠাগার’ ব্যানারের ওপর সাদা কাগজে লেখা ‘চুরির টাকা ফেরত দে’",
-  "কারিগরি শিক্ষা বোর্ডের ২০২৭ সালের বর্ষপঞ্জি প্রকাশ, ছুটি ১৫৯ দিন"
+  "কারিগরি শিক্ষা বোর্ডের ২০২৭ সালের বর্ষপঞ্জি প্রকাশ, ছুটি ১৫৯ দিন",
+  "৫৩ বছর পর মাইক্রোফোন ছাড়ছেন ম্যাক্সওয়েল, অস্ট্রেলিয়ার ‘গ্রীষ্মের কণ্ঠস্বর’ এবার থামছে",
+  "কিউবা থেকে আসলে কী চান ট্রাম্প, ব্যক্তিগত স্বার্থেই কি হামলা"
  ],
  "seeded": [
   "banglanews24",
