@@ -3886,13 +3886,28 @@
   "https://www.jagonews24.com/politics/news/1195053",
   "https://www.jagonews24.com/entertainment/news/1195052",
   "https://www.jagonews24.com/economy/news/1195051",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfTTRITTlOMGNXdm12UVNYT1Fidl9sSHQyX091YnA1ZHhWa2Y2VWlzc19oclMwb2dKZ2RscmZ2R1ZmUUpKVURHNHpLalpibWpacDVSNzYxaWtTRG8"
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfTTRITTlOMGNXdm12UVNYT1Fidl9sSHQyX091YnA1ZHhWa2Y2VWlzc19oclMwb2dKZ2RscmZ2R1ZmUUpKVURHNHpLalpibWpacDVSNzYxaWtTRG8",
+  "https://www.dhakapost.com/sports/508826",
+  "https://www.prothomalo.com/world/south-america/w8km76rnuw",
+  "https://www.dhakapost.com/jobs-career/508825",
+  "https://www.dhakapost.com/national/508824",
+  "https://www.prothomalo.com/onnoalo/arts/2t1bo5712k",
+  "https://www.dhakapost.com/country/508822",
+  "https://dailysangram.com/bangladesh/national/iAqZsihW7uM3/",
+  "https://www.prothomalo.com/bangladesh/jp0svxgib1",
+  "https://www.jagonews24.com/country/news/1195062",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zeW01cUI1WnF6Qk1uSlhvQlB4cl9QMjlqd3BYN0lpV3AzVTJoM3RPZmhfUERZaWNHVVUtajduVWY0b1pzMjR5OFlqcGE0eW1LX1RtZXlJbVJ6a3dI",
+  "https://www.jagonews24.com/economy/news/1195061",
+  "https://www.prothomalo.com/politics/selimaa-rhmaan-aar-nei",
+  "https://www.jagonews24.com/economy/news/1195060",
+  "https://www.jagonews24.com/politics/news/1195059",
+  "https://www.dhakapost.com/technology/508823",
+  "https://www.jagonews24.com/international/news/1195058",
+  "https://www.jagonews24.com/national/news/1195057",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzcC1qTHhJT2Y1QTZZUGRSbGtCWldsVXZtWW1zUU5halI3V2tlU3MyTk5hVzY4Qk9NRkdfcDM0TERtdExycmNJLWZzMFJwTFVvbGVWM3hPdWR6V1Zvc2xjMC1MWkpCS0x2THNlZjNVaw",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdlZYYU9qeHR1aTNYNURrQUNTU1dkYV8tR0YwYVRncmEwSVk5RTJab2NsdW9TTl9tT29tOG81VGNEV0N1ajlmWmpBMTJnOWRSTUhfdFFnR0ZJZw"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72754",
-   "time": "2026-12-22T04:40:44.700402+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Ef1O82rKiXeN/",
    "time": "2026-12-22T04:50:45.939797+00:00"
@@ -8742,15 +8757,39 @@
    "url": "https://www.prothomalo.com/bangladesh/district/48cffzel84",
    "source": "prothomalo",
    "time": "2026-12-29T04:31:01.010798+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/508826",
+   "source": "dhakapost",
+   "time": "2026-12-29T04:40:56.145650+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/south-america/w8km76rnuw",
+   "source": "prothomalo",
+   "time": "2026-12-29T04:41:05.792794+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/508825",
+   "source": "dhakapost",
+   "time": "2026-12-29T04:41:16.687658+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/508824",
+   "source": "dhakapost",
+   "time": "2026-12-29T04:41:26.288810+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/arts/2t1bo5712k",
+   "source": "prothomalo",
+   "time": "2026-12-29T04:41:36.151120+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/508822",
+   "source": "dhakapost",
+   "time": "2026-12-29T04:42:45.927341+00:00"
   }
  ],
  "titles": [
-  "জুলাই জাদুঘরের সামনে ককটেল বিস্ফোরণ বসিলায় উদ্ধার ২ - MZamin",
-  "নীলফামারী সীমান্তে সতর্ক বিজিবি - MZamin",
-  "মানবিক জেলা প্রশাসক কেয়া’র অন্যরকম দৃষ্টান্ত - MZamin",
-  "ইমার ৮ গোলে দাপুটে জয় বিকেএসপি’র - MZamin",
-  "চান্দিনায় রিটার্নিং চেয়ারম্যান প্রার্থীর সমর্থকদের ওপর হামলার অভিযোগ - MZamin",
-  "লম্বা সময়ের জন্য বাইরে সৌম্য লন্ডনে ডাক্তার দেখাবেন হাসান - MZamin",
   "সিলেটে রাজপথে বিএনপি’র পাহারা - MZamin",
   "সরাইলে নিষিদ্ধ সংগঠনের নাশকতা প্রতিরোধে মহাসড়কে পুলিশ ও বিএনপি - MZamin",
   "হামজা-শমিতের পথ ধরে হকিতে প্রবাসী প্রতিভার খোঁজে বাংলাদেশ - MZamin",
@@ -9044,7 +9083,13 @@
   "সৌরবিদ্যুতের সরঞ্জাম উৎপাদনে বিনিয়োগে দেশীয় প্রতিষ্ঠান",
   "সাত বছরের মধ্যে সর্বোচ্চ মৃত্যু, জাহাজভাঙা কারখানায় কেন এত দুর্ঘটনা",
   "শেখ হাসিনার থামা উচিত: আসিফ নজরুল",
-  "সিলেট সিটির সাবেক মেয়রের বাসায় আগুন, নিষিদ্ধ ছাত্রলীগ নেতার বাসায় ভাঙচুর"
+  "সিলেট সিটির সাবেক মেয়রের বাসায় আগুন, নিষিদ্ধ ছাত্রলীগ নেতার বাসায় ভাঙচুর",
+  "গ্রাম বাঁচাতে ১১ বছরের মেয়ের চিঠি, যোগাযোগ করলেন মেসি",
+  "সম্পর্ক ছিন্নের পর কিউবার প্রেসিডেন্ট বললেন, যুক্তরাষ্ট্র তাঁর দেশকে ‘নিশ্চিহ্ন’ করতে চায়",
+  "শুক্র-শনিবার ছুটিসহ পপুলার ফার্মায় চাকরি, পাবেন প্রভিডেন্ট ফান্ড",
+  "বাংলাদেশে অবস্থানরত নাগরিকদের সতর্ক করল যুক্তরাজ্য",
+  "অনন্ত জয়নুল",
+  "কুড়িগ্রামে শীত ও হিমেল বাতাসে বিপর্যস্ত জনজীবন"
  ],
  "seeded": [
   "banglanews24",
