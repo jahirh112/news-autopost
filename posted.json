@@ -3878,17 +3878,17 @@
   "https://www.jagonews24.com/country/news/1195049",
   "https://www.jagonews24.com/sports/news/1195048",
   "https://www.jagonews24.com/national/news/1195043",
-  "https://www.prothomalo.com/video/bangladesh/7juveu79gn"
+  "https://www.prothomalo.com/video/bangladesh/7juveu79gn",
+  "https://www.prothomalo.com/bangladesh/district/48cffzel84",
+  "https://dailysangram.com/bangladesh/politics/phncW8Nlne0f/",
+  "https://www.prothomalo.com/sports/football/i3t38z77v1",
+  "https://www.jagonews24.com/country/news/1195055",
+  "https://www.jagonews24.com/politics/news/1195053",
+  "https://www.jagonews24.com/entertainment/news/1195052",
+  "https://www.jagonews24.com/economy/news/1195051",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfTTRITTlOMGNXdm12UVNYT1Fidl9sSHQyX091YnA1ZHhWa2Y2VWlzc19oclMwb2dKZ2RscmZ2R1ZmUUpKVURHNHpLalpibWpacDVSNzYxaWtTRG8"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72752",
-   "time": "2026-12-22T04:30:47.101374+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72753",
-   "time": "2026-12-22T04:30:57.324170+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72754",
    "time": "2026-12-22T04:40:44.700402+00:00"
@@ -8737,10 +8737,14 @@
    "url": "https://www.prothomalo.com/bangladesh/9b97mb6xxn",
    "source": "prothomalo",
    "time": "2026-12-29T04:22:26.952480+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/48cffzel84",
+   "source": "prothomalo",
+   "time": "2026-12-29T04:31:01.010798+00:00"
   }
  ],
  "titles": [
-  "ডি থ্রিতে পাওয়ার হিটার খুঁজছেন তারেক - MZamin",
   "জুলাই জাদুঘরের সামনে ককটেল বিস্ফোরণ বসিলায় উদ্ধার ২ - MZamin",
   "নীলফামারী সীমান্তে সতর্ক বিজিবি - MZamin",
   "মানবিক জেলা প্রশাসক কেয়া’র অন্যরকম দৃষ্টান্ত - MZamin",
@@ -9039,7 +9043,8 @@
   "এখন লেখা বই, কেন ১০০ বছর পরে প্রকাশ হবে",
   "সৌরবিদ্যুতের সরঞ্জাম উৎপাদনে বিনিয়োগে দেশীয় প্রতিষ্ঠান",
   "সাত বছরের মধ্যে সর্বোচ্চ মৃত্যু, জাহাজভাঙা কারখানায় কেন এত দুর্ঘটনা",
-  "শেখ হাসিনার থামা উচিত: আসিফ নজরুল"
+  "শেখ হাসিনার থামা উচিত: আসিফ নজরুল",
+  "সিলেট সিটির সাবেক মেয়রের বাসায় আগুন, নিষিদ্ধ ছাত্রলীগ নেতার বাসায় ভাঙচুর"
  ],
  "seeded": [
   "banglanews24",
