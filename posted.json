@@ -4371,7 +4371,8 @@
   "https://www.mzamin.com/article/75050",
   "https://dailysangram.com/bangladesh/immigrants/U7Dec9dGZFvI/",
   "https://dailysangram.com/bangladesh/immigrants/yfCxJaskr83c/",
-  "https://dailysangram.com/bangladesh/kDUCJMLMkoZe/"
+  "https://dailysangram.com/bangladesh/kDUCJMLMkoZe/",
+  "https://www.prothomalo.com/bangladesh/district/avp8p7kez6"
  ],
  "posts": [
   {
@@ -9562,10 +9563,14 @@
    "url": "https://www.dhakapost.com/sports/508922",
    "source": "dhakapost",
    "time": "2026-12-29T09:11:55.177726+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/avp8p7kez6",
+   "source": "prothomalo",
+   "time": "2026-12-29T09:30:51.623860+00:00"
   }
  ],
  "titles": [
-  "সাত বছরেও ধোয়া হয়নি, সেই তোয়ালে নিয়েই ব্লান্ডেলের উদযাপন - MZamin",
   "সিলেট কারাগারে বন্দিদের মিছিলের চেষ্টা - MZamin",
   "বাংলাদেশের মানুষ শেখ হাসিনার ফাঁসি কার্যকর করা দেখার অপেক্ষা করছে: হুইপ দুলু - MZamin",
   "বাংলা একাডেমি মহাপরিচালক অধ্যাপক আজমের বিদায়, রাশেদুল হক মল্লিককে বরণ - MZamin",
@@ -9864,7 +9869,8 @@
   "মেয়েকে নিয়ে যাচ্ছিলেন বিদ্যালয়ে, সাঁকো পার হতে গিয়ে নদে পড়ে মায়ের মৃত্যু",
   "ইবি শিক্ষিকা রুনা হত্যা মামলার আসামি শিক্ষার্থীদের হাতে আটক",
   "সার্বভৌম রাষ্ট্রে নিরাপত্তা শুধু সীমান্ত \nসুরক্ষার মধ্যে সীমাবদ্ধ নয়: স্বরাষ্ট্রমন্ত্রী",
-  "হৃদয়বিদারক দৃশ্য, ধ্বংসস্তূপের পাশে ধুলোয় পড়ে আছে বিজয় মেডেল ও ট্রফি"
+  "হৃদয়বিদারক দৃশ্য, ধ্বংসস্তূপের পাশে ধুলোয় পড়ে আছে বিজয় মেডেল ও ট্রফি",
+  "‘ওর আম্মা ডাকে মধু ছিল, সেই ডাক আর শুনতে পাব না’"
  ],
  "seeded": [
   "banglanews24",
