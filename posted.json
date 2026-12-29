@@ -4423,13 +4423,18 @@
   "https://www.jagonews24.com/law-courts/news/1195219",
   "https://www.dhakapost.com/law-courts/508935",
   "https://www.prothomalo.com/bangladesh/district/590a5mpl8m",
-  "https://www.jagonews24.com/entertainment/news/1195218"
+  "https://www.jagonews24.com/entertainment/news/1195218",
+  "https://www.dhakapost.com/sports/508940",
+  "https://www.prothomalo.com/sports/czw20yywue",
+  "https://www.dhakapost.com/national/508939",
+  "https://www.prothomalo.com/business/economics/6r1pz59o6b",
+  "https://www.dhakapost.com/country/508938",
+  "https://www.prothomalo.com/politics/mpqnbam3zb",
+  "https://www.jagonews24.com/country/news/1195222",
+  "https://www.jagonews24.com/education/news/1195221",
+  "https://www.mzamin.com/article/75057"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72792",
-   "time": "2026-12-22T10:11:49.442083+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mKAZdz97eIeKs5c2/",
    "time": "2026-12-22T10:21:24.497516+00:00"
@@ -9616,14 +9621,34 @@
    "url": "https://www.prothomalo.com/bangladesh/district/yy72ltv3zi",
    "source": "prothomalo",
    "time": "2026-12-29T09:40:52.840357+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/508940",
+   "source": "dhakapost",
+   "time": "2026-12-29T10:11:28.271332+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/czw20yywue",
+   "source": "prothomalo",
+   "time": "2026-12-29T10:11:38.230593+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/508939",
+   "source": "dhakapost",
+   "time": "2026-12-29T10:11:47.271043+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/6r1pz59o6b",
+   "source": "prothomalo",
+   "time": "2026-12-29T10:11:58.549896+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/508938",
+   "source": "dhakapost",
+   "time": "2026-12-29T10:12:07.715717+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশের মানুষ শেখ হাসিনার ফাঁসি কার্যকর করা দেখার অপেক্ষা করছে: হুইপ দুলু - MZamin",
-  "বাংলা একাডেমি মহাপরিচালক অধ্যাপক আজমের বিদায়, রাশেদুল হক মল্লিককে বরণ - MZamin",
-  "আপাতত টিকে গেল মালয়েশিয়ার আনোয়ার ইব্রাহিম সরকার - MZamin",
-  "হাসিনাকে দেশে ফেরাতে ও ফ্যাসিবাদ রুখতে সর্বদলীয় বৈঠকে ৫ দফা সিদ্ধান্ত",
-  "জামায়াত অফিসে আগুন - MZamin",
   "পেট্রাপোলে ভারতীয় ইমিগ্রেশন থেকেই ফেরত গেলেন শেখ হাসিনা",
   "সেঞ্চুরিয়ন টেস্টে দর্শককে ব্যাট দিয়ে আঘাত, শাস্তির মুখে মার্করাম - MZamin",
   "শেখ হাসিনার প্রত্যাবর্তনে ভারতের সহযোগিতার নিন্দা - MZamin",
@@ -9918,7 +9943,12 @@
   "সার্বভৌম রাষ্ট্রে নিরাপত্তা শুধু সীমান্ত \nসুরক্ষার মধ্যে সীমাবদ্ধ নয়: স্বরাষ্ট্রমন্ত্রী",
   "হৃদয়বিদারক দৃশ্য, ধ্বংসস্তূপের পাশে ধুলোয় পড়ে আছে বিজয় মেডেল ও ট্রফি",
   "‘ওর আম্মা ডাকে মধু ছিল, সেই ডাক আর শুনতে পাব না’",
-  "কুষ্টিয়া কারাগারে বিশৃঙ্খলার চেষ্টার পর বন্দীদের সঙ্গে সাক্ষাৎ বন্ধ"
+  "কুষ্টিয়া কারাগারে বিশৃঙ্খলার চেষ্টার পর বন্দীদের সঙ্গে সাক্ষাৎ বন্ধ",
+  "দর্শককে ব্যাট দিয়ে আঘাত করে জরিমানা গুনতে হলো মার্করামকে",
+  "ভারত-বাংলাদেশ সম্পর্ক অবনতির আঁচ খেলাধুলায় লাগবে না, বিশ্বাস আমিনুলের",
+  "বাংলাদেশকে সিকিম বা ভুটানে পরিণত হতে দেব না : ডেপুটি স্পিকার",
+  "২০৩৭ সালে জনসংখ্যা হতে পারে ২০ কোটি ৯ লাখ ১০ হাজার: বিবিএস",
+  "কয়েক দিনের অস্থিরতা কাটিয়ে শরীয়তপুর-ঢাকা রুটে ফিরেছে স্বাভাবিকতা"
  ],
  "seeded": [
   "banglanews24",
