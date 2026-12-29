@@ -4647,21 +4647,10 @@
   "https://dailysangram.com/bangladesh/crime/sgRT1nwu2xCcMVCh/",
   "https://www.prothomalo.com/education/examination/no0q8aniqo",
   "https://www.dhakapost.com/sports/508982",
-  "https://www.jagonews24.com/country/news/1195301"
+  "https://www.jagonews24.com/country/news/1195301",
+  "https://dailysangram.com/bangladesh/country-news/Ruw7FlHoJrKKJJvC/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72809",
-   "time": "2026-12-22T12:41:48.679866+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/qVLGztxXGbUv4gCi/",
-   "time": "2026-12-22T12:50:42.855264+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72810",
-   "time": "2026-12-22T12:50:51.812620+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/PLm8lEx1jrQwY8EB/",
    "time": "2026-12-22T12:51:11.478878+00:00"
@@ -9855,10 +9844,14 @@
    "url": "https://www.dhakapost.com/sports/508982",
    "source": "dhakapost",
    "time": "2026-12-29T12:41:18.315327+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/Ruw7FlHoJrKKJJvC/",
+   "source": "dailysangram",
+   "time": "2026-12-29T12:50:59.825890+00:00"
   }
  ],
  "titles": [
-  "শেষ হলো রিহ্যাব ফেয়ার, ক্রেতাদের আগ্রহে নতুন আশার আলো - MZamin",
   "কনটেন্ট নির্বাচনে জুরি বোর্ডের নেতৃত্বে অমিতাভ রেজা চৌধুরী, সময় বাড়ল ১০ জানুয়ারি পর্যন্ত - MZamin",
   "সীমান্তে নিরাপত্তা জোরদারে মাদরা বিজিবি ক্যাম্প পরিদর্শন করলেন এমপি ইজ্জত উল্লাহ",
   "প্রধানমন্ত্রীর সঙ্গে দক্ষিণ এশিয়ার ৫ দেশের মন্ত্রীদের পৃথক সাক্ষাৎ - MZamin",
@@ -10157,7 +10150,8 @@
   "ক্ল্যাসিক্যাল গান শুনে মুরগি বেশি ডিম দেয়, দাবি তরুণ খামারির",
   "চাঁদা না পেয়ে খুলনায় স্কয়ার ডায়াগনস্টিক সেন্টারে হামলা, ভাঙচুর",
   "প্রাইভেটে এইচএসসি পরীক্ষা দিতে চাইলে মানতে হবে যেসব শর্ত",
-  "ম্যানসিটি ছাড়ার কথা ভাবছেন চেরকি"
+  "ম্যানসিটি ছাড়ার কথা ভাবছেন চেরকি",
+  "ভিটামিন-এ প্লাস ক্যাপসুল খেতে বাদ পড়েনি বাগাতিপাড়ার ভ্রাম্যমাণ বেদে পল্লীর শিশুরা"
  ],
  "seeded": [
   "banglanews24",
