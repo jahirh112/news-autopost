@@ -4467,17 +4467,18 @@
   "https://www.prothomalo.com/video/bangladesh/559xvped4u",
   "https://www.prothomalo.com/video/bangladesh/6j1kanvwcr",
   "https://dailysangram.com/international/DHbUD23XNfE2nWN7/",
-  "https://www.mzamin.com/article/75058"
+  "https://www.mzamin.com/article/75058",
+  "https://www.dhakapost.com/national/508943",
+  "https://www.bigganchinta.com/events/1vzayonv22",
+  "https://www.prothomalo.com/video/bangladesh/xed6v1lezo",
+  "https://www.prothomalo.com/fun/gbkk7vatl0",
+  "https://www.jagonews24.com/health/news/1195232",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RNTltSjJ6VE9GQjVpWUF4a1VfQ1RDTXVMQVg3cWFiNHpXVFBaR2JsS3F6czhKTFh3T1VEVlNlelZDbDd0MHFHeTg5Mmx0ZWJxbWdhV19pLVQ1YkFh",
+  "https://www.jagonews24.com/country/news/1195230",
+  "https://www.dhakapost.com/country/508942",
+  "https://www.jagonews24.com/politics/news/1195227"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/mKAZdz97eIeKs5c2/",
-   "time": "2026-12-22T10:21:24.497516+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72794",
-   "time": "2026-12-22T10:30:48.987397+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mkzC5s1OappyXbaD/",
    "time": "2026-12-22T10:40:54.464366+00:00"
@@ -9681,12 +9682,24 @@
    "url": "https://www.dhakapost.com/country/508938",
    "source": "dhakapost",
    "time": "2026-12-29T10:12:07.715717+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/508943",
+   "source": "dhakapost",
+   "time": "2026-12-29T10:30:58.679359+00:00"
+  },
+  {
+   "url": "https://www.bigganchinta.com/events/1vzayonv22",
+   "source": "prothomalo",
+   "time": "2026-12-29T10:31:09.849332+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/xed6v1lezo",
+   "source": "prothomalo",
+   "time": "2026-12-29T10:31:20.460456+00:00"
   }
  ],
  "titles": [
-  "পেট্রাপোলে ভারতীয় ইমিগ্রেশন থেকেই ফেরত গেলেন শেখ হাসিনা",
-  "সেঞ্চুরিয়ন টেস্টে দর্শককে ব্যাট দিয়ে আঘাত, শাস্তির মুখে মার্করাম - MZamin",
-  "শেখ হাসিনার প্রত্যাবর্তনে ভারতের সহযোগিতার নিন্দা - MZamin",
   "টেকনাফে বিএনপি কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগ, পুড়ে ছাই এনসিপি নেতার বাড়ি - MZamin",
   "সর্বদলীয় বৈঠকের যৌথ বিবৃতিতে যা যা রয়েছে",
   "শেখ হাসিনাকে কেন্দ্র করে নরেন্দ্র মোদি কার্যত ‘আগুন নিয়ে খেলছেন’",
@@ -9983,7 +9996,10 @@
   "ভারত-বাংলাদেশ সম্পর্ক অবনতির আঁচ খেলাধুলায় লাগবে না, বিশ্বাস আমিনুলের",
   "বাংলাদেশকে সিকিম বা ভুটানে পরিণত হতে দেব না : ডেপুটি স্পিকার",
   "২০৩৭ সালে জনসংখ্যা হতে পারে ২০ কোটি ৯ লাখ ১০ হাজার: বিবিএস",
-  "কয়েক দিনের অস্থিরতা কাটিয়ে শরীয়তপুর-ঢাকা রুটে ফিরেছে স্বাভাবিকতা"
+  "কয়েক দিনের অস্থিরতা কাটিয়ে শরীয়তপুর-ঢাকা রুটে ফিরেছে স্বাভাবিকতা",
+  "খালেদা জিয়ার স্মরণসভায় প্রধানমন্ত্রী",
+  "দেশে প্রায় প্রতি আট পরিবারের একটি ৭ দিনে অন্তত এক বেলা না খেয়ে থাকে",
+  "৭ জেলায় সহিংসতায় নিহত ১৪"
  ],
  "seeded": [
   "banglanews24",
