@@ -4092,7 +4092,12 @@
   "https://www.jagonews24.com/country/news/1195133",
   "https://www.dhakapost.com/sports/508872",
   "https://www.jagonews24.com/international/news/1195128",
-  "https://www.jagonews24.com/national/news/1195127"
+  "https://www.jagonews24.com/national/news/1195127",
+  "https://www.dhakapost.com/jobs-career/508880",
+  "https://dailysangram.com/bangladesh/politics/B2fp0AIs4ANJ/",
+  "https://www.prothomalo.com/technology/cyberworld/vcj37g3tx2",
+  "https://www.jagonews24.com/national/news/1195143",
+  "https://www.jagonews24.com/politics/news/1195138"
  ],
  "posts": [
   {
@@ -9249,10 +9254,14 @@
    "url": "https://www.dhakapost.com/country/508873",
    "source": "dhakapost",
    "time": "2026-12-29T07:11:48.340133+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/508880",
+   "source": "dhakapost",
+   "time": "2026-12-29T07:22:31.362473+00:00"
   }
  ],
  "titles": [
-  "পলাতক সাবেক মন্ত্রী-সংসদ সদস্যরা নির্লজ্জের মতো দেশ দখলের আহ্বান জানাচ্ছে - MZamin",
   "বিপদে পড়লেই ঐক্যের ডাক, কিন্তু সরকার ঐক্য ও জুলাই কোনোটাই ধারণ করে না: নাবিলা ইদ্রিস",
   "সীমান্ত থেকে পালাচ্ছেন ক্ষমতাচ্যুত শেখ হাসিনা",
   "পেট্রাপোল থেকে দিল্লি ফিরে যাচ্ছেন হাসিনা - MZamin",
@@ -9551,7 +9560,8 @@
   "অবশেষে শান্ত বেনাপোল স্থলবন্দর, কার্যক্রম স্বাভাবিক",
   "প্রত্যর্পণ চুক্তির বা‌ইরে হা‌সিনাকে ফেরত নেবে না বাংলাদেশ : হুমায়ুন ক‌বির",
   "থার্টি ফার্স্ট নাইটে পতেঙ্গা-পারকি সৈকতে অবস্থান নিষিদ্ধ, বন্ধ থাকবে বার",
-  "বরিশালে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাদের বাড়িতে ভাঙচুর-লুটপাট"
+  "বরিশালে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাদের বাড়িতে ভাঙচুর-লুটপাট",
+  "ঢাকা দক্ষিণ সিটি কর্পোরেশনে নিয়োগ বিজ্ঞপ্তি, নেবে ১,৮১০ জন"
  ],
  "seeded": [
   "banglanews24",
