@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70521",
-  "https://www.mzamin.com/article/70523",
-  "https://dailysangram.com/bangladesh/national/M76VtKrSliy4RgAw/",
-  "https://www.mzamin.com/article/70525",
-  "https://www.mzamin.com/article/70524",
-  "https://dailysangram.com/bangladesh/national/MkpTiJCYTADFKVfp/",
   "https://www.mzamin.com/article/70526",
   "https://dailysangram.com/bangladesh/country-news/N3nwt34jVyuzV9uQ/",
   "https://www.mzamin.com/article/70527",
@@ -4999,7 +4993,13 @@
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JQno2cE9hTE9vYk5kV1JLUkx1WVZfU1dyamFza19rN2NUYUF3VWpXbzd0b0ViX1Y4VGFRYl95ZXI1QTRzZml1blNVT0duaEVCWUtSV28teWxpUi1qSXc",
   "https://bangla.bdnews24.com/bangladesh/vmkrovxq79",
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kTFBGUnY0XzlQS3hrNTJDMHNPSEdoX0IzeG12bU9LODEwbVdvYUIxZmd6TnVRY0pINjRYb1YzOHJPUXdXNkJuLXNaSTFSY0h6",
-  "https://news.google.com/rss/articles/CBMickFVX3lxTE9iZmt0d1JnUnNNanBwamo1bEEwd2UtTDJxdW5BTXVxd3BMVFRnanVqX0JaQ1VmVng3a0x3bkZfdDY3cTY1Tk14QkVHT3lSc2g4QVF4OU1tWW9DVHZlSWxabllvd1BGMnhCaU1oM2h6NTR0dw"
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE9iZmt0d1JnUnNNanBwamo1bEEwd2UtTDJxdW5BTXVxd3BMVFRnanVqX0JaQ1VmVng3a0x3bkZfdDY3cTY1Tk14QkVHT3lSc2g4QVF4OU1tWW9DVHZlSWxabllvd1BGMnhCaU1oM2h6NTR0dw",
+  "https://www.prothomalo.com/bangladesh/lt9ymgb054",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIdzV0YUJrd0xkQldsTWQzYWhNUmNPMXdOOGI5VGt4X2pOZmxzSXlhVEIzRC1VUklLdFJZbzUzNDVPZGJqVEZ6V2ZEeVhOZHZIWnpPcFRQb2JnN01xWVk5anE0MUFtcXM",
+  "https://bangla.bdnews24.com/samagrabangladesh/y604a81ftz",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE4tR20wa1JuTUtUdG1lTmphY3R3LTZrdXRpM0JhME9OVk13am5KMDJCT0lDaHlLOUcwcVgzZ2hWUHp3VWpZN3ItVUZFcDdqWTJvaFNmOTRqSDdNNjQyNXJVcFhpMm1vU0hkcEpqVU9PbldxZw",
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvY3pvU2xFQ2J0NTJWNVluVnVTeXlweTFsYXdTSTRLbXhjbU1fYVh0dTZpTVgxQU1VRTY3alV0b3Y5V1NManVKQWl3OE81TkZnRXJF",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zNDZQQkd1YVM1Uk5JZjdObzFYNjQ0NkI2QUNmVHpIQWc3Ul9mbTIwXy1zZzZwcDlxdk5MQ192WHUzeVBhR01VM2VIRUN4cXpRMllMTkVXS3BSN2c"
  ],
  "posts": [
   {
@@ -10221,11 +10221,19 @@
    "url": "https://bangla.bdnews24.com/bangladesh/vmkrovxq79",
    "source": "bdnews24",
    "time": "2026-12-29T18:50:52.554585+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/lt9ymgb054",
+   "source": "prothomalo",
+   "time": "2026-12-29T18:56:11.983773+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/samagrabangladesh/y604a81ftz",
+   "source": "bdnews24",
+   "time": "2026-12-29T18:56:24.748556+00:00"
   }
  ],
  "titles": [
-  "তটিনীকে নিয়ে কী বললেন ইয়াশ রোহান?",
-  "কার্যক্রম নিষিদ্ধ আ. লীগের অফিস দখল করে এনসিপির কার্যালয় ঘোষণা",
   "রাজশাহীতে ভেজালের ভিড়ে খাঁটি গুড় তৈরির লড়াই",
   "‘আমলনামা’র জয়জয়কার, পুরস্কার পেলেন জয়া থেকে তটিনী, আর কারা",
   "শামীমের ৬০ রানের পর আকবরের ৯৫, তবু ডি থ্রিতে আলো ছড়াতে পারছেন না তারকারা",
@@ -10523,7 +10531,9 @@
   "বাণিজ্য সহজ করতে ৩ ডিজিটাল প্লাটফর্ম চালু",
   "প্রবাসী বাংলাদেশিদের বিনিয়োগ ও অংশগ্রহণে এগিয়ে আসতে হবে : অর্থমন্ত্রী",
   "জাতীয় ক্রিকেট দলের হেড কোচের পদত্যাগ",
-  "ভিটামিন এ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড চলছে, লক্ষ্য সোয়া ২ কোটি শিশু"
+  "ভিটামিন এ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড চলছে, লক্ষ্য সোয়া ২ কোটি শিশু",
+  "বাংলাদেশের তীব্র নিন্দা ও প্রতিবাদ, ভারত যা বলল",
+  "বান্দরবানের রুমার ৪ ইউনিয়নের নির্বাচন স্থগিত"
  ],
  "seeded": [
   "banglanews24",
