@@ -4972,7 +4972,10 @@
   "https://www.prothomalo.com/video/bangladesh/s0xrt76alk",
   "https://www.dhakapost.com/economy/509026",
   "https://nagorik.prothomalo.com/durporobash/uk5vzdgpoy",
-  "https://www.jagonews24.com/national/news/1195371"
+  "https://www.jagonews24.com/national/news/1195371",
+  "https://www.dhakapost.com/international/509027",
+  "https://www.prothomalo.com/entertainment/bollywood/4hadrc56d4",
+  "https://www.jagonews24.com/economy/news/1195372"
  ],
  "posts": [
   {
@@ -10217,11 +10220,19 @@
    "url": "https://nagorik.prothomalo.com/durporobash/uk5vzdgpoy",
    "source": "prothomalo",
    "time": "2026-12-29T16:03:43.710855+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509027",
+   "source": "dhakapost",
+   "time": "2026-12-29T16:11:58.147772+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/bollywood/4hadrc56d4",
+   "source": "prothomalo",
+   "time": "2026-12-29T16:12:13.013866+00:00"
   }
  ],
  "titles": [
-  "আমার ভাইয়ের জীবন নষ্ট করছে ছাত্রলীগ নেতা ইব্রাহিম, সবার আগে তাকে ধরুন: কালনাতে নিহতের বোন",
-  "বরিশালে নানক-আমুর বাড়িতে হামলা, এক্সকাভেটর দিয়ে ভাঙচুর ও আগুন",
   "বিয়ের দিনে বর এলেন না, অসুস্থ হয়ে কনের মায়ের মৃত্যু",
   "মানুষ কবে প্রথম আমেরিকায় এল, পায়ের ছাপ বলছে ভিন্ন কথা",
   "শেখ হাসিনার দেশে ফেরার চেষ্টা ঘিরে সংঘর্ষে অন্তত ১০ জন নিহত, আ'লীগ-জাপা কার্যালয়ে ভাঙচুর-আগুন",
@@ -10519,7 +10530,9 @@
   "লড়াই করে ম্যাচ হারায় সন্তুষ্ট সুজন",
   "সেনাবাহিনী, পুলিশ ও বিজিবির সমন্বয়ে সারা দেশে যৌথ অভিযান শুরু",
   "একই দিনে দুই বছরের এজিএম করল বেস্ট হোল্ডিংস",
-  "কুয়েতে শীতের আগমনে বদলে যায় প্রকৃতি, পরিবেশ"
+  "কুয়েতে শীতের আগমনে বদলে যায় প্রকৃতি, পরিবেশ",
+  "কিউবার প্রেসিডেন্টকে পুতিনের ফোন, মার্কিন হামলার নিন্দা",
+  "কবুতরের নামও ছিল ‘হ্যান্ডসাম’"
  ],
  "seeded": [
   "banglanews24",
