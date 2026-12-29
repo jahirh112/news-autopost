@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70549",
-  "https://www.mzamin.com/article/70592",
   "https://www.mzamin.com/article/70548",
   "https://www.mzamin.com/article/70591",
   "https://www.mzamin.com/article/70589",
@@ -4999,7 +4997,9 @@
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE15WjNPOHQwdU9iLTl6ZGZabFJEVEdkM2NoNkVuRkQwUHQ1a21OcDRncXZmNzFNOG9iMW5kTGRMUUZPRmgzMVF6ZFFQdlZDX181dmRST0FBUUpob0JqeUdlTTBPUk51c0N4cXJXZ2FRYnI",
   "https://news.google.com/rss/articles/CBMickFVX3lxTE1LekxZUTdLV04wLXB2Sk1hZ1RtODVwMHZjejVwYTVyNVd2VUxqdFhzLXpfSUx3Z2IyLXk5UnJBOTRYanFsZmRaVUF4LXA2bUZTN05SMVZlcDlYWDRLSmpCSWE4aEhUSlJBOTktT1J5SHlWQQ",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uVmJzWHcwTzUyR2UtRjdDZVZyZ2dmNHQtYkMtcWFTUjRIalhuZjNyc3J6QUlJSWdjTFR4ZkptNnhiaVhuVS1tZGJtdTNtWmtTakxNQkZBWFNNZUlfNWs3Y0FDbVFvaW5vTE9TZVRUUTI",
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qTEMtNktlTUdZbnV1LUVKUGdLbjVYX0ZlNTdVUUxLSTlCc3NkZWdnS2tPQ3NIMmhQLXp1SlIycERURzVyZFY4dE1meTFDQmc3SW5sSXpPNGxuSnhaSGtfTW5YWjJ5NTZLcjk2WVQ1Y1A"
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qTEMtNktlTUdZbnV1LUVKUGdLbjVYX0ZlNTdVUUxLSTlCc3NkZWdnS2tPQ3NIMmhQLXp1SlIycERURzVyZFY4dE1meTFDQmc3SW5sSXpPNGxuSnhaSGtfTW5YWjJ5NTZLcjk2WVQ1Y1A",
+  "https://www.dhakapost.com/probash/509049",
+  "https://www.dhakapost.com/country/509048"
  ],
  "posts": [
   {
@@ -10306,11 +10306,19 @@
    "url": "https://www.dhakapost.com/country/509047",
    "source": "dhakapost",
    "time": "2026-12-29T22:10:50.434028+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509049",
+   "source": "dhakapost",
+   "time": "2026-12-29T22:41:01.406748+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509048",
+   "source": "dhakapost",
+   "time": "2026-12-29T22:41:10.800991+00:00"
   }
  ],
  "titles": [
-  "মাশরাফির বাবাও গ্রেফতার",
-  "পিরোজপুরে ছাত্রদলের ১০ নেতাকর্মীর বহিষ্কারাদেশ প্রত্যাহার",
   "হাসিনার অবৈধভাবে বাংলাদেশে প্রবেশের চেষ্টায় সহায়তার তীব্র নিন্দা সর্বদলীয় বৈঠকে",
   "‘ছেলেকে কার কাছে রেখে গেলে’, বাবলার মরদেহের পাশে স্ত্রীর আহাজারি",
   "শেখ হাসিনা নিজেকে চালাক, ১৮ কোটি মানুষকে বোকা ভাবেন : খাদ্যমন্ত্রী",
@@ -10608,7 +10616,9 @@
   "দেশের ৭৫ কারাগারে সতর্কতা, দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ",
   "জাবিতে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিল ছাত্রদল",
   "ডিএসইতে কারিগরি জটিলতায় ৪ ঘণ্টা পর লেনদেন নিষ্পত্তি",
-  "ঠাকুরগাঁওয়ে জাপা কার্যালয়ে ভাঙচুর, আ.লীগের অফিস সরাতে আল্টিমেটাম"
+  "ঠাকুরগাঁওয়ে জাপা কার্যালয়ে ভাঙচুর, আ.লীগের অফিস সরাতে আল্টিমেটাম",
+  "ছোট শিশুদের ক্লাসরুম ওপর তলায় রাখলেই ৩০ হাজার দিরহাম জরিমানা",
+  "সমালোচনা করুন, তবে তথ্য-প্রমাণ দিয়ে : হাসনাতকে সালাহউদ্দিনপুত্র"
  ],
  "seeded": [
   "banglanews24",
