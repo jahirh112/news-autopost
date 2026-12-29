@@ -4959,33 +4959,12 @@
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTMHIxTlF4azhYSENTVUVmSWdPUzUzekh2NXZyb3NrbGxJakZySkdwVUFVLUJHUTVKMXBsV1FOSDBIN19NV0lmOUFFOVRjNjgtb0VWNWUtXy0",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWbjhReS1jYTgyWTUxUmZwZUxqRjZXd1VIdi1GdzdWV1E2U1VxYnhkdjU2QmFCTE1lWjluc3JSTDlqRDNEV2lYeEdNNXdiNWtVRWo4SzNITlFKbXJUUU42eDdqanJodUZJcTV2RDBLT0R4ZmNt",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Fc09OMU1uSWhWcmVjMXJWOGliSmJXWmF2WEpRanJpWUFUdXNWdlUwRzdKTkxIVElIUXE4SUl1RkZMX0tRRzZucWRhYm00WnB6dHlR",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tR2pldUxYaGczcE96Z2Z5d0JnX1BNQ01jMTVmR3I3V3dJWmtTekw4RWNwOG5tZ25aQk5BZ2VjRmdIckpWT1c2NHllTERhRnE5WFdGUTMwMkFkRUU"
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tR2pldUxYaGczcE96Z2Z5d0JnX1BNQ01jMTVmR3I3V3dJWmtTekw4RWNwOG5tZ25aQk5BZ2VjRmdIckpWT1c2NHllTERhRnE5WFdGUTMwMkFkRUU",
+  "https://www.jagonews24.com/social-media/news/1195365",
+  "https://www.jagonews24.com/politics/news/1195363",
+  "https://www.jagonews24.com/politics/news/1195362"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/nXlSjDkhGw0fS6pu/",
-   "time": "2026-12-22T15:30:54.076706+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/SShAxD14FDdEFWNV/",
-   "time": "2026-12-22T15:31:06.547274+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72843",
-   "time": "2026-12-22T15:31:18.017607+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72846",
-   "time": "2026-12-22T15:31:30.297707+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72845",
-   "time": "2026-12-22T15:31:40.186897+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72844",
-   "time": "2026-12-22T15:31:50.396933+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72883",
    "time": "2026-12-22T16:00:59.934521+00:00"
@@ -10192,10 +10171,14 @@
    "url": "https://www.prothomalo.com/bangladesh/t9q3pxfxjd",
    "source": "prothomalo",
    "time": "2026-12-29T15:21:32.716309+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/social-media/news/1195365",
+   "source": "jagonews24",
+   "time": "2026-12-29T15:41:19.267716+00:00"
   }
  ],
  "titles": [
-  "হ্যাটট্রিক হারের পরও প্লে-অফের আশা মোসাদ্দেকের",
   "যুক্তরাষ্ট্রের গোপন নথিতে কেন রবীন্দ্রনাথের নাম উঠেছিল",
   "১২৫ টাকা ছাড়াল নগদ ডলারের দর : খোলাবাজার নয়, বৈধ পথে কেনার পরামর্শ",
   "ধ্বংসস্তূপে আটকে পড়া ১২১ মার্কিন সেনা, ২৫ বছর পরও ভুলতে পারেননি দর্শক",
@@ -10494,7 +10477,8 @@
   "সন্ত্রাস নির্মূল ও জননিরাপত্তা নিশ্চিতে সারা দেশে ‘যৌথ অপারেশন’ শুরু",
   "বিগ বসের বদ্ধ ঘর থেকে নেপালের খোলা আকাশের নিচে মনামী, দেখুন ১০ ছবি",
   "চট্টগ্রামে তিন তারকা হোটেল বন্ধ করে দিলেন এনসিপির নেতা-কর্মীরা",
-  "বিদেশে যাওয়ার আবেদন নাকচ, প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা নিতে প্রধানমন্ত্রীর নির্দেশ"
+  "বিদেশে যাওয়ার আবেদন নাকচ, প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা নিতে প্রধানমন্ত্রীর নির্দেশ",
+  "হত্যার হুমকি পেয়েও দায়িত্ব পালনে পিছপা হইনি: প্রেস মিনিস্টার সাইদুর"
  ],
  "seeded": [
   "banglanews24",
