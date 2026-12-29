@@ -4637,7 +4637,9 @@
   "https://www.dhakapost.com/campus/508972",
   "https://www.prothomalo.com/onnoalo/others/nan7ijlugg",
   "https://www.prothomalo.com/bangladesh/district/byxika8enh",
-  "https://www.jagonews24.com/national/news/1195283"
+  "https://www.jagonews24.com/national/news/1195283",
+  "https://dailysangram.com/bangladesh/national/qvrqswOICvt5B1NF/",
+  "https://www.prothomalo.com/lifestyle/health/lzqt3xqt2v"
  ],
  "posts": [
   {
@@ -9822,11 +9824,19 @@
    "url": "https://www.prothomalo.com/onnoalo/others/nan7ijlugg",
    "source": "prothomalo",
    "time": "2026-12-29T12:01:17.067508+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/qvrqswOICvt5B1NF/",
+   "source": "dailysangram",
+   "time": "2026-12-29T12:11:03.346828+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/health/lzqt3xqt2v",
+   "source": "prothomalo",
+   "time": "2026-12-29T12:11:12.989797+00:00"
   }
  ],
  "titles": [
-  "খাদ্যপ্যাকেটে বাধ্যতামূলক সতর্কবার্তা চালুর তাগিদ",
-  "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে ভর্তি মেলা শুরু",
   "হৃদরোগ চিকিৎসায় ২০২৬: নতুন আশার আলো, বাংলাদেশের সম্ভাবনা ও আগামীর পথ - MZamin",
   "হস্তক্ষেপমুক্ত এফওপিএল চালুর তাগিদ - MZamin",
   "সাইবার হামলায় ঝুঁকিতে ব্যাংক-আর্থিক খাত, বড় চ্যালেঞ্জ ডেটা সুরক্ষা - MZamin",
@@ -10124,7 +10134,9 @@
   "২৫ পয়সার পাঁপড় বেলা হাতেই এখন হকির স্টিক, গোল করছেন একের পর এক",
   "মাহিয়া মাহির স্বামীর গাড়ির শোরুমে হামলা, আগুন দেওয়া হলো রেস্টুরেন্টেও",
   "ঢাকা বিশ্ববিদ্যালয়ে সাদা দলের নতুন কমিটি ঘোষণা",
-  "ভোজনরসিক নজরুল"
+  "ভোজনরসিক নজরুল",
+  "আয়কর রিটার্ন দাখিলের সময় বাড়ানোর তথ্যটি সঠিক নয়: এনবিআর",
+  "ডায়াবেটিস চিকিৎসায় নতুন নির্দেশিকা, বাংলাদেশের জন্য কী বার্তা?"
  ],
  "seeded": [
   "banglanews24",
