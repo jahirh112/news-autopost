@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70543",
-  "https://dailysangram.com/bangladesh/national/8MDF1sM7xXscHSE7/",
   "https://dailysangram.com/bangladesh/country-news/dKoZt95zLbF7zjoi/",
   "https://www.mzamin.com/article/70545",
   "https://www.mzamin.com/article/70544",
@@ -4999,7 +4997,9 @@
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wY3VSSVRPcW1uZXJQTm5NT2o1WU5aYmt4czFvQ19jUThxVnZiTXRrbVpIYmZPNHZPNHkxb3h5cUdpSXUxN2tWUWZzMXB4MWpOZ1lFSG93",
   "https://bangla.bdnews24.com/tube/185ygcni9d",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xS1JqVW92NzRpWkMtdjF4OERpN3RiX1BHNHJhcDdZbjFPSE5BMk5aYlBXVDFjSDRpMkREZEd3c1FuQm1lNFEwcHE3cUluTXRvdV9NcUxn",
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWg0RHZKSmt1U01MOWVuaHRJOHpWSWthWHVuVzZUY1hCdXlHN0VEejdJNUdXV0lJUEpwRXY2TWV6cmFYanVHaUhENjRFMWJxeWtHM1ZKZzhjQklmM2tMLTV2eXVxM29oQ2FNY0ZiVENiUmNXTk00a0JIUTBwYVBPM1JPYXBobEYy"
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWg0RHZKSmt1U01MOWVuaHRJOHpWSWthWHVuVzZUY1hCdXlHN0VEejdJNUdXV0lJUEpwRXY2TWV6cmFYanVHaUhENjRFMWJxeWtHM1ZKZzhjQklmM2tMLTV2eXVxM29oQ2FNY0ZiVENiUmNXTk00a0JIUTBwYVBPM1JPYXBobEYy",
+  "https://www.dhakapost.com/national/509041",
+  "https://www.jagonews24.com/sports/cricket/1195389"
  ],
  "posts": [
   {
@@ -10256,10 +10256,14 @@
    "url": "https://bangla.bdnews24.com/tube/185ygcni9d",
    "source": "bdnews24",
    "time": "2026-12-29T19:21:08.319073+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509041",
+   "source": "dhakapost",
+   "time": "2026-12-29T19:30:52.032282+00:00"
   }
  ],
  "titles": [
-  "আওয়ামী লীগকে কেন্দ্র করে রাজনৈতিক অস্থিরতা-সংঘাতের দিকে এগোচ্ছে বাংলাদেশ?",
   "মাশরাফির বিরুদ্ধে সন্ত্রাসী কর্মকাণ্ডে অর্থ জোগান ও সংগঠক হিসেবে ভূমিকা রাখার অভিযোগ",
   "ঢাবিতে ‘প্রপদ’–এর কার্যালয়ে তালা দিলেন ছাত্রশক্তির নেতা-কর্মীরা",
   "শেখ হাসিনার ফুফাতো ভাই শেখ ফজলুর রহমানসহ দুজন ৭ দিনের রিমান্ডে",
@@ -10558,7 +10562,8 @@
   "৯ শিক্ষাপ্রতিষ্ঠানের শিক্ষক-কর্মচারীদের বিষয়ে ঢাকা বোর্ডের বড় সিদ্ধান্ত",
   "মিথ‍্যা মামলা, কারাবরণ ও মুক্তি—মাঝে দীর্ঘ আইনি লড়াই",
   "হামের উপসর্গ নিয়ে আরও ৩ মৃত্যু, প্রাণহানি ১৫০০ ছাড়াল",
-  "এখন ‘অল ফোর্স অলআউট অপারেশন’ হবে: সালাহউদ্দিন আহমদ"
+  "এখন ‘অল ফোর্স অলআউট অপারেশন’ হবে: সালাহউদ্দিন আহমদ",
+  "শেখ হাসিনার স্বেচ্ছায় ফেরার প্রক্রিয়াকে যৌক্তিক মনে করে ভারত"
  ],
  "seeded": [
   "banglanews24",
