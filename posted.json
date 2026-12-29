@@ -4079,25 +4079,22 @@
   "https://www.jagonews24.com/country/news/1195131",
   "https://www.dhakapost.com/sports/508875",
   "https://www.jagonews24.com/national/news/1195130",
-  "https://www.jagonews24.com/politics/news/1195129"
+  "https://www.jagonews24.com/politics/news/1195129",
+  "https://www.dhakapost.com/national/508878",
+  "https://www.dhakapost.com/country/508877",
+  "https://www.dhakapost.com/national/508876",
+  "https://www.dhakapost.com/national/508874",
+  "https://www.dhakapost.com/country/508873",
+  "https://www.jagonews24.com/economy/news/1195137",
+  "https://www.jagonews24.com/international/news/1195136",
+  "https://www.mzamin.com/article/75043",
+  "https://www.jagonews24.com/jago-jobs/news/1195135",
+  "https://www.jagonews24.com/country/news/1195133",
+  "https://www.dhakapost.com/sports/508872",
+  "https://www.jagonews24.com/international/news/1195128",
+  "https://www.jagonews24.com/national/news/1195127"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/pcg2r3NMzThk/",
-   "time": "2026-12-22T07:00:56.437388+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72773",
-   "time": "2026-12-22T07:01:08.725800+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72772",
-   "time": "2026-12-22T07:01:19.783038+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72774",
-   "time": "2026-12-22T07:10:40.767759+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72776",
    "time": "2026-12-22T07:30:51.120836+00:00"
@@ -9227,14 +9224,34 @@
    "url": "https://www.dhakapost.com/entertainment/508869",
    "source": "dhakapost",
    "time": "2026-12-29T06:51:31.860384+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/508878",
+   "source": "dhakapost",
+   "time": "2026-12-29T07:11:09.953311+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/508877",
+   "source": "dhakapost",
+   "time": "2026-12-29T07:11:19.003982+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/508876",
+   "source": "dhakapost",
+   "time": "2026-12-29T07:11:28.484950+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/508874",
+   "source": "dhakapost",
+   "time": "2026-12-29T07:11:38.336505+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/508873",
+   "source": "dhakapost",
+   "time": "2026-12-29T07:11:48.340133+00:00"
   }
  ],
  "titles": [
-  "ঝিনাইদহে পৃথক সড়ক দুর্ঘটনায় ২ জনের মৃত্যু",
-  "সাতক্ষীরায় জামায়াতের বিক্ষোভ মিছিল",
-  "আজই দেশে ফিরতে চাই: শেখ হাসিনা - MZamin",
-  "শুরু হয়েছে রিহ্যাব মেলা-২০২৬ - MZamin",
-  "শীত ও বৃষ্টি নিয়ে যে বার্তা দিল আবহাওয়া অফিস",
   "পলাতক সাবেক মন্ত্রী-সংসদ সদস্যরা নির্লজ্জের মতো দেশ দখলের আহ্বান জানাচ্ছে - MZamin",
   "বিপদে পড়লেই ঐক্যের ডাক, কিন্তু সরকার ঐক্য ও জুলাই কোনোটাই ধারণ করে না: নাবিলা ইদ্রিস",
   "সীমান্ত থেকে পালাচ্ছেন ক্ষমতাচ্যুত শেখ হাসিনা",
@@ -9529,7 +9546,12 @@
   "এসিআইয়ের এজিএমে ২০% লভ্যাংশ অনুমোদন",
   "যশোরে দুই দিন পর জনজীবন স্বাভাবিক",
   "চট্টগ্রামে বাসার সামনেই পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন",
-  "জায়েদের বুকে মাথা রেখে শাবনুরের হাসি, কোথায় তারা?"
+  "জায়েদের বুকে মাথা রেখে শাবনুরের হাসি, কোথায় তারা?",
+  "জাহাজভাঙায় সাত বছরে রেকর্ড মৃত্যু, গ্রিন ইয়ার্ডেও অনিরাপদ শ্রমিকরা",
+  "অবশেষে শান্ত বেনাপোল স্থলবন্দর, কার্যক্রম স্বাভাবিক",
+  "প্রত্যর্পণ চুক্তির বা‌ইরে হা‌সিনাকে ফেরত নেবে না বাংলাদেশ : হুমায়ুন ক‌বির",
+  "থার্টি ফার্স্ট নাইটে পতেঙ্গা-পারকি সৈকতে অবস্থান নিষিদ্ধ, বন্ধ থাকবে বার",
+  "বরিশালে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাদের বাড়িতে ভাঙচুর-লুটপাট"
  ],
  "seeded": [
   "banglanews24",
