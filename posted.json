@@ -4476,17 +4476,13 @@
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RNTltSjJ6VE9GQjVpWUF4a1VfQ1RDTXVMQVg3cWFiNHpXVFBaR2JsS3F6czhKTFh3T1VEVlNlelZDbDd0MHFHeTg5Mmx0ZWJxbWdhV19pLVQ1YkFh",
   "https://www.jagonews24.com/country/news/1195230",
   "https://www.dhakapost.com/country/508942",
-  "https://www.jagonews24.com/politics/news/1195227"
+  "https://www.jagonews24.com/politics/news/1195227",
+  "https://www.dhakapost.com/country/508947",
+  "https://dailysangram.com/bangladesh/education-campus/Zj72WRXjdv2aJNa1/",
+  "https://www.jagonews24.com/law-courts/news/1195238",
+  "https://www.jagonews24.com/politics/news/1195234"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/mkzC5s1OappyXbaD/",
-   "time": "2026-12-22T10:40:54.464366+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/TVPrRKyJ4lpOSX1Q/",
-   "time": "2026-12-22T10:41:06.284773+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72796",
    "time": "2026-12-22T10:50:41.994580+00:00"
@@ -9697,10 +9693,14 @@
    "url": "https://www.prothomalo.com/video/bangladesh/xed6v1lezo",
    "source": "prothomalo",
    "time": "2026-12-29T10:31:20.460456+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/508947",
+   "source": "dhakapost",
+   "time": "2026-12-29T10:41:03.736940+00:00"
   }
  ],
  "titles": [
-  "টেকনাফে বিএনপি কার্যালয়ে ভাঙচুর ও অগ্নিসংযোগ, পুড়ে ছাই এনসিপি নেতার বাড়ি - MZamin",
   "সর্বদলীয় বৈঠকের যৌথ বিবৃতিতে যা যা রয়েছে",
   "শেখ হাসিনাকে কেন্দ্র করে নরেন্দ্র মোদি কার্যত ‘আগুন নিয়ে খেলছেন’",
   "বিগ ব্যাশ লীগে মালিকানা বদলের পথে মোস্তাফিজের দল - MZamin",
@@ -9999,7 +9999,8 @@
   "কয়েক দিনের অস্থিরতা কাটিয়ে শরীয়তপুর-ঢাকা রুটে ফিরেছে স্বাভাবিকতা",
   "খালেদা জিয়ার স্মরণসভায় প্রধানমন্ত্রী",
   "দেশে প্রায় প্রতি আট পরিবারের একটি ৭ দিনে অন্তত এক বেলা না খেয়ে থাকে",
-  "৭ জেলায় সহিংসতায় নিহত ১৪"
+  "৭ জেলায় সহিংসতায় নিহত ১৪",
+  "ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের"
  ],
  "seeded": [
   "banglanews24",
