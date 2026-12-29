@@ -4633,33 +4633,13 @@
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50TUNyNVhOb181cEFIU25kZi1HQURWUUNkYVhkbWJndUd4V1ExNWJxaFZxWlJMRnJ3WmFVRG1Sdi1SNW9hb0I1Q0JqZTJQc29meFRrdlY0cW4",
   "https://www.mzamin.com/article/75067",
   "https://www.mzamin.com/article/75066",
-  "https://www.mzamin.com/article/75065"
+  "https://www.mzamin.com/article/75065",
+  "https://www.dhakapost.com/campus/508972",
+  "https://www.prothomalo.com/onnoalo/others/nan7ijlugg",
+  "https://www.prothomalo.com/bangladesh/district/byxika8enh",
+  "https://www.jagonews24.com/national/news/1195283"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/aLRczJjXx7d5vRgY/",
-   "time": "2026-12-22T11:50:46.984731+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72803",
-   "time": "2026-12-22T11:50:59.524785+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72802",
-   "time": "2026-12-22T11:51:10.994298+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72804",
-   "time": "2026-12-22T11:51:23.665158+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72805",
-   "time": "2026-12-22T12:00:50.987341+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72806",
-   "time": "2026-12-22T12:01:02.594347+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72808",
    "time": "2026-12-22T12:20:40.659979+00:00"
@@ -9832,11 +9812,19 @@
    "url": "https://www.prothomalo.com/video/bangladesh/dht2l50p6h",
    "source": "prothomalo",
    "time": "2026-12-29T11:40:44.960851+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/508972",
+   "source": "dhakapost",
+   "time": "2026-12-29T12:01:07.463485+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/others/nan7ijlugg",
+   "source": "prothomalo",
+   "time": "2026-12-29T12:01:17.067508+00:00"
   }
  ],
  "titles": [
-  "সিজেএফবি অ্যাওয়ার্ড পেলেন মাহবুবুল খালিদ - MZamin",
-  "পদ্মা ও যমুনা সেতুর নিরাপত্তায় সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা প্রদান - MZamin",
   "খাদ্যপ্যাকেটে বাধ্যতামূলক সতর্কবার্তা চালুর তাগিদ",
   "মানারাত ইউনিভার্সিটির গুলশান ক্যাম্পাসে ভর্তি মেলা শুরু",
   "হৃদরোগ চিকিৎসায় ২০২৬: নতুন আশার আলো, বাংলাদেশের সম্ভাবনা ও আগামীর পথ - MZamin",
@@ -10134,7 +10122,9 @@
   "সাবেক প্রতিমন্ত্রী সেলিমা রহমানের জানাজায় অংশ নিলেন রাষ্ট্রপতি ও প্রধানমন্ত্রী",
   "শেখ হাসিনার বাতিল পাসপোর্টেই ভারতের সিল, জানত না ইমিগ্রেশন!",
   "২৫ পয়সার পাঁপড় বেলা হাতেই এখন হকির স্টিক, গোল করছেন একের পর এক",
-  "মাহিয়া মাহির স্বামীর গাড়ির শোরুমে হামলা, আগুন দেওয়া হলো রেস্টুরেন্টেও"
+  "মাহিয়া মাহির স্বামীর গাড়ির শোরুমে হামলা, আগুন দেওয়া হলো রেস্টুরেন্টেও",
+  "ঢাকা বিশ্ববিদ্যালয়ে সাদা দলের নতুন কমিটি ঘোষণা",
+  "ভোজনরসিক নজরুল"
  ],
  "seeded": [
   "banglanews24",
