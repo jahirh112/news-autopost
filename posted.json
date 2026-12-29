@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70571",
-  "https://www.mzamin.com/article/70600",
   "https://www.mzamin.com/article/70598",
   "https://dailysangram.com/bangladesh/politics/zX9oQqB8Cqa59y6U/",
   "https://www.mzamin.com/article/70597",
@@ -4999,7 +4997,9 @@
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DSHo0Q1d6S2dkR21SLVF3czVhaF9EZURHbFlzQlgwVlB1QVBvX0VvZTU2WGpuLUI1cHljZmNMWVdBUUpRaTNGeVBlVjk1THhrMDFfaG5UclRDaUxiNlFWa3lneWI1RFE3WFhTWWhB",
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fN211Z2xwN25MY3VPYTFOUDNTQzFKQVRnbVhnM19TdmdoTEdPYXZKMWo3SjhFWVZibkpDY2dfVS1ZT1dSNEhaVG10eVNKV0pr",
   "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42QTNjaVJoOC1RRVA5SVpDOHRiTGI0aHBJNkdCMGF6c0JhX1VGd2dTUS1XR1BET0pLbzl5S2NLNWtzYVNpdVV4S2wzQm1hQms",
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aX1UxWlMxZms2Q1FFemxLQXpuOGFDaFliYjR1RlViV2ktczNWV0RBUVNnVHNfaGpLSXJRMFF6YnlNVlJWZXVGYTFIX1FFWHM"
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aX1UxWlMxZms2Q1FFemxLQXpuOGFDaFliYjR1RlViV2ktczNWV0RBUVNnVHNfaGpLSXJRMFF6YnlNVlJWZXVGYTFIX1FFWHM",
+  "https://www.dhakapost.com/country/509047",
+  "https://www.prothomalo.com/world/azwwsu528m"
  ],
  "posts": [
   {
@@ -10301,10 +10301,14 @@
    "url": "https://bangla.bdnews24.com/stocks/q9h6hyetuo",
    "source": "bdnews24",
    "time": "2026-12-29T21:31:07.532715+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509047",
+   "source": "dhakapost",
+   "time": "2026-12-29T22:10:50.434028+00:00"
   }
  ],
  "titles": [
-  "চাঁপাইনবাবগঞ্জে বুলডোজার দিয়ে আ. লীগ অফিস ও সাবেক এমপির বাড়ি ভাঙচুর",
   "মাশরাফির বাবাও গ্রেফতার",
   "পিরোজপুরে ছাত্রদলের ১০ নেতাকর্মীর বহিষ্কারাদেশ প্রত্যাহার",
   "হাসিনার অবৈধভাবে বাংলাদেশে প্রবেশের চেষ্টায় সহায়তার তীব্র নিন্দা সর্বদলীয় বৈঠকে",
@@ -10603,7 +10607,8 @@
   "প্রতিবন্ধকতা সরিয়ে চার জেলায় সড়ক যোগাযোগ সচল করেছে বিজিবি",
   "দেশের ৭৫ কারাগারে সতর্কতা, দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ",
   "জাবিতে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিল ছাত্রদল",
-  "ডিএসইতে কারিগরি জটিলতায় ৪ ঘণ্টা পর লেনদেন নিষ্পত্তি"
+  "ডিএসইতে কারিগরি জটিলতায় ৪ ঘণ্টা পর লেনদেন নিষ্পত্তি",
+  "ঠাকুরগাঁওয়ে জাপা কার্যালয়ে ভাঙচুর, আ.লীগের অফিস সরাতে আল্টিমেটাম"
  ],
  "seeded": [
   "banglanews24",
