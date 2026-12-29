@@ -4531,25 +4531,14 @@
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2SU81X0Voc28yZjhud3BPMGQ1cUVHcjMtd1hOX0JSNjBwVmVrb2FMcmlpOENTZng5eDJjZVBpbkR6bllzSlpOeklESFMyZV9SNWc",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CS3hqcHo4V2twZG11aXJYSmRpZmJud0dLQndfYzNWeTBQaVRjdWk5ZkhVbEhTOUUxV24tY082VEV3djVqbXR1akdMaENvdkRqM2FBMENvcWRxaVJBS3ozcTZNZUFfeEtvRDNWSW53",
   "https://dailysangram.com/bangladesh/country-news/NzHN7EeSZXfvqY5m/",
-  "https://www.dhakapost.com/politics/508950"
+  "https://www.dhakapost.com/politics/508950",
+  "https://www.prothomalo.com/video/bangladesh/lka725fme7",
+  "https://dailysangram.com/international/zG5O5wW091S174iL/",
+  "https://www.prothomalo.com/sports/other-sports/cub6zw7zei",
+  "https://www.jagonews24.com/jago-jobs/news/1195256",
+  "https://www.dhakapost.com/politics/508958"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72798",
-   "time": "2026-12-22T11:01:18.492763+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/46DGk2OS3eRibc6P/",
-   "time": "2026-12-22T11:06:35.303181+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/is41bbCiqu3122T7/",
-   "time": "2026-12-22T11:11:01.389213+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/rYFVAxZzoRyDQ99a/",
-   "time": "2026-12-22T11:11:12.549798+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/nyoYN8uaylfHtnT0/",
    "time": "2026-12-22T11:20:49.072701+00:00"
@@ -9742,12 +9731,24 @@
    "url": "https://dailysangram.com/bangladesh/country-news/NzHN7EeSZXfvqY5m/",
    "source": "dailysangram",
    "time": "2026-12-29T11:01:07.807324+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/lka725fme7",
+   "source": "prothomalo",
+   "time": "2026-12-29T11:11:09.642127+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/zG5O5wW091S174iL/",
+   "source": "dailysangram",
+   "time": "2026-12-29T11:11:21.773696+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/other-sports/cub6zw7zei",
+   "source": "prothomalo",
+   "time": "2026-12-29T11:11:33.019785+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনাকে কেন্দ্র করে নরেন্দ্র মোদি কার্যত ‘আগুন নিয়ে খেলছেন’",
-  "বিগ ব্যাশ লীগে মালিকানা বদলের পথে মোস্তাফিজের দল - MZamin",
-  "হাসিনা প্রশ্নে ড্যানিলোভিচের কোন পরামর্শ গ্রহণ করল ভারত? - MZamin",
   "কৃত্রিম বুদ্ধিমত্তা (এআই) ব্যবহারের ক্ষেত্রে শিক্ষার্থীদের সতর্ক হওয়ার আহ্বান শিক্ষা মন্ত্রীর",
   "সিজেএফবি অ্যাওয়ার্ড পেলেন মাহবুবুল খালিদ - MZamin",
   "পদ্মা ও যমুনা সেতুর নিরাপত্তায় সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা প্রদান - MZamin",
@@ -10044,7 +10045,10 @@
   "দেশে প্রায় প্রতি আট পরিবারের একটি ৭ দিনে অন্তত এক বেলা না খেয়ে থাকে",
   "৭ জেলায় সহিংসতায় নিহত ১৪",
   "ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের",
-  "বগুড়ায় সাংবাদিকদের সাথে শ্রমিক নেতা গোলাম রব্বানীর মতবিনিময় সভা"
+  "বগুড়ায় সাংবাদিকদের সাথে শ্রমিক নেতা গোলাম রব্বানীর মতবিনিময় সভা",
+  "সাবেক প্রতিমন্ত্রী সেলিমা রহমানের জানাজায় অংশ নিলেন রাষ্ট্রপতি ও প্রধানমন্ত্রী",
+  "শেখ হাসিনার বাতিল পাসপোর্টেই ভারতের সিল, জানত না ইমিগ্রেশন!",
+  "২৫ পয়সার পাঁপড় বেলা হাতেই এখন হকির স্টিক, গোল করছেন একের পর এক"
  ],
  "seeded": [
   "banglanews24",
