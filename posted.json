@@ -4097,33 +4097,18 @@
   "https://dailysangram.com/bangladesh/politics/B2fp0AIs4ANJ/",
   "https://www.prothomalo.com/technology/cyberworld/vcj37g3tx2",
   "https://www.jagonews24.com/national/news/1195143",
-  "https://www.jagonews24.com/politics/news/1195138"
+  "https://www.jagonews24.com/politics/news/1195138",
+  "https://www.prothomalo.com/bangladesh/district/clzh3x8c42",
+  "https://www.dhakapost.com/national/508891",
+  "https://www.prothomalo.com/sports/football/1wp065jks4",
+  "https://dailysangram.com/bangladesh/national/AWpR0judHpr8/",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XMDlfVkZuZHZLY3MwUDhqT2RPRG84cTFjaGdmS1pEMFRCQ3B1UnNwcmIzWjlVRTUtQmVUdmJrVXBVQ2lPMjIyOWRxR1lSWTZEWm4xM3dub3JHaFdT",
+  "https://www.jagonews24.com/country/news/1195152",
+  "https://www.dhakapost.com/politics/508885",
+  "https://www.jagonews24.com/politics/news/1195144",
+  "https://www.dhakapost.com/politics/508881"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72776",
-   "time": "2026-12-22T07:30:51.120836+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Qz6QVA7CYcG2/",
-   "time": "2026-12-22T07:31:03.299817+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/oqKpLOrhDpZ6/",
-   "time": "2026-12-22T07:31:46.827800+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/sXpmaobdE3Uy/",
-   "time": "2026-12-22T07:32:01.751548+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72775",
-   "time": "2026-12-22T07:32:25.081216+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72777",
-   "time": "2026-12-22T07:40:32.723726+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Ve3TXPr8962U/",
    "time": "2026-12-22T08:00:57.231223+00:00"
@@ -9259,12 +9244,24 @@
    "url": "https://www.dhakapost.com/jobs-career/508880",
    "source": "dhakapost",
    "time": "2026-12-29T07:22:31.362473+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/clzh3x8c42",
+   "source": "prothomalo",
+   "time": "2026-12-29T07:40:56.262940+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/508891",
+   "source": "dhakapost",
+   "time": "2026-12-29T07:41:06.676680+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/football/1wp065jks4",
+   "source": "prothomalo",
+   "time": "2026-12-29T07:41:15.979422+00:00"
   }
  ],
  "titles": [
-  "বিপদে পড়লেই ঐক্যের ডাক, কিন্তু সরকার ঐক্য ও জুলাই কোনোটাই ধারণ করে না: নাবিলা ইদ্রিস",
-  "সীমান্ত থেকে পালাচ্ছেন ক্ষমতাচ্যুত শেখ হাসিনা",
-  "পেট্রাপোল থেকে দিল্লি ফিরে যাচ্ছেন হাসিনা - MZamin",
   "বাংলাদেশে ভারতীয় নাগরিকদের চলাচল সীমিত রাখার পরামর্শ দিল্লির - MZamin",
   "সেশন চার্জের নামে পুনঃভর্তি ফি আদায় স্থগিত করলেন হাইকোর্ট - MZamin",
   "কিশোরগঞ্জে আওয়ামী লীগের মিছিল থেকে গুলি, বিএনপির ১৭ জন গুলিবিদ্ধ - MZamin",
@@ -9561,7 +9558,10 @@
   "প্রত্যর্পণ চুক্তির বা‌ইরে হা‌সিনাকে ফেরত নেবে না বাংলাদেশ : হুমায়ুন ক‌বির",
   "থার্টি ফার্স্ট নাইটে পতেঙ্গা-পারকি সৈকতে অবস্থান নিষিদ্ধ, বন্ধ থাকবে বার",
   "বরিশালে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাদের বাড়িতে ভাঙচুর-লুটপাট",
-  "ঢাকা দক্ষিণ সিটি কর্পোরেশনে নিয়োগ বিজ্ঞপ্তি, নেবে ১,৮১০ জন"
+  "ঢাকা দক্ষিণ সিটি কর্পোরেশনে নিয়োগ বিজ্ঞপ্তি, নেবে ১,৮১০ জন",
+  "বেনাপোলে যাত্রী পারাপার বন্ধ থাকায় লম্বা লাইন, আমদানি–রপ্তানি বাণিজ্য শুরু",
+  "শিশুদের সুস্বাস্থ্য নিশ্চিত করতে পুষ্টি এবং স্বাস্থ্যসেবার বিকল্প নেই",
+  "মেসি–রোনালদোদের জাদু আগেই দেখিয়ে গেছেন পেলে"
  ],
  "seeded": [
   "banglanews24",
