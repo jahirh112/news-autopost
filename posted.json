@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70595",
   "https://www.mzamin.com/article/70569",
   "https://www.mzamin.com/article/70587",
   "https://www.mzamin.com/article/70586",
@@ -4999,7 +4998,8 @@
   "https://news.google.com/rss/articles/CBMihAVBVV95cUxPNktNa2UwNXU3cUtpTXZFM25MSTlKczBnZmhQZ0oyWTBzaWl4WHVvSHNzM2oweS01dTh4R3BaYWdTYlNBd0tTeWNIZENLXzVETllQQ3BGR0d0Q2pJb0VxVElTQjhEM21uOXNiNzd0Y0h4b2l5b3dObEdJOFdsRm00OHF2S1NCNEdmX2ozYjV0THAxNTFHU2hFNXotY2pDa1I3QjRJeTY3Z2dHV0x5SjZDLWhxR3lLZWJObTQ3cjQ0UDVSUEhkRWdnaEtOUTZHSjJEQkhrZU9VNXNsYlhTeV9hcENVZHJpWExBSTFQZzlVZi1YWEdLUHE4UEgxNXRtMDhySzFaWS1QTjJOeFEzNzhOR0ZjYWZrNTVTNHBvQnBMX2l6MXlaM2ljSkdCZ2hOX21NdG9jOWZEeFBBYk02UTBkNjM5UlVuX3UzWktVNGYwS2hfWHBXQVhOY2t4U2ZPQ24tQ0xqUU5SR2NzU2JqOTlsZmtsai1XT3c3elFVMkZWSlpLRFEweGgzZ2lKQzNuejZqcUtENmVpNC1QU0xNakY3ak00UzZHcF82ci1BLTd5X2c5WTNyaGhUelJNUFQ5OEF4YUdmXzNGOVh5YVI0R19jUzMxRUc4dXJMRTVNUGJSUUhUVzZzWXBJSC1uZUFEUTlJUGh1eEJ1UFZLek03cldBNDY2MXZaN2xDX0Q2eE1PaFhCcUFPcTB2MjU5NkdteEN6QThWcGlBa3JLZUhPTnQ0OXBWR2J1SEpheEhpQUxxMms0V3hHdWpYMnJ3Y2NIN0hNa1hSSEhwc1dtQzgxOFNMZ1YzMjFuZ2RRTHRNRE5hYXFEQ2E2cUVkdk9ySGZGN09ia05YUQ",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdFFPdWZtSThyZ01EOWxCYjNIZjNwMnR6UTdjZ0ZjS2x1dllVNy1IaEM2b2lVV2w5V2dmelpCUjVhUDJqcy1MYW1iamhGMlgwVEh4SVBHSjlUQkJfcjMwd3JUVXd2VnJHYUNRakRVdw",
   "https://www.dhakapost.com/country/509050",
-  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RZUZBUDJzMHBxelE0N0F4VjdCa0lFM2JxTlQwTHh3MW5xdEdvaEdBRENNTFlDNGR2TnpUT3pyeGZFOWJuNGJGRg"
+  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RZUZBUDJzMHBxelE0N0F4VjdCa0lFM2JxTlQwTHh3MW5xdEdvaEdBRENNTFlDNGR2TnpUT3pyeGZFOWJuNGJGRg",
+  "https://www.dhakapost.com/probash/509051"
  ],
  "posts": [
   {
@@ -10321,10 +10321,14 @@
    "url": "https://www.dhakapost.com/country/509050",
    "source": "dhakapost",
    "time": "2026-12-29T23:01:00.500199+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509051",
+   "source": "dhakapost",
+   "time": "2026-12-29T23:30:51.402230+00:00"
   }
  ],
  "titles": [
-  "‘ছেলেকে কার কাছে রেখে গেলে’, বাবলার মরদেহের পাশে স্ত্রীর আহাজারি",
   "শেখ হাসিনা নিজেকে চালাক, ১৮ কোটি মানুষকে বোকা ভাবেন : খাদ্যমন্ত্রী",
   "সাভারে ডিবি পরিচয়ে চালবোঝাই ট্রাক ডাকাতির ঘটনায় গ্রেপ্তার ৬",
   "‘পাঠ্যপুস্তক বিতরণ উৎসব-২০২৭’-এর উদ্বোধন করলেন প্রধানমন্ত্রী",
@@ -10623,7 +10627,8 @@
   "ঠাকুরগাঁওয়ে জাপা কার্যালয়ে ভাঙচুর, আ.লীগের অফিস সরাতে আল্টিমেটাম",
   "ছোট শিশুদের ক্লাসরুম ওপর তলায় রাখলেই ৩০ হাজার দিরহাম জরিমানা",
   "সমালোচনা করুন, তবে তথ্য-প্রমাণ দিয়ে : হাসনাতকে সালাহউদ্দিনপুত্র",
-  "পুলিশের মনোবল ভাঙতেই বাবলাকে হত্যা করা হয়েছে : প্রতিমন্ত্রী ফরিদুল"
+  "পুলিশের মনোবল ভাঙতেই বাবলাকে হত্যা করা হয়েছে : প্রতিমন্ত্রী ফরিদুল",
+  "দুবাইয়ে বিজয় উৎসব ও আনন্দ ভ্রমণ, খালেদা জিয়ার জন্য বিশেষ দোয়া"
  ],
  "seeded": [
   "banglanews24",
