@@ -3905,17 +3905,25 @@
   "https://www.jagonews24.com/international/news/1195058",
   "https://www.jagonews24.com/national/news/1195057",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzcC1qTHhJT2Y1QTZZUGRSbGtCWldsVXZtWW1zUU5halI3V2tlU3MyTk5hVzY4Qk9NRkdfcDM0TERtdExycmNJLWZzMFJwTFVvbGVWM3hPdWR6V1Zvc2xjMC1MWkpCS0x2THNlZjNVaw",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdlZYYU9qeHR1aTNYNURrQUNTU1dkYV8tR0YwYVRncmEwSVk5RTJab2NsdW9TTl9tT29tOG81VGNEV0N1ajlmWmpBMTJnOWRSTUhfdFFnR0ZJZw"
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdlZYYU9qeHR1aTNYNURrQUNTU1dkYV8tR0YwYVRncmEwSVk5RTJab2NsdW9TTl9tT29tOG81VGNEV0N1ajlmWmpBMTJnOWRSTUhfdFFnR0ZJZw",
+  "https://www.prothomalo.com/bangladesh/district/1udczoppl6",
+  "https://www.dhakapost.com/international/508830",
+  "https://www.prothomalo.com/entertainment/bollywood/plfyrt4c3c",
+  "https://www.dhakapost.com/opinion/508828",
+  "https://www.dhakapost.com/sports/508827",
+  "https://www.prothomalo.com/bangladesh/7co9tmcsjc",
+  "https://www.jagonews24.com/international/news/1195069",
+  "https://www.dhakapost.com/national/508831",
+  "https://www.jagonews24.com/country/news/1195067",
+  "https://www.jagonews24.com/country/news/1195066",
+  "https://www.dhakapost.com/country/508829",
+  "https://www.jagonews24.com/country/news/1195065",
+  "https://www.jagonews24.com/national/news/1195064",
+  "https://www.jagonews24.com/economy/news/1195063",
+  "https://news.google.com/rss/articles/CBMilwNBVV95cUxQZUVOX29VWGdqTzlVQlMxOC1KanJsUTlrbUpIM3J4M19Sb1NIY1dKYlIzRkc0Yk5sVE1LV3E5MWpXNTNTNjFtUUViY1BzejB3YVpjSXZHMktpakRPRmFfUjM0d0taN2hxbHFnUm1LcXVZbXA0TTJnaHNJTUtYY1N3R3g3N1FuOUJjY3FfRFdiUS1nWndQODlMTE93YkxZN0VVbmNnZV9ORWhCUklXY2NYYmJkUFFJbU1KeFFDaGFzVVM4andQc29pMWhGUktfd1FNaDY5RzJmb1hOYlVaMWVHMlB6Tlg2cVhVdm45akZfM3RudTg2dEhYZWhVSFNGT0I4SFVxSnJOYkVKVlBjWVZfS1d2aWtQQTVSVXMzWE9JZG1QcjhOazlISWd3UlRwUGswWnkzamJLZzF2N3UwVjhySFpsZUpNdEd6NjRUYUxOLUpXOUR2WHRHejBETnJEd0dENEI2OXJUYnlVUV9Jc0NyZzQyWjRjQ0tSYmF6b1p5djRzUHNtRFFsWmRvNzUxM1pRSjBmVTUzdw",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxVEVPWWRDTGlSVFFEeHptZEEyeDliX3N6MVZBMmZpQXlyVmFPcnRpS2JfTGJZT3llak5VTEZULVY3b25rQ0liZjBQSjRLWEtpYVo3R1lidlM0aHgtWGxsQS03VDFlMlVSZkJHUjFpcXNWUjFWTlZiNURIS2U"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Ef1O82rKiXeN/",
-   "time": "2026-12-22T04:50:45.939797+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/FDpfagrFH1FD/",
-   "time": "2026-12-22T04:50:56.436263+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/7gPfsBwmu8Sv/",
    "time": "2026-12-22T05:10:54.404640+00:00"
@@ -8787,14 +8795,34 @@
    "url": "https://www.dhakapost.com/country/508822",
    "source": "dhakapost",
    "time": "2026-12-29T04:42:45.927341+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/1udczoppl6",
+   "source": "prothomalo",
+   "time": "2026-12-29T04:52:02.748190+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/508830",
+   "source": "dhakapost",
+   "time": "2026-12-29T04:52:13.296168+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/bollywood/plfyrt4c3c",
+   "source": "prothomalo",
+   "time": "2026-12-29T04:52:22.849706+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/opinion/508828",
+   "source": "dhakapost",
+   "time": "2026-12-29T04:52:33.390654+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/508827",
+   "source": "dhakapost",
+   "time": "2026-12-29T04:53:14.801845+00:00"
   }
  ],
  "titles": [
-  "সিলেটে রাজপথে বিএনপি’র পাহারা - MZamin",
-  "সরাইলে নিষিদ্ধ সংগঠনের নাশকতা প্রতিরোধে মহাসড়কে পুলিশ ও বিএনপি - MZamin",
-  "হামজা-শমিতের পথ ধরে হকিতে প্রবাসী প্রতিভার খোঁজে বাংলাদেশ - MZamin",
-  "সাত হাজারের মাইলফলকে প্রথম রুট, স্মিথের পাঁচ হাজার - MZamin",
-  "পটুয়াখালীতে জাসাস’র প্রতিষ্ঠাবার্ষিকী - MZamin",
   "হারের ম্যাচে ৩০ রানে এক উইকেট মোস্তাফিজের - MZamin",
   "দেশের ৭০ শতাংশ পরিবার পুষ্টিকর খাবার কিনতে পারছে না: গবেষণা - MZamin",
   "বিএনপি নেতার বিরুদ্ধে ভিক্ষুকের টাকা হাতিয়ে নেয়ার অভিযোগ - MZamin",
@@ -9089,7 +9117,12 @@
   "শুক্র-শনিবার ছুটিসহ পপুলার ফার্মায় চাকরি, পাবেন প্রভিডেন্ট ফান্ড",
   "বাংলাদেশে অবস্থানরত নাগরিকদের সতর্ক করল যুক্তরাজ্য",
   "অনন্ত জয়নুল",
-  "কুড়িগ্রামে শীত ও হিমেল বাতাসে বিপর্যস্ত জনজীবন"
+  "কুড়িগ্রামে শীত ও হিমেল বাতাসে বিপর্যস্ত জনজীবন",
+  "অ্যালোভেরা, অশ্বগন্ধা, শিমুলমূলের চাষে পরিচিতি পেয়েছে নাটোরের যে জনপদ",
+  "চাপের মুখে যুক্তরাষ্ট্রের সঙ্গে কিউবা আলোচনা করবে না",
+  "রাশমিকা–দীপিকাকে টপকে যাচ্ছেন, ১ হাজার কোটির খুব কাছে এই নায়িকা",
+  "ডেঙ্গু নিয়ন্ত্রণে ব্যর্থতার পুনরাবৃত্তি নয়, প্রস্তুতির শুরু হোক এখনই",
+  "সেঞ্চুরি নয়, ম্যাচ জিততে না পারায় আক্ষেপ আকবরের"
  ],
  "seeded": [
   "banglanews24",
