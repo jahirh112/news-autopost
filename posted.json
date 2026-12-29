@@ -4112,7 +4112,10 @@
   "https://www.jagonews24.com/politics/news/1195155",
   "https://www.jagonews24.com/politics/news/1195153",
   "https://www.prothomalo.com/world/usa/kiubaayy-ttraamp-prshaasner-aaksmik-haamlaa",
-  "https://www.dhakapost.com/politics/508895"
+  "https://www.dhakapost.com/politics/508895",
+  "https://www.dhakapost.com/national/508902",
+  "https://www.prothomalo.com/politics/wx8eoxf96k",
+  "https://www.jagonews24.com/national/news/1195163"
  ],
  "posts": [
   {
@@ -9276,10 +9279,14 @@
    "url": "https://www.prothomalo.com/world/usa/kiubaayy-ttraamp-prshaasner-aaksmik-haamlaa",
    "source": "prothomalo",
    "time": "2026-12-29T08:01:01.823307+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/508902",
+   "source": "dhakapost",
+   "time": "2026-12-29T08:10:57.226486+00:00"
   }
  ],
  "titles": [
-  "হাসিনা জাতে মাতাল তালে ঠিক, সবাইরে ফালাইয়া দিল্লী চলে যাইতেছে",
   "রাশফোর্ড-ফার্নান্দেজের ইতিহাস, জয়ে স্বস্তি ইউনাইটেডের - MZamin",
   "বাংলাদেশের মানচিত্র ও অখণ্ডতা নিয়ে চক্রান্তে লিপ্ত হয়েছে একটি প্রতিবেশী রাষ্ট্র - MZamin",
   "জুলাই প্রশ্নে সব দল এক - MZamin",
@@ -9578,7 +9585,8 @@
   "মেসি–রোনালদোদের জাদু আগেই দেখিয়ে গেছেন পেলে",
   "ভারতকে স্পষ্ট বার্তা দেওয়া হয়েছে, প্রত্যর্পণ ছাড়া সন্ত্রাসী শেখ হাসিনাকে ফিরিয়ে নেব না: হুমায়ুন কবির",
   "জনগণ ঐক্যবদ্ধভাবে বিতাড়িত ফ্যাসিবাদী চক্রের ষড়যন্ত্র রুখে দিয়েছে: প্রধানমন্ত্রী",
-  "কিউবার ড্রোন কতটা শক্তিশালী"
+  "কিউবার ড্রোন কতটা শক্তিশালী",
+  "৫২তম বিশেষ বিসিএসের পরীক্ষার বিজ্ঞপ্তি প্রকাশ"
  ],
  "seeded": [
   "banglanews24",
