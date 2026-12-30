@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/lABnU6IggcSdTn4H/",
-  "https://dailysangram.com/bangladesh/politics/F6565cDCN88Zx8he/",
-  "https://www.mzamin.com/article/72721",
-  "https://www.mzamin.com/article/72710",
-  "https://www.mzamin.com/article/72677",
-  "https://www.mzamin.com/article/72717",
-  "https://www.mzamin.com/article/72716",
   "https://www.mzamin.com/article/72715",
   "https://www.mzamin.com/article/72674",
   "https://www.mzamin.com/article/72475",
@@ -4999,7 +4992,14 @@
   "https://www.jagonews24.com/national/news/1195755",
   "https://www.dhakapost.com/country/509283",
   "https://www.jagonews24.com/international/news/1195754",
-  "https://www.dhakapost.com/international/509282"
+  "https://www.dhakapost.com/international/509282",
+  "https://nagorik.prothomalo.com/durporobash/src7hztbzc",
+  "https://www.dhakapost.com/country/509289",
+  "https://www.prothomalo.com/video/bangladesh/gzzjbsp6wn",
+  "https://www.jagonews24.com/country/news/1195761",
+  "https://www.prothomalo.com/bangladesh/district/0zmltfxtkw",
+  "https://www.prothomalo.com/bangladesh/9i46kwzm0e",
+  "https://www.jagonews24.com/entertainment/news/1195762"
  ],
  "posts": [
   {
@@ -11177,15 +11177,39 @@
    "url": "https://www.dhakapost.com/international/509282",
    "source": "dhakapost",
    "time": "2026-12-30T16:43:31.485394+00:00"
+  },
+  {
+   "url": "https://nagorik.prothomalo.com/durporobash/src7hztbzc",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:51:06.014347+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509289",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:51:15.625440+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/gzzjbsp6wn",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:51:26.478366+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/country/news/1195761",
+   "source": "jagonews24",
+   "time": "2026-12-30T16:51:42.849553+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/0zmltfxtkw",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:51:52.061061+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/9i46kwzm0e",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:52:08.035151+00:00"
   }
  ],
  "titles": [
-  "বড় বোনের নাম আর্জেন্টিনা, ছোট বোনের নাম গ্রিস",
-  "টানা তৃতীয়বার উত্তরা ক্লাবের সভাপতি ফয়সাল তাহের",
-  "নেপালে চ্যাম্পিয়ন নীড়",
-  "চায়ের দোকানে তর্কের জেরে চাচার হাতে প্রাণ গেল ভাতিজার",
-  "একটি শপথ, পাঁচটি বছর, বদলে যাওয়া বাংলাদেশ",
-  "বোতলের ঢাকনা আটকে বিপদে শিশু",
   "জনপ্রতি বেতন ৮ ডলার, অস্ত্রোপচার মুঠোফোনের আলোয়, কেমন দেশ কিউবা?",
   "নেটিজেনদের কটাক্ষের জবাব দিলেন বিজয়",
   "ইসরায়েলি হামলায় হিজবুল্লাহর সামরিক প্রধান নিহত",
@@ -11479,7 +11503,13 @@
   "ইউপি নির্বাচনে দায়িত্ব পালনে কর্মকর্তাদের নির্দেশ মন্ত্রিপরিষদ বিভাগের",
   "রাজনৈতিক প্রতিহিংসায় খালেদা জিয়াকে মৃত্যুর দিকে ঠেলে দেওয়া হয়েছে : সংস্কৃতিমন্ত্রী",
   "জাপানে ৫.১ মাত্রার ভূমিকম্প, কেঁপে উঠলো একাধিক শহর",
-  "সমুদ্রপথে ইতালিতে পৌঁছানোর শীর্ষে বাংলাদেশি অভিবাসীরা"
+  "সমুদ্রপথে ইতালিতে পৌঁছানোর শীর্ষে বাংলাদেশি অভিবাসীরা",
+  "কান্নার সময় ছিল না",
+  "বাবার অপূর্ণ স্বপ্ন পূরণে মেডিকেলে দীপ, অর্থের বাধায় অনিশ্চিত ভবিষ্যৎ",
+  "খালেদা জিয়া–পরবর্তী বিএনপি ও তারেক রহমান সরকার",
+  "যৌথবাহিনীর হাতে গোপালগঞ্জের কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতাসহ আটক ২",
+  "কন্যাসন্তানের জন্ম দিয়েছে ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী",
+  "পুলিশের ৩০০ এসআই পদোন্নতি পেয়ে হলেন পরিদর্শক"
  ],
  "seeded": [
   "banglanews24",
