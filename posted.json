@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72831",
-  "https://www.mzamin.com/article/72910",
-  "https://www.mzamin.com/article/72909",
-  "https://www.mzamin.com/article/72829",
   "https://www.mzamin.com/article/72919",
   "https://www.mzamin.com/article/72907",
   "https://www.mzamin.com/article/72906",
@@ -4999,7 +4995,11 @@
   "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4N2ZwTWZUS25KcFBmRjZjSDZEMUd2bW5IRU9aV0hEQlBSYjdacmNjMkdOMlBMOGxFbzBwWHV2LXJ6T1R4Uy1Uc3pxTFhra2RqVmpHaF9SbGllXzRRaVpQbzJPazQ1b2k4UFgybXNrWXk",
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1seDU3dWF3SDN3MDRCeUhoMkpRMFE1bWJ3U2NPNUpRVlZiNDd4QTNYaEVBOHV4ZnFqcW5HdGNBTzZ1N011VmRQM21lSUdfdXl4ekRXWA",
   "https://www.jagonews24.com/health/news/1195786",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oZGRqWnVKN1NvQkpsUFRRcXBQQmxabnN3VE01R2ktYWhpaW45U2lCNE1YQ0k3bGxNRXVDb3FQczRtMUUwQ3RRRnBNOThEOVdLbFluOU5RcFFDUGlsSkJKaU16OVdEekY3cmJaWWVn"
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oZGRqWnVKN1NvQkpsUFRRcXBQQmxabnN3VE01R2ktYWhpaW45U2lCNE1YQ0k3bGxNRXVDb3FQczRtMUUwQ3RRRnBNOThEOVdLbFluOU5RcFFDUGlsSkJKaU16OVdEekY3cmJaWWVn",
+  "https://www.dhakapost.com/country/509308",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUm5vcVFYRFFVTWM0Y0FOLUxTMzhrXzlxMUlYTWVMN2NCNlZsbkF2Q3BMSDFQTXJ4V202cXpmdGdUSndUbmNTWC1ucmViZ1N6NnZFR3E0ZzliTzJIanBPMHgtSWZKS0k",
+  "https://web221.ntvbd.com/bangladesh/news-1855829?page=27",
+  "https://www.jagonews24.com/country/news/1195787"
  ],
  "posts": [
   {
@@ -11276,11 +11276,19 @@
    "url": "https://bangla.bdnews24.com/bangladesh/755xy4q1k6",
    "source": "bdnews24",
    "time": "2026-12-30T23:10:45.539756+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509308",
+   "source": "dhakapost",
+   "time": "2026-12-30T23:40:47.359921+00:00"
+  },
+  {
+   "url": "https://web221.ntvbd.com/bangladesh/news-1855829?page=27",
+   "source": "ntvbd",
+   "time": "2026-12-30T23:40:59.511250+00:00"
   }
  ],
  "titles": [
-  "পুলিশের মনোবল ভাঙতেই বাবলাকে হত্যা করা হয়েছে : প্রতিমন্ত্রী ফরিদুল",
-  "দুবাইয়ে বিজয় উৎসব ও আনন্দ ভ্রমণ, খালেদা জিয়ার জন্য বিশেষ দোয়া",
   "নীলফামারীতে তিন মাদক কারবারির ৫ মাসের কারাদণ্ড",
   "৬৬ দিন পর পদ ফিরে পেলেন ঢাকা কলেজ ছাত্রদলের ৩ নেতা",
   "খেলাপি ঋণ কম হলে দেড় কোটির গাড়ি কিনতে পারবেন ব্যাংকের এমডি-চেয়ারম্যান",
@@ -11578,7 +11586,9 @@
   "আমিরাতের সর্বোচ্চ পাহাড়ে জনপ্রতি ফি বাতিল, গাড়িপ্রতি ৫০ দিরহাম",
   "থার্টি ফার্স্টে মেট্রোরেল ও আশপাশে আতশবাজি-ফানুস ওড়ানোয় নিষেধাজ্ঞা",
   "কুড়িগ্রামে ঘোরাঘুরির সময় ভারতীয় সন্দেহে এক ব্যক্তি আটক",
-  "যশোরের এসপি প্রত্যাহার"
+  "যশোরের এসপি প্রত্যাহার",
+  "লক্ষ্মীপুরে ভর্তি পরীক্ষার ফলাফলে কারসাজির অভিযোগ, শিক্ষককে শোকজ",
+  "খালেদা জিয়ার স্মরণে এনটিভি অনলাইনের ৭ দিনের বিশেষ আয়োজন"
  ],
  "seeded": [
   "banglanews24",
