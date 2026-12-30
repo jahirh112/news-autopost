@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72805",
-  "https://www.mzamin.com/article/72806",
-  "https://dailysangram.com/bangladesh/politics/t8MRh8RL6RYZeEcS/",
   "https://www.mzamin.com/article/72808",
   "https://www.mzamin.com/article/72807",
   "https://dailysangram.com/bangladesh/politics/an6dIDtMBmRCiFZe/",
@@ -4999,7 +4996,10 @@
   "https://www.jagonews24.com/education/news/1195776",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pRnNDVVFGMnlqMlVzcEVDRE40RFFTWFExQWMzdGNxWVVqT3BfRlVpRURlaTFOX1pMY0NEZEFWTUEyRTkwTDBqdHdUVnBBZlhBaGRiejVLeTVmYXg5SWVFTkx5aktmRi1ON3BrUHFXR1pCMlRoMXNlbktn",
   "https://www.dhakapost.com/country/509298",
-  "https://news.google.com/rss/articles/CBMivgRBVV95cUxNaWRPRTMtbnBnZUM4ZE1xYmpHMk1aWjBsdXBMMWRucEhmVmFaLXpIdldRUVNWYzh0eEgxQTVaNmQ3VmdzQ1h6Tzd1TDVSQllqc2R0NVNxbFFQcktMS3dWLVpGSUpiYldySURjaHVOYU9fQ0dtUlh4dm53NVhuQklMcDMyNG44dE00NjQ4d2NFOUNvOVg3YWRvN203QzBMaTdIcjBVV3BGdXlLXzIwT2xBajJwYVA2SXZjS21SNWtCRTJZQ1BnbEtUSFR3UE8tRjc2YlNEblRGV3dnZFFVUjNEUnVITmp6ZXhBMkFwSFhqSVJVbjZhR2pIRlpSVE4zWWdpUDQyYllab2p0aERDQXBCSk9aUnRXc2trUHJJakZDNHdXcmV6aGhlU24xeXZlc1JnNWtQQzZNLUJRcHh3WnJkUzJodHhnWGRkUGJ4TTAwUWd5TUR5UnFWMzMyX29qaU10U0pmdjFBQzdaT3dud0MwYVBNMXcxLVE1aUk3WlZaSkljWG9nWDR5a2kyUHM2cGVkTFU1WnBhN3ZSUWRSVURNVlQ5RG9DMnV1X3kwTjUtRlNEU05maTRXbWNKc3lLLXV5ZkRQYTJZdWtfbWxkMTJCNjIyNS1ZMzdQYVhCdTJJSlcyUW1zdTFaVGFxU0lIRXNmZDlud0drUHJNb0k2VjZSNUhXOGFOUmtaRGRfb3NLb2Z1U0NteGs5Sk5Xc29WMTZYZW5obmZlRFB1TWNBYktrUXcxYmdVdE5KWndUQjNR0gHDBEFVX3lxTFAzMjAtLTBtT2FMcHZ2aTJXa0g5bmdxWVFmdWNTQmlsOEhRRDNOUkNaenZmZnZRWGtzVGFMU2NPeUR0QUItSW1Wd01GaEtaVkhWTUJaOGYxd3MxeTFqdWpPRFNiMm5Vc2tSdlYyamx5VjdLa0RoSk83Sk9DSVQ2TS1kTXdQUUpFd1dDWXJqUzM4bWtPYlU0R2tiWjkzX2xQWmVlZldzMzI3eU5nV1pPREZ5S25uTTZKRndzT1ZybTFKZGw5eGdxS0JkTmE2VzRGMlI1MlI5NnR4WFBNVEVJRUhtbm5HVTRJYUo4bVV3OTRCcWloMXdSRVhIV2pkMmJJZV91aHdnbU5xaFN3dXRBOFlfNXRkNDNjUjZXUDhlY1lEV21FVEtrTmRWajgxNlRZMDdVVDc0VEI3U2pqSkFXcjZoeERCZTBoQy15cEVwT3FtWDdTYjVoOGcxWmdCNXRJRUtic0VwOFBSUlhkOVVITlplZlVfM2NBRzRpYzBNb2VnT1RlZFJGSHl6QU14LWRfQXJxNFN5b0c1TWRLSVJXRV9YNExTLUxVWVMwdGkwQmVXdUJ4dkRuNHRuNTR6ZXhCeGhrTzUzM2tvLU5fSlFjSFpRUmViZzNuSDROam1kTHdTUDRRamQySE9JdFY5LVp4R0pCS2xMVHI2NjNQenl4RnUyak1KLUs3d2RnQlJIS2paLVQzdmdHeWdSU20zQ0VjY0JVUWlPb2pjZzd0WVFBTWZyaVhsd2NaQjh2b0JRS1Q4Wi02TQ"
+  "https://news.google.com/rss/articles/CBMivgRBVV95cUxNaWRPRTMtbnBnZUM4ZE1xYmpHMk1aWjBsdXBMMWRucEhmVmFaLXpIdldRUVNWYzh0eEgxQTVaNmQ3VmdzQ1h6Tzd1TDVSQllqc2R0NVNxbFFQcktMS3dWLVpGSUpiYldySURjaHVOYU9fQ0dtUlh4dm53NVhuQklMcDMyNG44dE00NjQ4d2NFOUNvOVg3YWRvN203QzBMaTdIcjBVV3BGdXlLXzIwT2xBajJwYVA2SXZjS21SNWtCRTJZQ1BnbEtUSFR3UE8tRjc2YlNEblRGV3dnZFFVUjNEUnVITmp6ZXhBMkFwSFhqSVJVbjZhR2pIRlpSVE4zWWdpUDQyYllab2p0aERDQXBCSk9aUnRXc2trUHJJakZDNHdXcmV6aGhlU24xeXZlc1JnNWtQQzZNLUJRcHh3WnJkUzJodHhnWGRkUGJ4TTAwUWd5TUR5UnFWMzMyX29qaU10U0pmdjFBQzdaT3dud0MwYVBNMXcxLVE1aUk3WlZaSkljWG9nWDR5a2kyUHM2cGVkTFU1WnBhN3ZSUWRSVURNVlQ5RG9DMnV1X3kwTjUtRlNEU05maTRXbWNKc3lLLXV5ZkRQYTJZdWtfbWxkMTJCNjIyNS1ZMzdQYVhCdTJJSlcyUW1zdTFaVGFxU0lIRXNmZDlud0drUHJNb0k2VjZSNUhXOGFOUmtaRGRfb3NLb2Z1U0NteGs5Sk5Xc29WMTZYZW5obmZlRFB1TWNBYktrUXcxYmdVdE5KWndUQjNR0gHDBEFVX3lxTFAzMjAtLTBtT2FMcHZ2aTJXa0g5bmdxWVFmdWNTQmlsOEhRRDNOUkNaenZmZnZRWGtzVGFMU2NPeUR0QUItSW1Wd01GaEtaVkhWTUJaOGYxd3MxeTFqdWpPRFNiMm5Vc2tSdlYyamx5VjdLa0RoSk83Sk9DSVQ2TS1kTXdQUUpFd1dDWXJqUzM4bWtPYlU0R2tiWjkzX2xQWmVlZldzMzI3eU5nV1pPREZ5S25uTTZKRndzT1ZybTFKZGw5eGdxS0JkTmE2VzRGMlI1MlI5NnR4WFBNVEVJRUhtbm5HVTRJYUo4bVV3OTRCcWloMXdSRVhIV2pkMmJJZV91aHdnbU5xaFN3dXRBOFlfNXRkNDNjUjZXUDhlY1lEV21FVEtrTmRWajgxNlRZMDdVVDc0VEI3U2pqSkFXcjZoeERCZTBoQy15cEVwT3FtWDdTYjVoOGcxWmdCNXRJRUtic0VwOFBSUlhkOVVITlplZlVfM2NBRzRpYzBNb2VnT1RlZFJGSHl6QU14LWRfQXJxNFN5b0c1TWRLSVJXRV9YNExTLUxVWVMwdGkwQmVXdUJ4dkRuNHRuNTR6ZXhCeGhrTzUzM2tvLU5fSlFjSFpRUmViZzNuSDROam1kTHdTUDRRamQySE9JdFY5LVp4R0pCS2xMVHI2NjNQenl4RnUyak1KLUs3d2RnQlJIS2paLVQzdmdHeWdSU20zQ0VjY0JVUWlPb2pjZzd0WVFBTWZyaVhsd2NaQjh2b0JRS1Q4Wi02TQ",
+  "https://www.prothomalo.com/bangladesh/iur615yej4",
+  "https://www.prothomalo.com/bangladesh/afet1k0sa1",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VREVVRkRoYW5OVjFVZTRYZlIyUVNzcUd1THNlbldBcVR3WWJOaWF1N3pmcTVxdUU2dW1fLV96eXhFLVZjYW4wRzJxd3ZiYWJlc0lYMEFDR2pyZk1aQlQxZnNyakNTcm9SQzJkd1ZHdms"
  ],
  "posts": [
   {
@@ -11196,11 +11196,19 @@
    "url": "https://www.dhakapost.com/country/509298",
    "source": "dhakapost",
    "time": "2026-12-30T19:21:10.049544+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/iur615yej4",
+   "source": "prothomalo",
+   "time": "2026-12-30T19:30:55.020284+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/afet1k0sa1",
+   "source": "prothomalo",
+   "time": "2026-12-30T19:31:04.368434+00:00"
   }
  ],
  "titles": [
-  "৯ শিক্ষাপ্রতিষ্ঠানের শিক্ষক-কর্মচারীদের বিষয়ে ঢাকা বোর্ডের বড় সিদ্ধান্ত",
-  "মিথ‍্যা মামলা, কারাবরণ ও মুক্তি—মাঝে দীর্ঘ আইনি লড়াই",
   "হামের উপসর্গ নিয়ে আরও ৩ মৃত্যু, প্রাণহানি ১৫০০ ছাড়াল",
   "এখন ‘অল ফোর্স অলআউট অপারেশন’ হবে: সালাহউদ্দিন আহমদ",
   "শেখ হাসিনার স্বেচ্ছায় ফেরার প্রক্রিয়াকে যৌক্তিক মনে করে ভারত",
@@ -11498,7 +11506,9 @@
   "রুশ গবেষণা জাহাজ হয়েছিল প্রমোদতরি, চার মাস ধরে আটকে রেখেছে নরওয়ে, নেপথ্যে কী",
   "নতুন বছর বরণের রাতে ঢাকায় কোথায় কী বিধিনিষেধ",
   "বায়োফার্মা লিমিটেড ও বায়োগ্রুপ-এর এমডি ও সিইও ডা. লকিয়ত উল্যার ডাবল গোল্ড মেডেল অর্জন",
-  "কান ধরে ওঠবস করিয়ে সুনামগঞ্জে রিটার্নিং কর্মকর্তাকে মারধরের অভিযোগ"
+  "কান ধরে ওঠবস করিয়ে সুনামগঞ্জে রিটার্নিং কর্মকর্তাকে মারধরের অভিযোগ",
+  "পাচার করা অর্থ ফেরাতে টাস্কফোর্স গঠন করতে চায় দুদক",
+  "রাজনৈতিক কর্মকাণ্ড ও সামাজিক যোগাযোগমাধ্যম ব্যবহার নিয়ে কর্মকর্তা-কর্মচারীদের সতর্ক করল নিবন্ধন অধিদপ্তর"
  ],
  "seeded": [
   "banglanews24",
