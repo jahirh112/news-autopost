@@ -1,24 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71040",
-  "https://www.mzamin.com/article/71039",
-  "https://www.mzamin.com/article/71038",
-  "https://www.mzamin.com/article/71047",
-  "https://www.mzamin.com/article/71046",
-  "https://www.mzamin.com/article/71298",
-  "https://dailysangram.com/bangladesh/national/T0rxFHl38f4uYY8B/",
-  "https://dailysangram.com/economy/power-energy/QNhCNXcHs6KCav5N/",
-  "https://dailysangram.com/bangladesh/court/fkgrXWUVumX9kRCE/",
-  "https://dailysangram.com/bangladesh/health/4R7FQrLIeUwWFKlE/",
-  "https://dailysangram.com/bangladesh/environment/zIJofe4qLc258g3v/",
-  "https://dailysangram.com/bangladesh/capital/AzMGJIf1QNOpX4Wg/",
-  "https://dailysangram.com/economy/agriculture/3ugfJA3Z8Xd4q96w/",
-  "https://dailysangram.com/bangladesh/capital/F9MDxc6XfVnIWldC/",
-  "https://dailysangram.com/bangladesh/country-news/kFrRsKuVtHwV472b/",
-  "https://dailysangram.com/bangladesh/country-news/jjolq6kksEISStnv/",
-  "https://dailysangram.com/bangladesh/health/x6ZqtdLO7egM4Uhf/",
-  "https://www.mzamin.com/article/71303",
-  "https://www.mzamin.com/article/71304",
   "https://www.mzamin.com/article/71305",
   "https://www.mzamin.com/article/71306",
   "https://www.mzamin.com/article/71307",
@@ -4999,13 +4980,28 @@
   "https://www.jagonews24.com/jago-jobs/news/1195504",
   "https://www.jagonews24.com/national/news/1195501",
   "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02d1RteVRZVVpLR1BBRXFubUZJdGEzcHF5STdHMTJzSlRtMDRkYmVVQ1VNcTJ3WGtmOWFTT1dpTHk2UHl1T2c2ZnI0eEFHZ28",
-  "https://news.google.com/rss/articles/CBMi6gRBVV95cUxNbVN2cE16MDJ4ajdKNFcyS2xaUHdmUk9uQU1JajFDN0hnT1o5bzgyUHRwYTBvT1hJcGQzNFlqS2M2Qm5XeFZJQjU0czZjY0xlaDF3bGFCZjJiQVdhZ3RtYnAxOTZtaFhQUm83V3owMjdCMWxMREJJOEJ2eDdjaTFmU25rZ3dybUdzZ1IzMmFUQmQzc0JUWVJhSm5oTGx0aVFGQ1F0QWZybHBPUklBYWlQUEUyNjMwZ0lQZE9TRlQ0a1ZyOGZiQzNQSUZNeXhJMUlsRkJ0cU9VN2w5emtONjNiSDNRUV9fTDY0aW53Q2czRkhsSlEwVi1Uc1pnam1IVnF4bE9WaG9CSG5SaFFJVkxlN1BMUW05Y3c5RlJMYXB1WnVGajUzSU1IYXowSzBjbWI1UF9LRzlpNEJPanpZNHVjLVJVd0p5UDNOX2JnX2swQUhaTVduM1N3MHYwRnRmR01WV0lVM0RFOHdQNHJsc0cxSmdsOFJ4SjJUMl90LUNSTWRVYmtjVGRCQTFJSVBOT2hLMU5LcUJ4MGlCU3NjaDVPbTk2TjBXNWg0N0NCYVhJRHhHamo1VTVQaUgtSVFyekFoMmJ3WkV0QmdaeTFTdDhVRURrWWZYUkxPcC1WVGlHSDNSLWkwQzZzalRjRFBualNSdms5Qjc4cVRNZ0VGcEEtRE5IRkZiOGU0d29uaDFjQlY0ckpucUUwWjZUa1FmUXJPc0sxRlN3Tlk5QVA1cklKMG5tUWI4QUVJSDFRbmFVM2JoQ3BIQjVlelc1VlhOQTg4eHdpRFhEXzI0blI2b1lBcFlFRlk0bjNCckE"
+  "https://news.google.com/rss/articles/CBMi6gRBVV95cUxNbVN2cE16MDJ4ajdKNFcyS2xaUHdmUk9uQU1JajFDN0hnT1o5bzgyUHRwYTBvT1hJcGQzNFlqS2M2Qm5XeFZJQjU0czZjY0xlaDF3bGFCZjJiQVdhZ3RtYnAxOTZtaFhQUm83V3owMjdCMWxMREJJOEJ2eDdjaTFmU25rZ3dybUdzZ1IzMmFUQmQzc0JUWVJhSm5oTGx0aVFGQ1F0QWZybHBPUklBYWlQUEUyNjMwZ0lQZE9TRlQ0a1ZyOGZiQzNQSUZNeXhJMUlsRkJ0cU9VN2w5emtONjNiSDNRUV9fTDY0aW53Q2czRkhsSlEwVi1Uc1pnam1IVnF4bE9WaG9CSG5SaFFJVkxlN1BMUW05Y3c5RlJMYXB1WnVGajUzSU1IYXowSzBjbWI1UF9LRzlpNEJPanpZNHVjLVJVd0p5UDNOX2JnX2swQUhaTVduM1N3MHYwRnRmR01WV0lVM0RFOHdQNHJsc0cxSmdsOFJ4SjJUMl90LUNSTWRVYmtjVGRCQTFJSVBOT2hLMU5LcUJ4MGlCU3NjaDVPbTk2TjBXNWg0N0NCYVhJRHhHamo1VTVQaUgtSVFyekFoMmJ3WkV0QmdaeTFTdDhVRURrWWZYUkxPcC1WVGlHSDNSLWkwQzZzalRjRFBualNSdms5Qjc4cVRNZ0VGcEEtRE5IRkZiOGU0d29uaDFjQlY0ckpucUUwWjZUa1FmUXJPc0sxRlN3Tlk5QVA1cklKMG5tUWI4QUVJSDFRbmFVM2JoQ3BIQjVlelc1VlhOQTg4eHdpRFhEXzI0blI2b1lBcFlFRlk0bjNCckE",
+  "https://www.prothomalo.com/bangladesh/district/ns0359qkgq",
+  "https://www.dhakapost.com/economy/509132",
+  "https://www.prothomalo.com/opinion/84ktqkvctg",
+  "https://www.dhakapost.com/religion/509130",
+  "https://www.dhakapost.com/national/509129",
+  "https://www.dhakapost.com/international/509128",
+  "https://www.jagonews24.com/economy/news/1195512",
+  "https://www.jagonews24.com/country/news/1195511",
+  "https://www.dhakapost.com/jobs-career/509131",
+  "https://www.prothomalo.com/bangladesh/district/xnlmdtynla",
+  "https://www.jagonews24.com/country/news/1195510",
+  "https://www.prothomalo.com/bangladesh/77sz4iv353",
+  "https://www.jagonews24.com/national/news/1195509",
+  "https://www.jagonews24.com/national/news/1195508",
+  "https://www.jagonews24.com/politics/news/1195507",
+  "https://www.jagonews24.com/country/news/1195506",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE9zRWFuVlNpWDRab1V0MUdwY3ZvRXV1UENLb3c0Uk5uZ1dUZkhmMDU0RmZIMVRSNWdTTDJGZk9tSkNFU3E0VW1OaU1OczRDNXE4VTV6NnNpXzFuQ0xXTXRnSDZLdjJTSWVfeGVYSElpaE1pUQ",
+  "https://news.google.com/rss/articles/CBMihwZBVV95cUxORk14dUNVbVJKcFZUV1ItNmoxQUxMaUtUbnBjNzdUYnNUWmRFRm1WQnVMX3RSV1dGMHNGamI0czVxaFVDM2FPSExLVW1pU2NCWEpjOW95SXRsM3QwaWU4NGFrcFRDNldvZ29PbzZBbkROeXNLY2k2WURsYU95a3NSdmlfZElmVXQ2dlVDU1VvbXNGLW1TbmVWZHZTMUJPZUpSd1BLTjhiR2IzbjFnZGdlRWQwb3pTc2RUZklkZ3U0QmFVVGZFbVFSTmZ4QW9PN1BMS1JhUHhWdGM3ckJhTWg1eUV2Q2RzSjNjUGJkQkY5NU9LTXpBbVJkX3VjQWFHMEUzMHMxSFJiaXBKVFF0VW5qWTd2Zjl6UTRXcExsSHVhRHlmSDNUR05Udl9ZU1VlSjRZWHpncTZoMmo1ZThCUjJXNk05dGpuaE9ySkR2UGNGMGhhYnFmcWQ2X2ZWS0FQMl9WeDhWU05sSU00Q2ZTWHpXS3JRSDdyR1FsbVBFZlQyRjZlUy1Gdlk5TjhUc2RteHhJZmYwck5fc21qMmhWVDVsMXZ3a3VZQ3JKUDgycENDTWRfZzhoR291a0p4Ri1mVEdNcm13QTIzWkhETTBlWEFrZWxSSDZVajFCT1dhQXY0WXdMd29UdzhoNHprSlIxa3BwbTFQREJQMmZMRVhlNXpjSmpxRlZTUUh1cFhUZmxkQUtSSDFobHY2ajJua0xXUkNjTm0wdFI2ZFhHWmdlWjFrX3BpQUI4VFFfQXcteWNzSDJYSk9FZWFWSFREVjZnSjlEMUdjcEE0eDZtWWZQeHhSN0NuY1Q3N0tuUmFXaHRLV0xoUUt3Y3o5U1NmU2FEWGxyTUxBVkl2T0V2UWd4RjRwajNHSzV5bE56VkljRHJDdVJERE1KWFFOYTZHZ1RsN3F3SEs1ZkZ3aGxUMmtDV180MmtRM2IxbUV6dFJ1NEROekowSVo0eDhXQzFudlZDRVF0TE5UZndfMHpjRWFqcm5JVzNxUklNbGF3bXZrUVRnY1Q4TFBIaU9R",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2RldweWI5eVNjcG8zRVhIMldNX2pMMFhRM3VUNXphQjNZd21tRG5fT1d5bC1jejFlV1A4c2hieHBNbXZiRHd5ZDlWVG8xSkJCNlVDS0JJOWxObDVu"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/VCkYei6XaJsW/",
-   "time": "2026-12-23T07:01:02.654756+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72976",
    "time": "2026-12-23T07:10:37.786559+00:00"
@@ -10888,15 +10884,39 @@
    "url": "https://www.jagonews24.com/country/news/1195502",
    "source": "jagonews24",
    "time": "2026-12-30T06:51:25.446835+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/ns0359qkgq",
+   "source": "prothomalo",
+   "time": "2026-12-30T07:00:57.416620+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/economy/509132",
+   "source": "dhakapost",
+   "time": "2026-12-30T07:01:23.461776+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/84ktqkvctg",
+   "source": "prothomalo",
+   "time": "2026-12-30T07:01:33.045228+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/religion/509130",
+   "source": "dhakapost",
+   "time": "2026-12-30T07:01:42.787930+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509129",
+   "source": "dhakapost",
+   "time": "2026-12-30T07:01:52.638051+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509128",
+   "source": "dhakapost",
+   "time": "2026-12-30T07:02:01.792878+00:00"
   }
  ],
  "titles": [
-  "অফিসে কোন বিষয়গুলো আপনার মেজাজ খারাপ করে দেয়",
-  "আওয়ামী লীগ পেলে জেলে পরে, আগে হাসপাতালে ভর্তি করতে হবে: এমপি হুম্মাম কাদের",
-  "শেখ হাসিনাকে প্রত্যর্পণের বিষয়ে দ্রুত পদক্ষেপ চায় বাংলাদেশ",
-  "‘টার্গেট’ ফ্রিল্যান্সাররা, ক্রিপ্টোকারেন্সিতে লেনদেনের অভিযোগ তুলে  মামলার ভয় দেখিয়ে টাকা আত্মসাৎ",
-  "ভারতকে কড়া বার্তা দিয়ে সতর্ক করল বাংলাদেশ",
-  "বিদেশি বৃত্তি নিয়ে পড়াশোনা: কারিগরি শিক্ষার্থীদের সুযোগ",
   "ঢাকা পোস্টের দুই সাংবাদিককে নির্যাতন, তথ্যমন্ত্রী বললেন এটি ‘রং’",
   "বেড়িবাঁধ সড়ক ঘেঁষে ৪৫ অবৈধ বালুর গদি, উড়ছে ধুলাবালু, নাকাল মানুষ",
   "স্বাধীনতা ও সার্বভৌমত্ব সম্পর্কে খালেদা জিয়ার দর্শন হৃদয়ে ধারণ করতে হবে",
@@ -11190,7 +11210,13 @@
   "ইবির সিন্ডিকেট সদস্য হলেন মাহবুব আলম শাহ",
   "বিশেষ এক্সিটে আবেদনের সময় বাড়ছে না, তবে ফেব্রুয়ারি পর্যন্ত মিলবে পরিশোধের সুযোগ",
   "বাংলাদেশিদের জন্য ভিসা ফি বাড়াল মিশর",
-  "আরিচা-কাজিরহাট নৌরুটে ৬ ঘণ্টা পর ঘাটে ভিড়েছে আটকে থাকা ফেরি"
+  "আরিচা-কাজিরহাট নৌরুটে ৬ ঘণ্টা পর ঘাটে ভিড়েছে আটকে থাকা ফেরি",
+  "মাকে মারধর করছিলেন বড় ভাই, ছোট ভাইয়ের ছুরিকাঘাতে গেল প্রাণ",
+  "পরিচালনা পর্ষদে সদস্য ও অনুমোদিত মূলধন বাড়াবে সিটি ব্যাংক",
+  "ইরান যুদ্ধের লজ্জা ঢাকতেই কিউবায় বোমা ফেললেন ট্রাম্প",
+  "২০২৬ সালে মদিনার কুবা মসজিদে ৪ কোটি ৫০ লাখ মুসল্লি",
+  "জনস্বাস্থ্য প্রকৌশলের পানি ও স্যানিটেশন প্রকল্পে অনিয়ম, দুদকের অভিযান",
+  "কিউবায় যুক্তরাষ্ট্রের অভিযানকে সমর্থন জানালেন ফিদেলের মেয়ে"
  ],
  "seeded": [
   "banglanews24",
