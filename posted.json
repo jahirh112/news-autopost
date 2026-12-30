@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/B3ZmY9mG3YfP/",
-  "https://dailysangram.com/bangladesh/country-news/QP47KFNzPhAv/",
-  "https://dailysangram.com/bangladesh/country-news/nQ0L9CXsaPUC/",
-  "https://dailysangram.com/bangladesh/country-news/khw5g37f93FL/",
-  "https://www.mzamin.com/article/70638",
   "https://www.mzamin.com/article/70639",
   "https://www.mzamin.com/article/70640",
   "https://www.mzamin.com/article/70642",
@@ -4999,7 +4994,12 @@
   "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkZXRPbDJJa25aUVVlLXBsSDZnVWVvcXpfMXdiTENsV0lXTVlEVm9xX3FxUDN6MVRrYnFxZDQ2R2diTTRWb1g1UVVCVThuejg",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sVGxaZmx1QWJnbGtNcG5BUXNjckhoSVY3VWVoWEhnMVlJcUtNcy1JTGpFemxleWtfbUJOTGQwV01sbHFVRVVLLUszQjhmSjNzTjhFbWZn",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02YjIyTUFZeTVYUWhvdXhYaTJ6UFM1VTk3aVRiU0plMWJDczBvQ0IzZEU3eFZucWVMYXBNWGdfUFlTNVdfYjFvdGJIeVlxV003U2FPZ2k4MVZmNmFW",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sMEQ3VlNnbl9VelN4bzBzTUZveXlyNFB0Ulc2UFRjY0dwMmNIRW04MmU0blQ1dWRSTGNBTWhjdTJpQXFMaEtVbHZaMjlCSlEyMEdmaENrdTdBYmc"
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sMEQ3VlNnbl9VelN4bzBzTUZveXlyNFB0Ulc2UFRjY0dwMmNIRW04MmU0blQ1dWRSTGNBTWhjdTJpQXFMaEtVbHZaMjlCSlEyMEdmaENrdTdBYmc",
+  "https://www.dhakapost.com/sports/509058",
+  "https://www.dhakapost.com/jobs-career/509057",
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nb0U2SE5HVHJ1TkNrZFVlcGxjdEVKQzlmNGJCNHpKeUxOZnNVT2hvMm1HTmNsaloza3hUQl9ucHNZYnJ3NGxWSVdfSlRndkxvbkhUNXdtWU9kUDVQNjZHVWxXZ2hBcHZlSGc",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tV3QzeThEek1CazhJMWE3LVo0aUFPTXpvUmVneml6Nk13VkdLN09ldU12NW9WUi12OUt2Z2lyVTNaVHB0eWY5dGdFZVVLazZBVVNvc0xIWUI1OXc",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5MjNtMjlzY1hTVEIzTVdPWTN5cllsd215d1h0WXFUQTBVaG4zQ3I2ckM1U1lmY1R0MWtHWlp5RjE5M3NLOS1MNmRldUt5elktQnpEMzNwREVPUkk"
  ],
  "posts": [
   {
@@ -10376,11 +10376,19 @@
    "url": "https://www.prothomalo.com/photo/bangladesh/ilzganwzmv",
    "source": "prothomalo",
    "time": "2026-12-30T01:11:23.985667+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509058",
+   "source": "dhakapost",
+   "time": "2026-12-30T01:20:50.349704+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/509057",
+   "source": "dhakapost",
+   "time": "2026-12-30T01:20:59.532873+00:00"
   }
  ],
  "titles": [
-  "নগরবাসীর নিরাপত্তায় ডিএমপি সর্বোচ্চ সতর্ক অবস্থানে রয়েছে : কমিশনার",
-  "আবারও কমলো স্বর্ণের দাম",
   "বরিশালে বিএনপি-জামায়াত-এনসিপির বিক্ষোভ",
   "সেনাবাহিনী সম্পর্কে অসত্য-বিভ্রান্তিকর তথ্য প্রচার নিয়ে সতর্ক করল আইএসপিআর",
   "৫ মাসের মাথায় আবারও প্রত্যাহার ওসি মনোয়ার",
@@ -10678,7 +10686,9 @@
   "ছোট রূপচাঁদা আর বড় রূপচাঁদা কি একই প্রজাতির মাছ?",
   "১৬ বছর বয়সে ঘর ছেড়ে মুম্বাই, হোটেলের চাকরিও পাননি নাসিরুদ্দিন শাহ",
   "এক বছরে গবেষণাপত্রে ভুয়া সূত্র ছিল ১ লাখ ২৮ হাজারের বেশি",
-  "ছবিতে বেগম খালেদা জিয়া"
+  "ছবিতে বেগম খালেদা জিয়া",
+  "টিভি ও অনলাইনে আজকের খেলা",
+  "ডিজিটাল মার্কেটিং বিভাগে নিয়োগ দেবে আকিজ ফুড"
  ],
  "seeded": [
   "banglanews24",
