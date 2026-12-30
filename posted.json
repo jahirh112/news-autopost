@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/education-campus/HysWctlRCHxrVAST/",
-  "https://www.mzamin.com/article/72722",
-  "https://www.mzamin.com/article/72733",
   "https://dailysangram.com/bangladesh/capital/WsHaDkB1YEoX9TGS/",
   "https://dailysangram.com/bangladesh/national/NwTj2kuaIeNCJw3k/",
   "https://dailysangram.com/bangladesh/country-news/cKlesXj5p62WWbnl/",
@@ -4999,7 +4996,10 @@
   "https://www.dhakapost.com/sports/509277",
   "https://www.jagonews24.com/country/news/1195757",
   "https://news.google.com/rss/articles/CBMickFVX3lxTFBxXzhhNEZGaWxWZTVzeTRiZ21LRTd4YjkxTWJGa0d1Y3pMMjh4QWIyNlozYW5KbVNXNEVFOEtrcFozeHlFbWZqLVVHOHpiWmNkcWpUU2xqMDZ1dHlHRzgwZ3dlQzdFUllOcHJlT2wzZ1A5QQ",
-  "https://www.jagonews24.com/country/news/1195756"
+  "https://www.jagonews24.com/country/news/1195756",
+  "https://dailysangram.com/bangladesh/crime/4WYCDaeLw0o3g31r/",
+  "https://www.dhakapost.com/national/509281",
+  "https://www.dhakapost.com/national/509280"
  ],
  "posts": [
   {
@@ -11097,12 +11097,24 @@
    "url": "https://www.dhakapost.com/national/509275",
    "source": "dhakapost",
    "time": "2026-12-30T16:03:33.599951+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/4WYCDaeLw0o3g31r/",
+   "source": "dailysangram",
+   "time": "2026-12-30T16:10:58.762497+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509281",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:11:07.923154+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509280",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:11:17.505181+00:00"
   }
  ],
  "titles": [
-  "সেনাবাহিনী, পুলিশ ও বিজিবির সমন্বয়ে সারা দেশে যৌথ অভিযান শুরু",
-  "একই দিনে দুই বছরের এজিএম করল বেস্ট হোল্ডিংস",
-  "কুয়েতে শীতের আগমনে বদলে যায় প্রকৃতি, পরিবেশ",
   "কিউবার প্রেসিডেন্টকে পুতিনের ফোন, মার্কিন হামলার নিন্দা",
   "কবুতরের নামও ছিল ‘হ্যান্ডসাম’",
   "নিষিদ্ধ আ.লীগের নাশকতায় অর্থায়নের অভিযোগে দুই আইনজীবী আটক",
@@ -11399,7 +11411,10 @@
   "আজহারউদ্দিন আমাকে অনেক দিয়েছেন",
   "চিনি, তেল ও ডাল কেনার প্রস্তাব অনুমোদন করেনি ক্রয় কমিটি",
   "নিষেধাজ্ঞা উপেক্ষা করে শাঁখারীবাজারে গোপনে আতশবাজি ও ফানুস বিক্রি",
-  "শ্রীলঙ্কার বিদায়ী হাইকমিশনারকে পররাষ্ট্র সচিবের সংবর্ধনা"
+  "শ্রীলঙ্কার বিদায়ী হাইকমিশনারকে পররাষ্ট্র সচিবের সংবর্ধনা",
+  "‘মাশরাফির বিরুদ্ধে নির্বাচন করবি’ বলেই এমপি বাচ্চুকে প্রচণ্ড মারধর, মুখে পিস্তল ঠেকিয়ে হুমকি",
+  "‘কোনো দেশের ভূখণ্ড অন্য রাষ্ট্রকে অস্থিতিশীল করতে ব্যবহার করা উচিত নয়’",
+  "আদালতের নির্দেশ ছাড়া নাগরিকের মোবাইল ফোন পরীক্ষা করা আইনের পরিপন্থি"
  ],
  "seeded": [
   "banglanews24",
