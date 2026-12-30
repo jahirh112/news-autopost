@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/10E96ImmMh8F2aIX/",
-  "https://dailysangram.com/bangladesh/capital/DozOzWd8kSR6WrG8/",
-  "https://dailysangram.com/economy/markets/n6HItPpZ5XB18fOq/",
-  "https://dailysangram.com/bangladesh/country-news/DjsqA3FzZDFYw19O/",
-  "https://dailysangram.com/bangladesh/education-campus/UN3NWKNOhpRihfv5/",
   "https://dailysangram.com/bangladesh/capital/qVVCuxlajOKpx34M/",
   "https://dailysangram.com/bangladesh/capital/O8NBqFXMRppIE8ym/",
   "https://dailysangram.com/bangladesh/politics/KR9wprRhDXPApwes/",
@@ -4999,7 +4994,12 @@
   "https://www.jagonews24.com/national/news/1195782",
   "https://www.mzamin.com/article/72817",
   "https://www.mzamin.com/article/72816",
-  "https://www.mzamin.com/article/72814"
+  "https://www.mzamin.com/article/72814",
+  "https://www.dhakapost.com/country/509303",
+  "https://www.jagonews24.com/international/news/1195785",
+  "https://www.jagonews24.com/politics/news/1195784",
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oX0Y0NlhrRjU3cUgtQ2k2VjNISnk4ejFQWnYxb0c0dGlkM2lMUGFSdkdsanl6NW9Pdk9laS1xMGpEbU5Kb1dPWUtvbWZJdw",
+  "https://www.mzamin.com/article/72843"
  ],
  "posts": [
   {
@@ -11231,10 +11231,14 @@
    "url": "https://dailysangram.com/economy/banking-insurance/x5nV9LFu1i0oiZAx/",
    "source": "dailysangram",
    "time": "2026-12-30T20:51:07.089524+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509303",
+   "source": "dhakapost",
+   "time": "2026-12-30T21:01:00.567050+00:00"
   }
  ],
  "titles": [
-  "আওয়ামী লীগের যাত্রাবাড়ীর এক নেতাকে পুলিশে দিল জগন্নাথ বিশ্ববিদ্যালয় ছাত্রদল",
   "দুর্যোগে গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী: গবেষণা",
   "প্রতিবন্ধকতা সরিয়ে চার জেলায় সড়ক যোগাযোগ সচল করেছে বিজিবি",
   "দেশের ৭৫ কারাগারে সতর্কতা, দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ",
@@ -11533,7 +11537,8 @@
   "ভৈরব স্টেশনে ট্রেনে কাটা পড়ে নারীর মৃত্যু",
   "মালদ্বীপে খালেদা জিয়ার স্মরণে বিএনপির স্মরণসভা ও দোয়া মাহফিল",
   "৩১ ডিসেম্বরের মধ্যে রিটার্ন না দিলে অন্তত ৩ হাজার টাকা জরিমানা",
-  "সব ব্যাংকের সম্পদ মান পর্যালোচনা করা হবে: গভর্নর"
+  "সব ব্যাংকের সম্পদ মান পর্যালোচনা করা হবে: গভর্নর",
+  "বাড়িতে বাবার মরদেহ, শোক বুকে নিয়ে বৃত্তি পরীক্ষা দিল ছোট্ট মুবিন"
  ],
  "seeded": [
   "banglanews24",
