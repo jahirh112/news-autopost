@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/qVVCuxlajOKpx34M/",
-  "https://dailysangram.com/bangladesh/capital/O8NBqFXMRppIE8ym/",
-  "https://dailysangram.com/bangladesh/politics/KR9wprRhDXPApwes/",
-  "https://dailysangram.com/bangladesh/capital/a2mxPTAFDoK1eawy/",
   "https://dailysangram.com/bangladesh/politics/D6clxGCPmU3l4qdx/",
   "https://dailysangram.com/bangladesh/politics/NlGVNaVEqzhVtd0O/",
   "https://dailysangram.com/bangladesh/capital/94CijWHXTmfSYc4l/",
@@ -4999,7 +4995,11 @@
   "https://www.jagonews24.com/international/news/1195785",
   "https://www.jagonews24.com/politics/news/1195784",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oX0Y0NlhrRjU3cUgtQ2k2VjNISnk4ejFQWnYxb0c0dGlkM2lMUGFSdkdsanl6NW9Pdk9laS1xMGpEbU5Kb1dPWUtvbWZJdw",
-  "https://www.mzamin.com/article/72843"
+  "https://www.mzamin.com/article/72843",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mejEwRnZ5UHZwRjlicnNmOXVycjhoZHNpdGx5cmlxMnVQbXlHV0dVTHkxWDVUVllxd2ZuVWxsbDlpdE1TNENxbDZUS3JrXzF4TzZLWXFsdk52YU1XQ1NEU0lPRTMxaXFLdjdKQ0FGbk8",
+  "https://www.banglanews24.com/horoscopes/news/bd/1703148.details",
+  "https://dailysangram.com/economy/markets/n6HItPpZ5XB18fOq/",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DZU5ST3pwTXlYVFllNVUyczg5cEpOeHpHaXoyX2kyQmNqYjdaQlVYRDBqanFWa1BOZUtzNmZPemc3aUhwOVl2aFBSdTRJNno4RUFfV0lkdndzcWNWSmpEOXNPMjk5Z2JIanBSdVBjaVYtZDZCSzRUMEN5bkw"
  ],
  "posts": [
   {
@@ -11236,11 +11236,19 @@
    "url": "https://www.dhakapost.com/country/509303",
    "source": "dhakapost",
    "time": "2026-12-30T21:01:00.567050+00:00"
+  },
+  {
+   "url": "https://www.banglanews24.com/horoscopes/news/bd/1703148.details",
+   "source": "banglanews24",
+   "time": "2026-12-30T21:11:05.181741+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/markets/n6HItPpZ5XB18fOq/",
+   "source": "dailysangram",
+   "time": "2026-12-30T21:11:15.709162+00:00"
   }
  ],
  "titles": [
-  "দুর্যোগে গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী: গবেষণা",
-  "প্রতিবন্ধকতা সরিয়ে চার জেলায় সড়ক যোগাযোগ সচল করেছে বিজিবি",
   "দেশের ৭৫ কারাগারে সতর্কতা, দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ",
   "জাবিতে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিল ছাত্রদল",
   "ডিএসইতে কারিগরি জটিলতায় ৪ ঘণ্টা পর লেনদেন নিষ্পত্তি",
@@ -11538,7 +11546,9 @@
   "মালদ্বীপে খালেদা জিয়ার স্মরণে বিএনপির স্মরণসভা ও দোয়া মাহফিল",
   "৩১ ডিসেম্বরের মধ্যে রিটার্ন না দিলে অন্তত ৩ হাজার টাকা জরিমানা",
   "সব ব্যাংকের সম্পদ মান পর্যালোচনা করা হবে: গভর্নর",
-  "বাড়িতে বাবার মরদেহ, শোক বুকে নিয়ে বৃত্তি পরীক্ষা দিল ছোট্ট মুবিন"
+  "বাড়িতে বাবার মরদেহ, শোক বুকে নিয়ে বৃত্তি পরীক্ষা দিল ছোট্ট মুবিন",
+  "বছরের শেষ দিনে ১২ রাশির ভাগ্যে কী আছে, জেনে নিন",
+  "অভিজাত মার্কেটের চাইতে ফুটপাতে বেচাকেনা বেশি"
  ],
  "seeded": [
   "banglanews24",
