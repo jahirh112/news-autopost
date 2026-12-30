@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/FOokTBLb5VGOhsXI/",
-  "https://dailysangram.com/bangladesh/politics/ImS6h8P1Tdd38B5e/",
-  "https://dailysangram.com/bangladesh/country-news/XY2EGdsYn2L9mxoT/",
-  "https://dailysangram.com/bangladesh/politics/nB1Zl2bePbPcTBFZ/",
-  "https://dailysangram.com/bangladesh/crime/OwVFD7NJFy2udUFV/",
   "https://www.mzamin.com/article/71360",
   "https://dailysangram.com/bangladesh/national/eXdEyIbhw0P5ej3P/",
   "https://www.mzamin.com/article/71370",
@@ -4999,21 +4994,14 @@
   "https://www.jagonews24.com/sports/football/1195542",
   "https://www.jagonews24.com/economy/news/1195540",
   "https://www.prothomalo.com/video/bangladesh/uqdktp71x0",
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VaG5EbkFYT1dzXy1idXRnTVU1eGNWR3VsM2t2aTJ3dDFSLThnV3lCVklXaTh6QVQxQjktbXJqaWxJaXprSnE0X25RbDVvNGY4THdzaERiX1RTNjJsOGtvNUczM3hqa2hEeE04YW84UQ"
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VaG5EbkFYT1dzXy1idXRnTVU1eGNWR3VsM2t2aTJ3dDFSLThnV3lCVklXaTh6QVQxQjktbXJqaWxJaXprSnE0X25RbDVvNGY4THdzaERiX1RTNjJsOGtvNUczM3hqa2hEeE04YW84UQ",
+  "https://www.dhakapost.com/country/509146",
+  "https://www.bondhushava.com/feature/t4vu5z3gyt",
+  "https://www.prothomalo.com/bangladesh/w87p0fx761",
+  "https://www.prothomalo.com/video/bangladesh/pl3o7bl3l9",
+  "https://www.jagonews24.com/jago-jobs/news/1195550"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/MOpLyMAlhOdI/",
-   "time": "2026-12-23T08:30:53.273718+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/dmk7JoXw9GOe/",
-   "time": "2026-12-23T08:31:04.850919+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/P6hrhDztkFmL/",
-   "time": "2026-12-23T08:31:17.678781+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/sFvzVN9SS7TL/",
    "time": "2026-12-23T08:40:41.742043+00:00"
@@ -10981,12 +10969,24 @@
    "url": "https://www.dhakapost.com/national/509143",
    "source": "dhakapost",
    "time": "2026-12-30T08:21:28.284094+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509146",
+   "source": "dhakapost",
+   "time": "2026-12-30T08:30:55.766721+00:00"
+  },
+  {
+   "url": "https://www.bondhushava.com/feature/t4vu5z3gyt",
+   "source": "prothomalo",
+   "time": "2026-12-30T08:31:04.854449+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/w87p0fx761",
+   "source": "prothomalo",
+   "time": "2026-12-30T08:31:13.056553+00:00"
   }
  ],
  "titles": [
-  "জনগণ ঐক্যবদ্ধভাবে বিতাড়িত ফ্যাসিবাদী চক্রের ষড়যন্ত্র রুখে দিয়েছে: প্রধানমন্ত্রী",
-  "কিউবার ড্রোন কতটা শক্তিশালী",
-  "৫২তম বিশেষ বিসিএসের পরীক্ষার বিজ্ঞপ্তি প্রকাশ",
   "ঢাকা–ভাঙ্গা এক্সপ্রেসওয়েতে যান চলাচল সীমিত",
   "শেখ হাসিনাকে নিয়ে ভারত এতো বড় জুয়া কেন খেলতে গেল?",
   "মোবাইল ফোন তল্লাশি, আওয়ামী লীগের সময়ের সঙ্গে বর্তমান পরিস্থিতি এক নয়",
@@ -11283,7 +11283,10 @@
   "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মসূচিতে জমায়েত কম, সড়ক অবরোধ",
   "থার্টি ফার্স্ট নাইটে ঢাবিতে বহিরাগত প্রবেশে নিষেধাজ্ঞা",
   "মালদ্বীপের প্রেসিডেন্টের সহকারীকে বিমানবন্দর থেকে ফেরত পাঠাল ভারত",
-  "খালেদা জিয়ার অপূর্ণ স্বপ্ন বাস্তবায়নে উদ্যোগ নিয়েছেন তারেক রহমান"
+  "খালেদা জিয়ার অপূর্ণ স্বপ্ন বাস্তবায়নে উদ্যোগ নিয়েছেন তারেক রহমান",
+  "শাটডাউনে ২য় দিনেও মাদারীপুরে বন্ধ দূরপাল্লার বাস, ভোগান্তিতে যাত্রীরা",
+  "যে হাঁস কখনো সাইবেরিয়া দেখেনি",
+  "লেখক মুহাম্মদ লুৎফুল হক মারা গেছেন"
  ],
  "seeded": [
   "banglanews24",
