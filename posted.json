@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72810",
-  "https://dailysangram.com/bangladesh/country-news/PLm8lEx1jrQwY8EB/",
-  "https://www.mzamin.com/article/72813",
   "https://www.mzamin.com/article/72812",
   "https://www.mzamin.com/article/72811",
   "https://dailysangram.com/bangladesh/education-campus/sZwmOFeNp0mJdseg/",
@@ -4999,7 +4996,10 @@
   "https://www.jagonews24.com/education/news/1195778",
   "https://www.jagonews24.com/national/news/1195777",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHalRHQmhLMFMzSG5hOC1UQnQ4WUpqRVozQ0tZTDBGakZXTnhPcG41SW0tQUVlaVAteGpQNmwtM0EyTEVZOFREbUdoc1NueWZ4ZVJQb2tVTEpaeHhXTXJwOUpxUGVrZlV0Ukx3Z0Nndw",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SWFDNGhLOG1DSU5NUDMxcTR5SGFRSkdMcVBFTXNYY09PWE5DVUNjakJYMlpsOEdId01ZYXViQWtQTDExbGViU1BRZVpxLTdmQzBZV3NCRFpsdTRHNFlXUi1vdjVfUktlZEJrVzIwbUUwRFFX"
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SWFDNGhLOG1DSU5NUDMxcTR5SGFRSkdMcVBFTXNYY09PWE5DVUNjakJYMlpsOEdId01ZYXViQWtQTDExbGViU1BRZVpxLTdmQzBZV3NCRFpsdTRHNFlXUi1vdjVfUktlZEJrVzIwbUUwRFFX",
+  "https://www.prothomalo.com/bangladesh/gry7p3kcsv",
+  "https://www.jagonews24.com/national/news/1195779",
+  "https://www.dhakapost.com/country/509300"
  ],
  "posts": [
   {
@@ -11206,10 +11206,14 @@
    "url": "https://www.prothomalo.com/bangladesh/afet1k0sa1",
    "source": "prothomalo",
    "time": "2026-12-30T19:31:04.368434+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/gry7p3kcsv",
+   "source": "prothomalo",
+   "time": "2026-12-30T20:10:54.215062+00:00"
   }
  ],
  "titles": [
-  "হামের উপসর্গ নিয়ে আরও ৩ মৃত্যু, প্রাণহানি ১৫০০ ছাড়াল",
   "এখন ‘অল ফোর্স অলআউট অপারেশন’ হবে: সালাহউদ্দিন আহমদ",
   "শেখ হাসিনার স্বেচ্ছায় ফেরার প্রক্রিয়াকে যৌক্তিক মনে করে ভারত",
   "ভোলায় কার্যক্রম নিষিদ্ধ আ. লীগের কার্যালয়ে টানানো হল এনসিপির ব্যানার",
@@ -11508,7 +11512,8 @@
   "বায়োফার্মা লিমিটেড ও বায়োগ্রুপ-এর এমডি ও সিইও ডা. লকিয়ত উল্যার ডাবল গোল্ড মেডেল অর্জন",
   "কান ধরে ওঠবস করিয়ে সুনামগঞ্জে রিটার্নিং কর্মকর্তাকে মারধরের অভিযোগ",
   "পাচার করা অর্থ ফেরাতে টাস্কফোর্স গঠন করতে চায় দুদক",
-  "রাজনৈতিক কর্মকাণ্ড ও সামাজিক যোগাযোগমাধ্যম ব্যবহার নিয়ে কর্মকর্তা-কর্মচারীদের সতর্ক করল নিবন্ধন অধিদপ্তর"
+  "রাজনৈতিক কর্মকাণ্ড ও সামাজিক যোগাযোগমাধ্যম ব্যবহার নিয়ে কর্মকর্তা-কর্মচারীদের সতর্ক করল নিবন্ধন অধিদপ্তর",
+  "ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২, ঘটনার শুরু যেভাবে"
  ],
  "seeded": [
   "banglanews24",
