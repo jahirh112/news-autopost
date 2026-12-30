@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72014",
-  "https://www.mzamin.com/article/72016",
-  "https://www.mzamin.com/article/72017",
-  "https://www.mzamin.com/article/72015",
   "https://dailysangram.com/international/TkxiLFVQPMix/",
   "https://www.mzamin.com/article/72019",
   "https://www.mzamin.com/article/72018",
@@ -4999,25 +4995,13 @@
   "https://www.prothomalo.com/bangladesh/district/paattgraam-siimaante-biesepher-gulite-baanlaadeshi-niht",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGUC1JT2xnU3hpeWlJSjZOaVdOM3p1T2x3b0JhTlM3azItMEdZV2E5aG9ZTTdlMWxieDJUU0E2SjJuTUdhUi0wWEVVNkVNQzdJOTBOQlo0aGg",
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTYm5meElWd01XVS1LVVZZSjIwWDZtZWJiVXdmVUtQTU5XdVYyUVlkbXU3QWJ5Y2NfbkdHVy02N3ZRYkppNTYtcXN2a1FZOXNSSGp1ZVNicFp0S2dIZ1E",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DeXpOVEVfSGRXb0pnMlhJTy0wSXkwUDJ4R1YxaUItUGRlZXM3R3VFSUhWcGhJc28xSHIyMmxPTGZscFVXRG0xM0JlRVNOV09sbGx6a2lySFlNZw"
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DeXpOVEVfSGRXb0pnMlhJTy0wSXkwUDJ4R1YxaUItUGRlZXM3R3VFSUhWcGhJc28xSHIyMmxPTGZscFVXRG0xM0JlRVNOV09sbGx6a2lySFlNZw",
+  "https://www.dhakapost.com/economy/509208",
+  "https://dailysangram.com/bangladesh/politics/tlfku5vzkxrx8vuX/",
+  "https://www.jagonews24.com/politics/news/1195651",
+  "https://www.dhakapost.com/education/509209"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/lsNQDTMs5Rnos00d/",
-   "time": "2026-12-23T11:40:45.318213+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73000",
-   "time": "2026-12-23T11:40:56.101903+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73001",
-   "time": "2026-12-23T11:50:41.991486+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/P0DwG9esdazskHhQ/",
-   "time": "2026-12-23T11:50:58.664041+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73002",
    "time": "2026-12-23T12:00:59.873462+00:00"
@@ -11025,10 +11009,14 @@
    "url": "https://www.dhakapost.com/sports/509201",
    "source": "dhakapost",
    "time": "2026-12-30T11:21:19.200485+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/economy/509208",
+   "source": "dhakapost",
+   "time": "2026-12-30T11:50:54.394085+00:00"
   }
  ],
  "titles": [
-  "মাহিয়া মাহির স্বামীর গাড়ির শোরুমে হামলা, আগুন দেওয়া হলো রেস্টুরেন্টেও",
   "ঢাকা বিশ্ববিদ্যালয়ে সাদা দলের নতুন কমিটি ঘোষণা",
   "ভোজনরসিক নজরুল",
   "আয়কর রিটার্ন দাখিলের সময় বাড়ানোর তথ্যটি সঠিক নয়: এনবিআর",
@@ -11327,7 +11315,8 @@
   "বন্ধুর কাছ থেকে নেওয়া ‘হাতঘড়ি ফেরত’ দিতে গিয়ে বিবাদ, পরে ছুরিকাঘাতে মৃত্যু",
   "দ্বিতীয় দিনে জমজমাট এনআরবি ওয়ার্ল্ড সামিট, প্রবাসীদের মিলনমেলায় শেরাটন",
   "জেদ্দায় বাংলাদেশ কনস্যুলেটের ‘রেমিট্যান্স পুরস্কার–২০২৬’ প্রদান, সম্মাননা পেলেন ২৫ প্রবাসী",
-  "সিমিওনেকে ‘অকল্পনীয়’ প্রস্তাব দিতে প্রস্তুত রোনালদোর লিগের এক ক্লাব"
+  "সিমিওনেকে ‘অকল্পনীয়’ প্রস্তাব দিতে প্রস্তুত রোনালদোর লিগের এক ক্লাব",
+  "ফ্যাসিবাদকে অর্থায়ন করা ব্যবসায়ীদের জবাবদিহির আওতায় আনতে হবে : নাহিদ ইসলাম"
  ],
  "seeded": [
   "banglanews24",
