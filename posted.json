@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/yjim8BPua6mrHHKF/",
-  "https://dailysangram.com/bangladesh/country-news/v3gBOroxOIF6TXTi/",
-  "https://dailysangram.com/bangladesh/crime/mAL2FRFnzwc9VuzO/",
-  "https://dailysangram.com/bangladesh/country-news/YJq7rYB1tKgzr1n7/",
-  "https://dailysangram.com/bangladesh/education-campus/iZV2OKqFmgVzGMSn/",
   "https://www.mzamin.com/article/72428",
   "https://www.mzamin.com/article/72427",
   "https://www.mzamin.com/article/72442",
@@ -4999,7 +4994,12 @@
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zZ215cmYwV1pMQ2Q1NExCdHRpNEY4WmR1YVo1QzZQWnQ2Y2EwRnRDRU5Cc2dTNjJ0dUR6M2wwLVlRMTdIaUg1NFY1YmxsVWRERGFrZEwweHhpLVhrOVNBcHliYXBXejhOMjNHS0ZDU2JsaWUydG1KUw",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sOVNTc1lhOHZFRDZ3d1dfci1oaUFFcDlnbDBhT2lDY0d0dEU2bmhYNFM4djRjTW04cXBOUU9IYUNCN19EbWVkZ29RdFpkR1R5NE5MV2xrZUR2VjNRRGREdWJNSDE1U0N6ZzZDV0hoeE02UXhITkQweUdtcUVXdw",
   "https://dailysangram.com/bangladesh/health/5bcnIIOJy207QVcS/",
-  "https://www.mzamin.com/article/75462"
+  "https://www.mzamin.com/article/75462",
+  "https://dailysangram.com/bangladesh/national/kXujUKHQKhTORmEa/",
+  "https://www.prothomalo.com/entertainment/world-cinema/pz8goalgsm",
+  "https://www.prothomalo.com/bangladesh/u2y0uljew2",
+  "https://www.jagonews24.com/economy/news/1195747",
+  "https://www.dhakapost.com/politics/509270"
  ],
  "posts": [
   {
@@ -11062,11 +11062,19 @@
    "url": "https://www.dhakapost.com/sports/509262",
    "source": "dhakapost",
    "time": "2026-12-30T15:02:34.114406+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/kXujUKHQKhTORmEa/",
+   "source": "dailysangram",
+   "time": "2026-12-30T15:31:01.056241+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/world-cinema/pz8goalgsm",
+   "source": "prothomalo",
+   "time": "2026-12-30T15:31:13.306392+00:00"
   }
  ],
  "titles": [
-  "চট্টগ্রামে তিন তারকা হোটেল বন্ধ করে দিলেন এনসিপির নেতা-কর্মীরা",
-  "বিদেশে যাওয়ার আবেদন নাকচ, প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা নিতে প্রধানমন্ত্রীর নির্দেশ",
   "হত্যার হুমকি পেয়েও দায়িত্ব পালনে পিছপা হইনি: প্রেস মিনিস্টার সাইদুর",
   "বড় ব্যবধানের জয়ে সিরিজ সমতায় ফিরল প্রোটিয়ারা",
   "ঢাকায় ৩২টি বাস রুট, ২০২৭ সালে যাতায়াত ব্যবস্থায় কী পরিবর্তন আসবে?",
@@ -11364,7 +11372,9 @@
   "পোশাক শ্রমিকদের কোন গ্রেডে কত মজুরি",
   "রাশিয়ার এস-৪০০ ক্ষেপণাস্ত্র প্রতিরক্ষা ব্যবস্থা সরিয়ে নেওয়ার ঘোষণা দিলো তুরস্ক",
   "ইয়েমেনে সৌদি বিমান হামলায় নিহত অন্তত ১২",
-  "ক্রীড়া পরিদপ্তরের ৫০ বছর: বাজেট সংকট ও সমন্বয়হীনতায় ধুঁকছে তৃণমূল"
+  "ক্রীড়া পরিদপ্তরের ৫০ বছর: বাজেট সংকট ও সমন্বয়হীনতায় ধুঁকছে তৃণমূল",
+  "২৮ ডিসেম্বর ‘সব আন্ডার কন্ট্রোল’ বলেছিলেন সিনিয়র মন্ত্রী, খোঁজ নিয়ে জানলেন পুলিশই রাস্তায় নেই",
+  "পরকীয়া, যুদ্ধ থেকে বন্ধুত্ব, হলিউডের বাইরের আলোচিত ১০ ছবি"
  ],
  "seeded": [
   "banglanews24",
