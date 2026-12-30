@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72376",
-  "https://dailysangram.com/bangladesh/immigrants/9aVnHNrcBgo0/",
-  "https://dailysangram.com/economy/banking-insurance/itBZbIArpNly/",
-  "https://dailysangram.com/economy/banking-insurance/N4Mg0OIjRnMs/",
-  "https://www.mzamin.com/article/72377",
-  "https://www.mzamin.com/article/72378",
-  "https://dailysangram.com/bangladesh/education-campus/o1iWHwJm9sbY/",
   "https://dailysangram.com/international/KKek7BHv5Lgg/",
   "https://dailysangram.com/bangladesh/education-campus/n68jWyJjG6T8/",
   "https://www.mzamin.com/article/72379",
@@ -4999,17 +4992,16 @@
   "https://www.mzamin.com/article/75435",
   "https://www.mzamin.com/article/75434",
   "https://www.mzamin.com/article/75433",
-  "https://www.mzamin.com/article/75432"
+  "https://www.mzamin.com/article/75432",
+  "https://www.prothomalo.com/business/economics/nepvpveyz7",
+  "https://www.haal.fashion/arrangement/haal-khobor/qkhpqfyc7b",
+  "https://www.mzamin.com/article/75438",
+  "https://www.jagonews24.com/law-courts/news/1195716",
+  "https://www.mzamin.com/article/75436",
+  "https://www.jagonews24.com/politics/news/1195715",
+  "https://www.prothomalo.com/politics/yt6joz0fi8"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/oMXP216Ahi98WHQD/",
-   "time": "2026-12-23T14:10:56.210011+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/banking-insurance/v0i2DjZXvsXSLhRT/",
-   "time": "2026-12-23T14:20:54.681333+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/banking-insurance/J7Q2QxJmfAwYJR7d/",
    "time": "2026-12-23T14:21:12.290584+00:00"
@@ -11045,11 +11037,19 @@
    "url": "https://www.prothomalo.com/video/bangladesh/167dv5vldw",
    "source": "prothomalo",
    "time": "2026-12-30T14:01:04.548675+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/nepvpveyz7",
+   "source": "prothomalo",
+   "time": "2026-12-30T14:20:51.086842+00:00"
+  },
+  {
+   "url": "https://www.haal.fashion/arrangement/haal-khobor/qkhpqfyc7b",
+   "source": "prothomalo",
+   "time": "2026-12-30T14:21:00.807230+00:00"
   }
  ],
  "titles": [
-  "‘জুলাই পাঠাগার’ ব্যানারের ওপর সাদা কাগজে লেখা ‘চুরির টাকা ফেরত দে’",
-  "কারিগরি শিক্ষা বোর্ডের ২০২৭ সালের বর্ষপঞ্জি প্রকাশ, ছুটি ১৫৯ দিন",
   "৫৩ বছর পর মাইক্রোফোন ছাড়ছেন ম্যাক্সওয়েল, অস্ট্রেলিয়ার ‘গ্রীষ্মের কণ্ঠস্বর’ এবার থামছে",
   "কিউবা থেকে আসলে কী চান ট্রাম্প, ব্যক্তিগত স্বার্থেই কি হামলা",
   "সুন্দরবনে দুই জেলেকে কুপিয়ে হত্যা, আরেকজনের হাত ও ঘাড়ে জখম",
@@ -11347,7 +11347,9 @@
   "মালদ্বীপের প্রেসিডেন্টের সহযোগীকে ভারতে ঢুকতে বাধা, আবার কি সম্পর্কের অবনতি হচ্ছে",
   "এনসিপি নেতা-কর্মীদের তালা, এক দিন পর খুলল তিন তারকা ওয়েল পার্ক হোটেল",
   "ময়মনসিংহে থানায় হামলা-ভাঙচুরের ঘটনায় ২১১ জনের নামে মামলা, গ্রেপ্তার ৯",
-  "শেখ হাসিনার প্রত্যর্পণ ঘিরে ঢাকা–দিল্লি সম্পর্কে কী প্রভাব পড়বে"
+  "শেখ হাসিনার প্রত্যর্পণ ঘিরে ঢাকা–দিল্লি সম্পর্কে কী প্রভাব পড়বে",
+  "নকল ও ভেজাল পণ্য ঠেকাতে গোয়েন্দা কার্যক্রম চালাবে বিএসটিআই",
+  "নতুন বছর উপলক্ষে রেনেসন্স ঢাকা গুলশানে বিশেষ আয়োজন"
  ],
  "seeded": [
   "banglanews24",
