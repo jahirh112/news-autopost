@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70643",
-  "https://dailysangram.com/bangladesh/national/j4n7dPJlkUm8/",
-  "https://dailysangram.com/sports/cricket/dAScenMY4OKg/",
-  "https://dailysangram.com/bangladesh/country-news/bIUtAp8mDvnz/",
-  "https://www.mzamin.com/article/70644",
-  "https://dailysangram.com/economy/entrepreneurs/",
   "https://dailysangram.com/sports/football/B93GlBn2RpyN/",
   "https://dailysangram.com/economy/industry-commerce/sGPWP2WAShMU/",
   "https://dailysangram.com/bangladesh/education-campus/gSbeMFyA79e7/",
@@ -4999,7 +4993,13 @@
   "https://bangla.bdnews24.com/bangladesh/10uwf5ngbo",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OT3k3OVVBRTcwU01vQ3NVU2Y1VHlCRXlfekEySTcyVFdTMEJBLXRtWmV0SXhyRFlaY0NVOG9hbjRDYmxZOU5icUhPaXZrU2hNclE1WVVZV3FEbENRY28wMnNlNlNla1JyQVlHbVBwSQ",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fZ010WEswVlBZT0pRYlJhSW5idVpkOGFjYlh4UU9NbUhRRi0yNUpXbjhaQWlEMVJlbWxtc2tmak5DcDktNWV2V1R2bkFzck03YTdDMUdpaXlKMmtvV3JFOHlJMFpQak5LaUxoUEdvbVE",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZjJsWXVZMjNiNndlMTlyVjc5WFBBTElUNHNhcVlHanFQeWdfVkdMQ1pzOHBCNXV0VlVvMDZ4S3RpN3NpUklhWERBaWJDSWVtbFVDUjZaT3hudkMyNnN0SDh2M1o1RlE4UGdkQldB"
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZjJsWXVZMjNiNndlMTlyVjc5WFBBTElUNHNhcVlHanFQeWdfVkdMQ1pzOHBCNXV0VlVvMDZ4S3RpN3NpUklhWERBaWJDSWVtbFVDUjZaT3hudkMyNnN0SDh2M1o1RlE4UGdkQldB",
+  "https://www.bbc.com/bengali/articles/c65yy04v8d8ro",
+  "https://www.dhakapost.com/probash/509061",
+  "https://www.jagonews24.com/country/news/1195399",
+  "https://www.prothomalo.com/world/usa/azwwsu528m",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBILXVBZVVjdXo3VGd5eldkRGRxbWtaSWNPWkl6c2JyWnJVVzlHaGVXMmNyd3I1ZGxzM3A3bUVtRzlueEowbUpjUHd6Wkt4dHZCWEd1VjBna0pGV1VSQ3MyV3N0VXlpdDg4ZjBz",
+  "https://news.google.com/rss/articles/CBMiuwRBVV95cUxPSEtlLUpTUDRocXFaOFNDUl9iY3ltMGhFRWFvZlhhazh5bTlHQWg4MUplRjc1UFpGOUxHT09QcU03d21ZejRhWkR6WXkyOGlEMFRtcTJCZGtFQ3g2MlEzRDFHaTdxcUtZSG8tdFlMN0JJdnA3VE1WRExTeHNSWnRnV3VsaEdOMTM0ck1ycW5UekFGUmtSR3JMbXNHcDFEQVY1eFJlTTBJaWZUYXRXU3BTSS04a0RGa21KQTFLZVY1NFAwQmJLVFlGYU54LWNTUFFZMTJGVE9GMDUxU1VzRzJwbVdwNVIwMzBtMlQ4eDFUdldGY3NSTlk0SGJfMENIdzI2dkdoejZicFNpcmoyaGxUbHVGMU5MbjRGQ1huZ2dTdHIxRWRVczBKOGZCb2RocHRxOEp1UjBNUTN0TVRQaU0tU05SRUN1SkJVbUdDRTZ0eWZ1M2tnYkhpN1I5WEpfUTlPWGRLcjRmeWxWR19JdlpoMWF6d3Z6aUlUcGtVNmRsR1VxelB0ZmR0MUhzVmtldDRHTjR0cEU4RlJQZnNqZnpzeXFUck1fODZ1V1JUdDE5WGpqanY1eFBwM09rVC1jRnhDd3FRRE9Kekk5di1QcEV3TWNuanFJV1gycjRvMHdVck82T0J0SEZuQnRVVk1EcWF5QURNN3Z6S1lnRy1yeHdxQW9SZEc3S3pQV0hPa3Y2S0cyMWpwLUlTcDF6UXA1eW5CTVZGRGlhTFlDbTJadlJVQUsyb1I0TzBja0Vn"
  ],
  "posts": [
   {
@@ -10396,11 +10396,19 @@
    "url": "https://bangla.bdnews24.com/bangladesh/10uwf5ngbo",
    "source": "bdnews24",
    "time": "2026-12-30T01:31:06.146233+00:00"
+  },
+  {
+   "url": "https://www.bbc.com/bengali/articles/c65yy04v8d8ro",
+   "source": "bbc_bn",
+   "time": "2026-12-30T01:40:48.250480+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509061",
+   "source": "dhakapost",
+   "time": "2026-12-30T01:40:57.144564+00:00"
   }
  ],
  "titles": [
-  "৫ মাসের মাথায় আবারও প্রত্যাহার ওসি মনোয়ার",
-  "এআই কি মানুষের সংস্কৃতিকে একঘেয়ে করে তুলছে",
   "ভিক্ষুকের অ্যানালগ ব্যাংকিং",
   "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ",
   "ভিউয়ে এগিয়ে কার নাটক",
@@ -10698,7 +10706,9 @@
   "টিভি ও অনলাইনে আজকের খেলা",
   "ডিজিটাল মার্কেটিং বিভাগে নিয়োগ দেবে আকিজ ফুড",
   "ময়মনসিংহে ট্রাক-মোটরসাইকেল সংঘর্ষে যুবক নিহত",
-  "পোশাক শ্রমিকদের ন্যূনতম মজুরির গেজেট প্রকাশ"
+  "পোশাক শ্রমিকদের ন্যূনতম মজুরির গেজেট প্রকাশ",
+  "কিউবার ড্রোন কি আসলেই যুক্তরাষ্ট্রের জন্য হুমকি?",
+  "নববর্ষ উপলক্ষ্যে ১ জানুয়ারি দুবাইয়ে সরকারি পার্কিং ফ্রি"
  ],
  "seeded": [
   "banglanews24",
