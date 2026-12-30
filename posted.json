@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72324",
-  "https://www.mzamin.com/article/72323",
-  "https://www.mzamin.com/article/72092",
-  "https://www.mzamin.com/article/72334",
   "https://www.mzamin.com/article/72322",
   "https://www.mzamin.com/article/72325",
   "https://www.mzamin.com/article/72341",
@@ -4999,7 +4995,11 @@
   "https://www.prothomalo.com/world/india/im66qsumup",
   "https://www.prothomalo.com/bangladesh/district/kx338s7y9t",
   "https://www.jagonews24.com/country/news/1195703",
-  "https://www.jagonews24.com/sports/football/1195702"
+  "https://www.jagonews24.com/sports/football/1195702",
+  "https://www.dhakapost.com/country/509253",
+  "https://dailysangram.com/bangladesh/politics/ymopxfoO4W79oGD6/",
+  "https://www.jagonews24.com/country/news/1195707",
+  "https://dailysangram.com/bangladesh/politics/esAqplJibqeL0qzr/"
  ],
  "posts": [
   {
@@ -11055,10 +11055,14 @@
    "url": "https://www.prothomalo.com/bangladesh/district/kx338s7y9t",
    "source": "prothomalo",
    "time": "2026-12-30T13:41:33.927760+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509253",
+   "source": "dhakapost",
+   "time": "2026-12-30T13:50:55.879812+00:00"
   }
  ],
  "titles": [
-  "যশোরের এসপি ও কোতোয়ালি থানার ওসিকে প্রত্যাহার",
   "সাড়ে তিন কেজি ওজনের লোহার ‘হালো ব্রেস’ মাথায় নিয়ে ঘুরছেন সম্রাট",
   "‘জুলাই পাঠাগার’ ব্যানারের ওপর সাদা কাগজে লেখা ‘চুরির টাকা ফেরত দে’",
   "কারিগরি শিক্ষা বোর্ডের ২০২৭ সালের বর্ষপঞ্জি প্রকাশ, ছুটি ১৫৯ দিন",
@@ -11357,7 +11361,8 @@
   "একের পর এক ছুরিকাঘাতে ক্ষতবিক্ষত করা হয় জর্জ হ্যারিসনকে",
   "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে ঢাবিতে মোনাজাত ও মিলাদ",
   "মালদ্বীপের প্রেসিডেন্টের সহযোগীকে ভারতে ঢুকতে বাধা, আবার কি সম্পর্কের অবনতি হচ্ছে",
-  "এনসিপি নেতা-কর্মীদের তালা, এক দিন পর খুলল তিন তারকা ওয়েল পার্ক হোটেল"
+  "এনসিপি নেতা-কর্মীদের তালা, এক দিন পর খুলল তিন তারকা ওয়েল পার্ক হোটেল",
+  "ময়মনসিংহে থানায় হামলা-ভাঙচুরের ঘটনায় ২১১ জনের নামে মামলা, গ্রেপ্তার ৯"
  ],
  "seeded": [
   "banglanews24",
