@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/education-campus/r3SHPZRhborDf24w/",
-  "https://dailysangram.com/bangladesh/politics/y5j4UAZdnjGJyBBI/",
-  "https://www.mzamin.com/article/71002",
-  "https://dailysangram.com/bangladesh/national/Wdsl3ex2mUD4OXd2/",
-  "https://www.mzamin.com/article/71004",
-  "https://www.mzamin.com/article/71003",
   "https://dailysangram.com/bangladesh/country-news/nGKOZ0asLtQAvffp/",
   "https://dailysangram.com/bangladesh/education-campus/se3PpBLMfEkNOW7i/",
   "https://www.mzamin.com/article/71005",
@@ -4999,17 +4993,15 @@
   "https://www.dhakapost.com/country/509102",
   "https://www.jagonews24.com/sports/cricket/1195463",
   "https://www.jagonews24.com/jago-jobs/news/1195462",
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xXzZUS1VtTDd2V1RNbFItZDJiVXdXYlVOQS1tX01Fdl9MQTNfLWV5Q3VxMXlQM1k1dGNyWlVpYzhWWmtjaUdTNk1ITGp5NHJjN2MzUDBsa1BNUmpEbmFfck1PTjlleVpvNldCaA"
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xXzZUS1VtTDd2V1RNbFItZDJiVXdXYlVOQS1tX01Fdl9MQTNfLWV5Q3VxMXlQM1k1dGNyWlVpYzhWWmtjaUdTNk1ITGp5NHJjN2MzUDBsa1BNUmpEbmFfck1PTjlleVpvNldCaA",
+  "https://www.dhakapost.com/jobs-career/509107",
+  "https://www.jagonews24.com/economy/news/1195479",
+  "https://www.jagonews24.com/country/news/1195477",
+  "https://www.jagonews24.com/entertainment/news/1195476",
+  "https://www.jagonews24.com/country/news/1195475",
+  "https://www.jagonews24.com/politics/news/1195471"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72965",
-   "time": "2026-12-23T05:50:46.084974+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72964",
-   "time": "2026-12-23T05:50:54.266912+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72967",
    "time": "2026-12-23T06:00:49.885762+00:00"
@@ -10762,10 +10754,14 @@
    "url": "https://www.prothomalo.com/world/nf2cb8cisf",
    "source": "prothomalo",
    "time": "2026-12-30T05:43:55.660474+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/509107",
+   "source": "dhakapost",
+   "time": "2026-12-30T05:51:05.122848+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশ ভ্রমণে যুক্তরাজ্যের নতুন সতর্কতা",
   "চারুকলায় জয়নুল উৎসব: লোকজ শিল্পের রঙে ফিরল গ্রামীণ মেলার আমেজ",
   "৫৫তম শীতকালীন ক্রীড়া প্রতিযোগিতা নিয়ে মাউশির বিশেষ নির্দেশনা",
   "খুলনা বন্ধুসভার প্রকাশনা ‘প্রতিবিম্ব’র মোড়ক উন্মোচন",
@@ -11064,7 +11060,8 @@
   "কিয়ামতের দিন ধোঁকাবাজ লোকের যে পরিণতি হবে",
   "‘কিং’ দিয়ে চমকে দিলেন শাহরুখ–কন্যা সুহানা",
   "ছয় ঘণ্টা পর দৌলতদিয়া-পাটুরিয়ায় ফেরি চলাচল শুরু, ঘাটে যানবাহনের দীর্ঘ সারি",
-  "ভালুক তাড়ায়, মাইন খোঁজে, সমুদ্রেও ডুব দেয় জাপানের এই ড্রোন"
+  "ভালুক তাড়ায়, মাইন খোঁজে, সমুদ্রেও ডুব দেয় জাপানের এই ড্রোন",
+  "নিয়োগ দেবে ফুডি, আজই অনলাইনে আবেদন করুন"
  ],
  "seeded": [
   "banglanews24",
