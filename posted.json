@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71710",
-  "https://dailysangram.com/bangladesh/country-news/lsKHfVqLO0xSSNwh/",
-  "https://dailysangram.com/international/WibVdsyUSox94fxr/",
-  "https://dailysangram.com/bangladesh/country-news/tPXZCTLhMWmhhqgV/",
-  "https://www.mzamin.com/article/71721",
   "https://www.mzamin.com/article/71720",
   "https://www.mzamin.com/article/71722",
   "https://dailysangram.com/bangladesh/accidents/V6U9xIAr2RwImf27/",
@@ -4999,7 +4994,12 @@
   "https://www.dhakapost.com/country/509188",
   "https://www.prothomalo.com/video/bangladesh/frujs71qc4",
   "https://dailysangram.com/bangladesh/politics/38c5rR2SsQCp0RxH/",
-  "https://www.jagonews24.com/national/news/1195617"
+  "https://www.jagonews24.com/national/news/1195617",
+  "https://www.haal.fashion/travel/domestic/3l6xkta67g",
+  "https://www.prothomalo.com/bangladesh/district/1c57a4fyk2",
+  "https://www.jagonews24.com/country/news/1195623",
+  "https://www.dhakapost.com/politics/509190",
+  "https://www.jagonews24.com/politics/news/1195619"
  ],
  "posts": [
   {
@@ -11020,10 +11020,14 @@
    "url": "https://www.prothomalo.com/video/bangladesh/frujs71qc4",
    "source": "prothomalo",
    "time": "2026-12-30T10:41:18.072986+00:00"
+  },
+  {
+   "url": "https://www.haal.fashion/travel/domestic/3l6xkta67g",
+   "source": "prothomalo",
+   "time": "2026-12-30T10:50:46.311654+00:00"
   }
  ],
  "titles": [
-  "ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের",
   "বগুড়ায় সাংবাদিকদের সাথে শ্রমিক নেতা গোলাম রব্বানীর মতবিনিময় সভা",
   "সাবেক প্রতিমন্ত্রী সেলিমা রহমানের জানাজায় অংশ নিলেন রাষ্ট্রপতি ও প্রধানমন্ত্রী",
   "শেখ হাসিনার বাতিল পাসপোর্টেই ভারতের সিল, জানত না ইমিগ্রেশন!",
@@ -11322,7 +11326,8 @@
   "২০২৭-এর আগে সেরে নিন ২০২৬-এর ‘অডিট’",
   "উত্তর দেওয়ার আগে এআই কেন ‘ভাবে’, রিজনিং মডেলের রহস্য",
   "ঝিনাইদহে আখবোঝাই ট্রাকের ধাক্কায় প্রাণ গেল পুলিশ কর্মকর্তার",
-  "নারায়ণগঞ্জে কারখানার বয়লার বিস্ফোরণে দগ্ধ ৩ শ্রমিকের ১ জন নিহত"
+  "নারায়ণগঞ্জে কারখানার বয়লার বিস্ফোরণে দগ্ধ ৩ শ্রমিকের ১ জন নিহত",
+  "টংকনাথ যেভাবে রাজা হয়েছিলেন, যেভাবে একলা হলো তাঁর প্রাসাদ"
  ],
  "seeded": [
   "banglanews24",
