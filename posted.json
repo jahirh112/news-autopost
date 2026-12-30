@@ -1,22 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70657",
-  "https://www.mzamin.com/article/70658",
-  "https://www.mzamin.com/article/70660",
-  "https://www.mzamin.com/article/70659",
-  "https://dailysangram.com/sports/cricket/IiB7ytYZfRSp/",
-  "https://dailysangram.com/economy/economy-interview/0FMl7tfD9dbY/",
-  "https://dailysangram.com/international/asia/south-asia/LHd0G8RA0dmt/",
-  "https://dailysangram.com/sports/cricket/sh4HMk4OUzpB/",
-  "https://dailysangram.com/economy/economy-interview/N9KJUP0avqGI/",
-  "https://www.mzamin.com/article/70661",
-  "https://dailysangram.com/international/asia/south-asia/Sz5vuNElm2tl/",
-  "https://www.mzamin.com/article/70662",
-  "https://dailysangram.com/bangladesh/national/JYjFwJhwshKe5wzP/",
-  "https://www.mzamin.com/article/70665",
-  "https://dailysangram.com/sports/football/NTV6CCOAGRuz/",
-  "https://dailysangram.com/economy/stock-market/ZgfjNx8CiqRQ/",
-  "https://www.mzamin.com/article/70664",
   "https://www.mzamin.com/article/70663",
   "https://dailysangram.com/international/asia/south-asia/DgYrWNdrHkZH/",
   "https://dailysangram.com/international/asia/south-asia/pbRM0zNR1v3E/",
@@ -4999,7 +4982,24 @@
   "https://www.prothomalo.com/opinion/column/rh0lc9bzha",
   "https://www.prothomalo.com/politics/h7pi0r69hk",
   "https://www.jagonews24.com/international/news/1195403",
-  "https://www.jagonews24.com/economy/news/1195402"
+  "https://www.jagonews24.com/economy/news/1195402",
+  "https://www.prothomalo.com/opinion/editorial/8rcsvfsroh",
+  "https://www.dhakapost.com/sports/509069",
+  "https://www.prothomalo.com/onnoalo/zu8296qz17",
+  "https://www.prothomalo.com/opinion/editorial/spni9tw2vr",
+  "https://www.prothomalo.com/bangladesh/kd8dwfohq7",
+  "https://www.prothomalo.com/lifestyle/health/z8tj39qq4n",
+  "https://www.prothomalo.com/technology/cyberworld/qgti66sl2p",
+  "https://www.prothomalo.com/religion/islam/auxysqms9b",
+  "https://www.prothomalo.com/opinion/memoir/2wml8ohrh0",
+  "https://www.prothomalo.com/sports/cricket/cpheyh1lij",
+  "https://www.jagonews24.com/country/news/1195408",
+  "https://www.jagonews24.com/religion/islam/1195407",
+  "https://www.dhakapost.com/jobs-career/509068",
+  "https://www.jagonews24.com/politics/news/1195405",
+  "https://www.jagonews24.com/country/news/1195404",
+  "https://www.prothomalo.com/opinion/memoir/19nqtpp24q",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWFHZ0gtZVJHdUZLaGY3OXUyMndKNnowcTZnNGRpMVlWMVJuTUV3bWd1T2llcWJrY0lETEVWeWRMYTBxaHV1djg4ZGZWNEFSSmpmcU5JMzl0UXoxVjhzWDRxLWh0UDRTTHVOUkxGTENZV1VuZ2hjWU85cXdPMkRyanIzOA"
  ],
  "posts": [
   {
@@ -10477,19 +10477,59 @@
    "url": "https://www.prothomalo.com/opinion/column/rh0lc9bzha",
    "source": "prothomalo",
    "time": "2026-12-30T02:21:12.192421+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/editorial/8rcsvfsroh",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:30:58.716537+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509069",
+   "source": "dhakapost",
+   "time": "2026-12-30T02:31:07.704116+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/zu8296qz17",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:31:17.176528+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/editorial/spni9tw2vr",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:31:28.731231+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/kd8dwfohq7",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:31:37.502424+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/health/z8tj39qq4n",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:31:46.248550+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/technology/cyberworld/qgti66sl2p",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:31:55.110727+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/religion/islam/auxysqms9b",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:32:04.713313+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/memoir/2wml8ohrh0",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:32:14.593558+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/cricket/cpheyh1lij",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:32:24.919659+00:00"
   }
  ],
  "titles": [
-  "‘একজন স্ত্রীর চোখে স্বামীর চেয়ে খারাপ প্রাণী পৃথিবীতে নেই’",
-  "২০ মিনিট দাঁড়িয়ে ছিলেন হাসিনা, ঢুকতে না পেরে জাতীয় সংগীত গেয়ে ফিরে আসেন",
-  "ভোর হলেই জমে মাছের আড়ত",
-  "রোনালদোর আশা, এমবাপে শিগগিরই ব্যালন ডি’অর জিতবে",
-  "৫১তম বিসিএসের খাতা দেখা শুরু, ফল কি চলতি সপ্তাহে",
-  "মঙ্গল গ্রহে ৫১১২ দিন থাকার রেকর্ড কিউরিওসিটির, পাঠাল নতুন সেলফি",
-  "কিউবায় কেন হামলা করল ট্রাম্প, কারণ কী",
-  "২০২৬ শেষ হওয়ার আগে নিজেকে এই ১০ প্রশ্ন করুন",
-  "ইসরায়েলে গৃহযুদ্ধের আশঙ্কা কেন বাড়ছে",
-  "হাসিনা ইস্যুতে দিল্লির অবস্থান \nস্পষ্ট হলো, বাড়ল জটিলতা",
   "কুষ্টিয়া কারাগারে বিদ্রোহে নিহত বন্দিদের স্বজনদের আহাজারি, ময়নাতদন্ত আজ",
   "লংকাবাংলায় চাকরি, অভিজ্ঞতা ছাড়াও আবেদন করুন",
   "জম্মু-কাশ্মিরে তুষারধসে চার ভারতীয় সেনা নিহত",
@@ -10779,7 +10819,17 @@
   "ইব্রাহিমের গোলে ভুটানকে হারিয়ে শুভসূচনা বাংলাদেশের",
   "চীন-যুক্তরাষ্ট্র বাণিজ্যযুদ্ধ, ২০২৬ সালে শেষ পর্যন্ত জয়ী কে?",
   "সাঙ্গু নদের মাছেই চলে তাদের সংসার",
-  "পাকিস্তান কেন আল-জাজিরার সম্প্রচার নিষিদ্ধ করল"
+  "পাকিস্তান কেন আল-জাজিরার সম্প্রচার নিষিদ্ধ করল",
+  "আইন প্রয়োগের নামে অর্থ আদায় বন্ধ করুন",
+  "সমুদ্রে বেড়াতে গিয়ে নিখোঁজ ব্রাজিলিয়ান ফুটবলার",
+  "খলিফা হারুন অর-রশিদকে কী উপদেশ দিয়েছিলেন শাকিক আল-বলখি?",
+  "পবার গাছিদের ভূমিকা অনুসরণীয় হোক",
+  "অন্য খালেদা জিয়া, অনন্য খালেদা জিয়া",
+  "টেস্টোস্টেরন কমে যাওয়ার ৭ লক্ষণ, জেনে নিন কারণ ও করণীয়",
+  "যুক্তরাষ্ট্রের বিভিন্ন অঙ্গরাজ্যে ভয়াবহ সাইবার হামলার কারণে জরুরি অবস্থা জারি",
+  "মহানবী (সা.) কোন কোন ধরনের পোশাক পরেছেন, কেমন ছিল রঙ, বৈচিত্র্য",
+  "দেশনেত্রী খালেদা জিয়া একটি নাম, একটি ইতিহাস",
+  "র‍্যাপিড ফায়ারে ওয়াসিম আকরাম: হৃদয়ের খুব কাছে বাংলাদেশ, প্রিয় অভিনেত্রী মাধুরী দীক্ষিত"
  ],
  "seeded": [
   "banglanews24",
