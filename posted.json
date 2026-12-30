@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/industry-commerce/ww6U3dTqA8qj/",
-  "https://www.mzamin.com/article/70907",
-  "https://dailysangram.com/bangladesh/country-news/Vv5eukzDt4Yoo7ZV/",
-  "https://www.mzamin.com/article/70906",
-  "https://www.mzamin.com/article/70904",
-  "https://www.mzamin.com/article/70901",
-  "https://www.mzamin.com/article/70900",
   "https://dailysangram.com/international/cl4EkJMT2wKUVNzP/",
   "https://dailysangram.com/economy/power-energy/qk0Rf9o99Lop62Us/",
   "https://www.mzamin.com/article/70899",
@@ -4999,17 +4992,16 @@
   "https://www.prothomalo.com/bangladesh/district/0b6z5q3qrh",
   "https://www.dhakapost.com/sports/509089",
   "https://www.dhakapost.com/sports/509088",
-  "https://www.mzamin.com/article/75393"
+  "https://www.mzamin.com/article/75393",
+  "https://www.dhakapost.com/entertainment/509090",
+  "https://www.prothomalo.com/world/usa/0ogjjkce0c",
+  "https://www.jagonews24.com/politics/news/1195437",
+  "https://www.mzamin.com/article/75394",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UY3lNdzVNLTFGRlRwMkQ4MEIyeXVPMnRyR19qU19wS3FpdUVJNjBTNXp6Nk5UeXJ1VlpWR0dXV3FYN2xPTGhpLTRVR2RPQU5yMUZPdmZxOVRFQQ",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UWVJla3BadFFQcWEtMWVoWHktWVpFMkJldVRTY0w5VTVjRzN1ZzdyQ3RNR21MYXhpenl2S3F6dm9wbTJUb3JmbzlTNjdGbVU1V0hBakVydzdIaDBldEFFbkVGemVMbXYxb3dKQnJR",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmNXLXpkNVEtNEJ1UkVOTHo1Qm16Uk0yR0tTc0k1aDFjSElITVNuXzcwZE5rNGRfM212TExWZ2JVeEdEWVhjYjJBVklJZVVmRmdsUVlnWHNMY2xSZjBzd2dUdTNuZWYyR2w5bnYwRi1BVDQzbldlZjJOT2dvWko0TDVQalhUX3Bx"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72958",
-   "time": "2026-12-23T04:40:36.869938+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72959",
-   "time": "2026-12-23T04:40:48.866662+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/A0Ech723g91V/",
    "time": "2026-12-23T05:00:59.439152+00:00"
@@ -10647,11 +10639,19 @@
    "url": "https://www.dhakapost.com/sports/509088",
    "source": "dhakapost",
    "time": "2026-12-30T04:31:35.548099+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509090",
+   "source": "dhakapost",
+   "time": "2026-12-30T04:40:45.225446+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/usa/0ogjjkce0c",
+   "source": "prothomalo",
+   "time": "2026-12-30T04:40:54.467399+00:00"
   }
  ],
  "titles": [
-  "পাখির রাজ্য রাঙামাটি",
-  "জীবনের শেষ অবলম্বন হারিয়েও কেন বিচার পান না প্রতিবন্ধী ব্যক্তিরা?",
   "বাড়ি কিনেছেন সারা আলী খান, ঘুরে দেখুন অন্দর",
   "এখন লেখা বই, কেন ১০০ বছর পরে প্রকাশ হবে",
   "সৌরবিদ্যুতের সরঞ্জাম উৎপাদনে বিনিয়োগে দেশীয় প্রতিষ্ঠান",
@@ -10949,7 +10949,9 @@
   "এক মাসে জ্বালানি তেলের দাম ১৪ শতাংশ কমেছে",
   "‘চারদিকে শুধু গুলির শব্দ হচ্ছিল, যে যেদিকে পেরেছি পালিয়ে গেছি’",
   "স্মিথের ছয় উইকেট, ২০১ রানের লক্ষ্য পেল কিউইরা",
-  "সিনিয়রদের অনুপ্রেরণায় অভিষেকেই তরুণ ব্যাটারের ঝোড়ো ফিফটি"
+  "সিনিয়রদের অনুপ্রেরণায় অভিষেকেই তরুণ ব্যাটারের ঝোড়ো ফিফটি",
+  "মৌসুমীর মাতৃত্বের ছবিতে মুগ্ধ ওমর সানী",
+  "কিউবায় মার্কিন হামলা: জাতিসংঘে বিচ্ছিন্ন যুক্তরাষ্ট্র, সমর্থন দেয়নি মিত্র যুক্তরাজ্য ও ফ্রান্সও"
  ],
  "seeded": [
   "banglanews24",
