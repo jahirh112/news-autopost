@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/banking-insurance/6LVwDv4CAruq/",
-  "https://dailysangram.com/bangladesh/country-news/fN22hrQjxoRC/",
-  "https://dailysangram.com/bangladesh/country-news/mnpnU9TR3cdA/",
-  "https://dailysangram.com/bangladesh/country-news/EG8Jtmn9acd6/",
-  "https://www.mzamin.com/article/72393",
-  "https://www.mzamin.com/article/72392",
-  "https://www.mzamin.com/article/72394",
-  "https://dailysangram.com/economy/banking-insurance/jcah5vpTooFD/",
-  "https://dailysangram.com/bangladesh/country-news/2bhQwICRlpxi/",
   "https://www.mzamin.com/article/72395",
   "https://www.mzamin.com/article/72397",
   "https://www.mzamin.com/article/72398",
@@ -4999,7 +4990,16 @@
   "https://www.dhakapost.com/national/509264",
   "https://www.prothomalo.com/lifestyle/health/y6988cukz6",
   "https://www.prothomalo.com/video/sports/fp1t7x1uvq",
-  "https://www.jagonews24.com/entertainment/news/1195731"
+  "https://www.jagonews24.com/entertainment/news/1195731",
+  "https://www.prothomalo.com/business/poshaak-shrmikder-kon-gredde-kt-mjuri",
+  "https://dailysangram.com/international/X9bxY7fUdNywv2KH/",
+  "https://www.dhakapost.com/international/509263",
+  "https://www.dhakapost.com/sports/509262",
+  "https://www.jagonews24.com/country/news/1195735",
+  "https://www.prothomalo.com/video/bangladesh/sfzoovdfxw",
+  "https://www.jagonews24.com/country/news/1195734",
+  "https://www.prothomalo.com/bangladesh/district/7fl99m54ro",
+  "https://www.jagonews24.com/national/news/1195733"
  ],
  "posts": [
   {
@@ -11054,13 +11054,29 @@
    "url": "https://www.prothomalo.com/lifestyle/health/y6988cukz6",
    "source": "prothomalo",
    "time": "2026-12-30T14:51:31.313387+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/poshaak-shrmikder-kon-gredde-kt-mjuri",
+   "source": "prothomalo",
+   "time": "2026-12-30T15:01:58.022449+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/X9bxY7fUdNywv2KH/",
+   "source": "dailysangram",
+   "time": "2026-12-30T15:02:10.486184+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509263",
+   "source": "dhakapost",
+   "time": "2026-12-30T15:02:22.114225+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509262",
+   "source": "dhakapost",
+   "time": "2026-12-30T15:02:34.114406+00:00"
   }
  ],
  "titles": [
-  "থার্টি ফার্স্ট নাইটে গাজীপুরে আতশবাজি, ফানুস ও উন্মুক্ত কনসার্ট নিষিদ্ধ",
-  "ফেসবুকে ঘোষণা দিয়ে জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে তালা, নামফলক ভাঙচুর",
-  "সন্ত্রাস নির্মূল ও জননিরাপত্তা নিশ্চিতে সারা দেশে ‘যৌথ অপারেশন’ শুরু",
-  "বিগ বসের বদ্ধ ঘর থেকে নেপালের খোলা আকাশের নিচে মনামী, দেখুন ১০ ছবি",
   "চট্টগ্রামে তিন তারকা হোটেল বন্ধ করে দিলেন এনসিপির নেতা-কর্মীরা",
   "বিদেশে যাওয়ার আবেদন নাকচ, প্রশাসক মাহফুজুরকে দেশেই চিকিৎসা নিতে প্রধানমন্ত্রীর নির্দেশ",
   "হত্যার হুমকি পেয়েও দায়িত্ব পালনে পিছপা হইনি: প্রেস মিনিস্টার সাইদুর",
@@ -11356,7 +11372,11 @@
   "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা, করা হয় ক্রীতদাসের মতো আচরণ",
   "সেনা-পুলিশের যৌথ অভিযানের 'টার্গেট' কারা, চলবে কতদিন?",
   "যশোরের সেই এসপি এবার সাময়িক বরখাস্ত",
-  "দেশের স্বাস্থ্য খাতে আলোচিত ৫ রোগ"
+  "দেশের স্বাস্থ্য খাতে আলোচিত ৫ রোগ",
+  "পোশাক শ্রমিকদের কোন গ্রেডে কত মজুরি",
+  "রাশিয়ার এস-৪০০ ক্ষেপণাস্ত্র প্রতিরক্ষা ব্যবস্থা সরিয়ে নেওয়ার ঘোষণা দিলো তুরস্ক",
+  "ইয়েমেনে সৌদি বিমান হামলায় নিহত অন্তত ১২",
+  "ক্রীড়া পরিদপ্তরের ৫০ বছর: বাজেট সংকট ও সমন্বয়হীনতায় ধুঁকছে তৃণমূল"
  ],
  "seeded": [
   "banglanews24",
