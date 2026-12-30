@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/mwP4cZd26QmVg44Z/",
-  "https://www.mzamin.com/article/72037",
   "https://dailysangram.com/bangladesh/court/zRLOWAKA5FtPKsTH/",
   "https://dailysangram.com/bangladesh/crime/G7M7Lko9jCIwBQaf/",
   "https://dailysangram.com/bangladesh/politics/fhfEa2p55xta4onu/",
@@ -4999,7 +4997,9 @@
   "https://www.prothomalo.com/education/campus/uyotylt1gr",
   "https://www.dhakapost.com/economy/509231",
   "https://dailysangram.com/international/SMFKDTOomsPjJaml/",
-  "https://www.jagonews24.com/country/news/1195683"
+  "https://www.jagonews24.com/country/news/1195683",
+  "https://www.prothomalo.com/opinion/1l2rq9i6vg",
+  "https://dailysangram.com/bangladesh/politics/AGQyP2TDfJFO9Ask/"
  ],
  "posts": [
   {
@@ -11035,10 +11035,14 @@
    "url": "https://dailysangram.com/international/SMFKDTOomsPjJaml/",
    "source": "dailysangram",
    "time": "2026-12-30T12:51:22.527014+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/1l2rq9i6vg",
+   "source": "prothomalo",
+   "time": "2026-12-30T13:00:59.406460+00:00"
   }
  ],
  "titles": [
-  "ভিটামিন-এ প্লাস ক্যাপসুল খেতে বাদ পড়েনি বাগাতিপাড়ার ভ্রাম্যমাণ বেদে পল্লীর শিশুরা",
   "এক ওয়েবসাইটেই পাওয়া যাচ্ছে ওমরাহ ও সৌদি ভ্রমণের সব সেবা",
   "যশোরজুড়ে যৌথ বাহিনীর কঠোর নিরাপত্তা, গুরুত্বপূর্ণ মোড়ে সেনাবাহিনীর  ট্যাংক স্থাপন",
   "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল বৃহস্পতিবার, জানা যাবে যেভাবে",
@@ -11337,7 +11341,8 @@
   "রাষ্ট্রের সঙ্গে রাষ্ট্রের সম্পর্কের ভিত্তি কী হওয়া উচিত—ব্যক্তি, নাকি জাতীয় স্বার্থ ও সার্বভৌমত্ব?",
   "ইউএপির নতুন উপাচার্য অধ্যাপক আবু সাঈদ মোস্তাক আহমেদ",
   "খালেদা জিয়া পোশাকশিল্পের সত্যিকারের বন্ধু ছিলেন : বিজিএমইএ",
-  "কিউবায় হামলার জেরে ট্রাম্পকে তারকাদের তোপ, গ্রেপ্তারের আহ্বান"
+  "কিউবায় হামলার জেরে ট্রাম্পকে তারকাদের তোপ, গ্রেপ্তারের আহ্বান",
+  "ডানপন্থীরা আসছে, ইউরোপে কি বামদের দিন ফুরিয়ে গেল"
  ],
  "seeded": [
   "banglanews24",
