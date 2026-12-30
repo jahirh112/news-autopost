@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/jobs/vC4bqcAYorgb/",
-  "https://dailysangram.com/bangladesh/jobs/D84VhTB5u3WI/",
-  "https://dailysangram.com/bangladesh/jobs/7QxD8MW5CZPn/",
-  "https://dailysangram.com/bangladesh/politics/xHgBX274jdKihJDm/",
-  "https://dailysangram.com/bangladesh/jobs/WG6IrXaq0vkY/",
-  "https://www.mzamin.com/article/70956",
-  "https://www.mzamin.com/article/70894",
-  "https://www.mzamin.com/article/70955",
-  "https://www.mzamin.com/article/70893",
   "https://www.mzamin.com/article/70892",
   "https://www.mzamin.com/article/70924",
   "https://www.mzamin.com/article/70891",
@@ -4999,17 +4990,18 @@
   "https://dailysangram.com/international/africa/vnTcriNDRphv/",
   "https://dailysangram.com/sports/wpYKoqNMlpiv/",
   "https://dailysangram.com/bangladesh/health/eS08Tpvju7KyM3Rm/",
-  "https://www.mzamin.com/article/75387"
+  "https://www.mzamin.com/article/75387",
+  "https://www.dhakapost.com/international/509080",
+  "https://www.dhakapost.com/national/509079",
+  "https://www.prothomalo.com/politics/smrnne-anny-raajnaitik-byktitb-khaaledaa-jiyyaa",
+  "https://www.jagonews24.com/country/news/1195426",
+  "https://www.mzamin.com/article/75391",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE14VG1qOWJQdDdwT0piOG0tUU8zRGhZTkktaFpoRGIwdTdsSVRESml1TmxMMmdHSWd2bFo5elRDVTVDOEowSlNST2ROTHYwUFg3RWJNUjBraEwxY1R3ekJwTHBqcXdvUnd4ZnBaNFVR",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkbDBiMld6RkJ4NjF1TWRsNzROQVgteVgzWXFLbm1Pc3pudmx2aXEtT3dJbEpPLXd6YkY2MElIcjJFeTZNdzl4dmlCbWJwRXBucmlaVFJRR0pLS0NhSDllUEFQSzYzcVdTSVlnd1MxTkJTcllJWko5eEs3VQ",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE53cG5uX3ZSZ3JaaVZValpWWk85WlVOSEJLMTI0ckhZbV9CLV9OMy1uWFdNOVBUdnJFRHVhRWZTdmxvNWZnNTI2NTRDVkxkZ1pyMWk0NkIwMEVFb3habWlXM3FLZW9UMzlWM2RJbXE1cFo1Mk1hM0RsaDFNWjY",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLMlpNS3dkQ213akg4X09TTEYzZ2pVR3huNHdhS2Z5MnR3T0YyZHoyUVdJMklHV1VLUGZjRkhBUmZVUEdNUlpkSW5XcHRuTmdXd01oV0hFVC1IV0o3S0NEWkN6c2lQM3RuZVZOYjZIYWxNSmE5"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72956",
-   "time": "2026-12-23T03:50:50.574737+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72955",
-   "time": "2026-12-23T03:51:02.124809+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72957",
    "time": "2026-12-23T04:20:57.389534+00:00"
@@ -10604,11 +10596,19 @@
    "url": "https://www.prothomalo.com/business/market/ob4wk3crx4",
    "source": "prothomalo",
    "time": "2026-12-30T03:41:02.403095+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509080",
+   "source": "dhakapost",
+   "time": "2026-12-30T04:00:58.078266+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509079",
+   "source": "dhakapost",
+   "time": "2026-12-30T04:01:07.753375+00:00"
   }
  ],
  "titles": [
-  "৩১ ডিসেম্বরে জন্ম, নাকি ১ জানুয়ারিতে—একটি তারিখ বদলে দিতে পারে ফুটবলারের ক্যারিয়ার",
-  "নিয়োগ দেবে আকিজ গ্রুপ, বয়স ৩৫ হলেও আবেদন করুন",
   "এক দিনের ব্যবধানে তাপমাত্রা কমল ১.৭ ডিগ্রি, বেড়েছে শীতের দাপট",
   "সতীর্থদের চেয়ে দূরে দাঁড়িয়ে হ্যাজলউড-ক্লেটনের উদযাপন, কারণ কী?",
   "ব্যক্তি হিসেবে শেখ হাসিনা, দল হিসেবে আ.লীগ নির্লজ্জতার উদাহরণ",
@@ -10906,7 +10906,9 @@
   "৫০০ ছানা থেকে ২৫ হাজার মুরগি, খামারের আয়ে সমীরণের পাকা বাড়ি–জমি",
   "রাজশাহীকে হারিয়ে পয়েন্ট টেবিলের চারে রংপুর",
   "২৩৩ ছক্কা, ২৮১৪ রান এবং ১৮৮.১০ স্ট্রাইক রেট: সূর্যবংশীই এই বছরের সবচেয়ে বড় বিজ্ঞাপন",
-  "শেয়ারবাজারের দক্ষতা উন্নয়নে ২ লাখ ডলার অনুদান আইএফসির"
+  "শেয়ারবাজারের দক্ষতা উন্নয়নে ২ লাখ ডলার অনুদান আইএফসির",
+  "জম্মু-কাশ্মিরে তুষারধসে ২৪ জনের মৃত্যু",
+  "পরিবারের সদস্যদের নিয়ে বাবা-মায়ের কবর জিয়ারত করলেন প্রধানমন্ত্রী"
  ],
  "seeded": [
   "banglanews24",
