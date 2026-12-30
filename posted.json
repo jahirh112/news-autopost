@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72465",
-  "https://dailysangram.com/bangladesh/country-news/2cwIVLEd0W3AbVHo/",
-  "https://www.mzamin.com/article/72464",
-  "https://www.mzamin.com/article/72672",
-  "https://dailysangram.com/bangladesh/crime/nQZy6ILonJ44ECt6/",
-  "https://www.mzamin.com/article/72681",
-  "https://www.mzamin.com/article/72680",
-  "https://www.mzamin.com/article/72694",
-  "https://www.mzamin.com/article/72691",
   "https://dailysangram.com/bangladesh/education-campus/HysWctlRCHxrVAST/",
   "https://www.mzamin.com/article/72722",
   "https://www.mzamin.com/article/72733",
@@ -4999,7 +4990,16 @@
   "https://www.mzamin.com/article/72426",
   "https://www.mzamin.com/article/72423",
   "https://www.prothomalo.com/bangladesh/district/lfgt6hem94",
-  "https://www.jagonews24.com/politics/news/1195751"
+  "https://www.jagonews24.com/politics/news/1195751",
+  "https://www.prothomalo.com/video/sports/08ivs340li",
+  "https://www.prothomalo.com/business/economics/vx2zzyrqxf",
+  "https://www.dhakapost.com/national/509276",
+  "https://www.dhakapost.com/national/509275",
+  "https://www.jagonews24.com/country/news/1195758",
+  "https://www.dhakapost.com/sports/509277",
+  "https://www.jagonews24.com/country/news/1195757",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTFBxXzhhNEZGaWxWZTVzeTRiZ21LRTd4YjkxTWJGa0d1Y3pMMjh4QWIyNlozYW5KbVNXNEVFOEtrcFozeHlFbWZqLVVHOHpiWmNkcWpUU2xqMDZ1dHlHRzgwZ3dlQzdFUllOcHJlT2wzZ1A5QQ",
+  "https://www.jagonews24.com/country/news/1195756"
  ],
  "posts": [
   {
@@ -11077,13 +11077,29 @@
    "url": "https://www.prothomalo.com/bangladesh/district/lfgt6hem94",
    "source": "prothomalo",
    "time": "2026-12-30T15:51:09.214156+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/sports/08ivs340li",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:01:11.519516+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/vx2zzyrqxf",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:03:12.292829+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509276",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:03:21.455374+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509275",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:03:33.599951+00:00"
   }
  ],
  "titles": [
-  "বড় ব্যবধানের জয়ে সিরিজ সমতায় ফিরল প্রোটিয়ারা",
-  "ঢাকায় ৩২টি বাস রুট, ২০২৭ সালে যাতায়াত ব্যবস্থায় কী পরিবর্তন আসবে?",
-  "কৃষিগুচ্ছ ভর্তি পরীক্ষায় জালিয়াতি ঠেকাতে ওএমআরে নতুন ব্যবস্থা",
-  "লড়াই করে ম্যাচ হারায় সন্তুষ্ট সুজন",
   "সেনাবাহিনী, পুলিশ ও বিজিবির সমন্বয়ে সারা দেশে যৌথ অভিযান শুরু",
   "একই দিনে দুই বছরের এজিএম করল বেস্ট হোল্ডিংস",
   "কুয়েতে শীতের আগমনে বদলে যায় প্রকৃতি, পরিবেশ",
@@ -11379,7 +11395,11 @@
   "ক্রীড়া পরিদপ্তরের ৫০ বছর: বাজেট সংকট ও সমন্বয়হীনতায় ধুঁকছে তৃণমূল",
   "২৮ ডিসেম্বর ‘সব আন্ডার কন্ট্রোল’ বলেছিলেন সিনিয়র মন্ত্রী, খোঁজ নিয়ে জানলেন পুলিশই রাস্তায় নেই",
   "পরকীয়া, যুদ্ধ থেকে বন্ধুত্ব, হলিউডের বাইরের আলোচিত ১০ ছবি",
-  "চব্বিশে পরিবর্তন এসেছিল, সরকার–প্রশাসনের গতিপথ বদলাল না: জামায়াত আমির"
+  "চব্বিশে পরিবর্তন এসেছিল, সরকার–প্রশাসনের গতিপথ বদলাল না: জামায়াত আমির",
+  "আজহারউদ্দিন আমাকে অনেক দিয়েছেন",
+  "চিনি, তেল ও ডাল কেনার প্রস্তাব অনুমোদন করেনি ক্রয় কমিটি",
+  "নিষেধাজ্ঞা উপেক্ষা করে শাঁখারীবাজারে গোপনে আতশবাজি ও ফানুস বিক্রি",
+  "শ্রীলঙ্কার বিদায়ী হাইকমিশনারকে পররাষ্ট্র সচিবের সংবর্ধনা"
  ],
  "seeded": [
   "banglanews24",
