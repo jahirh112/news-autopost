@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/pXnCD3ywoYr0Xz3e/",
-  "https://dailysangram.com/bangladesh/education-campus/fUfnQbF9qEdz1iju/",
   "https://dailysangram.com/bangladesh/environment/s1w5cBEe9yq1qkuI/",
   "https://dailysangram.com/bangladesh/country-news/8SXp0YLuB4Cq0Rds/",
   "https://dailysangram.com/bangladesh/country-news/xRhzkPtVrn0Lmxz3/",
@@ -4999,21 +4997,11 @@
   "https://dailysangram.com/sports/4AttIrbwkrOF/",
   "https://www.mzamin.com/article/75386",
   "https://www.mzamin.com/article/75385",
-  "https://www.mzamin.com/article/75384"
+  "https://www.mzamin.com/article/75384",
+  "https://www.prothomalo.com/sports/cricket/m3tya07mky",
+  "https://www.prothomalo.com/business/market/ob4wk3crx4"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72950",
-   "time": "2026-12-23T03:31:03.159607+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72949",
-   "time": "2026-12-23T03:31:13.828861+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72951",
-   "time": "2026-12-23T03:40:41.775719+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72953",
    "time": "2026-12-23T03:50:39.323705+00:00"
@@ -10610,11 +10598,19 @@
    "url": "https://dailysangram.com/sports/VtpseQB2vfTz/",
    "source": "dailysangram",
    "time": "2026-12-30T03:22:04.219419+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/cricket/m3tya07mky",
+   "source": "prothomalo",
+   "time": "2026-12-30T03:40:53.345619+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/market/ob4wk3crx4",
+   "source": "prothomalo",
+   "time": "2026-12-30T03:41:02.403095+00:00"
   }
  ],
  "titles": [
-  "রাজনৈতিক ঐক্যই সবচেয়ে বেশি জরুরি",
-  "সকালেই পড়ুন আলোচিত ৫ খবর",
   "৩১ ডিসেম্বরে জন্ম, নাকি ১ জানুয়ারিতে—একটি তারিখ বদলে দিতে পারে ফুটবলারের ক্যারিয়ার",
   "নিয়োগ দেবে আকিজ গ্রুপ, বয়স ৩৫ হলেও আবেদন করুন",
   "এক দিনের ব্যবধানে তাপমাত্রা কমল ১.৭ ডিগ্রি, বেড়েছে শীতের দাপট",
@@ -10912,7 +10908,9 @@
   "সুই-সুতার সেলাইচিত্রে জীবনের গল্প বোনেন কলেজশিক্ষক গুলশান আরা",
   "সিনেমা দেখে বাড়ি ফিরছিলেন প্রধানমন্ত্রী, অন্ধকারে কে ছিল তাঁর অপেক্ষায়",
   "৫০০ ছানা থেকে ২৫ হাজার মুরগি, খামারের আয়ে সমীরণের পাকা বাড়ি–জমি",
-  "রাজশাহীকে হারিয়ে পয়েন্ট টেবিলের চারে রংপুর"
+  "রাজশাহীকে হারিয়ে পয়েন্ট টেবিলের চারে রংপুর",
+  "২৩৩ ছক্কা, ২৮১৪ রান এবং ১৮৮.১০ স্ট্রাইক রেট: সূর্যবংশীই এই বছরের সবচেয়ে বড় বিজ্ঞাপন",
+  "শেয়ারবাজারের দক্ষতা উন্নয়নে ২ লাখ ডলার অনুদান আইএফসির"
  ],
  "seeded": [
   "banglanews24",
