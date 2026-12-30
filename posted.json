@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72743",
-  "https://www.mzamin.com/article/72746",
-  "https://www.mzamin.com/article/72748",
   "https://www.mzamin.com/article/72747",
   "https://www.mzamin.com/article/72750",
   "https://www.mzamin.com/article/72749",
@@ -4999,7 +4996,10 @@
   "https://www.mzamin.com/article/72451",
   "https://www.mzamin.com/article/72428",
   "https://www.mzamin.com/article/72427",
-  "https://www.mzamin.com/article/75692"
+  "https://www.mzamin.com/article/75692",
+  "https://www.dhakapost.com/country/509294",
+  "https://www.jagonews24.com/national/news/1195767",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VYzhsUzYzY2FvbWoyYWxBaWJwRWxqSkIxQUlVeDYxSVdlU295VHBZWERRUElzMmY5TE00Z2lySExMQldCZGdhRGZfdk05TTRCbGUtUHgycE9DSF9zTFpHVTBOX2h1TUp3ODJ2LThFakU"
  ],
  "posts": [
   {
@@ -11267,10 +11267,14 @@
    "url": "https://www.ntvbd.com/bangladesh/news-1860105",
    "source": "ntvbd",
    "time": "2026-12-30T17:31:32.944117+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509294",
+   "source": "dhakapost",
+   "time": "2026-12-30T17:51:05.997409+00:00"
   }
  ],
  "titles": [
-  "যশোর ও নড়াইলে আওয়ামী লীগের হামলায় আহতদের দেখতে ঢাকা মেডিকেলে প্রতিমন্ত্রী অমিত",
   "ডিএমপির গণবিজ্ঞপ্তি জারি: থার্টি ফার্স্ট নাইটে যা করা যাবে না",
   "দুলাভাই বাংলাদেশি, আত্মীয়দের কাছেই জনপ্রিয়তার খবর পেলেন পর্দার আবু বকর",
   "‘কিছু বলার নাই, দেশে বিচার নাই’—রিমান্ড আদেশ শেষে মাশরাফি",
@@ -11569,7 +11573,8 @@
   "একই সিংহাসনে ভারত-পাকিস্তানের দুই ব্যাটার",
   "বিএসএফের গুলিতে পাটগ্রাম সীমান্তে এক বাংলাদেশি নিহত ও অন্যান্য খবর",
   "নাগরিকদের সতর্ক ক‌রে যে বার্তা দিলো যুক্তরাজ্য",
-  "দেশপ্রেমই ছিল খালেদা জিয়ার মূল শক্তি : বিশেষ সাক্ষাৎকারে রাষ্ট্রপতি"
+  "দেশপ্রেমই ছিল খালেদা জিয়ার মূল শক্তি : বিশেষ সাক্ষাৎকারে রাষ্ট্রপতি",
+  "গণতন্ত্রের লড়াইয়ে খালেদা জিয়া নোবেল পাওয়ার যোগ্য ছিলেন"
  ],
  "seeded": [
   "banglanews24",
