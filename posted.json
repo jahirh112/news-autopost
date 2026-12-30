@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/KKek7BHv5Lgg/",
-  "https://dailysangram.com/bangladesh/education-campus/n68jWyJjG6T8/",
-  "https://www.mzamin.com/article/72379",
   "https://www.mzamin.com/article/72380",
   "https://www.mzamin.com/article/72381",
   "https://dailysangram.com/economy/banking-insurance/rVWANTt8gUNm/",
@@ -4999,21 +4996,12 @@
   "https://www.jagonews24.com/law-courts/news/1195716",
   "https://www.mzamin.com/article/75436",
   "https://www.jagonews24.com/politics/news/1195715",
-  "https://www.prothomalo.com/politics/yt6joz0fi8"
+  "https://www.prothomalo.com/politics/yt6joz0fi8",
+  "https://www.prothomalo.com/sports/football/uoajonrzdo",
+  "https://www.prothomalo.com/video/bangladesh/08zcifh3vv",
+  "https://www.jagonews24.com/economy/news/1195723"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/banking-insurance/J7Q2QxJmfAwYJR7d/",
-   "time": "2026-12-23T14:21:12.290584+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73031",
-   "time": "2026-12-23T14:21:23.349597+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73035",
-   "time": "2026-12-23T14:30:49.602360+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/GlyRNZlWU3Or42zk/",
    "time": "2026-12-23T14:41:13.145590+00:00"
@@ -11047,11 +11035,19 @@
    "url": "https://www.haal.fashion/arrangement/haal-khobor/qkhpqfyc7b",
    "source": "prothomalo",
    "time": "2026-12-30T14:21:00.807230+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/football/uoajonrzdo",
+   "source": "prothomalo",
+   "time": "2026-12-30T14:31:05.212961+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/08zcifh3vv",
+   "source": "prothomalo",
+   "time": "2026-12-30T14:32:34.151090+00:00"
   }
  ],
  "titles": [
-  "৫৩ বছর পর মাইক্রোফোন ছাড়ছেন ম্যাক্সওয়েল, অস্ট্রেলিয়ার ‘গ্রীষ্মের কণ্ঠস্বর’ এবার থামছে",
-  "কিউবা থেকে আসলে কী চান ট্রাম্প, ব্যক্তিগত স্বার্থেই কি হামলা",
   "সুন্দরবনে দুই জেলেকে কুপিয়ে হত্যা, আরেকজনের হাত ও ঘাড়ে জখম",
   "রংপুরে দুই শতাধিক নারী উদ্যোক্তার মিলনমেলা",
   "১৫ নাটক নিয়ে আসছে গোধূলি, শুরুতেই জোভান-সাদনিমার ‘মনে রেখো’",
@@ -11349,7 +11345,9 @@
   "ময়মনসিংহে থানায় হামলা-ভাঙচুরের ঘটনায় ২১১ জনের নামে মামলা, গ্রেপ্তার ৯",
   "শেখ হাসিনার প্রত্যর্পণ ঘিরে ঢাকা–দিল্লি সম্পর্কে কী প্রভাব পড়বে",
   "নকল ও ভেজাল পণ্য ঠেকাতে গোয়েন্দা কার্যক্রম চালাবে বিএসটিআই",
-  "নতুন বছর উপলক্ষে রেনেসন্স ঢাকা গুলশানে বিশেষ আয়োজন"
+  "নতুন বছর উপলক্ষে রেনেসন্স ঢাকা গুলশানে বিশেষ আয়োজন",
+  "নিখোঁজের ১৫ ঘণ্টা পর সান্তোস গোলকিপারের মরদেহ উদ্ধার",
+  "বদলে যাচ্ছে পৃথিবীর নিয়ম, কোথায় দাঁড়িয়ে বাংলাদেশ?"
  ],
  "seeded": [
   "banglanews24",
