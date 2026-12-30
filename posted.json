@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72035",
-  "https://www.mzamin.com/article/72034",
   "https://www.mzamin.com/article/72033",
   "https://dailysangram.com/bangladesh/country-news/3P0SdqZ5NO3PWRMN/",
   "https://dailysangram.com/bangladesh/national/oMj7lhkdzs9fN1q9/",
@@ -4999,17 +4997,11 @@
   "https://www.prothomalo.com/bangladesh/district/xqdz439djw",
   "https://www.bondhushava.com/writings/0t0pw6d9za",
   "https://dailysangram.com/bangladesh/politics/Ku3uONNfsmK9PlD5/",
-  "https://www.prothomalo.com/politics/ldn48z68s9"
+  "https://www.prothomalo.com/politics/ldn48z68s9",
+  "https://nagorik.prothomalo.com/reader/a7hfwb3awj",
+  "https://www.jagonews24.com/politics/news/1195673"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/QLRy3VeYzhEESb7w/",
-   "time": "2026-12-23T12:31:07.378939+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73009",
-   "time": "2026-12-23T12:40:40.492026+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/MhOZtaVm0Y7dTOCh/",
    "time": "2026-12-23T12:50:43.349320+00:00"
@@ -11027,10 +11019,14 @@
    "url": "https://www.bondhushava.com/writings/0t0pw6d9za",
    "source": "prothomalo",
    "time": "2026-12-30T12:30:59.818604+00:00"
+  },
+  {
+   "url": "https://nagorik.prothomalo.com/reader/a7hfwb3awj",
+   "source": "prothomalo",
+   "time": "2026-12-30T12:40:54.519759+00:00"
   }
  ],
  "titles": [
-  "ক্ল্যাসিক্যাল গান শুনে মুরগি বেশি ডিম দেয়, দাবি তরুণ খামারির",
   "চাঁদা না পেয়ে খুলনায় স্কয়ার ডায়াগনস্টিক সেন্টারে হামলা, ভাঙচুর",
   "প্রাইভেটে এইচএসসি পরীক্ষা দিতে চাইলে মানতে হবে যেসব শর্ত",
   "ম্যানসিটি ছাড়ার কথা ভাবছেন চেরকি",
@@ -11329,7 +11325,8 @@
   "হামের উপসর্গে ২৪ ঘণ্টায় ২ জনের মৃত্যু",
   "১০১ বার পেছাল রিজার্ভ চুরির তদন্ত প্রতিবেদন দাখিল",
   "রাজশাহীতে ছাত্রদল কর্মীকে কোপানোর ঘটনায় দুজনকে মারধর করে পুলিশে সোপর্দ",
-  "সীমান্তঘেঁষা এক বিদ্যালয়ে কীভাবে জড়িয়ে গেল নজরুলের নাম"
+  "সীমান্তঘেঁষা এক বিদ্যালয়ে কীভাবে জড়িয়ে গেল নজরুলের নাম",
+  "রাষ্ট্রের সঙ্গে রাষ্ট্রের সম্পর্কের ভিত্তি কী হওয়া উচিত—ব্যক্তি, নাকি জাতীয় স্বার্থ ও সার্বভৌমত্ব?"
  ],
  "seeded": [
   "banglanews24",
