@@ -1,20 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71332",
-  "https://dailysangram.com/bangladesh/country-news/HJYaQZTYeMIzUV5I/",
-  "https://www.mzamin.com/article/71334",
-  "https://www.mzamin.com/article/71335",
-  "https://dailysangram.com/bangladesh/education-campus/4PhdfWioNlsCxvM2/",
-  "https://dailysangram.com/bangladesh/accidents/AKLaKhx1C8kqGSP0/",
-  "https://dailysangram.com/bangladesh/crime/AiXIGwniJTZUYJYi/",
-  "https://dailysangram.com/bangladesh/country-news/PV6h05Y98PMxcBm1/",
-  "https://dailysangram.com/bangladesh/national/EyrfOjdxhgcbVqPd/",
-  "https://dailysangram.com/international/uhS2ZDxRmMYH3B1E/",
-  "https://www.mzamin.com/article/71337",
-  "https://www.mzamin.com/article/71336",
-  "https://www.mzamin.com/article/71338",
-  "https://dailysangram.com/bangladesh/national/02KlDgd96jVZgf9c/",
-  "https://www.mzamin.com/article/71339",
   "https://www.mzamin.com/article/71340",
   "https://dailysangram.com/bangladesh/country-news/zTNYIdVsLu9UbvRJ/",
   "https://dailysangram.com/bangladesh/country-news/VQsiKCddx3m9ZJN0/",
@@ -4999,17 +4984,24 @@
   "https://www.jagonews24.com/country/news/1195536",
   "https://www.jagonews24.com/sports/cricket/1195534",
   "https://www.jagonews24.com/entertainment/news/1195533",
-  "https://www.jagonews24.com/national/news/1195532"
+  "https://www.jagonews24.com/national/news/1195532",
+  "https://dailysangram.com/bangladesh/country-news/YN46Ksz3ZOYM/",
+  "https://www.prothomalo.com/business/bank/9139kz9sy7",
+  "https://www.dhakapost.com/country/509141",
+  "https://www.dhakapost.com/national/509139",
+  "https://www.jagonews24.com/national/news/1195539",
+  "https://www.mzamin.com/article/75409",
+  "https://www.jagonews24.com/politics/news/1195538",
+  "https://www.dhakapost.com/national/509140",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mWFBHRFlDSHphbzJEanFZUVBEVFUzdGhHTkk4dUhSdkttaWlYeU1ONHJMaHVCcURUVFMySWEweG9ueDg5ekdJemVzc2JJTWI1Y19RUlIwbl9EQksz",
+  "https://www.dhakapost.com/national/509138",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMUp2dzQwWnk0dGFWZV90WWtWcnlnWFNVRnR4MmpON1pvX2NzR1N6cjNBbVJac1F5SzdKeGpIeFBmUXpvTi1XcGxXWElkdEVKelJ6bDFzS3ZrT3lkZk9LM2w4VDFpNkh6UGhENk1UTzk4a1VucExoU1JpMmNwaVhDMFBFZnlCaXhNVHpMNUxLVXpMSTA",
+  "https://news.google.com/rss/articles/CBMi6ARBVV95cUxNSWtrTG5TLUNIVFlHaVI0bDQ5YXgwVTJCZ191NmN2c180WnVETGV3S3Npd0NHN1hfWEZ3S25FTnE0WGZuckIxVkNCdEhjQkNkMWxkZlIxWVhuSk5DU2E4UDM4RElXc05JNW42MFNKaUJSRVBrc1ZPZmJzalJPV2pHcGtmOThEM2IyUnBCTFBGQVc4cDRaWHZVaXRsS2V2RVU0aXlrV2lKdTlpWTFVUWJDa1B0dTNrdUxNbXoybFY3VzlRVTJIeWU3WG5FMTd1cnlhS05jUFVPalZpNjgxTVJvLVdjeHhRczFtUkNGbkl1aEZRX2dKZ1dHSXpmVncwR2RyejdDeUg1bE4wZTRWZFJPWHhlYllfbUpBbTgydHRQTV8xMmhCX0llOTJTVHNoWXZqNGJZOE02eldVdGFRX3A2REhVeHhGVk1qZWhIa20yR0FERm0ySXRlS3ZrbzVHNkJnYzVMQ24tMUU0TTZ4VkJ6MDhHUWZoV3Q0cks1c1cxZldPcHRoUkFDeGZWLTBvcmtOSVhJMHFuTi1OMDJzNkN2ODNFaDNSRnl1QjlJWno0LVItTXJGM1I4a012bnk4eEdKdzY4R0NGM1lWT3dkSWFYQVVmdEVqNGs4ZU5KSThCdGdzWXZMRzVFWVFmYzFyUnZXcHdNejJpeGdvbHlQS1B5bTJhN20ybXpKOW1RSzV3c1Zaa2h0TFd2bnJOc09mVF9pUVYwc1J5WHZGWkh6bjRSeXZ5Q1NubUtzZnJjbmZGWG1sblhOZFRfbFRxMmw2bDJtbHdNbWRZZlpIV2tCcEYwWlZRZWFpdE5F",
+  "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1VkZyMzhKei05VFQ2djdXT0Z0OTA2YWlVX0VYa2NZajRzWE1HdElZYVlaVUoydDJnLTdZZC1MS3VOeWlXQTRfWnYyb04xNlE",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rdFVmUmxjbjdKZ1ZvZHIxTVJwZVdWakp5bWtMQjZIV0h3MGtkVFBaYloyTXFhc3k0bXVKR3Mxb3RwRlhmT2lsQ00xRmhsWElKZEpWeUNaU1NnVUh4SXp6bXFOcHZCd0dkeG9TM1hR",
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IMzFaSE1rSmRadG5SSDZ3Sm5RM0dqSVhLLXBMc1NRT0l1RWFiM2M1RFlyMVkySkhPbGcwb1k0LVhlWjdybjQtN3RkQW43aFBWTkZF"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72984",
-   "time": "2026-12-23T08:00:48.495348+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72983",
-   "time": "2026-12-23T08:00:59.089419+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72985",
    "time": "2026-12-23T08:10:43.467405+00:00"
@@ -10943,13 +10935,29 @@
    "url": "https://www.dhakapost.com/education/509137",
    "source": "dhakapost",
    "time": "2026-12-30T07:51:01.518523+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/YN46Ksz3ZOYM/",
+   "source": "dailysangram",
+   "time": "2026-12-30T08:01:08.771134+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/bank/9139kz9sy7",
+   "source": "prothomalo",
+   "time": "2026-12-30T08:01:18.617078+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509141",
+   "source": "dhakapost",
+   "time": "2026-12-30T08:01:29.567087+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509139",
+   "source": "dhakapost",
+   "time": "2026-12-30T08:01:40.815778+00:00"
   }
  ],
  "titles": [
-  "জাহাজভাঙায় সাত বছরে রেকর্ড মৃত্যু, গ্রিন ইয়ার্ডেও অনিরাপদ শ্রমিকরা",
-  "অবশেষে শান্ত বেনাপোল স্থলবন্দর, কার্যক্রম স্বাভাবিক",
-  "প্রত্যর্পণ চুক্তির বা‌ইরে হা‌সিনাকে ফেরত নেবে না বাংলাদেশ : হুমায়ুন ক‌বির",
-  "থার্টি ফার্স্ট নাইটে পতেঙ্গা-পারকি সৈকতে অবস্থান নিষিদ্ধ, বন্ধ থাকবে বার",
   "বরিশালে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাদের বাড়িতে ভাঙচুর-লুটপাট",
   "ঢাকা দক্ষিণ সিটি কর্পোরেশনে নিয়োগ বিজ্ঞপ্তি, নেবে ১,৮১০ জন",
   "বেনাপোলে যাত্রী পারাপার বন্ধ থাকায় লম্বা লাইন, আমদানি–রপ্তানি বাণিজ্য শুরু",
@@ -11245,7 +11253,11 @@
   "একঝলক (৩০ ডিসেম্বর ২০২৬)",
   "এক কোটির বেশি শিক্ষার্থী পাচ্ছেন উপবৃত্তি, কার্যক্রম উদ্বোধন করলেন প্রধানমন্ত্রী",
   "যশোরে আহতদের দেখতে ডা. শফিকুর রহমান",
-  "ভর্তি ও সেশন ফির নামে বাড়তি টাকা নিলে স্কুলের এমপিও বাতিল"
+  "ভর্তি ও সেশন ফির নামে বাড়তি টাকা নিলে স্কুলের এমপিও বাতিল",
+  "বাংলাদেশি কৃষক মোমিনকে হত্যার পর লাশ নিয়ে গেল বিএসএফ",
+  "আজকের বিনিময় হার",
+  "গোপালগঞ্জে নিয়ন্ত্রণ হারিয়ে গাছে সঙ্গে সেনাবাহিনীর গাড়ির ধাক্কা, আহত ৫",
+  "প্রেমের টানে স্কুল থেকে পালালো ৫ম শ্রেণির ২ শিক্ষার্থী, ২২ দিন পর উদ্ধার"
  ],
  "seeded": [
   "banglanews24",
