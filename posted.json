@@ -1,26 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71619",
-  "https://www.mzamin.com/article/71407",
-  "https://www.mzamin.com/article/71402",
-  "https://www.mzamin.com/article/71398",
-  "https://www.mzamin.com/article/71397",
-  "https://www.mzamin.com/article/71393",
-  "https://www.mzamin.com/article/71392",
-  "https://www.mzamin.com/article/71652",
-  "https://www.mzamin.com/article/71401",
-  "https://www.mzamin.com/article/71400",
-  "https://www.mzamin.com/article/71655",
-  "https://www.mzamin.com/article/71656",
-  "https://dailysangram.com/international/y5veoKy91M7D/",
-  "https://www.mzamin.com/article/71657",
-  "https://www.mzamin.com/article/71658",
-  "https://www.mzamin.com/article/71659",
-  "https://www.mzamin.com/article/71660",
-  "https://www.mzamin.com/article/71662",
-  "https://www.mzamin.com/article/71661",
-  "https://www.mzamin.com/article/71663",
-  "https://dailysangram.com/bangladesh/country-news/qbaL0tph2aFe/",
   "https://www.mzamin.com/article/71664",
   "https://dailysangram.com/bangladesh/immigrants/Qa0XBfjb6435/",
   "https://dailysangram.com/bangladesh/country-news/LvXfw390UvG6/",
@@ -4999,7 +4978,28 @@
   "https://www.jagonews24.com/law-courts/news/1195578",
   "https://www.dhakapost.com/national/509163",
   "https://www.prothomalo.com/business/bank/0e8drfv61n",
-  "https://www.jagonews24.com/national/news/1195577"
+  "https://www.jagonews24.com/national/news/1195577",
+  "https://www.dhakapost.com/economy/509165",
+  "https://www.dhakapost.com/economy/509164",
+  "https://www.prothomalo.com/world/middle-east/1amor4j1un",
+  "https://www.dhakapost.com/national/509162",
+  "https://www.dhakapost.com/religion/509160",
+  "https://www.dhakapost.com/national/509158",
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHWno1TjJSLUNiLW9NSkhHLXdWX0tXMWV5TkpWQUVDSi1RZ3I0dERESVI2SDdlVXJGTVpCaDVjcWUxTnZFUm5QakxySlFMb3QzT0stQnBZOEl6WmZnRlE",
+  "https://bangla.bdnews24.com/bangladesh/ptuo0hj5i6",
+  "https://www.dhakapost.com/national/509157",
+  "https://www.dhakapost.com/sports/509156",
+  "https://www.jagonews24.com/international/news/1195582",
+  "https://www.jagonews24.com/education/news/1195581",
+  "https://www.jagonews24.com/economy/news/1195580",
+  "https://www.mzamin.com/article/75416",
+  "https://www.dhakapost.com/video/509161",
+  "https://www.jagonews24.com/international/news/1195576",
+  "https://www.jagonews24.com/country/news/1195574",
+  "https://www.dhakapost.com/country/509159",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0s0UUpMb1NQc0lfMkMwTUNtNlVDTnMwR3BGLVNsaXVkUUdvNVk4UWxGc1gzeHBXbzFqQ1IzQjZsTFN1c1pKYWswOVp5bmR1RkNkNG1fc0FzZVZSQVVHckNQSHREcjROWlpVcXdmQ0htSDVMVFhkekEzdl9RRFRCclVpVEpVY1loT3VlXw",
+  "https://www.jagonews24.com/probash/news/1195572",
+  "https://www.jagonews24.com/country/news/1195571"
  ],
  "posts": [
   {
@@ -10969,18 +10969,54 @@
    "url": "https://www.prothomalo.com/bangladesh/district/3eo3r5c4jo",
    "source": "prothomalo",
    "time": "2026-12-30T09:10:50.985323+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/economy/509165",
+   "source": "dhakapost",
+   "time": "2026-12-30T09:30:55.443084+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/economy/509164",
+   "source": "dhakapost",
+   "time": "2026-12-30T09:31:04.920644+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/middle-east/1amor4j1un",
+   "source": "prothomalo",
+   "time": "2026-12-30T09:31:33.323025+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509162",
+   "source": "dhakapost",
+   "time": "2026-12-30T09:31:41.977903+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/religion/509160",
+   "source": "dhakapost",
+   "time": "2026-12-30T09:31:54.824169+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509158",
+   "source": "dhakapost",
+   "time": "2026-12-30T09:33:04.347944+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/bangladesh/ptuo0hj5i6",
+   "source": "bdnews24",
+   "time": "2026-12-30T09:33:18.520461+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509157",
+   "source": "dhakapost",
+   "time": "2026-12-30T09:33:31.736042+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509156",
+   "source": "dhakapost",
+   "time": "2026-12-30T09:33:42.233757+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনাকে নিয়ে ভারত এতো বড় জুয়া কেন খেলতে গেল?",
-  "মোবাইল ফোন তল্লাশি, আওয়ামী লীগের সময়ের সঙ্গে বর্তমান পরিস্থিতি এক নয়",
-  "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে বিটিভিতে বিশেষ আয়োজন",
-  "চাকরিচ্যুত টেলিযোগাযোগ কর্মকর্তাকে পেট্রাপোলে দেখা গেল কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতা–কর্মীদের সঙ্গে",
-  "বিশ্বে কোরীয় খাবারের জয়জয়কার, অথচ কদর হারাচ্ছে দক্ষিণ কোরিয়াতেই",
-  "মেয়েকে নিয়ে যাচ্ছিলেন বিদ্যালয়ে, সাঁকো পার হতে গিয়ে নদে পড়ে মায়ের মৃত্যু",
-  "ইবি শিক্ষিকা রুনা হত্যা মামলার আসামি শিক্ষার্থীদের হাতে আটক",
-  "সার্বভৌম রাষ্ট্রে নিরাপত্তা শুধু সীমান্ত \nসুরক্ষার মধ্যে সীমাবদ্ধ নয়: স্বরাষ্ট্রমন্ত্রী",
-  "হৃদয়বিদারক দৃশ্য, ধ্বংসস্তূপের পাশে ধুলোয় পড়ে আছে বিজয় মেডেল ও ট্রফি",
   "‘ওর আম্মা ডাকে মধু ছিল, সেই ডাক আর শুনতে পাব না’",
   "কুষ্টিয়া কারাগারে বিশৃঙ্খলার চেষ্টার পর বন্দীদের সঙ্গে সাক্ষাৎ বন্ধ",
   "দর্শককে ব্যাট দিয়ে আঘাত করে জরিমানা গুনতে হলো মার্করামকে",
@@ -11271,7 +11307,16 @@
   "শাটডাউনে ২য় দিনেও মাদারীপুরে বন্ধ দূরপাল্লার বাস, ভোগান্তিতে যাত্রীরা",
   "যে হাঁস কখনো সাইবেরিয়া দেখেনি",
   "লেখক মুহাম্মদ লুৎফুল হক মারা গেছেন",
-  "পটুয়াখালীতে পূর্ববিরোধের জেরে হামলায় একজন নিহত"
+  "পটুয়াখালীতে পূর্ববিরোধের জেরে হামলায় একজন নিহত",
+  "২৪৯ কোটি টাকায় চিনি, তেল ও ডাল কিনবে সরকার",
+  "কালীগঙ্গা ও মেঘনায় দ্বিতীয় সেতু নির্মাণে নীতিগত অনুমোদন",
+  "সরকারি বাসভবন ছাড়তে রাজি নন নেতানিয়াহু, হোটেলে থাকতে হচ্ছে ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকটকে",
+  "খাদ্য অধিদপ্তরের জন্য ৪ কোটি ২০ লাখ পাটের বস্তা কিনবে সরকার",
+  "দৈনন্দিন জীবন সুন্দর করবে যে ৫ আমলের অভ্যাস",
+  "প্রতিমন্ত্রী হুমায়ুন কবিরের সঙ্গে বিমসটেকের মহাসচিবের বিদায়ী সাক্ষাৎ",
+  "রাষ্ট্রদ্রোহের অভিযোগে অবসরপ্রাপ্ত সেনা কর্মকর্তা গ্রেপ্তার",
+  "৭০ হাজার টন ইউরিয়া সার কিনবে সরকার",
+  "সমর্থকদের কাছে ক্ষমা চাইলেন চেলসির ডিফেন্ডার ফোফানা"
  ],
  "seeded": [
   "banglanews24",
