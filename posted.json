@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70627",
-  "https://www.mzamin.com/article/70628",
   "https://www.mzamin.com/article/70629",
   "https://dailysangram.com/bangladesh/ed9JiGrw7U0n/",
   "https://dailysangram.com/bangladesh/national/0ZMrF2FwI9U3/",
@@ -4999,7 +4997,9 @@
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ZmVsM1hWbmhmeHIzTVJXUnRSTFJXU1hIeEI2VXZ5WTd6NUpqUUhlTnZ6RkRWWlRGSVNOcXRNUTR3VGpRUVd5TzRlNVNOT1pINVhycnJaWW11MVk",
   "https://bangla.bdnews24.com/business/nbx59qlhyd",
   "https://www.jagonews24.com/country/news/1195393",
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sS29qMzE2S3p5ZllBLWJRMzV4SUM0SXJIQTFlRVcwdnlEYU5JcWk0MFFoZjNYSnhTRUtiWlFhQzdEOHhNUWh4bEUwZGNpTkFvMEdjbDdPa2l5VHdT"
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sS29qMzE2S3p5ZllBLWJRMzV4SUM0SXJIQTFlRVcwdnlEYU5JcWk0MFFoZjNYSnhTRUtiWlFhQzdEOHhNUWh4bEUwZGNpTkFvMEdjbDdPa2l5VHdT",
+  "https://www.dhakapost.com/country/509055",
+  "https://www.jagonews24.com/law-courts/news/1195396"
  ],
  "posts": [
   {
@@ -10341,10 +10341,14 @@
    "url": "https://bangla.bdnews24.com/business/nbx59qlhyd",
    "source": "bdnews24",
    "time": "2026-12-30T00:40:44.409820+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509055",
+   "source": "dhakapost",
+   "time": "2026-12-30T00:50:42.544352+00:00"
   }
  ],
  "titles": [
-  "নববর্ষে দুবাইয়ে ৩ দিন ড্রোন ওড়ানো নিষিদ্ধ",
   "বর্ষবরণে দুবাইয়ে মেট্রো চলবে টানা ৪৪ ঘণ্টা",
   "সড়কে যৌথ বাহিনীর টহল, নড়াইলে পরিস্থিতি স্বাভাবিক",
   "শীতে লাল শাক কেন খাবেন, কীভাবে খাবেন",
@@ -10643,7 +10647,8 @@
   "দুবাইয়ে বিজয় উৎসব ও আনন্দ ভ্রমণ, খালেদা জিয়ার জন্য বিশেষ দোয়া",
   "নীলফামারীতে তিন মাদক কারবারির ৫ মাসের কারাদণ্ড",
   "৬৬ দিন পর পদ ফিরে পেলেন ঢাকা কলেজ ছাত্রদলের ৩ নেতা",
-  "খেলাপি ঋণ কম হলে দেড় কোটির গাড়ি কিনতে পারবেন ব্যাংকের এমডি-চেয়ারম্যান"
+  "খেলাপি ঋণ কম হলে দেড় কোটির গাড়ি কিনতে পারবেন ব্যাংকের এমডি-চেয়ারম্যান",
+  "ঠাকুরগাঁওয়ে বিনামূল্যে চক্ষু শিবির, ৪৯ জনের ছানি অস্ত্রোপচার"
  ],
  "seeded": [
   "banglanews24",
