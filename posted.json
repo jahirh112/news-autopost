@@ -1,22 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71268",
-  "https://www.mzamin.com/article/71013",
-  "https://www.mzamin.com/article/71273",
-  "https://www.mzamin.com/article/71247",
-  "https://www.mzamin.com/article/71245",
-  "https://www.mzamin.com/article/71012",
-  "https://www.mzamin.com/article/71265",
-  "https://www.mzamin.com/article/71263",
-  "https://www.mzamin.com/article/71262",
-  "https://www.mzamin.com/article/71261",
-  "https://www.mzamin.com/article/71260",
-  "https://www.mzamin.com/article/71259",
-  "https://www.mzamin.com/article/71258",
-  "https://www.mzamin.com/article/71257",
-  "https://www.mzamin.com/article/71050",
-  "https://www.mzamin.com/article/71267",
-  "https://www.mzamin.com/article/71266",
   "https://www.mzamin.com/article/71011",
   "https://www.mzamin.com/article/71264",
   "https://www.mzamin.com/article/71049",
@@ -4999,17 +4982,26 @@
   "https://www.jagonews24.com/country/news/1195496",
   "https://www.dhakapost.com/entertainment/509120",
   "https://www.jagonews24.com/economy/news/1195495",
-  "https://www.jagonews24.com/national/news/1195494"
+  "https://www.jagonews24.com/national/news/1195494",
+  "https://www.dhakapost.com/lifestyle/509124",
+  "https://www.prothomalo.com/world/usa/e9ps1bueyz",
+  "https://www.dhakapost.com/sports/509123",
+  "https://trust.prothomalo.com/activities/relief-fund/jamzi7fiys",
+  "https://www.dhakapost.com/national/509122",
+  "https://www.dhakapost.com/sports/509121",
+  "https://www.dhakapost.com/lifestyle/509117",
+  "https://www.jagonews24.com/national/news/1195500",
+  "https://www.dhakapost.com/country/509125",
+  "https://www.prothomalo.com/video/uqdktp71x0",
+  "https://www.jagonews24.com/probash/news/1195499",
+  "https://www.jagonews24.com/entertainment/news/1195498",
+  "https://www.jagonews24.com/country/news/1195490",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWVJa2p2T0Joc2JnaXlJWi1kdi11TnpDajlWODd0bjN3T0F6dHJSQ1RJb2ZNTFdRWDFWeU44bmxmSk91X1RrbHFzOFQwWmw3R0hub2JfT2Z6S1VmZVZaQVNVOVc0UWgzRmE3R1BqclZ1V0VjaFBqSmVhTzRJS1lPb0g1U1FIaUFkdnJXajc1a0pkTG12SUE",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE03bkt0dzZQbXVISnM2OVRqYTdacFlteWJrNzZPcHpzUVlWZlF4QU9vcWYwSTVhLTR4R1dNOU0wZ1ZmcDlVR2xkUERwdm9yRHFPbE5uaFU4eFFudmJQR2JBbDZnbjlNZ1hDaC1SSDB3",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QR2owOUpCUHFWMXhTTEhHa29xQUl2RVZ3NEp0UXhNRHhYTkVoSUpvRWx6V3JLQUI0R2F4ZHV4ZDB5dkloSTRkbVZfQWM0VXpMZlFuUUNHSU9TT1JsT3lMb3FyWmppYWZNb0VHeVBhS1E",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQUZJaUVONHIwRGVQSUFodWFVVUxiNDNwXzB2cDJkX3U1VmJpVVZTOWM3VFBtUGZrZG5rRzJRbjZYWGFEMUJSMGRSd1NFZE9fYXh4X1E0empwLUFWS0x0SXJpZDJncHdJT3VYLWJhVkRhdFFqVlItYjk3dnlSSG0tVlp3WnM"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72969",
-   "time": "2026-12-23T06:30:52.461244+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72971",
-   "time": "2026-12-23T06:40:58.085027+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72975",
    "time": "2026-12-23T06:50:33.797377+00:00"
@@ -10848,16 +10840,44 @@
    "url": "https://www.prothomalo.com/world/europe/zplt7gyym8",
    "source": "prothomalo",
    "time": "2026-12-30T06:20:53.497531+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/lifestyle/509124",
+   "source": "dhakapost",
+   "time": "2026-12-30T06:40:50.174287+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/usa/e9ps1bueyz",
+   "source": "prothomalo",
+   "time": "2026-12-30T06:40:59.492606+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509123",
+   "source": "dhakapost",
+   "time": "2026-12-30T06:41:08.628445+00:00"
+  },
+  {
+   "url": "https://trust.prothomalo.com/activities/relief-fund/jamzi7fiys",
+   "source": "prothomalo",
+   "time": "2026-12-30T06:41:17.734813+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509122",
+   "source": "dhakapost",
+   "time": "2026-12-30T06:41:26.848029+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509121",
+   "source": "dhakapost",
+   "time": "2026-12-30T06:41:36.360027+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/lifestyle/509117",
+   "source": "dhakapost",
+   "time": "2026-12-30T06:41:46.241190+00:00"
   }
  ],
  "titles": [
-  "চট্টগ্রামে বাসে যাত্রীর সিটের নিচে মিলল ১ হাজার ৮২৫ ইয়াবা, আটক ১",
-  "মসজিদুল হারাম ও নববীতে রমজানে ইফতার করাতে আগ্রহীদের জন্য সুখবর",
-  "দুই বিভাগে গুঁড়ি গুঁড়ি বৃষ্টির আভাস",
-  "কিউবায় মার্কিন হামলার প্রতিবাদে বিশ্বজুড়ে বিক্ষোভ, জরুরি বৈঠক ডেকেছে জাতিসংঘ",
-  "ওয়ালটনে নিয়োগ, আবেদন করা যাবে ১০ জানুয়ারি পর্যন্ত",
-  "মাত্র ২ দিন বাকি, রিটার্ন না দিলে গুনতে হবে অন্তত ৩ হাজার টাকা",
-  "দুই দফা রিমান্ড শেষে কাশিমপুর মহিলা কারাগারে মাহিয়া মাহি",
   "চরাঞ্চলে স্বাস্থ্যসেবা দিতে সিটি ব্যাংক- ফ্রেন্ডশিপ চুক্তি",
   "সুইমিং পুলে আয়েশি ভঙ্গিতে মেসি, ‘গ্রেটেস্ট’ রোনালদোকেই কি কিছু বললেন?",
   "হামলায় বিএনপির প্রার্থী নিহতের ঘটনায় রাজবাড়ীর এক ইউপি চেয়ারম্যান পদে নির্বাচন স্থগিত",
@@ -11150,7 +11170,14 @@
   "আজ যেসব এলাকায় ১২ ঘণ্টা সম্পূর্ণ বন্ধ থাকবে গ্যাস সরবরাহ",
   "বাংলার বিস্তৃত প্রান্তরে সরিষা ফুলের সমৃদ্ধি-শোভা",
   "যশোরে এসআই বাবলা দাস হত্যার ঘটনায় আটক ২",
-  "ডাউনিং স্ট্রিটে কি বিড়াল কুকুরের বনিবনা হবে"
+  "ডাউনিং স্ট্রিটে কি বিড়াল কুকুরের বনিবনা হবে",
+  "প্রতিদিন সকালে অনবরত হাঁচি? জেনে নিন কারণ ও সমাধান",
+  "নিজ দেশেই চাপে প্রেসিডেন্ট ট্রাম্প",
+  "বড় পরিসরে এইচপির দল ঘোষণা করতে যাচ্ছে বিসিবি",
+  "কম্বল পেয়ে শহীদজায়া বললেন, ‘অ্যালা শান্তিত ঘুমাবা পারিমো’",
+  "রিয়াদে হুথি‌দের হামলায় এক বাংলাদেশি আহত, তীব্র নিন্দা ঢাকার",
+  "বৃষ্টির পেটে বক্সিং ডে টেস্ট, হলো না রোমাঞ্চকর সমাপ্তি",
+  "যে কারণে নারীর শরীরে ক্লান্তি দেখা দিতে পারে"
  ],
  "seeded": [
   "banglanews24",
