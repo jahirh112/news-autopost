@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72773",
   "https://www.mzamin.com/article/72772",
   "https://www.mzamin.com/article/72774",
   "https://www.mzamin.com/article/72776",
@@ -4999,49 +4998,10 @@
   "https://www.mzamin.com/article/75453",
   "https://www.mzamin.com/article/75682",
   "https://www.mzamin.com/article/75680",
-  "https://www.mzamin.com/article/75679"
+  "https://www.mzamin.com/article/75679",
+  "https://www.prothomalo.com/bangladesh/district/wdab5tku8z"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73106",
-   "time": "2026-12-23T18:01:21.833762+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73057",
-   "time": "2026-12-23T18:01:41.577350+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73056",
-   "time": "2026-12-23T18:01:55.730460+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73102",
-   "time": "2026-12-23T18:02:06.493038+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73054",
-   "time": "2026-12-23T18:02:17.774378+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73099",
-   "time": "2026-12-23T18:02:29.085047+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73098",
-   "time": "2026-12-23T18:03:39.407232+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73097",
-   "time": "2026-12-23T18:03:49.981020+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73096",
-   "time": "2026-12-23T18:04:00.780039+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73094",
-   "time": "2026-12-23T18:10:42.863143+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73091",
    "time": "2026-12-23T18:11:56.249265+00:00"
@@ -11273,10 +11233,14 @@
    "url": "https://www.prothomalo.com/video/bangladesh/wp8i3yqhm5",
    "source": "prothomalo",
    "time": "2026-12-30T18:01:07.580127+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/wdab5tku8z",
+   "source": "prothomalo",
+   "time": "2026-12-30T18:11:06.083437+00:00"
   }
  ],
  "titles": [
-  "দুলাভাই বাংলাদেশি, আত্মীয়দের কাছেই জনপ্রিয়তার খবর পেলেন পর্দার আবু বকর",
   "‘কিছু বলার নাই, দেশে বিচার নাই’—রিমান্ড আদেশ শেষে মাশরাফি",
   "আকবর বিশ্বকাপ জেতানো অধিনায়ক, তবু জাতীয় দলের দরজা খুলছে না কেন",
   "কুইজ বিজয়ীরা পেলেন ঢাকা–ইস্তাম্বুল–ঢাকা এয়ার টিকিটসহ নানা পুরস্কার",
@@ -11575,7 +11539,8 @@
   "নাগরিকদের সতর্ক ক‌রে যে বার্তা দিলো যুক্তরাজ্য",
   "দেশপ্রেমই ছিল খালেদা জিয়ার মূল শক্তি : বিশেষ সাক্ষাৎকারে রাষ্ট্রপতি",
   "গণতন্ত্রের লড়াইয়ে খালেদা জিয়া নোবেল পাওয়ার যোগ্য ছিলেন",
-  "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি"
+  "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি",
+  "কেন এই নাটক করতে দেওয়া হলো, ভারত সরকারকে জবাব দিতে হবে: প্রতিমন্ত্রী শামা ওবায়েদ"
  ],
  "seeded": [
   "banglanews24",
