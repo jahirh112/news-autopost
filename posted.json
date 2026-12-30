@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72843",
-  "https://www.mzamin.com/article/72846",
-  "https://www.mzamin.com/article/72845",
-  "https://www.mzamin.com/article/72844",
-  "https://www.mzamin.com/article/72883",
-  "https://www.mzamin.com/article/72929",
-  "https://dailysangram.com/bangladesh/national/A0UvS1nKC6FC6nKu/",
-  "https://dailysangram.com/bangladesh/country-news/0UL002YQq2fhyUIo/",
   "https://dailysangram.com/bangladesh/capital/10E96ImmMh8F2aIX/",
   "https://dailysangram.com/bangladesh/capital/DozOzWd8kSR6WrG8/",
   "https://dailysangram.com/economy/markets/n6HItPpZ5XB18fOq/",
@@ -4999,7 +4991,15 @@
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoUXJ1QktRaWJGdUpLVjBhR3U1Umk2bUF6Zi1FSkRnNTZjMFc5TG1IcXpPZy1OZElvUENxRDJaTXpNb1BFeS1yVUs0ZmQ2b2VlaWxv",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE10M2Y0ajA4dC1rcWJXRWdjc2dsSkNkU3V5dkRSekx4a3QtVHZmQ2NVN2xZdFpQbzAxYk5UcGNiOS1xWmZNSktuRVNORmowZHY1cDRaek83a0ZIVUcyMHljSXZtSmlSR2lmZFJscUhwcDlVZ1U",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GT2lPWk9UcGdfVWhyVlJ1Nl8zY2N6RHM1c1U4VDRlN1FrWC1mcXV1bTMxZnIxaHBXS1p1R0k1VmdYM0xWVjZBbC1GWmtYN3JfaERZ",
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GbVBITUllOHVTcWdZb3hpaVh3TnZadjNUckVKRXRSdmVyR2RrX256cXhndjRmWk8wV29nNzNteXpnUjA0M0ZicDVIb2RZR1JZanB2aVFjdVJKNUNFNXNSYlZzcERIckphaGw3RzQ1cVZKbjQ"
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GbVBITUllOHVTcWdZb3hpaVh3TnZadjNUckVKRXRSdmVyR2RrX256cXhndjRmWk8wV29nNzNteXpnUjA0M0ZicDVIb2RZR1JZanB2aVFjdVJKNUNFNXNSYlZzcERIckphaGw3RzQ1cVZKbjQ",
+  "https://www.dhakapost.com/probash/509302",
+  "https://dailysangram.com/economy/fkt3MEFizhDzMxCv/",
+  "https://dailysangram.com/economy/banking-insurance/x5nV9LFu1i0oiZAx/",
+  "https://www.jagonews24.com/national/news/1195783",
+  "https://www.jagonews24.com/national/news/1195782",
+  "https://www.mzamin.com/article/72817",
+  "https://www.mzamin.com/article/72816",
+  "https://www.mzamin.com/article/72814"
  ],
  "posts": [
   {
@@ -11216,12 +11216,24 @@
    "url": "https://www.dhakapost.com/country/509301",
    "source": "dhakapost",
    "time": "2026-12-30T20:31:00.824419+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509302",
+   "source": "dhakapost",
+   "time": "2026-12-30T20:50:45.202230+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/fkt3MEFizhDzMxCv/",
+   "source": "dailysangram",
+   "time": "2026-12-30T20:50:57.024378+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/economy/banking-insurance/x5nV9LFu1i0oiZAx/",
+   "source": "dailysangram",
+   "time": "2026-12-30T20:51:07.089524+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনার স্বেচ্ছায় ফেরার প্রক্রিয়াকে যৌক্তিক মনে করে ভারত",
-  "ভোলায় কার্যক্রম নিষিদ্ধ আ. লীগের কার্যালয়ে টানানো হল এনসিপির ব্যানার",
-  "পোশাকশ্রমিকের ন্যূনতম মজুরি বাড়ল ৪ হাজার ৫০০ টাকা, প্রজ্ঞাপন জারি",
   "আওয়ামী লীগের যাত্রাবাড়ীর এক নেতাকে পুলিশে দিল জগন্নাথ বিশ্ববিদ্যালয় ছাত্রদল",
   "দুর্যোগে গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী: গবেষণা",
   "প্রতিবন্ধকতা সরিয়ে চার জেলায় সড়ক যোগাযোগ সচল করেছে বিজিবি",
@@ -11518,7 +11530,10 @@
   "পাচার করা অর্থ ফেরাতে টাস্কফোর্স গঠন করতে চায় দুদক",
   "রাজনৈতিক কর্মকাণ্ড ও সামাজিক যোগাযোগমাধ্যম ব্যবহার নিয়ে কর্মকর্তা-কর্মচারীদের সতর্ক করল নিবন্ধন অধিদপ্তর",
   "ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২, ঘটনার শুরু যেভাবে",
-  "ভৈরব স্টেশনে ট্রেনে কাটা পড়ে নারীর মৃত্যু"
+  "ভৈরব স্টেশনে ট্রেনে কাটা পড়ে নারীর মৃত্যু",
+  "মালদ্বীপে খালেদা জিয়ার স্মরণে বিএনপির স্মরণসভা ও দোয়া মাহফিল",
+  "৩১ ডিসেম্বরের মধ্যে রিটার্ন না দিলে অন্তত ৩ হাজার টাকা জরিমানা",
+  "সব ব্যাংকের সম্পদ মান পর্যালোচনা করা হবে: গভর্নর"
  ],
  "seeded": [
   "banglanews24",
