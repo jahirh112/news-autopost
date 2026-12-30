@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/TOT1wD9aaudWc7yy/",
-  "https://www.mzamin.com/article/71706",
   "https://dailysangram.com/bangladesh/country-news/suczcsJ2uvR0WHwZ/",
   "https://dailysangram.com/bangladesh/politics/Z0df2fRAbEuWz2QF/",
   "https://www.mzamin.com/article/71708",
@@ -4999,7 +4997,9 @@
   "https://www.jagonews24.com/education/news/1195610",
   "https://news.google.com/rss/articles/CBMijgRBVV95cUxNWXBoZ1NjSEEyblFtOXZ4Rl9qblRoVUpWRmdmb0NqZ283QWlzSk1NSmdsQ2RQajNMSTYtQ21PV0JVNGpoeGM1U05XQldqblR5RFh3b3VFWFp4eTB0Tnd2aDR6TURPRVpySHMwSXVmZExZSm9wRHUzLW5DS0NGZnlmN3E3dEkwemdub3FjMXJ4ampoOS00T3c5YzduOTJvN2lNT3l4WnlvVk1VRFNCZVFyRzFwekFjZzZQSFJYdjNTNFRIYmlpcDFMd1FOYzFuV1JVT245YUFSazcyZGxkanliN2xoRFFXTG82VXlld2I5a28ydjFtQnpDNmpYUVJXcXFrTVNZeUJSS2VaRkl5a1A0dzNuV3hadFZMNHZvWUcxcmt0RUJYS2lIWERuTzFSYnhwTnJCUFBQaG40SU9TRG1Rc1JVT2lybThFZzl1S3d5cUQ3OVhpNmdWQnV0b2ZGQ3hZbzltRENuLTJ5SGlWZmp6ZDBMT29QelhDUUQyYW9kV1ZJOF9kQVlHS3d2NFlJYktFdFEwMHdXZEp1X3JrY2pSWGZBaUxVY0IyN0dyMUhGbFduZHlBSUFWSWRoR0tENXNIeWJ2U29iZ2pfeEtQY3l3UDB1MmQzdThtWmxoZzVIdm9pUk11NnRFU000M0MyRnloSDhWWW82YVNOT0pVWXM2SEJOb3drQmRVTXdybUhB",
   "https://www.jagonews24.com/country/news/1195609",
-  "https://www.dhakapost.com/entertainment/509179"
+  "https://www.dhakapost.com/entertainment/509179",
+  "https://dailysangram.com/bangladesh/crime/20fFSVQON8NH0jGB/",
+  "https://www.prothomalo.com/lifestyle/aeo7rf7bcj"
  ],
  "posts": [
   {
@@ -10999,11 +10999,19 @@
    "url": "https://www.prothomalo.com/bangladesh/district/wm3g5ow7vl",
    "source": "prothomalo",
    "time": "2026-12-30T10:22:17.284452+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/20fFSVQON8NH0jGB/",
+   "source": "dailysangram",
+   "time": "2026-12-30T10:31:04.845804+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/aeo7rf7bcj",
+   "source": "prothomalo",
+   "time": "2026-12-30T10:31:13.871569+00:00"
   }
  ],
  "titles": [
-  "২০৩৭ সালে জনসংখ্যা হতে পারে ২০ কোটি ৯ লাখ ১০ হাজার: বিবিএস",
-  "কয়েক দিনের অস্থিরতা কাটিয়ে শরীয়তপুর-ঢাকা রুটে ফিরেছে স্বাভাবিকতা",
   "খালেদা জিয়ার স্মরণসভায় প্রধানমন্ত্রী",
   "দেশে প্রায় প্রতি আট পরিবারের একটি ৭ দিনে অন্তত এক বেলা না খেয়ে থাকে",
   "৭ জেলায় সহিংসতায় নিহত ১৪",
@@ -11301,7 +11309,9 @@
   "বিপ্লবী কাস্ত্রোকে হত্যা করতে প্রেমিকা নিয়ে এসেছিলেন বিষ, তারপর কী হয়েছিল",
   "চীনে প্রথমবারের মতো আকাশে উড়ল পাইলটচালিত বৈদ্যুতিক যাত্রীবাহী বিমান",
   "পাচারকৃত সম্পদ উদ্ধারে যৌথ টাস্কফোর্স গঠনের উদ্যোগ দুদকের",
-  "১০ বন্দীর নাম উল্লেখ করে মামলা, জেল সুপার ও ভারপ্রাপ্ত জেলারকে বদলি"
+  "১০ বন্দীর নাম উল্লেখ করে মামলা, জেল সুপার ও ভারপ্রাপ্ত জেলারকে বদলি",
+  "নাটোরে নির্বাচন থেকে সরে যেতে প্রতিদ্বন্দ্বী চেয়ারম্যান প্রার্থীকে পিস্তল ঠেকিয়ে হুমকি বিএনপি-সমর্থিত চেয়ারম্যান প্রার্থীর!",
+  "২০২৭-এর আগে সেরে নিন ২০২৬-এর ‘অডিট’"
  ],
  "seeded": [
   "banglanews24",
