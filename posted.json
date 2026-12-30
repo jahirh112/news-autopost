@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72675",
-  "https://www.mzamin.com/article/72468",
-  "https://www.mzamin.com/article/72708",
-  "https://www.mzamin.com/article/72444",
-  "https://www.mzamin.com/article/72707",
   "https://www.mzamin.com/article/72703",
   "https://www.mzamin.com/article/72699",
   "https://www.mzamin.com/article/72696",
@@ -4999,7 +4994,12 @@
   "https://www.dhakapost.com/sports/509292",
   "https://www.prothomalo.com/sports/cricket/jj6e513fue",
   "https://www.jagonews24.com/health/news/1195764",
-  "https://www.jagonews24.com/national/news/1195763"
+  "https://www.jagonews24.com/national/news/1195763",
+  "https://www.prothomalo.com/bangladesh/o0lee177xd",
+  "https://www.prothomalo.com/bangladesh/district/j8yo3rmnu2",
+  "https://www.dhakapost.com/sports/509279",
+  "https://www.jagonews24.com/education/news/1195764",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQl9aZmhhc3M5ZC1VemhzRXBUNnRGTGxDQ2RUMGtxNElXbTBnaDJEUmJIN3JoTkVhV3d1TzVhM3F3ZUtfU0NmLW0wd3QwaHlHQVZxSUxiMG9RSmJwS3NZeHl6VVA2Njc1NUdlNjlaQXlMLUlaR0U0dnA3bVAxZEJYaVRBTnZJX2VkdzV0ZlhKOA"
  ],
  "posts": [
   {
@@ -11237,12 +11237,24 @@
    "url": "https://www.dhakapost.com/sports/509292",
    "source": "dhakapost",
    "time": "2026-12-30T17:12:46.119312+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/o0lee177xd",
+   "source": "prothomalo",
+   "time": "2026-12-30T17:21:00.947944+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/j8yo3rmnu2",
+   "source": "prothomalo",
+   "time": "2026-12-30T17:21:13.833277+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509279",
+   "source": "dhakapost",
+   "time": "2026-12-30T17:21:27.585214+00:00"
   }
  ],
  "titles": [
-  "নাটোর বন্ধুসভার পাঠচক্রে কবি নজরুলের ‘বিদ্রোহী’",
-  "বিএনপির মশালমিছিলে ট্রাক ঢুকে নিহত ১, আহত ১০",
-  "যশোরে এবার ডিবির ওসি প্রত্যাহার",
   "রাজনৈতিক দলগুলোকে সহিংসতা বন্ধের আহ্বান সুজনের",
   "কবর দেওয়ার জায়গাও নেই সাতক্ষীরার প্রতাপনগরে",
   "২০৫০ সালের মধ্যে কমতে পারে আবাদি জমির ৩০ শতাংশ",
@@ -11539,7 +11551,10 @@
   "বিদেশি তারকাদের পেছনে ‘টাকা উড়ানো’ পিএসএল ফ্র্যাঞ্চাইজির কোচিংয়ে বদল",
   "নিখোঁজের ৩ দিন পর ভারতে মিললো বাংলাদেশি যুবকের মরদেহ",
   "আইসিইউতে শয্যা ১২টি, অপেক্ষায় ২৫ শিশু",
-  "মাত্র তিন সেকেন্ডের প্রিমিয়ার লিগ ক্যারিয়ার ও এক কিকের গল্প"
+  "মাত্র তিন সেকেন্ডের প্রিমিয়ার লিগ ক্যারিয়ার ও এক কিকের গল্প",
+  "ভিয়েতনামের কারাগার থেকে ১৮৩ বাংলাদেশিকে ফেরানোর দাবি",
+  "সাবেক এমপি টিপু সুলতান গ্রেপ্তার",
+  "একই সিংহাসনে ভারত-পাকিস্তানের দুই ব্যাটার"
  ],
  "seeded": [
   "banglanews24",
