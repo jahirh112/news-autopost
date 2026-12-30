@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/K5enTvOVOx3oNY0p/",
-  "https://dailysangram.com/sports/football/50Ak2cOLdbTC/",
-  "https://dailysangram.com/bangladesh/country-news/DvEWlgjGsB7Rk7qr/",
-  "https://dailysangram.com/bangladesh/politics/wVzVt9AtEmMJ9MvF/",
-  "https://www.mzamin.com/article/70668",
-  "https://dailysangram.com/international/europe/xHG28B9eXK0P/",
   "https://dailysangram.com/sports/football/DSoZcZwFfuSe/",
   "https://www.mzamin.com/article/70669",
   "https://dailysangram.com/international/europe/EtzEmxQoidGm/",
@@ -4999,13 +4993,15 @@
   "https://www.prothomalo.com/bangladesh/okge0rz2p3",
   "https://www.jagonews24.com/country/news/1195414",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4dGEwNW5VTEdzeHBycFN3S1Y2TklxRXlCcmZvbVU2QXpiVkZuSlU4ODliTjVjakVWLXVfMUpTdFlBSGpUN2E3c2R2cWprOHo1a2ZLX3d2TU9tRFhM",
-  "https://www.jagonews24.com/country/news/1195413"
+  "https://www.jagonews24.com/country/news/1195413",
+  "https://www.bondhushava.com/writings/pk0s3chwl1",
+  "https://www.bbc.com/bengali/articles/cmwyyd2gxw1no",
+  "https://www.dhakapost.com/international/509073",
+  "https://www.prothomalo.com/sports/football/6z5pt3ktow",
+  "https://www.jagonews24.com/economy/news/1195418",
+  "https://www.prothomalo.com/politics/qolivw30rr"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72947",
-   "time": "2026-12-23T03:10:50.991180+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72948",
    "time": "2026-12-23T03:20:35.357339+00:00"
@@ -10562,13 +10558,29 @@
    "url": "https://www.dhakapost.com/entertainment/509071",
    "source": "dhakapost",
    "time": "2026-12-30T03:01:38.478591+00:00"
+  },
+  {
+   "url": "https://www.bondhushava.com/writings/pk0s3chwl1",
+   "source": "prothomalo",
+   "time": "2026-12-30T03:10:45.961369+00:00"
+  },
+  {
+   "url": "https://www.bbc.com/bengali/articles/cmwyyd2gxw1no",
+   "source": "bbc_bn",
+   "time": "2026-12-30T03:10:55.669177+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509073",
+   "source": "dhakapost",
+   "time": "2026-12-30T03:11:05.072971+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/football/6z5pt3ktow",
+   "source": "prothomalo",
+   "time": "2026-12-30T03:11:15.139847+00:00"
   }
  ],
  "titles": [
-  "এমবাপের এই গুণ পেলে দুই হাজার গোল করতেন রোনালদো!",
-  "ছেলেকে বাঁচাতে পারেননি, অন্যদের জন্য হাসপাতাল বানালেন বাবা",
-  "বাজার সম্প্রসারণ ও কর্মীর সুরক্ষায় নজর দিন",
-  "‘ভারতের বিপক্ষে ম্যাচ হলে পাকিস্তানের কেউ আর দেখে না’",
   "‘ঢাকার দাঙ্গা’: নজরুলের একটি দুষ্প্রাপ্য কবিতা এবং পূর্বাপর",
   "‘যে নদী আমাগো জীবিকার একমাত্র ভরসা, সেই নদীতেই এহন ইলিশের আকাল’",
   "উত্তপ্ত মণিপুর, গুলিতে নিহত ৭ আহত ২",
@@ -10864,7 +10876,11 @@
   "শিক্ষার্থীদের মেধা ও ফলাফলে এগিয়ে যে ১০ দেশ",
   "‘আমাদের কারো অনুমতির প্রয়োজন নেই’, কিউবায় হামলার পর বার্তা ট্রাম্পের",
   "চট্টগ্রাম কাস্টম হাউসে ১৩ থেকে ২০ গ্রেডে চাকরি, পদ ১৩১",
-  "বছরের শেষ রাত সুরে মাতাবেন প্রীতম-রাফা"
+  "বছরের শেষ রাত সুরে মাতাবেন প্রীতম-রাফা",
+  "রহনপুর এক্সপ্রেস",
+  "পত্রিকা (৩০শে ডিসেম্বর): 'শেখ হাসিনার দেশে ফেরার ঘোষণায় ঝরল ৪২ প্রাণ'",
+  "পাকিস্তানে জঙ্গি হামলায় নিরাপত্তা বাহিনীর ৫ সদস্য নিহত",
+  "৭৬ থেকে ৭৮, ১২৬ থেকে ১৩৩, নতুন বছরে মেসির হিসাব"
  ],
  "seeded": [
   "banglanews24",
