@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70585",
   "https://www.mzamin.com/article/70584",
   "https://www.mzamin.com/article/70582",
   "https://www.mzamin.com/article/70581",
@@ -4999,7 +4998,8 @@
   "https://www.dhakapost.com/probash/509051",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zYnRaeFNFbVZNRm9MdXRQNWNUNkpHbnJUOHUxVmh0YTVPUmxOOU80RHh1T0ZhWGxCQzJRdS05Z2sxczFCTFpMSkE1VTV6TXg4d2xF",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zV3d4WjZ4RjQzZEROekc2a1JwWnJnOGxwWVRnZjNFbFkyTkFrUnE1UU5vT3FVc0hYMVJDVVNtV2NsLS1SN1FQNm9qenRZanNlZUcya2gtMWZjaXJnUkpJTG1GZTRJdkNhX3IxZ0FLcw",
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YR0JTX0Q2ZGIyOXZJRlQwckNfakItSEczaFN6eWhrazBUUjR5TUJtZXVwdC1jTDcxWnJhTU5DLTVGdGthZHVJaUJOVkhqVk9ua2NOUjJHMm1zYTdjVHZCQTg3dENXU0ItSzUzdEJmdw"
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YR0JTX0Q2ZGIyOXZJRlQwckNfakItSEczaFN6eWhrazBUUjR5TUJtZXVwdC1jTDcxWnJhTU5DLTVGdGthZHVJaUJOVkhqVk9ua2NOUjJHMm1zYTdjVHZCQTg3dENXU0ItSzUzdEJmdw",
+  "https://www.dhakapost.com/country/509052"
  ],
  "posts": [
   {
@@ -10326,10 +10326,14 @@
    "url": "https://www.dhakapost.com/probash/509051",
    "source": "dhakapost",
    "time": "2026-12-29T23:30:51.402230+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509052",
+   "source": "dhakapost",
+   "time": "2026-12-30T00:00:56.875805+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনা নিজেকে চালাক, ১৮ কোটি মানুষকে বোকা ভাবেন : খাদ্যমন্ত্রী",
   "সাভারে ডিবি পরিচয়ে চালবোঝাই ট্রাক ডাকাতির ঘটনায় গ্রেপ্তার ৬",
   "‘পাঠ্যপুস্তক বিতরণ উৎসব-২০২৭’-এর উদ্বোধন করলেন প্রধানমন্ত্রী",
   "নববর্ষে দুবাইয়ে ৩ দিন ড্রোন ওড়ানো নিষিদ্ধ",
@@ -10628,7 +10632,8 @@
   "ছোট শিশুদের ক্লাসরুম ওপর তলায় রাখলেই ৩০ হাজার দিরহাম জরিমানা",
   "সমালোচনা করুন, তবে তথ্য-প্রমাণ দিয়ে : হাসনাতকে সালাহউদ্দিনপুত্র",
   "পুলিশের মনোবল ভাঙতেই বাবলাকে হত্যা করা হয়েছে : প্রতিমন্ত্রী ফরিদুল",
-  "দুবাইয়ে বিজয় উৎসব ও আনন্দ ভ্রমণ, খালেদা জিয়ার জন্য বিশেষ দোয়া"
+  "দুবাইয়ে বিজয় উৎসব ও আনন্দ ভ্রমণ, খালেদা জিয়ার জন্য বিশেষ দোয়া",
+  "নীলফামারীতে তিন মাদক কারবারির ৫ মাসের কারাদণ্ড"
  ],
  "seeded": [
   "banglanews24",
