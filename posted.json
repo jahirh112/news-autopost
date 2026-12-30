@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/cKlesXj5p62WWbnl/",
-  "https://dailysangram.com/bangladesh/country-news/7cKTi3B27Isfd483/",
-  "https://dailysangram.com/economy/banking-insurance/qI8g1cTAIO762IbB/",
-  "https://dailysangram.com/bangladesh/capital/nJap0oYAp08FJdzc/",
-  "https://dailysangram.com/bangladesh/politics/WZ4vPiBWYOw6lEw9/",
   "https://dailysangram.com/bangladesh/politics/cQZQkr0JeMFWdcw7/",
   "https://dailysangram.com/bangladesh/country-news/b6k3z74bac37H2Gp/",
   "https://dailysangram.com/bangladesh/court/wqZJnHsxKzaP7aQL/",
@@ -4999,7 +4994,12 @@
   "https://www.dhakapost.com/national/509281",
   "https://www.dhakapost.com/national/509280",
   "https://www.bondhushava.com/bs-committee/wy609vvffg",
-  "https://www.dhakapost.com/sports/509284"
+  "https://www.dhakapost.com/sports/509284",
+  "https://www.prothomalo.com/bangladesh/district/g546zj3ml4",
+  "https://www.jagonews24.com/health/news/1195760",
+  "https://www.dhakapost.com/country/509287",
+  "https://www.prothomalo.com/bangladesh/district/u8fnhkucu4",
+  "https://www.jagonews24.com/education/news/1195759"
  ],
  "posts": [
   {
@@ -11122,10 +11122,14 @@
    "url": "https://www.dhakapost.com/sports/509284",
    "source": "dhakapost",
    "time": "2026-12-30T16:21:01.258489+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/g546zj3ml4",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:31:02.666259+00:00"
   }
  ],
  "titles": [
-  "নিষিদ্ধ আ.লীগের নাশকতায় অর্থায়নের অভিযোগে দুই আইনজীবী আটক",
   "প্রত্যর্পণ অনেক জটিল, হাসিনা স্বেচ্ছায় ফিরতে চান, সেটা অনুসরণ করাই স্বাভাবিক: ভারত",
   "স্মিথ-ইংলিসে লড়াইয়ে ফিরল অস্ট্রেলিয়া, শেষ দিনে অপেক্ষা রোমাঞ্চের",
   "রাশফোর্ডের বায়ার্নে যাওয়ার পথে বড় বাধা বেতন",
@@ -11424,7 +11428,8 @@
   "‘কোনো দেশের ভূখণ্ড অন্য রাষ্ট্রকে অস্থিতিশীল করতে ব্যবহার করা উচিত নয়’",
   "আদালতের নির্দেশ ছাড়া নাগরিকের মোবাইল ফোন পরীক্ষা করা আইনের পরিপন্থি",
   "বন্ধুসভার অনুমোদিত কার্যনির্বাহী কমিটি ২০২৭",
-  "ক্রীড়াঙ্গনে খালেদা জিয়াকে স্মরণ"
+  "ক্রীড়াঙ্গনে খালেদা জিয়াকে স্মরণ",
+  "ভারত প্রমাণ করেছে স্বৈরাচার হাসিনা বাংলাদেশে তাদের মুখ্যমন্ত্রী ছিল: প্রতিমন্ত্রী শাহে আলম"
  ],
  "seeded": [
   "banglanews24",
