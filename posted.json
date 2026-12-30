@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72347",
-  "https://www.mzamin.com/article/72344",
-  "https://www.mzamin.com/article/72326",
-  "https://www.mzamin.com/article/72297",
-  "https://www.mzamin.com/article/72343",
-  "https://www.mzamin.com/article/72296",
   "https://www.mzamin.com/article/72324",
   "https://www.mzamin.com/article/72323",
   "https://www.mzamin.com/article/72092",
@@ -4999,13 +4993,15 @@
   "https://www.mzamin.com/article/75429",
   "https://www.mzamin.com/article/75428",
   "https://www.mzamin.com/article/75427",
-  "https://www.mzamin.com/article/75426"
+  "https://www.mzamin.com/article/75426",
+  "https://www.prothomalo.com/entertainment/song/3kqstxkxed",
+  "https://www.dhakapost.com/campus/509243",
+  "https://www.prothomalo.com/world/india/im66qsumup",
+  "https://www.prothomalo.com/bangladesh/district/kx338s7y9t",
+  "https://www.jagonews24.com/country/news/1195703",
+  "https://www.jagonews24.com/sports/football/1195702"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/aRDBjdDCSfh2Vmyo/",
-   "time": "2026-12-23T13:31:24.423085+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/WvkgS8Rtlzo645cF/",
    "time": "2026-12-23T13:51:06.967344+00:00"
@@ -11039,13 +11035,29 @@
    "url": "https://www.dhakapost.com/national/509241",
    "source": "dhakapost",
    "time": "2026-12-30T13:21:20.497725+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/song/3kqstxkxed",
+   "source": "prothomalo",
+   "time": "2026-12-30T13:40:51.514069+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/509243",
+   "source": "dhakapost",
+   "time": "2026-12-30T13:41:03.468108+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/india/im66qsumup",
+   "source": "prothomalo",
+   "time": "2026-12-30T13:41:23.423644+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/kx338s7y9t",
+   "source": "prothomalo",
+   "time": "2026-12-30T13:41:33.927760+00:00"
   }
  ],
  "titles": [
-  "বীর জনগণকে প্রধানমন্ত্রীর অভিনন্দন",
-  "এটাই তো ছিল চাওয়া",
-  "রোবোটিক সার্জারি চিকিৎসা খাতে অগ্রগতির উজ্জ্বল দৃষ্টান্ত : ডা. শাহাদাত",
-  "কিউবায় সামরিক স্থাপনা নয়, চুলা তৈরি ও মাছ ধরার নৌকা মেরামতের কারখানায় হামলা চালিয়েছে যুক্তরাষ্ট্র",
   "যশোরের এসপি ও কোতোয়ালি থানার ওসিকে প্রত্যাহার",
   "সাড়ে তিন কেজি ওজনের লোহার ‘হালো ব্রেস’ মাথায় নিয়ে ঘুরছেন সম্রাট",
   "‘জুলাই পাঠাগার’ ব্যানারের ওপর সাদা কাগজে লেখা ‘চুরির টাকা ফেরত দে’",
@@ -11341,7 +11353,11 @@
   "ডানপন্থীরা আসছে, ইউরোপে কি বামদের দিন ফুরিয়ে গেল",
   "জুলাই হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ইসলাম কারাগারে",
   "বেগম খালেদা জিয়ার মৃত্যুবার্ষিকীতে ডুয়েটে আলোচনা ও দোয়া",
-  "স্ত্রী-সন্তান রেখে চাচি শাশুড়িকে বিয়ে, যৌতুক মামলায় গ্রেপ্তার ব্যবসায়ী"
+  "স্ত্রী-সন্তান রেখে চাচি শাশুড়িকে বিয়ে, যৌতুক মামলায় গ্রেপ্তার ব্যবসায়ী",
+  "একের পর এক ছুরিকাঘাতে ক্ষতবিক্ষত করা হয় জর্জ হ্যারিসনকে",
+  "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে ঢাবিতে মোনাজাত ও মিলাদ",
+  "মালদ্বীপের প্রেসিডেন্টের সহযোগীকে ভারতে ঢুকতে বাধা, আবার কি সম্পর্কের অবনতি হচ্ছে",
+  "এনসিপি নেতা-কর্মীদের তালা, এক দিন পর খুলল তিন তারকা ওয়েল পার্ক হোটেল"
  ],
  "seeded": [
   "banglanews24",
