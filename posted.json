@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72322",
-  "https://www.mzamin.com/article/72325",
   "https://www.mzamin.com/article/72341",
   "https://www.mzamin.com/article/72295",
   "https://www.mzamin.com/article/72335",
@@ -4999,21 +4997,11 @@
   "https://www.dhakapost.com/country/509253",
   "https://dailysangram.com/bangladesh/politics/ymopxfoO4W79oGD6/",
   "https://www.jagonews24.com/country/news/1195707",
-  "https://dailysangram.com/bangladesh/politics/esAqplJibqeL0qzr/"
+  "https://dailysangram.com/bangladesh/politics/esAqplJibqeL0qzr/",
+  "https://www.prothomalo.com/video/bangladesh/167dv5vldw",
+  "https://www.jagonews24.com/politics/news/1195711"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/WvkgS8Rtlzo645cF/",
-   "time": "2026-12-23T13:51:06.967344+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73027",
-   "time": "2026-12-23T13:51:19.894830+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73026",
-   "time": "2026-12-23T13:51:34.455012+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73029",
    "time": "2026-12-23T14:01:34.361846+00:00"
@@ -11060,10 +11048,14 @@
    "url": "https://www.dhakapost.com/country/509253",
    "source": "dhakapost",
    "time": "2026-12-30T13:50:55.879812+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/167dv5vldw",
+   "source": "prothomalo",
+   "time": "2026-12-30T14:01:04.548675+00:00"
   }
  ],
  "titles": [
-  "সাড়ে তিন কেজি ওজনের লোহার ‘হালো ব্রেস’ মাথায় নিয়ে ঘুরছেন সম্রাট",
   "‘জুলাই পাঠাগার’ ব্যানারের ওপর সাদা কাগজে লেখা ‘চুরির টাকা ফেরত দে’",
   "কারিগরি শিক্ষা বোর্ডের ২০২৭ সালের বর্ষপঞ্জি প্রকাশ, ছুটি ১৫৯ দিন",
   "৫৩ বছর পর মাইক্রোফোন ছাড়ছেন ম্যাক্সওয়েল, অস্ট্রেলিয়ার ‘গ্রীষ্মের কণ্ঠস্বর’ এবার থামছে",
@@ -11362,7 +11354,8 @@
   "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে ঢাবিতে মোনাজাত ও মিলাদ",
   "মালদ্বীপের প্রেসিডেন্টের সহযোগীকে ভারতে ঢুকতে বাধা, আবার কি সম্পর্কের অবনতি হচ্ছে",
   "এনসিপি নেতা-কর্মীদের তালা, এক দিন পর খুলল তিন তারকা ওয়েল পার্ক হোটেল",
-  "ময়মনসিংহে থানায় হামলা-ভাঙচুরের ঘটনায় ২১১ জনের নামে মামলা, গ্রেপ্তার ৯"
+  "ময়মনসিংহে থানায় হামলা-ভাঙচুরের ঘটনায় ২১১ জনের নামে মামলা, গ্রেপ্তার ৯",
+  "শেখ হাসিনার প্রত্যর্পণ ঘিরে ঢাকা–দিল্লি সম্পর্কে কী প্রভাব পড়বে"
  ],
  "seeded": [
   "banglanews24",
