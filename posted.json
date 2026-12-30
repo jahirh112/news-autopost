@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72703",
-  "https://www.mzamin.com/article/72699",
-  "https://www.mzamin.com/article/72696",
-  "https://www.mzamin.com/article/72695",
-  "https://www.mzamin.com/article/72693",
-  "https://www.mzamin.com/article/72689",
   "https://www.mzamin.com/article/72712",
   "https://www.mzamin.com/article/72671",
   "https://www.mzamin.com/article/72443",
@@ -4999,7 +4993,13 @@
   "https://www.prothomalo.com/bangladesh/district/j8yo3rmnu2",
   "https://www.dhakapost.com/sports/509279",
   "https://www.jagonews24.com/education/news/1195764",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQl9aZmhhc3M5ZC1VemhzRXBUNnRGTGxDQ2RUMGtxNElXbTBnaDJEUmJIN3JoTkVhV3d1TzVhM3F3ZUtfU0NmLW0wd3QwaHlHQVZxSUxiMG9RSmJwS3NZeHl6VVA2Njc1NUdlNjlaQXlMLUlaR0U0dnA3bVAxZEJYaVRBTnZJX2VkdzV0ZlhKOA"
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQl9aZmhhc3M5ZC1VemhzRXBUNnRGTGxDQ2RUMGtxNElXbTBnaDJEUmJIN3JoTkVhV3d1TzVhM3F3ZUtfU0NmLW0wd3QwaHlHQVZxSUxiMG9RSmJwS3NZeHl6VVA2Njc1NUdlNjlaQXlMLUlaR0U0dnA3bVAxZEJYaVRBTnZJX2VkdzV0ZlhKOA",
+  "https://www.prothomalo.com/video/bangladesh/pdht3teysl",
+  "https://www.dhakapost.com/national/509278",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ycG9QTEZwYWlyTkd5ek5UMVZ1Rm1ORTFqSUJwRnJiRVJHQmRIUU9EWlVZQnFnVXYxZzQ5ZzEzMkdfTngwOVd4N2lzQXBBQkRkenlicEJJeEc",
+  "https://www.ntvbd.com/bangladesh/news-1860105",
+  "https://www.prothomalo.com/bangladesh/crime/qqfvtxbih5",
+  "https://www.jagonews24.com/health/news/1195765"
  ],
  "posts": [
   {
@@ -11252,12 +11252,24 @@
    "url": "https://www.dhakapost.com/sports/509279",
    "source": "dhakapost",
    "time": "2026-12-30T17:21:27.585214+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/pdht3teysl",
+   "source": "prothomalo",
+   "time": "2026-12-30T17:31:03.656026+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509278",
+   "source": "dhakapost",
+   "time": "2026-12-30T17:31:13.551118+00:00"
+  },
+  {
+   "url": "https://www.ntvbd.com/bangladesh/news-1860105",
+   "source": "ntvbd",
+   "time": "2026-12-30T17:31:32.944117+00:00"
   }
  ],
  "titles": [
-  "রাজনৈতিক দলগুলোকে সহিংসতা বন্ধের আহ্বান সুজনের",
-  "কবর দেওয়ার জায়গাও নেই সাতক্ষীরার প্রতাপনগরে",
-  "২০৫০ সালের মধ্যে কমতে পারে আবাদি জমির ৩০ শতাংশ",
   "যশোর ও নড়াইলে আওয়ামী লীগের হামলায় আহতদের দেখতে ঢাকা মেডিকেলে প্রতিমন্ত্রী অমিত",
   "ডিএমপির গণবিজ্ঞপ্তি জারি: থার্টি ফার্স্ট নাইটে যা করা যাবে না",
   "দুলাভাই বাংলাদেশি, আত্মীয়দের কাছেই জনপ্রিয়তার খবর পেলেন পর্দার আবু বকর",
@@ -11554,7 +11566,10 @@
   "মাত্র তিন সেকেন্ডের প্রিমিয়ার লিগ ক্যারিয়ার ও এক কিকের গল্প",
   "ভিয়েতনামের কারাগার থেকে ১৮৩ বাংলাদেশিকে ফেরানোর দাবি",
   "সাবেক এমপি টিপু সুলতান গ্রেপ্তার",
-  "একই সিংহাসনে ভারত-পাকিস্তানের দুই ব্যাটার"
+  "একই সিংহাসনে ভারত-পাকিস্তানের দুই ব্যাটার",
+  "বিএসএফের গুলিতে পাটগ্রাম সীমান্তে এক বাংলাদেশি নিহত ও অন্যান্য খবর",
+  "নাগরিকদের সতর্ক ক‌রে যে বার্তা দিলো যুক্তরাজ্য",
+  "দেশপ্রেমই ছিল খালেদা জিয়ার মূল শক্তি : বিশেষ সাক্ষাৎকারে রাষ্ট্রপতি"
  ],
  "seeded": [
   "banglanews24",
