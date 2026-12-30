@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70639",
-  "https://www.mzamin.com/article/70640",
-  "https://www.mzamin.com/article/70642",
-  "https://www.mzamin.com/article/70641",
-  "https://dailysangram.com/bangladesh/country-news/8XvYUsoZMyzA/",
-  "https://dailysangram.com/bangladesh/politics/pEsMUAIwQAUK/",
   "https://www.mzamin.com/article/70643",
   "https://dailysangram.com/bangladesh/national/j4n7dPJlkUm8/",
   "https://dailysangram.com/sports/cricket/dAScenMY4OKg/",
@@ -4999,7 +4993,13 @@
   "https://www.dhakapost.com/jobs-career/509057",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nb0U2SE5HVHJ1TkNrZFVlcGxjdEVKQzlmNGJCNHpKeUxOZnNVT2hvMm1HTmNsaloza3hUQl9ucHNZYnJ3NGxWSVdfSlRndkxvbkhUNXdtWU9kUDVQNjZHVWxXZ2hBcHZlSGc",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tV3QzeThEek1CazhJMWE3LVo0aUFPTXpvUmVneml6Nk13VkdLN09ldU12NW9WUi12OUt2Z2lyVTNaVHB0eWY5dGdFZVVLazZBVVNvc0xIWUI1OXc",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5MjNtMjlzY1hTVEIzTVdPWTN5cllsd215d1h0WXFUQTBVaG4zQ3I2ckM1U1lmY1R0MWtHWlp5RjE5M3NLOS1MNmRldUt5elktQnpEMzNwREVPUkk"
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5MjNtMjlzY1hTVEIzTVdPWTN5cllsd215d1h0WXFUQTBVaG4zQ3I2ckM1U1lmY1R0MWtHWlp5RjE5M3NLOS1MNmRldUt5elktQnpEMzNwREVPUkk",
+  "https://www.dhakapost.com/country/509059",
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90WGVfcmdFanNucExBYUlVS3hyYmwzTHZPWkZGN0diVjI0YUMtel9pdlhuR0NJdGxoTi1mT2E5c2VNVFJoLXdCWm1ud096ZVdsWDF5Sk1mZmpTdm0wQVE",
+  "https://bangla.bdnews24.com/bangladesh/10uwf5ngbo",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OT3k3OVVBRTcwU01vQ3NVU2Y1VHlCRXlfekEySTcyVFdTMEJBLXRtWmV0SXhyRFlaY0NVOG9hbjRDYmxZOU5icUhPaXZrU2hNclE1WVVZV3FEbENRY28wMnNlNlNla1JyQVlHbVBwSQ",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fZ010WEswVlBZT0pRYlJhSW5idVpkOGFjYlh4UU9NbUhRRi0yNUpXbjhaQWlEMVJlbWxtc2tmak5DcDktNWV2V1R2bkFzck03YTdDMUdpaXlKMmtvV3JFOHlJMFpQak5LaUxoUEdvbVE",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IZjJsWXVZMjNiNndlMTlyVjc5WFBBTElUNHNhcVlHanFQeWdfVkdMQ1pzOHBCNXV0VlVvMDZ4S3RpN3NpUklhWERBaWJDSWVtbFVDUjZaT3hudkMyNnN0SDh2M1o1RlE4UGdkQldB"
  ],
  "posts": [
   {
@@ -10386,11 +10386,19 @@
    "url": "https://www.dhakapost.com/jobs-career/509057",
    "source": "dhakapost",
    "time": "2026-12-30T01:20:59.532873+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509059",
+   "source": "dhakapost",
+   "time": "2026-12-30T01:30:55.395109+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/bangladesh/10uwf5ngbo",
+   "source": "bdnews24",
+   "time": "2026-12-30T01:31:06.146233+00:00"
   }
  ],
  "titles": [
-  "বরিশালে বিএনপি-জামায়াত-এনসিপির বিক্ষোভ",
-  "সেনাবাহিনী সম্পর্কে অসত্য-বিভ্রান্তিকর তথ্য প্রচার নিয়ে সতর্ক করল আইএসপিআর",
   "৫ মাসের মাথায় আবারও প্রত্যাহার ওসি মনোয়ার",
   "এআই কি মানুষের সংস্কৃতিকে একঘেয়ে করে তুলছে",
   "ভিক্ষুকের অ্যানালগ ব্যাংকিং",
@@ -10688,7 +10696,9 @@
   "এক বছরে গবেষণাপত্রে ভুয়া সূত্র ছিল ১ লাখ ২৮ হাজারের বেশি",
   "ছবিতে বেগম খালেদা জিয়া",
   "টিভি ও অনলাইনে আজকের খেলা",
-  "ডিজিটাল মার্কেটিং বিভাগে নিয়োগ দেবে আকিজ ফুড"
+  "ডিজিটাল মার্কেটিং বিভাগে নিয়োগ দেবে আকিজ ফুড",
+  "ময়মনসিংহে ট্রাক-মোটরসাইকেল সংঘর্ষে যুবক নিহত",
+  "পোশাক শ্রমিকদের ন্যূনতম মজুরির গেজেট প্রকাশ"
  ],
  "seeded": [
   "banglanews24",
