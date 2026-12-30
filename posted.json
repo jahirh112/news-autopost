@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/fhfEa2p55xta4onu/",
-  "https://dailysangram.com/bangladesh/education-campus/yRWPdPElcXbfynjv/",
-  "https://dailysangram.com/bangladesh/education-campus/bGTaVzB9Kf5EmmD8/",
   "https://dailysangram.com/bangladesh/national/bFuoTEwhSunZCzYE/",
   "https://www.mzamin.com/article/72038",
   "https://dailysangram.com/international/LBHHZDyn4viC5OBS/",
@@ -4999,17 +4996,12 @@
   "https://www.prothomalo.com/opinion/1l2rq9i6vg",
   "https://dailysangram.com/bangladesh/politics/AGQyP2TDfJFO9Ask/",
   "https://dailysangram.com/bangladesh/court/GfIZkTPFFOvpuWbB/",
-  "https://www.prothomalo.com/politics/w4u7nzi904"
+  "https://www.prothomalo.com/politics/w4u7nzi904",
+  "https://dailysangram.com/bangladesh/education-campus/YEdoxgbfhpj6elLj/",
+  "https://www.dhakapost.com/national/509241",
+  "https://www.jagonews24.com/politics/news/1195697"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/GbEXxqwbmHFtb0rC/",
-   "time": "2026-12-23T13:20:59.812112+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73021",
-   "time": "2026-12-23T13:21:10.767913+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/aRDBjdDCSfh2Vmyo/",
    "time": "2026-12-23T13:31:24.423085+00:00"
@@ -11037,11 +11029,19 @@
    "url": "https://dailysangram.com/bangladesh/court/GfIZkTPFFOvpuWbB/",
    "source": "dailysangram",
    "time": "2026-12-30T13:10:51.924227+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/YEdoxgbfhpj6elLj/",
+   "source": "dailysangram",
+   "time": "2026-12-30T13:21:10.467859+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509241",
+   "source": "dhakapost",
+   "time": "2026-12-30T13:21:20.497725+00:00"
   }
  ],
  "titles": [
-  "যশোরজুড়ে যৌথ বাহিনীর কঠোর নিরাপত্তা, গুরুত্বপূর্ণ মোড়ে সেনাবাহিনীর  ট্যাংক স্থাপন",
-  "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল বৃহস্পতিবার, জানা যাবে যেভাবে",
   "বীর জনগণকে প্রধানমন্ত্রীর অভিনন্দন",
   "এটাই তো ছিল চাওয়া",
   "রোবোটিক সার্জারি চিকিৎসা খাতে অগ্রগতির উজ্জ্বল দৃষ্টান্ত : ডা. শাহাদাত",
@@ -11339,7 +11339,9 @@
   "খালেদা জিয়া পোশাকশিল্পের সত্যিকারের বন্ধু ছিলেন : বিজিএমইএ",
   "কিউবায় হামলার জেরে ট্রাম্পকে তারকাদের তোপ, গ্রেপ্তারের আহ্বান",
   "ডানপন্থীরা আসছে, ইউরোপে কি বামদের দিন ফুরিয়ে গেল",
-  "জুলাই হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ইসলাম কারাগারে"
+  "জুলাই হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ইসলাম কারাগারে",
+  "বেগম খালেদা জিয়ার মৃত্যুবার্ষিকীতে ডুয়েটে আলোচনা ও দোয়া",
+  "স্ত্রী-সন্তান রেখে চাচি শাশুড়িকে বিয়ে, যৌতুক মামলায় গ্রেপ্তার ব্যবসায়ী"
  ],
  "seeded": [
   "banglanews24",
