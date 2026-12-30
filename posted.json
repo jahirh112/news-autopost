@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/international/asia/middle-east/g6DY4awbsn5Q/",
-  "https://dailysangram.com/economy/stock-market/VmcFucKUcM8e/",
-  "https://dailysangram.com/economy/stock-market/z1qqfHFX6k9I/",
-  "https://dailysangram.com/bangladesh/politics/UT2jVuhTNFucrL4C/",
-  "https://dailysangram.com/sports/football/EpVeANpnJjMe/",
-  "https://dailysangram.com/international/asia/middle-east/cEi4f2VP7goI/",
-  "https://www.mzamin.com/article/70666",
-  "https://www.mzamin.com/article/70667",
-  "https://dailysangram.com/sports/football/EB4uInxFl82u/",
   "https://dailysangram.com/bangladesh/country-news/K5enTvOVOx3oNY0p/",
   "https://dailysangram.com/sports/football/50Ak2cOLdbTC/",
   "https://dailysangram.com/bangladesh/country-news/DvEWlgjGsB7Rk7qr/",
@@ -4999,7 +4990,16 @@
   "https://www.prothomalo.com/business/world-business/nwqz1bn5t3",
   "https://www.dhakapost.com/education/509070",
   "https://www.prothomalo.com/bangladesh/746pfl7hxm",
-  "https://www.jagonews24.com/sports/football/1195415"
+  "https://www.jagonews24.com/sports/football/1195415",
+  "https://www.prothomalo.com/education/higher-education/6259tsxi6l",
+  "https://www.dhakapost.com/international/509072",
+  "https://www.prothomalo.com/chakri/employment/ht1r1ki9ja",
+  "https://www.dhakapost.com/entertainment/509071",
+  "https://www.jagonews24.com/country/news/1195416",
+  "https://www.prothomalo.com/bangladesh/okge0rz2p3",
+  "https://www.jagonews24.com/country/news/1195414",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4dGEwNW5VTEdzeHBycFN3S1Y2TklxRXlCcmZvbVU2QXpiVkZuSlU4ODliTjVjakVWLXVfMUpTdFlBSGpUN2E3c2R2cWprOHo1a2ZLX3d2TU9tRFhM",
+  "https://www.jagonews24.com/country/news/1195413"
  ],
  "posts": [
   {
@@ -10542,13 +10542,29 @@
    "url": "https://www.prothomalo.com/bangladesh/746pfl7hxm",
    "source": "prothomalo",
    "time": "2026-12-30T02:51:07.118707+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/education/higher-education/6259tsxi6l",
+   "source": "prothomalo",
+   "time": "2026-12-30T03:01:09.621295+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509072",
+   "source": "dhakapost",
+   "time": "2026-12-30T03:01:18.969983+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/chakri/employment/ht1r1ki9ja",
+   "source": "prothomalo",
+   "time": "2026-12-30T03:01:28.840312+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509071",
+   "source": "dhakapost",
+   "time": "2026-12-30T03:01:38.478591+00:00"
   }
  ],
  "titles": [
-  "৮ লাখ টাকা বিনিয়োগে ৩ বছরে ২ লাখ টাকা মুনাফা, ব্র্যাক ব্যাংকের বন্ডে এত আগ্রহ কেন",
-  "পত্রিকা (২৯শে ডিসেম্বর): 'সর্বদলীয় বৈঠকে আওয়ামী লীগকে প্রতিরোধের ডাক'",
-  "বুবলীর গলায় শাকিবের মেডেল, নায়িকার অনুভূতি যেমন",
-  "ফিরেই চমকে দিলেন দুলকার, আলোচনায় অন্য রকম সম্পর্কের গল্প",
   "এমবাপের এই গুণ পেলে দুই হাজার গোল করতেন রোনালদো!",
   "ছেলেকে বাঁচাতে পারেননি, অন্যদের জন্য হাসপাতাল বানালেন বাবা",
   "বাজার সম্প্রসারণ ও কর্মীর সুরক্ষায় নজর দিন",
@@ -10844,7 +10860,11 @@
   "র‍্যাপিড ফায়ারে ওয়াসিম আকরাম: হৃদয়ের খুব কাছে বাংলাদেশ, প্রিয় অভিনেত্রী মাধুরী দীক্ষিত",
   "২০২৬ সালে পোষা প্রাণীর পেছনে সারা বিশ্বে ব্যয় ২২৫ বিলিয়ন ডলার",
   "১১৪৯ কোটি টাকা উপবৃত্তি ও টিউশন ফি পাবে শিক্ষার্থীরা, উদ্বোধন আজ",
-  "অর্থনৈতিক আধুনিকায়নে বিশ্বের জন্য খালেদা জিয়া দৃষ্টান্ত"
+  "অর্থনৈতিক আধুনিকায়নে বিশ্বের জন্য খালেদা জিয়া দৃষ্টান্ত",
+  "শিক্ষার্থীদের মেধা ও ফলাফলে এগিয়ে যে ১০ দেশ",
+  "‘আমাদের কারো অনুমতির প্রয়োজন নেই’, কিউবায় হামলার পর বার্তা ট্রাম্পের",
+  "চট্টগ্রাম কাস্টম হাউসে ১৩ থেকে ২০ গ্রেডে চাকরি, পদ ১৩১",
+  "বছরের শেষ রাত সুরে মাতাবেন প্রীতম-রাফা"
  ],
  "seeded": [
   "banglanews24",
