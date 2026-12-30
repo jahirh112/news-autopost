@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/education-campus/74eDaAemu8mc/",
-  "https://www.mzamin.com/article/71316",
-  "https://www.mzamin.com/article/71317",
-  "https://dailysangram.com/bangladesh/education-campus/an7cbSMU4bkY/",
-  "https://dailysangram.com/economy/markets/74zBu2PvtADQ/",
-  "https://www.mzamin.com/article/71318",
-  "https://dailysangram.com/bangladesh/country-news/7sdmUSAyAsMQ/",
-  "https://www.mzamin.com/article/71319",
   "https://www.mzamin.com/article/71320",
   "https://dailysangram.com/bangladesh/country-news/nE6A4OAjGCgp/",
   "https://www.mzamin.com/article/71321",
@@ -4999,17 +4991,17 @@
   "https://www.prothomalo.com/world/usa/n9d3qx1tpw",
   "https://www.jagonews24.com/ekushey-book-fair/news/1195521",
   "https://www.jagonews24.com/country/news/1195519",
-  "https://www.jagonews24.com/country/news/1195513"
+  "https://www.jagonews24.com/country/news/1195513",
+  "https://www.dhakapost.com/sports/509135",
+  "https://www.dhakapost.com/economy/509134",
+  "https://www.prothomalo.com/business/world-business/sxhx1tc04e",
+  "https://www.jagonews24.com/country/news/1195525",
+  "https://www.jagonews24.com/education/news/1195524",
+  "https://www.jagonews24.com/country/news/1195523",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPMndGOFhrMEM2UnRSVmVIblZFQlQxVXRvVmdYMnBaczNxR05saXdIS1ZCeTVaOGo5YjUyWHlQNFJqc1RKQXd0S1UxMVRHWkxHV251RGlaLTY",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE95enRmdTVsX3V3eHlmeDliU3ZGcnNLNFN6NUlkckl1Mmc0R3h0Tm1sSjJYYUFjODktZnBFUHBtS1MzUkhoOWtvZ2lHRU5TOGlMOExHTkpwVlBjWDZWM3hsb093OHVyU0Ffb3Jj"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72977",
-   "time": "2026-12-23T07:30:46.539631+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72978",
-   "time": "2026-12-23T07:31:00.273432+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/IVGZ67lm2oCV/",
    "time": "2026-12-23T07:40:40.220690+00:00"
@@ -10921,11 +10913,19 @@
    "url": "https://www.dhakapost.com/sports/509133",
    "source": "dhakapost",
    "time": "2026-12-30T07:20:57.311219+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509135",
+   "source": "dhakapost",
+   "time": "2026-12-30T07:31:58.755690+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/economy/509134",
+   "source": "dhakapost",
+   "time": "2026-12-30T07:32:08.405707+00:00"
   }
  ],
  "titles": [
-  "‘বড় সাজ্জাদের’ অন্যতম সহযোগী সন্ত্রাসী বোরহান গ্রেপ্তার",
-  "আটটি আলোর পাঠশালায় পোশাক বিতরণ",
   "বিবিসি বাংলা লাইভ: ভারত-বাংলাদেশ সীমান্তে শেখ হাসিনার উপস্থিতির ব্যাখ্যা চেয়ে ভারতীয় হাইকমিশনারকে তলব",
   "চট্টগ্রামে হাছান মাহমুদের মালিকানাধীন ভবনে হামলা-ভাঙচুর",
   "শাহরুখের ‘কিং’ নিয়ে এবার নতুন বিতর্ক",
@@ -11223,7 +11223,9 @@
   "কিউবায় যুক্তরাষ্ট্রের অভিযানকে সমর্থন জানালেন ফিদেলের মেয়ে",
   "একটা বল, একটা শূন্য এবং নীরবতার নাম ডোনাল্ড ‘ডাক’",
   "একা চীনে যেতে বাধা, ইমিগ্রেশন থেকে ফেরত পাঠানো হলো নারী শিক্ষার্থীকে",
-  "গোল করেই সমালোচনার জবাব দিলেন মারমুশ"
+  "গোল করেই সমালোচনার জবাব দিলেন মারমুশ",
+  "পুরস্কারের মঞ্চে পর্তুগাল সতীর্থকে পাশ থেকে সরিয়ে দিলেন রোনালদো",
+  "নতুন সফটওয়্যারে বিনিয়োগ করবে রেকিট বেনকিজার"
  ],
  "seeded": [
   "banglanews24",
