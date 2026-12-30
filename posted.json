@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/MaD0xGCcverN5scz/",
-  "https://www.mzamin.com/article/70912",
-  "https://www.mzamin.com/article/70910",
-  "https://www.mzamin.com/article/70909",
   "https://dailysangram.com/economy/industry-commerce/ww6U3dTqA8qj/",
   "https://www.mzamin.com/article/70907",
   "https://dailysangram.com/bangladesh/country-news/Vv5eukzDt4Yoo7ZV/",
@@ -4999,13 +4995,13 @@
   "https://dailysangram.com/bangladesh/environment/s1w5cBEe9yq1qkuI/",
   "https://dailysangram.com/bangladesh/jobs/vC4bqcAYorgb/",
   "https://dailysangram.com/bangladesh/jobs/D84VhTB5u3WI/",
-  "https://dailysangram.com/bangladesh/jobs/7QxD8MW5CZPn/"
+  "https://dailysangram.com/bangladesh/jobs/7QxD8MW5CZPn/",
+  "https://www.prothomalo.com/bangladesh/district/0b6z5q3qrh",
+  "https://www.dhakapost.com/sports/509089",
+  "https://www.dhakapost.com/sports/509088",
+  "https://www.mzamin.com/article/75393"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72957",
-   "time": "2026-12-23T04:20:57.389534+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72958",
    "time": "2026-12-23T04:40:36.869938+00:00"
@@ -10636,12 +10632,24 @@
    "url": "https://dailysangram.com/economy/international-business/KBj9Am6Mru0V/",
    "source": "dailysangram",
    "time": "2026-12-30T04:11:34.486127+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/0b6z5q3qrh",
+   "source": "prothomalo",
+   "time": "2026-12-30T04:31:15.915975+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509089",
+   "source": "dhakapost",
+   "time": "2026-12-30T04:31:25.307011+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509088",
+   "source": "dhakapost",
+   "time": "2026-12-30T04:31:35.548099+00:00"
   }
  ],
  "titles": [
-  "মণিপুরে নাগা নেতাদের গাড়িবহরে হামলা, নিহত ৭",
-  "জাতীয় সংসদের দক্ষিণ প্লাজায় দুপুর ২টায় সেলিমা রহমানের জানাজা",
-  "মার্কিন বাহিনীর ব্যর্থতা আর ইরানের সক্ষমতার চমক যুক্তরাষ্ট্রের গোপন প্রতিবেদনে",
   "পাখির রাজ্য রাঙামাটি",
   "জীবনের শেষ অবলম্বন হারিয়েও কেন বিচার পান না প্রতিবন্ধী ব্যক্তিরা?",
   "বাড়ি কিনেছেন সারা আলী খান, ঘুরে দেখুন অন্দর",
@@ -10938,7 +10946,10 @@
   "উপবৃত্তি প্রদান কার্যক্রমের উদ্বোধনী অনুষ্ঠানে প্রধানমন্ত্রী",
   "স্ট্যান্ডার্ড ইসলামী ব্যাংকে নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ",
   "বিদায় মেসি",
-  "এক মাসে জ্বালানি তেলের দাম ১৪ শতাংশ কমেছে"
+  "এক মাসে জ্বালানি তেলের দাম ১৪ শতাংশ কমেছে",
+  "‘চারদিকে শুধু গুলির শব্দ হচ্ছিল, যে যেদিকে পেরেছি পালিয়ে গেছি’",
+  "স্মিথের ছয় উইকেট, ২০১ রানের লক্ষ্য পেল কিউইরা",
+  "সিনিয়রদের অনুপ্রেরণায় অভিষেকেই তরুণ ব্যাটারের ঝোড়ো ফিফটি"
  ],
  "seeded": [
   "banglanews24",
