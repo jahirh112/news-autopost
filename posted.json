@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72031",
-  "https://www.mzamin.com/article/72032",
-  "https://www.mzamin.com/article/72030",
   "https://www.mzamin.com/article/72035",
   "https://www.mzamin.com/article/72034",
   "https://www.mzamin.com/article/72033",
@@ -4999,7 +4996,10 @@
   "https://www.prothomalo.com/sports/football/puocp5owel",
   "https://www.jagonews24.com/sports/news/1195666",
   "https://dailysangram.com/bangladesh/crime/eG8MHBwCbEYJHjIy/",
-  "https://www.prothomalo.com/bangladesh/district/xqdz439djw"
+  "https://www.prothomalo.com/bangladesh/district/xqdz439djw",
+  "https://www.bondhushava.com/writings/0t0pw6d9za",
+  "https://dailysangram.com/bangladesh/politics/Ku3uONNfsmK9PlD5/",
+  "https://www.prothomalo.com/politics/ldn48z68s9"
  ],
  "posts": [
   {
@@ -11022,10 +11022,14 @@
    "url": "https://www.prothomalo.com/bangladesh/district/xqdz439djw",
    "source": "prothomalo",
    "time": "2026-12-30T12:21:06.995334+00:00"
+  },
+  {
+   "url": "https://www.bondhushava.com/writings/0t0pw6d9za",
+   "source": "prothomalo",
+   "time": "2026-12-30T12:30:59.818604+00:00"
   }
  ],
  "titles": [
-  "বর পালিয়ে যাওয়ার খবর শুনে কনের মা অসুস্থ, পরে মৃত্যু",
   "ক্ল্যাসিক্যাল গান শুনে মুরগি বেশি ডিম দেয়, দাবি তরুণ খামারির",
   "চাঁদা না পেয়ে খুলনায় স্কয়ার ডায়াগনস্টিক সেন্টারে হামলা, ভাঙচুর",
   "প্রাইভেটে এইচএসসি পরীক্ষা দিতে চাইলে মানতে হবে যেসব শর্ত",
@@ -11324,7 +11328,8 @@
   "ঝিনাইদহে সড়ক দুর্ঘটনায় পুলিশ কর্মকর্তা নিহত",
   "হামের উপসর্গে ২৪ ঘণ্টায় ২ জনের মৃত্যু",
   "১০১ বার পেছাল রিজার্ভ চুরির তদন্ত প্রতিবেদন দাখিল",
-  "রাজশাহীতে ছাত্রদল কর্মীকে কোপানোর ঘটনায় দুজনকে মারধর করে পুলিশে সোপর্দ"
+  "রাজশাহীতে ছাত্রদল কর্মীকে কোপানোর ঘটনায় দুজনকে মারধর করে পুলিশে সোপর্দ",
+  "সীমান্তঘেঁষা এক বিদ্যালয়ে কীভাবে জড়িয়ে গেল নজরুলের নাম"
  ],
  "seeded": [
   "banglanews24",
