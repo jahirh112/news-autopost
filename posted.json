@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72715",
-  "https://www.mzamin.com/article/72674",
-  "https://www.mzamin.com/article/72475",
-  "https://www.mzamin.com/article/72714",
-  "https://www.mzamin.com/article/72673",
-  "https://www.mzamin.com/article/72474",
-  "https://www.mzamin.com/article/72679",
   "https://www.mzamin.com/article/72711",
   "https://www.mzamin.com/article/72720",
   "https://www.mzamin.com/article/72678",
@@ -4999,7 +4992,14 @@
   "https://www.jagonews24.com/country/news/1195761",
   "https://www.prothomalo.com/bangladesh/district/0zmltfxtkw",
   "https://www.prothomalo.com/bangladesh/9i46kwzm0e",
-  "https://www.jagonews24.com/entertainment/news/1195762"
+  "https://www.jagonews24.com/entertainment/news/1195762",
+  "https://www.prothomalo.com/bangladesh/4ggetksnj5",
+  "https://www.dhakapost.com/national/509291",
+  "https://www.dhakapost.com/sports/509290",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3puSzVtWHZwbEs1dzYwSWl0SzdtSHFrVlY4OXB4dFNYTV9KT2pIem51a2xnRzZTNm1VOXhkOU1IRk1fQ1FaeThLcGlsVzhuLWhIRWgyLVlzTWZBaW9XYWJKZVl3dGotYWxJejB3aUVtQjZ2Z1FYZmxvSTFPa0FRM0NTMGJ0SzR4eTFFWldsM1dDQQ",
+  "https://www.jagonews24.com/campus/news/1195753",
+  "https://www.jagonews24.com/national/news/1195752",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QWE1XMDhQdHJwQlM4dmI5dXhGNTBQMkV1c3ZRMEJYR0o4NXIzU3RrdkxGY1NNT3hKcmV6dlViVXV5cGtyWlNnQXM2R1ZCd1ZqZzBOdDk5bE1yTEstZnZkUldOLU5zSnBZbjN3"
  ],
  "posts": [
   {
@@ -11207,12 +11207,24 @@
    "url": "https://www.prothomalo.com/bangladesh/9i46kwzm0e",
    "source": "prothomalo",
    "time": "2026-12-30T16:52:08.035151+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/4ggetksnj5",
+   "source": "prothomalo",
+   "time": "2026-12-30T17:01:01.450886+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509291",
+   "source": "dhakapost",
+   "time": "2026-12-30T17:01:11.482812+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509290",
+   "source": "dhakapost",
+   "time": "2026-12-30T17:01:32.299513+00:00"
   }
  ],
  "titles": [
-  "জনপ্রতি বেতন ৮ ডলার, অস্ত্রোপচার মুঠোফোনের আলোয়, কেমন দেশ কিউবা?",
-  "নেটিজেনদের কটাক্ষের জবাব দিলেন বিজয়",
-  "ইসরায়েলি হামলায় হিজবুল্লাহর সামরিক প্রধান নিহত",
   "আপসহীন বেগম জিয়া রাজপথের সংগ্রাম থেকে রাষ্ট্রীয় মঞ্চে",
   "এবার চা–শিল্পের জন্য ১৫০০ কোটি টাকার তহবিল আসছে",
   "টানা ৪ হারে মাহমুদউল্লাহদের বিদায়",
@@ -11509,7 +11521,10 @@
   "খালেদা জিয়া–পরবর্তী বিএনপি ও তারেক রহমান সরকার",
   "যৌথবাহিনীর হাতে গোপালগঞ্জের কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতাসহ আটক ২",
   "কন্যাসন্তানের জন্ম দিয়েছে ধর্ষণের শিকার বুদ্ধিপ্রতিবন্ধী কিশোরী",
-  "পুলিশের ৩০০ এসআই পদোন্নতি পেয়ে হলেন পরিদর্শক"
+  "পুলিশের ৩০০ এসআই পদোন্নতি পেয়ে হলেন পরিদর্শক",
+  "সাবেক সেনা কর্মকর্তা শাহীন আহমেদ কারাগারে, ১০ দিনের রিমান্ড চায় ডিবি",
+  "অনুমতি ছাড়া গণমাধ্যমে মতামত-সাক্ষাৎকার দিতে পারবেন না সরকারি কর্মচারীরা",
+  "বিদেশি তারকাদের পেছনে ‘টাকা উড়ানো’ পিএসএল ফ্র্যাঞ্চাইজির কোচিংয়ে বদল"
  ],
  "seeded": [
   "banglanews24",
