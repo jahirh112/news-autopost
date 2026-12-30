@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70629",
-  "https://dailysangram.com/bangladesh/ed9JiGrw7U0n/",
-  "https://dailysangram.com/bangladesh/national/0ZMrF2FwI9U3/",
-  "https://www.mzamin.com/article/70630",
-  "https://www.mzamin.com/article/70631",
   "https://www.mzamin.com/article/70632",
   "https://dailysangram.com/international/7KzG3HvTv7py/",
   "https://www.mzamin.com/article/70634",
@@ -4999,7 +4994,12 @@
   "https://www.jagonews24.com/country/news/1195393",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sS29qMzE2S3p5ZllBLWJRMzV4SUM0SXJIQTFlRVcwdnlEYU5JcWk0MFFoZjNYSnhTRUtiWlFhQzdEOHhNUWh4bEUwZGNpTkFvMEdjbDdPa2l5VHdT",
   "https://www.dhakapost.com/country/509055",
-  "https://www.jagonews24.com/law-courts/news/1195396"
+  "https://www.jagonews24.com/law-courts/news/1195396",
+  "https://www.dhakapost.com/country/509056",
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jSTNqS3o5WUx6UVJ5RUFfdlZVR3VVQmhqVkFnQW1qang4ZktlRkdOOHRuV05Ud0dLcklhNmJzU1ZXRVdjcEZVTklWQVhoaWl3",
+  "https://www.jagonews24.com/country/news/1195395",
+  "https://www.jagonews24.com/national/news/1195394",
+  "https://news.google.com/rss/articles/CBMiyAVBVV95cUxPSDZ4S3hOVzBjaHVOQl9uOUJqYTZtTXlpeTh4bENwOW5zMUFEbjJEQWJjYXZuUm1LWURycHBuQWYzQ1o1Q20yTE11ckpJZ0hUS2hwYkJTMHRGaVdyUWs0TnFHYTNrS1pKbGVZN2QyNWtWemljSWJzQlFlYVFNRnNhQUdWdUxvcUEyY0tzOVJidzhCZm5sRjJQOVg4WTRaWk9EMmFLRjlYQ2t0R1RKS2VWYVhpTzhpMEFlVmRBbGVYS1MzblBmTWJxYUdqa2ViNlRzNlA5c3VkbnlhWDlEVjhuWnFZWHh5OC1EdEdRQ1FCV2hjUGVaTVhNVzdra2wyZ3c2MFROYUZvTXhQN3NyZTN1ci02RkdzOHN3cE10SUtkaFFfaGw2bmZnRk9pR0NraVdicm9oaXlwbFJ4Y2xoOHVlb1FCVTlkb0dpOHlpeW1MNGlkei1KV3RoTFhsVExHYnQxLVJ3TjVJbGo2dXJRcXpLSHdFX2VGSWZweFhpRjZDTDE1U0t1ZlFRV3k1MXlhSC01OWFsenlsblk0by1pWlRlWEtLSy12VTFyaXowcU82N3NsOFlSTGszTldmR1M5YTVJSUwwazNTSGp1T2pCdU5yUFpudzdMcUZTWTE0QzZfRC1wdFRIaHp2VlFWSzJFTGt5QUlCd0hzVUJ5VXl6MzlRRGM2TWdnT3R0ZGN3VFJLQld1MDZlb2YtMzlCOXI0YzNCYjVsaHl6QlFWbVlUMGVacFdEc0VrUk1Gb29KbmJkaHlzX0gzdUxRMjhXRXpWTm9kRlYwZE94cE9NTEw3WmRmQkRlOWFHRGZsRVkxV2RuTUhoTkl2U2Vqa1U5U1BnbXAxbjhUWXNURjhvc0xUcDUtWF94aVlEaVNPY1VuYWNsVHI2RF9qNGl0b2J1dUhSM2dmckZTOWNBRjRsdFNXTmhvQjRxajdHek9a"
  ],
  "posts": [
   {
@@ -10346,10 +10346,14 @@
    "url": "https://www.dhakapost.com/country/509055",
    "source": "dhakapost",
    "time": "2026-12-30T00:50:42.544352+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509056",
+   "source": "dhakapost",
+   "time": "2026-12-30T01:01:01.708619+00:00"
   }
  ],
  "titles": [
-  "বর্ষবরণে দুবাইয়ে মেট্রো চলবে টানা ৪৪ ঘণ্টা",
   "সড়কে যৌথ বাহিনীর টহল, নড়াইলে পরিস্থিতি স্বাভাবিক",
   "শীতে লাল শাক কেন খাবেন, কীভাবে খাবেন",
   "বিটিভির গণ্ডি পেরিয়ে স্যাটেলাইটের আকাশে",
@@ -10648,7 +10652,8 @@
   "নীলফামারীতে তিন মাদক কারবারির ৫ মাসের কারাদণ্ড",
   "৬৬ দিন পর পদ ফিরে পেলেন ঢাকা কলেজ ছাত্রদলের ৩ নেতা",
   "খেলাপি ঋণ কম হলে দেড় কোটির গাড়ি কিনতে পারবেন ব্যাংকের এমডি-চেয়ারম্যান",
-  "ঠাকুরগাঁওয়ে বিনামূল্যে চক্ষু শিবির, ৪৯ জনের ছানি অস্ত্রোপচার"
+  "ঠাকুরগাঁওয়ে বিনামূল্যে চক্ষু শিবির, ৪৯ জনের ছানি অস্ত্রোপচার",
+  "স্বরাষ্ট্রমন্ত্রীর পদত্যাগ দাবি করে পদ হারিয়েছিলেন, ফিরলেন যুবদল নেতা"
  ],
  "seeded": [
   "banglanews24",
