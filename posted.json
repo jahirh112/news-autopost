@@ -1,16 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72380",
-  "https://www.mzamin.com/article/72381",
-  "https://dailysangram.com/economy/banking-insurance/rVWANTt8gUNm/",
-  "https://dailysangram.com/bangladesh/education-campus/S3hFOeKC5eZK/",
-  "https://www.mzamin.com/article/72382",
-  "https://www.mzamin.com/article/72383",
-  "https://dailysangram.com/international/ECrQMRqefX8p/",
-  "https://www.mzamin.com/article/72384",
-  "https://dailysangram.com/bangladesh/education-campus/efuizHwOUXKL/",
-  "https://www.mzamin.com/article/72385",
-  "https://www.mzamin.com/article/72386",
   "https://www.mzamin.com/article/72387",
   "https://www.mzamin.com/article/72388",
   "https://www.mzamin.com/article/72390",
@@ -4999,7 +4988,18 @@
   "https://www.prothomalo.com/politics/yt6joz0fi8",
   "https://www.prothomalo.com/sports/football/uoajonrzdo",
   "https://www.prothomalo.com/video/bangladesh/08zcifh3vv",
-  "https://www.jagonews24.com/economy/news/1195723"
+  "https://www.jagonews24.com/economy/news/1195723",
+  "https://dailysangram.com/bangladesh/national/I13gSIXa3T727jkX/",
+  "https://www.dhakapost.com/international/509258",
+  "https://www.prothomalo.com/politics/6bxansagoa",
+  "https://www.jagonews24.com/education/news/1195727",
+  "https://www.dhakapost.com/politics/509259",
+  "https://www.prothomalo.com/politics/43qvwah8hg",
+  "https://www.jagonews24.com/politics/news/1195726",
+  "https://www.mzamin.com/article/75454",
+  "https://www.jagonews24.com/national/news/1195725",
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUQmZIU2swZ3RWSGstTEcxVERlWlI5MEtWZGpSY1dnVnZQME1tOGJFT0kyS2NnUXo5Zmp0R3dtZ3FuM0hwdzdUQl94eFhkVm1CNHU2dVJyMHdEbTFQMlJ2aFA5S3NpMUVabm5MclRTbjh2enl4LUhaSg",
+  "https://www.jagonews24.com/country/news/1195724"
  ],
  "posts": [
   {
@@ -11045,11 +11045,19 @@
    "url": "https://www.prothomalo.com/video/bangladesh/08zcifh3vv",
    "source": "prothomalo",
    "time": "2026-12-30T14:32:34.151090+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/I13gSIXa3T727jkX/",
+   "source": "dailysangram",
+   "time": "2026-12-30T14:40:52.717410+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509258",
+   "source": "dhakapost",
+   "time": "2026-12-30T14:41:02.932386+00:00"
   }
  ],
  "titles": [
-  "সুন্দরবনে দুই জেলেকে কুপিয়ে হত্যা, আরেকজনের হাত ও ঘাড়ে জখম",
-  "রংপুরে দুই শতাধিক নারী উদ্যোক্তার মিলনমেলা",
   "১৫ নাটক নিয়ে আসছে গোধূলি, শুরুতেই জোভান-সাদনিমার ‘মনে রেখো’",
   "সান্তা ক্লজের লাল পোশাকের ইতিহাস: বাস্তব নাকি শুধুই কল্পকাহিনি",
   "বিদেশে চিকিৎসার জন্য আবেদন, প্রধানমন্ত্রীর অনুমতি পেলেন না রাসিক প্রশাসক",
@@ -11347,7 +11355,9 @@
   "নকল ও ভেজাল পণ্য ঠেকাতে গোয়েন্দা কার্যক্রম চালাবে বিএসটিআই",
   "নতুন বছর উপলক্ষে রেনেসন্স ঢাকা গুলশানে বিশেষ আয়োজন",
   "নিখোঁজের ১৫ ঘণ্টা পর সান্তোস গোলকিপারের মরদেহ উদ্ধার",
-  "বদলে যাচ্ছে পৃথিবীর নিয়ম, কোথায় দাঁড়িয়ে বাংলাদেশ?"
+  "বদলে যাচ্ছে পৃথিবীর নিয়ম, কোথায় দাঁড়িয়ে বাংলাদেশ?",
+  "সার্বভৌমত্বে আঘাতকারীদের বিষদাঁত ভেঙে দেওয়া হবে: প্রধানমন্ত্রী",
+  "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা, করা হয় ক্রীতদাসের মতো আচরণ"
  ],
  "seeded": [
   "banglanews24",
