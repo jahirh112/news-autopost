@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/sports/football/aJQKq0DsAq4U/",
-  "https://dailysangram.com/sports/football/WG5Yxu4XpsEi/",
-  "https://dailysangram.com/economy/stock-market/bSPzmjikYc79/",
-  "https://dailysangram.com/sports/football/ORIeZ8N64COz/",
   "https://dailysangram.com/international/asia/middle-east/g6DY4awbsn5Q/",
   "https://dailysangram.com/economy/stock-market/VmcFucKUcM8e/",
   "https://dailysangram.com/economy/stock-market/z1qqfHFX6k9I/",
@@ -4999,7 +4995,11 @@
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWFHZ0gtZVJHdUZLaGY3OXUyMndKNnowcTZnNGRpMVlWMVJuTUV3bWd1T2llcWJrY0lETEVWeWRMYTBxaHV1djg4ZGZWNEFSSmpmcU5JMzl0UXoxVjhzWDRxLWh0UDRTTHVOUkxGTENZV1VuZ2hjWU85cXdPMkRyanIzOA",
   "https://www.jagonews24.com/country/news/1195412",
   "https://www.jagonews24.com/international/news/1195411",
-  "https://www.jagonews24.com/sports/news/1195410"
+  "https://www.jagonews24.com/sports/news/1195410",
+  "https://www.prothomalo.com/business/world-business/nwqz1bn5t3",
+  "https://www.dhakapost.com/education/509070",
+  "https://www.prothomalo.com/bangladesh/746pfl7hxm",
+  "https://www.jagonews24.com/sports/football/1195415"
  ],
  "posts": [
   {
@@ -10527,12 +10527,24 @@
    "url": "https://www.prothomalo.com/sports/cricket/cpheyh1lij",
    "source": "prothomalo",
    "time": "2026-12-30T02:32:24.919659+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/world-business/nwqz1bn5t3",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:50:47.810607+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/education/509070",
+   "source": "dhakapost",
+   "time": "2026-12-30T02:50:57.660564+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/746pfl7hxm",
+   "source": "prothomalo",
+   "time": "2026-12-30T02:51:07.118707+00:00"
   }
  ],
  "titles": [
-  "কুষ্টিয়া কারাগারে বিদ্রোহে নিহত বন্দিদের স্বজনদের আহাজারি, ময়নাতদন্ত আজ",
-  "লংকাবাংলায় চাকরি, অভিজ্ঞতা ছাড়াও আবেদন করুন",
-  "জম্মু-কাশ্মিরে তুষারধসে চার ভারতীয় সেনা নিহত",
   "৮ লাখ টাকা বিনিয়োগে ৩ বছরে ২ লাখ টাকা মুনাফা, ব্র্যাক ব্যাংকের বন্ডে এত আগ্রহ কেন",
   "পত্রিকা (২৯শে ডিসেম্বর): 'সর্বদলীয় বৈঠকে আওয়ামী লীগকে প্রতিরোধের ডাক'",
   "বুবলীর গলায় শাকিবের মেডেল, নায়িকার অনুভূতি যেমন",
@@ -10829,7 +10841,10 @@
   "যুক্তরাষ্ট্রের বিভিন্ন অঙ্গরাজ্যে ভয়াবহ সাইবার হামলার কারণে জরুরি অবস্থা জারি",
   "মহানবী (সা.) কোন কোন ধরনের পোশাক পরেছেন, কেমন ছিল রঙ, বৈচিত্র্য",
   "দেশনেত্রী খালেদা জিয়া একটি নাম, একটি ইতিহাস",
-  "র‍্যাপিড ফায়ারে ওয়াসিম আকরাম: হৃদয়ের খুব কাছে বাংলাদেশ, প্রিয় অভিনেত্রী মাধুরী দীক্ষিত"
+  "র‍্যাপিড ফায়ারে ওয়াসিম আকরাম: হৃদয়ের খুব কাছে বাংলাদেশ, প্রিয় অভিনেত্রী মাধুরী দীক্ষিত",
+  "২০২৬ সালে পোষা প্রাণীর পেছনে সারা বিশ্বে ব্যয় ২২৫ বিলিয়ন ডলার",
+  "১১৪৯ কোটি টাকা উপবৃত্তি ও টিউশন ফি পাবে শিক্ষার্থীরা, উদ্বোধন আজ",
+  "অর্থনৈতিক আধুনিকায়নে বিশ্বের জন্য খালেদা জিয়া দৃষ্টান্ত"
  ],
  "seeded": [
   "banglanews24",
