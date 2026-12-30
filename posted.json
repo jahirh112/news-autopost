@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72774",
-  "https://www.mzamin.com/article/72776",
-  "https://dailysangram.com/bangladesh/country-news/Qz6QVA7CYcG2/",
-  "https://dailysangram.com/bangladesh/country-news/oqKpLOrhDpZ6/",
-  "https://dailysangram.com/bangladesh/country-news/sXpmaobdE3Uy/",
-  "https://www.mzamin.com/article/72775",
   "https://www.mzamin.com/article/72777",
   "https://www.mzamin.com/article/72778",
   "https://dailysangram.com/bangladesh/country-news/El2VJJVj9Gy8/",
@@ -4999,57 +4993,15 @@
   "https://www.mzamin.com/article/75680",
   "https://www.mzamin.com/article/75679",
   "https://www.prothomalo.com/bangladesh/district/wdab5tku8z",
-  "https://www.prothomalo.com/bangladesh/capital/0wd6k2m6d4"
+  "https://www.prothomalo.com/bangladesh/capital/0wd6k2m6d4",
+  "https://www.prothomalo.com/entertainment/world-cinema/pvjp5w0l9h",
+  "https://www.prothomalo.com/sports/cricket/xyy7dbptcf",
+  "https://www.dhakapost.com/country/509295",
+  "https://www.jagonews24.com/national/news/1195771",
+  "https://www.dhakapost.com/country/509296",
+  "https://www.jagonews24.com/sports/cricket/1195770"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73077",
-   "time": "2026-12-23T18:21:03.367729+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73076",
-   "time": "2026-12-23T18:21:13.446971+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73075",
-   "time": "2026-12-23T18:21:26.151954+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73074",
-   "time": "2026-12-23T18:21:39.219978+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73070",
-   "time": "2026-12-23T18:21:54.868396+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73067",
-   "time": "2026-12-23T18:22:07.078249+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73051",
-   "time": "2026-12-23T18:22:19.267395+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73047",
-   "time": "2026-12-23T18:22:31.099974+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73046",
-   "time": "2026-12-23T18:22:42.170857+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/asia/middle-east/Wb6JRBlerYKr/",
-   "time": "2026-12-23T18:31:02.042627+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73045",
-   "time": "2026-12-23T18:31:16.711446+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73105",
-   "time": "2026-12-23T18:31:29.450200+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73108",
    "time": "2026-12-23T19:00:56.880428+00:00"
@@ -11203,12 +11155,24 @@
    "url": "https://www.prothomalo.com/bangladesh/capital/0wd6k2m6d4",
    "source": "prothomalo",
    "time": "2026-12-30T18:20:52.750816+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/world-cinema/pvjp5w0l9h",
+   "source": "prothomalo",
+   "time": "2026-12-30T18:30:57.792089+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/cricket/xyy7dbptcf",
+   "source": "prothomalo",
+   "time": "2026-12-30T18:31:28.679702+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509295",
+   "source": "dhakapost",
+   "time": "2026-12-30T18:31:39.097772+00:00"
   }
  ],
  "titles": [
-  "আকবর বিশ্বকাপ জেতানো অধিনায়ক, তবু জাতীয় দলের দরজা খুলছে না কেন",
-  "কুইজ বিজয়ীরা পেলেন ঢাকা–ইস্তাম্বুল–ঢাকা এয়ার টিকিটসহ নানা পুরস্কার",
-  "বাণিজ্য সহজ করতে ৩ ডিজিটাল প্লাটফর্ম চালু",
   "প্রবাসী বাংলাদেশিদের বিনিয়োগ ও অংশগ্রহণে এগিয়ে আসতে হবে : অর্থমন্ত্রী",
   "জাতীয় ক্রিকেট দলের হেড কোচের পদত্যাগ",
   "ভিটামিন এ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড চলছে, লক্ষ্য সোয়া ২ কোটি শিশু",
@@ -11505,7 +11469,10 @@
   "গণতন্ত্রের লড়াইয়ে খালেদা জিয়া নোবেল পাওয়ার যোগ্য ছিলেন",
   "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি",
   "কেন এই নাটক করতে দেওয়া হলো, ভারত সরকারকে জবাব দিতে হবে: প্রতিমন্ত্রী শামা ওবায়েদ",
-  "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে"
+  "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে",
+  "বছর শেষে দেশের দর্শক নেটফ্লিক্সের কোন ১০ সিনেমায় মেতেছেন",
+  "গম্ভীরকে শামির খোঁচা, ‘হিটলার নয়, কোচের বন্ধু হওয়া উচিত’",
+  "পাটগ্রাম সীমান্তে নিহত বাংলাদেশির মরদেহ হস্তান্তর করল বিএসএফ"
  ],
  "seeded": [
   "banglanews24",
