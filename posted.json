@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72777",
-  "https://www.mzamin.com/article/72778",
-  "https://dailysangram.com/bangladesh/country-news/El2VJJVj9Gy8/",
-  "https://www.mzamin.com/article/72779",
-  "https://dailysangram.com/bangladesh/politics/jtZxij4nugAL/",
-  "https://dailysangram.com/bangladesh/country-news/Ve3TXPr8962U/",
-  "https://www.mzamin.com/article/72780",
-  "https://www.mzamin.com/article/72782",
-  "https://www.mzamin.com/article/72781",
   "https://dailysangram.com/economy/banking-insurance/RT7zaLGlSeKw/",
   "https://dailysangram.com/bangladesh/country-news/px2SF2g9G0iV/",
   "https://www.mzamin.com/article/72783",
@@ -4999,7 +4990,16 @@
   "https://www.dhakapost.com/country/509295",
   "https://www.jagonews24.com/national/news/1195771",
   "https://www.dhakapost.com/country/509296",
-  "https://www.jagonews24.com/sports/cricket/1195770"
+  "https://www.jagonews24.com/sports/cricket/1195770",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FSVozcE5sMTlscXNIOXI3ZHlKcWJwMHY5ZHY1THpkdk5WWThxRk5kRHFSTmFTeFJZbnJXeF9Od3o1Q2RtOFhYcTdkN1hxRGdrb184ejhkWGMxTDFTaENCYld4aHdrWEROZkxyWV9B",
+  "https://www.banglanews24.com/national/news/bd/1703141.details",
+  "https://www.jagonews24.com/country/news/1195772",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMjQ5ZEJSdDNiRkRDNVV4Y0RpNThnWjhoay0tdGd6Q3NmWExGZC13ZldYbkY4bHZQcWZlUENweW1LZk9PZThzenVkTVlOS2dWYzlwb2h3Zm9tOTRXaWhfQm1GSlBDNHNWNmdIcVZiUEdZU0ZfRkQ5RHNxdUwtLUxzdklIYkluTFE",
+  "https://news.google.com/rss/articles/CBMivgRBVV95cUxNaWRPRTMtbnBnZUM4ZE1xYmpHMk1aWjBsdXBMMWRucEhmVmFaLXpIdldRUVNWYzh0eEgxQTVaNmQ3VmdzQ1h6Tzd1TDVSQllqc2R0NVNxbFFQcktMS3dWLVpGSUpiYldySURjaHVOYU9fQ0dtUlh4dm53NVhuQklMcDMyNG44dE00NjQ4d2NFOUNvOVg3YWRvN203QzBMaTdIcjBVV3BGdXlLXzIwT2xBajJwYVA2SXZjS21SNWtCRTJZQ1BnbEtUSFR3UE8tRjc2YlNEblRGV3dnZFFVUjNEUnVITmp6ZXhBMkFwSFhqSVJVbjZhR2pIRlpSVE4zWWdpUDQyYllab2p0aERDQXBCSk9aUnRXc2trUHJJakZDNHdXcmV6aGhlU24xeXZlc1JnNWtQQzZNLUJRcHh3WnJkUzJodHhnWGRkUGJ4TTAwUWd5TUR5UnFWMzMyX29qaU10U0pmdjFBQzdaT3dud0MwYVBNMXcxLVE1aUk3WlZaSkljWG9nWDR5a2kyUHM2cGVkTFU1WnBhN3ZSUWRSVURNVlQ5RG9DMnV1X3kwTjUtRlNEU05maTRXbWNKc3lLLXV5ZkRQYTJZdWtfbWxkMTJCNjIyNS1ZMzdQYVhCdTJJSlcyUW1zdTFaVGFxU0lIRXNmZDlud0drUHJNb0k2VjZSNUhXOGFOUmtaRGRfb3NLb2Z1U0NteGs5Sk5Xc29WMTZYZW5obmZlRFB1TWNBYktrUXcxYmdVdE5KWndUQjNR",
+  "https://news.google.com/rss/articles/CBMiywVBVV95cUxOWHE5N25PRjMzdWFnUUQzbkt5VGtQNW1IaEpyNzdFS0dxSkR1OE03RklLenRNWWFUeW5NYnZxR0RXODRrcktobFE0ZzJmcmdKMW1pVWR4SWVfVUJzMHYxc3JyZkR3c2pKUE53dGc1TGlQbl9HQ1FsQnQ0TTFadk1NVzIxaHJSQVNlWmVfcmtSMGdvU0Zxa2JGczZZcTJUY3haYzZEUUZKaFN2OWZIYjNTdjEzdy02QThUREpiY3lLdlpsRmJXWkNNb3FHQjVHbjAzV2dvc1NfNFdxVDJORjdmRDB5THdlX2lCRXRhTW4tMnRDNkJPQ0N3Yi03U3RycldfdGlWM3pUQlM2OFc0VjBuNzZ6OFJYdU9QZ1pCYjRhTnZ5dGhSaWViVTloTVNwME5EelhMV2dPSnZjbHRaWlBKUlpySWtDOXRiYnVzNktGU1B6WldmbmVabk0zMmc3UlNPSGtlSFlEeWJJcHZPMjUyeHltYU90bkd1LWtOenpoQnF3LVdDam93S1VzRWw2REFpVGFyMTAzMVZTbDVldXFzakdiMlc4VmxXTGlYWU1zOGhKQWY3cmNQUF9kZDlwUlJHLVNzOUY5WGVIWEc4NWJCanFmTmxWbF9sVEgzNnRIeWZKcnBueTlyYm9zb0Z6QkowVTRJdUhXT0R4SzdnRW1PSlhhTnVQNnFGNjJMTF9kOENNWW9iWC16X2V3ME1INHFsd2duQk1ycVZNbExfUkg2OHRBeGt5alF0OEloZTFvWTNpUmJSZFRGYWstSmt1eEFtQ0RMOWJvRXlIcmhLZGFtTEh4V1JhaTBtNTBQbXBoT3o0ZFVGU1poX09KSHRrZVlaQlN0TGR3aW15UDgwOGZQeHNONkhDMENOcF9VOXQ3VEwzOUtneUYtNXBOT2pKSG9KUzJ0Z2k3VXJVZmRmT2dUTGVjQjlnMEFRamYw",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuMmpOWi1Xb0JkLWpEVnNxdmZJVXVvZWV1TDVfUVJ3WG9PVlpmSzUyaHhYaDE2bTg3Ry1TZkZGSzkxN2JmR19UWjFoLUxmYl9ZV21YNl9SNXZnVWRkbDFPak9ZeFhOWlg1RkRBUGRyQQ",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hTnJxUFEyV1hjbzltb2x2ZHNOV0dRWldzY1pFODRoQzRuSzdaWEV3Mk1HM3M3VnN2cVF2dDcwdk1PS01JZ2p1WTlUaWFpSDJ2SW9leElNandqSVJQQW1oaEFpV3dvQUQ1bWF5dG1tZkNROWFiRl96dzc0b1A0dw",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SWHpwQzkxY1I3ajFCeE5KcmxkSVV0YXFySnN2OTNnQW1GUlJQdlRzdVEzNW5PclF2NlN2TWJYVjJ4THlWZHlnRFFJQll3RTE0enlFNU1EMS1xX2toVHlrWjk4dHNwanBXZzA0WXRwVm11YWZtMVprazVyajdNZw"
  ],
  "posts": [
   {
@@ -11170,10 +11170,14 @@
    "url": "https://www.dhakapost.com/country/509295",
    "source": "dhakapost",
    "time": "2026-12-30T18:31:39.097772+00:00"
+  },
+  {
+   "url": "https://www.banglanews24.com/national/news/bd/1703141.details",
+   "source": "banglanews24",
+   "time": "2026-12-30T18:41:08.064339+00:00"
   }
  ],
  "titles": [
-  "প্রবাসী বাংলাদেশিদের বিনিয়োগ ও অংশগ্রহণে এগিয়ে আসতে হবে : অর্থমন্ত্রী",
   "জাতীয় ক্রিকেট দলের হেড কোচের পদত্যাগ",
   "ভিটামিন এ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড চলছে, লক্ষ্য সোয়া ২ কোটি শিশু",
   "বাংলাদেশের তীব্র নিন্দা ও প্রতিবাদ, ভারত যা বলল",
@@ -11472,7 +11476,8 @@
   "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে",
   "বছর শেষে দেশের দর্শক নেটফ্লিক্সের কোন ১০ সিনেমায় মেতেছেন",
   "গম্ভীরকে শামির খোঁচা, ‘হিটলার নয়, কোচের বন্ধু হওয়া উচিত’",
-  "পাটগ্রাম সীমান্তে নিহত বাংলাদেশির মরদেহ হস্তান্তর করল বিএসএফ"
+  "পাটগ্রাম সীমান্তে নিহত বাংলাদেশির মরদেহ হস্তান্তর করল বিএসএফ",
+  "বাংলাদেশ-ভারত সীমান্তের ঘটনায় যা বললো পাকিস্তান"
  ],
  "seeded": [
   "banglanews24",
