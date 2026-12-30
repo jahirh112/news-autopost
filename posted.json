@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/cQZQkr0JeMFWdcw7/",
-  "https://dailysangram.com/bangladesh/country-news/b6k3z74bac37H2Gp/",
-  "https://dailysangram.com/bangladesh/court/wqZJnHsxKzaP7aQL/",
-  "https://dailysangram.com/bangladesh/capital/N3jUweBNzbNVz2Ma/",
-  "https://dailysangram.com/bangladesh/politics/EaOfOxJMeO8Ff914/",
-  "https://dailysangram.com/bangladesh/politics/Lr9LM44lfVWTPifE/",
-  "https://dailysangram.com/bangladesh/country-news/vpQ9B83k2XnKyfpZ/",
-  "https://dailysangram.com/bangladesh/capital/HoDNAaMcYRz0xJ9t/",
-  "https://dailysangram.com/bangladesh/politics/aB7j29AwQVJ9buzH/",
-  "https://dailysangram.com/bangladesh/politics/YwX0L10uTtJbVkee/",
   "https://dailysangram.com/bangladesh/country-news/lABnU6IggcSdTn4H/",
   "https://dailysangram.com/bangladesh/politics/F6565cDCN88Zx8he/",
   "https://www.mzamin.com/article/72721",
@@ -4999,7 +4989,17 @@
   "https://www.jagonews24.com/health/news/1195760",
   "https://www.dhakapost.com/country/509287",
   "https://www.prothomalo.com/bangladesh/district/u8fnhkucu4",
-  "https://www.jagonews24.com/education/news/1195759"
+  "https://www.jagonews24.com/education/news/1195759",
+  "https://www.prothomalo.com/business/economics/nmhem5xdnx",
+  "https://www.dhakapost.com/campus/509288",
+  "https://www.dhakapost.com/national/509286",
+  "https://www.prothomalo.com/bangladesh/zko35sm2cp",
+  "https://www.dhakapost.com/campus/509285",
+  "https://www.prothomalo.com/video/bangladesh/m7imkn8vw3",
+  "https://www.jagonews24.com/national/news/1195755",
+  "https://www.dhakapost.com/country/509283",
+  "https://www.jagonews24.com/international/news/1195754",
+  "https://www.dhakapost.com/international/509282"
  ],
  "posts": [
   {
@@ -11127,19 +11127,59 @@
    "url": "https://www.prothomalo.com/bangladesh/district/g546zj3ml4",
    "source": "prothomalo",
    "time": "2026-12-30T16:31:02.666259+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/nmhem5xdnx",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:40:55.552498+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/509288",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:41:49.666702+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509286",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:41:59.769697+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/zko35sm2cp",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:42:10.430267+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/509285",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:42:21.523778+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/m7imkn8vw3",
+   "source": "prothomalo",
+   "time": "2026-12-30T16:42:30.727910+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/national/news/1195755",
+   "source": "jagonews24",
+   "time": "2026-12-30T16:42:40.401552+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509283",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:42:52.727641+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/international/news/1195754",
+   "source": "jagonews24",
+   "time": "2026-12-30T16:43:04.443339+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509282",
+   "source": "dhakapost",
+   "time": "2026-12-30T16:43:31.485394+00:00"
   }
  ],
  "titles": [
-  "প্রত্যর্পণ অনেক জটিল, হাসিনা স্বেচ্ছায় ফিরতে চান, সেটা অনুসরণ করাই স্বাভাবিক: ভারত",
-  "স্মিথ-ইংলিসে লড়াইয়ে ফিরল অস্ট্রেলিয়া, শেষ দিনে অপেক্ষা রোমাঞ্চের",
-  "রাশফোর্ডের বায়ার্নে যাওয়ার পথে বড় বাধা বেতন",
-  "পুলিশ কর্মকর্তাকে মাটিতে ফেলে কিল, ঘুষি, লাথি, স্বরাষ্ট্রমন্ত্রী বললেন, ‘কঠোর ব্যবস্থা নেব’",
-  "হত্যা মামলায় মিরপুরের ‘বাটখারা সোহেল’ ভোলায় গ্রেপ্তার",
-  "শেখ হাসিনা ফিরে গেলেও কেন জটিলতা বাড়ল?",
-  "বেসবল-সফটবল অ্যাসোসিয়েশনের সভাপতি শামীম, সম্পাদক আশিক",
-  "বীর প্রতীক ক্যাপ্টেন সিতারা বেগম আর নেই",
-  "বসুন্ধরা কিংসের বড় জয়",
-  "কারিগরি সমস্যায় লেনদেন নিষ্পত্তিতে বিঘ্ন, ডিএসইর দুঃখ প্রকাশ",
   "বড় বোনের নাম আর্জেন্টিনা, ছোট বোনের নাম গ্রিস",
   "টানা তৃতীয়বার উত্তরা ক্লাবের সভাপতি ফয়সাল তাহের",
   "নেপালে চ্যাম্পিয়ন নীড়",
@@ -11429,7 +11469,17 @@
   "আদালতের নির্দেশ ছাড়া নাগরিকের মোবাইল ফোন পরীক্ষা করা আইনের পরিপন্থি",
   "বন্ধুসভার অনুমোদিত কার্যনির্বাহী কমিটি ২০২৭",
   "ক্রীড়াঙ্গনে খালেদা জিয়াকে স্মরণ",
-  "ভারত প্রমাণ করেছে স্বৈরাচার হাসিনা বাংলাদেশে তাদের মুখ্যমন্ত্রী ছিল: প্রতিমন্ত্রী শাহে আলম"
+  "ভারত প্রমাণ করেছে স্বৈরাচার হাসিনা বাংলাদেশে তাদের মুখ্যমন্ত্রী ছিল: প্রতিমন্ত্রী শাহে আলম",
+  "রিটার্ন জমা পড়েছে সাড়ে ৪১ লাখ, জানুয়ারি থেকে রিটার্ন জমায় জরিমানা",
+  "ঢাবিতে ছাত্রশক্তি-বামপন্থিদের সংঘর্ষ, আহত অন্তত ৭",
+  "বছরের শেষ গণশুনানিতে অসহায় মানুষদের জীবনসংগ্রামের কথা শুনলেন ডিসি জাহিদ",
+  "প্রতিবেদকেরও তো আবেগ-অনুভূতি আছে",
+  "এআইয়ের যুগে পিছিয়ে পড়ার শঙ্কায় ঢাবির আইবিএ, প্রয়োজন বড় গবেষণা তহবিল",
+  "বিশেষ বিসিএস হতে দেব না, রাজপথে থাকব: নাহিদ ইসলাম",
+  "ইউপি নির্বাচনে দায়িত্ব পালনে কর্মকর্তাদের নির্দেশ মন্ত্রিপরিষদ বিভাগের",
+  "রাজনৈতিক প্রতিহিংসায় খালেদা জিয়াকে মৃত্যুর দিকে ঠেলে দেওয়া হয়েছে : সংস্কৃতিমন্ত্রী",
+  "জাপানে ৫.১ মাত্রার ভূমিকম্প, কেঁপে উঠলো একাধিক শহর",
+  "সমুদ্রপথে ইতালিতে পৌঁছানোর শীর্ষে বাংলাদেশি অভিবাসীরা"
  ],
  "seeded": [
   "banglanews24",
