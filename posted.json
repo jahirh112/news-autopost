@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/70649",
-  "https://dailysangram.com/bangladesh/country-news/UPrk79kVd02c/",
-  "https://dailysangram.com/bangladesh/country-news/36xqTyzyqKCN/",
-  "https://www.mzamin.com/article/70651",
-  "https://www.mzamin.com/article/70650",
-  "https://dailysangram.com/sports/football/x0MDODXaCogn/",
-  "https://dailysangram.com/bangladesh/country-news/1RwSMs5aoLPZ/",
-  "https://dailysangram.com/bangladesh/country-news/sNgEsrvUMyz8/",
   "https://dailysangram.com/sports/VtpseQB2vfTz/",
   "https://www.mzamin.com/article/70652",
   "https://www.mzamin.com/article/70653",
@@ -4999,13 +4991,17 @@
   "https://dailysangram.com/economy/entrepreneurs/",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBINThoWE42MGhLeHZ5UW5kNFdhU3ZFa3FxQ0lJSXRFM05ydjJGX3RKOHRJVjBtUFpKVGlyUzNUSmg5eF9nNmlERnJ5ODdzUGQxZXlQY1dyMXVUMUhiOU04MjNIR3RxcGttMktIX2hrM3pCZ3B0ZG9mRmViOA",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xQjlRYnlqLWxLQ0I4ZnRwRHJYdS1pR3pFNmdudVpjaVB6dTc1clZKbjBwQWdzNXpVY1pGN2RYRzVfcThHOExmQ1NuQk5nbjlEX2x4Z2pacUoxV1pjNEFOcTAxa2U1SmJHS2licDU1cmxlQm9HbGVUa0xBaw",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzXzVubi1JNVNaQlY0WFBDN0VKOUJ0TlJGMVRuSGJzRFRLTzJRbDRmUkY2d3V6X09zbW1iS200bnRXNzBrTF9hMzZnUXBvOGtSR2hWSkQxYi0"
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzXzVubi1JNVNaQlY0WFBDN0VKOUJ0TlJGMVRuSGJzRFRLTzJRbDRmUkY2d3V6X09zbW1iS200bnRXNzBrTF9hMzZnUXBvOGtSR2hWSkQxYi0",
+  "https://www.dhakapost.com/jobs-career/509064",
+  "https://dailysangram.com/sports/football/B93GlBn2RpyN/",
+  "https://dailysangram.com/sports/97buTPXt8J0P/",
+  "https://dailysangram.com/sports/oRHPea9MDKd8/",
+  "https://dailysangram.com/sports/cricket/QlOUvdoLTLAb/",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VZU40ckJyTGJqdUlwRWtTQXhpLUJTR2FJV2NEaDRwcUw3VC1jdTFVSnVtWlNmZFIyQ29VUmVacWg3cWdvWWNyNUprUlliYXBaT1dTTTBEQlRyZnZ2enY3RXB5VENQQndLR2c0",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xTm9Ub1d2aFVOOWJ2WHNaRG40MVFYRVJMRU16emtkb2hOakRpdTZSQnNlbml3VkctbkFPeEthQ2JiSWhRTUN6UnNIb1dHUUxnbG0wNENpa3A",
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE42SS1HSVdpZnp4VWZ5UzVWVE01cW5LMzVDSE00X2FuMDRmX2JmelpVbXphQ0k3WnNGSmp3Z0JjcFRpalJXMXY0QXdjMjJraWRlcGU5WXZYOG1XMHBkWmdIVG53OXhSZFU5Qmc"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72946",
-   "time": "2026-12-23T02:00:45.194190+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72947",
    "time": "2026-12-23T03:10:50.991180+00:00"
@@ -10426,14 +10422,34 @@
    "url": "https://dailysangram.com/sports/cricket/dAScenMY4OKg/",
    "source": "dailysangram",
    "time": "2026-12-30T01:51:12.414413+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/509064",
+   "source": "dhakapost",
+   "time": "2026-12-30T02:01:00.203309+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/football/B93GlBn2RpyN/",
+   "source": "dailysangram",
+   "time": "2026-12-30T02:01:10.276440+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/97buTPXt8J0P/",
+   "source": "dailysangram",
+   "time": "2026-12-30T02:01:19.268772+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/oRHPea9MDKd8/",
+   "source": "dailysangram",
+   "time": "2026-12-30T02:01:29.152327+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/sports/cricket/QlOUvdoLTLAb/",
+   "source": "dailysangram",
+   "time": "2026-12-30T02:01:37.911641+00:00"
   }
  ],
  "titles": [
-  "ডিম আগে না মুরগি, বিজ্ঞানীরা জানালেন প্রকৃত উত্তর",
-  "টিভিতে আজকের খেলার সূচি",
-  "সপ্তাহে দুই দিন ছুটিসহ নগদে চাকরি, বিমাসহ রয়েছে প্রভিডেন্ট ফান্ড",
-  "চারণ সাংবাদিক মোনাজাতউদ্দিনকে হারানোর ৩১ বছর, উদঘাটন হয়নি মৃত্যুর রহস্য",
-  "এক হাজার গোল করা প্রথম ব্যালন ডি’অর জয়ের চেয়েও বড় কিছু হবে : রোনালদো",
   "ভারতের মণিপুরে সশস্ত্র গোষ্ঠীর গুলিতে ৭ জন নিহত",
   "আজ টিভিতে যা দেখবেন (২৯ ডিসেম্বর, ২০২৬)",
   "গোলাপি পোশাকে পূর্ণিমাকে দেখে মজার মন্তব্য ভক্তদের",
@@ -10728,7 +10744,12 @@
   "তীব্র শীতে বিপর্যস্ত কুড়িগ্রামের জনজীবন",
   "আলিয়ার অনুরোধেই কি সম্প্রচার হচ্ছে না করণের শো?",
   "কেপটাউন টেস্টের আগে ইংল্যান্ড দলে নতুন মুখ",
-  "নিউজিল্যান্ডের বিপক্ষে লায়ন বাদ, অস্ট্রেলিয়ায় নতুন ২ মুখ"
+  "নিউজিল্যান্ডের বিপক্ষে লায়ন বাদ, অস্ট্রেলিয়ায় নতুন ২ মুখ",
+  "লাজ ফার্মায় চাকরি, রয়েছে ওভারটাইম ভাতা সুবিধা",
+  "পাকিস্তানকে হারিয়ে শ্রেষ্ঠত্ব ধরে রাখল ভারত",
+  "এক গোলে হেরে সাফের সেমিফাইনাল থেকে বিদায় বাংলাদেশের",
+  "মিনি ফুটবল টুর্নামেন্টের ফাইনাল ও পুরস্কার বিতরণে এমপি আরমান",
+  "হৃদয়ের অপরাজিত ২৪২ রানে ৩০ রানের লিড বাংলাদেশের"
  ],
  "seeded": [
   "banglanews24",
