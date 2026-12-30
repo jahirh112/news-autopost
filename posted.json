@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71664",
-  "https://dailysangram.com/bangladesh/immigrants/Qa0XBfjb6435/",
-  "https://dailysangram.com/bangladesh/country-news/LvXfw390UvG6/",
   "https://dailysangram.com/bangladesh/country-news/dCCPDOhC8EIQ/",
   "https://dailysangram.com/bangladesh/country-news/OBVuVTKBvzEb/",
   "https://dailysangram.com/bangladesh/country-news/y5Xf8ZYgvBF7/",
@@ -4999,13 +4996,12 @@
   "https://www.dhakapost.com/country/509159",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0s0UUpMb1NQc0lfMkMwTUNtNlVDTnMwR3BGLVNsaXVkUUdvNVk4UWxGc1gzeHBXbzFqQ1IzQjZsTFN1c1pKYWswOVp5bmR1RkNkNG1fc0FzZVZSQVVHckNQSHREcjROWlpVcXdmQ0htSDVMVFhkekEzdl9RRFRCclVpVEpVY1loT3VlXw",
   "https://www.jagonews24.com/probash/news/1195572",
-  "https://www.jagonews24.com/country/news/1195571"
+  "https://www.jagonews24.com/country/news/1195571",
+  "https://www.dhakapost.com/country/509167",
+  "https://nagorik.prothomalo.com/durporobash/8vz40lztgs",
+  "https://www.jagonews24.com/economy/news/1195585"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72991",
-   "time": "2026-12-23T09:38:43.343056+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/international-business/DpQJJMTvmkituiz0/",
    "time": "2026-12-23T09:50:43.920175+00:00"
@@ -11014,10 +11010,14 @@
    "url": "https://www.dhakapost.com/sports/509156",
    "source": "dhakapost",
    "time": "2026-12-30T09:33:42.233757+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509167",
+   "source": "dhakapost",
+   "time": "2026-12-30T09:41:45.941899+00:00"
   }
  ],
  "titles": [
-  "‘ওর আম্মা ডাকে মধু ছিল, সেই ডাক আর শুনতে পাব না’",
   "কুষ্টিয়া কারাগারে বিশৃঙ্খলার চেষ্টার পর বন্দীদের সঙ্গে সাক্ষাৎ বন্ধ",
   "দর্শককে ব্যাট দিয়ে আঘাত করে জরিমানা গুনতে হলো মার্করামকে",
   "ভারত-বাংলাদেশ সম্পর্ক অবনতির আঁচ খেলাধুলায় লাগবে না, বিশ্বাস আমিনুলের",
@@ -11316,7 +11316,8 @@
   "প্রতিমন্ত্রী হুমায়ুন কবিরের সঙ্গে বিমসটেকের মহাসচিবের বিদায়ী সাক্ষাৎ",
   "রাষ্ট্রদ্রোহের অভিযোগে অবসরপ্রাপ্ত সেনা কর্মকর্তা গ্রেপ্তার",
   "৭০ হাজার টন ইউরিয়া সার কিনবে সরকার",
-  "সমর্থকদের কাছে ক্ষমা চাইলেন চেলসির ডিফেন্ডার ফোফানা"
+  "সমর্থকদের কাছে ক্ষমা চাইলেন চেলসির ডিফেন্ডার ফোফানা",
+  "কালো শকুন পালিয়ে গিয়েও দেশবাসীকে শান্তি দিচ্ছে না : ডা. শফিকুর রহমান"
  ],
  "seeded": [
   "banglanews24",
