@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72387",
-  "https://www.mzamin.com/article/72388",
-  "https://www.mzamin.com/article/72390",
-  "https://www.mzamin.com/article/72389",
-  "https://www.mzamin.com/article/72391",
   "https://dailysangram.com/economy/banking-insurance/6LVwDv4CAruq/",
   "https://dailysangram.com/bangladesh/country-news/fN22hrQjxoRC/",
   "https://dailysangram.com/bangladesh/country-news/mnpnU9TR3cdA/",
@@ -4999,25 +4994,14 @@
   "https://www.mzamin.com/article/75454",
   "https://www.jagonews24.com/national/news/1195725",
   "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUQmZIU2swZ3RWSGstTEcxVERlWlI5MEtWZGpSY1dnVnZQME1tOGJFT0kyS2NnUXo5Zmp0R3dtZ3FuM0hwdzdUQl94eFhkVm1CNHU2dVJyMHdEbTFQMlJ2aFA5S3NpMUVabm5MclRTbjh2enl4LUhaSg",
-  "https://www.jagonews24.com/country/news/1195724"
+  "https://www.jagonews24.com/country/news/1195724",
+  "https://www.bbc.com/bengali/articles/crgjj5j331lwo",
+  "https://www.dhakapost.com/national/509264",
+  "https://www.prothomalo.com/lifestyle/health/y6988cukz6",
+  "https://www.prothomalo.com/video/sports/fp1t7x1uvq",
+  "https://www.jagonews24.com/entertainment/news/1195731"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/GlyRNZlWU3Or42zk/",
-   "time": "2026-12-23T14:41:13.145590+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73037",
-   "time": "2026-12-23T14:50:46.652731+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73038",
-   "time": "2026-12-23T14:51:01.870780+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73036",
-   "time": "2026-12-23T14:51:24.425932+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73041",
    "time": "2026-12-23T15:10:45.040770+00:00"
@@ -11055,12 +11039,24 @@
    "url": "https://www.dhakapost.com/international/509258",
    "source": "dhakapost",
    "time": "2026-12-30T14:41:02.932386+00:00"
+  },
+  {
+   "url": "https://www.bbc.com/bengali/articles/crgjj5j331lwo",
+   "source": "bbc_bn",
+   "time": "2026-12-30T14:51:05.073325+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509264",
+   "source": "dhakapost",
+   "time": "2026-12-30T14:51:17.815425+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/health/y6988cukz6",
+   "source": "prothomalo",
+   "time": "2026-12-30T14:51:31.313387+00:00"
   }
  ],
  "titles": [
-  "১৫ নাটক নিয়ে আসছে গোধূলি, শুরুতেই জোভান-সাদনিমার ‘মনে রেখো’",
-  "সান্তা ক্লজের লাল পোশাকের ইতিহাস: বাস্তব নাকি শুধুই কল্পকাহিনি",
-  "বিদেশে চিকিৎসার জন্য আবেদন, প্রধানমন্ত্রীর অনুমতি পেলেন না রাসিক প্রশাসক",
   "থার্টি ফার্স্ট নাইটে গাজীপুরে আতশবাজি, ফানুস ও উন্মুক্ত কনসার্ট নিষিদ্ধ",
   "ফেসবুকে ঘোষণা দিয়ে জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে তালা, নামফলক ভাঙচুর",
   "সন্ত্রাস নির্মূল ও জননিরাপত্তা নিশ্চিতে সারা দেশে ‘যৌথ অপারেশন’ শুরু",
@@ -11357,7 +11353,10 @@
   "নিখোঁজের ১৫ ঘণ্টা পর সান্তোস গোলকিপারের মরদেহ উদ্ধার",
   "বদলে যাচ্ছে পৃথিবীর নিয়ম, কোথায় দাঁড়িয়ে বাংলাদেশ?",
   "সার্বভৌমত্বে আঘাতকারীদের বিষদাঁত ভেঙে দেওয়া হবে: প্রধানমন্ত্রী",
-  "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা, করা হয় ক্রীতদাসের মতো আচরণ"
+  "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা, করা হয় ক্রীতদাসের মতো আচরণ",
+  "সেনা-পুলিশের যৌথ অভিযানের 'টার্গেট' কারা, চলবে কতদিন?",
+  "যশোরের সেই এসপি এবার সাময়িক বরখাস্ত",
+  "দেশের স্বাস্থ্য খাতে আলোচিত ৫ রোগ"
  ],
  "seeded": [
   "banglanews24",
