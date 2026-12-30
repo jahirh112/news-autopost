@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71311",
-  "https://www.mzamin.com/article/71310",
-  "https://www.mzamin.com/article/71312",
-  "https://dailysangram.com/bangladesh/country-news/QX3lPpCtErDg/",
-  "https://www.mzamin.com/article/71313",
-  "https://dailysangram.com/bangladesh/country-news/bUDvooshCTgU/",
-  "https://www.mzamin.com/article/71314",
-  "https://www.mzamin.com/article/71315",
   "https://dailysangram.com/bangladesh/education-campus/74eDaAemu8mc/",
   "https://www.mzamin.com/article/71316",
   "https://www.mzamin.com/article/71317",
@@ -4999,7 +4991,15 @@
   "https://www.jagonews24.com/national/news/1195517",
   "https://www.jagonews24.com/politics/news/1195516",
   "https://www.jagonews24.com/country/news/1195515",
-  "https://www.jagonews24.com/entertainment/news/1195514"
+  "https://www.jagonews24.com/entertainment/news/1195514",
+  "https://www.dhakapost.com/sports/509133",
+  "https://dailysangram.com/bangladesh/politics/hn4z5dXeoDIm/",
+  "https://www.prothomalo.com/world/middle-east/phaansir-mnyce-abicl-saaddaam",
+  "https://www.jagonews24.com/campus/news/1195522",
+  "https://www.prothomalo.com/world/usa/n9d3qx1tpw",
+  "https://www.jagonews24.com/ekushey-book-fair/news/1195521",
+  "https://www.jagonews24.com/country/news/1195519",
+  "https://www.jagonews24.com/country/news/1195513"
  ],
  "posts": [
   {
@@ -10916,10 +10916,14 @@
    "url": "https://www.prothomalo.com/bangladesh/9g1rbpv4mr",
    "source": "prothomalo",
    "time": "2026-12-30T07:11:15.509697+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509133",
+   "source": "dhakapost",
+   "time": "2026-12-30T07:20:57.311219+00:00"
   }
  ],
  "titles": [
-  "স্বাধীনতা ও সার্বভৌমত্ব সম্পর্কে খালেদা জিয়ার দর্শন হৃদয়ে ধারণ করতে হবে",
   "‘বড় সাজ্জাদের’ অন্যতম সহযোগী সন্ত্রাসী বোরহান গ্রেপ্তার",
   "আটটি আলোর পাঠশালায় পোশাক বিতরণ",
   "বিবিসি বাংলা লাইভ: ভারত-বাংলাদেশ সীমান্তে শেখ হাসিনার উপস্থিতির ব্যাখ্যা চেয়ে ভারতীয় হাইকমিশনারকে তলব",
@@ -11218,7 +11222,8 @@
   "জনস্বাস্থ্য প্রকৌশলের পানি ও স্যানিটেশন প্রকল্পে অনিয়ম, দুদকের অভিযান",
   "কিউবায় যুক্তরাষ্ট্রের অভিযানকে সমর্থন জানালেন ফিদেলের মেয়ে",
   "একটা বল, একটা শূন্য এবং নীরবতার নাম ডোনাল্ড ‘ডাক’",
-  "একা চীনে যেতে বাধা, ইমিগ্রেশন থেকে ফেরত পাঠানো হলো নারী শিক্ষার্থীকে"
+  "একা চীনে যেতে বাধা, ইমিগ্রেশন থেকে ফেরত পাঠানো হলো নারী শিক্ষার্থীকে",
+  "গোল করেই সমালোচনার জবাব দিলেন মারমুশ"
  ],
  "seeded": [
   "banglanews24",
