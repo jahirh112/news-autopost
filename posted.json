@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72028",
-  "https://www.mzamin.com/article/72029",
   "https://www.mzamin.com/article/72031",
   "https://www.mzamin.com/article/72032",
   "https://www.mzamin.com/article/72030",
@@ -4999,7 +4997,9 @@
   "https://dailysangram.com/bangladesh/accidents/6AENselRKQVjXVqu/",
   "https://www.dhakapost.com/health/509216",
   "https://www.prothomalo.com/sports/football/puocp5owel",
-  "https://www.jagonews24.com/sports/news/1195666"
+  "https://www.jagonews24.com/sports/news/1195666",
+  "https://dailysangram.com/bangladesh/crime/eG8MHBwCbEYJHjIy/",
+  "https://www.prothomalo.com/bangladesh/district/xqdz439djw"
  ],
  "posts": [
   {
@@ -11012,11 +11012,19 @@
    "url": "https://www.dhakapost.com/health/509216",
    "source": "dhakapost",
    "time": "2026-12-30T12:11:08.465607+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/crime/eG8MHBwCbEYJHjIy/",
+   "source": "dailysangram",
+   "time": "2026-12-30T12:20:57.870456+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/xqdz439djw",
+   "source": "prothomalo",
+   "time": "2026-12-30T12:21:06.995334+00:00"
   }
  ],
  "titles": [
-  "আয়কর রিটার্ন দাখিলের সময় বাড়ানোর তথ্যটি সঠিক নয়: এনবিআর",
-  "ডায়াবেটিস চিকিৎসায় নতুন নির্দেশিকা, বাংলাদেশের জন্য কী বার্তা?",
   "বর পালিয়ে যাওয়ার খবর শুনে কনের মা অসুস্থ, পরে মৃত্যু",
   "ক্ল্যাসিক্যাল গান শুনে মুরগি বেশি ডিম দেয়, দাবি তরুণ খামারির",
   "চাঁদা না পেয়ে খুলনায় স্কয়ার ডায়াগনস্টিক সেন্টারে হামলা, ভাঙচুর",
@@ -11314,7 +11322,9 @@
   "সিমিওনেকে ‘অকল্পনীয়’ প্রস্তাব দিতে প্রস্তুত রোনালদোর লিগের এক ক্লাব",
   "ফ্যাসিবাদকে অর্থায়ন করা ব্যবসায়ীদের জবাবদিহির আওতায় আনতে হবে : নাহিদ ইসলাম",
   "ঝিনাইদহে সড়ক দুর্ঘটনায় পুলিশ কর্মকর্তা নিহত",
-  "হামের উপসর্গে ২৪ ঘণ্টায় ২ জনের মৃত্যু"
+  "হামের উপসর্গে ২৪ ঘণ্টায় ২ জনের মৃত্যু",
+  "১০১ বার পেছাল রিজার্ভ চুরির তদন্ত প্রতিবেদন দাখিল",
+  "রাজশাহীতে ছাত্রদল কর্মীকে কোপানোর ঘটনায় দুজনকে মারধর করে পুলিশে সোপর্দ"
  ],
  "seeded": [
   "banglanews24",
