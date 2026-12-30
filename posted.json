@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/w7GQBJO15hmKNlKu/",
   "https://dailysangram.com/bangladesh/education-campus/k8m9NU4agzTqPJ0r/",
   "https://dailysangram.com/bangladesh/politics/YLsycxVwI3UDnXTk/",
   "https://dailysangram.com/bangladesh/politics/ekdKITDyhjtaHqbw/",
@@ -4999,7 +4998,8 @@
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xVlJvVWFUdlRuT2JEOU9qYy1HZFl3SmxvN3dFTHBLS3piU1JuZDlxTWhTcXprcC15NGMtQzQyU2k2RjluTmJwVGtrV0k5a3BFNWJWWndOU0c2aVVHbUE",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VSE9IdHFkNDZqWXRqZFgtaEtlV2tveXZ2RXVvZW9lMTFqTFE4Z0tRQkI5S2tNOVp6ZUM1WnhIWXdqeFBVdTVoNFJidWtOWjAzVmNhb3FRbw",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IV3d6SWhncEw5R0pJLWpRenVPQzR0RFhRYW5SRzJnc1JIVjVCU01yMEh3V2xzdThXaFZjbU10bl9UdGl6UVZMbkJfWGg2dw",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14Mkp4QUE0WWdNeUJvTTZuWmdsOEpoWUtZLUNtOS1qOUpDbl9UWF93eDhZa3cyaGJzbW1fYVBlcDlOWGllY1ZnalVSMk5mX1p1NnV0X19JSkQ3QQ"
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14Mkp4QUE0WWdNeUJvTTZuWmdsOEpoWUtZLUNtOS1qOUpDbl9UWF93eDhZa3cyaGJzbW1fYVBlcDlOWGllY1ZnalVSMk5mX1p1NnV0X19JSkQ3QQ",
+  "https://www.prothomalo.com/bangladesh/district/tv1n4w4lah"
  ],
  "posts": [
   {
@@ -11251,10 +11251,14 @@
    "url": "https://www.dhakapost.com/campus/509305",
    "source": "dhakapost",
    "time": "2026-12-30T22:01:11.907073+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/tv1n4w4lah",
+   "source": "prothomalo",
+   "time": "2026-12-30T22:10:46.295162+00:00"
   }
  ],
  "titles": [
-  "জাবিতে বুলডোজার দিয়ে শেখ হাসিনার ম্যুরাল গুঁড়িয়ে দিল ছাত্রদল",
   "ডিএসইতে কারিগরি জটিলতায় ৪ ঘণ্টা পর লেনদেন নিষ্পত্তি",
   "ঠাকুরগাঁওয়ে জাপা কার্যালয়ে ভাঙচুর, আ.লীগের অফিস সরাতে আল্টিমেটাম",
   "ছোট শিশুদের ক্লাসরুম ওপর তলায় রাখলেই ৩০ হাজার দিরহাম জরিমানা",
@@ -11553,7 +11557,8 @@
   "বাড়িতে বাবার মরদেহ, শোক বুকে নিয়ে বৃত্তি পরীক্ষা দিল ছোট্ট মুবিন",
   "বছরের শেষ দিনে ১২ রাশির ভাগ্যে কী আছে, জেনে নিন",
   "অভিজাত মার্কেটের চাইতে ফুটপাতে বেচাকেনা বেশি",
-  "জাবিতে অধ্যাপক স্নিগ্ধার কক্ষে তালা-ভাঙচুর, তদন্ত কমিটি গঠন"
+  "জাবিতে অধ্যাপক স্নিগ্ধার কক্ষে তালা-ভাঙচুর, তদন্ত কমিটি গঠন",
+  "চৈত্রের আম মিলছে পৌষে, কেজি ৬০০ টাকা"
  ],
  "seeded": [
   "banglanews24",
