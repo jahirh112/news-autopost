@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71340",
-  "https://dailysangram.com/bangladesh/country-news/zTNYIdVsLu9UbvRJ/",
-  "https://dailysangram.com/bangladesh/country-news/VQsiKCddx3m9ZJN0/",
-  "https://www.mzamin.com/article/71341",
-  "https://dailysangram.com/bangladesh/politics/dsZRm32kMgvnUt0y/",
-  "https://www.mzamin.com/article/71342",
   "https://www.mzamin.com/article/71343",
   "https://www.mzamin.com/article/71355",
   "https://dailysangram.com/bangladesh/national/SytzV9ps9FdEBDPJ/",
@@ -4999,13 +4993,15 @@
   "https://news.google.com/rss/articles/CBMi6ARBVV95cUxNSWtrTG5TLUNIVFlHaVI0bDQ5YXgwVTJCZ191NmN2c180WnVETGV3S3Npd0NHN1hfWEZ3S25FTnE0WGZuckIxVkNCdEhjQkNkMWxkZlIxWVhuSk5DU2E4UDM4RElXc05JNW42MFNKaUJSRVBrc1ZPZmJzalJPV2pHcGtmOThEM2IyUnBCTFBGQVc4cDRaWHZVaXRsS2V2RVU0aXlrV2lKdTlpWTFVUWJDa1B0dTNrdUxNbXoybFY3VzlRVTJIeWU3WG5FMTd1cnlhS05jUFVPalZpNjgxTVJvLVdjeHhRczFtUkNGbkl1aEZRX2dKZ1dHSXpmVncwR2RyejdDeUg1bE4wZTRWZFJPWHhlYllfbUpBbTgydHRQTV8xMmhCX0llOTJTVHNoWXZqNGJZOE02eldVdGFRX3A2REhVeHhGVk1qZWhIa20yR0FERm0ySXRlS3ZrbzVHNkJnYzVMQ24tMUU0TTZ4VkJ6MDhHUWZoV3Q0cks1c1cxZldPcHRoUkFDeGZWLTBvcmtOSVhJMHFuTi1OMDJzNkN2ODNFaDNSRnl1QjlJWno0LVItTXJGM1I4a012bnk4eEdKdzY4R0NGM1lWT3dkSWFYQVVmdEVqNGs4ZU5KSThCdGdzWXZMRzVFWVFmYzFyUnZXcHdNejJpeGdvbHlQS1B5bTJhN20ybXpKOW1RSzV3c1Zaa2h0TFd2bnJOc09mVF9pUVYwc1J5WHZGWkh6bjRSeXZ5Q1NubUtzZnJjbmZGWG1sblhOZFRfbFRxMmw2bDJtbHdNbWRZZlpIV2tCcEYwWlZRZWFpdE5F",
   "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1VkZyMzhKei05VFQ2djdXT0Z0OTA2YWlVX0VYa2NZajRzWE1HdElZYVlaVUoydDJnLTdZZC1MS3VOeWlXQTRfWnYyb04xNlE",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rdFVmUmxjbjdKZ1ZvZHIxTVJwZVdWakp5bWtMQjZIV0h3MGtkVFBaYloyTXFhc3k0bXVKR3Mxb3RwRlhmT2lsQ00xRmhsWElKZEpWeUNaU1NnVUh4SXp6bXFOcHZCd0dkeG9TM1hR",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IMzFaSE1rSmRadG5SSDZ3Sm5RM0dqSVhLLXBMc1NRT0l1RWFiM2M1RFlyMVkySkhPbGcwb1k0LVhlWjdybjQtN3RkQW43aFBWTkZF"
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IMzFaSE1rSmRadG5SSDZ3Sm5RM0dqSVhLLXBMc1NRT0l1RWFiM2M1RFlyMVkySkhPbGcwb1k0LVhlWjdybjQtN3RkQW43aFBWTkZF",
+  "https://dailysangram.com/bangladesh/country-news/wMAODQgXtLvz/",
+  "https://www.prothomalo.com/video/bangladesh/l7595i0f73",
+  "https://www.jagonews24.com/country/news/1195545",
+  "https://www.dhakapost.com/country/509142",
+  "https://www.jagonews24.com/national/news/1195544",
+  "https://www.jagonews24.com/national/news/1195543"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72985",
-   "time": "2026-12-23T08:10:43.467405+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/MOpLyMAlhOdI/",
    "time": "2026-12-23T08:30:53.273718+00:00"
@@ -10955,11 +10951,19 @@
    "url": "https://www.dhakapost.com/national/509139",
    "source": "dhakapost",
    "time": "2026-12-30T08:01:40.815778+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/wMAODQgXtLvz/",
+   "source": "dailysangram",
+   "time": "2026-12-30T08:10:59.007088+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/l7595i0f73",
+   "source": "prothomalo",
+   "time": "2026-12-30T08:11:08.799603+00:00"
   }
  ],
  "titles": [
-  "বরিশালে কার্যক্রম নিষিদ্ধ আ.লীগ নেতাদের বাড়িতে ভাঙচুর-লুটপাট",
-  "ঢাকা দক্ষিণ সিটি কর্পোরেশনে নিয়োগ বিজ্ঞপ্তি, নেবে ১,৮১০ জন",
   "বেনাপোলে যাত্রী পারাপার বন্ধ থাকায় লম্বা লাইন, আমদানি–রপ্তানি বাণিজ্য শুরু",
   "শিশুদের সুস্বাস্থ্য নিশ্চিত করতে পুষ্টি এবং স্বাস্থ্যসেবার বিকল্প নেই",
   "মেসি–রোনালদোদের জাদু আগেই দেখিয়ে গেছেন পেলে",
@@ -11257,7 +11261,9 @@
   "বাংলাদেশি কৃষক মোমিনকে হত্যার পর লাশ নিয়ে গেল বিএসএফ",
   "আজকের বিনিময় হার",
   "গোপালগঞ্জে নিয়ন্ত্রণ হারিয়ে গাছে সঙ্গে সেনাবাহিনীর গাড়ির ধাক্কা, আহত ৫",
-  "প্রেমের টানে স্কুল থেকে পালালো ৫ম শ্রেণির ২ শিক্ষার্থী, ২২ দিন পর উদ্ধার"
+  "প্রেমের টানে স্কুল থেকে পালালো ৫ম শ্রেণির ২ শিক্ষার্থী, ২২ দিন পর উদ্ধার",
+  "যশোরে এসআই বাবলাকে হত্যা, জড়িত সন্দেহে আটক ২",
+  "মায়ের স্মৃতিচারণা করতে গিয়ে কাঁদলেন প্রধানমন্ত্রী তারেক রহমান"
  ],
  "seeded": [
   "banglanews24",
