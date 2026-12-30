@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71329",
-  "https://dailysangram.com/bangladesh/country-news/vmYpz9BUyjcdxN4m/",
-  "https://dailysangram.com/bangladesh/national/TtWGPuvafuJpCv3Z/",
-  "https://dailysangram.com/bangladesh/politics/WXwBMPa5mOyft6B6/",
-  "https://www.mzamin.com/article/71330",
-  "https://www.mzamin.com/article/71331",
-  "https://www.mzamin.com/article/71333",
   "https://www.mzamin.com/article/71332",
   "https://dailysangram.com/bangladesh/country-news/HJYaQZTYeMIzUV5I/",
   "https://www.mzamin.com/article/71334",
@@ -4999,21 +4992,16 @@
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ET1RkWjk4Wmlrd1dvelBZUVMzNmtfbWZqRXZFdUZ3ZGJ1SERGd0JFMlZiSmRXSkZ3QlZPZE1wSE11cloxekREeWdhbHBMZDNsRmhoUHFvNmxxYjQ3SFRaa3BINlcyRTJpMHd6ZHBjUFY",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHRGpIMDlaMUQxR2Rhc0FOblliNlI4dzhtQUZfSXZBYkI1WVY4eC1kczc4d3AyQlRsalVYVEwzODlMdVpManFsU0xhU2c3RzNvLTdTNGNPSHc",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LdVZNeUpFU2xNcWFzV1VpWk5lWU5fRlJrUEZKRXdWSmhaY05mMkxSVE5kVzZmTmxmN1dEdkpVTlg3MzJyU0ViaGRZODB5VWMtdWtZU0pxOWhwUERfaFBvbE0zM3M4UDZycUNqVHVn",
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDTlFQQzE1bFM1OXd6T0xBWUp2WEhuTzR5clFnVzJNd3NSUU95WGRjR3NRRWI3dlZZcm9RZGdXd19rZHdwNl9UbUFtX2xPbnhkaS1qbzFkT0w4RGNjZEV1XzlIYjMwelpwN3dv"
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDTlFQQzE1bFM1OXd6T0xBWUp2WEhuTzR5clFnVzJNd3NSUU95WGRjR3NRRWI3dlZZcm9RZGdXd19rZHdwNl9UbUFtX2xPbnhkaS1qbzFkT0w4RGNjZEV1XzlIYjMwelpwN3dv",
+  "https://dailysangram.com/bangladesh/country-news/XRyoZMxUMVjE/",
+  "https://www.dhakapost.com/education/509137",
+  "https://www.prothomalo.com/fun/0c1kygmhnu",
+  "https://www.jagonews24.com/country/news/1195536",
+  "https://www.jagonews24.com/sports/cricket/1195534",
+  "https://www.jagonews24.com/entertainment/news/1195533",
+  "https://www.jagonews24.com/national/news/1195532"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/72980",
-   "time": "2026-12-23T07:50:39.239339+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72981",
-   "time": "2026-12-23T07:50:48.282890+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/72982",
-   "time": "2026-12-23T07:50:57.247538+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72984",
    "time": "2026-12-23T08:00:48.495348+00:00"
@@ -10945,11 +10933,19 @@
    "url": "https://bangla.bdnews24.com/bangladesh/64fbg7bsv7",
    "source": "bdnews24",
    "time": "2026-12-30T07:41:58.233839+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/XRyoZMxUMVjE/",
+   "source": "dailysangram",
+   "time": "2026-12-30T07:50:51.794313+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/education/509137",
+   "source": "dhakapost",
+   "time": "2026-12-30T07:51:01.518523+00:00"
   }
  ],
  "titles": [
-  "চট্টগ্রামে বাসার সামনেই পেট্রোল ঢেলে যুবদল নেতার গাড়িতে আগুন",
-  "জায়েদের বুকে মাথা রেখে শাবনুরের হাসি, কোথায় তারা?",
   "জাহাজভাঙায় সাত বছরে রেকর্ড মৃত্যু, গ্রিন ইয়ার্ডেও অনিরাপদ শ্রমিকরা",
   "অবশেষে শান্ত বেনাপোল স্থলবন্দর, কার্যক্রম স্বাভাবিক",
   "প্রত্যর্পণ চুক্তির বা‌ইরে হা‌সিনাকে ফেরত নেবে না বাংলাদেশ : হুমায়ুন ক‌বির",
@@ -11247,7 +11243,9 @@
   "যশোরের পরিস্থিতি ধীরে ধীরে স্বাভাবিক হচ্ছে, সতর্ক অবস্থানে সেনাবাহিনী",
   "কিউআর কোড ব্যবহারের সুবিধা",
   "একঝলক (৩০ ডিসেম্বর ২০২৬)",
-  "এক কোটির বেশি শিক্ষার্থী পাচ্ছেন উপবৃত্তি, কার্যক্রম উদ্বোধন করলেন প্রধানমন্ত্রী"
+  "এক কোটির বেশি শিক্ষার্থী পাচ্ছেন উপবৃত্তি, কার্যক্রম উদ্বোধন করলেন প্রধানমন্ত্রী",
+  "যশোরে আহতদের দেখতে ডা. শফিকুর রহমান",
+  "ভর্তি ও সেশন ফির নামে বাড়তি টাকা নিলে স্কুলের এমপিও বাতিল"
  ],
  "seeded": [
   "banglanews24",
