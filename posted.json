@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72772",
   "https://www.mzamin.com/article/72774",
   "https://www.mzamin.com/article/72776",
   "https://dailysangram.com/bangladesh/country-news/Qz6QVA7CYcG2/",
@@ -4999,49 +4998,10 @@
   "https://www.mzamin.com/article/75682",
   "https://www.mzamin.com/article/75680",
   "https://www.mzamin.com/article/75679",
-  "https://www.prothomalo.com/bangladesh/district/wdab5tku8z"
+  "https://www.prothomalo.com/bangladesh/district/wdab5tku8z",
+  "https://www.prothomalo.com/bangladesh/capital/0wd6k2m6d4"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73091",
-   "time": "2026-12-23T18:11:56.249265+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73090",
-   "time": "2026-12-23T18:12:10.510779+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73089",
-   "time": "2026-12-23T18:12:29.591962+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73087",
-   "time": "2026-12-23T18:12:58.050281+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73085",
-   "time": "2026-12-23T18:13:09.648200+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73084",
-   "time": "2026-12-23T18:13:22.657953+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73083",
-   "time": "2026-12-23T18:13:38.690096+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73081",
-   "time": "2026-12-23T18:13:51.308694+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73080",
-   "time": "2026-12-23T18:14:05.124141+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73079",
-   "time": "2026-12-23T18:20:52.608688+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73077",
    "time": "2026-12-23T18:21:03.367729+00:00"
@@ -11238,10 +11198,14 @@
    "url": "https://www.prothomalo.com/bangladesh/district/wdab5tku8z",
    "source": "prothomalo",
    "time": "2026-12-30T18:11:06.083437+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/capital/0wd6k2m6d4",
+   "source": "prothomalo",
+   "time": "2026-12-30T18:20:52.750816+00:00"
   }
  ],
  "titles": [
-  "‘কিছু বলার নাই, দেশে বিচার নাই’—রিমান্ড আদেশ শেষে মাশরাফি",
   "আকবর বিশ্বকাপ জেতানো অধিনায়ক, তবু জাতীয় দলের দরজা খুলছে না কেন",
   "কুইজ বিজয়ীরা পেলেন ঢাকা–ইস্তাম্বুল–ঢাকা এয়ার টিকিটসহ নানা পুরস্কার",
   "বাণিজ্য সহজ করতে ৩ ডিজিটাল প্লাটফর্ম চালু",
@@ -11540,7 +11504,8 @@
   "দেশপ্রেমই ছিল খালেদা জিয়ার মূল শক্তি : বিশেষ সাক্ষাৎকারে রাষ্ট্রপতি",
   "গণতন্ত্রের লড়াইয়ে খালেদা জিয়া নোবেল পাওয়ার যোগ্য ছিলেন",
   "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি",
-  "কেন এই নাটক করতে দেওয়া হলো, ভারত সরকারকে জবাব দিতে হবে: প্রতিমন্ত্রী শামা ওবায়েদ"
+  "কেন এই নাটক করতে দেওয়া হলো, ভারত সরকারকে জবাব দিতে হবে: প্রতিমন্ত্রী শামা ওবায়েদ",
+  "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে"
  ],
  "seeded": [
   "banglanews24",
