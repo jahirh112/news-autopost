@@ -1,16 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/71343",
-  "https://www.mzamin.com/article/71355",
-  "https://dailysangram.com/bangladesh/national/SytzV9ps9FdEBDPJ/",
-  "https://www.mzamin.com/article/71356",
-  "https://dailysangram.com/bangladesh/country-news/MInLdXkp1oWOp32T/",
-  "https://www.mzamin.com/article/71358",
-  "https://www.mzamin.com/article/71357",
-  "https://www.mzamin.com/article/71359",
-  "https://dailysangram.com/bangladesh/country-news/qmkwUYVGt4upU67S/",
-  "https://dailysangram.com/bangladesh/crime/9T14W557Cp3GKuIQ/",
-  "https://dailysangram.com/bangladesh/politics/Iv7dapoINhV0u4Zr/",
   "https://dailysangram.com/bangladesh/country-news/FOokTBLb5VGOhsXI/",
   "https://dailysangram.com/bangladesh/politics/ImS6h8P1Tdd38B5e/",
   "https://dailysangram.com/bangladesh/country-news/XY2EGdsYn2L9mxoT/",
@@ -4999,7 +4988,18 @@
   "https://www.jagonews24.com/country/news/1195545",
   "https://www.dhakapost.com/country/509142",
   "https://www.jagonews24.com/national/news/1195544",
-  "https://www.jagonews24.com/national/news/1195543"
+  "https://www.jagonews24.com/national/news/1195543",
+  "https://www.prothomalo.com/bangladesh/district/l48pvb6azg",
+  "https://www.dhakapost.com/education/509145",
+  "https://www.dhakapost.com/international/509144",
+  "https://www.dhakapost.com/national/509143",
+  "https://www.jagonews24.com/country/news/1195549",
+  "https://www.jagonews24.com/country/news/1195548",
+  "https://www.jagonews24.com/country/news/1195547",
+  "https://www.jagonews24.com/sports/football/1195542",
+  "https://www.jagonews24.com/economy/news/1195540",
+  "https://www.prothomalo.com/video/bangladesh/uqdktp71x0",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VaG5EbkFYT1dzXy1idXRnTVU1eGNWR3VsM2t2aTJ3dDFSLThnV3lCVklXaTh6QVQxQjktbXJqaWxJaXprSnE0X25RbDVvNGY4THdzaERiX1RTNjJsOGtvNUczM3hqa2hEeE04YW84UQ"
  ],
  "posts": [
   {
@@ -10961,13 +10961,29 @@
    "url": "https://www.prothomalo.com/video/bangladesh/l7595i0f73",
    "source": "prothomalo",
    "time": "2026-12-30T08:11:08.799603+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/l48pvb6azg",
+   "source": "prothomalo",
+   "time": "2026-12-30T08:20:51.188943+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/education/509145",
+   "source": "dhakapost",
+   "time": "2026-12-30T08:21:01.138147+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509144",
+   "source": "dhakapost",
+   "time": "2026-12-30T08:21:16.022507+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509143",
+   "source": "dhakapost",
+   "time": "2026-12-30T08:21:28.284094+00:00"
   }
  ],
  "titles": [
-  "বেনাপোলে যাত্রী পারাপার বন্ধ থাকায় লম্বা লাইন, আমদানি–রপ্তানি বাণিজ্য শুরু",
-  "শিশুদের সুস্বাস্থ্য নিশ্চিত করতে পুষ্টি এবং স্বাস্থ্যসেবার বিকল্প নেই",
-  "মেসি–রোনালদোদের জাদু আগেই দেখিয়ে গেছেন পেলে",
-  "ভারতকে স্পষ্ট বার্তা দেওয়া হয়েছে, প্রত্যর্পণ ছাড়া সন্ত্রাসী শেখ হাসিনাকে ফিরিয়ে নেব না: হুমায়ুন কবির",
   "জনগণ ঐক্যবদ্ধভাবে বিতাড়িত ফ্যাসিবাদী চক্রের ষড়যন্ত্র রুখে দিয়েছে: প্রধানমন্ত্রী",
   "কিউবার ড্রোন কতটা শক্তিশালী",
   "৫২তম বিশেষ বিসিএসের পরীক্ষার বিজ্ঞপ্তি প্রকাশ",
@@ -11263,7 +11279,11 @@
   "গোপালগঞ্জে নিয়ন্ত্রণ হারিয়ে গাছে সঙ্গে সেনাবাহিনীর গাড়ির ধাক্কা, আহত ৫",
   "প্রেমের টানে স্কুল থেকে পালালো ৫ম শ্রেণির ২ শিক্ষার্থী, ২২ দিন পর উদ্ধার",
   "যশোরে এসআই বাবলাকে হত্যা, জড়িত সন্দেহে আটক ২",
-  "মায়ের স্মৃতিচারণা করতে গিয়ে কাঁদলেন প্রধানমন্ত্রী তারেক রহমান"
+  "মায়ের স্মৃতিচারণা করতে গিয়ে কাঁদলেন প্রধানমন্ত্রী তারেক রহমান",
+  "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মসূচিতে জমায়েত কম, সড়ক অবরোধ",
+  "থার্টি ফার্স্ট নাইটে ঢাবিতে বহিরাগত প্রবেশে নিষেধাজ্ঞা",
+  "মালদ্বীপের প্রেসিডেন্টের সহকারীকে বিমানবন্দর থেকে ফেরত পাঠাল ভারত",
+  "খালেদা জিয়ার অপূর্ণ স্বপ্ন বাস্তবায়নে উদ্যোগ নিয়েছেন তারেক রহমান"
  ],
  "seeded": [
   "banglanews24",
