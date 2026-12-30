@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/suczcsJ2uvR0WHwZ/",
-  "https://dailysangram.com/bangladesh/politics/Z0df2fRAbEuWz2QF/",
-  "https://www.mzamin.com/article/71708",
-  "https://www.mzamin.com/article/71707",
-  "https://www.mzamin.com/article/71709",
   "https://www.mzamin.com/article/71710",
   "https://dailysangram.com/bangladesh/country-news/lsKHfVqLO0xSSNwh/",
   "https://dailysangram.com/international/WibVdsyUSox94fxr/",
@@ -4999,13 +4994,14 @@
   "https://www.jagonews24.com/country/news/1195609",
   "https://www.dhakapost.com/entertainment/509179",
   "https://dailysangram.com/bangladesh/crime/20fFSVQON8NH0jGB/",
-  "https://www.prothomalo.com/lifestyle/aeo7rf7bcj"
+  "https://www.prothomalo.com/lifestyle/aeo7rf7bcj",
+  "https://www.prothomalo.com/technology/zd8le6g77z",
+  "https://www.dhakapost.com/country/509188",
+  "https://www.prothomalo.com/video/bangladesh/frujs71qc4",
+  "https://dailysangram.com/bangladesh/politics/38c5rR2SsQCp0RxH/",
+  "https://www.jagonews24.com/national/news/1195617"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/TwjTTSm8QgAqfweg/",
-   "time": "2026-12-23T10:40:59.684978+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/72996",
    "time": "2026-12-23T11:00:59.287190+00:00"
@@ -11009,12 +11005,24 @@
    "url": "https://www.prothomalo.com/lifestyle/aeo7rf7bcj",
    "source": "prothomalo",
    "time": "2026-12-30T10:31:13.871569+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/technology/zd8le6g77z",
+   "source": "prothomalo",
+   "time": "2026-12-30T10:40:58.873874+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509188",
+   "source": "dhakapost",
+   "time": "2026-12-30T10:41:08.821271+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/frujs71qc4",
+   "source": "prothomalo",
+   "time": "2026-12-30T10:41:18.072986+00:00"
   }
  ],
  "titles": [
-  "খালেদা জিয়ার স্মরণসভায় প্রধানমন্ত্রী",
-  "দেশে প্রায় প্রতি আট পরিবারের একটি ৭ দিনে অন্তত এক বেলা না খেয়ে থাকে",
-  "৭ জেলায় সহিংসতায় নিহত ১৪",
   "ইউটিউব দেখে মার্শাল আর্ট শেখা, অলিম্পিকের স্বপ্ন ইয়ামিনের",
   "বগুড়ায় সাংবাদিকদের সাথে শ্রমিক নেতা গোলাম রব্বানীর মতবিনিময় সভা",
   "সাবেক প্রতিমন্ত্রী সেলিমা রহমানের জানাজায় অংশ নিলেন রাষ্ট্রপতি ও প্রধানমন্ত্রী",
@@ -11311,7 +11319,10 @@
   "পাচারকৃত সম্পদ উদ্ধারে যৌথ টাস্কফোর্স গঠনের উদ্যোগ দুদকের",
   "১০ বন্দীর নাম উল্লেখ করে মামলা, জেল সুপার ও ভারপ্রাপ্ত জেলারকে বদলি",
   "নাটোরে নির্বাচন থেকে সরে যেতে প্রতিদ্বন্দ্বী চেয়ারম্যান প্রার্থীকে পিস্তল ঠেকিয়ে হুমকি বিএনপি-সমর্থিত চেয়ারম্যান প্রার্থীর!",
-  "২০২৭-এর আগে সেরে নিন ২০২৬-এর ‘অডিট’"
+  "২০২৭-এর আগে সেরে নিন ২০২৬-এর ‘অডিট’",
+  "উত্তর দেওয়ার আগে এআই কেন ‘ভাবে’, রিজনিং মডেলের রহস্য",
+  "ঝিনাইদহে আখবোঝাই ট্রাকের ধাক্কায় প্রাণ গেল পুলিশ কর্মকর্তার",
+  "নারায়ণগঞ্জে কারখানার বয়লার বিস্ফোরণে দগ্ধ ৩ শ্রমিকের ১ জন নিহত"
  ],
  "seeded": [
   "banglanews24",
