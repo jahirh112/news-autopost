@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/court/zRLOWAKA5FtPKsTH/",
-  "https://dailysangram.com/bangladesh/crime/G7M7Lko9jCIwBQaf/",
   "https://dailysangram.com/bangladesh/politics/fhfEa2p55xta4onu/",
   "https://dailysangram.com/bangladesh/education-campus/yRWPdPElcXbfynjv/",
   "https://dailysangram.com/bangladesh/education-campus/bGTaVzB9Kf5EmmD8/",
@@ -4999,17 +4997,11 @@
   "https://dailysangram.com/international/SMFKDTOomsPjJaml/",
   "https://www.jagonews24.com/country/news/1195683",
   "https://www.prothomalo.com/opinion/1l2rq9i6vg",
-  "https://dailysangram.com/bangladesh/politics/AGQyP2TDfJFO9Ask/"
+  "https://dailysangram.com/bangladesh/politics/AGQyP2TDfJFO9Ask/",
+  "https://dailysangram.com/bangladesh/court/GfIZkTPFFOvpuWbB/",
+  "https://www.prothomalo.com/politics/w4u7nzi904"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/P6nFc85MV5SpbhWg/",
-   "time": "2026-12-23T13:01:26.464156+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/9RFqPN2JtCfhd22t/",
-   "time": "2026-12-23T13:01:39.539293+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/GbEXxqwbmHFtb0rC/",
    "time": "2026-12-23T13:20:59.812112+00:00"
@@ -11040,10 +11032,14 @@
    "url": "https://www.prothomalo.com/opinion/1l2rq9i6vg",
    "source": "prothomalo",
    "time": "2026-12-30T13:00:59.406460+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/court/GfIZkTPFFOvpuWbB/",
+   "source": "dailysangram",
+   "time": "2026-12-30T13:10:51.924227+00:00"
   }
  ],
  "titles": [
-  "এক ওয়েবসাইটেই পাওয়া যাচ্ছে ওমরাহ ও সৌদি ভ্রমণের সব সেবা",
   "যশোরজুড়ে যৌথ বাহিনীর কঠোর নিরাপত্তা, গুরুত্বপূর্ণ মোড়ে সেনাবাহিনীর  ট্যাংক স্থাপন",
   "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল বৃহস্পতিবার, জানা যাবে যেভাবে",
   "বীর জনগণকে প্রধানমন্ত্রীর অভিনন্দন",
@@ -11342,7 +11338,8 @@
   "ইউএপির নতুন উপাচার্য অধ্যাপক আবু সাঈদ মোস্তাক আহমেদ",
   "খালেদা জিয়া পোশাকশিল্পের সত্যিকারের বন্ধু ছিলেন : বিজিএমইএ",
   "কিউবায় হামলার জেরে ট্রাম্পকে তারকাদের তোপ, গ্রেপ্তারের আহ্বান",
-  "ডানপন্থীরা আসছে, ইউরোপে কি বামদের দিন ফুরিয়ে গেল"
+  "ডানপন্থীরা আসছে, ইউরোপে কি বামদের দিন ফুরিয়ে গেল",
+  "জুলাই হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ইসলাম কারাগারে"
  ],
  "seeded": [
   "banglanews24",
