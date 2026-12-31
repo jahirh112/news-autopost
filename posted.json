@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/73xGoUAPqy4gCQr9/",
-  "https://dailysangram.com/bangladesh/politics/1Z7WtijdfVhoQ0dC/",
-  "https://www.mzamin.com/article/73544",
-  "https://www.mzamin.com/article/73558",
-  "https://www.mzamin.com/article/73554",
-  "https://dailysangram.com/bangladesh/capital/NtpWI0n7fsVzbcRe/",
-  "https://www.mzamin.com/article/73587",
-  "https://www.mzamin.com/article/73588",
   "https://www.mzamin.com/article/73790",
   "https://dailysangram.com/bangladesh/politics/AxKksHU23PODfQbK/",
   "https://dailysangram.com/bangladesh/country-news/z7MVD7BTCp1OdWhW/",
@@ -4999,17 +4991,17 @@
   "https://dailysangram.com/bangladesh/jobs/XqMwNpIlhNOCfsRp/",
   "https://www.dhakapost.com/country/509398",
   "https://www.dhakapost.com/entertainment/509397",
-  "https://www.jagonews24.com/country/news/1195913"
+  "https://www.jagonews24.com/country/news/1195913",
+  "https://www.prothomalo.com/bangladesh/district/uhzazt4io8",
+  "https://www.prothomalo.com/bangladesh/74xrtv2nrk",
+  "https://www.prothomalo.com/lifestyle/beauty/4mvy103sw6",
+  "https://www.dhakapost.com/country/509396",
+  "https://dailysangram.com/bangladesh/court/hbjMQoD9Z8WjSAXc/",
+  "https://www.jagonews24.com/national/news/1195918",
+  "https://www.jagonews24.com/country/news/1195917",
+  "https://www.jagonews24.com/probash/news/1195916"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/oIUiu3z7OwKhKwJX/",
-   "time": "2026-12-24T08:30:49.240082+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/xTLFvlwO1PC51zmU/",
-   "time": "2026-12-24T08:31:10.195399+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/8pGs1SvzHkLzUYSl/",
    "time": "2026-12-24T08:40:43.916750+00:00"
@@ -11881,13 +11873,29 @@
    "url": "https://www.dhakapost.com/entertainment/509397",
    "source": "dhakapost",
    "time": "2026-12-31T08:21:00.642216+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/uhzazt4io8",
+   "source": "prothomalo",
+   "time": "2026-12-31T08:30:57.188685+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/74xrtv2nrk",
+   "source": "prothomalo",
+   "time": "2026-12-31T08:31:05.896591+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/beauty/4mvy103sw6",
+   "source": "prothomalo",
+   "time": "2026-12-31T08:31:15.238595+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509396",
+   "source": "dhakapost",
+   "time": "2026-12-31T08:31:24.738085+00:00"
   }
  ],
  "titles": [
-  "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মসূচিতে জমায়েত কম, সড়ক অবরোধ",
-  "থার্টি ফার্স্ট নাইটে ঢাবিতে বহিরাগত প্রবেশে নিষেধাজ্ঞা",
-  "মালদ্বীপের প্রেসিডেন্টের সহকারীকে বিমানবন্দর থেকে ফেরত পাঠাল ভারত",
-  "খালেদা জিয়ার অপূর্ণ স্বপ্ন বাস্তবায়নে উদ্যোগ নিয়েছেন তারেক রহমান",
   "শাটডাউনে ২য় দিনেও মাদারীপুরে বন্ধ দূরপাল্লার বাস, ভোগান্তিতে যাত্রীরা",
   "যে হাঁস কখনো সাইবেরিয়া দেখেনি",
   "লেখক মুহাম্মদ লুৎফুল হক মারা গেছেন",
@@ -12183,7 +12191,11 @@
   "বছরের শুরুতেই একজন মুমিন যেসব পরিকল্পনা সাজাবেন",
   "টেস্ট চ্যাম্পিয়নশিপের ফাইনালে ওঠার দৌড়ে এখন কে কোথায়",
   "‘গণতন্ত্র প্রতিষ্ঠায় আজীবন লড়াই করেছেন বেগম খালেদা জিয়া’",
-  "থার্টি ফার্স্ট নাইটে আতশবাজি নিয়ে শাকিব খানের বার্তা"
+  "থার্টি ফার্স্ট নাইটে আতশবাজি নিয়ে শাকিব খানের বার্তা",
+  "কেএনএফের হাতে জিম্মিদের উদ্ধারে সর্বাত্মক চেষ্টা চলছে: বিজিবির মহাপরিচালক",
+  "ভোট ফিরেছে, ভরসা ফিরল না",
+  "ত্বকের যত্নে কী করেন ‘দার-ই-নিজাত’-এর জারিয়াব",
+  "ঢাকা-বরিশাল মহাসড়কে যান চলাচল স্বাভাবিক, ফিরেছে স্বস্তি"
  ],
  "seeded": [
   "banglanews24",
