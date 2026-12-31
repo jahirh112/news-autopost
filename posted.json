@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74291",
-  "https://www.mzamin.com/article/74292",
-  "https://www.mzamin.com/article/74293",
-  "https://www.mzamin.com/article/74294",
-  "https://www.mzamin.com/article/74295",
-  "https://dailysangram.com/bangladesh/national/XhM2sBr9hH5WsGJT/",
-  "https://dailysangram.com/bangladesh/country-news/jCIOtRAH9eTiw8dk/",
-  "https://www.mzamin.com/article/74297",
-  "https://www.mzamin.com/article/74296",
   "https://www.mzamin.com/article/74298",
   "https://dailysangram.com/bangladesh/crime/rLtwjJAk0KHbUyiL/",
   "https://dailysangram.com/bangladesh/crime/fzB6nsiaW46ms8gc/",
@@ -4999,29 +4990,18 @@
   "https://dailysangram.com/bangladesh/media/rnlNhqY3sSl5/",
   "https://www.mzamin.com/article/75782",
   "https://dailysangram.com/bangladesh/education-campus/f3BpXaV49yhCR6B9/",
-  "https://www.bondhushava.com/feature/tjfgp12sht"
+  "https://www.bondhushava.com/feature/tjfgp12sht",
+  "https://www.prothomalo.com/bangladesh/district/1t7hioo4as",
+  "https://www.dhakapost.com/probash/509477",
+  "https://www.prothomalo.com/lifestyle/fx0uouicaa",
+  "https://dailysangram.com/bangladesh/politics/s16ZYip1n1J8bYyl/",
+  "https://news.google.com/rss/articles/CBMizgNBVV95cUxOUVl0aGx0VlFBVTdPWjVMV0N3U1M2NmtHU05raURVSkplM1ZfR1FaZUkxYmRWLU42Y1JidS1tRDIxUkxoR21kMFpSZnNqVWRPSnE0NDZXbDJUTXZsWHJKaGdzbzViWTUwZ3BxbkhJU0Mwa3pEUTk5dkZUUDA2SW0xRUxyZ3M2MXlXa0Z5a25ZUUNwenYxaExaYVFiY2xvSUJxeUpOMmtuYzJxODMtczRHNjBZYVhrYjhhUFZ6ME16OWRxZ0RtQ255VmQxcVNVemNNT1Q0TVdQUjVVWFZqTVk4NUdIcE94WVRwSjlnS3JMN3Blb1FXMmFfWFJ2Y3huaTNXeGxGT09zV2hqUEZRUXVOY3JBVEh6YVdfVmdsQzFoVWM0U082UGZ4cUVOQmNHallLTDAydVM5NDQyenl5SXozaXliWWJsNGpkeWlNbHYzb0RoT1NzUm5rNHd1MmRfRzU0bFRYYWltbndfRFdQR0ZfZmQwSmpQVGVzV196RG5UaTJINGJTQkpVNUFramVYNXI4ZHMzSXVyV1ZFU3ZQZWZWTFdBdzJyT2o1cU5HV1lyaFlpNjE2ZVBFaU5ON3NvNDhCeXZQZU51OHpPdzNCY1E",
+  "https://www.jagonews24.com/country/news/1196063",
+  "https://www.jagonews24.com/politics/news/1196061",
+  "https://dailysangram.com/bangladesh/politics/uqBJjgiVwJVeUmzf/",
+  "https://www.jagonews24.com/politics/news/1196054"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/IXutsLjJT7oaPy6W/",
-   "time": "2026-12-24T12:21:57.207068+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73168",
-   "time": "2026-12-24T12:22:08.022120+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73169",
-   "time": "2026-12-24T12:30:47.184457+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/aRQ8xl0Hll7BjEjS/",
-   "time": "2026-12-24T12:40:49.026909+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73170",
-   "time": "2026-12-24T12:41:03.261674+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/C8WvudvWrXBxBDMS/",
    "time": "2026-12-24T13:10:43.438699+00:00"
@@ -11940,12 +11920,24 @@
    "url": "https://www.bondhushava.com/feature/tjfgp12sht",
    "source": "prothomalo",
    "time": "2026-12-31T12:20:59.557055+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/1t7hioo4as",
+   "source": "prothomalo",
+   "time": "2026-12-31T12:40:56.110886+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509477",
+   "source": "dhakapost",
+   "time": "2026-12-31T12:41:06.061266+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/fx0uouicaa",
+   "source": "prothomalo",
+   "time": "2026-12-31T12:41:15.273326+00:00"
   }
  ],
  "titles": [
-  "১০১ বার পেছাল রিজার্ভ চুরির তদন্ত প্রতিবেদন দাখিল",
-  "রাজশাহীতে ছাত্রদল কর্মীকে কোপানোর ঘটনায় দুজনকে মারধর করে পুলিশে সোপর্দ",
-  "সীমান্তঘেঁষা এক বিদ্যালয়ে কীভাবে জড়িয়ে গেল নজরুলের নাম",
   "রাষ্ট্রের সঙ্গে রাষ্ট্রের সম্পর্কের ভিত্তি কী হওয়া উচিত—ব্যক্তি, নাকি জাতীয় স্বার্থ ও সার্বভৌমত্ব?",
   "ইউএপির নতুন উপাচার্য অধ্যাপক আবু সাঈদ মোস্তাক আহমেদ",
   "খালেদা জিয়া পোশাকশিল্পের সত্যিকারের বন্ধু ছিলেন : বিজিএমইএ",
@@ -12242,7 +12234,10 @@
   "কিছু ইতিবাচক উদ্যোগ সত্ত্বেও স্বস্তি আসেনি",
   "সিরাজদীখানে অ্যাথলেটকে মোটরসাইকেল, অসহায় পরিবারকে জীবিকার জন্য অটোরিকশা প্রদান",
   "গাকৃবি শিক্ষক সমিতির সভাপতি আমজাদ, সম্পাদক আহসানুল হক",
-  "এক কাপ কফির চেয়ে কম খরচে এক মহাদেশ থেকে আরেক মহাদেশে"
+  "এক কাপ কফির চেয়ে কম খরচে এক মহাদেশ থেকে আরেক মহাদেশে",
+  "চালকের মাথা থেঁতলানো মরদেহের পাঁচ কিমি দূরে অটোরিকশা, ছিল না শুধু ব্যাটারি",
+  "মালয়েশিয়ায় খালেদা জিয়ার মৃত্যুবার্ষিকীতে এতিম শিশুদের সহায়তা প্রদান",
+  "২০২৭ সালের পরিকল্পনা করবেন যেভাবে, রইল ৯ পরামর্শ"
  ],
  "seeded": [
   "banglanews24",
