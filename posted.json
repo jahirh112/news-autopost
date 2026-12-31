@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/country/news/1194852",
-  "https://www.prothomalo.com/world/usa/5qu5ba28ag",
-  "https://www.jagonews24.com/country/news/1194851",
   "https://www.prothomalo.com/onnoalo/arts/fo5y44va13",
   "https://www.jagonews24.com/politics/news/1194850",
   "https://nagorik.prothomalo.com/ayojon/u30ggtk4pv",
@@ -4999,57 +4996,12 @@
   "https://www.mzamin.com/article/76099",
   "https://www.mzamin.com/article/76098",
   "https://www.mzamin.com/article/76097",
-  "https://www.mzamin.com/article/76095"
+  "https://www.mzamin.com/article/76095",
+  "https://www.prothomalo.com/religion/islam/t4eoyhbnd0",
+  "https://www.prothomalo.com/bangladesh/district/b7j83t878k",
+  "https://www.prothomalo.com/video/bangladesh/qpzciktwtk"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73420",
-   "time": "2026-12-24T18:11:39.839101+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73461",
-   "time": "2026-12-24T18:11:51.185952+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73419",
-   "time": "2026-12-24T18:12:01.301240+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73418",
-   "time": "2026-12-24T18:12:12.192172+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73459",
-   "time": "2026-12-24T18:12:28.059547+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73417",
-   "time": "2026-12-24T18:12:37.699848+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73458",
-   "time": "2026-12-24T18:12:48.456274+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73416",
-   "time": "2026-12-24T18:12:58.692020+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73455",
-   "time": "2026-12-24T18:14:10.967065+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73454",
-   "time": "2026-12-24T18:14:20.857938+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73452",
-   "time": "2026-12-24T18:20:36.854532+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73451",
-   "time": "2026-12-24T18:20:46.469019+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73450",
    "time": "2026-12-24T18:21:14.397063+00:00"
@@ -12088,11 +12040,19 @@
    "url": "https://www.prothomalo.com/sports/gs2zxjmn4b",
    "source": "prothomalo",
    "time": "2026-12-31T18:10:51.637607+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/religion/islam/t4eoyhbnd0",
+   "source": "prothomalo",
+   "time": "2026-12-31T18:20:53.471269+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/b7j83t878k",
+   "source": "prothomalo",
+   "time": "2026-12-31T18:21:02.573139+00:00"
   }
  ],
  "titles": [
-  "লস অ্যাঞ্জেলেসের ‘স্নো লেপার্ড অ্যাওয়ার্ড’ হাতে পেলেন তুষি",
-  "কেন এই নাটক করতে দেওয়া হলো, ভারত সরকারকে জবাব দিতে হবে: প্রতিমন্ত্রী শামা ওবায়েদ",
   "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে",
   "বছর শেষে দেশের দর্শক নেটফ্লিক্সের কোন ১০ সিনেমায় মেতেছেন",
   "গম্ভীরকে শামির খোঁচা, ‘হিটলার নয়, কোচের বন্ধু হওয়া উচিত’",
@@ -12390,7 +12350,9 @@
   "দেশের অবকাঠামো উন্নয়নে মার্কিন বিনিয়োগের   আহ্বান প্রধানমন্ত্রীর",
   "তিন কূপ থেকে দৈনিক মিলবে ৪০ মিলিয়ন ঘনফুট গ্যাস",
   "চাঁদপুরে  শটগান-কার্তুজ ও গাঁজাসহ যুবক গ্রেপ্তার",
-  "সব ম্যাচ হেরে বিদায় মাহমুদউল্লাহর দলের"
+  "সব ম্যাচ হেরে বিদায় মাহমুদউল্লাহর দলের",
+  "‘শুভ নববর্ষ’ জানানো কি বিদআত, নাকি শুধুই সৌজন্য",
+  "চট্টগ্রামে থানায় হামলা-ভাঙচুরের দুই দিন পর দুই ওসিকে প্রত্যাহার"
  ],
  "seeded": [
   "banglanews24",
