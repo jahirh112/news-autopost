@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73119",
-  "https://www.mzamin.com/article/73121",
-  "https://dailysangram.com/bangladesh/national/CVpTNQaty2wPDLzf/",
-  "https://www.mzamin.com/article/73122",
-  "https://www.mzamin.com/article/73123",
   "https://www.mzamin.com/article/73127",
   "https://www.mzamin.com/article/73126",
   "https://dailysangram.com/bangladesh/crime/dUbduZqKnDuJxPOn/",
@@ -4999,7 +4994,12 @@
   "https://www.jagonews24.com/international/news/1195832",
   "https://www.jagonews24.com/country/news/1195830",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1eFRPQ2tybkI1azQ3XzBIVVFNUXZyQ1I1Z2treWhIM1p6S3lHU3NhY1dJNGNidkR6ek83VG94S3ZxTEp6Qy1RYWR1c2FCZk0tbnJEbWh6TVQ5NVBN",
-  "https://www.jagonews24.com/country/news/1195828"
+  "https://www.jagonews24.com/country/news/1195828",
+  "https://www.prothomalo.com/business/economics/8uhidxgc4h",
+  "https://www.dhakapost.com/international/509351",
+  "https://dailysangram.com/international/sWKBc03pSCTpVTEd/",
+  "https://www.prothomalo.com/video/bangladesh/gek27cbo8i",
+  "https://www.jagonews24.com/country/news/1195844"
  ],
  "posts": [
   {
@@ -11602,13 +11602,29 @@
    "url": "https://www.dhakapost.com/technology/509344",
    "source": "dhakapost",
    "time": "2026-12-31T05:02:00.710188+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/8uhidxgc4h",
+   "source": "prothomalo",
+   "time": "2026-12-31T05:10:45.751717+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509351",
+   "source": "dhakapost",
+   "time": "2026-12-31T05:10:55.069230+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/sWKBc03pSCTpVTEd/",
+   "source": "dailysangram",
+   "time": "2026-12-31T05:11:05.224961+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/gek27cbo8i",
+   "source": "prothomalo",
+   "time": "2026-12-31T05:11:14.549712+00:00"
   }
  ],
  "titles": [
-  "প্রথম মৃত্যুবার্ষিকীতে মায়ের কবরে প্রধানমন্ত্রীর শ্রদ্ধা",
-  "রেকর্ডের বছরে ক্রিকেট, ছাব্বিশে ২৬ কীর্তি",
-  "কিউবায় মার্কিন হামলায় কেউ নিহত হয়নি: ডোনাল্ড ট্রাম্প",
-  "৫২তম বিশেষ বিসিএস: প্রশাসন ও পুলিশে নিয়োগে পরীক্ষা হবে কম নম্বরে",
   "টানা তিন দফায় কমল সোনার দাম, আজ ভরিতে ১,০৪৯ টাকা",
   "ক্রিপ্টোগ্রাফি ভাঙার চেষ্টা ঠেকাতে জেমিনাইতে নতুন সুরক্ষাব্যবস্থা",
   "মার্কিন কংগ্রেসে শুনানিতে অংশ নেবেন পাঁচ প্রযুক্তিপ্রধান",
@@ -11904,7 +11920,11 @@
   "ইরানে নতুন করে বড় হামলার চিন্তা ট্রাম্পের",
   "নতুন দিনের আশায়, আগামীর পথচলা",
   "ক্র্যাব কার্যনির্বাহী কমিটির নির্বাচন, চলছে ভোটগ্রহণ",
-  "কিশোরদের আসক্তির অভিযোগে ৫০ কোটি ডলার পর্যন্ত দেবে স্ন্যাপ"
+  "কিশোরদের আসক্তির অভিযোগে ৫০ কোটি ডলার পর্যন্ত দেবে স্ন্যাপ",
+  "আনুষ্ঠানিক চাকরিতে মাসিক গড় আয় সাড়ে ২৭ হাজার, অনানুষ্ঠানিক চাকরিতে ১৬ হাজার টাকা",
+  "২০২৬ সালে সাগরে নিখোঁজ হয়েছেন কমপক্ষে ৪ হাজার ৪০০ অভিবাসী : জাতিসংঘ",
+  "লেবাননে ৪৮ বছরের জাতিসংঘ মিশনের সমাপ্তি",
+  "চাকরি-ব্যবসার ফাঁকে চার তরুণের ফুলের বাগান"
  ],
  "seeded": [
   "banglanews24",
