@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72828",
-  "https://www.mzamin.com/article/72827",
-  "https://www.mzamin.com/article/72918",
   "https://www.mzamin.com/article/72905",
   "https://www.mzamin.com/article/72870",
   "https://www.mzamin.com/article/72903",
@@ -4999,7 +4996,10 @@
   "https://www.dhakapost.com/country/509311",
   "https://www.dhakapost.com/country/509310",
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDXzBNUVlzTW9jYTZUcXp4MmFuVUJBVzZyejdSQ2tHdEQyT2U3Y08tWFZkOEs0eDVwc0tuWEsxNXlIeGlZSG1kVkExVHNSWmNROXNWYg",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RaTFuT21oYURFdFctbzBjUUVxZ2FBZld4RjVod1NCdVhNcUhYVnhva2dXel9TcjdaMllDYmc0N2htazVzbmZSUHpuYzRKZmJyQWVtWWczc20"
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RaTFuT21oYURFdFctbzBjUUVxZ2FBZld4RjVod1NCdVhNcUhYVnhva2dXel9TcjdaMllDYmc0N2htazVzbmZSUHpuYzRKZmJyQWVtWWczc20",
+  "https://www.dhakapost.com/country/509312",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE8zX2VPV1JiT2lMWkpsOE1Rc2RsLTljMlRRa3JPSGdxTlZ4endlWjVPOVBqQ1g5enJBNHBzYzdBWTJmdDQ2NVZtamhyekdDNVFIaTdTNGVxVUZUM1llc2hDNjBZYVNQQ0g4aHltcHRhNl9TUQ",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90S21iSUM4MXZnaUhUb3NhbEdab2FzdFhXdjBobElNcmNhNk5LaVQwRmNQVnhMcmlNdEtzQzBWOXFOT0d2Q1duV3FiTks2ZDEtNHpRN3BjYUo0V3M"
  ],
  "posts": [
   {
@@ -11291,10 +11291,14 @@
    "url": "https://www.dhakapost.com/country/509309",
    "source": "dhakapost",
    "time": "2026-12-31T00:10:55.327431+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509312",
+   "source": "dhakapost",
+   "time": "2026-12-31T00:51:03.431580+00:00"
   }
  ],
  "titles": [
-  "৬৬ দিন পর পদ ফিরে পেলেন ঢাকা কলেজ ছাত্রদলের ৩ নেতা",
   "খেলাপি ঋণ কম হলে দেড় কোটির গাড়ি কিনতে পারবেন ব্যাংকের এমডি-চেয়ারম্যান",
   "ঠাকুরগাঁওয়ে বিনামূল্যে চক্ষু শিবির, ৪৯ জনের ছানি অস্ত্রোপচার",
   "স্বরাষ্ট্রমন্ত্রীর পদত্যাগ দাবি করে পদ হারিয়েছিলেন, ফিরলেন যুবদল নেতা",
@@ -11593,7 +11597,8 @@
   "যশোরের এসপি প্রত্যাহার",
   "লক্ষ্মীপুরে ভর্তি পরীক্ষার ফলাফলে কারসাজির অভিযোগ, শিক্ষককে শোকজ",
   "খালেদা জিয়ার স্মরণে এনটিভি অনলাইনের ৭ দিনের বিশেষ আয়োজন",
-  "মাদকের বিরুদ্ধে প্রতিবাদ করায় দোকানে ঢুকে ব্যবসায়ীকে মারধর"
+  "মাদকের বিরুদ্ধে প্রতিবাদ করায় দোকানে ঢুকে ব্যবসায়ীকে মারধর",
+  "খালেদা জিয়ার স্মৃতিচারণ করতে গিয়ে কেঁদে ফেললেন সাবেক এমপি আখতারুজ্জামান"
  ],
  "seeded": [
   "banglanews24",
