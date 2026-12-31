@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/bangladesh/district/wx6bt96p98",
-  "https://www.jagonews24.com/country/news/1194921",
   "https://www.prothomalo.com/video/bangladesh/rgdbl9yo8s",
   "https://www.jagonews24.com/country/news/1194920",
   "https://www.kishoralo.com/feature/qxxdeewy1b",
@@ -4999,17 +4997,11 @@
   "https://www.dhakapost.com/country/509547",
   "https://www.prothomalo.com/bangladesh/district/i4z947dd32",
   "https://www.prothomalo.com/video/bangladesh/1jlludm9i8",
-  "https://dailysangram.com/bangladesh/politics/COnddSP4EgFfmaO2/"
+  "https://dailysangram.com/bangladesh/politics/COnddSP4EgFfmaO2/",
+  "https://www.dhakapost.com/probash/509550",
+  "https://www.jagonews24.com/national/news/1196141"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/PhIFrmztdN5S06Er/",
-   "time": "2026-12-24T16:31:27.167120+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/Xm2aF2RusPXvU4ql/",
-   "time": "2026-12-24T16:40:37.910972+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/xUcufBc1ui3dwDMn/",
    "time": "2026-12-24T16:50:46.442602+00:00"
@@ -11994,10 +11986,14 @@
    "url": "https://www.prothomalo.com/bangladesh/district/i4z947dd32",
    "source": "prothomalo",
    "time": "2026-12-31T16:31:05.878523+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509550",
+   "source": "dhakapost",
+   "time": "2026-12-31T16:40:56.153586+00:00"
   }
  ],
  "titles": [
-  "ভারত প্রমাণ করেছে স্বৈরাচার হাসিনা বাংলাদেশে তাদের মুখ্যমন্ত্রী ছিল: প্রতিমন্ত্রী শাহে আলম",
   "রিটার্ন জমা পড়েছে সাড়ে ৪১ লাখ, জানুয়ারি থেকে রিটার্ন জমায় জরিমানা",
   "ঢাবিতে ছাত্রশক্তি-বামপন্থিদের সংঘর্ষ, আহত অন্তত ৭",
   "বছরের শেষ গণশুনানিতে অসহায় মানুষদের জীবনসংগ্রামের কথা শুনলেন ডিসি জাহিদ",
@@ -12296,7 +12292,8 @@
   "নতুন বছরে যে বিষয়গুলোতে লক্ষ্য রাখবেন",
   "এআইয়ে সতর্ক, শেয়ারবাজার ও সোনায় আগ্রহী বিশ্বের ধনীরা",
   "নিখোঁজের ৯ মাস পর বিলে মিলল ব্যক্তির কঙ্কাল, আটক ৪",
-  "রেললাইন ভাঙা, লাল কাপড় উড়িয়ে ট্রেন থামালেন স্থানীয় বাসিন্দারা"
+  "রেললাইন ভাঙা, লাল কাপড় উড়িয়ে ট্রেন থামালেন স্থানীয় বাসিন্দারা",
+  "মালদ্বীপে তিন প্রবাসী বাংলাদেশির মৃত্যু, মরদেহ দেশে পাঠাল হাইকমিশন"
  ],
  "seeded": [
   "banglanews24",
