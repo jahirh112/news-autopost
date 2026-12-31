@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74289",
-  "https://www.mzamin.com/article/74290",
   "https://www.mzamin.com/article/74291",
   "https://www.mzamin.com/article/74292",
   "https://www.mzamin.com/article/74293",
@@ -4999,7 +4997,9 @@
   "https://news.google.com/rss/articles/CBMigARBVV95cUxObGo2ZjBvSDYtTWx6bm44ODcyX0VfaXlfN29ZZGdOUGtRZXRDekcwbVRTY3RBX0VXSVNDT0VNM0JWQnExZjBodnJZTlhtY3ZwTnUzVDhZTUFJSS1qRjRUSlN1U0Fsa3BISFdfd2hwVDVNOXJVblZKOW0zWEpZX29QRDVHWDYybEtmS0I5dk0yU2RkVksxT244ZDlOZUk4Mk1TQ1ZjNEx6YTdzREpoR2ExQUxYWTZ4amZQaWJCVzNMSTlJX0llMUx6TW1XZV9WOHAzZ3B6X1hfb2JPUGFSajNhZzRtQ2FqWVppNlB5MmFLTnA5bnJLYm9wd2JEamN3UG5BM0RLRWhkOEowLUxZX19WNGlWZHc0M0RFcGQwWmZCZjV2SXpYTDVLZGwySVo5NjJwTVZEZGRRQkFnTDlWOVJxVURXaWp5OXpvcHRtTXBlMDFzaHVocTN1T2NjUXdZZ2NBWnN4eTUwMGdPLV9GZVZyMHJ4NkR6NjBteDBuUWVTUnpjRnVONGtaU3I4b0RJUnVEQ2dsVm1aMU5VOEc0OXFEUkhYTW42Nk9iNExxekRoM2NqaGM3M1l4RXIzYXZTdDdsV1lTYk44Z1lVeC1BQ1N1bTl2b2FSZEZ1d0ZuZnVCdTk4bUlZeFZmQUU3bElSMkF6QmZJZFJpMmRzUmJ0SmRfMNIBhgRBVV95cUxNU2xpX3dUMS14TlpFaXFzVmxVYmdtWVMyN2ZFOGl1UHloNHRMaWl0MElDQk1VUlpvZ2p5Q21vbDVHN0VnVTY5VmpkVWJuYkpfMHN2TjZ0Y2x5WmhTSVBKT3E0TE14S0pCaldoU1VkSGhnVXFibXFoZGYtZVJQZ2ZiV3diZkhjRHlCcndzcDhpOVdmc1FxOVhTTExXb3R4OThoRlAxMmRNeTZidXhIVkNnU2xrR05ranlnX0xxQ2NYSzVabHhBdHRXUHc2bE4zX201cS16RTdMSlJIYTg5UzhCd3ZYRmhrZ1RrUFhoZll0eVhFLXd3SDFmTXB1dTFMcFBKS0lzR0xXUWE5U2c1MmN5NWlQTzZ1REhnajJjYVRGcHRid1ZHQXF2NUEzcWxtNjRKaDdyVThjS0JORXFOUzI1OFNtTHlVVEwwdzBHdlVFOE9wVDBUZTVBVV83Z3N5TnhxaXlRYjlrRVg0dmx4dFJPWFFJUmxyenFwSGtlSmswQ1JaTGkxM0FUWkVvMy01VFdaMWxxTHRROS1rdXRZY0RuWFhBWFhmTS1vd3k2elFMdVNwZEFOWWdaeHhFbFF5RVZwVjlVT25yVnVHSmh1czFMellmbm5Ra3djTEVVOTA5VVVERy1jTmRlU3cwLTRpQmhxLUJKejBreXJfaEtvM05nbVY4a0ZrQQ",
   "https://dailysangram.com/bangladesh/court/fIWWlOxmtDaf/",
   "https://dailysangram.com/bangladesh/media/rnlNhqY3sSl5/",
-  "https://www.mzamin.com/article/75782"
+  "https://www.mzamin.com/article/75782",
+  "https://dailysangram.com/bangladesh/education-campus/f3BpXaV49yhCR6B9/",
+  "https://www.bondhushava.com/feature/tjfgp12sht"
  ],
  "posts": [
   {
@@ -11930,11 +11930,19 @@
    "url": "https://dailysangram.com/bangladesh/country-news/m6o0QC9uazexZFHD/",
    "source": "dailysangram",
    "time": "2026-12-31T12:01:01.337387+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/f3BpXaV49yhCR6B9/",
+   "source": "dailysangram",
+   "time": "2026-12-31T12:20:50.520936+00:00"
+  },
+  {
+   "url": "https://www.bondhushava.com/feature/tjfgp12sht",
+   "source": "prothomalo",
+   "time": "2026-12-31T12:20:59.557055+00:00"
   }
  ],
  "titles": [
-  "ঝিনাইদহে সড়ক দুর্ঘটনায় পুলিশ কর্মকর্তা নিহত",
-  "হামের উপসর্গে ২৪ ঘণ্টায় ২ জনের মৃত্যু",
   "১০১ বার পেছাল রিজার্ভ চুরির তদন্ত প্রতিবেদন দাখিল",
   "রাজশাহীতে ছাত্রদল কর্মীকে কোপানোর ঘটনায় দুজনকে মারধর করে পুলিশে সোপর্দ",
   "সীমান্তঘেঁষা এক বিদ্যালয়ে কীভাবে জড়িয়ে গেল নজরুলের নাম",
@@ -12232,7 +12240,9 @@
   "কালোর আভিজাত্যে সাফা, দেখুন ৫টি ছবি",
   "কক্সবাজারে নেই পর্যটকদের ঢল, উন্মুক্ত আয়োজনে নিষেধাজ্ঞা",
   "কিছু ইতিবাচক উদ্যোগ সত্ত্বেও স্বস্তি আসেনি",
-  "সিরাজদীখানে অ্যাথলেটকে মোটরসাইকেল, অসহায় পরিবারকে জীবিকার জন্য অটোরিকশা প্রদান"
+  "সিরাজদীখানে অ্যাথলেটকে মোটরসাইকেল, অসহায় পরিবারকে জীবিকার জন্য অটোরিকশা প্রদান",
+  "গাকৃবি শিক্ষক সমিতির সভাপতি আমজাদ, সম্পাদক আহসানুল হক",
+  "এক কাপ কফির চেয়ে কম খরচে এক মহাদেশ থেকে আরেক মহাদেশে"
  ],
  "seeded": [
   "banglanews24",
