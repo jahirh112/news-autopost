@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74675",
-  "https://dailysangram.com/bangladesh/politics/UuLr9M08PyDB/",
-  "https://www.mzamin.com/article/74674",
-  "https://dailysangram.com/bangladesh/politics/AsJ2jstPvDWW/",
-  "https://www.mzamin.com/article/74676",
-  "https://dailysangram.com/international/orHwPSHyjOD9/",
-  "https://www.mzamin.com/article/74677",
-  "https://dailysangram.com/bangladesh/national/Bn7ZxhtedXsuz4nO/",
   "https://dailysangram.com/bangladesh/l7XkRzYuNHcf/",
   "https://www.mzamin.com/article/74678",
   "https://www.mzamin.com/article/74680",
@@ -4999,29 +4991,17 @@
   "https://dailysangram.com/bangladesh/country-news/LOlEtK446T9nJpSv/",
   "https://www.prothomalo.com/lifestyle/beauty/t5r8g3qij9",
   "https://www.dhakapost.com/national/509522",
-  "https://www.jagonews24.com/country/news/1196118"
+  "https://www.jagonews24.com/country/news/1196118",
+  "https://www.prothomalo.com/video/bangladesh/f80aowmtfp",
+  "https://www.dhakapost.com/international/509523",
+  "https://www.prothomalo.com/world/india/9ucefwlou9",
+  "https://www.dhakapost.com/country/509521",
+  "https://www.jagonews24.com/entertainment/news/1196122",
+  "https://www.jagonews24.com/mass-media/news/1196121",
+  "https://www.jagonews24.com/international/news/1196120",
+  "https://dailysangram.com/bangladesh/politics/vZ3LEhQ8an5jxS30/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73205",
-   "time": "2026-12-24T15:01:56.222724+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/28PrxgbCwPsolfY0/",
-   "time": "2026-12-24T15:10:41.596683+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/rmsFA1jYNrRdNDHv/",
-   "time": "2026-12-24T15:10:52.978675+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73210",
-   "time": "2026-12-24T15:11:22.890190+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73209",
-   "time": "2026-12-24T15:11:33.141051+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73211",
    "time": "2026-12-24T15:50:40.663363+00:00"
@@ -11978,13 +11958,29 @@
    "url": "https://www.dhakapost.com/national/509522",
    "source": "dhakapost",
    "time": "2026-12-31T15:01:43.367129+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/f80aowmtfp",
+   "source": "prothomalo",
+   "time": "2026-12-31T15:10:47.285637+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509523",
+   "source": "dhakapost",
+   "time": "2026-12-31T15:10:59.818531+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/india/9ucefwlou9",
+   "source": "prothomalo",
+   "time": "2026-12-31T15:11:19.482110+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509521",
+   "source": "dhakapost",
+   "time": "2026-12-31T15:11:29.245881+00:00"
   }
  ],
  "titles": [
-  "পোশাক শ্রমিকদের কোন গ্রেডে কত মজুরি",
-  "রাশিয়ার এস-৪০০ ক্ষেপণাস্ত্র প্রতিরক্ষা ব্যবস্থা সরিয়ে নেওয়ার ঘোষণা দিলো তুরস্ক",
-  "ইয়েমেনে সৌদি বিমান হামলায় নিহত অন্তত ১২",
-  "ক্রীড়া পরিদপ্তরের ৫০ বছর: বাজেট সংকট ও সমন্বয়হীনতায় ধুঁকছে তৃণমূল",
   "২৮ ডিসেম্বর ‘সব আন্ডার কন্ট্রোল’ বলেছিলেন সিনিয়র মন্ত্রী, খোঁজ নিয়ে জানলেন পুলিশই রাস্তায় নেই",
   "পরকীয়া, যুদ্ধ থেকে বন্ধুত্ব, হলিউডের বাইরের আলোচিত ১০ ছবি",
   "চব্বিশে পরিবর্তন এসেছিল, সরকার–প্রশাসনের গতিপথ বদলাল না: জামায়াত আমির",
@@ -12280,7 +12276,11 @@
   "আন্তর্জাতিক ইংলিশ অলিম্পিয়াডে স্বর্ণ জিতলেন নাগেশ্বরীর আরিশা",
   "ভূরুঙ্গামারীতে যুক্ত হচ্ছে বিজিবির নতুন একটি ব্যাটালিয়ন",
   "২০২৬ সালের কোন কোন সৌন্দর্যচর্চার ধারা ২০২৭ সালেও ধরে রাখবেন জেন-জি ও মিলেনিয়ালরা",
-  "এক দিনে লাখ বৃক্ষরোপণ, সবুজ চট্টগ্রাম গড়তে ডিসির উদ্যোগ"
+  "এক দিনে লাখ বৃক্ষরোপণ, সবুজ চট্টগ্রাম গড়তে ডিসির উদ্যোগ",
+  "ব্যালট থেকে শূন্যরেখা: আশায় শুরু ২০২৬ যেভাবে শেষ হলো অস্থিরতায়",
+  "নতুন যুদ্ধ শুরুর আশঙ্কায় উচ্চসতর্কতায় ইসরায়েল",
+  "এবার পাঠ্যপুস্তকেও ‘অপারেশন সিঁদুর’, ধর্ম ও নকশালমুক্ত ভারতের কাহিনি",
+  "জামালপুর জেলা প্রেস ক্লাবের সভাপতি শুভ্র, সম্পাদক তানভীর"
  ],
  "seeded": [
   "banglanews24",
