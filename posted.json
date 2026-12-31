@@ -1,18 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/XyOQIv9m8q6eM64F/",
-  "https://dailysangram.com/bangladesh/national/Z96lOyvEfJZjI3Lv/",
-  "https://dailysangram.com/bangladesh/capital/nau04ggj5Jq3rda1/",
-  "https://dailysangram.com/bangladesh/national/wynHmh1QNc1ArMm3/",
-  "https://dailysangram.com/bangladesh/capital/CsHaWWWdk29SB990/",
-  "https://dailysangram.com/bangladesh/PhIFrmztdN5S06Er/",
-  "https://dailysangram.com/bangladesh/politics/3b9gvGpTN0q0uAxN/",
-  "https://dailysangram.com/bangladesh/capital/f2vtnKbTiBPNS1GP/",
-  "https://dailysangram.com/bangladesh/country-news/Xm2aF2RusPXvU4ql/",
-  "https://dailysangram.com/bangladesh/education-campus/xUcufBc1ui3dwDMn/",
-  "https://dailysangram.com/bangladesh/politics/sNLRVVfDErx5kGrm/",
-  "https://dailysangram.com/bangladesh/country-news/KAHQ946GNrgOhSNf/",
-  "https://dailysangram.com/bangladesh/politics/h4CAlUbn2FfGy18j/",
   "https://www.mzamin.com/article/73446",
   "https://www.mzamin.com/article/73425",
   "https://www.mzamin.com/article/73424",
@@ -4999,13 +4986,22 @@
   "https://www.dhakapost.com/social-media/509373",
   "https://www.jagonews24.com/education/news/1195875",
   "https://www.prothomalo.com/education/examination/gw8yejth7a",
-  "https://www.jagonews24.com/sports/cricket/1195874"
+  "https://www.jagonews24.com/sports/cricket/1195874",
+  "https://www.jagonews24.com/jago-jobs/news/1195878",
+  "https://www.dhakapost.com/country/509376",
+  "https://www.prothomalo.com/video/bangladesh/9onlj86w2d",
+  "https://www.prothomalo.com/technology/t64ty43zvf",
+  "https://www.prothomalo.com/business/economics/im1r14kgo4",
+  "https://www.prothomalo.com/bangladesh/8hc9k171ma",
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85alcyNF9MYmhaeEI4LXJ5Wnk4bzNHeXJrMFh6a3E2UzAydGRRWUdFVmVPbHlJajhaWkx2NXBCQWQyZGlJbDFKeDYxaUt2b2FLWGg3ZlZB",
+  "https://ncdn.ntvbd.com/economy/news-1860093",
+  "https://www.jagonews24.com/ekushey-book-fair/news/1195877",
+  "https://www.jagonews24.com/health/news/1195876",
+  "https://www.prothomalo.com/video/bangladesh/pmtrxtpe10",
+  "https://www.jagonews24.com/national/news/1195871",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNampoSFA1Vnh1MVd0OWMzMWVaR0F5RHJMRHlJQndoR28xWkJmeFF6V0JNWHNyc1JRNGhmaGlYdXBNellKV3pCNk1nWjU1WXFqRGJ3dzd2Vk5LQnpXQ0FQTGJFNnpRTWdDclpFNXln"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/94NfHN3WwPa2n0cC/",
-   "time": "2026-12-24T06:50:39.665639+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73134",
    "time": "2026-12-24T07:01:01.770736+00:00"
@@ -11772,16 +11768,44 @@
    "url": "https://www.dhakapost.com/social-media/509373",
    "source": "dhakapost",
    "time": "2026-12-31T06:41:45.820563+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/jago-jobs/news/1195878",
+   "source": "jagonews24",
+   "time": "2026-12-31T06:50:49.957487+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509376",
+   "source": "dhakapost",
+   "time": "2026-12-31T06:51:00.951186+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/9onlj86w2d",
+   "source": "prothomalo",
+   "time": "2026-12-31T06:51:10.755605+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/technology/t64ty43zvf",
+   "source": "prothomalo",
+   "time": "2026-12-31T06:51:20.653736+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/im1r14kgo4",
+   "source": "prothomalo",
+   "time": "2026-12-31T06:51:29.997165+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/8hc9k171ma",
+   "source": "prothomalo",
+   "time": "2026-12-31T06:51:39.624799+00:00"
+  },
+  {
+   "url": "https://ncdn.ntvbd.com/economy/news-1860093",
+   "source": "ntvbd",
+   "time": "2026-12-31T06:51:52.090059+00:00"
   }
  ],
  "titles": [
-  "প্রতিদিন সকালে অনবরত হাঁচি? জেনে নিন কারণ ও সমাধান",
-  "নিজ দেশেই চাপে প্রেসিডেন্ট ট্রাম্প",
-  "বড় পরিসরে এইচপির দল ঘোষণা করতে যাচ্ছে বিসিবি",
-  "কম্বল পেয়ে শহীদজায়া বললেন, ‘অ্যালা শান্তিত ঘুমাবা পারিমো’",
-  "রিয়াদে হুথি‌দের হামলায় এক বাংলাদেশি আহত, তীব্র নিন্দা ঢাকার",
-  "বৃষ্টির পেটে বক্সিং ডে টেস্ট, হলো না রোমাঞ্চকর সমাপ্তি",
-  "যে কারণে নারীর শরীরে ক্লান্তি দেখা দিতে পারে",
   "চিল মুডে সুনেরাহ, দেখুন তাঁর আকর্ষণীয় ১০ লুক",
   "ইবির সিন্ডিকেট সদস্য হলেন মাহবুব আলম শাহ",
   "বিশেষ এক্সিটে আবেদনের সময় বাড়ছে না, তবে ফেব্রুয়ারি পর্যন্ত মিলবে পরিশোধের সুযোগ",
@@ -12074,7 +12098,14 @@
   "অর্থনীতিতে স্বস্তি ফিরল, নাকি সংকট শুধু পিছিয়ে গেল",
   "অভিজ্ঞতা ছাড়াও সিটি ব্যাংকে চাকরি পেতে দ্রুত আবেদন করুন",
   "তিন মহাতারকার অবসর ও সিংহাসনে নতুন রাজার অভিষেকের বছর",
-  "‘আকাশে টাকা পোড়াচ্ছেন, অথচ নিচে ক্ষুধার্ত-শীতার্ত কত মানুষ’"
+  "‘আকাশে টাকা পোড়াচ্ছেন, অথচ নিচে ক্ষুধার্ত-শীতার্ত কত মানুষ’",
+  "এসিআই মটরসে ম্যানেজার নিয়োগ, ৪০ বছরেও আবেদন",
+  "ইটভাটার পাশ থেকে অটোচালকের মরদেহ উদ্ধার",
+  "পেট্রাপোল থেকে হাসিনার ফিরে যাওয়া, বিপাকে আ.লীগের নেতা-কর্মীরা",
+  "লম্বা চ্যাটে এআই কেন আগের কথা ভুলে যায়",
+  "বছরের শুরু ও শেষে দুই দাম, পাঁচ নিত্যপণ্যে খরচ কত বাড়ল",
+  "আপাতত বেসরকারি স্কুল পুনর্ভর্তির জন্য সেশন চার্জ নিতে পারবে না",
+  "সিজেএফবি অ্যাওয়ার্ড পেলেন মাহবুবুল খালিদ"
  ],
  "seeded": [
   "banglanews24",
