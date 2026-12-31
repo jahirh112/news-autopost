@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74195",
   "https://www.mzamin.com/article/74230",
   "https://www.mzamin.com/article/74178",
   "https://www.mzamin.com/article/73956",
@@ -4999,13 +4998,10 @@
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE01ZUhYWlE3cld3TlIydlIzbjJDbC1lNVh3M1ZxRDVfTGhvZ3NMTHhQT0RHc1hHMHJnSjFBb2pSc09FUGFwUzZSRmNwMi14RW5Ua0hIX0JQMXBGVWZHTDFaUDVmZlRkNUxsX1BZUjln",
   "https://dailysangram.com/bangladesh/accidents/uF0ZUVlZllOSvwFf/",
   "https://www.mzamin.com/article/75777",
-  "https://www.mzamin.com/article/75775"
+  "https://www.mzamin.com/article/75775",
+  "https://dailysangram.com/bangladesh/national/w0Zfjz1NiJkZuViZ/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73164",
-   "time": "2026-12-24T11:20:40.828395+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73163",
    "time": "2026-12-24T11:20:59.832862+00:00"
@@ -11929,10 +11925,14 @@
    "url": "https://dailysangram.com/bangladesh/capital/iCJIDwiNvMt4tSm8/",
    "source": "dailysangram",
    "time": "2026-12-31T11:01:05.876317+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/w0Zfjz1NiJkZuViZ/",
+   "source": "dailysangram",
+   "time": "2026-12-31T11:20:45.668936+00:00"
   }
  ],
  "titles": [
-  "বন্ধুর কাছ থেকে নেওয়া ‘হাতঘড়ি ফেরত’ দিতে গিয়ে বিবাদ, পরে ছুরিকাঘাতে মৃত্যু",
   "দ্বিতীয় দিনে জমজমাট এনআরবি ওয়ার্ল্ড সামিট, প্রবাসীদের মিলনমেলায় শেরাটন",
   "জেদ্দায় বাংলাদেশ কনস্যুলেটের ‘রেমিট্যান্স পুরস্কার–২০২৬’ প্রদান, সম্মাননা পেলেন ২৫ প্রবাসী",
   "সিমিওনেকে ‘অকল্পনীয়’ প্রস্তাব দিতে প্রস্তুত রোনালদোর লিগের এক ক্লাব",
@@ -12231,7 +12231,8 @@
   "সুন্দরবনের সন্ধ্যায় আলো-আঁধারির শেষ সংলাপ' ২০২৬",
   "বিশ্বে সবার আগে নতুন বছরকে স্বাগত জানাল কিরিবাতি",
   "এইচএসসি–সমমানের সম্পূরক পরীক্ষা: পাসের হার ৬৫.৪৭%",
-  "ওয়ার্ডভিত্তিক মাস্টারপ্ল্যানের মাধ্যমে নাগরিক সেবা নিশ্চিত করা হবে: মেয়রপ্রার্থী সেলিম উদ্দিন"
+  "ওয়ার্ডভিত্তিক মাস্টারপ্ল্যানের মাধ্যমে নাগরিক সেবা নিশ্চিত করা হবে: মেয়রপ্রার্থী সেলিম উদ্দিন",
+  "সংসদ ভবনে বেগম খালেদা জিয়ার স্মরণসভায় মোনাজাত করলেন ডা. শফিকুর রহমান"
  ],
  "seeded": [
   "banglanews24",
