@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/politics/news/1194937",
-  "https://www.prothomalo.com/opinion/column/vrvc2c2tz4",
-  "https://www.bbc.com/bengali/articles/cqvgge83888ko",
   "https://www.jagonews24.com/country/news/1194936",
   "https://www.prothomalo.com/entertainment/tv/32dxe07pn3",
   "https://www.bbc.com/bengali/articles/cqx22kze3928o",
@@ -4999,21 +4996,12 @@
   "https://news.google.com/rss/articles/CBMitgNBVV95cUxPRUQ4ZXZ0UWtzOTVIaHFCMmN1b2VqUEtESlVTc3pjRHRJQlFzTldFcEkwTkh6U3ZVTkpMZWRyM2tiMENWb2gtWGFPOUg3NDduUXp4OWEzVnRzZzJoYkowMnBLdjVqbVU0Z3BEVG94SzlfV1JyaDJQYUhzUFpXOEVJRU8wdWNIX2pZN1paY2Y4MzQyWDFTaEU5OTlBcVdtdkR5SUN3aDRwY2szWkdZMTM5VTFMMXc3RHl4Z1BNaDloWGsxRjJGa2hlTVhmcW9PZmJweVVrRGlfa0d0WE1NX0NYblJpNzFCVUEtV1dDRGM1MWJVS3dRcHVkQjNFbDk0Q1dLYlZFT3c4azFjaVFvVjhmVFNNaWJHZWpVdUo1cnJEb2tJaGFVMDM0SjVrR2tWcHBHSVJKaGJSRUU4OV9seXZJcDBGZkJjS0ExNE9KM1Ita3cyNFdKbXhIdXFhcXUtS1ExSEFEZjNiTGFoZldhZ0FSc0pBV2VyN0IyX0haNzhHY0JucHpSUzBkTGd4SHBQaXh3QkNLNGdCUXNjalZXTkstd0xuVHRkWVVQOVBfRlpqNkJXWEVXdEHSAbsDQVVfeXFMTUU0elBiUS1Ra2NTaHBFWFFIc3lPYUt5S0lfRUJrZy1xbWY3clliUTRkU0V4SzVxZUphRFJ4N3lvYnZnUmRLQWZVeDgxanpKeC1lTFFDUExLeFBLRzRwMmRnN2tSeUxITVN4S1NCTkp5LVZya0x3TXNsT0pPU2NqWDNMRVl5UFRZRXU0ZzNVOHBFaHllVXFDSUxVSVE1TTR4SzF0UEZsSk50eHdtQWJoZkF5dnN5Vkd0blM2eDFoSjU2dHd0TTJJY1Y4UU94UlVGSi1IVEtPV3NEMGVmdjhSYUpMMWIwY3FVT29YZk1NSXhCS3kzZi1UVFRYZy1rVlBQTk9NeFRjcFZoVWVkdVZjTjJaZUZUekRvRExsTm52RmxhazZXRHNtZE9Oanc1Vk00a2VvdjJsWFhCWHptZ3JYZmdNZmc4NlJ2Z3V5ZGVQNXpSV0RNQ2ZqeURudkF0X2VGM3dDQkw0b1plbmp0enItakRqUHMtRUtmUlZRb3JPdUlDZGRqY04tb0xEUVViR1hBUEllSVNfcjFpdTJubGZhQlpvNWNVdjRJSHFYYVVaR3pzSk9oWXVUaWxFcG8",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TbF9aMzczNjN3YnlyOWp4NVA0U3lyN3BYS2dzcnpEUGYtN0JneHE1dWRTN0pNcGZpekJkbFZCUkVGMHFncmt4OWdzSVNTUVVaWl9KX3hUbHZOcU04QWZBeE45LTJhQ2QzZFE",
   "https://www.mzamin.com/article/74714",
-  "https://www.mzamin.com/article/74713"
+  "https://www.mzamin.com/article/74713",
+  "https://bangla.thedailystar.net/news/saerapaura-3-asanaera-jaamaayaata-paraarathai-maaraa-gaechaena-3895481",
+  "https://www.prothomalo.com/bangladesh/crime/ztsst4kb08",
+  "https://www.dhakapost.com/politics/509536"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73212",
-   "time": "2026-12-24T15:51:03.848095+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/ZdIRLPjFEmxagXag/",
-   "time": "2026-12-24T16:00:56.196616+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73215",
-   "time": "2026-12-24T16:01:06.486563+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/1Td9MeMNgRbfGQOR/",
    "time": "2026-12-24T16:20:50.835355+00:00"
@@ -11984,10 +11972,14 @@
    "url": "https://www.dhakapost.com/national/509533",
    "source": "dhakapost",
    "time": "2026-12-31T15:41:01.319036+00:00"
+  },
+  {
+   "url": "https://bangla.thedailystar.net/news/saerapaura-3-asanaera-jaamaayaata-paraarathai-maaraa-gaechaena-3895481",
+   "source": "dailystar_bn",
+   "time": "2026-12-31T16:01:03.712652+00:00"
   }
  ],
  "titles": [
-  "চব্বিশে পরিবর্তন এসেছিল, সরকার–প্রশাসনের গতিপথ বদলাল না: জামায়াত আমির",
   "আজহারউদ্দিন আমাকে অনেক দিয়েছেন",
   "চিনি, তেল ও ডাল কেনার প্রস্তাব অনুমোদন করেনি ক্রয় কমিটি",
   "নিষেধাজ্ঞা উপেক্ষা করে শাঁখারীবাজারে গোপনে আতশবাজি ও ফানুস বিক্রি",
@@ -12286,7 +12278,8 @@
   "এবার পাঠ্যপুস্তকেও ‘অপারেশন সিঁদুর’, ধর্ম ও নকশালমুক্ত ভারতের কাহিনি",
   "জামালপুর জেলা প্রেস ক্লাবের সভাপতি শুভ্র, সম্পাদক তানভীর",
   "সিলেটে গণতান্ত্রিক ছাত্র জোট ও ছাত্রশক্তির সংঘর্ষ, আহত ৮",
-  "ভাঙ্গায় থামবে না মধুমতি এক্সপ্রেস, ১ জানুয়ারি থেকে চলাচল শুরু"
+  "ভাঙ্গায় থামবে না মধুমতি এক্সপ্রেস, ১ জানুয়ারি থেকে চলাচল শুরু",
+  "শেরপুর-৩ আসনের জামায়াত প্রার্থী মারা গেছেন"
  ],
  "seeded": [
   "banglanews24",
