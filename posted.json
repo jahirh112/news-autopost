@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/pG8mj3MPlg2awvQQ/",
   "https://www.mzamin.com/article/73917",
   "https://www.mzamin.com/article/73918",
   "https://dailysangram.com/bangladesh/politics/QoiqPOjRgZ7P2kuQ/",
@@ -4999,13 +4998,10 @@
   "https://www.dhakapost.com/international/509445",
   "https://www.prothomalo.com/education/examination/eicessi-smmaaner-smpuurk-priikssaa-paaser-haar-65-47",
   "https://dailysangram.com/bangladesh/politics/Cl6B2wOlholSgw8I/",
-  "https://www.jagonews24.com/national/news/1195995"
+  "https://www.jagonews24.com/national/news/1195995",
+  "https://dailysangram.com/bangladesh/capital/iCJIDwiNvMt4tSm8/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/",
-   "time": "2026-12-24T11:01:04.251832+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/KUshcVw7YhwrKWdb/",
    "time": "2026-12-24T11:10:44.930116+00:00"
@@ -11932,10 +11928,14 @@
    "url": "https://www.prothomalo.com/education/examination/eicessi-smmaaner-smpuurk-priikssaa-paaser-haar-65-47",
    "source": "prothomalo",
    "time": "2026-12-31T10:51:03.001563+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/iCJIDwiNvMt4tSm8/",
+   "source": "dailysangram",
+   "time": "2026-12-31T11:01:05.876317+00:00"
   }
  ],
  "titles": [
-  "টংকনাথ যেভাবে রাজা হয়েছিলেন, যেভাবে একলা হলো তাঁর প্রাসাদ",
   "বন্ধুর কাছ থেকে নেওয়া ‘হাতঘড়ি ফেরত’ দিতে গিয়ে বিবাদ, পরে ছুরিকাঘাতে মৃত্যু",
   "দ্বিতীয় দিনে জমজমাট এনআরবি ওয়ার্ল্ড সামিট, প্রবাসীদের মিলনমেলায় শেরাটন",
   "জেদ্দায় বাংলাদেশ কনস্যুলেটের ‘রেমিট্যান্স পুরস্কার–২০২৬’ প্রদান, সম্মাননা পেলেন ২৫ প্রবাসী",
@@ -12234,7 +12234,8 @@
   "জিঙ্গা থেকে জেমস, চট্টগ্রামে বাংলা রকের বেড়ে ওঠা",
   "সুন্দরবনের সন্ধ্যায় আলো-আঁধারির শেষ সংলাপ' ২০২৬",
   "বিশ্বে সবার আগে নতুন বছরকে স্বাগত জানাল কিরিবাতি",
-  "এইচএসসি–সমমানের সম্পূরক পরীক্ষা: পাসের হার ৬৫.৪৭%"
+  "এইচএসসি–সমমানের সম্পূরক পরীক্ষা: পাসের হার ৬৫.৪৭%",
+  "ওয়ার্ডভিত্তিক মাস্টারপ্ল্যানের মাধ্যমে নাগরিক সেবা নিশ্চিত করা হবে: মেয়রপ্রার্থী সেলিম উদ্দিন"
  ],
  "seeded": [
   "banglanews24",
