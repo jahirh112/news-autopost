@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74671",
-  "https://www.mzamin.com/article/74673",
-  "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
-  "https://www.mzamin.com/article/74672",
   "https://www.mzamin.com/article/74675",
   "https://dailysangram.com/bangladesh/politics/UuLr9M08PyDB/",
   "https://www.mzamin.com/article/74674",
@@ -4999,13 +4995,13 @@
   "https://www.jagonews24.com/jago-jobs/news/1196114",
   "https://www.prothomalo.com/bangladesh/9enqipreqh",
   "https://www.dhakapost.com/country/509520",
-  "https://www.jagonews24.com/international/news/1196115"
+  "https://www.jagonews24.com/international/news/1196115",
+  "https://dailysangram.com/bangladesh/country-news/LOlEtK446T9nJpSv/",
+  "https://www.prothomalo.com/lifestyle/beauty/t5r8g3qij9",
+  "https://www.dhakapost.com/national/509522",
+  "https://www.jagonews24.com/country/news/1196118"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/BhZWqNzofw1BRuaR/",
-   "time": "2026-12-24T15:01:11.672653+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73205",
    "time": "2026-12-24T15:01:56.222724+00:00"
@@ -11967,12 +11963,24 @@
    "url": "https://www.dhakapost.com/country/509520",
    "source": "dhakapost",
    "time": "2026-12-31T14:50:57.412289+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/LOlEtK446T9nJpSv/",
+   "source": "dailysangram",
+   "time": "2026-12-31T15:01:13.380576+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/beauty/t5r8g3qij9",
+   "source": "prothomalo",
+   "time": "2026-12-31T15:01:23.077600+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509522",
+   "source": "dhakapost",
+   "time": "2026-12-31T15:01:43.367129+00:00"
   }
  ],
  "titles": [
-  "সেনা-পুলিশের যৌথ অভিযানের 'টার্গেট' কারা, চলবে কতদিন?",
-  "যশোরের সেই এসপি এবার সাময়িক বরখাস্ত",
-  "দেশের স্বাস্থ্য খাতে আলোচিত ৫ রোগ",
   "পোশাক শ্রমিকদের কোন গ্রেডে কত মজুরি",
   "রাশিয়ার এস-৪০০ ক্ষেপণাস্ত্র প্রতিরক্ষা ব্যবস্থা সরিয়ে নেওয়ার ঘোষণা দিলো তুরস্ক",
   "ইয়েমেনে সৌদি বিমান হামলায় নিহত অন্তত ১২",
@@ -12269,7 +12277,10 @@
   "সুনামগঞ্জ-৩ আসনের এমপির সাথে জগন্নাথপুর উপজেলা জামায়াত নেতাদের সাক্ষাৎ",
   "২৮ ডিসেম্বর বাংলাদেশ দখলের পরিকল্পনা ছিল: নাহিদ ইসলাম",
   "নতুন বছরের উপহার হিসেবে ভারতের প্রধানমন্ত্রী মোদিকে জামদানির কুর্তা পাঠালেন প্রধানমন্ত্রী তারেক রহমান",
-  "আন্তর্জাতিক ইংলিশ অলিম্পিয়াডে স্বর্ণ জিতলেন নাগেশ্বরীর আরিশা"
+  "আন্তর্জাতিক ইংলিশ অলিম্পিয়াডে স্বর্ণ জিতলেন নাগেশ্বরীর আরিশা",
+  "ভূরুঙ্গামারীতে যুক্ত হচ্ছে বিজিবির নতুন একটি ব্যাটালিয়ন",
+  "২০২৬ সালের কোন কোন সৌন্দর্যচর্চার ধারা ২০২৭ সালেও ধরে রাখবেন জেন-জি ও মিলেনিয়ালরা",
+  "এক দিনে লাখ বৃক্ষরোপণ, সবুজ চট্টগ্রাম গড়তে ডিসির উদ্যোগ"
  ],
  "seeded": [
   "banglanews24",
