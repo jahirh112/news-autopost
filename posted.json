@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74230",
-  "https://www.mzamin.com/article/74178",
-  "https://www.mzamin.com/article/73956",
-  "https://www.mzamin.com/article/74224",
   "https://dailysangram.com/bangladesh/national/KNLdraPkO4nQcgbQ/",
   "https://www.mzamin.com/article/73955",
   "https://www.mzamin.com/article/74222",
@@ -4999,13 +4995,13 @@
   "https://dailysangram.com/bangladesh/accidents/uF0ZUVlZllOSvwFf/",
   "https://www.mzamin.com/article/75777",
   "https://www.mzamin.com/article/75775",
-  "https://dailysangram.com/bangladesh/national/w0Zfjz1NiJkZuViZ/"
+  "https://dailysangram.com/bangladesh/national/w0Zfjz1NiJkZuViZ/",
+  "https://www.prothomalo.com/lifestyle/fashion/a67ixbsd0g",
+  "https://www.dhakapost.com/country/509458",
+  "https://www.prothomalo.com/opinion/9ol8boartw",
+  "https://www.jagonews24.com/entertainment/news/1196024"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73163",
-   "time": "2026-12-24T11:20:59.832862+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/DZnJ5buliuOFz8u9/",
    "time": "2026-12-24T11:50:39.517915+00:00"
@@ -11930,12 +11926,24 @@
    "url": "https://dailysangram.com/bangladesh/national/w0Zfjz1NiJkZuViZ/",
    "source": "dailysangram",
    "time": "2026-12-31T11:20:45.668936+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/fashion/a67ixbsd0g",
+   "source": "prothomalo",
+   "time": "2026-12-31T11:30:58.234200+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509458",
+   "source": "dhakapost",
+   "time": "2026-12-31T11:31:09.445100+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/9ol8boartw",
+   "source": "prothomalo",
+   "time": "2026-12-31T11:31:20.157107+00:00"
   }
  ],
  "titles": [
-  "দ্বিতীয় দিনে জমজমাট এনআরবি ওয়ার্ল্ড সামিট, প্রবাসীদের মিলনমেলায় শেরাটন",
-  "জেদ্দায় বাংলাদেশ কনস্যুলেটের ‘রেমিট্যান্স পুরস্কার–২০২৬’ প্রদান, সম্মাননা পেলেন ২৫ প্রবাসী",
-  "সিমিওনেকে ‘অকল্পনীয়’ প্রস্তাব দিতে প্রস্তুত রোনালদোর লিগের এক ক্লাব",
   "ফ্যাসিবাদকে অর্থায়ন করা ব্যবসায়ীদের জবাবদিহির আওতায় আনতে হবে : নাহিদ ইসলাম",
   "ঝিনাইদহে সড়ক দুর্ঘটনায় পুলিশ কর্মকর্তা নিহত",
   "হামের উপসর্গে ২৪ ঘণ্টায় ২ জনের মৃত্যু",
@@ -12232,7 +12240,10 @@
   "বিশ্বে সবার আগে নতুন বছরকে স্বাগত জানাল কিরিবাতি",
   "এইচএসসি–সমমানের সম্পূরক পরীক্ষা: পাসের হার ৬৫.৪৭%",
   "ওয়ার্ডভিত্তিক মাস্টারপ্ল্যানের মাধ্যমে নাগরিক সেবা নিশ্চিত করা হবে: মেয়রপ্রার্থী সেলিম উদ্দিন",
-  "সংসদ ভবনে বেগম খালেদা জিয়ার স্মরণসভায় মোনাজাত করলেন ডা. শফিকুর রহমান"
+  "সংসদ ভবনে বেগম খালেদা জিয়ার স্মরণসভায় মোনাজাত করলেন ডা. শফিকুর রহমান",
+  "কালোর আভিজাত্যে সাফা, দেখুন ৫টি ছবি",
+  "কক্সবাজারে নেই পর্যটকদের ঢল, উন্মুক্ত আয়োজনে নিষেধাজ্ঞা",
+  "কিছু ইতিবাচক উদ্যোগ সত্ত্বেও স্বস্তি আসেনি"
  ],
  "seeded": [
   "banglanews24",
