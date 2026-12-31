@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/rmsFA1jYNrRdNDHv/",
-  "https://www.mzamin.com/article/73210",
-  "https://www.mzamin.com/article/73209",
-  "https://dailysangram.com/bangladesh/national/WoLaENTwox3E0uNZ/",
-  "https://www.mzamin.com/article/73211",
-  "https://www.mzamin.com/article/73212",
   "https://dailysangram.com/bangladesh/capital/ZdIRLPjFEmxagXag/",
   "https://www.mzamin.com/article/73215",
   "https://dailysangram.com/bangladesh/country-news/1Td9MeMNgRbfGQOR/",
@@ -4999,13 +4993,15 @@
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51X3B3MUYtWlFNWWc0V3ViU0ZaRTVlTnFTMl9wS0tGdy01cElnR25Qd2hJSGp4M2tVUThRQUJuSl9mQTkwTmM3OHpGb3JfNWVDUG9ZdzdfSkdTQQ",
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Bc2pIZzd6UGNvZzJBZjhVOUxMcHJ4ZTl2SXJ3RmE3Y3hrd08wWExyVGhmOHNDRm5YTmhVOVFJVlBWVnBUYWV5cld6Z0pKbWhtaG5GNg",
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xbzNwZ1phUFVqY0FJSUJ1MEVIMVFCWWpmRzNsYXhYUGRxaGp2VTBRZFVEcW91Rk55X01fNl9ud2s5bUJ3TktPSTJad0pKSi1fWXc",
-  "https://news.google.com/rss/articles/CBMi0wRBVV95cUxPdE9VaEx0cUpid2ZiOFpOaENiZ0VweUY5YjdNVG95V1FLMTJXN19KSlZ6SURScnY3dmlyd3U2VWVVVm5wbF95WDJ2aTdBNkEwWk5GOUVYUnlKblRUb3VEZlhpQnV5ay1zWUc0LW0zRVEwTDhhckRtUGw1SkViZFhERExocEYyakpLdExmaFJCdVFZUlAtazhMSGdYdGNVMV92V3NxVUhxMFFjZUFucDJCYUJqRE0xSUFoTVNlbWY0dGNPZzRydGdHZ2Z6T3FibUxrWXFSTGJ2cmVZSmVJQ0VwbU5rTmJhbUhmQ0xJb0kwSHFYNnRWUEF6NnhuMDZMTGxyTXVQbUFUNk5QTTF4aGZjaHVYb2pmcGVMbExJZTZET3A0SUJ5RXZOYnhQeWg3NnZKMW45UEpMX3I5ak1uOWN2UGNjM3FWMDBDS1RzM3c2eFZwMUZVVXpRNUlWNWxQUi1NbDEyWlFra18tUl82a2lTd1d4Wk5Uck1xVzBpNEY2YTlYdjM5VmlxS3dRMjQ2ZERyem1mMkFGQjhoMS1wNjhDSGEwdFpydjlyVDZsakRCaElPMXp2MUplT3BGV0czemFBLWhqTnZtVjJaamx2ZkdHdF91bXhCT0FBbnhzYkxXb1BQRVpsdFhNcEdia3NrdXhJZGJRVTc3Tmc5RkJCMU1yd3Vybjk1bXg5c19XVG9sQ1BuZEJVSHBscFFLMTlIdWNkdm9yVzBNSFV5em0yU20xZmFyQnZWWDNvMndpVVI0dm9oNzdZWmx5b0pTUVA3Sm15WlBn0gHYBEFVX3lxTE0zR19WTzRabVpiZk1TUVpmLW1QblhEbC1ETGNybkJvRFhQTERoV28yOUZ1ZHBrRkFZazFMRXBSVnZTX3Q3YUFSeWFTTXpSUUhOSEVfUkhNX2J3OC1ENG84NTdOWU1xV3RnOC1sbmhsdThwTWloa3c5ZXVRVXZ3VGU0NEUwdEFqckhUVWFYVUMtX2M0bDMxQ253QVVJLXZib1hvTlBKU09KeWh0aW4xY0tWS2RKam1RZ194SVNpOUFKV0huT1UtZV9mazRPV1QxR0VNRG1ub3BLYVBxU3NqdjVIOUt1S0pSdkdZdnV0RlRvM2F4MTUta1hsdnc5X2lwY2FQWUREUFFuOHJKdm9PejcyWlE3c2JqTXJDMlkxREcyYnRRWDdvX3pyRVZKOGdpODcwZ1hpODZ6eU10MnAyZTBvejUwaG5QS1Q1VWVPNHd3NUFjdUVJZVluY2ZINTJzV2FKY2xSNm96ZUFoRkhjTGtXYklfdWVwTUZQaWQ3ZVVaMlZRWVdfZlFubzZ1MUxxU2ZZSVRkYW5xNmRXTlZ6MlFMZnVEaUR6aUxHSHZJUXRIOFloaVRQTUNRS3JydVh3UFp1aUxHZ3h2WWRjTjF0UkRBdjNyYUZWVG5YTk5FYWF5TzdtT29WczJlWXhCTlhmM1BTM3Z2czRqN3kyX1kzUzlKUXhwOE03TmNVcmI1cjdHZ2Jacmt6Q3JFaTNJeUxYVUJSYzBsbGh4dFR5bEVKVDZPTWk5WWN2N1BKamhtdFhqQmNoU2xKRHlVYTZkcHNDcGdDM2Jjd0NtUA"
+  "https://news.google.com/rss/articles/CBMi0wRBVV95cUxPdE9VaEx0cUpid2ZiOFpOaENiZ0VweUY5YjdNVG95V1FLMTJXN19KSlZ6SURScnY3dmlyd3U2VWVVVm5wbF95WDJ2aTdBNkEwWk5GOUVYUnlKblRUb3VEZlhpQnV5ay1zWUc0LW0zRVEwTDhhckRtUGw1SkViZFhERExocEYyakpLdExmaFJCdVFZUlAtazhMSGdYdGNVMV92V3NxVUhxMFFjZUFucDJCYUJqRE0xSUFoTVNlbWY0dGNPZzRydGdHZ2Z6T3FibUxrWXFSTGJ2cmVZSmVJQ0VwbU5rTmJhbUhmQ0xJb0kwSHFYNnRWUEF6NnhuMDZMTGxyTXVQbUFUNk5QTTF4aGZjaHVYb2pmcGVMbExJZTZET3A0SUJ5RXZOYnhQeWg3NnZKMW45UEpMX3I5ak1uOWN2UGNjM3FWMDBDS1RzM3c2eFZwMUZVVXpRNUlWNWxQUi1NbDEyWlFra18tUl82a2lTd1d4Wk5Uck1xVzBpNEY2YTlYdjM5VmlxS3dRMjQ2ZERyem1mMkFGQjhoMS1wNjhDSGEwdFpydjlyVDZsakRCaElPMXp2MUplT3BGV0czemFBLWhqTnZtVjJaamx2ZkdHdF91bXhCT0FBbnhzYkxXb1BQRVpsdFhNcEdia3NrdXhJZGJRVTc3Tmc5RkJCMU1yd3Vybjk1bXg5c19XVG9sQ1BuZEJVSHBscFFLMTlIdWNkdm9yVzBNSFV5em0yU20xZmFyQnZWWDNvMndpVVI0dm9oNzdZWmx5b0pTUVA3Sm15WlBn0gHYBEFVX3lxTE0zR19WTzRabVpiZk1TUVpmLW1QblhEbC1ETGNybkJvRFhQTERoV28yOUZ1ZHBrRkFZazFMRXBSVnZTX3Q3YUFSeWFTTXpSUUhOSEVfUkhNX2J3OC1ENG84NTdOWU1xV3RnOC1sbmhsdThwTWloa3c5ZXVRVXZ3VGU0NEUwdEFqckhUVWFYVUMtX2M0bDMxQ253QVVJLXZib1hvTlBKU09KeWh0aW4xY0tWS2RKam1RZ194SVNpOUFKV0huT1UtZV9mazRPV1QxR0VNRG1ub3BLYVBxU3NqdjVIOUt1S0pSdkdZdnV0RlRvM2F4MTUta1hsdnc5X2lwY2FQWUREUFFuOHJKdm9PejcyWlE3c2JqTXJDMlkxREcyYnRRWDdvX3pyRVZKOGdpODcwZ1hpODZ6eU10MnAyZTBvejUwaG5QS1Q1VWVPNHd3NUFjdUVJZVluY2ZINTJzV2FKY2xSNm96ZUFoRkhjTGtXYklfdWVwTUZQaWQ3ZVVaMlZRWVdfZlFubzZ1MUxxU2ZZSVRkYW5xNmRXTlZ6MlFMZnVEaUR6aUxHSHZJUXRIOFloaVRQTUNRS3JydVh3UFp1aUxHZ3h2WWRjTjF0UkRBdjNyYUZWVG5YTk5FYWF5TzdtT29WczJlWXhCTlhmM1BTM3Z2czRqN3kyX1kzUzlKUXhwOE03TmNVcmI1cjdHZ2Jacmt6Q3JFaTNJeUxYVUJSYzBsbGh4dFR5bEVKVDZPTWk5WWN2N1BKamhtdFhqQmNoU2xKRHlVYTZkcHNDcGdDM2Jjd0NtUA",
+  "https://dailysangram.com/bangladesh/country-news/CcIeW4NKRrN3rppA/",
+  "https://www.prothomalo.com/bangladesh/district/rtvmwcszbh",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOaGVnRk5TbGpsWDhTQTF3WmQ2elN4WTBVSXlWU3hXVjVxd1UzcENvNlhwdUo3SjFlbklidkxRbzJUOEFSSXdsbm5NSW9fdUJIMm9xVGVIZ2Y",
+  "https://www.jagonews24.com/international/news/1195873",
+  "https://www.jagonews24.com/country/news/1195872",
+  "https://www.jagonews24.com/politics/news/1195870"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/PgTWSWcGAj4tSW1k/",
-   "time": "2026-12-24T06:30:46.644468+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73132",
    "time": "2026-12-24T06:40:43.692898+00:00"
@@ -11766,11 +11762,19 @@
    "url": "https://ncdn.ntvbd.com/sports/news-1860021",
    "source": "ntvbd",
    "time": "2026-12-31T06:21:31.471179+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/CcIeW4NKRrN3rppA/",
+   "source": "dailysangram",
+   "time": "2026-12-31T06:30:49.919294+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/rtvmwcszbh",
+   "source": "prothomalo",
+   "time": "2026-12-31T06:30:58.932359+00:00"
   }
  ],
  "titles": [
-  "দিনব্যাপী শীতবস্ত্র বিতরণ কার্যক্রম শুরু করেছেন প্রধানমন্ত্রী",
-  "পঞ্চম সন্তানের বাবা হলেন নেইমার",
   "আজ যেসব এলাকায় ১২ ঘণ্টা সম্পূর্ণ বন্ধ থাকবে গ্যাস সরবরাহ",
   "বাংলার বিস্তৃত প্রান্তরে সরিষা ফুলের সমৃদ্ধি-শোভা",
   "যশোরে এসআই বাবলা দাস হত্যার ঘটনায় আটক ২",
@@ -12068,7 +12072,9 @@
   "ওমরাহর ছুটিতে দেড় বছরেও দেখা নেই, বরখাস্ত কাস্টমসের যুগ্ম কমিশনার",
   "১১ বছর পর বাংলাদেশে বিশ্বকাপ, নিরাপত্তা শঙ্কা উড়িয়ে দিলো বিসিবি",
   "শেয়ারবাজারে ব্যাংক খাতের শেয়ারে বিনিয়োগ সবচেয়ে কম ঝুঁকিপূর্ণ",
-  "ফিফার শর্তে অনিশ্চয়তায় বার্নাব্যুতে ২০৩০ বিশ্বকাপ ফাইনাল!"
+  "ফিফার শর্তে অনিশ্চয়তায় বার্নাব্যুতে ২০৩০ বিশ্বকাপ ফাইনাল!",
+  "দৃষ্টিহীন হয়েও থেমে নেই জীবন, ৩৫ বছর ধরে মাছ বিক্রি সাইফুলের",
+  "শরীয়তপুরে বিএনপির অনুষ্ঠানে হট্টগোল, কিছু সময়ের জন্য দুই এমপি অবরুদ্ধ"
  ],
  "seeded": [
   "banglanews24",
