@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73913",
-  "https://www.mzamin.com/article/73912",
-  "https://www.mzamin.com/article/73915",
-  "https://www.mzamin.com/article/73916",
-  "https://www.mzamin.com/article/73914",
   "https://dailysangram.com/bangladesh/national/pG8mj3MPlg2awvQQ/",
   "https://www.mzamin.com/article/73917",
   "https://www.mzamin.com/article/73918",
@@ -4999,7 +4994,12 @@
   "https://www.jagonews24.com/politics/news/1195981",
   "https://dailysangram.com/bangladesh/education-campus/ncLN1Ck40i6ZnJ8h/",
   "https://www.prothomalo.com/entertainment/song/qxdun6ryea",
-  "https://www.dhakapost.com/politics/509440"
+  "https://www.dhakapost.com/politics/509440",
+  "https://www.prothomalo.com/photo/bangladesh/r470z9xd9b",
+  "https://www.dhakapost.com/international/509445",
+  "https://www.prothomalo.com/education/examination/eicessi-smmaaner-smpuurk-priikssaa-paaser-haar-65-47",
+  "https://dailysangram.com/bangladesh/politics/Cl6B2wOlholSgw8I/",
+  "https://www.jagonews24.com/national/news/1195995"
  ],
  "posts": [
   {
@@ -11917,12 +11917,24 @@
    "url": "https://www.prothomalo.com/entertainment/song/qxdun6ryea",
    "source": "prothomalo",
    "time": "2026-12-31T10:41:13.763213+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/photo/bangladesh/r470z9xd9b",
+   "source": "prothomalo",
+   "time": "2026-12-31T10:50:43.684878+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509445",
+   "source": "dhakapost",
+   "time": "2026-12-31T10:50:53.347263+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/education/examination/eicessi-smmaaner-smpuurk-priikssaa-paaser-haar-65-47",
+   "source": "prothomalo",
+   "time": "2026-12-31T10:51:03.001563+00:00"
   }
  ],
  "titles": [
-  "উত্তর দেওয়ার আগে এআই কেন ‘ভাবে’, রিজনিং মডেলের রহস্য",
-  "ঝিনাইদহে আখবোঝাই ট্রাকের ধাক্কায় প্রাণ গেল পুলিশ কর্মকর্তার",
-  "নারায়ণগঞ্জে কারখানার বয়লার বিস্ফোরণে দগ্ধ ৩ শ্রমিকের ১ জন নিহত",
   "টংকনাথ যেভাবে রাজা হয়েছিলেন, যেভাবে একলা হলো তাঁর প্রাসাদ",
   "বন্ধুর কাছ থেকে নেওয়া ‘হাতঘড়ি ফেরত’ দিতে গিয়ে বিবাদ, পরে ছুরিকাঘাতে মৃত্যু",
   "দ্বিতীয় দিনে জমজমাট এনআরবি ওয়ার্ল্ড সামিট, প্রবাসীদের মিলনমেলায় শেরাটন",
@@ -12219,7 +12231,10 @@
   "থাইল্যান্ড থেকে ফারিয়া : কারো সাহায্য ছাড়া এ বছর সবকিছু একাই করেছি",
   "আতশবাজির শব্দে বাসার কুকুর, বিড়াল আতঙ্কিত হয় কেন, কীভাবে ওদের এই সময়ে সাহায্য করবে",
   "নিয়োগে দুর্নীতি ও ফ্যাসিস্টদের পুনর্বাসনের অভিযোগ, বিতর্কিত সিন্ডিকেট বাতিলের দাবি ইবি শিবিরের",
-  "জিঙ্গা থেকে জেমস, চট্টগ্রামে বাংলা রকের বেড়ে ওঠা"
+  "জিঙ্গা থেকে জেমস, চট্টগ্রামে বাংলা রকের বেড়ে ওঠা",
+  "সুন্দরবনের সন্ধ্যায় আলো-আঁধারির শেষ সংলাপ' ২০২৬",
+  "বিশ্বে সবার আগে নতুন বছরকে স্বাগত জানাল কিরিবাতি",
+  "এইচএসসি–সমমানের সম্পূরক পরীক্ষা: পাসের হার ৬৫.৪৭%"
  ],
  "seeded": [
   "banglanews24",
