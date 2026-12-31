@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74663",
-  "https://dailysangram.com/bangladesh/national/8FAH0n4Zs92D/",
-  "https://dailysangram.com/bangladesh/national/ZCdRwuBYQCC1/",
-  "https://www.mzamin.com/article/74666",
-  "https://www.mzamin.com/article/74665",
   "https://www.mzamin.com/article/74667",
   "https://www.mzamin.com/article/74670",
   "https://www.mzamin.com/article/74669",
@@ -4999,25 +4994,14 @@
   "https://www.mzamin.com/article/75796",
   "https://www.mzamin.com/article/75795",
   "https://dailysangram.com/bangladesh/immigrants/CmAazIWfpwoTeSch/",
-  "https://dailysangram.com/bangladesh/immigrants/ZAV3DJxxcmGyq0dU/"
+  "https://dailysangram.com/bangladesh/immigrants/ZAV3DJxxcmGyq0dU/",
+  "https://dailysangram.com/bangladesh/national/Vzf5FBZq5vBoevoJ/",
+  "https://www.dhakapost.com/country/509514",
+  "https://www.prothomalo.com/bangladesh/district/k2ttp1sq8v",
+  "https://www.jagonews24.com/country/news/1196109",
+  "https://www.jagonews24.com/politics/news/1196107"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73193",
-   "time": "2026-12-24T14:20:46.256058+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73192",
-   "time": "2026-12-24T14:20:57.337085+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73195",
-   "time": "2026-12-24T14:30:56.947579+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/k4IouOKVqcYn3RVC/",
-   "time": "2026-12-24T14:31:07.782333+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73194",
    "time": "2026-12-24T14:31:17.042995+00:00"
@@ -11977,11 +11961,19 @@
    "url": "https://www.prothomalo.com/bangladesh/sqve1ehl5a",
    "source": "prothomalo",
    "time": "2026-12-31T14:10:52.491996+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/Vzf5FBZq5vBoevoJ/",
+   "source": "dailysangram",
+   "time": "2026-12-31T14:31:00.037375+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509514",
+   "source": "dhakapost",
+   "time": "2026-12-31T14:31:11.911735+00:00"
   }
  ],
  "titles": [
-  "নকল ও ভেজাল পণ্য ঠেকাতে গোয়েন্দা কার্যক্রম চালাবে বিএসটিআই",
-  "নতুন বছর উপলক্ষে রেনেসন্স ঢাকা গুলশানে বিশেষ আয়োজন",
   "নিখোঁজের ১৫ ঘণ্টা পর সান্তোস গোলকিপারের মরদেহ উদ্ধার",
   "বদলে যাচ্ছে পৃথিবীর নিয়ম, কোথায় দাঁড়িয়ে বাংলাদেশ?",
   "সার্বভৌমত্বে আঘাতকারীদের বিষদাঁত ভেঙে দেওয়া হবে: প্রধানমন্ত্রী",
@@ -12279,7 +12271,9 @@
   "তৌসিফ মাহবুবের সঙ্গে নীল হুরেজাহান ও মৌসুমী মৌয়ের জমজমাট আড্ডা",
   "৩১তম ঢাকা আন্তর্জাতিক বাণিজ্য মেলা : রপ্তানি ও বিনিয়োগ সম্প্রসারণের প্রত্যাশা প্রধানমন্ত্রীর",
   "কারাগারে আগের চার বছরে যত মৃত্যু, তার চেয়ে বেশি মৃত্যু ২০২৬ সালে",
-  "পিপিআরসির ওয়েবিনার: ২০২৪ সালের পর থেকে বলপ্রয়োগের সংস্কৃতির বৈধতা তৈরি হয়েছে"
+  "পিপিআরসির ওয়েবিনার: ২০২৪ সালের পর থেকে বলপ্রয়োগের সংস্কৃতির বৈধতা তৈরি হয়েছে",
+  "খালেদা জিয়ার নীতি ধরে রাখলে সরকার সম্মানিত হবে, বিচ্যুত হলে সম্মান পাবেন না: বিরোধীদলীয় নেতা",
+  "সুন্দরবনে কোস্ট গার্ডের অভিযানে ১০ জেলে উদ্ধার, পালালো মামা-ভাগ্নে বাহিনী"
  ],
  "seeded": [
   "banglanews24",
