@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73489",
-  "https://dailysangram.com/bangladesh/national/B2466uXZSG5R/",
-  "https://www.mzamin.com/article/73490",
   "https://www.mzamin.com/article/73492",
   "https://www.mzamin.com/article/73491",
   "https://www.mzamin.com/article/73493",
@@ -4999,13 +4996,12 @@
   "https://www.jagonews24.com/national/news/1195900",
   "https://www.dhakapost.com/education/509387",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hWG5yajZUeUQyTmdNazRIRFp4WHpuU3VnRlQ4RnhoVDJDTDgxT3daeTZNdTFUdmRWTFZKdDg3SGlPY2hEN25rcWhEYVBfcGNwdzNMQVVqZElsdGVM",
-  "https://www.dhakapost.com/campus/509386"
+  "https://www.dhakapost.com/campus/509386",
+  "https://www.haal.fashion/celeb/look/orrqhup9q8",
+  "https://www.dhakapost.com/campus/509393",
+  "https://www.jagonews24.com/entertainment/news/1195906"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/jobs/XqMwNpIlhNOCfsRp/",
-   "time": "2026-12-24T08:00:56.750905+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73145",
    "time": "2026-12-24T08:08:32.511449+00:00"
@@ -11877,11 +11873,19 @@
    "url": "https://www.jagonews24.com/education/news/1195897",
    "source": "jagonews24",
    "time": "2026-12-31T07:51:39.431233+00:00"
+  },
+  {
+   "url": "https://www.haal.fashion/celeb/look/orrqhup9q8",
+   "source": "prothomalo",
+   "time": "2026-12-31T08:01:00.578759+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/509393",
+   "source": "dhakapost",
+   "time": "2026-12-31T08:01:09.552489+00:00"
   }
  ],
  "titles": [
-  "যশোরে আহতদের দেখতে ডা. শফিকুর রহমান",
-  "ভর্তি ও সেশন ফির নামে বাড়তি টাকা নিলে স্কুলের এমপিও বাতিল",
   "বাংলাদেশি কৃষক মোমিনকে হত্যার পর লাশ নিয়ে গেল বিএসএফ",
   "আজকের বিনিময় হার",
   "গোপালগঞ্জে নিয়ন্ত্রণ হারিয়ে গাছে সঙ্গে সেনাবাহিনীর গাড়ির ধাক্কা, আহত ৫",
@@ -12179,7 +12183,9 @@
   "২০২৭ সালেও বিশ্ববাজারে সোনার দাম বাড়তি থাকবে কেন",
   "প্রধানমন্ত্রীর সফর : চার স্তরের বিশেষ নিরাপত্তা ব্যবস্থা পটুয়াখালীতে",
   "‘স্পাইডার-ম্যান’ টম হল্যান্ড হলেন সর্বোচ্চ আয়ের অভিনেতা",
-  "নবাবগঞ্জে সরকারি টেকনিক্যাল স্কুল ও কলেজ উদ্বোধন"
+  "নবাবগঞ্জে সরকারি টেকনিক্যাল স্কুল ও কলেজ উদ্বোধন",
+  "বছর শেষের গ্ল্যাম লুকে কেন ২৩টি প্রশ্নবোধক চিহ্ন",
+  "ইবি শিক্ষিকা সাদিয়া রুনা হত্যা মামলার তদন্ত শেষ করেছে পুলিশ"
  ],
  "seeded": [
   "banglanews24",
