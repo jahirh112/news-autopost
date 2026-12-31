@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73878",
-  "https://dailysangram.com/bangladesh/country-news/Es2PvLOfp2cp/",
-  "https://dailysangram.com/bangladesh/country-news/c1lSouRTBw8c/",
-  "https://www.mzamin.com/article/73879",
-  "https://dailysangram.com/economy/markets/fCa7zfmPKsed/",
   "https://www.mzamin.com/article/73881",
   "https://www.mzamin.com/article/73880",
   "https://dailysangram.com/bangladesh/country-news/lX2ko7OjEeAS/",
@@ -4999,7 +4994,12 @@
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10MVhZaFdjZnF1S0M2RF9lOUJVR01KV2I1Nkd3UEJEYUN1a01Jd1o0NWdsUnRmeTZfTkRWZjg4dWlSbDFDVzlyUjlOQWJUcGxIR3JndA",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UmZDR0ZiTURrbS15Sm5OaTNGWkNNTEpUcUpNWTdkSWpGMDUxSG8xS0dmRWpYWDRoeEV2c3Z0NFJKRjFDZllhNm5maExNQVVUVmZKU0FYVnBNdGlPQV9mb2xfNEtKUHpCaEEyblRTVDNQWFRmVHRjYVlzUQ",
   "https://www.mzamin.com/article/75770",
-  "https://www.mzamin.com/article/75769"
+  "https://www.mzamin.com/article/75769",
+  "https://www.dhakapost.com/law-courts/509427",
+  "https://www.dhakapost.com/sports/509426",
+  "https://www.jagonews24.com/education/news/1195960",
+  "https://www.jagonews24.com/country/news/1195958",
+  "https://www.dhakapost.com/politics/509424"
  ],
  "posts": [
   {
@@ -11910,11 +11910,19 @@
    "url": "https://dailysangram.com/economy/international-business/RlO8hPRBzOSV/",
    "source": "dailysangram",
    "time": "2026-12-31T09:51:36.563413+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/law-courts/509427",
+   "source": "dhakapost",
+   "time": "2026-12-31T10:00:53.645985+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509426",
+   "source": "dhakapost",
+   "time": "2026-12-31T10:01:03.188618+00:00"
   }
  ],
  "titles": [
-  "কালো শকুন পালিয়ে গিয়েও দেশবাসীকে শান্তি দিচ্ছে না : ডা. শফিকুর রহমান",
-  "বিপ্লবী কাস্ত্রোকে হত্যা করতে প্রেমিকা নিয়ে এসেছিলেন বিষ, তারপর কী হয়েছিল",
   "চীনে প্রথমবারের মতো আকাশে উড়ল পাইলটচালিত বৈদ্যুতিক যাত্রীবাহী বিমান",
   "পাচারকৃত সম্পদ উদ্ধারে যৌথ টাস্কফোর্স গঠনের উদ্যোগ দুদকের",
   "১০ বন্দীর নাম উল্লেখ করে মামলা, জেল সুপার ও ভারপ্রাপ্ত জেলারকে বদলি",
@@ -12212,7 +12220,9 @@
   "ইমরান খানের স্বাক্ষরিত এক ব্যাট বিক্রি হলো ৮ কোটিতে",
   "চট্টগ্রামে বিমানবন্দরে ৩ জনের কারাদণ্ড, ১১ জনকে অর্থদণ্ড",
   "এইচএসসি সাপ্লিমেন্টারি : ফেল থেকে পাস ২ লাখ ৩১ হাজার ৮২৯ শিক্ষার্থী",
-  "বিশ্ববাজারে হু হু করে বাড়ছে তামার দাম"
+  "বিশ্ববাজারে হু হু করে বাড়ছে তামার দাম",
+  "গুলশানের এসআই আনোয়ার হোসেনকে প্রত্যাহার করতে স্বরাষ্ট্রমন্ত্রীকে চিঠি",
+  "বিশ্বরেকর্ড ও মাইলফলকের বছর ২০২৬, নেতৃত্বে বৈভব-প্রিটোরিয়াস-ফারহান"
  ],
  "seeded": [
   "banglanews24",
