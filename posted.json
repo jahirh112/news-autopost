@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTW95SE1leGEtcjFYTFJocUQ5Z21HU0RILWtnSERtZG9uT3FyNUhzbVlwWExFeHhHNGZXVk03UEdMeGNGZWR0MnZ4WFdkZURMMmdzUmtaM0l1M0Rjb2dqV0h1a1ZEYW1jbV9lVDRVSjUxNWlsaTFzNlNWVWJackdZVQ",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53bXl2U2FrZVpxOGR1LXl1SDBOWU5ReXA4X0Z5djl2a1c4OWhIZk04VUFxV3RVM3ltdmxLMy1oOHhLd0U0M2Z2OUVRN1lXOEhLUjB6eGJmNE4",
-  "https://www.dhakapost.com/politics/508718",
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMElhS1FMbVRoZG1QeWJyVU9UcV9JX29xckhMdGZobUJUc1VxT3ZSSU5jRW9DanZhVGlGd0FDaGZhWGp5Um01ZGlHVUtSczM2UWdURXFmbjA0ajZTYmo3YTFBNmtMMGY4U2hNcmlFTzJMSzV0Nm1kbDA4eldCU0xPTy1nVmxOOGhBeW5Wa1JtV2xZYWM5MlhB",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdklUOFZDWmhkUjlrWEdGRmNuRFBibXBtbGRtNmJ2cEhYbV9ERm1nck5JVFVvdDc0WEhmczZrdmRycG5NT0J2QUNaOVJ5SUE3OFVZVWFtRWFPWlJ6dFFxNnlCb2t0cF9GMGJzTmtuSG1wSnl0Ri1BVnlZNWhYX212NnFaem1XZw",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfRVlxbTJfUjBRSllmOWFnTGZMQ2Z2dVQ1azBFb2t2ck9RWklNZXZVTUtKU2tQc3VBbjczWUNzZGZmSV91SndnT3ZhVHJrd3RHcGc2cGd1RmpHNDRlLVotWUVPZTZhWHhBRVVrRWltenIwVXpzWGxqUFozWEZkdw",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hcHFZbnM4ajZGSS1HZUstZExaa05yOHdrckJrQ01fel9IQ3JjUGhDM2dTZ1hVTWxpcU5KZTZndk9xc09GNHhjQUt6d1NFLUhZcXg0TWRoSGU",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVVRWGdBSkRXNWwwQXdHTE5XT2JmcVMzYWhKNWJ2c0QyMkN3Q0IzZ2RWUkowQ1kybTdWZTgxb2xzaW9remcxZnBCWWtTSUV0ZmZWZk1GU0sxVEJzOERVVDlKR25JX0Z5cGZOMWtPZXJxRDlsMnBmS19yU3dFQXVZYnNrOVYtUQ",
@@ -4999,7 +4994,12 @@
   "https://www.jagonews24.com/country/news/1196154",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80WHlwUU5nOUdhMk9zOV9JUnBjeVJxSW1kLUtGaktkTVlCWng5WHZsVllPNHBkenlxRXlNRWJkQ2llYmR0N2owV3diQ0RQZ0twS3hES3ZBZ0lsUQ",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1b1FZYXk3UWlMSi1MX1VHVURYNjVEc1JKXy1XQVE4Nm9CYWZIOVJ4bVI0NWFpb0F6cThEck55bjVXcjhVM05MQURDQ0U2VjNhRTVXRFRqNnk",
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBVnJodTlrUDR4X0xybG5hWDF6bnEwcWZGTS1JQzZiVTdBWGJWeGcyTHBQSVpIbmxZZGtEWHBEYXdKU2NlOFZVRFpxSFQ4ckxNLVBTQXY3N3FTZ3RvMzhURjU5RDdjRXlWX01QRk5uU2dCb0c2aHBRc0xVWQ"
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBVnJodTlrUDR4X0xybG5hWDF6bnEwcWZGTS1JQzZiVTdBWGJWeGcyTHBQSVpIbmxZZGtEWHBEYXdKU2NlOFZVRFpxSFQ4ckxNLVBTQXY3N3FTZ3RvMzhURjU5RDdjRXlWX01QRk5uU2dCb0c2aHBRc0xVWQ",
+  "https://www.dhakapost.com/campus/509560",
+  "https://www.jagonews24.com/country/news/1196155",
+  "https://news.google.com/rss/articles/CBMixgVBVV95cUxObXNLMGxNenc2LVB5Z0d3NU5aUEJ0Ukt2amxxYWg0QkI5LTdHTkxrNmlzMldyS0FSRXVvYzcxeUZKbWlfMDN1Mjh0M2RTb0NraHpDWWtSSXd3WDl4cmppMThqZUNfaGRLdUZEOEh6SmhUci0wbmJFWDlfWHdBa2drRXlqRmdBOEw1b0htTDJCbS1tbmJseTAyZW5wVHpCRGJVcUc0ZzQ0VXkydUpjR2FzOG02UFBtY0RBWUlYNDBBeEVRVnE5TFppNWZlbTAzaTh1ZVNyOE5VQU9mX211dldueWJMc1ZXTFlPQ1poQWpGUlJjUFJpczdQS0prb29Fc3N4ZUZwSDdBMUtHaGZsdW1iejFPS19HQzVURG10WHBGQ1JZRlkxX1k4WDA1a291MEJSRWJhcDVZekhKYlRad1Y2VzVpUjRPdEt6MGk1WFk5STRnSndkMFdFV29weFJkY1NwSEt1MG0wZEFvZEt3cDliUDlqUFMwbTBYdEFBcjF1VFhid2JTYzZxVEl2V3k0U3FRQnR2bkV4a0xLS19XeTVxRmNLSXRGdTM4dElXRlZ0TEtmdy1IQWNHNGF2WWgyNERNd3hzeExMMWRDUks0Wl9qaWhiakg3Z3RTM3hPSlJZQV9ENUd5SkMwLTYwdzZEazJxaGJjaksxU3lVV1l5ZjVSb1pPX0RqTzVRVVk4S3RVbnVkNFlLcVlKcnNYNXBPNFhqMXJHSk9qbXRQbzJGa3pqTWpvMGt5bW9lT0hJV0tuajhRVzlhdU8tZkdFdzJKQVF2RVFXeXlCWmkwVmRMR2VOdFhMaUU3dm9fbWw4YlRKZ2FJSHNRMlBDUl8tajBST3JTUFZLa1daNUlxY285YVd1dHBJQ0tOZ1FaanlqVUIzQlJnWEJzODBCQW9sME96T0h3aDgxRng0S0ZDRi10T3BEREg4UWpVQQ",
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uSFFMVE94MXBOQlBjOVBNdk80cXZDekFzYXBISWtYUi15cU9OR1NLN25hUkQtRm5jS1ZJdThKVHdxdmxWbXVHUm5qYzhWb2xiQ3VNUW04SklRRzJoTF9BeFotMExxQ3k4NUE",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE55dVZOVjBIZkhCVUVKNGcyMFdLYjA4dGotNlRVSk1GQ3M2LVUtYXljQ1NxZWprRVdEQW9PcGhmZTVZVHE5azVjVGRCTk5hZUREMDhBTV9fWDYzY3FLdWUySG1HMXdyakc3Z01n"
  ],
  "posts": [
   {
@@ -12036,10 +12036,14 @@
    "url": "https://bangla.bdnews24.com/economy/paubxl1bgj",
    "source": "bdnews24",
    "time": "2026-12-31T19:50:43.841744+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/509560",
+   "source": "dhakapost",
+   "time": "2026-12-31T20:00:57.525798+00:00"
   }
  ],
  "titles": [
-  "পাচার করা অর্থ ফেরাতে টাস্কফোর্স গঠন করতে চায় দুদক",
   "রাজনৈতিক কর্মকাণ্ড ও সামাজিক যোগাযোগমাধ্যম ব্যবহার নিয়ে কর্মকর্তা-কর্মচারীদের সতর্ক করল নিবন্ধন অধিদপ্তর",
   "ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২, ঘটনার শুরু যেভাবে",
   "ভৈরব স্টেশনে ট্রেনে কাটা পড়ে নারীর মৃত্যু",
@@ -12338,7 +12342,8 @@
   "নতুন বছরের শুরুতেই ৪ জেলার এসপি পদে রদবদল",
   "৪০ বছর পর ঢাকা বিশ্ববিদ্যালয়ে প্রথম বর্ষে ক্লাস করবেন বিএনপির এমপি কামরুজ্জামান রতন",
   "প্রপদ কার্যালয়, পাঠক সমাবেশ ও জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে হামলা একই সুতায় গাঁথা",
-  "জরিমানা ছাড়াই আয়কর রিটার্ন জমা আরও এক মাস"
+  "জরিমানা ছাড়াই আয়কর রিটার্ন জমা আরও এক মাস",
+  "ঢাবিতে প্রবেশে কড়াকড়ি, থার্টিফার্স্টের রাতে ফাঁকা ক্যাম্পাস"
  ],
  "seeded": [
   "banglanews24",
