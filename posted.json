@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/LxjKG72ruaNUP7aO/",
-  "https://www.mzamin.com/article/73911",
-  "https://dailysangram.com/bangladesh/country-news/MLG7SP7mCONK5gbB/",
   "https://www.mzamin.com/article/73913",
   "https://www.mzamin.com/article/73912",
   "https://www.mzamin.com/article/73915",
@@ -4999,17 +4996,12 @@
   "https://www.kishoralo.com/feature/hv5r82qiii",
   "https://www.prothomalo.com/bangladesh/kdh1w14lcf",
   "https://www.jagonews24.com/country/news/1195983",
-  "https://www.jagonews24.com/politics/news/1195981"
+  "https://www.jagonews24.com/politics/news/1195981",
+  "https://dailysangram.com/bangladesh/education-campus/ncLN1Ck40i6ZnJ8h/",
+  "https://www.prothomalo.com/entertainment/song/qxdun6ryea",
+  "https://www.dhakapost.com/politics/509440"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/industry-commerce/uSJavjciOncLvNgl/",
-   "time": "2026-12-24T10:31:31.050361+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73159",
-   "time": "2026-12-24T10:31:58.923252+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/YKD3skwJqlXaeKd1/",
    "time": "2026-12-24T11:01:04.251832+00:00"
@@ -11915,11 +11907,19 @@
    "url": "https://www.kishoralo.com/feature/hv5r82qiii",
    "source": "prothomalo",
    "time": "2026-12-31T10:31:17.908147+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/education-campus/ncLN1Ck40i6ZnJ8h/",
+   "source": "dailysangram",
+   "time": "2026-12-31T10:41:04.448350+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/song/qxdun6ryea",
+   "source": "prothomalo",
+   "time": "2026-12-31T10:41:13.763213+00:00"
   }
  ],
  "titles": [
-  "নাটোরে নির্বাচন থেকে সরে যেতে প্রতিদ্বন্দ্বী চেয়ারম্যান প্রার্থীকে পিস্তল ঠেকিয়ে হুমকি বিএনপি-সমর্থিত চেয়ারম্যান প্রার্থীর!",
-  "২০২৭-এর আগে সেরে নিন ২০২৬-এর ‘অডিট’",
   "উত্তর দেওয়ার আগে এআই কেন ‘ভাবে’, রিজনিং মডেলের রহস্য",
   "ঝিনাইদহে আখবোঝাই ট্রাকের ধাক্কায় প্রাণ গেল পুলিশ কর্মকর্তার",
   "নারায়ণগঞ্জে কারখানার বয়লার বিস্ফোরণে দগ্ধ ৩ শ্রমিকের ১ জন নিহত",
@@ -12217,7 +12217,9 @@
   "বিশ্বরেকর্ড ও মাইলফলকের বছর ২০২৬, নেতৃত্বে বৈভব-প্রিটোরিয়াস-ফারহান",
   "শ্রমিক অসন্তোষ, তুহিন হত্যা, কারখানায় আগুন-ঘটনাবহুল বছর পার করল গাজীপুর",
   "থাইল্যান্ড থেকে ফারিয়া : কারো সাহায্য ছাড়া এ বছর সবকিছু একাই করেছি",
-  "আতশবাজির শব্দে বাসার কুকুর, বিড়াল আতঙ্কিত হয় কেন, কীভাবে ওদের এই সময়ে সাহায্য করবে"
+  "আতশবাজির শব্দে বাসার কুকুর, বিড়াল আতঙ্কিত হয় কেন, কীভাবে ওদের এই সময়ে সাহায্য করবে",
+  "নিয়োগে দুর্নীতি ও ফ্যাসিস্টদের পুনর্বাসনের অভিযোগ, বিতর্কিত সিন্ডিকেট বাতিলের দাবি ইবি শিবিরের",
+  "জিঙ্গা থেকে জেমস, চট্টগ্রামে বাংলা রকের বেড়ে ওঠা"
  ],
  "seeded": [
   "banglanews24",
