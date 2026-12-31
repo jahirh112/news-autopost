@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73492",
-  "https://www.mzamin.com/article/73491",
-  "https://www.mzamin.com/article/73493",
-  "https://www.mzamin.com/article/73494",
-  "https://www.mzamin.com/article/73495",
   "https://dailysangram.com/bangladesh/country-news/83eOcYHGQQCY/",
   "https://www.mzamin.com/article/73497",
   "https://www.mzamin.com/article/73496",
@@ -4999,7 +4994,12 @@
   "https://www.dhakapost.com/campus/509386",
   "https://www.haal.fashion/celeb/look/orrqhup9q8",
   "https://www.dhakapost.com/campus/509393",
-  "https://www.jagonews24.com/entertainment/news/1195906"
+  "https://www.jagonews24.com/entertainment/news/1195906",
+  "https://dailysangram.com/bangladesh/country-news/rqcoJVXNzuvoIwIR/",
+  "https://www.prothomalo.com/technology/y32ailfec8",
+  "https://www.dhakapost.com/religion/509392",
+  "https://www.prothomalo.com/sports/cricket/e7v65sdhv8",
+  "https://www.jagonews24.com/sports/football/1195905"
  ],
  "posts": [
   {
@@ -11883,13 +11883,29 @@
    "url": "https://www.dhakapost.com/campus/509393",
    "source": "dhakapost",
    "time": "2026-12-31T08:01:09.552489+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/rqcoJVXNzuvoIwIR/",
+   "source": "dailysangram",
+   "time": "2026-12-31T08:02:29.435349+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/technology/y32ailfec8",
+   "source": "prothomalo",
+   "time": "2026-12-31T08:02:37.985256+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/religion/509392",
+   "source": "dhakapost",
+   "time": "2026-12-31T08:02:46.736698+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/cricket/e7v65sdhv8",
+   "source": "prothomalo",
+   "time": "2026-12-31T08:02:55.298850+00:00"
   }
  ],
  "titles": [
-  "বাংলাদেশি কৃষক মোমিনকে হত্যার পর লাশ নিয়ে গেল বিএসএফ",
-  "আজকের বিনিময় হার",
-  "গোপালগঞ্জে নিয়ন্ত্রণ হারিয়ে গাছে সঙ্গে সেনাবাহিনীর গাড়ির ধাক্কা, আহত ৫",
-  "প্রেমের টানে স্কুল থেকে পালালো ৫ম শ্রেণির ২ শিক্ষার্থী, ২২ দিন পর উদ্ধার",
   "যশোরে এসআই বাবলাকে হত্যা, জড়িত সন্দেহে আটক ২",
   "মায়ের স্মৃতিচারণা করতে গিয়ে কাঁদলেন প্রধানমন্ত্রী তারেক রহমান",
   "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মসূচিতে জমায়েত কম, সড়ক অবরোধ",
@@ -12185,7 +12201,11 @@
   "‘স্পাইডার-ম্যান’ টম হল্যান্ড হলেন সর্বোচ্চ আয়ের অভিনেতা",
   "নবাবগঞ্জে সরকারি টেকনিক্যাল স্কুল ও কলেজ উদ্বোধন",
   "বছর শেষের গ্ল্যাম লুকে কেন ২৩টি প্রশ্নবোধক চিহ্ন",
-  "ইবি শিক্ষিকা সাদিয়া রুনা হত্যা মামলার তদন্ত শেষ করেছে পুলিশ"
+  "ইবি শিক্ষিকা সাদিয়া রুনা হত্যা মামলার তদন্ত শেষ করেছে পুলিশ",
+  "কটকা-কচিখালী-হিরণপয়েন্টে পর্যটক নিষিদ্ধের প্রস্তাব",
+  "অপটিক্যাল ফাইবারের ব্যবহার",
+  "বছরের শুরুতেই একজন মুমিন যেসব পরিকল্পনা সাজাবেন",
+  "টেস্ট চ্যাম্পিয়নশিপের ফাইনালে ওঠার দৌড়ে এখন কে কোথায়"
  ],
  "seeded": [
   "banglanews24",
