@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74668",
-  "https://dailysangram.com/bangladesh/country-news/4I7YZW6ML8MD/",
-  "https://dailysangram.com/bangladesh/country-news/54xBobLrw55J/",
   "https://www.mzamin.com/article/74671",
   "https://www.mzamin.com/article/74673",
   "https://dailysangram.com/bangladesh/environment/DIZyip5CfJao/",
@@ -4999,21 +4996,12 @@
   "https://www.jagonews24.com/politics/news/1196107",
   "https://dailysangram.com/bangladesh/country-news/ucls4ikOgncsejOL/",
   "https://www.dhakapost.com/country/509516",
-  "https://www.jagonews24.com/jago-jobs/news/1196114"
+  "https://www.jagonews24.com/jago-jobs/news/1196114",
+  "https://www.prothomalo.com/bangladesh/9enqipreqh",
+  "https://www.dhakapost.com/country/509520",
+  "https://www.jagonews24.com/international/news/1196115"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73199",
-   "time": "2026-12-24T14:41:19.027050+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73198",
-   "time": "2026-12-24T14:41:31.511659+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73197",
-   "time": "2026-12-24T14:41:41.670646+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/BhZWqNzofw1BRuaR/",
    "time": "2026-12-24T15:01:11.672653+00:00"
@@ -11969,11 +11957,19 @@
    "url": "https://www.dhakapost.com/country/509516",
    "source": "dhakapost",
    "time": "2026-12-31T14:40:58.322439+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/9enqipreqh",
+   "source": "prothomalo",
+   "time": "2026-12-31T14:50:47.095140+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509520",
+   "source": "dhakapost",
+   "time": "2026-12-31T14:50:57.412289+00:00"
   }
  ],
  "titles": [
-  "সার্বভৌমত্বে আঘাতকারীদের বিষদাঁত ভেঙে দেওয়া হবে: প্রধানমন্ত্রী",
-  "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা, করা হয় ক্রীতদাসের মতো আচরণ",
   "সেনা-পুলিশের যৌথ অভিযানের 'টার্গেট' কারা, চলবে কতদিন?",
   "যশোরের সেই এসপি এবার সাময়িক বরখাস্ত",
   "দেশের স্বাস্থ্য খাতে আলোচিত ৫ রোগ",
@@ -12271,7 +12267,9 @@
   "খালেদা জিয়ার নীতি ধরে রাখলে সরকার সম্মানিত হবে, বিচ্যুত হলে সম্মান পাবেন না: বিরোধীদলীয় নেতা",
   "সুন্দরবনে কোস্ট গার্ডের অভিযানে ১০ জেলে উদ্ধার, পালালো মামা-ভাগ্নে বাহিনী",
   "সুনামগঞ্জ-৩ আসনের এমপির সাথে জগন্নাথপুর উপজেলা জামায়াত নেতাদের সাক্ষাৎ",
-  "২৮ ডিসেম্বর বাংলাদেশ দখলের পরিকল্পনা ছিল: নাহিদ ইসলাম"
+  "২৮ ডিসেম্বর বাংলাদেশ দখলের পরিকল্পনা ছিল: নাহিদ ইসলাম",
+  "নতুন বছরের উপহার হিসেবে ভারতের প্রধানমন্ত্রী মোদিকে জামদানির কুর্তা পাঠালেন প্রধানমন্ত্রী তারেক রহমান",
+  "আন্তর্জাতিক ইংলিশ অলিম্পিয়াডে স্বর্ণ জিতলেন নাগেশ্বরীর আরিশা"
  ],
  "seeded": [
   "banglanews24",
