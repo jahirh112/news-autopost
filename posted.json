@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/court/fIWWlOxmtDaf/",
   "https://www.mzamin.com/article/74264",
   "https://www.mzamin.com/article/74262",
   "https://www.mzamin.com/article/74265",
@@ -4999,21 +4998,10 @@
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PeXdJQTlkN3Jva28zQzMtZkVxN0poUXFGOC1iTnZhaHB1WUo5MjQ0c3V2eHJHSVFOZUhuWTE5dzVmYlpXM1lWQjNodzNoQ0kwUDVmWHZmQjJSaFFEZEw2SGlqRGN3ZzIwZ1JOVVN3N0w",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjanhMaERCTmJUaWIxdWQ2WmRWUENQT1k3RzV3ZThNOVZBUGt1WHRSdUc5ZlJyakpEOTlySU0tLThIYnh6ekV4T0Z0OWpNQUF3c01fbk9SYzJCUEZ1WFJIRlFVRklhbGlKMkF4MzF2cmZOQWI3SXFv",
   "https://dailysangram.com/international/U6mHuzCZZZvD/",
-  "https://www.mzamin.com/article/75781"
+  "https://www.mzamin.com/article/75781",
+  "https://dailysangram.com/bangladesh/country-news/m6o0QC9uazexZFHD/"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73165",
-   "time": "2026-12-24T11:50:49.298523+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73167",
-   "time": "2026-12-24T12:00:46.440692+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73166",
-   "time": "2026-12-24T12:00:57.700747+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/IXutsLjJT7oaPy6W/",
    "time": "2026-12-24T12:21:57.207068+00:00"
@@ -11937,10 +11925,14 @@
    "url": "https://www.prothomalo.com/opinion/9ol8boartw",
    "source": "prothomalo",
    "time": "2026-12-31T11:31:20.157107+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/m6o0QC9uazexZFHD/",
+   "source": "dailysangram",
+   "time": "2026-12-31T12:01:01.337387+00:00"
   }
  ],
  "titles": [
-  "ফ্যাসিবাদকে অর্থায়ন করা ব্যবসায়ীদের জবাবদিহির আওতায় আনতে হবে : নাহিদ ইসলাম",
   "ঝিনাইদহে সড়ক দুর্ঘটনায় পুলিশ কর্মকর্তা নিহত",
   "হামের উপসর্গে ২৪ ঘণ্টায় ২ জনের মৃত্যু",
   "১০১ বার পেছাল রিজার্ভ চুরির তদন্ত প্রতিবেদন দাখিল",
@@ -12239,7 +12231,8 @@
   "সংসদ ভবনে বেগম খালেদা জিয়ার স্মরণসভায় মোনাজাত করলেন ডা. শফিকুর রহমান",
   "কালোর আভিজাত্যে সাফা, দেখুন ৫টি ছবি",
   "কক্সবাজারে নেই পর্যটকদের ঢল, উন্মুক্ত আয়োজনে নিষেধাজ্ঞা",
-  "কিছু ইতিবাচক উদ্যোগ সত্ত্বেও স্বস্তি আসেনি"
+  "কিছু ইতিবাচক উদ্যোগ সত্ত্বেও স্বস্তি আসেনি",
+  "সিরাজদীখানে অ্যাথলেটকে মোটরসাইকেল, অসহায় পরিবারকে জীবিকার জন্য অটোরিকশা প্রদান"
  ],
  "seeded": [
   "banglanews24",
