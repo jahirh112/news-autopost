@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73790",
-  "https://dailysangram.com/bangladesh/politics/AxKksHU23PODfQbK/",
-  "https://dailysangram.com/bangladesh/country-news/z7MVD7BTCp1OdWhW/",
-  "https://dailysangram.com/bangladesh/capital/WTND3rBgbRFkeRwO/",
-  "https://dailysangram.com/bangladesh/politics/tpFOzKVpFnEX4VYZ/",
-  "https://www.mzamin.com/article/73822",
-  "https://dailysangram.com/bangladesh/national/M2je3ZF1RrIajVYD/",
-  "https://dailysangram.com/international/asia/VizXAyaMOA6oqOSt/",
   "https://dailysangram.com/bangladesh/capital/WahodcUrJQhHiJyX/",
   "https://dailysangram.com/bangladesh/capital/QjNbAXXVVuPTH5Tn/",
   "https://www.mzamin.com/article/73846",
@@ -4999,17 +4991,17 @@
   "https://dailysangram.com/bangladesh/court/hbjMQoD9Z8WjSAXc/",
   "https://www.jagonews24.com/national/news/1195918",
   "https://www.jagonews24.com/country/news/1195917",
-  "https://www.jagonews24.com/probash/news/1195916"
+  "https://www.jagonews24.com/probash/news/1195916",
+  "https://www.prothomalo.com/bangladesh/environment/f6uawzld4w",
+  "https://dailysangram.com/international/kmbAaD13okySDoT8/",
+  "https://www.jagonews24.com/entertainment/news/1195923",
+  "https://www.dhakapost.com/education/509399",
+  "https://www.jagonews24.com/economy/news/1195921",
+  "https://www.jagonews24.com/country/news/1195920",
+  "https://www.mzamin.com/article/75761",
+  "https://www.jagonews24.com/economy/news/1195919"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/8pGs1SvzHkLzUYSl/",
-   "time": "2026-12-24T08:40:43.916750+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/aUaMGe0RW4ImaJu3/",
-   "time": "2026-12-24T08:41:04.660540+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73152",
    "time": "2026-12-24T08:41:16.257667+00:00"
@@ -11893,11 +11885,19 @@
    "url": "https://www.dhakapost.com/country/509396",
    "source": "dhakapost",
    "time": "2026-12-31T08:31:24.738085+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/environment/f6uawzld4w",
+   "source": "prothomalo",
+   "time": "2026-12-31T08:40:49.904342+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/kmbAaD13okySDoT8/",
+   "source": "dailysangram",
+   "time": "2026-12-31T08:40:59.579628+00:00"
   }
  ],
  "titles": [
-  "শাটডাউনে ২য় দিনেও মাদারীপুরে বন্ধ দূরপাল্লার বাস, ভোগান্তিতে যাত্রীরা",
-  "যে হাঁস কখনো সাইবেরিয়া দেখেনি",
   "লেখক মুহাম্মদ লুৎফুল হক মারা গেছেন",
   "পটুয়াখালীতে পূর্ববিরোধের জেরে হামলায় একজন নিহত",
   "২৪৯ কোটি টাকায় চিনি, তেল ও ডাল কিনবে সরকার",
@@ -12195,7 +12195,9 @@
   "কেএনএফের হাতে জিম্মিদের উদ্ধারে সর্বাত্মক চেষ্টা চলছে: বিজিবির মহাপরিচালক",
   "ভোট ফিরেছে, ভরসা ফিরল না",
   "ত্বকের যত্নে কী করেন ‘দার-ই-নিজাত’-এর জারিয়াব",
-  "ঢাকা-বরিশাল মহাসড়কে যান চলাচল স্বাভাবিক, ফিরেছে স্বস্তি"
+  "ঢাকা-বরিশাল মহাসড়কে যান চলাচল স্বাভাবিক, ফিরেছে স্বস্তি",
+  "কাউ ওকরার ফুল ও ফল",
+  "তুরস্কে রাস্তা থেকে পিছলে খাদে পর্যটকবাহী বাস, নিহত ২৩"
  ],
  "seeded": [
   "banglanews24",
