@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/country/news/1194954",
-  "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPV0xNMEMzWTRoN3JVaUEzaHpHNUl6NkVqaEZqTkxtai1xaUR2SHdGYTdzbzFDQldIdlhCR3c0S1VGMmtidDFTdTl1ekVaLWg0cHNPeGJON1FQYzhNUkVHdTJidkRPQkFZdm83ZGlRcjdLaDEzUHJTUFdfSW8xVG9Wa2lzQ3h5SzlvVEZQREpGVTJDb0thN1VqS192akExcnRwRkFsQ2tkcFh5Q2h4dzVMSnhlSDA5aHZqcVJ6N2p5OHpEakM3V3NqTl9jV19zTGJmaklYcmt2TGtRZ21JYURrN3E3UGFDWVRuRmVGWV82QVRDdEg1eTFobjFSTEZDQVZPZ0xkSVRqbF9aaDhUUk5UbC1lcWZPdmhqeTJfQm9sY2pGRC1PbzRDZmVTTk1acTVoQ0FhQXMtNDBucTMzeFdjT0ZwSllvRjdnaFlQLS1ueWdDUlNtR0NfWEluY21CX3JxVDNjSnoyc2d4YktTVkZLSEFneGhhWjFLd3hyTWtrT2dfektvWldHTmxQTU1SaFVBc0ZKSGtqR0k2cjZXUi1DZzZDNTQ4akUtSWQxV3AxbUZnYXVEOUc4ZVNRYVA1Z3FPT25sYWpjRGx3VTJ4TW50SUJsM2h5ZEVKb3dfVm1nZHJYci1TeHBOWENyOWFwQUg3VlI1Y0tWMHFIc05EZl94VWhwVlJPWDEtamc40gGQBEFVX3lxTFBlRWsyZkk3TWhzWGNVMDBtMkNDeUpLRHpXM0RRVTI1VDl6emNELTV1cE1GR0VpRDFHVmp4V2tTOExRdzYtSUpmY2sxREo2Ql9yMWlSM054TkFWWjBaX2N0N3pWUzZSUFg0anVPOW45NGdpZTR3ZUx3X1QzSGItZnZDVXZPb19tR2dnYWFILU9sUDNxWkxkMU5feVEwTkJMeVNfSDllMjlWMTg5SERTTWhKQmRzSFJJel9LX3E2SmVJcnU1eDdwbHh3WUFDMWV3QXNKendYNU9LZUwwVE9JY1R2UWxOVENMTHRlZkpCckwyY2prUlFOamlVdlNReml2dkc5NHlObFcyZW5LaHlMbDcwVDh1aW9ZTkVJNHZJZ1k1cmRrODduaFhJdXZhdFhDREtteXgzM2V6TWpJNXQ4SW5Fbnp3RkhYSFQ0eEdMNHVfREYtY3lQaDlOM3Zfazg1OUFzQVZKNmMxTExEN19RUjh4U0hPMWVuSE80enJxUHI0SThhSmF2RGloRnh4MWVYRXNiQTZaVVI4SG1YekQ2a0dwX0xPZUpaVWQzMWYzOHBpLTliN1JrS0owNWJKLW9pb1BLOGZqdkZBVmRHUkpUOHZDeWcxRnJJN3lDUE1QTDBSVnZtMldoT2VWWDZHVmJyZFpueDhNRmx1dGlsWTktWnpyLS1HakMzQlpsZnllX0RtMg",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NdFBUQ2d3emVBZVZGbkJwRFJTZnVSNWJkbEJKMlRxbTdpSHhJQWdabDAtby1Fc182VHNIWWJBWW40S0FzeC1RcTlVTkZ6ZXUtVk1YRmRKQ3FOVnpl",
   "https://www.jagonews24.com/jago-jobs/news/1194953",
   "https://www.dhakapost.com/sports/508741",
@@ -4999,7 +4997,9 @@
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU25TT1RyR3AzcFlPUDlRYzZwUlRBYjJoN2NrcUlCUnJTWjdrcVNYbGs1SUVHalBycS1sVmhUTHdRa3RiN0RkeHVvMW9HT3FKeUhwWWp5dFU3cTNLR1NFUU5IRGhKMUxWOGg2QmxVVmJpVm5jd1UwVzRpampfLWc5WFVR",
   "https://www.dhakapost.com/probash/509565",
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MSzZkUDhhTGd1TERpMjM1TXpKSHhCSEd0NWlHMHRmcFZnMm5oWTlLWV9IVnFMT2pzVkV2WHdEdGFNblJyYzRiTG1LcEdadXZVcHpTNEZib0x4RXFrU3c",
-  "https://bangla.bdnews24.com/bangladesh/58in3u02j2"
+  "https://bangla.bdnews24.com/bangladesh/58in3u02j2",
+  "https://www.kishoralo.com/feature/l6v9zpd619",
+  "https://www.dhakapost.com/country/509566"
  ],
  "posts": [
   {
@@ -12076,11 +12076,19 @@
    "url": "https://bangla.bdnews24.com/bangladesh/58in3u02j2",
    "source": "bdnews24",
    "time": "2026-12-31T23:00:52.508061+00:00"
+  },
+  {
+   "url": "https://www.kishoralo.com/feature/l6v9zpd619",
+   "source": "prothomalo",
+   "time": "2026-12-31T23:20:41.358603+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509566",
+   "source": "dhakapost",
+   "time": "2026-12-31T23:20:50.942207+00:00"
   }
  ],
  "titles": [
-  "বছরের শেষ দিনে ১২ রাশির ভাগ্যে কী আছে, জেনে নিন",
-  "অভিজাত মার্কেটের চাইতে ফুটপাতে বেচাকেনা বেশি",
   "জাবিতে অধ্যাপক স্নিগ্ধার কক্ষে তালা-ভাঙচুর, তদন্ত কমিটি গঠন",
   "চৈত্রের আম মিলছে পৌষে, কেজি ৬০০ টাকা",
   "আমিরাতের সর্বোচ্চ পাহাড়ে জনপ্রতি ফি বাতিল, গাড়িপ্রতি ৫০ দিরহাম",
@@ -12378,7 +12386,9 @@
   "যশোরের নতুন পুলিশ সুপার তৌহিদুল আরিফ",
   "শিক্ষার্থীদের জন্য সুখবর, আবারও শুরু হচ্ছে উপবৃত্তির আবেদন",
   "বুর্জ খলিফার আতশবাজি, ড্রোন শো ও সার্কাসে ২০২৭ সালকে বরণ করল দুবাই",
-  "জানুয়ারির মধ্যে অর্থ ফিরে পাবেন পদ্মার ৮৯% আমানতকারী: বাংলাদেশ ব্যাংক"
+  "জানুয়ারির মধ্যে অর্থ ফিরে পাবেন পদ্মার ৮৯% আমানতকারী: বাংলাদেশ ব্যাংক",
+  "নতুন বছর উদ্‌যাপনের অদ্ভুত সব রীতি!",
+  "এসআই বাবলা হত্যা : চার দিন পর মামলা, আসামি ১২০ জন"
  ],
  "seeded": [
   "banglanews24",
