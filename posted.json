@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/ZdIRLPjFEmxagXag/",
-  "https://www.mzamin.com/article/73215",
-  "https://dailysangram.com/bangladesh/country-news/1Td9MeMNgRbfGQOR/",
-  "https://dailysangram.com/bangladesh/crime/vBnMgU9cGg96OJnj/",
-  "https://dailysangram.com/bangladesh/accidents/lwuM3QCYFF8Ucng8/",
-  "https://dailysangram.com/bangladesh/capital/NNmh9Cxe5GygB5Ac/",
-  "https://dailysangram.com/bangladesh/ewRCLzahYPCO8Aam/",
   "https://dailysangram.com/bangladesh/national/XyOQIv9m8q6eM64F/",
   "https://dailysangram.com/bangladesh/national/Z96lOyvEfJZjI3Lv/",
   "https://dailysangram.com/bangladesh/capital/nau04ggj5Jq3rda1/",
@@ -4999,29 +4992,16 @@
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOaGVnRk5TbGpsWDhTQTF3WmQ2elN4WTBVSXlWU3hXVjVxd1UzcENvNlhwdUo3SjFlbklidkxRbzJUOEFSSXdsbm5NSW9fdUJIMm9xVGVIZ2Y",
   "https://www.jagonews24.com/international/news/1195873",
   "https://www.jagonews24.com/country/news/1195872",
-  "https://www.jagonews24.com/politics/news/1195870"
+  "https://www.jagonews24.com/politics/news/1195870",
+  "https://www.prothomalo.com/opinion/column/6pztlz0g6k",
+  "https://www.dhakapost.com/jobs-career/509375",
+  "https://www.dhakapost.com/sports/509374",
+  "https://www.dhakapost.com/social-media/509373",
+  "https://www.jagonews24.com/education/news/1195875",
+  "https://www.prothomalo.com/education/examination/gw8yejth7a",
+  "https://www.jagonews24.com/sports/cricket/1195874"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73132",
-   "time": "2026-12-24T06:40:43.692898+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73131",
-   "time": "2026-12-24T06:40:54.878433+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73133",
-   "time": "2026-12-24T06:41:05.622258+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73130",
-   "time": "2026-12-24T06:41:15.411056+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/international/asia/middle-east/xZZyo30iTmYd/",
-   "time": "2026-12-24T06:41:27.390957+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/94NfHN3WwPa2n0cC/",
    "time": "2026-12-24T06:50:39.665639+00:00"
@@ -11772,13 +11752,29 @@
    "url": "https://www.prothomalo.com/bangladesh/district/rtvmwcszbh",
    "source": "prothomalo",
    "time": "2026-12-31T06:30:58.932359+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/column/6pztlz0g6k",
+   "source": "prothomalo",
+   "time": "2026-12-31T06:40:50.935993+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/509375",
+   "source": "dhakapost",
+   "time": "2026-12-31T06:41:00.512698+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509374",
+   "source": "dhakapost",
+   "time": "2026-12-31T06:41:09.987722+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/social-media/509373",
+   "source": "dhakapost",
+   "time": "2026-12-31T06:41:45.820563+00:00"
   }
  ],
  "titles": [
-  "আজ যেসব এলাকায় ১২ ঘণ্টা সম্পূর্ণ বন্ধ থাকবে গ্যাস সরবরাহ",
-  "বাংলার বিস্তৃত প্রান্তরে সরিষা ফুলের সমৃদ্ধি-শোভা",
-  "যশোরে এসআই বাবলা দাস হত্যার ঘটনায় আটক ২",
-  "ডাউনিং স্ট্রিটে কি বিড়াল কুকুরের বনিবনা হবে",
   "প্রতিদিন সকালে অনবরত হাঁচি? জেনে নিন কারণ ও সমাধান",
   "নিজ দেশেই চাপে প্রেসিডেন্ট ট্রাম্প",
   "বড় পরিসরে এইচপির দল ঘোষণা করতে যাচ্ছে বিসিবি",
@@ -12074,7 +12070,11 @@
   "শেয়ারবাজারে ব্যাংক খাতের শেয়ারে বিনিয়োগ সবচেয়ে কম ঝুঁকিপূর্ণ",
   "ফিফার শর্তে অনিশ্চয়তায় বার্নাব্যুতে ২০৩০ বিশ্বকাপ ফাইনাল!",
   "দৃষ্টিহীন হয়েও থেমে নেই জীবন, ৩৫ বছর ধরে মাছ বিক্রি সাইফুলের",
-  "শরীয়তপুরে বিএনপির অনুষ্ঠানে হট্টগোল, কিছু সময়ের জন্য দুই এমপি অবরুদ্ধ"
+  "শরীয়তপুরে বিএনপির অনুষ্ঠানে হট্টগোল, কিছু সময়ের জন্য দুই এমপি অবরুদ্ধ",
+  "অর্থনীতিতে স্বস্তি ফিরল, নাকি সংকট শুধু পিছিয়ে গেল",
+  "অভিজ্ঞতা ছাড়াও সিটি ব্যাংকে চাকরি পেতে দ্রুত আবেদন করুন",
+  "তিন মহাতারকার অবসর ও সিংহাসনে নতুন রাজার অভিষেকের বছর",
+  "‘আকাশে টাকা পোড়াচ্ছেন, অথচ নিচে ক্ষুধার্ত-শীতার্ত কত মানুষ’"
  ],
  "seeded": [
   "banglanews24",
