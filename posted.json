@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74580",
-  "https://www.mzamin.com/article/74592",
-  "https://www.mzamin.com/article/74579",
-  "https://www.mzamin.com/article/74591",
-  "https://www.mzamin.com/article/74590",
-  "https://www.mzamin.com/article/74586",
   "https://www.mzamin.com/article/74585",
   "https://www.mzamin.com/article/74594",
   "https://www.mzamin.com/article/74583",
@@ -4999,13 +4993,15 @@
   "https://dailysangram.com/bangladesh/accidents/dMZWgPyTFvNruM6K/",
   "https://www.mzamin.com/article/75794",
   "https://www.mzamin.com/article/75793",
-  "https://www.mzamin.com/article/75791"
+  "https://www.mzamin.com/article/75791",
+  "https://www.prothomalo.com/technology/science/7xbchw1cas",
+  "https://www.dhakapost.com/national/509503",
+  "https://www.prothomalo.com/video/cafelive/vhwosgxm10",
+  "https://www.dhakapost.com/national/509502",
+  "https://www.jagonews24.com/politics/news/1196092",
+  "https://www.jagonews24.com/country/news/1196091"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73174",
-   "time": "2026-12-24T13:41:31.882654+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/0X3ALVtIa1JumnLh/",
    "time": "2026-12-24T14:00:52.705762+00:00"
@@ -11967,13 +11963,29 @@
    "url": "https://www.dhakapost.com/international/509497",
    "source": "dhakapost",
    "time": "2026-12-31T13:30:59.708123+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/technology/science/7xbchw1cas",
+   "source": "prothomalo",
+   "time": "2026-12-31T13:50:44.983571+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509503",
+   "source": "dhakapost",
+   "time": "2026-12-31T13:50:54.453677+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/cafelive/vhwosgxm10",
+   "source": "prothomalo",
+   "time": "2026-12-31T13:51:04.745066+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509502",
+   "source": "dhakapost",
+   "time": "2026-12-31T13:51:14.746470+00:00"
   }
  ],
  "titles": [
-  "একের পর এক ছুরিকাঘাতে ক্ষতবিক্ষত করা হয় জর্জ হ্যারিসনকে",
-  "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে ঢাবিতে মোনাজাত ও মিলাদ",
-  "মালদ্বীপের প্রেসিডেন্টের সহযোগীকে ভারতে ঢুকতে বাধা, আবার কি সম্পর্কের অবনতি হচ্ছে",
-  "এনসিপি নেতা-কর্মীদের তালা, এক দিন পর খুলল তিন তারকা ওয়েল পার্ক হোটেল",
   "ময়মনসিংহে থানায় হামলা-ভাঙচুরের ঘটনায় ২১১ জনের নামে মামলা, গ্রেপ্তার ৯",
   "শেখ হাসিনার প্রত্যর্পণ ঘিরে ঢাকা–দিল্লি সম্পর্কে কী প্রভাব পড়বে",
   "নকল ও ভেজাল পণ্য ঠেকাতে গোয়েন্দা কার্যক্রম চালাবে বিএসটিআই",
@@ -12269,7 +12281,11 @@
   "দলমত নির্বিশেষে আমাদের লড়াই আধিপত্যবাদের বিরুদ্ধে : নাসীরুদ্দীন পাটওয়ারী",
   "শুক্রবার জবির ‘এ’ ইউনিটের ভর্তি পরীক্ষা, আসনপ্রতি লড়াই ৭৩ জন",
   "শীতেও সবজির দাম চড়া, নতুন বছরে স্বস্তি চান ক্রেতারা",
-  "২০২৭ সালে উড্ডয়ন করে ২০২৬ সালে অবতরণ করছে ৩৭টি ফ্লাইট"
+  "২০২৭ সালে উড্ডয়ন করে ২০২৬ সালে অবতরণ করছে ৩৭টি ফ্লাইট",
+  "২০২৬ সালের জলবায়ু বিপর্যয় নিয়ে বিজ্ঞানীদের সতর্কতা",
+  "মুক্তিযোদ্ধাদের তালিকা থেকে ভুয়া নাম বাদ দেওয়ার দাবি আব্দুস সালামের",
+  "তৌসিফ মাহবুবের সঙ্গে নীল হুরেজাহান ও মৌসুমী মৌয়ের জমজমাট আড্ডা",
+  "৩১তম ঢাকা আন্তর্জাতিক বাণিজ্য মেলা : রপ্তানি ও বিনিয়োগ সম্প্রসারণের প্রত্যাশা প্রধানমন্ত্রীর"
  ],
  "seeded": [
   "banglanews24",
