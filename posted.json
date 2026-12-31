@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74585",
   "https://www.mzamin.com/article/74594",
   "https://www.mzamin.com/article/74583",
   "https://www.mzamin.com/article/74339",
@@ -4999,17 +4998,10 @@
   "https://www.prothomalo.com/video/cafelive/vhwosgxm10",
   "https://www.dhakapost.com/national/509502",
   "https://www.jagonews24.com/politics/news/1196092",
-  "https://www.jagonews24.com/country/news/1196091"
+  "https://www.jagonews24.com/country/news/1196091",
+  "https://www.prothomalo.com/bangladesh/rco6ks2nj2"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/0X3ALVtIa1JumnLh/",
-   "time": "2026-12-24T14:00:52.705762+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73177",
-   "time": "2026-12-24T14:01:11.384118+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73175",
    "time": "2026-12-24T14:02:21.799953+00:00"
@@ -11983,10 +11975,14 @@
    "url": "https://www.dhakapost.com/national/509502",
    "source": "dhakapost",
    "time": "2026-12-31T13:51:14.746470+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/rco6ks2nj2",
+   "source": "prothomalo",
+   "time": "2026-12-31T14:01:06.620289+00:00"
   }
  ],
  "titles": [
-  "ময়মনসিংহে থানায় হামলা-ভাঙচুরের ঘটনায় ২১১ জনের নামে মামলা, গ্রেপ্তার ৯",
   "শেখ হাসিনার প্রত্যর্পণ ঘিরে ঢাকা–দিল্লি সম্পর্কে কী প্রভাব পড়বে",
   "নকল ও ভেজাল পণ্য ঠেকাতে গোয়েন্দা কার্যক্রম চালাবে বিএসটিআই",
   "নতুন বছর উপলক্ষে রেনেসন্স ঢাকা গুলশানে বিশেষ আয়োজন",
@@ -12285,7 +12281,8 @@
   "২০২৬ সালের জলবায়ু বিপর্যয় নিয়ে বিজ্ঞানীদের সতর্কতা",
   "মুক্তিযোদ্ধাদের তালিকা থেকে ভুয়া নাম বাদ দেওয়ার দাবি আব্দুস সালামের",
   "তৌসিফ মাহবুবের সঙ্গে নীল হুরেজাহান ও মৌসুমী মৌয়ের জমজমাট আড্ডা",
-  "৩১তম ঢাকা আন্তর্জাতিক বাণিজ্য মেলা : রপ্তানি ও বিনিয়োগ সম্প্রসারণের প্রত্যাশা প্রধানমন্ত্রীর"
+  "৩১তম ঢাকা আন্তর্জাতিক বাণিজ্য মেলা : রপ্তানি ও বিনিয়োগ সম্প্রসারণের প্রত্যাশা প্রধানমন্ত্রীর",
+  "কারাগারে আগের চার বছরে যত মৃত্যু, তার চেয়ে বেশি মৃত্যু ২০২৬ সালে"
  ],
  "seeded": [
   "banglanews24",
