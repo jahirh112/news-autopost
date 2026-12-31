@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/onnoalo/arts/fo5y44va13",
   "https://www.jagonews24.com/politics/news/1194850",
   "https://nagorik.prothomalo.com/ayojon/u30ggtk4pv",
   "https://www.jagonews24.com/international/news/1194849",
@@ -4999,53 +4998,10 @@
   "https://www.mzamin.com/article/76095",
   "https://www.prothomalo.com/religion/islam/t4eoyhbnd0",
   "https://www.prothomalo.com/bangladesh/district/b7j83t878k",
-  "https://www.prothomalo.com/video/bangladesh/qpzciktwtk"
+  "https://www.prothomalo.com/video/bangladesh/qpzciktwtk",
+  "https://www.prothomalo.com/entertainment/bollywood/ipvvn5bwqt"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73450",
-   "time": "2026-12-24T18:21:14.397063+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73449",
-   "time": "2026-12-24T18:21:24.432366+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73440",
-   "time": "2026-12-24T18:23:36.196080+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73439",
-   "time": "2026-12-24T18:23:44.921738+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73437",
-   "time": "2026-12-24T18:24:19.886119+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73436",
-   "time": "2026-12-24T18:25:06.224237+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73432",
-   "time": "2026-12-24T18:25:16.655598+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73429",
-   "time": "2026-12-24T18:25:27.175565+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73428",
-   "time": "2026-12-24T18:30:40.561111+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73427",
-   "time": "2026-12-24T18:30:49.826098+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73426",
-   "time": "2026-12-24T18:31:00.771919+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73216",
    "time": "2026-12-24T18:31:13.901451+00:00"
@@ -12050,10 +12006,14 @@
    "url": "https://www.prothomalo.com/bangladesh/district/b7j83t878k",
    "source": "prothomalo",
    "time": "2026-12-31T18:21:02.573139+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/bollywood/ipvvn5bwqt",
+   "source": "prothomalo",
+   "time": "2026-12-31T18:30:55.793007+00:00"
   }
  ],
  "titles": [
-  "সাবেক সংসদ সদস্য তৌহিদুজ্জামান রিমান্ডে",
   "বছর শেষে দেশের দর্শক নেটফ্লিক্সের কোন ১০ সিনেমায় মেতেছেন",
   "গম্ভীরকে শামির খোঁচা, ‘হিটলার নয়, কোচের বন্ধু হওয়া উচিত’",
   "পাটগ্রাম সীমান্তে নিহত বাংলাদেশির মরদেহ হস্তান্তর করল বিএসএফ",
@@ -12352,7 +12312,8 @@
   "চাঁদপুরে  শটগান-কার্তুজ ও গাঁজাসহ যুবক গ্রেপ্তার",
   "সব ম্যাচ হেরে বিদায় মাহমুদউল্লাহর দলের",
   "‘শুভ নববর্ষ’ জানানো কি বিদআত, নাকি শুধুই সৌজন্য",
-  "চট্টগ্রামে থানায় হামলা-ভাঙচুরের দুই দিন পর দুই ওসিকে প্রত্যাহার"
+  "চট্টগ্রামে থানায় হামলা-ভাঙচুরের দুই দিন পর দুই ওসিকে প্রত্যাহার",
+  "৭১ বছরের নায়কের সঙ্গে নেচে বিতর্কে, কে এই ফারিয়া"
  ],
  "seeded": [
   "banglanews24",
