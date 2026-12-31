@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/WvkgS8Rtlzo645cF/",
-  "https://www.mzamin.com/article/73027",
-  "https://www.mzamin.com/article/73026",
-  "https://www.mzamin.com/article/73028",
-  "https://www.mzamin.com/article/73029",
-  "https://www.mzamin.com/article/73030",
-  "https://dailysangram.com/bangladesh/country-news/oMXP216Ahi98WHQD/",
-  "https://dailysangram.com/economy/banking-insurance/v0i2DjZXvsXSLhRT/",
-  "https://dailysangram.com/economy/banking-insurance/J7Q2QxJmfAwYJR7d/",
-  "https://www.mzamin.com/article/73031",
-  "https://www.mzamin.com/article/73035",
-  "https://dailysangram.com/bangladesh/politics/YVbT6zQbs6MzO8FU/",
   "https://dailysangram.com/bangladesh/education-campus/GlyRNZlWU3Or42zk/",
   "https://www.mzamin.com/article/73037",
   "https://www.mzamin.com/article/73038",
@@ -4999,13 +4987,21 @@
   "https://dailysangram.com/bangladesh/politics/bCAJ6dK7yp4YZJNy/",
   "https://www.dhakapost.com/entertainment/509343",
   "https://www.dhakapost.com/country/509342",
-  "https://www.jagonews24.com/international/news/1195820"
+  "https://www.jagonews24.com/international/news/1195820",
+  "https://www.prothomalo.com/sports/football/u5y3m286am",
+  "https://www.prothomalo.com/entertainment/bollywood/4xhbvykw9m",
+  "https://www.prothomalo.com/video/international/c0b52r7m4y",
+  "https://www.dhakapost.com/probash/509341",
+  "https://www.kishoralo.com/feature/3fujtqvqkl",
+  "https://www.dhakapost.com/economy/509340",
+  "https://www.jagonews24.com/lifestyle/news/1195826",
+  "https://www.jagonews24.com/country/news/1195825",
+  "https://www.mzamin.com/article/75740",
+  "https://www.jagonews24.com/mass-media/news/1195824",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oSFJtM1pMQ2t4aHBGY09iY3NQOWoyWTBkVy1NX1ZCRjdDVTJUT3JGR1pETU1ic0lGOVY1ajlFNkJfVXd3OVZDNUtKZTR3Y0lnTWxuMWNteGctZ0ZO",
+  "https://www.jagonews24.com/economy/news/1195823"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73117",
-   "time": "2026-12-24T04:20:42.821404+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73118",
    "time": "2026-12-24T04:30:56.684160+00:00"
@@ -11546,15 +11542,39 @@
    "url": "https://www.dhakapost.com/country/509342",
    "source": "dhakapost",
    "time": "2026-12-31T04:11:00.490381+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/football/u5y3m286am",
+   "source": "prothomalo",
+   "time": "2026-12-31T04:20:43.190628+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/bollywood/4xhbvykw9m",
+   "source": "prothomalo",
+   "time": "2026-12-31T04:20:52.603112+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/international/c0b52r7m4y",
+   "source": "prothomalo",
+   "time": "2026-12-31T04:21:01.869572+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509341",
+   "source": "dhakapost",
+   "time": "2026-12-31T04:21:11.891374+00:00"
+  },
+  {
+   "url": "https://www.kishoralo.com/feature/3fujtqvqkl",
+   "source": "prothomalo",
+   "time": "2026-12-31T04:21:21.740706+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/economy/509340",
+   "source": "dhakapost",
+   "time": "2026-12-31T04:21:31.534735+00:00"
   }
  ],
  "titles": [
-  "ভ্যাট চালান ছাড়াই বিক্রি, আপন কফি হাউসের ২ শাখায় অভিযান",
-  "সাবেক এমপি সনি ও মাইজভান্ডারীসহ ২২৫০ জনের বিরুদ্ধে মামলা",
-  "উপবৃত্তি প্রদান কার্যক্রমের উদ্বোধনী অনুষ্ঠানে প্রধানমন্ত্রী",
-  "স্ট্যান্ডার্ড ইসলামী ব্যাংকে নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ",
-  "বিদায় মেসি",
-  "এক মাসে জ্বালানি তেলের দাম ১৪ শতাংশ কমেছে",
   "‘চারদিকে শুধু গুলির শব্দ হচ্ছিল, যে যেদিকে পেরেছি পালিয়ে গেছি’",
   "স্মিথের ছয় উইকেট, ২০১ রানের লক্ষ্য পেল কিউইরা",
   "সিনিয়রদের অনুপ্রেরণায় অভিষেকেই তরুণ ব্যাটারের ঝোড়ো ফিফটি",
@@ -11848,7 +11868,13 @@
   "ইথিওপিয়া থেকে সুদানে হোটেলকক্ষে ড্রোন হামলা, আল–জাজিরার ক্যামেরাম্যান নিহত",
   "মিউচুয়াল ট্রাস্ট ব্যাংকে চাকরি, আবেদন শেষ ৫ জানুয়ারি",
   "আশা, পাটেকর থেকে ক্লিন্ট ইস্টউড— ২০২৬-এ যাদের হারিয়েছে বিনোদন দুনিয়া",
-  "ঘন কুয়াশায় ঢেকে আছে পঞ্চগড়, সকাল ৯টায়ও দেখা মেলেনি সূর্যের"
+  "ঘন কুয়াশায় ঢেকে আছে পঞ্চগড়, সকাল ৯টায়ও দেখা মেলেনি সূর্যের",
+  "প্রিমিয়ার লিগ: বছর শেষে কে কোথায়, চ্যাম্পিয়ন হবে কে",
+  "৭১ বছরের চিরঞ্জীবীর সঙ্গে ২৯ বছরের ফারিয়ার রোমান্স নিয়ে বিতর্ক দক্ষিণে",
+  "টাইটানিক: উচ্চাকাঙ্ক্ষার প্রতীক থেকে সমুদ্রের অতলে, যে গল্প আজও রহস্যময়",
+  "মাদ্রিদে খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষ্যে দোয়া ও মিলাদ মাহফিল",
+  "২০২৬ সালে প্রাণিজগতের সবচেয়ে অদ্ভুত ৮টি আবিষ্কার",
+  "বন্দরে কনটেইনার ওঠানামায় রেকর্ড, ইয়ার্ডের জটে সংকটে পণ্য সরবরাহ"
  ],
  "seeded": [
   "banglanews24",
