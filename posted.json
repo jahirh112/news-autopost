@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73908",
-  "https://dailysangram.com/bangladesh/politics/RNVAVLbDoVerYRB7/",
-  "https://dailysangram.com/bangladesh/education-campus/v74Xe9GUpJ5AN3hy/",
-  "https://dailysangram.com/bangladesh/politics/R7Ik4XX82nMlVXR8/",
-  "https://www.mzamin.com/article/73909",
-  "https://www.mzamin.com/article/73910",
   "https://dailysangram.com/bangladesh/politics/LxjKG72ruaNUP7aO/",
   "https://www.mzamin.com/article/73911",
   "https://dailysangram.com/bangladesh/country-news/MLG7SP7mCONK5gbB/",
@@ -4999,21 +4993,15 @@
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BLXlLenJCcDBSaW12TEZ5R2luV2M0T05jRzFSRERQY1hGTzNGSEVQRmJ1U20xemRBOHk1Rlh0cU52NEktYmtpOWx2OHkzMUZQRnFLeURNNzAtbXB2TDlWaUdfSHBGWnF3cDN6ejdR",
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmaE1lQXh1VUhyMi00aVFxeTVNSXRzQUdoOW1PVG9tb2t5dHR2c3RBUHY5d3ZaVjVfRU1KQXR6Xzl3dmxLVkMwdm1uTE9NS2pN",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wV25tOGxtSmhhX2dwSWdmMUkwbElIeEJLSmxjTWIzNEI2dHNDYURNTndiOUNwZEl6VXZwYmRacW9CaGRyaVZxeXlmdTNweW9YNTNlMXU2dWFWMGRkdDk4TE41Y1VnaUNodnBNUFF5UQ",
-  "https://dailysangram.com/bangladesh/accidents/9chb3hrTc0D4gUT7/"
+  "https://dailysangram.com/bangladesh/accidents/9chb3hrTc0D4gUT7/",
+  "https://dailysangram.com/bangladesh/country-news/wwFj7sK3fthWaCq9/",
+  "https://www.dhakapost.com/entertainment/509435",
+  "https://www.kishoralo.com/feature/hv5r82qiii",
+  "https://www.prothomalo.com/bangladesh/kdh1w14lcf",
+  "https://www.jagonews24.com/country/news/1195983",
+  "https://www.jagonews24.com/politics/news/1195981"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73158",
-   "time": "2026-12-24T10:20:37.183613+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/dayt0De6GsTZhrYu/",
-   "time": "2026-12-24T10:30:58.936552+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73160",
-   "time": "2026-12-24T10:31:20.264593+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/industry-commerce/uSJavjciOncLvNgl/",
    "time": "2026-12-24T10:31:31.050361+00:00"
@@ -11912,12 +11900,24 @@
    "url": "https://www.dhakapost.com/sports/509426",
    "source": "dhakapost",
    "time": "2026-12-31T10:01:03.188618+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/wwFj7sK3fthWaCq9/",
+   "source": "dailysangram",
+   "time": "2026-12-31T10:30:58.440485+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509435",
+   "source": "dhakapost",
+   "time": "2026-12-31T10:31:08.604073+00:00"
+  },
+  {
+   "url": "https://www.kishoralo.com/feature/hv5r82qiii",
+   "source": "prothomalo",
+   "time": "2026-12-31T10:31:17.908147+00:00"
   }
  ],
  "titles": [
-  "চীনে প্রথমবারের মতো আকাশে উড়ল পাইলটচালিত বৈদ্যুতিক যাত্রীবাহী বিমান",
-  "পাচারকৃত সম্পদ উদ্ধারে যৌথ টাস্কফোর্স গঠনের উদ্যোগ দুদকের",
-  "১০ বন্দীর নাম উল্লেখ করে মামলা, জেল সুপার ও ভারপ্রাপ্ত জেলারকে বদলি",
   "নাটোরে নির্বাচন থেকে সরে যেতে প্রতিদ্বন্দ্বী চেয়ারম্যান প্রার্থীকে পিস্তল ঠেকিয়ে হুমকি বিএনপি-সমর্থিত চেয়ারম্যান প্রার্থীর!",
   "২০২৭-এর আগে সেরে নিন ২০২৬-এর ‘অডিট’",
   "উত্তর দেওয়ার আগে এআই কেন ‘ভাবে’, রিজনিং মডেলের রহস্য",
@@ -12214,7 +12214,10 @@
   "এইচএসসি সাপ্লিমেন্টারি : ফেল থেকে পাস ২ লাখ ৩১ হাজার ৮২৯ শিক্ষার্থী",
   "বিশ্ববাজারে হু হু করে বাড়ছে তামার দাম",
   "গুলশানের এসআই আনোয়ার হোসেনকে প্রত্যাহার করতে স্বরাষ্ট্রমন্ত্রীকে চিঠি",
-  "বিশ্বরেকর্ড ও মাইলফলকের বছর ২০২৬, নেতৃত্বে বৈভব-প্রিটোরিয়াস-ফারহান"
+  "বিশ্বরেকর্ড ও মাইলফলকের বছর ২০২৬, নেতৃত্বে বৈভব-প্রিটোরিয়াস-ফারহান",
+  "শ্রমিক অসন্তোষ, তুহিন হত্যা, কারখানায় আগুন-ঘটনাবহুল বছর পার করল গাজীপুর",
+  "থাইল্যান্ড থেকে ফারিয়া : কারো সাহায্য ছাড়া এ বছর সবকিছু একাই করেছি",
+  "আতশবাজির শব্দে বাসার কুকুর, বিড়াল আতঙ্কিত হয় কেন, কীভাবে ওদের এই সময়ে সাহায্য করবে"
  ],
  "seeded": [
   "banglanews24",
