@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/DiJtLUQuTVce2AuK/",
-  "https://www.mzamin.com/article/73543",
-  "https://www.mzamin.com/article/73542",
   "https://dailysangram.com/bangladesh/country-news/73xGoUAPqy4gCQr9/",
   "https://dailysangram.com/bangladesh/politics/1Z7WtijdfVhoQ0dC/",
   "https://www.mzamin.com/article/73544",
@@ -4999,25 +4996,12 @@
   "https://www.mzamin.com/article/75759",
   "https://www.mzamin.com/article/75758",
   "https://www.mzamin.com/article/75756",
-  "https://dailysangram.com/bangladesh/jobs/XqMwNpIlhNOCfsRp/"
+  "https://dailysangram.com/bangladesh/jobs/XqMwNpIlhNOCfsRp/",
+  "https://www.dhakapost.com/country/509398",
+  "https://www.dhakapost.com/entertainment/509397",
+  "https://www.jagonews24.com/country/news/1195913"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73146",
-   "time": "2026-12-24T08:11:10.782576+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73148",
-   "time": "2026-12-24T08:20:36.871519+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73150",
-   "time": "2026-12-24T08:20:48.247099+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73149",
-   "time": "2026-12-24T08:21:02.472769+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/oIUiu3z7OwKhKwJX/",
    "time": "2026-12-24T08:30:49.240082+00:00"
@@ -11887,11 +11871,19 @@
    "url": "https://www.prothomalo.com/sports/cricket/e7v65sdhv8",
    "source": "prothomalo",
    "time": "2026-12-31T08:02:55.298850+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509398",
+   "source": "dhakapost",
+   "time": "2026-12-31T08:20:51.165655+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509397",
+   "source": "dhakapost",
+   "time": "2026-12-31T08:21:00.642216+00:00"
   }
  ],
  "titles": [
-  "যশোরে এসআই বাবলাকে হত্যা, জড়িত সন্দেহে আটক ২",
-  "মায়ের স্মৃতিচারণা করতে গিয়ে কাঁদলেন প্রধানমন্ত্রী তারেক রহমান",
   "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের কর্মসূচিতে জমায়েত কম, সড়ক অবরোধ",
   "থার্টি ফার্স্ট নাইটে ঢাবিতে বহিরাগত প্রবেশে নিষেধাজ্ঞা",
   "মালদ্বীপের প্রেসিডেন্টের সহকারীকে বিমানবন্দর থেকে ফেরত পাঠাল ভারত",
@@ -12189,7 +12181,9 @@
   "কটকা-কচিখালী-হিরণপয়েন্টে পর্যটক নিষিদ্ধের প্রস্তাব",
   "অপটিক্যাল ফাইবারের ব্যবহার",
   "বছরের শুরুতেই একজন মুমিন যেসব পরিকল্পনা সাজাবেন",
-  "টেস্ট চ্যাম্পিয়নশিপের ফাইনালে ওঠার দৌড়ে এখন কে কোথায়"
+  "টেস্ট চ্যাম্পিয়নশিপের ফাইনালে ওঠার দৌড়ে এখন কে কোথায়",
+  "‘গণতন্ত্র প্রতিষ্ঠায় আজীবন লড়াই করেছেন বেগম খালেদা জিয়া’",
+  "থার্টি ফার্স্ট নাইটে আতশবাজি নিয়ে শাকিব খানের বার্তা"
  ],
  "seeded": [
   "banglanews24",
