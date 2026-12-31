@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74667",
-  "https://www.mzamin.com/article/74670",
-  "https://www.mzamin.com/article/74669",
   "https://www.mzamin.com/article/74668",
   "https://dailysangram.com/bangladesh/country-news/4I7YZW6ML8MD/",
   "https://dailysangram.com/bangladesh/country-news/54xBobLrw55J/",
@@ -4999,21 +4996,12 @@
   "https://www.dhakapost.com/country/509514",
   "https://www.prothomalo.com/bangladesh/district/k2ttp1sq8v",
   "https://www.jagonews24.com/country/news/1196109",
-  "https://www.jagonews24.com/politics/news/1196107"
+  "https://www.jagonews24.com/politics/news/1196107",
+  "https://dailysangram.com/bangladesh/country-news/ucls4ikOgncsejOL/",
+  "https://www.dhakapost.com/country/509516",
+  "https://www.jagonews24.com/jago-jobs/news/1196114"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73194",
-   "time": "2026-12-24T14:31:17.042995+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73196",
-   "time": "2026-12-24T14:31:26.756164+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/5lwNfYSpHk4A6JIK/",
-   "time": "2026-12-24T14:40:55.924452+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73199",
    "time": "2026-12-24T14:41:19.027050+00:00"
@@ -11971,11 +11959,19 @@
    "url": "https://www.dhakapost.com/country/509514",
    "source": "dhakapost",
    "time": "2026-12-31T14:31:11.911735+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/ucls4ikOgncsejOL/",
+   "source": "dailysangram",
+   "time": "2026-12-31T14:40:49.457773+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509516",
+   "source": "dhakapost",
+   "time": "2026-12-31T14:40:58.322439+00:00"
   }
  ],
  "titles": [
-  "নিখোঁজের ১৫ ঘণ্টা পর সান্তোস গোলকিপারের মরদেহ উদ্ধার",
-  "বদলে যাচ্ছে পৃথিবীর নিয়ম, কোথায় দাঁড়িয়ে বাংলাদেশ?",
   "সার্বভৌমত্বে আঘাতকারীদের বিষদাঁত ভেঙে দেওয়া হবে: প্রধানমন্ত্রী",
   "চাকরির ফাঁদে ইউক্রেন যুদ্ধে বাংলাদেশিরা, করা হয় ক্রীতদাসের মতো আচরণ",
   "সেনা-পুলিশের যৌথ অভিযানের 'টার্গেট' কারা, চলবে কতদিন?",
@@ -12273,7 +12269,9 @@
   "কারাগারে আগের চার বছরে যত মৃত্যু, তার চেয়ে বেশি মৃত্যু ২০২৬ সালে",
   "পিপিআরসির ওয়েবিনার: ২০২৪ সালের পর থেকে বলপ্রয়োগের সংস্কৃতির বৈধতা তৈরি হয়েছে",
   "খালেদা জিয়ার নীতি ধরে রাখলে সরকার সম্মানিত হবে, বিচ্যুত হলে সম্মান পাবেন না: বিরোধীদলীয় নেতা",
-  "সুন্দরবনে কোস্ট গার্ডের অভিযানে ১০ জেলে উদ্ধার, পালালো মামা-ভাগ্নে বাহিনী"
+  "সুন্দরবনে কোস্ট গার্ডের অভিযানে ১০ জেলে উদ্ধার, পালালো মামা-ভাগ্নে বাহিনী",
+  "সুনামগঞ্জ-৩ আসনের এমপির সাথে জগন্নাথপুর উপজেলা জামায়াত নেতাদের সাক্ষাৎ",
+  "২৮ ডিসেম্বর বাংলাদেশ দখলের পরিকল্পনা ছিল: নাহিদ ইসলাম"
  ],
  "seeded": [
   "banglanews24",
