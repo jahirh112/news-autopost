@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/capital/WahodcUrJQhHiJyX/",
-  "https://dailysangram.com/bangladesh/capital/QjNbAXXVVuPTH5Tn/",
   "https://www.mzamin.com/article/73846",
   "https://dailysangram.com/international/asia/goMmVeaNLpTtPpMu/",
   "https://dailysangram.com/bangladesh/politics/bLMWXHVJI2uqtYxD/",
@@ -4999,13 +4997,11 @@
   "https://www.jagonews24.com/economy/news/1195921",
   "https://www.jagonews24.com/country/news/1195920",
   "https://www.mzamin.com/article/75761",
-  "https://www.jagonews24.com/economy/news/1195919"
+  "https://www.jagonews24.com/economy/news/1195919",
+  "https://www.prothomalo.com/bangladesh/district/98eihej9p3",
+  "https://www.dhakapost.com/politics/509400"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73152",
-   "time": "2026-12-24T08:41:16.257667+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/industry-commerce/ZEXzzKJE7ePFWFJm/",
    "time": "2026-12-24T08:50:54.775511+00:00"
@@ -11895,10 +11891,14 @@
    "url": "https://dailysangram.com/international/kmbAaD13okySDoT8/",
    "source": "dailysangram",
    "time": "2026-12-31T08:40:59.579628+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/98eihej9p3",
+   "source": "prothomalo",
+   "time": "2026-12-31T08:50:48.085279+00:00"
   }
  ],
  "titles": [
-  "লেখক মুহাম্মদ লুৎফুল হক মারা গেছেন",
   "পটুয়াখালীতে পূর্ববিরোধের জেরে হামলায় একজন নিহত",
   "২৪৯ কোটি টাকায় চিনি, তেল ও ডাল কিনবে সরকার",
   "কালীগঙ্গা ও মেঘনায় দ্বিতীয় সেতু নির্মাণে নীতিগত অনুমোদন",
@@ -12197,7 +12197,8 @@
   "ত্বকের যত্নে কী করেন ‘দার-ই-নিজাত’-এর জারিয়াব",
   "ঢাকা-বরিশাল মহাসড়কে যান চলাচল স্বাভাবিক, ফিরেছে স্বস্তি",
   "কাউ ওকরার ফুল ও ফল",
-  "তুরস্কে রাস্তা থেকে পিছলে খাদে পর্যটকবাহী বাস, নিহত ২৩"
+  "তুরস্কে রাস্তা থেকে পিছলে খাদে পর্যটকবাহী বাস, নিহত ২৩",
+  "পাঁচ দিন পর গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু"
  ],
  "seeded": [
   "banglanews24",
