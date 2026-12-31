@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYy1fZWRaOWgzdG5laFJCVm5CYjJUN0l6WUl0bDF5N1lUclR2R2MyNE1FZEtKVDhJOHVuSVpSSko4NzNzU3Vra3pSODk2NEY2SGU2UEhjd3YtX1otNjRhYjQ1SzFkVmpsUzQ0VG1CVmJLWUtuc0w4TVNYM2xZSVE2NQ",
-  "https://www.dhakapost.com/politics/508724",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14cUNxY3d2endmMFpUUHY2RzdQQWxZMjZtMXFpTjJFVFBFdWZIUEh0S3AwZ0VTcUxYU1Vfa2JnU1YyR3k3R0l0eWlvSkxkSVloYlZQVEFCZUI",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83TnRmUDJnelBNc2tqa1J1WGRkbEpCWkpUNjVhZC1tVHlOaTVTNTNXelQ2Y3ZSWlkxZzM3c2s3NTVSZFZGWUJ6c19rYVc5UXVHSk94ZFBuV2g",
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VV0hGamJFeGRfQU5xanhhV1N4M04tZE54aWVCOU1kX053bEdXX0JOMkY0TUlzcTluN1F3dzFFNjZVZEdqQkpGYjNEQ1JyWFdEYk5ZYW5ZZmhpM3RHRHFWQkVGUlJxVXFZaVdhU2F1Y0Vpcmc",
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMllpNFcwTm5aak9FZ0QtTW4zRF9uZUVTRWVXTmR3Y3BEaUNzbE9tVmhLY3drN0ZQaEo0RDcxMzBBdXBBeWlDeHp3TWphT21seEFmRVZ5aUZNQktSQlprNFowVDBGd09zN21VSWxaNC12dVZwQVN1RDVVRlpfcm9ydlhHYVkxUWc",
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTW95SE1leGEtcjFYTFJocUQ5Z21HU0RILWtnSERtZG9uT3FyNUhzbVlwWExFeHhHNGZXVk03UEdMeGNGZWR0MnZ4WFdkZURMMmdzUmtaM0l1M0Rjb2dqV0h1a1ZEYW1jbV9lVDRVSjUxNWlsaTFzNlNWVWJackdZVQ",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53bXl2U2FrZVpxOGR1LXl1SDBOWU5ReXA4X0Z5djl2a1c4OWhIZk04VUFxV3RVM3ltdmxLMy1oOHhLd0U0M2Z2OUVRN1lXOEhLUjB6eGJmNE4",
   "https://www.dhakapost.com/politics/508718",
@@ -4999,7 +4993,13 @@
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pREpDWE5zMU9yUHMtZHhWME9uQUQzemRaQk1oY3FXaTBoU3ZmbUZ0aTlDZ0drc3BEb2lfelFxNVZ3YmVxUnlEc1BIY3V5TkFlWnNnSjNhbElGemFleHdpSHc4dw",
   "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1ZZjhSQjVOTUIxTFBMV3dpRkVpMW5sQUFaUkM1OVlNY3RwM2tELS1CTEQtVGUtNDIxZ2c",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oUmhwdjJaeFN0MzZvY2dQQk5ra0Q3WTg4d0RjZ28yNjVJRFZVaUVORnF6a3poRWRyclRucDV5Z21DaWt5T01DbFc4QmFraHBLRGZV",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQklOUDhSVzZkb0dTbDZiM19zcmZZak9ySll3akF1bUJUVlZaTzJYSGZ3aU95dk1uWTdqdGNiYjdkMzZNSFVLQnN3NkNFbWJFN3JF"
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQklOUDhSVzZkb0dTbDZiM19zcmZZak9ySll3akF1bUJUVlZaTzJYSGZ3aU95dk1uWTdqdGNiYjdkMzZNSFVLQnN3NkNFbWJFN3JF",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JRGdSemFUOHNmM2N2X2huM0V2YVdlZmcxdGFwTl8xMHpkMWIzcjEwVUlxaHJvMDM5OGtEdnpGX3IwdGR1dU96UzVRRVB1NGJ3cXdybWV6cnEyUQ",
+  "https://bangla.bdnews24.com/economy/paubxl1bgj",
+  "https://www.jagonews24.com/country/news/1196154",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80WHlwUU5nOUdhMk9zOV9JUnBjeVJxSW1kLUtGaktkTVlCWng5WHZsVllPNHBkenlxRXlNRWJkQ2llYmR0N2owV3diQ0RQZ0twS3hES3ZBZ0lsUQ",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1b1FZYXk3UWlMSi1MX1VHVURYNjVEc1JKXy1XQVE4Nm9CYWZIOVJ4bVI0NWFpb0F6cThEck55bjVXcjhVM05MQURDQ0U2VjNhRTVXRFRqNnk",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBVnJodTlrUDR4X0xybG5hWDF6bnEwcWZGTS1JQzZiVTdBWGJWeGcyTHBQSVpIbmxZZGtEWHBEYXdKU2NlOFZVRFpxSFQ4ckxNLVBTQXY3N3FTZ3RvMzhURjU5RDdjRXlWX01QRk5uU2dCb0c2aHBRc0xVWQ"
  ],
  "posts": [
   {
@@ -12031,10 +12031,14 @@
    "url": "https://www.prothomalo.com/bangladesh/uifockxpa2",
    "source": "prothomalo",
    "time": "2026-12-31T19:40:44.942081+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/economy/paubxl1bgj",
+   "source": "bdnews24",
+   "time": "2026-12-31T19:50:43.841744+00:00"
   }
  ],
  "titles": [
-  "কান ধরে ওঠবস করিয়ে সুনামগঞ্জে রিটার্নিং কর্মকর্তাকে মারধরের অভিযোগ",
   "পাচার করা অর্থ ফেরাতে টাস্কফোর্স গঠন করতে চায় দুদক",
   "রাজনৈতিক কর্মকাণ্ড ও সামাজিক যোগাযোগমাধ্যম ব্যবহার নিয়ে কর্মকর্তা-কর্মচারীদের সতর্ক করল নিবন্ধন অধিদপ্তর",
   "ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২, ঘটনার শুরু যেভাবে",
@@ -12333,7 +12337,8 @@
   "মা হচ্ছেন তাসনিম জারা, নিজেই জানালেন ফেসবুকে",
   "নতুন বছরের শুরুতেই ৪ জেলার এসপি পদে রদবদল",
   "৪০ বছর পর ঢাকা বিশ্ববিদ্যালয়ে প্রথম বর্ষে ক্লাস করবেন বিএনপির এমপি কামরুজ্জামান রতন",
-  "প্রপদ কার্যালয়, পাঠক সমাবেশ ও জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে হামলা একই সুতায় গাঁথা"
+  "প্রপদ কার্যালয়, পাঠক সমাবেশ ও জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে হামলা একই সুতায় গাঁথা",
+  "জরিমানা ছাড়াই আয়কর রিটার্ন জমা আরও এক মাস"
  ],
  "seeded": [
   "banglanews24",
