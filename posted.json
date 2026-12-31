@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73112",
-  "https://www.mzamin.com/article/73113",
-  "https://www.mzamin.com/article/73110",
-  "https://www.mzamin.com/article/73114",
-  "https://www.mzamin.com/article/73115",
-  "https://www.mzamin.com/article/73116",
-  "https://dailysangram.com/bangladesh/crime/1zwwjKrYuQe51ET0/",
-  "https://www.mzamin.com/article/73117",
-  "https://dailysangram.com/bangladesh/politics/TeNstzqUGuEl2xab/",
-  "https://www.mzamin.com/article/73118",
-  "https://dailysangram.com/bangladesh/national/1AjTsyoWImUoShwX/",
-  "https://www.mzamin.com/article/73120",
   "https://www.mzamin.com/article/73119",
   "https://www.mzamin.com/article/73121",
   "https://dailysangram.com/bangladesh/national/CVpTNQaty2wPDLzf/",
@@ -4999,13 +4987,21 @@
   "https://www.jagonews24.com/probash/news/1195829",
   "https://www.prothomalo.com/bangladesh/district/vw8pte6r4f",
   "https://www.dhakapost.com/sports/509349",
-  "https://www.jagonews24.com/entertainment/news/1195834"
+  "https://www.jagonews24.com/entertainment/news/1195834",
+  "https://www.prothomalo.com/world/kppdbiz7hr",
+  "https://dailysangram.com/international/GhuNvXspkceKxTr6/",
+  "https://www.dhakapost.com/opinion/509347",
+  "https://www.dhakapost.com/mass-media/509345",
+  "https://www.dhakapost.com/technology/509344",
+  "https://www.jagonews24.com/jago-jobs/news/1195835",
+  "https://www.dhakapost.com/jobs-career/509348",
+  "https://www.mzamin.com/article/75741",
+  "https://www.jagonews24.com/international/news/1195832",
+  "https://www.jagonews24.com/country/news/1195830",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1eFRPQ2tybkI1azQ3XzBIVVFNUXZyQ1I1Z2treWhIM1p6S3lHU3NhY1dJNGNidkR6ek83VG94S3ZxTEp6Qy1RYWR1c2FCZk0tbnJEbWh6TVQ5NVBN",
+  "https://www.jagonews24.com/country/news/1195828"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/CVpTNQaty2wPDLzf/",
-   "time": "2026-12-24T05:00:49.410634+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73122",
    "time": "2026-12-24T05:20:37.568142+00:00"
@@ -11581,14 +11577,34 @@
    "url": "https://www.dhakapost.com/sports/509349",
    "source": "dhakapost",
    "time": "2026-12-31T04:51:01.089192+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/kppdbiz7hr",
+   "source": "prothomalo",
+   "time": "2026-12-31T05:01:04.276877+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/international/GhuNvXspkceKxTr6/",
+   "source": "dailysangram",
+   "time": "2026-12-31T05:01:14.478154+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/opinion/509347",
+   "source": "dhakapost",
+   "time": "2026-12-31T05:01:37.489707+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/mass-media/509345",
+   "source": "dhakapost",
+   "time": "2026-12-31T05:01:47.571892+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/technology/509344",
+   "source": "dhakapost",
+   "time": "2026-12-31T05:02:00.710188+00:00"
   }
  ],
  "titles": [
-  "হাসিনা প্রশ্নে দিল্লির নীতি যে টানাপোড়েন তৈরি করছে",
-  "নিয়োগ দেবে কাতার চ্যারিটি, কর্মস্থল ঢাকায়",
-  "রিজার্ভের ডলার দিয়ে দাম নিয়ন্ত্রণের চেষ্টা বাংলাদেশ ব্যাংকের",
-  "সাগরে উল্টে গেল স্পিডবোট, নিখোঁজ সান্তোসের গোলরক্ষক, নেইমারের আকুতি, ‘দেখা দাও, বন্ধু’",
-  "প্রসঙ্গ বাংলাপিডিয়া: সিরাজুল ইসলামের একটি বিরল সাক্ষাৎকার",
   "প্রথম মৃত্যুবার্ষিকীতে মায়ের কবরে প্রধানমন্ত্রীর শ্রদ্ধা",
   "রেকর্ডের বছরে ক্রিকেট, ছাব্বিশে ২৬ কীর্তি",
   "কিউবায় মার্কিন হামলায় কেউ নিহত হয়নি: ডোনাল্ড ট্রাম্প",
@@ -11883,7 +11899,12 @@
   "‘খালেদা জিয়ার চাওয়ার বাস্তব প্রতিফলনই হবে তার প্রতি প্রকৃত শ্রদ্ধা’",
   "সাফিয়া সাথী মানেই আলাদা ফ্যাশন স্টেটমেন্ট, দেখুন বছরজুড়ে তারকাদের যত আকর্ষণীয় লুক",
   "আবুল কালামের সাইকেলের ঘণ্টা বাজতেই খাবারের জন্য ছুটে আসে ৪০-৫০টি কুকুর",
-  "৯৬ রান করেও জয়ের আশা ছিল খালেদের"
+  "৯৬ রান করেও জয়ের আশা ছিল খালেদের",
+  "আগেই হার্ট অ্যাটাক শনাক্ত করবে এআই",
+  "ইরানে নতুন করে বড় হামলার চিন্তা ট্রাম্পের",
+  "নতুন দিনের আশায়, আগামীর পথচলা",
+  "ক্র্যাব কার্যনির্বাহী কমিটির নির্বাচন, চলছে ভোটগ্রহণ",
+  "কিশোরদের আসক্তির অভিযোগে ৫০ কোটি ডলার পর্যন্ত দেবে স্ন্যাপ"
  ],
  "seeded": [
   "banglanews24",
