@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74298",
-  "https://dailysangram.com/bangladesh/crime/rLtwjJAk0KHbUyiL/",
   "https://dailysangram.com/bangladesh/crime/fzB6nsiaW46ms8gc/",
   "https://dailysangram.com/bangladesh/politics/1fwNlRlwHST4oIiP/",
   "https://dailysangram.com/bangladesh/politics/PLF60e0YD5RGjpqQ/",
@@ -4999,7 +4997,9 @@
   "https://www.jagonews24.com/country/news/1196063",
   "https://www.jagonews24.com/politics/news/1196061",
   "https://dailysangram.com/bangladesh/politics/uqBJjgiVwJVeUmzf/",
-  "https://www.jagonews24.com/politics/news/1196054"
+  "https://www.jagonews24.com/politics/news/1196054",
+  "https://www.prothomalo.com/religion/islam/8qsye8oq7p",
+  "https://dailysangram.com/bangladesh/politics/3rYs5zrPLIkm26Rv/"
  ],
  "posts": [
   {
@@ -11935,10 +11935,14 @@
    "url": "https://www.prothomalo.com/lifestyle/fx0uouicaa",
    "source": "prothomalo",
    "time": "2026-12-31T12:41:15.273326+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/religion/islam/8qsye8oq7p",
+   "source": "prothomalo",
+   "time": "2026-12-31T12:50:53.825112+00:00"
   }
  ],
  "titles": [
-  "রাষ্ট্রের সঙ্গে রাষ্ট্রের সম্পর্কের ভিত্তি কী হওয়া উচিত—ব্যক্তি, নাকি জাতীয় স্বার্থ ও সার্বভৌমত্ব?",
   "ইউএপির নতুন উপাচার্য অধ্যাপক আবু সাঈদ মোস্তাক আহমেদ",
   "খালেদা জিয়া পোশাকশিল্পের সত্যিকারের বন্ধু ছিলেন : বিজিএমইএ",
   "কিউবায় হামলার জেরে ট্রাম্পকে তারকাদের তোপ, গ্রেপ্তারের আহ্বান",
@@ -12237,7 +12241,8 @@
   "এক কাপ কফির চেয়ে কম খরচে এক মহাদেশ থেকে আরেক মহাদেশে",
   "চালকের মাথা থেঁতলানো মরদেহের পাঁচ কিমি দূরে অটোরিকশা, ছিল না শুধু ব্যাটারি",
   "মালয়েশিয়ায় খালেদা জিয়ার মৃত্যুবার্ষিকীতে এতিম শিশুদের সহায়তা প্রদান",
-  "২০২৭ সালের পরিকল্পনা করবেন যেভাবে, রইল ৯ পরামর্শ"
+  "২০২৭ সালের পরিকল্পনা করবেন যেভাবে, রইল ৯ পরামর্শ",
+  "বছরের শেষ প্রান্তে দাঁড়িয়ে মুমিনের ৭ করণীয়"
  ],
  "seeded": [
   "banglanews24",
