@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/bangladesh/district/x4idyplqoh",
-  "https://www.jagonews24.com/national/news/1194923",
-  "https://www.prothomalo.com/bangladesh/district/49kbr0409y",
-  "https://www.jagonews24.com/national/news/1194922",
   "https://www.prothomalo.com/bangladesh/district/wx6bt96p98",
   "https://www.jagonews24.com/country/news/1194921",
   "https://www.prothomalo.com/video/bangladesh/rgdbl9yo8s",
@@ -4999,33 +4995,13 @@
   "https://www.mzamin.com/article/74720",
   "https://www.mzamin.com/article/74719",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yckdpZkc2elMzbFRUWTNTQXdmZkMycUtsN1hTcklUQnlTY1JsVDYxYkJBVFZwMXNsV2hnMTFqdFE2R1JFNFV6SVdtZVI3TjFSOEdDRjYxM2xxUQ",
-  "https://www.mzamin.com/article/74717"
+  "https://www.mzamin.com/article/74717",
+  "https://www.dhakapost.com/country/509547",
+  "https://www.prothomalo.com/bangladesh/district/i4z947dd32",
+  "https://www.prothomalo.com/video/bangladesh/1jlludm9i8",
+  "https://dailysangram.com/bangladesh/politics/COnddSP4EgFfmaO2/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/vBnMgU9cGg96OJnj/",
-   "time": "2026-12-24T16:21:08.016103+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/accidents/lwuM3QCYFF8Ucng8/",
-   "time": "2026-12-24T16:21:19.394771+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/NNmh9Cxe5GygB5Ac/",
-   "time": "2026-12-24T16:21:30.574847+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/ewRCLzahYPCO8Aam/",
-   "time": "2026-12-24T16:21:42.438097+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/wynHmh1QNc1ArMm3/",
-   "time": "2026-12-24T16:30:52.303314+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/CsHaWWWdk29SB990/",
-   "time": "2026-12-24T16:31:03.120462+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/PhIFrmztdN5S06Er/",
    "time": "2026-12-24T16:31:27.167120+00:00"
@@ -12008,11 +11984,19 @@
    "url": "https://www.prothomalo.com/business/world-business/r29t1u4qmi",
    "source": "prothomalo",
    "time": "2026-12-31T16:18:01.131084+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509547",
+   "source": "dhakapost",
+   "time": "2026-12-31T16:30:56.785806+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/i4z947dd32",
+   "source": "prothomalo",
+   "time": "2026-12-31T16:31:05.878523+00:00"
   }
  ],
  "titles": [
-  "বন্ধুসভার অনুমোদিত কার্যনির্বাহী কমিটি ২০২৭",
-  "ক্রীড়াঙ্গনে খালেদা জিয়াকে স্মরণ",
   "ভারত প্রমাণ করেছে স্বৈরাচার হাসিনা বাংলাদেশে তাদের মুখ্যমন্ত্রী ছিল: প্রতিমন্ত্রী শাহে আলম",
   "রিটার্ন জমা পড়েছে সাড়ে ৪১ লাখ, জানুয়ারি থেকে রিটার্ন জমায় জরিমানা",
   "ঢাবিতে ছাত্রশক্তি-বামপন্থিদের সংঘর্ষ, আহত অন্তত ৭",
@@ -12310,7 +12294,9 @@
   "শুয়ে পড়লে কাশি বাড়ে কেন?",
   "স্ত্রী–ছেলের মৃত্যু নিয়ে একেকবার একেক তথ্য, শেষে বেরিয়ে এল তিনিই খুনি",
   "নতুন বছরে যে বিষয়গুলোতে লক্ষ্য রাখবেন",
-  "এআইয়ে সতর্ক, শেয়ারবাজার ও সোনায় আগ্রহী বিশ্বের ধনীরা"
+  "এআইয়ে সতর্ক, শেয়ারবাজার ও সোনায় আগ্রহী বিশ্বের ধনীরা",
+  "নিখোঁজের ৯ মাস পর বিলে মিলল ব্যক্তির কঙ্কাল, আটক ৪",
+  "রেললাইন ভাঙা, লাল কাপড় উড়িয়ে ট্রেন থামালেন স্থানীয় বাসিন্দারা"
  ],
  "seeded": [
   "banglanews24",
