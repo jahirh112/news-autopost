@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72881",
-  "https://www.mzamin.com/article/72880",
-  "https://www.mzamin.com/article/72879",
-  "https://www.mzamin.com/article/72893",
-  "https://www.mzamin.com/article/72891",
-  "https://www.mzamin.com/article/72889",
   "https://www.mzamin.com/article/72884",
   "https://www.mzamin.com/article/72945",
   "https://www.mzamin.com/article/72942",
@@ -4999,13 +4993,15 @@
   "https://www.dhakapost.com/jobs-career/509317",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sNUJudW5FTktYaVloTTRGN3FNNWlyeW5lVXhMN1BVWXFZcXh3M1RqVWpFZjhFemNoQUpkZzUzcVNrZHJqLW9saEdfZUMzNVZ4QWMxNG9naWQ3Y3M",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE43SldjMDNGNVVLdUk3Mks0VUhHOVVLQUtKV2hYbEhjeF9KeExKT1VMc2IyOXZzaEVjZ3Y3SWJCbEJaend2anZiYTJLOUpyOVBXYjdIa2NIbXZSeUcwdzVsMHBnRWdvZzFnT2FqbGZKMDBwNUl2",
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DazFmWmpfRUwyMHRXNm95LTlVZUEwdnJ0b1JGTXRJVURsVFU5WUdiVzhOemlGbXFwTlVjM3d2Rm9waURCUzlPX0ZYY0Vyc2RVVXc"
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DazFmWmpfRUwyMHRXNm95LTlVZUEwdnJ0b1JGTXRJVURsVFU5WUdiVzhOemlGbXFwTlVjM3d2Rm9waURCUzlPX0ZYY0Vyc2RVVXc",
+  "https://www.prothomalo.com/sports/cricket/8t2s8aqg9o",
+  "https://www.prothomalo.com/onnoalo/poem/bfpcmub3x9",
+  "https://www.dhakapost.com/politics/509319",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxSjJxSENIZVUwNG9DaGc3RlFBSjd4aFA2Q24xQVd4VGQ2MzZyRFNGejZqMFY3YTh1MnM0TTdqSVFLd1RwUUVxaVdsMHZwYUxJN004S3AybDMzVVo2YzkzVmYtSnBzd0RPLTFR",
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QQ2UzbEdJa1JGV0o1ZU1EMFJocjhFTTNNUGNOam8tamVnSW1BdXdZaC1aNHVMSzRnMGw0clBnRGNVYWhFUExOWnl5Qkl3OEY0WFRmWHdhbEpISDRNcnFva0p4ZzVqV3U4TEJtV3RFcUlVcGc",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yYUpKYkRnOW8yQk92eTV6VEZPSnFPY3UxZFlpZDBWWDQ5M29LOFp2R3JmNE9KaHlWVnBWU1MwTXE5TWZhWWFnVkxtZGhqNk41OUw3Um1TT3hhdUE"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/HVRzjsh3pvNv181q/",
-   "time": "2026-12-24T01:55:24.197464+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/tq78NOuiyGs5w2HT/",
    "time": "2026-12-24T02:11:04.775992+00:00"
@@ -11332,11 +11328,19 @@
    "url": "https://bangla.bdnews24.com/world/5a0sxep368",
    "source": "bdnews24",
    "time": "2026-12-31T01:41:26.912234+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/cricket/8t2s8aqg9o",
+   "source": "prothomalo",
+   "time": "2026-12-31T02:01:11.757623+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/poem/bfpcmub3x9",
+   "source": "prothomalo",
+   "time": "2026-12-31T02:01:26.479063+00:00"
   }
  ],
  "titles": [
-  "কিউবার ড্রোন কি আসলেই যুক্তরাষ্ট্রের জন্য হুমকি?",
-  "নববর্ষ উপলক্ষ্যে ১ জানুয়ারি দুবাইয়ে সরকারি পার্কিং ফ্রি",
   "তীব্র শীতে বিপর্যস্ত কুড়িগ্রামের জনজীবন",
   "আলিয়ার অনুরোধেই কি সম্প্রচার হচ্ছে না করণের শো?",
   "কেপটাউন টেস্টের আগে ইংল্যান্ড দলে নতুন মুখ",
@@ -11634,7 +11638,9 @@
   "আজ টিভিতে যা দেখবেন (৩১ ডিসেম্বর ২০২৬)",
   "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ আজ, দেখবেন যেভাবে",
   "টিভির পর্দায় যত খেলা দেখবেন",
-  "তুষারপাত ও তুষারধসে কাশ্মীরে মৃত্যু বেড়ে ২৪, সোনামার্গে ১৩ ফুট তুষার"
+  "তুষারপাত ও তুষারধসে কাশ্মীরে মৃত্যু বেড়ে ২৪, সোনামার্গে ১৩ ফুট তুষার",
+  "৭২ ছক্কা মেরেও কেন সূর্যবংশীর বেতন মাত্র ১ কোটি ১০ লাখ",
+  "সংকীর্ণ"
  ],
  "seeded": [
   "banglanews24",
