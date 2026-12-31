@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72861",
-  "https://www.mzamin.com/article/72859",
-  "https://www.mzamin.com/article/72857",
-  "https://www.mzamin.com/article/72897",
-  "https://www.mzamin.com/article/72821",
-  "https://www.mzamin.com/article/72894",
-  "https://www.mzamin.com/article/72892",
   "https://www.mzamin.com/article/72890",
   "https://www.mzamin.com/article/72887",
   "https://www.mzamin.com/article/72886",
@@ -4999,13 +4992,16 @@
   "https://www.prothomalo.com/world/middle-east/l2hcluwpba",
   "https://www.dhakapost.com/jobs-career/509314",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WaDBYYzdYQWJSYmJwampuWUl5c0pDNUhrdDlOUEhIOWVsYy1IZW9WMjFBN01CaXR6cUJaQXZhdUhTMUJtOEg4R2tROHRWZWxGeXVPa3pTelVILVU",
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSckk5ek9Vcm1qZkstZzVxbkE2ZHM2MnBHYnlqUG9DSlltRm85UUYyNzFfQjA3ZEtJQWQ4R3M4N1ZET0JoM01nOTNJWVpBYldWLVlMZEpGTmNWZGhvQ3R3bTRTbzhDNGhUVlloTE1pRkozdnc"
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSckk5ek9Vcm1qZkstZzVxbkE2ZHM2MnBHYnlqUG9DSlltRm85UUYyNzFfQjA3ZEtJQWQ4R3M4N1ZET0JoM01nOTNJWVpBYldWLVlMZEpGTmNWZGhvQ3R3bTRTbzhDNGhUVlloTE1pRkozdnc",
+  "https://www.prothomalo.com/sports/n3lyuhqvyx",
+  "https://www.dhakapost.com/education/509316",
+  "https://www.dhakapost.com/sports/509315",
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDWmw4cWM0b3gzTF80Y2FncXg2UG41WTNIdDdLSTRicFpDSFI4RldCRjVoUGVrN0dyU3ZfUldvQkNEYUNlWFY1eU1RMWVKa0JMLUN3N0hoTQ",
+  "https://bangla.bdnews24.com/world/5a0sxep368",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOREJveWFKcE9NeG1tTktoM2RBb1UwMFdWdWlGeFpJUlFCd2hXajk0UWg0anI5ektXNjVIdHN5WFRacmhlZ21iRnFmQTRjbnk3akVWN0NUUWNkV0U",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmc1JfMTBGTTgzSEtrN0FuVmd0aEtDSXUxTmZBdGZmY3J3OVNvZHlBaUZ4b1VpRU80WV84NE9QUndrWnhfWlNDbjFtMEhBaXY5aW5lTGc5R0duclBzaERRVWlidDRvTk1oYnZz"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/banking-insurance/96CtCcTUbo9SW15y/",
-   "time": "2026-12-24T01:40:39.587706+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/w4VV5Mmz8deGPPId/",
    "time": "2026-12-24T01:50:42.683768+00:00"
@@ -11320,13 +11316,29 @@
    "url": "https://www.dhakapost.com/jobs-career/509314",
    "source": "dhakapost",
    "time": "2026-12-31T01:31:03.440953+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/n3lyuhqvyx",
+   "source": "prothomalo",
+   "time": "2026-12-31T01:40:52.088263+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/education/509316",
+   "source": "dhakapost",
+   "time": "2026-12-31T01:41:02.077240+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509315",
+   "source": "dhakapost",
+   "time": "2026-12-31T01:41:12.068133+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/world/5a0sxep368",
+   "source": "bdnews24",
+   "time": "2026-12-31T01:41:26.912234+00:00"
   }
  ],
  "titles": [
-  "টিভি ও অনলাইনে আজকের খেলা",
-  "ডিজিটাল মার্কেটিং বিভাগে নিয়োগ দেবে আকিজ ফুড",
-  "ময়মনসিংহে ট্রাক-মোটরসাইকেল সংঘর্ষে যুবক নিহত",
-  "পোশাক শ্রমিকদের ন্যূনতম মজুরির গেজেট প্রকাশ",
   "কিউবার ড্রোন কি আসলেই যুক্তরাষ্ট্রের জন্য হুমকি?",
   "নববর্ষ উপলক্ষ্যে ১ জানুয়ারি দুবাইয়ে সরকারি পার্কিং ফ্রি",
   "তীব্র শীতে বিপর্যস্ত কুড়িগ্রামের জনজীবন",
@@ -11622,7 +11634,11 @@
   "ইতিহাসের সবচেয়ে আলোচিত ৪ গুপ্তধন, যার খোঁজ আজও অজানা",
   "কাঠবিড়ালি কি সত্যিই বাদাম লুকিয়ে রেখে ভুলে যায়",
   "রিয়াদের বাণিজ্যিক ভবন খালি করার নির্দেশ হুতিদের, লক্ষ্যবস্তু করার হুমকি",
-  "নগদে জব সার্কুলার, সাপ্তাহিক ২দিন ছুটিসহ রয়েছে অন্যান্য সুবিধা"
+  "নগদে জব সার্কুলার, সাপ্তাহিক ২দিন ছুটিসহ রয়েছে অন্যান্য সুবিধা",
+  "আজ টিভিতে যা দেখবেন (৩১ ডিসেম্বর ২০২৬)",
+  "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ আজ, দেখবেন যেভাবে",
+  "টিভির পর্দায় যত খেলা দেখবেন",
+  "তুষারপাত ও তুষারধসে কাশ্মীরে মৃত্যু বেড়ে ২৪, সোনামার্গে ১৩ ফুট তুষার"
  ],
  "seeded": [
   "banglanews24",
