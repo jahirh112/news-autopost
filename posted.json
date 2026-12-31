@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/politics/KJv5ISiu0VXdcCEg/",
-  "https://dailysangram.com/bangladesh/politics/z8XtCtprQYEESx2E/",
-  "https://dailysangram.com/bangladesh/capital/l3ippnwcBUkvSBfx/",
   "https://www.mzamin.com/article/73112",
   "https://www.mzamin.com/article/73113",
   "https://www.mzamin.com/article/73110",
@@ -4999,7 +4996,10 @@
   "https://www.prothomalo.com/bangladesh/district/c1z2zq2juc",
   "https://www.dhakapost.com/country/509346",
   "https://www.haal.fashion/fashion/qa3zvffbj3",
-  "https://www.jagonews24.com/probash/news/1195829"
+  "https://www.jagonews24.com/probash/news/1195829",
+  "https://www.prothomalo.com/bangladesh/district/vw8pte6r4f",
+  "https://www.dhakapost.com/sports/509349",
+  "https://www.jagonews24.com/entertainment/news/1195834"
  ],
  "posts": [
   {
@@ -11571,11 +11571,19 @@
    "url": "https://www.haal.fashion/fashion/qa3zvffbj3",
    "source": "prothomalo",
    "time": "2026-12-31T04:41:07.304991+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/vw8pte6r4f",
+   "source": "prothomalo",
+   "time": "2026-12-31T04:50:50.884437+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509349",
+   "source": "dhakapost",
+   "time": "2026-12-31T04:51:01.089192+00:00"
   }
  ],
  "titles": [
-  "মৌসুমীর মাতৃত্বের ছবিতে মুগ্ধ ওমর সানী",
-  "কিউবায় মার্কিন হামলা: জাতিসংঘে বিচ্ছিন্ন যুক্তরাষ্ট্র, সমর্থন দেয়নি মিত্র যুক্তরাজ্য ও ফ্রান্সও",
   "হাসিনা প্রশ্নে দিল্লির নীতি যে টানাপোড়েন তৈরি করছে",
   "নিয়োগ দেবে কাতার চ্যারিটি, কর্মস্থল ঢাকায়",
   "রিজার্ভের ডলার দিয়ে দাম নিয়ন্ত্রণের চেষ্টা বাংলাদেশ ব্যাংকের",
@@ -11873,7 +11881,9 @@
   "বন্দরে কনটেইনার ওঠানামায় রেকর্ড, ইয়ার্ডের জটে সংকটে পণ্য সরবরাহ",
   "নামাজ শেষে বাড়ি ফিরে দেখেন মেঝেতে স্ত্রী ও ছেলের রক্তাক্ত লাশ",
   "‘খালেদা জিয়ার চাওয়ার বাস্তব প্রতিফলনই হবে তার প্রতি প্রকৃত শ্রদ্ধা’",
-  "সাফিয়া সাথী মানেই আলাদা ফ্যাশন স্টেটমেন্ট, দেখুন বছরজুড়ে তারকাদের যত আকর্ষণীয় লুক"
+  "সাফিয়া সাথী মানেই আলাদা ফ্যাশন স্টেটমেন্ট, দেখুন বছরজুড়ে তারকাদের যত আকর্ষণীয় লুক",
+  "আবুল কালামের সাইকেলের ঘণ্টা বাজতেই খাবারের জন্য ছুটে আসে ৪০-৫০টি কুকুর",
+  "৯৬ রান করেও জয়ের আশা ছিল খালেদের"
  ],
  "seeded": [
   "banglanews24",
