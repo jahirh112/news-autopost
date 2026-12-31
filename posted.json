@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72903",
   "https://www.mzamin.com/article/72869",
   "https://www.mzamin.com/article/72868",
   "https://www.mzamin.com/article/72900",
@@ -4999,17 +4998,10 @@
   "https://news.google.com/rss/articles/CBMickFVX3lxTE8zX2VPV1JiT2lMWkpsOE1Rc2RsLTljMlRRa3JPSGdxTlZ4endlWjVPOVBqQ1g5enJBNHBzYzdBWTJmdDQ2NVZtamhyekdDNVFIaTdTNGVxVUZUM1llc2hDNjBZYVNQQ0g4aHltcHRhNl9TUQ",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90S21iSUM4MXZnaUhUb3NhbEdab2FzdFhXdjBobElNcmNhNk5LaVQwRmNQVnhMcmlNdEtzQzBWOXFOT0d2Q1duV3FiTks2ZDEtNHpRN3BjYUo0V3M",
   "https://www.jagonews24.com/country/news/1195790",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BZEwyWl95Uk8xOGhHc28xaTV5WEVZRlE1ZzA2dVRNaThYZnF1YWpsemNYT1NfQ0JrelUzZkZBWmZidHpCUXlrNTJSTnFUci0yZF9BV0p5bzk4ZVFDYVJ3U2JVR2RLUzRXZ0JCbWEtMFJkR2NWdWdlMURVUnM"
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BZEwyWl95Uk8xOGhHc28xaTV5WEVZRlE1ZzA2dVRNaThYZnF1YWpsemNYT1NfQ0JrelUzZkZBWmZidHpCUXlrNTJSTnFUci0yZF9BV0p5bzk4ZVFDYVJ3U2JVR2RLUzRXZ0JCbWEtMFJkR2NWdWdlMURVUnM",
+  "https://www.dhakapost.com/national/509313"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/court/ShsVMSkXxALouyWQ/",
-   "time": "2026-12-24T01:10:43.324324+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/court/jSwks210R1vBE8di/",
-   "time": "2026-12-24T01:10:53.714615+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/6z2g2efzi64SPpYP/",
    "time": "2026-12-24T01:20:46.508664+00:00"
@@ -11296,10 +11288,14 @@
    "url": "https://www.dhakapost.com/country/509312",
    "source": "dhakapost",
    "time": "2026-12-31T00:51:03.431580+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509313",
+   "source": "dhakapost",
+   "time": "2026-12-31T01:10:51.173840+00:00"
   }
  ],
  "titles": [
-  "খেলাপি ঋণ কম হলে দেড় কোটির গাড়ি কিনতে পারবেন ব্যাংকের এমডি-চেয়ারম্যান",
   "ঠাকুরগাঁওয়ে বিনামূল্যে চক্ষু শিবির, ৪৯ জনের ছানি অস্ত্রোপচার",
   "স্বরাষ্ট্রমন্ত্রীর পদত্যাগ দাবি করে পদ হারিয়েছিলেন, ফিরলেন যুবদল নেতা",
   "‘শুনেছি’ পদে লোক নিয়োগ দেওয়া হবে",
@@ -11598,7 +11594,8 @@
   "লক্ষ্মীপুরে ভর্তি পরীক্ষার ফলাফলে কারসাজির অভিযোগ, শিক্ষককে শোকজ",
   "খালেদা জিয়ার স্মরণে এনটিভি অনলাইনের ৭ দিনের বিশেষ আয়োজন",
   "মাদকের বিরুদ্ধে প্রতিবাদ করায় দোকানে ঢুকে ব্যবসায়ীকে মারধর",
-  "খালেদা জিয়ার স্মৃতিচারণ করতে গিয়ে কেঁদে ফেললেন সাবেক এমপি আখতারুজ্জামান"
+  "খালেদা জিয়ার স্মৃতিচারণ করতে গিয়ে কেঁদে ফেললেন সাবেক এমপি আখতারুজ্জামান",
+  "বিসিএসের গোপন চিঠি ফাঁস, চাকরি গেল পিএসসির অফিস সহায়কের"
  ],
  "seeded": [
   "banglanews24",
