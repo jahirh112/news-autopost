@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/fzB6nsiaW46ms8gc/",
-  "https://dailysangram.com/bangladesh/politics/1fwNlRlwHST4oIiP/",
-  "https://dailysangram.com/bangladesh/politics/PLF60e0YD5RGjpqQ/",
-  "https://www.mzamin.com/article/74299",
-  "https://dailysangram.com/bangladesh/national/dj6bBqPR1MF1zs9L/",
-  "https://www.mzamin.com/article/74300",
   "https://www.mzamin.com/article/74301",
   "https://dailysangram.com/bangladesh/politics/AQKZ9kikLOkErkx9/",
   "https://dailysangram.com/bangladesh/education-campus/GEywh55ndyAeLg6i/",
@@ -4999,7 +4993,13 @@
   "https://dailysangram.com/bangladesh/politics/uqBJjgiVwJVeUmzf/",
   "https://www.jagonews24.com/politics/news/1196054",
   "https://www.prothomalo.com/religion/islam/8qsye8oq7p",
-  "https://dailysangram.com/bangladesh/politics/3rYs5zrPLIkm26Rv/"
+  "https://dailysangram.com/bangladesh/politics/3rYs5zrPLIkm26Rv/",
+  "https://dailysangram.com/bangladesh/national/A3cgmpIxGTF4Xdqi/",
+  "https://www.prothomalo.com/bangladesh/district/d91x9i8lti",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fc1lEclg2N1oybWZ1WmtWWW5BMzV4UXJtQUUzd2RhZVp3WDF4cnlJUktwMlNla3MtRmdfQ2xpemtDRTZuLW5WdnBaM3pSQU82Mlg2SVlHdVpFUS1BZmVwd195NHRlWno1QmVPUFFjYndIdG9G",
+  "https://www.jagonews24.com/national/news/1196067",
+  "https://www.dhakapost.com/country/509487",
+  "https://dailysangram.com/bangladesh/politics/1vtCjHUpcw1Jcv2D/"
  ],
  "posts": [
   {
@@ -11940,10 +11940,14 @@
    "url": "https://www.prothomalo.com/religion/islam/8qsye8oq7p",
    "source": "prothomalo",
    "time": "2026-12-31T12:50:53.825112+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/A3cgmpIxGTF4Xdqi/",
+   "source": "dailysangram",
+   "time": "2026-12-31T13:01:03.301304+00:00"
   }
  ],
  "titles": [
-  "ইউএপির নতুন উপাচার্য অধ্যাপক আবু সাঈদ মোস্তাক আহমেদ",
   "খালেদা জিয়া পোশাকশিল্পের সত্যিকারের বন্ধু ছিলেন : বিজিএমইএ",
   "কিউবায় হামলার জেরে ট্রাম্পকে তারকাদের তোপ, গ্রেপ্তারের আহ্বান",
   "ডানপন্থীরা আসছে, ইউরোপে কি বামদের দিন ফুরিয়ে গেল",
@@ -12242,7 +12246,8 @@
   "চালকের মাথা থেঁতলানো মরদেহের পাঁচ কিমি দূরে অটোরিকশা, ছিল না শুধু ব্যাটারি",
   "মালয়েশিয়ায় খালেদা জিয়ার মৃত্যুবার্ষিকীতে এতিম শিশুদের সহায়তা প্রদান",
   "২০২৭ সালের পরিকল্পনা করবেন যেভাবে, রইল ৯ পরামর্শ",
-  "বছরের শেষ প্রান্তে দাঁড়িয়ে মুমিনের ৭ করণীয়"
+  "বছরের শেষ প্রান্তে দাঁড়িয়ে মুমিনের ৭ করণীয়",
+  "প্ল্যাটফর্ম অব মেডিকেল অ্যান্ড ডেন্টাল সোসাইটির নতুন সভাপতি স্বর্ণা, সম্পাদক ইরফানুর"
  ],
  "seeded": [
   "banglanews24",
