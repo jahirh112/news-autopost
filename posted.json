@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72884",
-  "https://www.mzamin.com/article/72945",
-  "https://www.mzamin.com/article/72942",
-  "https://www.mzamin.com/article/72944",
-  "https://www.mzamin.com/article/72943",
-  "https://www.mzamin.com/article/72941",
-  "https://www.mzamin.com/article/72946",
-  "https://www.mzamin.com/article/72947",
-  "https://www.mzamin.com/article/72948",
-  "https://dailysangram.com/bangladesh/national/oPhRcLtjRa2B/",
   "https://www.mzamin.com/article/72950",
   "https://www.mzamin.com/article/72949",
   "https://www.mzamin.com/article/72951",
@@ -4999,17 +4989,19 @@
   "https://www.dhakapost.com/politics/509319",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxSjJxSENIZVUwNG9DaGc3RlFBSjd4aFA2Q24xQVd4VGQ2MzZyRFNGejZqMFY3YTh1MnM0TTdqSVFLd1RwUUVxaVdsMHZwYUxJN004S3AybDMzVVo2YzkzVmYtSnBzd0RPLTFR",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QQ2UzbEdJa1JGV0o1ZU1EMFJocjhFTTNNUGNOam8tamVnSW1BdXdZaC1aNHVMSzRnMGw0clBnRGNVYWhFUExOWnl5Qkl3OEY0WFRmWHdhbEpISDRNcnFva0p4ZzVqV3U4TEJtV3RFcUlVcGc",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yYUpKYkRnOW8yQk92eTV6VEZPSnFPY3UxZFlpZDBWWDQ5M29LOFp2R3JmNE9KaHlWVnBWU1MwTXE5TWZhWWFnVkxtZGhqNk41OUw3Um1TT3hhdUE"
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yYUpKYkRnOW8yQk92eTV6VEZPSnFPY3UxZFlpZDBWWDQ5M29LOFp2R3JmNE9KaHlWVnBWU1MwTXE5TWZhWWFnVkxtZGhqNk41OUw3Um1TT3hhdUE",
+  "https://www.prothomalo.com/opinion/column/p2qbogvat6",
+  "https://www.bbc.com/bengali/articles/c6eqqrnxj2ddo",
+  "https://www.jagonews24.com/education/news/1195792",
+  "https://www.dhakapost.com/country/509322",
+  "https://www.dhakapost.com/education/509321",
+  "https://www.dhakapost.com/entertainment/509320",
+  "https://www.jagonews24.com/economy/news/1195791",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VY2o0aHRmbXFqOHBiRDBfajRqblpTZDV3TGhaRGdPRkp6OEpjZ1RqclVSeGViQTRPS0JhNnFScEd1aENMZndROHFQYkZQTEhuaVV2S2wzLVpaX3Vo",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UbXM0VGRMeEZvdjZRU0lxLWwzb3gxcGV2MlozTkhBZ3BsdmZGU0RzcXI2eG8xTFZmSTM2SjMxYmNDU2tfb0JKZXMyZVpzS1FLT2d1ZEVBTnhNcGM",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wZ1BNRGl3S21rc1JEbTJFY0N3X0o3d3ZLQk9HdmpBenZ3N1NJR2FMeTcwa1lxSjlsQzdpT2QxN19HMUdTaC1vRjcwa2ZKejVzREk3ajk3NXJDZGc"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/tq78NOuiyGs5w2HT/",
-   "time": "2026-12-24T02:11:04.775992+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/BCvOl2bny9lpwY0g/",
-   "time": "2026-12-24T02:11:16.498009+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/l3ippnwcBUkvSBfx/",
    "time": "2026-12-24T02:31:06.294003+00:00"
@@ -11338,15 +11330,39 @@
    "url": "https://www.prothomalo.com/onnoalo/poem/bfpcmub3x9",
    "source": "prothomalo",
    "time": "2026-12-31T02:01:26.479063+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/column/p2qbogvat6",
+   "source": "prothomalo",
+   "time": "2026-12-31T02:10:52.712867+00:00"
+  },
+  {
+   "url": "https://www.bbc.com/bengali/articles/c6eqqrnxj2ddo",
+   "source": "bbc_bn",
+   "time": "2026-12-31T02:11:01.459272+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/education/news/1195792",
+   "source": "jagonews24",
+   "time": "2026-12-31T02:11:09.744735+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509322",
+   "source": "dhakapost",
+   "time": "2026-12-31T02:11:19.251894+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/education/509321",
+   "source": "dhakapost",
+   "time": "2026-12-31T02:11:28.212922+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509320",
+   "source": "dhakapost",
+   "time": "2026-12-31T02:11:36.618619+00:00"
   }
  ],
  "titles": [
-  "তীব্র শীতে বিপর্যস্ত কুড়িগ্রামের জনজীবন",
-  "আলিয়ার অনুরোধেই কি সম্প্রচার হচ্ছে না করণের শো?",
-  "কেপটাউন টেস্টের আগে ইংল্যান্ড দলে নতুন মুখ",
-  "নিউজিল্যান্ডের বিপক্ষে লায়ন বাদ, অস্ট্রেলিয়ায় নতুন ২ মুখ",
-  "লাজ ফার্মায় চাকরি, রয়েছে ওভারটাইম ভাতা সুবিধা",
-  "পাকিস্তানকে হারিয়ে শ্রেষ্ঠত্ব ধরে রাখল ভারত",
   "এক গোলে হেরে সাফের সেমিফাইনাল থেকে বিদায় বাংলাদেশের",
   "মিনি ফুটবল টুর্নামেন্টের ফাইনাল ও পুরস্কার বিতরণে এমপি আরমান",
   "হৃদয়ের অপরাজিত ২৪২ রানে ৩০ রানের লিড বাংলাদেশের",
@@ -11640,7 +11656,13 @@
   "টিভির পর্দায় যত খেলা দেখবেন",
   "তুষারপাত ও তুষারধসে কাশ্মীরে মৃত্যু বেড়ে ২৪, সোনামার্গে ১৩ ফুট তুষার",
   "৭২ ছক্কা মেরেও কেন সূর্যবংশীর বেতন মাত্র ১ কোটি ১০ লাখ",
-  "সংকীর্ণ"
+  "সংকীর্ণ",
+  "কিউবায় ট্রাম্পের হামলা দেখে যা ভাবছে চীন",
+  "শেখ হাসিনাকে সামনে আনার পর দিল্লির প্রতি ঢাকার মনোভাব এখন কী",
+  "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল দুপুরে",
+  "কুড়িগ্রামে ইউপি চেয়ারম্যান গ্রেপ্তার",
+  "রাজবাড়ীতে ৩৬ হাজার ১৯৯ শিক্ষার্থী পাচ্ছে উপবৃত্তি",
+  "গাড়ি ছেড়ে স্কুটি নিয়েই ছুটলেন অরিজিৎ, মঞ্চে উঠে যা বললেন"
  ],
  "seeded": [
   "banglanews24",
