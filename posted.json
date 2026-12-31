@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/country/news/1194936",
-  "https://www.prothomalo.com/entertainment/tv/32dxe07pn3",
-  "https://www.bbc.com/bengali/articles/cqx22kze3928o",
-  "https://www.jagonews24.com/sports/cricket/1194935",
-  "https://www.bondhushava.com/feature/vsi209hjof",
-  "https://www.bbc.co.uk/bengali/live/c85yye3wr2klt",
-  "https://www.jagonews24.com/politics/news/1194934",
-  "https://www.prothomalo.com/bangladesh/k2rlozpm4z",
-  "https://www.bbc.com/bengali/articles/cq36600gdj90o",
   "https://www.jagonews24.com/country/news/1194933",
   "https://www.prothomalo.com/entertainment/qqg46bq4ro",
   "https://www.bbc.com/bengali/articles/cmvgg6z4wq15o",
@@ -4999,7 +4990,16 @@
   "https://www.mzamin.com/article/74713",
   "https://bangla.thedailystar.net/news/saerapaura-3-asanaera-jaamaayaata-paraarathai-maaraa-gaechaena-3895481",
   "https://www.prothomalo.com/bangladesh/crime/ztsst4kb08",
-  "https://www.dhakapost.com/politics/509536"
+  "https://www.dhakapost.com/politics/509536",
+  "https://www.prothomalo.com/video/bangladesh/u91qfwgokm",
+  "https://www.dhakapost.com/sports/509542",
+  "https://www.dhakapost.com/international/509541",
+  "https://www.dhakapost.com/lifestyle/509539",
+  "https://www.jagonews24.com/entertainment/news/1196139",
+  "https://www.jagonews24.com/entertainment/bollywood/1196138",
+  "https://www.jagonews24.com/international/news/1196137",
+  "https://www.dhakapost.com/economy/509540",
+  "https://www.jagonews24.com/international/news/1196136"
  ],
  "posts": [
   {
@@ -11977,13 +11977,29 @@
    "url": "https://bangla.thedailystar.net/news/saerapaura-3-asanaera-jaamaayaata-paraarathai-maaraa-gaechaena-3895481",
    "source": "dailystar_bn",
    "time": "2026-12-31T16:01:03.712652+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/u91qfwgokm",
+   "source": "prothomalo",
+   "time": "2026-12-31T16:11:19.189365+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509542",
+   "source": "dhakapost",
+   "time": "2026-12-31T16:11:35.971134+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509541",
+   "source": "dhakapost",
+   "time": "2026-12-31T16:11:51.930872+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/lifestyle/509539",
+   "source": "dhakapost",
+   "time": "2026-12-31T16:12:01.804434+00:00"
   }
  ],
  "titles": [
-  "আজহারউদ্দিন আমাকে অনেক দিয়েছেন",
-  "চিনি, তেল ও ডাল কেনার প্রস্তাব অনুমোদন করেনি ক্রয় কমিটি",
-  "নিষেধাজ্ঞা উপেক্ষা করে শাঁখারীবাজারে গোপনে আতশবাজি ও ফানুস বিক্রি",
-  "শ্রীলঙ্কার বিদায়ী হাইকমিশনারকে পররাষ্ট্র সচিবের সংবর্ধনা",
   "‘মাশরাফির বিরুদ্ধে নির্বাচন করবি’ বলেই এমপি বাচ্চুকে প্রচণ্ড মারধর, মুখে পিস্তল ঠেকিয়ে হুমকি",
   "‘কোনো দেশের ভূখণ্ড অন্য রাষ্ট্রকে অস্থিতিশীল করতে ব্যবহার করা উচিত নয়’",
   "আদালতের নির্দেশ ছাড়া নাগরিকের মোবাইল ফোন পরীক্ষা করা আইনের পরিপন্থি",
@@ -12279,7 +12295,11 @@
   "জামালপুর জেলা প্রেস ক্লাবের সভাপতি শুভ্র, সম্পাদক তানভীর",
   "সিলেটে গণতান্ত্রিক ছাত্র জোট ও ছাত্রশক্তির সংঘর্ষ, আহত ৮",
   "ভাঙ্গায় থামবে না মধুমতি এক্সপ্রেস, ১ জানুয়ারি থেকে চলাচল শুরু",
-  "শেরপুর-৩ আসনের জামায়াত প্রার্থী মারা গেছেন"
+  "শেরপুর-৩ আসনের জামায়াত প্রার্থী মারা গেছেন",
+  "একটি মৃত্যুর দাম কত? | ২০২৬-এর নির্মম খতিয়ান",
+  "আর্সেনালের সঙ্গে দীর্ঘমেয়াদি চুক্তি ম্যাক্স ডাউম্যানের",
+  "উল্টো স্রোতে উরুগুয়ে, দিচ্ছে অভিবাসীদের স্থায়ী বসবাসের সুযোগ",
+  "শুয়ে পড়লে কাশি বাড়ে কেন?"
  ],
  "seeded": [
   "banglanews24",
