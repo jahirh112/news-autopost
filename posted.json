@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/WnLhD4nxMaJ05lMw/",
-  "https://www.mzamin.com/article/74715",
-  "https://dailysangram.com/bangladesh/country-news/XGNDbaUX4wg8b3an/",
-  "https://dailysangram.com/bangladesh/country-news/Ib09emi1yPge2pAK/",
-  "https://dailysangram.com/bangladesh/country-news/JZOjugXvsFjUpOMO/",
   "https://www.mzamin.com/article/74716",
   "https://dailysangram.com/bangladesh/politics/mU8ZgS5Q35aX0fuZ/",
   "https://www.mzamin.com/article/74721",
@@ -4999,7 +4994,12 @@
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85VDJzREpYdmY4SHhSWV9LdVJEeXNJMFNiVHZkT0NCN1BTOGdoQUF3WlNHV05GcDREWFJYejUzQk03RDBVbmdHTzExLVFkOXVybXZfenotVnE",
   "https://dailysangram.com/bangladesh/court/48kkGvJeGx88uC25/",
   "https://dailysangram.com/international/2PYViTpc6wkOiCHt/",
-  "https://www.mzamin.com/article/75823"
+  "https://www.mzamin.com/article/75823",
+  "https://www.prothomalo.com/bangladesh/district/902onzgako",
+  "https://www.dhakapost.com/national/509533",
+  "https://www.jagonews24.com/politics/news/1196128",
+  "https://www.dhakapost.com/politics/509531",
+  "https://dailysangram.com/bangladesh/politics/G1ank2hdsGcyQWyc/"
  ],
  "posts": [
   {
@@ -11978,11 +11978,19 @@
    "url": "https://www.dhakapost.com/country/509521",
    "source": "dhakapost",
    "time": "2026-12-31T15:11:29.245881+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/902onzgako",
+   "source": "prothomalo",
+   "time": "2026-12-31T15:40:50.290985+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509533",
+   "source": "dhakapost",
+   "time": "2026-12-31T15:41:01.319036+00:00"
   }
  ],
  "titles": [
-  "২৮ ডিসেম্বর ‘সব আন্ডার কন্ট্রোল’ বলেছিলেন সিনিয়র মন্ত্রী, খোঁজ নিয়ে জানলেন পুলিশই রাস্তায় নেই",
-  "পরকীয়া, যুদ্ধ থেকে বন্ধুত্ব, হলিউডের বাইরের আলোচিত ১০ ছবি",
   "চব্বিশে পরিবর্তন এসেছিল, সরকার–প্রশাসনের গতিপথ বদলাল না: জামায়াত আমির",
   "আজহারউদ্দিন আমাকে অনেক দিয়েছেন",
   "চিনি, তেল ও ডাল কেনার প্রস্তাব অনুমোদন করেনি ক্রয় কমিটি",
@@ -12280,7 +12288,9 @@
   "ব্যালট থেকে শূন্যরেখা: আশায় শুরু ২০২৬ যেভাবে শেষ হলো অস্থিরতায়",
   "নতুন যুদ্ধ শুরুর আশঙ্কায় উচ্চসতর্কতায় ইসরায়েল",
   "এবার পাঠ্যপুস্তকেও ‘অপারেশন সিঁদুর’, ধর্ম ও নকশালমুক্ত ভারতের কাহিনি",
-  "জামালপুর জেলা প্রেস ক্লাবের সভাপতি শুভ্র, সম্পাদক তানভীর"
+  "জামালপুর জেলা প্রেস ক্লাবের সভাপতি শুভ্র, সম্পাদক তানভীর",
+  "সিলেটে গণতান্ত্রিক ছাত্র জোট ও ছাত্রশক্তির সংঘর্ষ, আহত ৮",
+  "ভাঙ্গায় থামবে না মধুমতি এক্সপ্রেস, ১ জানুয়ারি থেকে চলাচল শুরু"
  ],
  "seeded": [
   "banglanews24",
