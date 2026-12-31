@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72984",
-  "https://www.mzamin.com/article/72983",
-  "https://www.mzamin.com/article/72985",
-  "https://dailysangram.com/bangladesh/country-news/kXLMiPtpVJai/",
-  "https://dailysangram.com/bangladesh/country-news/MOpLyMAlhOdI/",
-  "https://dailysangram.com/bangladesh/country-news/dmk7JoXw9GOe/",
-  "https://dailysangram.com/bangladesh/country-news/P6hrhDztkFmL/",
-  "https://dailysangram.com/bangladesh/country-news/sFvzVN9SS7TL/",
-  "https://www.mzamin.com/article/72986",
   "https://www.mzamin.com/article/72987",
   "https://www.mzamin.com/article/72989",
   "https://www.mzamin.com/article/72988",
@@ -4999,7 +4990,16 @@
   "https://www.jagonews24.com/country/news/1195809",
   "https://www.jagonews24.com/jago-jobs/news/1195808",
   "https://www.dhakapost.com/sports/509332",
-  "https://www.jagonews24.com/religion/islam/1195805"
+  "https://www.jagonews24.com/religion/islam/1195805",
+  "https://www.prothomalo.com/opinion/editorial/oq4lbu7a3q",
+  "https://www.prothomalo.com/chakri/chakri-suggestion/gdhl4nkzw4",
+  "https://www.bbc.com/bengali/articles/cw5yyggj30dvo",
+  "https://www.dhakapost.com/jobs-career/509331",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrMXNYNWh3SUNOWTVTWWdNRlZWVDduek50Vkc5YVFWUFM1eDRDU0VFQjEyY2xDVmV2T0Q5OTBsUHk5dDBHSnJkNFNSTWFJd2J2ZFNpSmQzRG1mSENxTGE2NWVULXlWd0k",
+  "https://bangla.bdnews24.com/samagrabangladesh/pf5crh1idx",
+  "https://www.jagonews24.com/country/news/1195811",
+  "https://www.jagonews24.com/politics/news/1195810",
+  "https://www.prothomalo.com/education/examination/sxdfwzbobc"
  ],
  "posts": [
   {
@@ -11453,14 +11453,34 @@
    "url": "https://www.dhakapost.com/agriculture-and-nature/509333",
    "source": "dhakapost",
    "time": "2026-12-31T03:01:20.641785+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/editorial/oq4lbu7a3q",
+   "source": "prothomalo",
+   "time": "2026-12-31T03:10:53.606476+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/chakri/chakri-suggestion/gdhl4nkzw4",
+   "source": "prothomalo",
+   "time": "2026-12-31T03:11:05.529503+00:00"
+  },
+  {
+   "url": "https://www.bbc.com/bengali/articles/cw5yyggj30dvo",
+   "source": "bbc_bn",
+   "time": "2026-12-31T03:11:15.372981+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/509331",
+   "source": "dhakapost",
+   "time": "2026-12-31T03:11:24.768340+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/samagrabangladesh/pf5crh1idx",
+   "source": "bdnews24",
+   "time": "2026-12-31T03:11:35.565010+00:00"
   }
  ],
  "titles": [
-  "অর্থনৈতিক আধুনিকায়নে বিশ্বের জন্য খালেদা জিয়া দৃষ্টান্ত",
-  "শিক্ষার্থীদের মেধা ও ফলাফলে এগিয়ে যে ১০ দেশ",
-  "‘আমাদের কারো অনুমতির প্রয়োজন নেই’, কিউবায় হামলার পর বার্তা ট্রাম্পের",
-  "চট্টগ্রাম কাস্টম হাউসে ১৩ থেকে ২০ গ্রেডে চাকরি, পদ ১৩১",
-  "বছরের শেষ রাত সুরে মাতাবেন প্রীতম-রাফা",
   "রহনপুর এক্সপ্রেস",
   "পত্রিকা (৩০শে ডিসেম্বর): 'শেখ হাসিনার দেশে ফেরার ঘোষণায় ঝরল ৪২ প্রাণ'",
   "পাকিস্তানে জঙ্গি হামলায় নিরাপত্তা বাহিনীর ৫ সদস্য নিহত",
@@ -11755,7 +11775,12 @@
   "সবুজ পোশাকের গ্ল্যামারাস লুকে শ্রীমা",
   "বছরের শেষে স্থিতিশীল রয়েছে কম্পিউটার পণ্যের দাম",
   "মার্জার",
-  "প্রাণীদের আনন্দ প্রকাশের নানা ‘ভাষা’, গবেষণায় কী কী জানা গেল"
+  "প্রাণীদের আনন্দ প্রকাশের নানা ‘ভাষা’, গবেষণায় কী কী জানা গেল",
+  "শিক্ষক বারিক মৃধার প্রতি সাধুবাদ",
+  "পিএসসির নন-ক্যাডারে ৯৮৮ পদে নিয়োগ, আবেদন করবেন যেভাবে",
+  "পত্রিকার খবর (৩১শে ডিসেম্বর): 'সহিংসতায় যুক্তদের শিগগির গ্রেপ্তার, সীমান্তেও নজরদারি'",
+  "নিয়োগ দেবে আড়ং, আবেদন করা যাবে ৯ জানুয়ারি পর্যন্ত",
+  "‘অ্যান্টি-ফারাক্কা বাঁধ’ দিলে কলকাতা ১২ ফুট পানির নিচে চলে যাবে: ভূমিমন্ত্রী"
  ],
  "seeded": [
   "banglanews24",
