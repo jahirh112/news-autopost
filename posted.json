@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73791",
   "https://www.mzamin.com/article/73827",
   "https://www.mzamin.com/article/73788",
   "https://www.mzamin.com/article/73590",
@@ -4999,13 +4998,10 @@
   "https://dailysangram.com/economy/power-energy/HMKuhhIlzwmtjhX4/",
   "https://dailysangram.com/economy/agriculture/SRiUnj9iUBnmN0mc/",
   "https://www.mzamin.com/article/75764",
-  "https://www.mzamin.com/article/75763"
+  "https://www.mzamin.com/article/75763",
+  "https://www.prothomalo.com/bangladesh/wiatgl1o9n"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73155",
-   "time": "2026-12-24T09:10:42.860092+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/crime/IHroiG4KEdNAWwQp/",
    "time": "2026-12-24T09:30:57.479760+00:00"
@@ -11884,10 +11880,14 @@
    "url": "https://www.prothomalo.com/bangladesh/district/98eihej9p3",
    "source": "prothomalo",
    "time": "2026-12-31T08:50:48.085279+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/wiatgl1o9n",
+   "source": "prothomalo",
+   "time": "2026-12-31T09:20:42.298560+00:00"
   }
  ],
  "titles": [
-  "পটুয়াখালীতে পূর্ববিরোধের জেরে হামলায় একজন নিহত",
   "২৪৯ কোটি টাকায় চিনি, তেল ও ডাল কিনবে সরকার",
   "কালীগঙ্গা ও মেঘনায় দ্বিতীয় সেতু নির্মাণে নীতিগত অনুমোদন",
   "সরকারি বাসভবন ছাড়তে রাজি নন নেতানিয়াহু, হোটেলে থাকতে হচ্ছে ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকটকে",
@@ -12186,7 +12186,8 @@
   "ঢাকা-বরিশাল মহাসড়কে যান চলাচল স্বাভাবিক, ফিরেছে স্বস্তি",
   "কাউ ওকরার ফুল ও ফল",
   "তুরস্কে রাস্তা থেকে পিছলে খাদে পর্যটকবাহী বাস, নিহত ২৩",
-  "পাঁচ দিন পর গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু"
+  "পাঁচ দিন পর গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু",
+  "জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে তালা-ভাঙচুরের ঘটনায় তদন্ত কমিটি, শাস্তি দাবি বিভাগের শিক্ষকদের"
  ],
  "seeded": [
   "banglanews24",
