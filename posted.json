@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/9RFqPN2JtCfhd22t/",
-  "https://dailysangram.com/bangladesh/politics/zUIg0HPpxn8pvPXE/",
-  "https://dailysangram.com/bangladesh/politics/lzZxFeF0FmDjFgOz/",
-  "https://dailysangram.com/bangladesh/national/GbEXxqwbmHFtb0rC/",
   "https://www.mzamin.com/article/73021",
   "https://www.mzamin.com/article/73020",
   "https://dailysangram.com/bangladesh/country-news/aRDBjdDCSfh2Vmyo/",
@@ -4999,7 +4995,11 @@
   "https://www.jagonews24.com/national/news/1195817",
   "https://www.mzamin.com/article/75732",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uOFllbjB5d0JuY096RExOajBEZGN5Zklib0NDQXBvb1N4X1RJU1NYVWpLQ0pQeFFVZVZ6ZkJwTUtZM01wOVdrdUZ6dEdNTXF2Z2ZST3dnTU1MdXJLY0dudUpfOG1kak5XQUtEcmstMUVwTENsZkw2aUdJVQ",
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE13eXZwQXA0M1U3REoyR3p1ZTdCS29XUVZ2b0pkVDFRU2dDMk95c09LbVcwZlNtMFV4ajZwVVEycVVMbEt0eTlSc0xQbGw4UEJRMDE2MndDbXNsa2FhYXhZQXFsN3hWT1lSc3ROS096S1QyR1U"
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE13eXZwQXA0M1U3REoyR3p1ZTdCS29XUVZ2b0pkVDFRU2dDMk95c09LbVcwZlNtMFV4ajZwVVEycVVMbEt0eTlSc0xQbGw4UEJRMDE2MndDbXNsa2FhYXhZQXFsN3hWT1lSc3ROS096S1QyR1U",
+  "https://www.prothomalo.com/world/africa/9g5u7jp002",
+  "https://www.dhakapost.com/jobs-career/509339",
+  "https://www.jagonews24.com/economy/news/1195819",
+  "https://dailysangram.com/bangladesh/politics/bCAJ6dK7yp4YZJNy/"
  ],
  "posts": [
   {
@@ -11530,11 +11530,19 @@
    "url": "https://bangla.bdnews24.com/world/bwapw583kl",
    "source": "bdnews24",
    "time": "2026-12-31T03:41:36.800653+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/africa/9g5u7jp002",
+   "source": "prothomalo",
+   "time": "2026-12-31T04:01:01.860099+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/509339",
+   "source": "dhakapost",
+   "time": "2026-12-31T04:01:11.274021+00:00"
   }
  ],
  "titles": [
-  "২৩৩ ছক্কা, ২৮১৪ রান এবং ১৮৮.১০ স্ট্রাইক রেট: সূর্যবংশীই এই বছরের সবচেয়ে বড় বিজ্ঞাপন",
-  "শেয়ারবাজারের দক্ষতা উন্নয়নে ২ লাখ ডলার অনুদান আইএফসির",
   "জম্মু-কাশ্মিরে তুষারধসে ২৪ জনের মৃত্যু",
   "পরিবারের সদস্যদের নিয়ে বাবা-মায়ের কবর জিয়ারত করলেন প্রধানমন্ত্রী",
   "ভ্যাট চালান ছাড়াই বিক্রি, আপন কফি হাউসের ২ শাখায় অভিযান",
@@ -11832,7 +11840,9 @@
   "কেইন এখন ‘স্যার উইলিয়ামসন’, ইমেইল পেয়ে ভেবেছিলেন ‘স্প্যাম’",
   "বছর শেষ হলো, শেষ হলো না হাম, খবরের পেছনের খবর",
   "কারও উৎসব, কারও শেষ রাত: নিষেধাজ্ঞার আড়ালে আতশবাজির গোপন বাজার",
-  "যুক্তরাষ্ট্রের অ্যারিজোনায় বিমানবন্দরে দুটি এফ-১৬ যুদ্ধবিমানের সংঘর্ষ"
+  "যুক্তরাষ্ট্রের অ্যারিজোনায় বিমানবন্দরে দুটি এফ-১৬ যুদ্ধবিমানের সংঘর্ষ",
+  "ইথিওপিয়া থেকে সুদানে হোটেলকক্ষে ড্রোন হামলা, আল–জাজিরার ক্যামেরাম্যান নিহত",
+  "মিউচুয়াল ট্রাস্ট ব্যাংকে চাকরি, আবেদন শেষ ৫ জানুয়ারি"
  ],
  "seeded": [
   "banglanews24",
