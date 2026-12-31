@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/country/news/1194933",
-  "https://www.prothomalo.com/entertainment/qqg46bq4ro",
-  "https://www.bbc.com/bengali/articles/cmvgg6z4wq15o",
-  "https://www.jagonews24.com/country/news/1194932",
   "https://www.prothomalo.com/bangladesh/district/zz50u1rrfs",
   "https://www.bbc.com/bengali/articles/cm9883l9203ko",
   "https://www.jagonews24.com/politics/news/1194931",
@@ -4999,7 +4995,11 @@
   "https://www.jagonews24.com/entertainment/bollywood/1196138",
   "https://www.jagonews24.com/international/news/1196137",
   "https://www.dhakapost.com/economy/509540",
-  "https://www.jagonews24.com/international/news/1196136"
+  "https://www.jagonews24.com/international/news/1196136",
+  "https://www.prothomalo.com/bangladesh/district/p75vhuzv3m",
+  "https://www.dhakapost.com/lifestyle/509543",
+  "https://www.prothomalo.com/business/world-business/r29t1u4qmi",
+  "https://www.jagonews24.com/campus/news/1196140"
  ],
  "posts": [
   {
@@ -11997,12 +11997,24 @@
    "url": "https://www.dhakapost.com/lifestyle/509539",
    "source": "dhakapost",
    "time": "2026-12-31T16:12:01.804434+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/p75vhuzv3m",
+   "source": "prothomalo",
+   "time": "2026-12-31T16:17:41.601569+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/lifestyle/509543",
+   "source": "dhakapost",
+   "time": "2026-12-31T16:17:51.434208+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/world-business/r29t1u4qmi",
+   "source": "prothomalo",
+   "time": "2026-12-31T16:18:01.131084+00:00"
   }
  ],
  "titles": [
-  "‘মাশরাফির বিরুদ্ধে নির্বাচন করবি’ বলেই এমপি বাচ্চুকে প্রচণ্ড মারধর, মুখে পিস্তল ঠেকিয়ে হুমকি",
-  "‘কোনো দেশের ভূখণ্ড অন্য রাষ্ট্রকে অস্থিতিশীল করতে ব্যবহার করা উচিত নয়’",
-  "আদালতের নির্দেশ ছাড়া নাগরিকের মোবাইল ফোন পরীক্ষা করা আইনের পরিপন্থি",
   "বন্ধুসভার অনুমোদিত কার্যনির্বাহী কমিটি ২০২৭",
   "ক্রীড়াঙ্গনে খালেদা জিয়াকে স্মরণ",
   "ভারত প্রমাণ করেছে স্বৈরাচার হাসিনা বাংলাদেশে তাদের মুখ্যমন্ত্রী ছিল: প্রতিমন্ত্রী শাহে আলম",
@@ -12299,7 +12311,10 @@
   "একটি মৃত্যুর দাম কত? | ২০২৬-এর নির্মম খতিয়ান",
   "আর্সেনালের সঙ্গে দীর্ঘমেয়াদি চুক্তি ম্যাক্স ডাউম্যানের",
   "উল্টো স্রোতে উরুগুয়ে, দিচ্ছে অভিবাসীদের স্থায়ী বসবাসের সুযোগ",
-  "শুয়ে পড়লে কাশি বাড়ে কেন?"
+  "শুয়ে পড়লে কাশি বাড়ে কেন?",
+  "স্ত্রী–ছেলের মৃত্যু নিয়ে একেকবার একেক তথ্য, শেষে বেরিয়ে এল তিনিই খুনি",
+  "নতুন বছরে যে বিষয়গুলোতে লক্ষ্য রাখবেন",
+  "এআইয়ে সতর্ক, শেয়ারবাজার ও সোনায় আগ্রহী বিশ্বের ধনীরা"
  ],
  "seeded": [
   "banglanews24",
