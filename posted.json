@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72916",
-  "https://www.mzamin.com/article/72904",
-  "https://www.mzamin.com/article/72902",
-  "https://www.mzamin.com/article/72901",
   "https://www.mzamin.com/article/72861",
   "https://www.mzamin.com/article/72859",
   "https://www.mzamin.com/article/72857",
@@ -4999,17 +4995,13 @@
   "https://www.kishoralo.com/feature/evuk7ilgmd",
   "https://www.bigganchinta.com/biology/4n9252alc5",
   "https://www.prothomalo.com/video/international/mfgy02yhb1",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5eGpuTEkybWllbXB5R0p0X3AyY2otZDF4UFVTbmg0WjU4N0E3ZFZlQW1CYjR1enJRc3RKNlktODl3b0xfU3B2RldHOUh0UDVNZ3FUYm0xZUpuby1WSy1ySDZpUlM0S19pT0RoNEFR"
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5eGpuTEkybWllbXB5R0p0X3AyY2otZDF4UFVTbmg0WjU4N0E3ZFZlQW1CYjR1enJRc3RKNlktODl3b0xfU3B2RldHOUh0UDVNZ3FUYm0xZUpuby1WSy1ySDZpUlM0S19pT0RoNEFR",
+  "https://www.prothomalo.com/world/middle-east/l2hcluwpba",
+  "https://www.dhakapost.com/jobs-career/509314",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WaDBYYzdYQWJSYmJwampuWUl5c0pDNUhrdDlOUEhIOWVsYy1IZW9WMjFBN01CaXR6cUJaQXZhdUhTMUJtOEg4R2tROHRWZWxGeXVPa3pTelVILVU",
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSckk5ek9Vcm1qZkstZzVxbkE2ZHM2MnBHYnlqUG9DSlltRm85UUYyNzFfQjA3ZEtJQWQ4R3M4N1ZET0JoM01nOTNJWVpBYldWLVlMZEpGTmNWZGhvQ3R3bTRTbzhDNGhUVlloTE1pRkozdnc"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/6z2g2efzi64SPpYP/",
-   "time": "2026-12-24T01:20:46.508664+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/national/gU0AVZfLXYsv9j6n/",
-   "time": "2026-12-24T01:30:50.071404+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/banking-insurance/96CtCcTUbo9SW15y/",
    "time": "2026-12-24T01:40:39.587706+00:00"
@@ -11318,11 +11310,19 @@
    "url": "https://www.bigganchinta.com/biology/4n9252alc5",
    "source": "prothomalo",
    "time": "2026-12-31T01:20:09.615898+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/middle-east/l2hcluwpba",
+   "source": "prothomalo",
+   "time": "2026-12-31T01:30:53.997251+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/jobs-career/509314",
+   "source": "dhakapost",
+   "time": "2026-12-31T01:31:03.440953+00:00"
   }
  ],
  "titles": [
-  "এক বছরে গবেষণাপত্রে ভুয়া সূত্র ছিল ১ লাখ ২৮ হাজারের বেশি",
-  "ছবিতে বেগম খালেদা জিয়া",
   "টিভি ও অনলাইনে আজকের খেলা",
   "ডিজিটাল মার্কেটিং বিভাগে নিয়োগ দেবে আকিজ ফুড",
   "ময়মনসিংহে ট্রাক-মোটরসাইকেল সংঘর্ষে যুবক নিহত",
@@ -11620,7 +11620,9 @@
   "বছর শেষে যত দুঃখ",
   "নিজেকে যিশুখ্রিষ্টের মতো উপস্থাপনসহ বছরজুড়ে ট্রাম্পের যত অদ্ভুত",
   "ইতিহাসের সবচেয়ে আলোচিত ৪ গুপ্তধন, যার খোঁজ আজও অজানা",
-  "কাঠবিড়ালি কি সত্যিই বাদাম লুকিয়ে রেখে ভুলে যায়"
+  "কাঠবিড়ালি কি সত্যিই বাদাম লুকিয়ে রেখে ভুলে যায়",
+  "রিয়াদের বাণিজ্যিক ভবন খালি করার নির্দেশ হুতিদের, লক্ষ্যবস্তু করার হুমকি",
+  "নগদে জব সার্কুলার, সাপ্তাহিক ২দিন ছুটিসহ রয়েছে অন্যান্য সুবিধা"
  ],
  "seeded": [
   "banglanews24",
