@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72959",
-  "https://dailysangram.com/bangladesh/national/A0Ech723g91V/",
-  "https://dailysangram.com/economy/industry-commerce/mgzPXaILLOhZ/",
-  "https://dailysangram.com/international/zLaPf19gqm8f/",
-  "https://dailysangram.com/bangladesh/country-news/CTv3n5HXRwuI/",
   "https://www.mzamin.com/article/72961",
   "https://dailysangram.com/bangladesh/country-news/Wef9uPNNyuD2/",
   "https://www.mzamin.com/article/72960",
@@ -4999,13 +4994,14 @@
   "https://www.dhakapost.com/national/509324",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43V09aSUQ4Q3hsaHRvVHVOQUhOV0Rsemk2M3FNc0JiNGtFQXI5Y3FiLWZaWjhRbEJoN3dOWnMxa0dJZ3FjYjRfbU14MVo1TmlON1NJ",
   "https://www.jagonews24.com/international/news/1195794",
-  "https://www.jagonews24.com/politics/news/1195793"
+  "https://www.jagonews24.com/politics/news/1195793",
+  "https://www.prothomalo.com/bangladesh/orp6iuxntt",
+  "https://www.prothomalo.com/bangladesh/am1b4lz1bw",
+  "https://www.prothomalo.com/world/middle-east/xr6zjt87v9",
+  "https://www.jagonews24.com/sports/cricket/1195800",
+  "https://www.jagonews24.com/country/news/1195799"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/l3ippnwcBUkvSBfx/",
-   "time": "2026-12-24T02:31:06.294003+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73112",
    "time": "2026-12-24T03:00:46.540400+00:00"
@@ -11390,12 +11386,24 @@
    "url": "https://www.dhakapost.com/national/509324",
    "source": "dhakapost",
    "time": "2026-12-31T02:22:04.208087+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/orp6iuxntt",
+   "source": "prothomalo",
+   "time": "2026-12-31T02:31:00.448245+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/am1b4lz1bw",
+   "source": "prothomalo",
+   "time": "2026-12-31T02:31:09.910363+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/middle-east/xr6zjt87v9",
+   "source": "prothomalo",
+   "time": "2026-12-31T02:31:20.441305+00:00"
   }
  ],
  "titles": [
-  "চীন-যুক্তরাষ্ট্র বাণিজ্যযুদ্ধ, ২০২৬ সালে শেষ পর্যন্ত জয়ী কে?",
-  "সাঙ্গু নদের মাছেই চলে তাদের সংসার",
-  "পাকিস্তান কেন আল-জাজিরার সম্প্রচার নিষিদ্ধ করল",
   "আইন প্রয়োগের নামে অর্থ আদায় বন্ধ করুন",
   "সমুদ্রে বেড়াতে গিয়ে নিখোঁজ ব্রাজিলিয়ান ফুটবলার",
   "খলিফা হারুন অর-রশিদকে কী উপদেশ দিয়েছিলেন শাকিক আল-বলখি?",
@@ -11692,7 +11700,10 @@
   "ইসরায়েলে বাড়ছে অভ্যন্তরীণ সংঘাত, গৃহযুদ্ধের আশঙ্কা",
   "দুই গোলে পিছিয়ে পড়ার পর ভিলাকে উড়িয়ে দিলো লিভারপুল",
   "হাসিনা ইস্যুতে ভারতের কৌশলগত ভুল: কী ঘটেছে, এরপর কী",
-  "খালেদা জিয়ার আপসহীন নেতৃত্ব জাতির কাছে স্মরণীয় হয়ে থাকবে : ধর্মমন্ত্রী"
+  "খালেদা জিয়ার আপসহীন নেতৃত্ব জাতির কাছে স্মরণীয় হয়ে থাকবে : ধর্মমন্ত্রী",
+  "আশায় শুরু বছর, অস্থিরতায় শেষ",
+  "সকালেই পড়ুন আলোচিত ৫ খবর",
+  "‘মোজাইক ডিফেন্স’ ও ‘ডেড হ্যান্ড’—ইরানের যে দুই কৌশলেই আটকে গেল যুক্তরাষ্ট্র"
  ],
  "seeded": [
   "banglanews24",
