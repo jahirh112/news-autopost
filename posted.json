@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72978",
-  "https://dailysangram.com/bangladesh/education-campus/IVGZ67lm2oCV/",
-  "https://www.mzamin.com/article/72979",
-  "https://www.mzamin.com/article/72980",
-  "https://www.mzamin.com/article/72981",
-  "https://www.mzamin.com/article/72982",
   "https://www.mzamin.com/article/72984",
   "https://www.mzamin.com/article/72983",
   "https://www.mzamin.com/article/72985",
@@ -4999,17 +4993,15 @@
   "https://www.jagonews24.com/sports/football/1195803",
   "https://www.prothomalo.com/onnoalo/poem/wd3trl6qz0",
   "https://www.jagonews24.com/probash/news/1195796",
-  "https://www.jagonews24.com/sports/news/1195795"
+  "https://www.jagonews24.com/sports/news/1195795",
+  "https://www.prothomalo.com/onnoalo/poem/a1ku327i4g",
+  "https://www.dhakapost.com/agriculture-and-nature/509333",
+  "https://www.jagonews24.com/country/news/1195809",
+  "https://www.jagonews24.com/jago-jobs/news/1195808",
+  "https://www.dhakapost.com/sports/509332",
+  "https://www.jagonews24.com/religion/islam/1195805"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73112",
-   "time": "2026-12-24T03:00:46.540400+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73113",
-   "time": "2026-12-24T03:00:55.557450+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73114",
    "time": "2026-12-24T03:30:50.900039+00:00"
@@ -11451,11 +11443,19 @@
    "url": "https://www.prothomalo.com/technology/nigalt34u6",
    "source": "prothomalo",
    "time": "2026-12-31T02:51:24.622008+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/poem/a1ku327i4g",
+   "source": "prothomalo",
+   "time": "2026-12-31T03:01:06.543128+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/agriculture-and-nature/509333",
+   "source": "dhakapost",
+   "time": "2026-12-31T03:01:20.641785+00:00"
   }
  ],
  "titles": [
-  "২০২৬ সালে পোষা প্রাণীর পেছনে সারা বিশ্বে ব্যয় ২২৫ বিলিয়ন ডলার",
-  "১১৪৯ কোটি টাকা উপবৃত্তি ও টিউশন ফি পাবে শিক্ষার্থীরা, উদ্বোধন আজ",
   "অর্থনৈতিক আধুনিকায়নে বিশ্বের জন্য খালেদা জিয়া দৃষ্টান্ত",
   "শিক্ষার্থীদের মেধা ও ফলাফলে এগিয়ে যে ১০ দেশ",
   "‘আমাদের কারো অনুমতির প্রয়োজন নেই’, কিউবায় হামলার পর বার্তা ট্রাম্পের",
@@ -11753,7 +11753,9 @@
   "সৌদির ২ বন্দর, বিমানবন্দর ও বিদ্যুৎকেন্দ্রে হামলার দাবি হুথিদের",
   "নামাজের সময়সূচি - ৩১ ডিসেম্বর ২০২৬",
   "সবুজ পোশাকের গ্ল্যামারাস লুকে শ্রীমা",
-  "বছরের শেষে স্থিতিশীল রয়েছে কম্পিউটার পণ্যের দাম"
+  "বছরের শেষে স্থিতিশীল রয়েছে কম্পিউটার পণ্যের দাম",
+  "মার্জার",
+  "প্রাণীদের আনন্দ প্রকাশের নানা ‘ভাষা’, গবেষণায় কী কী জানা গেল"
  ],
  "seeded": [
   "banglanews24",
