@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74301",
-  "https://dailysangram.com/bangladesh/politics/AQKZ9kikLOkErkx9/",
-  "https://dailysangram.com/bangladesh/education-campus/GEywh55ndyAeLg6i/",
-  "https://dailysangram.com/bangladesh/crime/vxyG0oHWlf6oqj2T/",
-  "https://dailysangram.com/bangladesh/politics/J6WoDU5xuLzsGvLW/",
-  "https://dailysangram.com/bangladesh/politics/SjUs1VCZKbQ22lJ3/",
-  "https://dailysangram.com/bangladesh/crime/oroX3mk9O7JV7cZt/",
-  "https://dailysangram.com/bangladesh/country-news/DeEzFh63F24hhaqO/",
   "https://dailysangram.com/bangladesh/national/GMGVYtxADduZELYZ/",
   "https://www.mzamin.com/article/74302",
   "https://dailysangram.com/bangladesh/accidents/dMZWgPyTFvNruM6K/",
@@ -4999,13 +4991,17 @@
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fc1lEclg2N1oybWZ1WmtWWW5BMzV4UXJtQUUzd2RhZVp3WDF4cnlJUktwMlNla3MtRmdfQ2xpemtDRTZuLW5WdnBaM3pSQU82Mlg2SVlHdVpFUS1BZmVwd195NHRlWno1QmVPUFFjYndIdG9G",
   "https://www.jagonews24.com/national/news/1196067",
   "https://www.dhakapost.com/country/509487",
-  "https://dailysangram.com/bangladesh/politics/1vtCjHUpcw1Jcv2D/"
+  "https://dailysangram.com/bangladesh/politics/1vtCjHUpcw1Jcv2D/",
+  "https://www.kishoralo.com/feature/ogkxh9x1oa",
+  "https://www.dhakapost.com/national/509491",
+  "https://www.dhakapost.com/country/509490",
+  "https://dailysangram.com/bangladesh/politics/KKzpfW9IqA2UCfk6/",
+  "https://www.jagonews24.com/economy/news/1196073",
+  "https://www.mzamin.com/article/75790",
+  "https://www.jagonews24.com/national/news/1196072",
+  "https://dailysangram.com/bangladesh/politics/l9ATDuGS0EI1ewfD/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/C8WvudvWrXBxBDMS/",
-   "time": "2026-12-24T13:10:43.438699+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73173",
    "time": "2026-12-24T13:30:50.082088+00:00"
@@ -11945,12 +11941,24 @@
    "url": "https://dailysangram.com/bangladesh/national/A3cgmpIxGTF4Xdqi/",
    "source": "dailysangram",
    "time": "2026-12-31T13:01:03.301304+00:00"
+  },
+  {
+   "url": "https://www.kishoralo.com/feature/ogkxh9x1oa",
+   "source": "prothomalo",
+   "time": "2026-12-31T13:10:45.495257+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509491",
+   "source": "dhakapost",
+   "time": "2026-12-31T13:10:54.800047+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509490",
+   "source": "dhakapost",
+   "time": "2026-12-31T13:11:04.384534+00:00"
   }
  ],
  "titles": [
-  "খালেদা জিয়া পোশাকশিল্পের সত্যিকারের বন্ধু ছিলেন : বিজিএমইএ",
-  "কিউবায় হামলার জেরে ট্রাম্পকে তারকাদের তোপ, গ্রেপ্তারের আহ্বান",
-  "ডানপন্থীরা আসছে, ইউরোপে কি বামদের দিন ফুরিয়ে গেল",
   "জুলাই হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ইসলাম কারাগারে",
   "বেগম খালেদা জিয়ার মৃত্যুবার্ষিকীতে ডুয়েটে আলোচনা ও দোয়া",
   "স্ত্রী-সন্তান রেখে চাচি শাশুড়িকে বিয়ে, যৌতুক মামলায় গ্রেপ্তার ব্যবসায়ী",
@@ -12247,7 +12255,10 @@
   "মালয়েশিয়ায় খালেদা জিয়ার মৃত্যুবার্ষিকীতে এতিম শিশুদের সহায়তা প্রদান",
   "২০২৭ সালের পরিকল্পনা করবেন যেভাবে, রইল ৯ পরামর্শ",
   "বছরের শেষ প্রান্তে দাঁড়িয়ে মুমিনের ৭ করণীয়",
-  "প্ল্যাটফর্ম অব মেডিকেল অ্যান্ড ডেন্টাল সোসাইটির নতুন সভাপতি স্বর্ণা, সম্পাদক ইরফানুর"
+  "প্ল্যাটফর্ম অব মেডিকেল অ্যান্ড ডেন্টাল সোসাইটির নতুন সভাপতি স্বর্ণা, সম্পাদক ইরফানুর",
+  "পৃথিবীর সব মানুষ একসঙ্গে লাফ দিলে কী হবে",
+  "নববর্ষে জাতীয় ঐক্য ও অর্থনৈতিক সমৃদ্ধি অর্জনে রাষ্ট্রপতির আহ্বান",
+  "দলমত নির্বিশেষে আমাদের লড়াই আধিপত্যবাদের বিরুদ্ধে : নাসীরুদ্দীন পাটওয়ারী"
  ],
  "seeded": [
   "banglanews24",
