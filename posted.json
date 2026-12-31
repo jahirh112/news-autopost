@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/crime/0F2tGk9Y1GBtmGVk/",
-  "https://dailysangram.com/bangladesh/country-news/yXMyMlafVdQUF3oK/",
-  "https://dailysangram.com/bangladesh/country-news/f3TGp8mD605Qloyn/",
   "https://dailysangram.com/bangladesh/immigrants/ZAV3DJxxcmGyq0dU/",
   "https://www.mzamin.com/article/74304",
   "https://dailysangram.com/bangladesh/education-campus/HcKM0pbF6HyGRIwR/",
@@ -4999,13 +4996,12 @@
   "https://www.dhakapost.com/campus/509494",
   "https://dailysangram.com/bangladesh/politics/vErBEMeoV07xDITn/",
   "https://www.jagonews24.com/national/news/1196079",
-  "https://dailysangram.com/bangladesh/politics/kGFakM8egGDRjE5S/"
+  "https://dailysangram.com/bangladesh/politics/kGFakM8egGDRjE5S/",
+  "https://www.prothomalo.com/video/bangladesh/xy5fzttodh",
+  "https://www.dhakapost.com/international/509497",
+  "https://www.jagonews24.com/national/news/1196083"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73173",
-   "time": "2026-12-24T13:30:50.082088+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73174",
    "time": "2026-12-24T13:41:31.882654+00:00"
@@ -11961,11 +11957,19 @@
    "url": "https://www.dhakapost.com/campus/509494",
    "source": "dhakapost",
    "time": "2026-12-31T13:20:50.362008+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/xy5fzttodh",
+   "source": "prothomalo",
+   "time": "2026-12-31T13:30:50.589275+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509497",
+   "source": "dhakapost",
+   "time": "2026-12-31T13:30:59.708123+00:00"
   }
  ],
  "titles": [
-  "বেগম খালেদা জিয়ার মৃত্যুবার্ষিকীতে ডুয়েটে আলোচনা ও দোয়া",
-  "স্ত্রী-সন্তান রেখে চাচি শাশুড়িকে বিয়ে, যৌতুক মামলায় গ্রেপ্তার ব্যবসায়ী",
   "একের পর এক ছুরিকাঘাতে ক্ষতবিক্ষত করা হয় জর্জ হ্যারিসনকে",
   "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে ঢাবিতে মোনাজাত ও মিলাদ",
   "মালদ্বীপের প্রেসিডেন্টের সহযোগীকে ভারতে ঢুকতে বাধা, আবার কি সম্পর্কের অবনতি হচ্ছে",
@@ -12263,7 +12267,9 @@
   "পৃথিবীর সব মানুষ একসঙ্গে লাফ দিলে কী হবে",
   "নববর্ষে জাতীয় ঐক্য ও অর্থনৈতিক সমৃদ্ধি অর্জনে রাষ্ট্রপতির আহ্বান",
   "দলমত নির্বিশেষে আমাদের লড়াই আধিপত্যবাদের বিরুদ্ধে : নাসীরুদ্দীন পাটওয়ারী",
-  "শুক্রবার জবির ‘এ’ ইউনিটের ভর্তি পরীক্ষা, আসনপ্রতি লড়াই ৭৩ জন"
+  "শুক্রবার জবির ‘এ’ ইউনিটের ভর্তি পরীক্ষা, আসনপ্রতি লড়াই ৭৩ জন",
+  "শীতেও সবজির দাম চড়া, নতুন বছরে স্বস্তি চান ক্রেতারা",
+  "২০২৭ সালে উড্ডয়ন করে ২০২৬ সালে অবতরণ করছে ৩৭টি ফ্লাইট"
  ],
  "seeded": [
   "banglanews24",
