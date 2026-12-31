@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/national/GMGVYtxADduZELYZ/",
-  "https://www.mzamin.com/article/74302",
-  "https://dailysangram.com/bangladesh/accidents/dMZWgPyTFvNruM6K/",
-  "https://www.mzamin.com/article/74303",
   "https://dailysangram.com/bangladesh/crime/0F2tGk9Y1GBtmGVk/",
   "https://dailysangram.com/bangladesh/country-news/yXMyMlafVdQUF3oK/",
   "https://dailysangram.com/bangladesh/country-news/f3TGp8mD605Qloyn/",
@@ -4999,7 +4995,11 @@
   "https://www.jagonews24.com/economy/news/1196073",
   "https://www.mzamin.com/article/75790",
   "https://www.jagonews24.com/national/news/1196072",
-  "https://dailysangram.com/bangladesh/politics/l9ATDuGS0EI1ewfD/"
+  "https://dailysangram.com/bangladesh/politics/l9ATDuGS0EI1ewfD/",
+  "https://www.dhakapost.com/campus/509494",
+  "https://dailysangram.com/bangladesh/politics/vErBEMeoV07xDITn/",
+  "https://www.jagonews24.com/national/news/1196079",
+  "https://dailysangram.com/bangladesh/politics/kGFakM8egGDRjE5S/"
  ],
  "posts": [
   {
@@ -11956,10 +11956,14 @@
    "url": "https://www.dhakapost.com/country/509490",
    "source": "dhakapost",
    "time": "2026-12-31T13:11:04.384534+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/509494",
+   "source": "dhakapost",
+   "time": "2026-12-31T13:20:50.362008+00:00"
   }
  ],
  "titles": [
-  "জুলাই হত্যা মামলায় সময় টিভির সাবেক চেয়ারম্যান মোরশেদুল ইসলাম কারাগারে",
   "বেগম খালেদা জিয়ার মৃত্যুবার্ষিকীতে ডুয়েটে আলোচনা ও দোয়া",
   "স্ত্রী-সন্তান রেখে চাচি শাশুড়িকে বিয়ে, যৌতুক মামলায় গ্রেপ্তার ব্যবসায়ী",
   "একের পর এক ছুরিকাঘাতে ক্ষতবিক্ষত করা হয় জর্জ হ্যারিসনকে",
@@ -12258,7 +12262,8 @@
   "প্ল্যাটফর্ম অব মেডিকেল অ্যান্ড ডেন্টাল সোসাইটির নতুন সভাপতি স্বর্ণা, সম্পাদক ইরফানুর",
   "পৃথিবীর সব মানুষ একসঙ্গে লাফ দিলে কী হবে",
   "নববর্ষে জাতীয় ঐক্য ও অর্থনৈতিক সমৃদ্ধি অর্জনে রাষ্ট্রপতির আহ্বান",
-  "দলমত নির্বিশেষে আমাদের লড়াই আধিপত্যবাদের বিরুদ্ধে : নাসীরুদ্দীন পাটওয়ারী"
+  "দলমত নির্বিশেষে আমাদের লড়াই আধিপত্যবাদের বিরুদ্ধে : নাসীরুদ্দীন পাটওয়ারী",
+  "শুক্রবার জবির ‘এ’ ইউনিটের ভর্তি পরীক্ষা, আসনপ্রতি লড়াই ৭৩ জন"
  ],
  "seeded": [
   "banglanews24",
