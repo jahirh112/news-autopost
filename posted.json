@@ -1,13 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/72987",
-  "https://www.mzamin.com/article/72989",
-  "https://www.mzamin.com/article/72988",
-  "https://www.mzamin.com/article/72990",
-  "https://www.mzamin.com/article/72991",
-  "https://dailysangram.com/economy/international-business/DpQJJMTvmkituiz0/",
-  "https://dailysangram.com/bangladesh/country-news/KGczScygRzZbr5CC/",
-  "https://www.mzamin.com/article/72992",
   "https://dailysangram.com/bangladesh/country-news/PbGURyCYKPA3qnnT/",
   "https://www.mzamin.com/article/72993",
   "https://dailysangram.com/bangladesh/crime/10u0A3Vs9u2NzR2m/",
@@ -4999,7 +4991,15 @@
   "https://bangla.bdnews24.com/samagrabangladesh/pf5crh1idx",
   "https://www.jagonews24.com/country/news/1195811",
   "https://www.jagonews24.com/politics/news/1195810",
-  "https://www.prothomalo.com/education/examination/sxdfwzbobc"
+  "https://www.prothomalo.com/education/examination/sxdfwzbobc",
+  "https://www.prothomalo.com/opinion/editorial/k3m0k2v5vz",
+  "https://www.dhakapost.com/law-courts/509334",
+  "https://www.prothomalo.com/bangladesh/district/bb7jo1uxmd",
+  "https://www.prothomalo.com/sports/football/xqi3hocvf4",
+  "https://www.mzamin.com/article/75739",
+  "https://www.jagonews24.com/country/news/1195812",
+  "https://www.mzamin.com/article/75734",
+  "https://www.mzamin.com/article/75726"
  ],
  "posts": [
   {
@@ -11478,13 +11478,29 @@
    "url": "https://bangla.bdnews24.com/samagrabangladesh/pf5crh1idx",
    "source": "bdnews24",
    "time": "2026-12-31T03:11:35.565010+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/editorial/k3m0k2v5vz",
+   "source": "prothomalo",
+   "time": "2026-12-31T03:20:46.128527+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/law-courts/509334",
+   "source": "dhakapost",
+   "time": "2026-12-31T03:20:56.108082+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/bb7jo1uxmd",
+   "source": "prothomalo",
+   "time": "2026-12-31T03:21:05.722024+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/football/xqi3hocvf4",
+   "source": "prothomalo",
+   "time": "2026-12-31T03:21:16.296491+00:00"
   }
  ],
  "titles": [
-  "রহনপুর এক্সপ্রেস",
-  "পত্রিকা (৩০শে ডিসেম্বর): 'শেখ হাসিনার দেশে ফেরার ঘোষণায় ঝরল ৪২ প্রাণ'",
-  "পাকিস্তানে জঙ্গি হামলায় নিরাপত্তা বাহিনীর ৫ সদস্য নিহত",
-  "৭৬ থেকে ৭৮, ১২৬ থেকে ১৩৩, নতুন বছরে মেসির হিসাব",
   "‘ঝগড়া কি জানতামই না, চিত্রনাট্য পড়ে ঝগড়া শিখেছি’",
   "বড়দিনের ছুটিতে গুগলের ক্লাউডে হ্যাকার হানা, জেমিনির কোড চুরি",
   "যুদ্ধবিরতির আগমুহূর্তে কিয়েভে রুশ ক্ষেপণাস্ত্র হামলা",
@@ -11780,7 +11796,11 @@
   "পিএসসির নন-ক্যাডারে ৯৮৮ পদে নিয়োগ, আবেদন করবেন যেভাবে",
   "পত্রিকার খবর (৩১শে ডিসেম্বর): 'সহিংসতায় যুক্তদের শিগগির গ্রেপ্তার, সীমান্তেও নজরদারি'",
   "নিয়োগ দেবে আড়ং, আবেদন করা যাবে ৯ জানুয়ারি পর্যন্ত",
-  "‘অ্যান্টি-ফারাক্কা বাঁধ’ দিলে কলকাতা ১২ ফুট পানির নিচে চলে যাবে: ভূমিমন্ত্রী"
+  "‘অ্যান্টি-ফারাক্কা বাঁধ’ দিলে কলকাতা ১২ ফুট পানির নিচে চলে যাবে: ভূমিমন্ত্রী",
+  "ভুক্তভোগীর পাশে রাষ্ট্রকে দাঁড়াতে হবে",
+  "স্কুলে পুনঃভর্তি ফি আদায় করা যাবে না, হাইকোর্টের আদেশ মন্ত্রণালয়ে",
+  "‘সন্ত্রাসীর’ গৃহিণী স্ত্রীর ব্যাংক হিসাবে এক বছরে জমা সোয়া কোটি টাকা",
+  "১৮ মাস বেকার, বাজত না ফোন; পত্রিকার ছোট্ট বিজ্ঞাপন বদলে দিল দে লা ফুয়েন্তের জীবন"
  ],
  "seeded": [
   "banglanews24",
