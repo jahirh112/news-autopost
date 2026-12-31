@@ -1,21 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/73434",
-  "https://www.mzamin.com/article/73433",
-  "https://www.mzamin.com/article/73430",
-  "https://www.mzamin.com/article/73428",
-  "https://www.mzamin.com/article/73427",
-  "https://www.mzamin.com/article/73426",
-  "https://www.mzamin.com/article/73216",
-  "https://www.mzamin.com/article/73485",
-  "https://www.mzamin.com/article/73484",
-  "https://www.mzamin.com/article/73483",
-  "https://www.mzamin.com/article/73481",
-  "https://www.mzamin.com/article/73217",
-  "https://www.mzamin.com/article/73482",
-  "https://www.mzamin.com/article/73487",
-  "https://www.mzamin.com/article/73486",
-  "https://www.mzamin.com/article/73488",
   "https://www.mzamin.com/article/73489",
   "https://dailysangram.com/bangladesh/national/B2466uXZSG5R/",
   "https://www.mzamin.com/article/73490",
@@ -4999,17 +4983,25 @@
   "https://www.jagonews24.com/politics/news/1195898",
   "https://www.dhakapost.com/country/509388",
   "https://www.prothomalo.com/technology/artificial-intelligence/gleyrw2541",
-  "https://www.jagonews24.com/national/news/1195901"
+  "https://www.jagonews24.com/national/news/1195901",
+  "https://www.prothomalo.com/fun/j1rav39m1i",
+  "https://www.dhakapost.com/law-courts/509391",
+  "https://www.prothomalo.com/business/world-business/7vvhi4dyl5",
+  "https://www.dhakapost.com/country/509390",
+  "https://www.dhakapost.com/entertainment/509389",
+  "https://www.jagonews24.com/education/news/1195897",
+  "https://www.jagonews24.com/national/news/1195904",
+  "https://www.jagonews24.com/international/news/1195903",
+  "https://www.mzamin.com/article/75757",
+  "https://www.prothomalo.com/bangladesh/gegvzkezkm",
+  "https://www.jagonews24.com/health/news/1195902",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXE4S2ttXzdhUHpqR19RWmdPZ1N6S213bmdpUHNJM1hqc3JtLUdubkxGY09ObzJuS0dORjI1QUk1NGR1M2h1Si0yNHJRNTcwNkNtUWM0eExSRm1yb1JQZDYtMzVSVkFJWXVwVzQyZkl5LWNlbVR0eGhJaWFpaHI5OHlLUFlzaFBVV0J0Yw",
+  "https://www.jagonews24.com/national/news/1195900",
+  "https://www.dhakapost.com/education/509387",
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hWG5yajZUeUQyTmdNazRIRFp4WHpuU3VnRlQ4RnhoVDJDTDgxT3daeTZNdTFUdmRWTFZKdDg3SGlPY2hEN25rcWhEYVBfcGNwdzNMQVVqZElsdGVM",
+  "https://www.dhakapost.com/campus/509386"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/xLRvUMVkSKVzh4Yj/",
-   "time": "2026-12-24T07:50:59.301493+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73141",
-   "time": "2026-12-24T07:51:09.345046+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/jobs/XqMwNpIlhNOCfsRp/",
    "time": "2026-12-24T08:00:56.750905+00:00"
@@ -11855,15 +11847,39 @@
    "url": "https://www.prothomalo.com/technology/artificial-intelligence/gleyrw2541",
    "source": "prothomalo",
    "time": "2026-12-31T07:41:17.637329+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/fun/j1rav39m1i",
+   "source": "prothomalo",
+   "time": "2026-12-31T07:50:46.988807+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/law-courts/509391",
+   "source": "dhakapost",
+   "time": "2026-12-31T07:50:57.321971+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/world-business/7vvhi4dyl5",
+   "source": "prothomalo",
+   "time": "2026-12-31T07:51:07.241316+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509390",
+   "source": "dhakapost",
+   "time": "2026-12-31T07:51:16.556594+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509389",
+   "source": "dhakapost",
+   "time": "2026-12-31T07:51:27.214395+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/education/news/1195897",
+   "source": "jagonews24",
+   "time": "2026-12-31T07:51:39.431233+00:00"
   }
  ],
  "titles": [
-  "ডেসকোর ব্যবস্থাপনা পরিচালক পদে আবেদনের সময় বাড়ল",
-  "বরিশালসহ ২ মহাসড়ক বন্ধ, ভাঙ্গা এক্সপ্রেসওয়েতে টোল আদায় শুরু",
-  "যশোরের পরিস্থিতি ধীরে ধীরে স্বাভাবিক হচ্ছে, সতর্ক অবস্থানে সেনাবাহিনী",
-  "কিউআর কোড ব্যবহারের সুবিধা",
-  "একঝলক (৩০ ডিসেম্বর ২০২৬)",
-  "এক কোটির বেশি শিক্ষার্থী পাচ্ছেন উপবৃত্তি, কার্যক্রম উদ্বোধন করলেন প্রধানমন্ত্রী",
   "যশোরে আহতদের দেখতে ডা. শফিকুর রহমান",
   "ভর্তি ও সেশন ফির নামে বাড়তি টাকা নিলে স্কুলের এমপিও বাতিল",
   "বাংলাদেশি কৃষক মোমিনকে হত্যার পর লাশ নিয়ে গেল বিএসএফ",
@@ -12157,7 +12173,13 @@
   "১৫ বছর ধরে মাকে হারানোর শূন্যতা বয়ে বেড়াচ্ছেন দিঘী",
   "আন্তর্জাতিক অঙ্গনে আরও সংঘাতের পূর্বাভাস পেরুর শামানদের",
   "‘দেশের স্বাধীনতা-সার্বভৌমত্ব রক্ষায় সবাইকে ঐক্যবদ্ধ থাকতে হবে’",
-  "ক্লড ব্যবহারকারীদের তথ্য সংরক্ষণ করবে অ্যানথ্রপিক, তবে…"
+  "ক্লড ব্যবহারকারীদের তথ্য সংরক্ষণ করবে অ্যানথ্রপিক, তবে…",
+  "একটাও বিয়ে খাইনি, এই শীতকাল মানি না!",
+  "দল হিসেবে আওয়ামী লীগের বিচার এখন অবধারিত : চিফ প্রসিকিউটর",
+  "২০২৭ সালেও বিশ্ববাজারে সোনার দাম বাড়তি থাকবে কেন",
+  "প্রধানমন্ত্রীর সফর : চার স্তরের বিশেষ নিরাপত্তা ব্যবস্থা পটুয়াখালীতে",
+  "‘স্পাইডার-ম্যান’ টম হল্যান্ড হলেন সর্বোচ্চ আয়ের অভিনেতা",
+  "নবাবগঞ্জে সরকারি টেকনিক্যাল স্কুল ও কলেজ উদ্বোধন"
  ],
  "seeded": [
   "banglanews24",
