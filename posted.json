@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUN3dhdjMtRzNISlgtMHhlRmIzQzd6clFoaTBiV1NzX2QxOU9MbThLSzczUW5OX1k2WWZ3QnZ1Mm9mZllGWTFReGpkX2JJMkpQM0hfMVFKbkJCcFRs",
-  "https://www.jagonews24.com/international/news/1194970",
-  "https://www.prothomalo.com/onnoalo/others/pggov1cg2f",
-  "https://www.dhakapost.com/economy/508753",
-  "https://www.prothomalo.com/entertainment/hollywood/5u3j6l7tc0",
-  "https://www.dhakapost.com/country/508752",
-  "https://www.jagonews24.com/politics/news/1194974",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jXzNKSDRPcjBwUW91ZVEtWVU2RjdGQjJsUnZDR3VQVzRMRkYxT2hBUmhncExick1HaHRkdE1mNWY3ZmVaSmU3ai1ZdE9XR3F4U1oxRldzOXc1Ml96RWE2cV84bDNPUzhhdjZfTi1SUQ",
   "https://www.jagonews24.com/politics/news/1194973",
   "https://www.jagonews24.com/country/news/1194972",
@@ -4999,7 +4992,14 @@
   "https://www.dhakapost.com/country/509572",
   "https://www.jagonews24.com/country/news/1196163",
   "https://www.prothomalo.com/business/analysis/1cx31eflw0",
-  "https://www.prothomalo.com/sports/qb6fl9lig5"
+  "https://www.prothomalo.com/sports/qb6fl9lig5",
+  "https://www.dhakapost.com/country/509573",
+  "https://www.haal.fashion/lifestyle/well-being/20f0sb68fb",
+  "https://www.prothomalo.com/entertainment/aibi9nxfky",
+  "https://www.kishoralo.com/feature/xbnbgoecwy",
+  "https://www.prothomalo.com/business/analysis/63wrkpek6a",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fOWktVnR5MG5YS2YwWHZ0U2ZaTFJnSzdOX1pNLXgxNFAyeG84TndfS0JJam1lQmIyUmJEdVpna3J0aFIxbkotUzlHa1Y2TzFqcGJUN25FZllQdw",
+  "https://ncdn.ntvbd.com/bangladesh/news-1857721"
  ],
  "posts": [
   {
@@ -12136,15 +12136,39 @@
    "url": "https://www.prothomalo.com/sports/qb6fl9lig5",
    "source": "prothomalo",
    "time": "2027-01-01T01:10:54.495335+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509573",
+   "source": "dhakapost",
+   "time": "2027-01-01T01:20:40.005852+00:00"
+  },
+  {
+   "url": "https://www.haal.fashion/lifestyle/well-being/20f0sb68fb",
+   "source": "prothomalo",
+   "time": "2027-01-01T01:20:50.259418+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/aibi9nxfky",
+   "source": "prothomalo",
+   "time": "2027-01-01T01:21:00.629063+00:00"
+  },
+  {
+   "url": "https://www.kishoralo.com/feature/xbnbgoecwy",
+   "source": "prothomalo",
+   "time": "2027-01-01T01:21:09.762941+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/analysis/63wrkpek6a",
+   "source": "prothomalo",
+   "time": "2027-01-01T01:21:19.541686+00:00"
+  },
+  {
+   "url": "https://ncdn.ntvbd.com/bangladesh/news-1857721",
+   "source": "ntvbd",
+   "time": "2027-01-01T01:21:31.048273+00:00"
   }
  ],
  "titles": [
-  "বিসিএসের গোপন চিঠি ফাঁস, চাকরি গেল পিএসসির অফিস সহায়কের",
-  "দুই রণবীরের রাজত্ব, বন্দুকের আতঙ্কে বলিউড",
-  "বছর শেষে যত দুঃখ",
-  "নিজেকে যিশুখ্রিষ্টের মতো উপস্থাপনসহ বছরজুড়ে ট্রাম্পের যত অদ্ভুত",
-  "ইতিহাসের সবচেয়ে আলোচিত ৪ গুপ্তধন, যার খোঁজ আজও অজানা",
-  "কাঠবিড়ালি কি সত্যিই বাদাম লুকিয়ে রেখে ভুলে যায়",
   "রিয়াদের বাণিজ্যিক ভবন খালি করার নির্দেশ হুতিদের, লক্ষ্যবস্তু করার হুমকি",
   "নগদে জব সার্কুলার, সাপ্তাহিক ২দিন ছুটিসহ রয়েছে অন্যান্য সুবিধা",
   "আজ টিভিতে যা দেখবেন (৩১ ডিসেম্বর ২০২৬)",
@@ -12438,7 +12462,13 @@
   "সেন্টমার্টিনে ডুবন্ত ফিশিং বোট থেকে ৬ জেলেকে উদ্ধার",
   "নতুন বছরেও পর্যটকশূন্য রাঙামাটি, লোকসানে ব্যবসায়ীরা",
   "সামঞ্জস্যপূর্ণ এভিয়েশন নীতিমালা চাই: আবদুল্লাহ আল মামুন",
-  "আজ টিভিতে যা দেখবেন (১ জানুয়ারি ২০২৭)"
+  "আজ টিভিতে যা দেখবেন (১ জানুয়ারি ২০২৭)",
+  "পল্লীকবি জসীমউদ্দীনের ১২৪তম জন্মবার্ষিকী আজ, ফরিদপুরে নানা আয়োজন",
+  "ঘুম: সুস্থ জীবনের নীরব চাবিকাঠি",
+  "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
+  "প্রতিদিন সকালে ঘুম থেকে উঠে যে একটি কাজ জীবন বদলে দিতে পারে",
+  "আমদানিনির্ভর পণ্য দেশে উৎপাদনের উৎসাহ দিতে হবে: আমীর আলিহোসাইন",
+  "তারেক রহমানের স্বদেশ প্রত্যাবর্তন দিবসে বিএনপির বর্ণাঢ্য শোভাযাত্রা"
  ],
  "seeded": [
   "banglanews24",
