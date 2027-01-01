@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/business/economics/x75e44xfp5",
-  "https://www.jagonews24.com/entertainment/news/1195087",
-  "https://www.jagonews24.com/sports/football/1195086",
-  "https://www.jagonews24.com/country/news/1195085",
-  "https://www.jagonews24.com/national/news/1195084",
-  "https://www.dhakapost.com/sports/508848",
   "https://www.dhakapost.com/lifestyle/508847",
   "https://www.dhakapost.com/economy/508846",
   "https://www.prothomalo.com/sports/football/brlewehjqe",
@@ -4999,7 +4993,13 @@
   "https://www.prothomalo.com/world/europe/n7nsri3zf2",
   "https://www.mzamin.com/article/76145",
   "https://www.mzamin.com/article/76144",
-  "https://www.prothomalo.com/entertainment/dhallywood/p4c42h3ip3"
+  "https://www.prothomalo.com/entertainment/dhallywood/p4c42h3ip3",
+  "https://www.dhakapost.com/sports/509678",
+  "https://www.prothomalo.com/video/international/qxmivyp9tw",
+  "https://www.dhakapost.com/entertainment/509677",
+  "https://www.jagonews24.com/national/news/1196309",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yUHh5UGFEOEt2ZVhUTzhabjBhekVDajdVWUhTclIxWHdWLTk1Tnliakp5bG54bE1XckZfeE52eVBjUkZ0anFLQ2N5R2F3UjdkZEpiVkVfenVmMHhUakY0YUJaUF9RazNGZ0JjSnhEZTJ4Qmc5aGxxNXRFcw",
+  "https://www.jagonews24.com/country/news/1196308"
  ],
  "posts": [
   {
@@ -12858,12 +12858,24 @@
    "url": "https://www.prothomalo.com/entertainment/dhallywood/p4c42h3ip3",
    "source": "prothomalo",
    "time": "2027-01-01T11:30:42.288476+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509678",
+   "source": "dhakapost",
+   "time": "2027-01-01T11:40:42.480526+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/international/qxmivyp9tw",
+   "source": "prothomalo",
+   "time": "2027-01-01T11:40:51.522432+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509677",
+   "source": "dhakapost",
+   "time": "2027-01-01T11:41:00.732025+00:00"
   }
  ],
  "titles": [
-  "কালোর আভিজাত্যে সাফা, দেখুন ৫টি ছবি",
-  "কক্সবাজারে নেই পর্যটকদের ঢল, উন্মুক্ত আয়োজনে নিষেধাজ্ঞা",
-  "কিছু ইতিবাচক উদ্যোগ সত্ত্বেও স্বস্তি আসেনি",
   "সিরাজদীখানে অ্যাথলেটকে মোটরসাইকেল, অসহায় পরিবারকে জীবিকার জন্য অটোরিকশা প্রদান",
   "গাকৃবি শিক্ষক সমিতির সভাপতি আমজাদ, সম্পাদক আহসানুল হক",
   "এক কাপ কফির চেয়ে কম খরচে এক মহাদেশ থেকে আরেক মহাদেশে",
@@ -13160,7 +13172,10 @@
   "ফারাক্কা চুক্তির প্রভাবে শুধু বাংলাদেশ নয়, ভারতও ক্ষতিগ্রস্ত হবে",
   "আমিরাতে বেগম খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষ্যে দোয়া মাহফিল",
   "চুয়াডাঙ্গায় ইউএনওর হস্তক্ষেপে বন্ধ হলো ১৪ বছরের কিশোরীর বাল্যবিবাহ",
-  "সমুদ্রসৈকতে অন্য রকম অপু, রইল নতুন ছবি"
+  "সমুদ্রসৈকতে অন্য রকম অপু, রইল নতুন ছবি",
+  "২০ ছক্কায় ২৬৪, সাইমের ব্যাটে পাকিস্তানে রেকর্ডের বন্যা",
+  "সরকারি বাসভবন ঘিরে বিতর্ক, ছাড়তে রাজি নন নেতানিয়াহু",
+  "অপু বিশ্বাসের থার্টি ফার্স্ট নাইট লুক নিয়ে নেটমাধ্যমে শোরগোল"
  ],
  "seeded": [
   "banglanews24",
