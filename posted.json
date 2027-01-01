@@ -1,18 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WQm9DOTNzSndOOS1XU1lTc0kyZHdXbEJKWWdvUXhhMkNqaklIaG1XeWE5TTNsc1RieXZkenFxUDhUd3A2ajBqLXZyQ0lpaUFGN3VfY3RVUndYY3ZI",
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fVkI1TjJWeGtxdUVielg5X25BSmxXNG9tdjVrVGNSYkJuWDdvR3dnMjBEa3F5X29LN0k3ak8wYi01a0Q3MU5LQjdjc3podDNxTUVKU0Nwbw",
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XUGg4amt2ODVVYV9iaVYyZkFFUGVDN0g3ZzFHVVd3Rm85MjhHbUd0TlkzUzItUnB3Ym0xNnNoaXNzeE1fTDdwVVY5SkZ5bmdwYkFrbGhaVWtTSnZiczEyYXhvb0JidWltVkhnUlF6OA",
-  "https://www.mzamin.com/article/74996",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xd1F2aGxjcURBU1RSLW9mOHRrZmt2UEZEb2RZbWtYdWN6UVpDbDV0czg3dHFpb1dzZm96NWdnQWduSHZjTXRIQjR2a1ZtdmNUNGxfWmV4SHA",
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Zb2RZN3NFZC1ydGl6dElXNDdvSmhNVllGNTRVMmxQRjlNY3cxRFhYcXpJLVdSbUFDLUM1ZG1zbkhLelh5NjAxei1QeXJSd01VemNFdFVBcG5RTlBmc1FqdmJ6UmZVUTJKcEZCV0NWcw",
-  "https://news.google.com/rss/articles/CBMiywRBVV95cUxOWF96NVRpSFRnYktManFxRVM0SlBXNkRyajk2RkEwOEx4YWJtOXA4cnpsLUdBb2dnRDlOaWRFTjZVX09MYmFwWGk3T0hsUHhNeUUzeHd1YTMwTUlGM1FHRmNUaUgwNVdHRWtabEpZMHhqZ2tvLWMtR09YWW5Ja1hDclNueDZEM2lPbUlaSmdsTk1tYjJvV051cW12ZmNZdjJ6YkdMSFF6cnRQZTV2VnNpTDMtcUlSREZLX1VzYXNRRGVvR0FZamgyc2VXTzFzYlVDcE82OXlEdkszRlcycUVxM1NxS2R0LXctY0hJMjVYbUZ3RHZINDloNlVlMS05cGdlSWxkdEtzYkVtRXBneDBGdUVPNUFBbi1SeDdZWkJPQUlFd3FQM0hoLWNCUzB3bXB3VnF1MWMzR2xiZkhiVHBjOXpib2tiNTV0ZE9XLTROSmtuQkpZSWRQVkRtUUpMNGFFNWcxSGtXV1lpejB1TFhxVm16ZFBJZThNNHlZOVV4WkJGUVNFb2p6aG9fcVUyUTl1c1ZPckk2a0c0N3JEczNWbl85aHFENktBRi1lYWNRRnRTSm1lMGFmaTVzSTVkaVE1WFZpT1NEV2EwQmt1Yk1mWV9DeS10Q1UxZm1XMVhEUm9fQjJXdnpqT2VncTM5MmxBNzVGeXhDR0pXYWEyOTZWa0pCRk1CX3NqSGhnWGs3VG5YOG41dW9qLXZzUHRVZExndjl4TUw0R3lkWXJQUHQwODZmd1c2S3E5N3dqdzJ1OGZOTC1UMkZYZGMzZ9IB0ARBVV95cUxQZkNsbnM0U2hnU1dLa1h6WWJCOXpsbExVWHFKOXNwSUt2MjdEc3NiUXNwNXBjU0FkV0oxcEJNV3FRdF82M1NiU2ZOd21HN0NrZTZpZjQyUzMzV3U2RElCbnBNUlkwRDZJaGRKc0hsNUNPbkNWQmx2WHU5Y2pPdGM2QkxsMUtfN3I4eHBoUGZwYll4TFpGZXZaU2pjbDJYcjVQUF9BelIyVFJpWFQwTVFTTFhEZnV0SW1DTFQwM2pDQ2RROUVHODZwVUxLWllKU0NJSE9iVUt3ejhxSnhPeW9NUU96R2JrVHdsWEF4UnpwWU5mZkVyU1JjbUk2NFFqaW1UWGJLTHhUOEVMLWlHb0djVmI3S0E1MjNFYkhPcHJLYkhOUjNKX19udjl4eFE1XzJybGU3WURlNkFVTEM0MkM0VmhQU2hqTFFRY0dWOEN1VnVZQW0xQ2I3a1NaSzFxZm1ud3RZYjEtTDN5S19welZpUUV1LWpiVGk3QjVVcVFTYUhuem01UmszRjlMaTRyMmpGVEVsa3BzdFdMeEV5S0wwOHFDQ0tPLU8xcTRGVGdWbWZuOUtNSFBkbUNpNlV6N2xXbmVPV1MxOTRrbFg4bWdNU1JTWEtNdXZZa0dJZEZuZUJ4bmJRLTdRY1dJTE9tQ2lyR2Q2OVFuMG94dUFUbjdKbFZmdWtDYmhhVGpOUGlyel9YMm5FdE5yOXQ4U0k2Z0t0eHNXdnNfcC1oXzVXTVBBbnY1UmdmdW1CVDBWRmE0YUZ6bU1pcVNWbEhKNF8zWVJa",
-  "https://www.prothomalo.com/religion/islam/x86hhjgffi",
-  "https://news.google.com/rss/articles/CBMilwRBVV95cUxOek9hZ1dremtyN2EzdVVhd0sxWm9QV2NDTWJUaUJOcDktOTQyR3A3VXpqRnhueWQ4VjM3UkF1cHM1M2JjM2VOWVRTQXYyaExPcVR6cW0ySHB1U3BPcF9yU3dUVTFuOVp1OEl3aE1OWFlvY2pwWFZPNXA1SDI1UnpNQUN0TkRxTDZhSlFZTVcyWkdjNDBWdjdZd1VqQlpOQV9xalN5eVBPV2lyd2JJZkhhNUhNYk1sV2JaYloxX1hULU5KUFhzaUl4MGozNDhmUnhxSkk3WVFmSGN4eHBuY3NDZ2Q5NUFwQWtrRDVkOENOb3J5Rm5WSXR5M2JGaHlmRmZNa0JLbzMxN1pCbklnai1CR0pwRnlwV211cVF3TkJ1bjN4aHg3c29vQWpjZHZRNlJGUGg2alpCR2RNQW51LWZBam1UdC1TaUhfdEZ1LThzNV9CNFk0M3hnbGN5ZXhMXzBXS2Zja0ZzMVJFRmJWM0JKSnRWbjZvM3R2aFVvalBxaUJTSV9acy15YVRrclRuSWxTN3l1RWd0d0lvT3lPVjAtVUZuZ2kzaHE2T0tBYkx2VWdBMHRmUEZWZW9sQ2NLaFlYYjF1OW8yS3RsN0xwRjJ2NElsZGo1cWN5QmptNlhxTVA2R05pQlNHcjVKZTM4N0k1Y0dsWTY3MFpyZ2J4Q0tUTHQ5T2doaHE4RnZ2MENhQkhYOFNqNV9N",
-  "https://news.google.com/rss/articles/CBMilARBVV95cUxPRzl4NGIxMzZPN29ndWtxYjg2MVl0WnBBaGhjRi1mY1BZZ3VnZmw4a2xTRGJpMmlSREhFM1RVam5rR1JNbkpWOWRWeDZfcmpUb3RHSjRETTFLN3JQTHBBTFNWRV90bHpRUkpjM1hYOVVZUXhCMU9URHByTHVOOHU2cGVUSlU5YTZGdHpHSk5NcUhZNkU5dkIydHhpLVdtd2tlVnRpWlJkbk5Bb1ZNZ09ZN0ZqZ0kyQmQzTU1VLVdGMkhjSVpxdGwwNXBkOEdCWW1HT1ZSSXJCUG5iRmZQenZ5VE5zLVRzNGVvM1l3YW53VzV1ay1RWmZGNUM5Wm05MUMxUWhocXltdHl1bGFneUtCU2lGbnlneFdVNXZKNjk4ZFpBYkV2UEVHSGpCeTNsWkktbjlXVHdscXZkTWU5bkMyd0RYcFRldDlPSnBKVV9NWjd4cWpKWGdTS290MV90aWNHZE43QzUxSWJwU2hxTE5vS1V6b1lyNTlFRV9CV3VhNTV6clFrb1JKOTBrQVdfZ295aTV3c0N0SWp5aUkyYnhWU1kxMkRnb0pPbEoxUmE5WHVEdVF5cGJ6VXA0N1RUQWYzbVFaSWhad2NyTXdQSGdJQzR4NlBmSzhHYUljVVk5emVDQ25lUUo3R3RhTm94cUJwQ1FrMWZoVlNhRHpPLVZlOEdUY1BFdmZXSmtISlVkN2diV3A40gGaBEFVX3lxTE05SlNtX0dzeUdKdl8tZENXX2tOOXE2OGVGZUQ4WXliQU9uUGdDcmNJRXVra1ltVFc2T1FrTi03WGJQeXF3R1FpWEhWbUNiWUZBQ01tSXVjbDBJejNKZnBabE1iRmNHbzIxWkNNWVUtLUd5cVdFMmNaUk1QcTVBRWNXd2pZcFhZMjF1MFZSMU5WRU5uN0hRSklyUVMzNjZmaEprTG5lYlRac0FEaDdpTDVWd2d1ZXF5UTlaVWI3anZqTXk2cjhkdWRyMWRrdEVmeU9PQTViQ1ZSdkhQNEViY2trVURXVkl5bmlLLXpETEJxbzc4VjVnUXB0VUEzeEJoTWI3WldLa0I3ZzhEWFdyaG1iZmVObzkxZWdlSlVkeUE3blNydUZpM3V2N21Ga3RVVzFwdDkyWDByWFZxZlpTYThJSG52cGttbC0yX1lTc3lGOV9RRmpiRlh1R0pYbFFsZmhaMTRSTS1pU1E4cGtSVURna0pXUkVVdy1nWVJaYUt0TVd5d0dtVEQ5NzVFQlhFanhXZVRSXzhuX2l3RXV4Tk9iZG5GNlVlQnh1aVYzODRTdERJZkpjYmF5QUg5eUNhNy1HYW9WNnlnVFhpNHd2QkRnNml3M2NLb013ajFBQ1VneDNnVWhvQV9Uck9YcHBJQ2RrTTdRNnhlV1JCYloyYWthVlBDYVBGR3RyTndNcFFrUmREX1JBbFc0Znc",
-  "https://news.google.com/rss/articles/CBMi4wZBVV95cUxQZ2pOSkZfd1pVX0dpSGdlRG81SFMtQ2wyQ1ZrUkxtSDJ0ZmxUejQxZEpfdFl4cjd2Skh1RllmWUVvc29aby1Va3FXOF94dm1VWDkzb0NZaUNkS3RNUEpydGVrdUJSY0NIaW9QdEc1RnQ1TFQyODNwZm8wVzZ2dlFreXhCNjdPTGdBajhXbjE2eHFWLUxYcTBVNF80d3NucTR6RHdiOVVfM1E5UW1QeU85eGctLXVmSXdJT2F1OTZ4cHBBMlJvMnBCNDNLQUNlVVN0cndwNGJFUzFBSXJxblNFTjREenhObHZScE9HTWJDWjIzQW0wbXBEeDlxb1B4TWN3VHpPRm9IN1dzMnNiNHhnTmE3V3lUc0JPblJHN2dPeHRWWi1EX01nZU9nMUpiMlVPV1Z1dnk0QnVOUzZBdlNFWGh0V3B1clI1MHYzV1c1ZEhPN3Y3bTk2UkpDWGdGVGZhMTloeVduUGRDRDMzSjNiU2dqUE96N19uTnhOREdLY3doRmpjelFCLTNSblo1OFpLRVVxaVNIZjJYTWJfMlIzWG11aTUxeEw3R1BEQkd6X2U1cVVlc3BWdHZPdV84b1l0elVOdzFEVnZHVjc2MGtxekJUV3AtaTZtRm5qZEREMUt4OGhSX2pUNDJYZnhPNE9rTUUxRG1nV0wway1Ja3hLcXdYLXgxNW9SdWVmZFdJWlZkT2Q4dlg1RTYzS1RlcUtrOTR3VlZQbTdTcHlzVkt1Z3p3eGdzMHM1N09la04wZlVWbTVWLVl5VjY5bFJwQjdZYlVfNThUaXp1VllpNnMyZ0x4aVNIcDNVYWpOd0s2R1lSMTVlczF3TWF5S3hMLTBYbkpIMURMR1ZyS2dWRDhNbGFMajRmYTRKUGxKMXBxSUZEZzRuNlViUldFdnhLUm0tZkNmdnRLRzR2eG9zZGdNczJoeTFQbVg0anplR3NHVlN2UzdBMVNjamUwV09PYWtqbDJkb2IxV0dNajZVcDVRZlI5SHVrdEFNY2owZjdXRks3R0hmRDZRT05jV1JLc2FDYTIwTDN1TkJmeEtBSHZLcXdwd3A0OXFudlcxdktwRTk4RlN6Z3VrUUxhd2xrUW0xNFNabG1WV0pBamM2QVhIZGd1SHFMak5RS1NTblIwMWVBSEE",
-  "https://www.bbc.com/bengali/articles/cm62270lx5gjo",
-  "https://www.prothomalo.com/bangladesh/gnxrb40ojm",
   "https://www.jagonews24.com/economy/news/1195002",
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lZDJSODJxUW5HQXZOcWdfYWpURnc4d1VaaUxUU1h0T2tTS3h2UzZBS0N2VXlBNXU5RUJscV9ESXdjb01DWTFzcTB6TWNtWEVq",
   "https://news.google.com/rss/articles/CBMizwRBVV95cUxPLTBWbmRNVkR4ZkNReHBCVEJtZEZnVUlRdVVZTGNpZ0NFRXUtWldKXzhaSk5ZTDZVY0xubEExN2diRHYtWW1WdE5xLXlsNWJCSzJrS2RzQ05PVWV0SE1pQmNCR2h1b1FkaDdQM01wZDh3QkNqSUxKOWNONFBJbjVtNEt1UVA5bV9jRWNCSTlWeFBleXFrblcwdHI3aTFnaGVGVXRBdlBpYTJBRDVON3UtTm9tR1RqUTctZ2lpZDY5VzVTRzR1LUNra3Z1a1plYmwxQm8yUGxPUkNTQ3RIcGdzQlZ3YnBFVWRWbjlOU29oN01WRnZ0Yl9TQWNRTktyTVV2MnVOS3BkR3oxMWowMF9VVGhwVGtxQzJvdGctVjdkNXhjR1VOcThhZkxCS3hUaF85UmM3WHhsM2Z6RFJldEE2NmxTUFp1UjFxclhoaTdFaXNuTE12VnltbmZ1TkZGUl8xWmtZSEZyZnFJNXFCOXNzS3ZjbkdscTRCV3ZiQ29EajhIZDZJSW5kUmFCTWR6bDhzSWpaOE4ySnQ2dExYQjRCVXZ3SDY2SUNSV0ktUmZESHNIekxXY2pfR2M2SFhvblNxVkhJWE5YNVU3ZWJMNG11ZHl3WnBMTE44a2UxNTg5Q2tQLWZxNlhmakJoV0M3R1FZMENrYkw2NkFGc2paMEFnYXdZcFBIMnk5ZUt1dmJ2ZUcybnNTOW9iR3owMXltUzR3aElsT180cmdjcDhBOFQyRXh2UGs5QlpQRzZkMEFVTHFIdkhKdHY4NWo0TU9kLTjSAdQEQVVfeXFMT2VaMzlxMGdhemt5aHRPZzY1QjNRRW83QTF6NzZ3MmlMVVJTWXB3ckxkdExUcUtsd2NWOGxCQndFX08yVmRuMDVmR1ZnTGlNeUpXUXpjNFhqMjNVWkVlUHBoNFFkWEhSN1RJVnBYZC1KUGVHSGswY1JHdHA5MUk5QlN6Yl93Z0wzOE11ZnkzbXdKTGw1bzZhQXNWOG5RS3lJQXotSDBaZ1haaUNpV19Idkl1bjZUam9Ud3UyWk5vdnVxWC1DempZS3lQcnBab0xjRTEwcFBqclZwQnh0TTZyVWhYQW9ReUUzWWJ4X1hDTFBNUlN1Umt5d3N3Vm9hWDk3dkJCQWZrNDBrNHl2anFKZ2xTbnJsdFR0R3EyN3J4NUVBX3E0R3V3X2NXRTZlM3FCV25sYWNUN0RVSnFNbjRmeHlYNHlWYnZHRzBDNkZPQTVuRUpMSFpVYUEzSU56SGU4VlFVZDMyLWlpeGJDRUlfbGJHajBaTDFDWi00V3JOS1ctVGtKaXkyOHdCRDRwV3RBbS1jczJ5WnJVbmVIcHhDVDl4M3ZtMmR6OWlTekZ2T1pkMDEwbFNQWm1LbDhjTVhVazQtWG5Qdm9aNVZHZ0Q5X2pXeTAtclowZ2tDZ0dTUEc5Uzk2SW42RnRTWHVtN3Boei1nLWppNHBtN19ZaTY2MkVKVEJISXlUZFVWS19KTnZIOHVVblZib05IbXp5VUNnUDJKSmdnRVVHS1d5U1VTZTlSNXpQYzRjblpOYXJpanBXVmdPZDR1QUFOQkdaZEt4UTIyajg",
@@ -4999,25 +4986,22 @@
   "https://dailysangram.com/bangladesh/country-news/jxdbxSnxgg94YaMt/",
   "https://dailysangram.com/bangladesh/capital/Vc3JvlT59YLHiWhh/",
   "https://dailysangram.com/bangladesh/capital/gPkEEhXlNdClBLgE/",
-  "https://www.mzamin.com/article/76119"
+  "https://www.mzamin.com/article/76119",
+  "https://dailysangram.com/bangladesh/country-news/7968rMHk1OnA/",
+  "https://www.haal.fashion/celeb/look/vxlpoei38a",
+  "https://www.dhakapost.com/sports/509600",
+  "https://www.prothomalo.com/sports/football/ym69m09ptx",
+  "https://dailysangram.com/bangladesh/iW8PRN4SwpWr/",
+  "https://www.jagonews24.com/national/news/1196200",
+  "https://www.jagonews24.com/jago-jobs/news/1196198",
+  "https://www.dhakapost.com/aviation/509599",
+  "https://dailysangram.com/bangladesh/politics/bwMQ9hT9PapW/",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qV3JUSDN4NURMQjI0dnIwYUdjc29DSGsxcXZFcFpUWVRLN05LVWNFX2ZmWENVMXM0MlVRUVpGckdzZl9sakN2UnFOWE9zLWNRbWZFVTZrSUJJdU0",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmVXWXRzN1FpM3I0N0pDYzBqS29Jc256Q2RNVms5Z0ktZFJ5bG9zRTBWWTh0RGdRZ2t1UUJhallueHZkWlF1eE55SXltNXdhWW9sN0F1ekhaV24zaEk3MkNCZmhGZWZrZlY2dm9JUEJfQThTLS16VGlMRkNNQW1TXy1rSnpCNnAzUWVocQ",
+  "https://news.google.com/rss/articles/CBMihAZBVV95cUxQWFRoSjB5YU0wYmVhTzFvWkt6bmRHTXY4SXY2dDg1aTJ2V0ptdVVfOU1HUk4yU3F4am11bHlrUjVhWVQwZ0EtNlB2Q3VKcDdKN3h3WkhOa3lPN2ZEWHlzR0xVOC1sRGc2VUh3NWJDTDRobVJiSjRucEpIVExZMVhnSmdEWHAzblQ5VGNwNkRyZGVjaEtQSE96REUzWnhveXVPalFDR3FoV2dQcnlvaW1iQ05iZXJteWNCWHVueEU4RWxzS1NORVFnbWY4US1aSGtCU0luMkZkZWdxcm9vQ3RuRk9MQmQzR1BBVHFZVU9vUWhaVW1YaUU5enZINXZFTE55QVZSZEtweEYtOXF4UlJLLTZaeGxUaTVZeWY1NGlaWlRLX2FuSzNjX0VGdnJLNGJ2bEZXQjI1LUhNMS03TzkxVGFETDZBVXNXbEN6SzRzTjVhak9OTGIwOVhiclhkTUUwSktlLVNDMFEyZVJRZklsWGdHMUdEMkI3UDJiZXhnMEp1Z1JldGlTVk9zU1M3WjRHMHQyb0x0d2tDQUhzbzdha093VERZOTJQTGxVYjdGVnN2bUw3NnR2WjM3NzJuSDZlM3hvaE1hbzBTYmdFdFBYMnh6UHltT21qZ1ZjMzNtRml4WkJQQ21waGhQUlNITzN3dl9tOGZmZmRvZ1ZfdEtzUGw4THZsekRycTJuR0psOEZMNGtscnVxeXRINHpMSUZ4dFhXSURDeHdzLXJGWWxYNjBXUzZENXN4VVhsa01yMWhhdDk4eHNEMUJtZEgzeGRPWnlaclBfaWN6R09HWnk4eHhTLWtmb2NDVktlMGY3N09fN3RJWXRKZkJIbnEzdEFhNmRWLWNzdGNETFJhQ3VYZzlyVjZWRFZTR2JCTEhnTXd6WG01b25aYnIxczV4a1RCc0hrLUdqZHhSb2Y0QWpJTThnMTJaZmpEYWRhaTBkM0dvdHFyMEFINnJGWGxfRWRXd1VUMzRHVmtFb0tDMUVvMlpKMXJOX2VkQ1RZRXFVRzg3U3dw",
+  "https://news.google.com/rss/articles/CBMimwRBVV95cUxPY1BHa3V1dnBZUjRqWVhOUVpFdzgwSzJ3aTREbHVxLU1NdHNiOVlvMEJZR0JDSDdaakxCVzl2T0JGcG8wUEtLZjJXNmp5OTFXUlptR1FDRGpOa2ttNzd4bHk0Vm03Snk4SzhlWVVtUmwwa0Z2eU1fdzBNQks5YjQ3TXpuWVh0aHhvNFJ6SmoyUFRsU0dWaFQxN1c2YVRhcFJKeXBhdlJONE5rQS1hOGFTZVFqeHRsRFhCR2xKdjdhZldFY0JmSXFoTFVwdjRIWVF0bm5WZDZnSDlJT2s3LXd3czJ2UTIxTFB4Zm52VjE4NHJndUJudjAzYzdLM2pyNEVKYjE5WXVqVnlld0o5dmtuQjUwMTRnM2JGbkpCaEQtREtsbHhjbll1R2pBVk5RS3doLXNrU3NyN1oxSGdNYzlPWmtKZGtYNkpEdUtBeTBjX1hrT19DTHRXX2R6N2tPRDFWU29HWkpBbE9DY3llNzN5STRfckUtdVVFb0RqamF1VTlFRnNhTWdIeXdiVmZmNGU4Y08xWDR4YlFWUHItY0RhWXVtdDFxaFRfNEl0NHdUcUtaZlMybGZyNlVkSmVQT3dTSnhMZlVmT1lodUlYRGNId3d4RjZvem90NzhqZXlIRDJfcW9xbFE1c1JTUTdBeE1PYUpEODJVaVQzTkZQMDd1X3JneC14Y0tPUUNUa1pBSy0tQnM5U3FDM0RKNA"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73500",
-   "time": "2026-12-25T05:01:33.534743+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/economy/banking-insurance/NPt6roQqPCon/",
-   "time": "2026-12-25T05:01:45.156014+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73499",
-   "time": "2026-12-25T05:01:56.466319+00:00"
-  },
-  {
-   "url": "https://dailysangram.com/bangladesh/gzWDhuAf2fSE/",
-   "time": "2026-12-25T05:10:44.582609+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73503",
    "time": "2026-12-25T05:40:49.372968+00:00"
@@ -12444,14 +12428,34 @@
    "url": "https://dailysangram.com/bangladesh/country-news/isogubZQ1IZx/",
    "source": "dailysangram",
    "time": "2027-01-01T05:01:20.243433+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/7968rMHk1OnA/",
+   "source": "dailysangram",
+   "time": "2027-01-01T05:10:47.045188+00:00"
+  },
+  {
+   "url": "https://www.haal.fashion/celeb/look/vxlpoei38a",
+   "source": "prothomalo",
+   "time": "2027-01-01T05:10:57.407474+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509600",
+   "source": "dhakapost",
+   "time": "2027-01-01T05:11:06.651017+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/football/ym69m09ptx",
+   "source": "prothomalo",
+   "time": "2027-01-01T05:11:15.950214+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/iW8PRN4SwpWr/",
+   "source": "dailysangram",
+   "time": "2027-01-01T05:11:26.852095+00:00"
   }
  ],
  "titles": [
-  "৯৬ রান করেও জয়ের আশা ছিল খালেদের",
-  "আগেই হার্ট অ্যাটাক শনাক্ত করবে এআই",
-  "ইরানে নতুন করে বড় হামলার চিন্তা ট্রাম্পের",
-  "নতুন দিনের আশায়, আগামীর পথচলা",
-  "ক্র্যাব কার্যনির্বাহী কমিটির নির্বাচন, চলছে ভোটগ্রহণ",
   "কিশোরদের আসক্তির অভিযোগে ৫০ কোটি ডলার পর্যন্ত দেবে স্ন্যাপ",
   "আনুষ্ঠানিক চাকরিতে মাসিক গড় আয় সাড়ে ২৭ হাজার, অনানুষ্ঠানিক চাকরিতে ১৬ হাজার টাকা",
   "২০২৬ সালে সাগরে নিখোঁজ হয়েছেন কমপক্ষে ৪ হাজার ৪০০ অভিবাসী : জাতিসংঘ",
@@ -12746,7 +12750,12 @@
   "নতুন বছরে আমাদের প্রত্যাশা",
   "বছরটা আমার জন্য ছিল খুবই মর্মান্তিক ও চ্যালেঞ্জিং : মেঘলা মুক্তা",
   "পৃথিবীর প্রধান ধর্মগুলো যেভাবে নতুন বছরকে স্বাগত জানায়",
-  "২০২৬ সালজুড়ে  খুলনায় ৯২ জন খুন"
+  "২০২৬ সালজুড়ে  খুলনায় ৯২ জন খুন",
+  "বেনাপোলসহ পশ্চিমাঞ্চলে ট্রেন চলাচল শুরু",
+  "ব্ল্যাক ইজ দ্য লুক, গোল্ডেন ইজ দ্য মুড: বছর শেষে ব্রেথটেকিং লুকে সাফা",
+  "‘মাহমুদউল্লাহ দলের বোঝা কি না’ প্রশ্নে যা বললেন কোচ",
+  "হাইস্কুল ডিপ্লোমার জন্য ৪৮ বছর বয়সে দিনে ছয়–সাত ঘণ্টা পড়াশোনা করছেন বুফন",
+  "১৭৫ ঘণ্টায় গ্রিডে যুক্ত হলো ৬ কোটি ৩৩ লাখ ৫০ হাজার ইউনিট বিদ্যুৎ"
  ],
  "seeded": [
   "banglanews24",
