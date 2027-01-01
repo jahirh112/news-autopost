@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/country/508941",
-  "https://www.prothomalo.com/business/corporate/ncnb2qgxnc",
-  "https://www.jagonews24.com/country/news/1195224",
-  "https://www.prothomalo.com/bangladesh/bhaartke-spsstt-baartaa-deoyyaa-hyyeche-humaayyun-kbir",
   "https://www.jagonews24.com/economy/news/1195223",
   "https://www.mzamin.com/article/75056",
   "https://www.prothomalo.com/bangladesh/t6lulrimlk",
@@ -4999,57 +4995,13 @@
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zVXlFOTlsNWdubGZFT0VuNG9WMTczM1J4azdQeDVpQ3JiRkZmNDlZRWhtYTV1Y3hNUDFiN2pMTVhPTE1BOGhNUENLWE04VlFUUUxZN2F1TEsxQldnb1YybW45MUZPMDJhaFFqWFplR3VoZFBQ",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJaDZCMFNIMWQ4UWxIdURBcnJla2FuOUtIZUZiel9RcXVvZVJmMmc3ZlNTOWtranRfRzQ5TENJbkhfTWJsbk94UEFQNzhKVGdsOTRack5vVXBXblV3eVFiR2RrdTVqanZzZEc4",
   "https://www.prothomalo.com/bangladesh/crime/dvp7qhusvr",
-  "https://www.dhakapost.com/national/509741"
+  "https://www.dhakapost.com/national/509741",
+  "https://www.prothomalo.com/onnoalo/books/itltvdm7k1",
+  "https://www.prothomalo.com/entertainment/hollywood/ub33pv0syq",
+  "https://www.jagonews24.com/politics/news/1196395",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WdTFXM0FlQ0J2VExLeUlLMzF3YkI1ekIwemhBaXJNWW9VVTl0UVZwZ2VwckUxSjluRTFDZmN0eEFKMWdDQkxaNE5oRWp2bmYzcUhEYjlPbGc0VWQ5VmJDUUtDUUlhRlotS2RiZmxPcw"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73789",
-   "time": "2026-12-25T18:21:39.560321+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73820",
-   "time": "2026-12-25T18:21:49.630581+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73819",
-   "time": "2026-12-25T18:22:02.180197+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73589",
-   "time": "2026-12-25T18:22:25.777771+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73818",
-   "time": "2026-12-25T18:22:35.074479+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73816",
-   "time": "2026-12-25T18:22:44.855349+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73815",
-   "time": "2026-12-25T18:22:54.545005+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73814",
-   "time": "2026-12-25T18:23:03.815448+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73812",
-   "time": "2026-12-25T18:24:14.858238+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73811",
-   "time": "2026-12-25T18:24:25.017485+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73810",
-   "time": "2026-12-25T18:30:41.735946+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73809",
-   "time": "2026-12-25T18:30:53.420491+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73806",
    "time": "2026-12-25T18:31:04.874660+00:00"
@@ -12985,11 +12937,19 @@
    "url": "https://www.dhakapost.com/national/509741",
    "source": "dhakapost",
    "time": "2027-01-01T18:20:56.432020+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/books/itltvdm7k1",
+   "source": "prothomalo",
+   "time": "2027-01-01T18:30:48.679231+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/hollywood/ub33pv0syq",
+   "source": "prothomalo",
+   "time": "2027-01-01T18:30:57.806082+00:00"
   }
  ],
  "titles": [
-  "সামরিক সক্ষমতায় আরেক ধাপ এগিয়ে গেল বাংলাদেশ",
-  "প্রপদের কার্যালয় দখল ঘিরে মারামারি: ঢাবিতে ছাত্রশক্তি ও বাম ছাত্রসংগঠনগুলোর পাল্টাপাল্টি বিক্ষোভ মিছিল",
   "হঠাৎ বিকট শব্দ, মহাসড়কে গাড়ি থামতেই গলায় ছুরি ধরে ডাকাত দল",
   "সুদ ২–৩ শতাংশ কমলে ৮১ শতাংশ উদ্যোক্তা ঋণ ৫০ শতাংশ বেশি নেবেন",
   "টানা ৮ বছর গ্রাহকের কাছে দেশসেরা ব্র্যান্ড বিকাশ",
@@ -13287,7 +13247,9 @@
   "ফ্রান্সে বাংলাদেশের ঐতিহ্য ও সংস্কৃতির মিলনমেলায় ‘উইথ দ্য মাইন্ড’-এর পিঠা উৎসব",
   "আনন্দ-উচ্ছ্বাস আর পারিবারিক মিলনমেলায় অনুষ্ঠিত হলো হবিগঞ্জ জেলা পিঠা উৎসব",
   "নাশকতায় জড়িতদের খোঁজ, অস্ত্র উদ্ধারে বিশেষ জোর",
-  "কৃষি গুচ্ছের ভর্তি পরীক্ষায় জালিয়াতির ছক, চক্রের মূল হোতাসহ গ্রেপ্তার ২"
+  "কৃষি গুচ্ছের ভর্তি পরীক্ষায় জালিয়াতির ছক, চক্রের মূল হোতাসহ গ্রেপ্তার ২",
+  "নতুন বছরে নজর কাড়বে যে ১০ বই",
+  "২০২৭ সালে হলিউডে তারকার মেলা, যে ১০ সিনেমার অপেক্ষা"
  ],
  "seeded": [
   "banglanews24",
