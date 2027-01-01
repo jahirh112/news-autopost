@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/politics/selimaa-rhmaan-aar-nei",
-  "https://www.jagonews24.com/economy/news/1195060",
-  "https://www.jagonews24.com/politics/news/1195059",
-  "https://www.dhakapost.com/technology/508823",
-  "https://www.jagonews24.com/international/news/1195058",
-  "https://www.jagonews24.com/national/news/1195057",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzcC1qTHhJT2Y1QTZZUGRSbGtCWldsVXZtWW1zUU5halI3V2tlU3MyTk5hVzY4Qk9NRkdfcDM0TERtdExycmNJLWZzMFJwTFVvbGVWM3hPdWR6V1Zvc2xjMC1MWkpCS0x2THNlZjNVaw",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdlZYYU9qeHR1aTNYNURrQUNTU1dkYV8tR0YwYVRncmEwSVk5RTJab2NsdW9TTl9tT29tOG81VGNEV0N1ajlmWmpBMTJnOWRSTUhfdFFnR0ZJZw",
   "https://www.prothomalo.com/bangladesh/district/1udczoppl6",
@@ -4999,13 +4993,15 @@
   "https://www.dhakapost.com/sports/509669",
   "https://dailysangram.com/bangladesh/politics/6mNTK5APu3zwsjdy/",
   "https://www.jagonews24.com/politics/news/1196293",
-  "https://www.jagonews24.com/entertainment/news/1196292"
+  "https://www.jagonews24.com/entertainment/news/1196292",
+  "https://www.prothomalo.com/bangladesh/district/xu6mg0gp04",
+  "https://www.dhakapost.com/country/509672",
+  "https://www.dhakapost.com/probash/509671",
+  "https://www.jagonews24.com/jago-jobs/news/1196298",
+  "https://www.jagonews24.com/country/news/1196296",
+  "https://www.jagonews24.com/politics/news/1196294"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/dJHSBQkNlcDD2gNF/",
-   "time": "2026-12-25T10:51:09.560299+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/F0ktJ1hwZKvOt5B8/",
    "time": "2026-12-25T11:10:45.896466+00:00"
@@ -12845,12 +12841,24 @@
    "url": "https://www.dhakapost.com/sports/509669",
    "source": "dhakapost",
    "time": "2027-01-01T10:50:56.288464+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/xu6mg0gp04",
+   "source": "prothomalo",
+   "time": "2027-01-01T11:00:57.316812+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509672",
+   "source": "dhakapost",
+   "time": "2027-01-01T11:01:06.554079+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509671",
+   "source": "dhakapost",
+   "time": "2027-01-01T11:01:16.187536+00:00"
   }
  ],
  "titles": [
-  "সুন্দরবনের সন্ধ্যায় আলো-আঁধারির শেষ সংলাপ' ২০২৬",
-  "বিশ্বে সবার আগে নতুন বছরকে স্বাগত জানাল কিরিবাতি",
-  "এইচএসসি–সমমানের সম্পূরক পরীক্ষা: পাসের হার ৬৫.৪৭%",
   "ওয়ার্ডভিত্তিক মাস্টারপ্ল্যানের মাধ্যমে নাগরিক সেবা নিশ্চিত করা হবে: মেয়রপ্রার্থী সেলিম উদ্দিন",
   "সংসদ ভবনে বেগম খালেদা জিয়ার স্মরণসভায় মোনাজাত করলেন ডা. শফিকুর রহমান",
   "কালোর আভিজাত্যে সাফা, দেখুন ৫টি ছবি",
@@ -13147,7 +13155,10 @@
   "আস্থার ওপর দাঁড়াক আর্থিক ব্যবস্থা",
   "নারী কি চিরকালই পিছিয়ে ছিল? ‘বাংলার নারী আন্দোলন’ কী বলে",
   "শৈশবে যে সুন্দর বাংলাদেশ দেখেছি, সেটাই আবার দেখতে চাই : নাজিফা তুষি",
-  "বার্সেলোনার বেঞ্চ থেকে ইতিহাসের পাতায় তোরেস"
+  "বার্সেলোনার বেঞ্চ থেকে ইতিহাসের পাতায় তোরেস",
+  "তেঁতুলিয়ায় বাংলাদেশে অনুপ্রবেশ করা বিএসএফ সদস্য স্থানীয়দের হাতে আটক",
+  "ফারাক্কা চুক্তির প্রভাবে শুধু বাংলাদেশ নয়, ভারতও ক্ষতিগ্রস্ত হবে",
+  "আমিরাতে বেগম খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষ্যে দোয়া মাহফিল"
  ],
  "seeded": [
   "banglanews24",
