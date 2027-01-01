@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/sports/cricket/1194971",
-  "https://www.prothomalo.com/bangladesh/capital/2qvnucfhky",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUN3dhdjMtRzNISlgtMHhlRmIzQzd6clFoaTBiV1NzX2QxOU9MbThLSzczUW5OX1k2WWZ3QnZ1Mm9mZllGWTFReGpkX2JJMkpQM0hfMVFKbkJCcFRs",
   "https://www.jagonews24.com/international/news/1194970",
   "https://www.prothomalo.com/onnoalo/others/pggov1cg2f",
@@ -4999,7 +4997,9 @@
   "https://www.dhakapost.com/country/509571",
   "https://www.jagonews24.com/country/news/1196162",
   "https://www.dhakapost.com/country/509572",
-  "https://www.jagonews24.com/country/news/1196163"
+  "https://www.jagonews24.com/country/news/1196163",
+  "https://www.prothomalo.com/business/analysis/1cx31eflw0",
+  "https://www.prothomalo.com/sports/qb6fl9lig5"
  ],
  "posts": [
   {
@@ -12126,11 +12126,19 @@
    "url": "https://www.dhakapost.com/country/509572",
    "source": "dhakapost",
    "time": "2027-01-01T01:01:12.463767+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/analysis/1cx31eflw0",
+   "source": "prothomalo",
+   "time": "2027-01-01T01:10:44.765558+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/qb6fl9lig5",
+   "source": "prothomalo",
+   "time": "2027-01-01T01:10:54.495335+00:00"
   }
  ],
  "titles": [
-  "মাদকের বিরুদ্ধে প্রতিবাদ করায় দোকানে ঢুকে ব্যবসায়ীকে মারধর",
-  "খালেদা জিয়ার স্মৃতিচারণ করতে গিয়ে কেঁদে ফেললেন সাবেক এমপি আখতারুজ্জামান",
   "বিসিএসের গোপন চিঠি ফাঁস, চাকরি গেল পিএসসির অফিস সহায়কের",
   "দুই রণবীরের রাজত্ব, বন্দুকের আতঙ্কে বলিউড",
   "বছর শেষে যত দুঃখ",
@@ -12428,7 +12436,9 @@
   "বছরের প্রথম দিনেই সংযুক্ত আরব আমিরাতে বৃষ্টির পূর্বাভাস, বাড়বে শীত",
   "গোপালগঞ্জ থেকে ফেরার পথে আ. লীগের ১১ নেতাকর্মী আটক",
   "সেন্টমার্টিনে ডুবন্ত ফিশিং বোট থেকে ৬ জেলেকে উদ্ধার",
-  "নতুন বছরেও পর্যটকশূন্য রাঙামাটি, লোকসানে ব্যবসায়ীরা"
+  "নতুন বছরেও পর্যটকশূন্য রাঙামাটি, লোকসানে ব্যবসায়ীরা",
+  "সামঞ্জস্যপূর্ণ এভিয়েশন নীতিমালা চাই: আবদুল্লাহ আল মামুন",
+  "আজ টিভিতে যা দেখবেন (১ জানুয়ারি ২০২৭)"
  ],
  "seeded": [
   "banglanews24",
