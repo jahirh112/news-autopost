@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/national/news/1195179",
-  "https://www.bondhushava.com/feature/9xqnnv7ii6",
-  "https://www.prothomalo.com/fun/ann0yz0y9p",
-  "https://www.jagonews24.com/national/news/1195177",
-  "https://www.prothomalo.com/world/0mxreauh5e",
-  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14bzdxazN0dE90b3RjZ0JZYUNrRWZMb0d4c2FIMXg0a2R0NDhic1VoUllqWUM1d0o1cGxLWEtWYXhoc2JhT1lUT1ctdnBYdGdLX2J2aA",
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MUHNHSi1EV0dvc3QxV3duVHNzRDRHVWlZMTJ6U0Y0UTFlU1RUR3dyNjVnMnRJVjQzY0hHVlZKeEhLcTRBSHIwbHpBMjFHZ3ZJUzcwSTl4dlg3SmY1NHk4WlBFZUNNa1BfR1lsSmZCc3NFSmM1VGpSNk1oUQ",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZbHdndFlGUFVkdEp0NzN3VWRzc29ZcTk1YUdfUlB6OERpbkduZkh6UUFBM2Jkam5keFpLWlhKaUNUZlVmUEpnUEE2RkJFcGw3U3pyZXBFNm12QQ",
   "https://www.jagonews24.com/education/news/1195176",
   "https://www.prothomalo.com/bangladesh/district/2ev4peib57",
@@ -4999,13 +4992,16 @@
   "https://www.prothomalo.com/bangladesh/district/dmmngeocc3",
   "https://www.jagonews24.com/national/news/1196365",
   "https://www.dhakapost.com/politics/509719",
-  "https://www.jagonews24.com/national/news/1196364"
+  "https://www.jagonews24.com/national/news/1196364",
+  "https://www.dhakapost.com/national/509720",
+  "https://www.prothomalo.com/entertainment/bollywood/bdocmk8t0q",
+  "https://www.prothomalo.com/business/economics/p5gmod6arb",
+  "https://dailysangram.com/bangladesh/crime/oDGKQ2NSC8iw6368/",
+  "https://www.prothomalo.com/bangladesh/district/jnq6gnig60",
+  "https://www.jagonews24.com/sports/football/1196367",
+  "https://www.jagonews24.com/probash/news/1196366"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73790",
-   "time": "2026-12-25T15:10:42.962355+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/z7MVD7BTCp1OdWhW/",
    "time": "2026-12-25T15:21:03.895272+00:00"
@@ -12939,12 +12935,24 @@
    "url": "https://www.dhakapost.com/sports/509718",
    "source": "dhakapost",
    "time": "2027-01-01T15:01:03.754916+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509720",
+   "source": "dhakapost",
+   "time": "2027-01-01T15:10:46.171410+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/bollywood/bdocmk8t0q",
+   "source": "prothomalo",
+   "time": "2027-01-01T15:10:55.806500+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/p5gmod6arb",
+   "source": "prothomalo",
+   "time": "2027-01-01T15:11:06.425780+00:00"
   }
  ],
  "titles": [
-  "ভূরুঙ্গামারীতে যুক্ত হচ্ছে বিজিবির নতুন একটি ব্যাটালিয়ন",
-  "২০২৬ সালের কোন কোন সৌন্দর্যচর্চার ধারা ২০২৭ সালেও ধরে রাখবেন জেন-জি ও মিলেনিয়ালরা",
-  "এক দিনে লাখ বৃক্ষরোপণ, সবুজ চট্টগ্রাম গড়তে ডিসির উদ্যোগ",
   "ব্যালট থেকে শূন্যরেখা: আশায় শুরু ২০২৬ যেভাবে শেষ হলো অস্থিরতায়",
   "নতুন যুদ্ধ শুরুর আশঙ্কায় উচ্চসতর্কতায় ইসরায়েল",
   "এবার পাঠ্যপুস্তকেও ‘অপারেশন সিঁদুর’, ধর্ম ও নকশালমুক্ত ভারতের কাহিনি",
@@ -13241,7 +13249,10 @@
   "জনগণের অধিকার প্রতিষ্ঠা ও দুর্নীতিমুক্ত ঢাকা গড়তে সৎ নেতৃত্বের বিকল্প নেই: ডা. শফিকুর রহমান",
   "খ্রিষ্টীয় নববর্ষ উদ্‌যাপনকে কেন্দ্র করে শব্দদূষণ, ৯৯৯–এ ৬৮৯ কল",
   "অবৈধ আগ্নেয়াস্ত্র উদ্ধার কতটা সম্ভব, চ্যালেঞ্জ কোথায়?",
-  "৬৪ জেলায় ২০ খেলার অভিন্ন ক্যালেন্ডার"
+  "৬৪ জেলায় ২০ খেলার অভিন্ন ক্যালেন্ডার",
+  "প্রকৃত মুক্তিযোদ্ধাদের সম্মানী ভাতা বাড়ানোর উদ্যোগ নেওয়া হয়েছে",
+  "বালিতে দুর্ঘটনার পর ৯৩ দিন বিছানায়, কেমন আছেন নুসরাত",
+  "চট্টগ্রাম বন্দর দিয়ে কনটেইনার পরিবহন বেড়েছে ৩ শতাংশ"
  ],
  "seeded": [
   "banglanews24",
