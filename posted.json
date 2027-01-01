@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EUDJwT2k0QkZLdU1KNEJCb2RydWE1OEJVT3ZwRDlYSEpGM3E3NXZ0cXd3RUxKYXk3RGhCX2dPT1ZfdjIyQmo2OXJUU0NBRS1UTW5B",
-  "https://www.jagonews24.com/international/news/1195184",
   "https://www.dhakapost.com/jobs-career/508912",
   "https://www.jagonews24.com/probash/news/1195183",
   "https://www.dhakapost.com/sports/508911",
@@ -4999,13 +4997,11 @@
   "https://dailysangram.com/bangladesh/country-news/RKssWL8VIVcSBUpR/",
   "https://dailysangram.com/bangladesh/politics/d4lZV2j2m34ve0Fq/",
   "https://www.jagonews24.com/campus/news/1196360",
-  "https://www.dhakapost.com/country/509716"
+  "https://www.dhakapost.com/country/509716",
+  "https://dailysangram.com/bangladesh/capital/Eb8ok7eTwmGPeevx/",
+  "https://www.prothomalo.com/bangladesh/eh1f88dqhp"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/capital/NtpWI0n7fsVzbcRe/",
-   "time": "2026-12-25T14:50:43.800003+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73588",
    "time": "2026-12-25T14:57:49.436766+00:00"
@@ -12927,11 +12923,19 @@
    "url": "https://dailysangram.com/bangladesh/country-news/RKssWL8VIVcSBUpR/",
    "source": "dailysangram",
    "time": "2027-01-01T14:40:55.043580+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/capital/Eb8ok7eTwmGPeevx/",
+   "source": "dailysangram",
+   "time": "2027-01-01T14:50:46.935050+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/eh1f88dqhp",
+   "source": "prothomalo",
+   "time": "2027-01-01T14:50:56.230558+00:00"
   }
  ],
  "titles": [
-  "সুনামগঞ্জ-৩ আসনের এমপির সাথে জগন্নাথপুর উপজেলা জামায়াত নেতাদের সাক্ষাৎ",
-  "২৮ ডিসেম্বর বাংলাদেশ দখলের পরিকল্পনা ছিল: নাহিদ ইসলাম",
   "নতুন বছরের উপহার হিসেবে ভারতের প্রধানমন্ত্রী মোদিকে জামদানির কুর্তা পাঠালেন প্রধানমন্ত্রী তারেক রহমান",
   "আন্তর্জাতিক ইংলিশ অলিম্পিয়াডে স্বর্ণ জিতলেন নাগেশ্বরীর আরিশা",
   "ভূরুঙ্গামারীতে যুক্ত হচ্ছে বিজিবির নতুন একটি ব্যাটালিয়ন",
@@ -13229,7 +13233,9 @@
   "শিশুকে কি ঘুমানো শেখাতে হয়",
   "দিল্লি শেখ হাসিনার আনুগত্য নাকি জনগণের সঙ্গে বন্ধুত্ব চায়, জানতে চায় বাংলাদেশ",
   "নতুন বছরের প্রথম দিনেই পাহাড়ের সৌন্দর্য উপভোগে খাগড়াছড়িতে পর্যটকের ঢল",
-  "“হিংসা নয়, পরিবর্তনের রাজনীতি চান তারেক রহমান”- আবু তাহের প্রধান"
+  "“হিংসা নয়, পরিবর্তনের রাজনীতি চান তারেক রহমান”- আবু তাহের প্রধান",
+  "জনগণের অধিকার প্রতিষ্ঠা ও দুর্নীতিমুক্ত ঢাকা গড়তে সৎ নেতৃত্বের বিকল্প নেই: ডা. শফিকুর রহমান",
+  "খ্রিষ্টীয় নববর্ষ উদ্‌যাপনকে কেন্দ্র করে শব্দদূষণ, ৯৯৯–এ ৬৮৯ কল"
  ],
  "seeded": [
   "banglanews24",
