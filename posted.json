@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZbHdndFlGUFVkdEp0NzN3VWRzc29ZcTk1YUdfUlB6OERpbkduZkh6UUFBM2Jkam5keFpLWlhKaUNUZlVmUEpnUEE2RkJFcGw3U3pyZXBFNm12QQ",
-  "https://www.jagonews24.com/education/news/1195176",
-  "https://www.prothomalo.com/bangladesh/district/2ev4peib57",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pMXJyQjlkT0g3TVdWUzZhaU9tUldjaGh3UmZBUi1kSTliWE9Mc0tTd2k1N3Zhd19YT2tmcFE1NTdkUW82SFpIRXJMT3FHTmUwdHNWVXpqc24",
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RVm1VMWgyUkRIcnRMSXItQmF4dW51ald2TXBYRGEtdkRLSVFibmpYTTlqbG5DZ0t1Wk9zNEFnemdLTkhVNWhNR3kyczhoQmJDSVdCdlU4YnVEMWNMQTZMXzJIeHNkN2FHazU0Zy16RGs2NVVudERuaEhzOA",
-  "https://www.jagonews24.com/country/news/1195175",
-  "https://www.prothomalo.com/video/bangladesh/o3ja4gg169",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRbmtxdnVmWDhobTgzWFI2aUFyNzFfLTdfbzktaEVYNmFibzhyT213YWtTVkFoZWFkMm9NcGFIV0RHOW4wZ3Z1SHlybFM5cTVpMk5zM3hzcjY",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RR3hXWEtiUk13OUNOSm5Na0NVT1dheElINGpsN1hhY3pRQVRPMzRpSDJ5VnBkZWl0SWJaVVdiaGRuSHRpMmw1cDBrSWV5bFBadE1DRWc3OA",
   "https://www.prothomalo.com/video/bangladesh/pcswlqx3hs",
@@ -4999,13 +4992,16 @@
   "https://dailysangram.com/bangladesh/crime/oDGKQ2NSC8iw6368/",
   "https://www.prothomalo.com/bangladesh/district/jnq6gnig60",
   "https://www.jagonews24.com/sports/football/1196367",
-  "https://www.jagonews24.com/probash/news/1196366"
+  "https://www.jagonews24.com/probash/news/1196366",
+  "https://www.prothomalo.com/bangladesh/district/cbgs7mq5he",
+  "https://www.dhakapost.com/country/509721",
+  "https://www.dhakapost.com/national/509717",
+  "https://www.prothomalo.com/sports/cricket/unryrsq4sn",
+  "https://www.jagonews24.com/country/news/1196369",
+  "https://www.jagonews24.com/economy/news/1196368",
+  "https://news.google.com/rss/articles/CBMi6gRBVV95cUxNMTl6OVNxTU9odUhISUVtMzV5TUlyeEw1ZE9fUnNmYXNjZzdwSkJ4dkxYVkFxRUlvelp0TWdqS2VGMjktLURzaDNkQW55NUdzYkMtUlk5NmVlM2xYLUxVZnRGdU1wUUluRnZ4SW1vOEJENEN1LUJkNjltdjBnNGNuM2NmWDdnZE8yUU5lTkotYW9ZUmFFT3Q0VHhRNzg5N09DZHFKRFgzajNpaC1Fbk9ZaUs1NGlCV1FwM3dlcVhyTDVFUzBZTHZTYUxHNEZxTDFpeDh2anhvdUtJTUd4ck5jMnAxRjhhdDRiOThqU2gtR1lQd0RGR0RDc2pzbFU3NjRRVjFJTVdkcmlLZEd4WTFMejVLMWw0Z1RhQlIwNUFHdmtvVDhsZFUxa3B6bVJUa3JkT3dfcUhLY0RYbHVIWVNVckhwSEV6VXdIZVFfM1lGUGFRd2pFcHNrWEVUdWV3SFhyS1JLek1HSmlQNThydVV2eEgtNldjQ3B5ckJXSTZGTDFKTFFCVzg0SWszOEdNamhxVFdTN2hsdnE2dGRTeXB4cmRlbFVRSWFQaEZaQV9KTFhnRDVmeUFjSGgtMVRHOXp1YW9CVUltMVgwZzlCVTNEQXl5TkFlc0JYZkR6UFJxaWtUSmx3djJHSGo4RWdPX0d6M29TWmo3QnIyREhsNUxJb0YybTRmSHNYMk40R1ZHRzZkWVZYbjgzbHp3ZEhmYnhtd1YwX1lVbHFfRHdqdE42YXdnd0lJUk13NUVOaUpzdG83SlNzdXRIYTFsZnh0YkJXU1VycklwVlJMWkU4alcwQ09wVjVIOEhXT2fSAe8EQVVfeXFMTjhKbHQ1UzFMMFJwNy1sZkRINjd3MzJ1Njg0c2VNTm5CYkIxaW91MlhJRkxXcDk5ZzZiWmNoQWg3WVFyQVpyajdsVmdCekduZHFtaUFFU09XVlE2RW81YW9xQ2UxZ1JIdUV2ZVQybG9UUGVONmtJdU11MnhNaVNjSWR4akZhdzJxeGpsci1jZTVMMm1QNnlZN3VlVDA4VWt2c0ZBb2dGcnBDQ24tRFo1cWdPSUlDRmJOdV9iZFV3Si16bnAzN29vM3hhYUlCRTZ6WDl4dC1GdXRhTTd3cFVWRHhsRE5vQVZLV0ozZDVlQXFBMnZ0ZVROWVZ4Zmk4T19PTnhJYUxUcVdxUjB6ZEp3cHZ5M3V0SWdoNi0ydXdGbG15alVyYy03c0E3eTZBUWxLMFpTcG5kMFNVMTRYaWF6UDdTQ0FXWG0xUTRfYmhKaHc3eGpDNnZZS2EyNXFDUWZCNHhXb1EwNS14VF83QThLeTJ1c3FXanpRRWNGYkQzZWpzaldrRVhjSU9YN0VwTW1EUlZTdWpkZ2REMUJJN1lFLTYxai1TYjZXMDVrWWJWa3U2cDRYc1JGUGhDOW1HSzJ3SnBuMi0tY19DSGxIbVo3OWQyaTdldVlhNVpjT1BGcWNCUk9Fak5QY3dJRXpCcnJUalloSFlJMF85NktTVjg5ZUtyWHJOV3BKTlpXQVpEV21pNG03eElRRVFOZ3lLcThGMWZ5UTlYZldVRjhjUHhKVExudDREb2N3djZFUWJFZVdaa05yX3YxLV83TDJfTVlBUWNwNGZZaWdnZ0N6NGR0ZElDYjhyS3ZEb245T0R3VjA"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/z7MVD7BTCp1OdWhW/",
-   "time": "2026-12-25T15:21:03.895272+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/capital/WTND3rBgbRFkeRwO/",
    "time": "2026-12-25T15:51:08.868579+00:00"
@@ -12950,13 +12946,29 @@
    "url": "https://www.prothomalo.com/business/economics/p5gmod6arb",
    "source": "prothomalo",
    "time": "2027-01-01T15:11:06.425780+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/cbgs7mq5he",
+   "source": "prothomalo",
+   "time": "2027-01-01T15:20:48.944430+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509721",
+   "source": "dhakapost",
+   "time": "2027-01-01T15:20:59.012240+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509717",
+   "source": "dhakapost",
+   "time": "2027-01-01T15:21:10.891759+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/cricket/unryrsq4sn",
+   "source": "prothomalo",
+   "time": "2027-01-01T15:21:19.717026+00:00"
   }
  ],
  "titles": [
-  "ব্যালট থেকে শূন্যরেখা: আশায় শুরু ২০২৬ যেভাবে শেষ হলো অস্থিরতায়",
-  "নতুন যুদ্ধ শুরুর আশঙ্কায় উচ্চসতর্কতায় ইসরায়েল",
-  "এবার পাঠ্যপুস্তকেও ‘অপারেশন সিঁদুর’, ধর্ম ও নকশালমুক্ত ভারতের কাহিনি",
-  "জামালপুর জেলা প্রেস ক্লাবের সভাপতি শুভ্র, সম্পাদক তানভীর",
   "সিলেটে গণতান্ত্রিক ছাত্র জোট ও ছাত্রশক্তির সংঘর্ষ, আহত ৮",
   "ভাঙ্গায় থামবে না মধুমতি এক্সপ্রেস, ১ জানুয়ারি থেকে চলাচল শুরু",
   "শেরপুর-৩ আসনের জামায়াত প্রার্থী মারা গেছেন",
@@ -13252,7 +13264,11 @@
   "৬৪ জেলায় ২০ খেলার অভিন্ন ক্যালেন্ডার",
   "প্রকৃত মুক্তিযোদ্ধাদের সম্মানী ভাতা বাড়ানোর উদ্যোগ নেওয়া হয়েছে",
   "বালিতে দুর্ঘটনার পর ৯৩ দিন বিছানায়, কেমন আছেন নুসরাত",
-  "চট্টগ্রাম বন্দর দিয়ে কনটেইনার পরিবহন বেড়েছে ৩ শতাংশ"
+  "চট্টগ্রাম বন্দর দিয়ে কনটেইনার পরিবহন বেড়েছে ৩ শতাংশ",
+  "রাতে আতশবাজির বিকট শব্দ, সকালে গাছের নিচে পড়ে আছে মৃত পাখি",
+  "বাংলাদেশকে তাঁবেদার রাষ্ট্র বানানোর প্রকল্প থেকে সরে আসেনি হাসিনা",
+  "শনিবার রাজবাড়ীর যেসব এলাকায় ৮ ঘণ্টা বিদ্যুৎ থাকবে না",
+  "পন্টিং, গিলক্রিস্ট, ওয়ার্নদের তৈরির সেই কারখানা ফিরিয়ে আনতে চান চ্যাপেল"
  ],
  "seeded": [
   "banglanews24",
