@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/national/508876",
-  "https://www.dhakapost.com/national/508874",
-  "https://www.dhakapost.com/country/508873",
-  "https://www.jagonews24.com/economy/news/1195137",
-  "https://www.jagonews24.com/international/news/1195136",
-  "https://www.mzamin.com/article/75043",
-  "https://www.jagonews24.com/jago-jobs/news/1195135",
   "https://www.jagonews24.com/country/news/1195133",
   "https://www.dhakapost.com/sports/508872",
   "https://www.jagonews24.com/international/news/1195128",
@@ -4999,17 +4992,16 @@
   "https://www.jagonews24.com/campus/news/1196334",
   "https://www.jagonews24.com/sports/news/1196333",
   "https://dailysangram.com/bangladesh/country-news/UHtJ0u7VJ6wSh6wO/",
-  "https://www.prothomalo.com/video/bangladesh/nni22oxhgu"
+  "https://www.prothomalo.com/video/bangladesh/nni22oxhgu",
+  "https://www.prothomalo.com/lifestyle/health/qzteurdkzp",
+  "https://www.dhakapost.com/mass-media/509702",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IRXRMdW5Vd3dLQVhobDB0d2xzcEZtMUF4aFF6UWRDdjFMNkk2TDRrNUhpWGVKZG5ha056eEI2NXRQNDVfUWRkZmFDTVN1WXg4Sjc2cGlvVUhvVTJGdlJjUHNYODNRcjg",
+  "https://bangla.bdnews24.com/samagrabangladesh/js0xm5y9c3",
+  "https://www.jagonews24.com/country/news/1196344",
+  "https://www.prothomalo.com/fun/33e3lsp6ia",
+  "https://www.dhakapost.com/politics/509700"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73543",
-   "time": "2026-12-25T13:20:38.830627+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73542",
-   "time": "2026-12-25T13:20:51.285387+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/73xGoUAPqy4gCQr9/",
    "time": "2026-12-25T13:30:45.547559+00:00"
@@ -12877,12 +12869,24 @@
    "url": "https://www.prothomalo.com/video/bangladesh/nni22oxhgu",
    "source": "prothomalo",
    "time": "2027-01-01T13:10:58.333468+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/health/qzteurdkzp",
+   "source": "prothomalo",
+   "time": "2027-01-01T13:21:03.433704+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/mass-media/509702",
+   "source": "dhakapost",
+   "time": "2027-01-01T13:21:14.415943+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/samagrabangladesh/js0xm5y9c3",
+   "source": "bdnews24",
+   "time": "2027-01-01T13:21:26.004584+00:00"
   }
  ],
  "titles": [
-  "পৃথিবীর সব মানুষ একসঙ্গে লাফ দিলে কী হবে",
-  "নববর্ষে জাতীয় ঐক্য ও অর্থনৈতিক সমৃদ্ধি অর্জনে রাষ্ট্রপতির আহ্বান",
-  "দলমত নির্বিশেষে আমাদের লড়াই আধিপত্যবাদের বিরুদ্ধে : নাসীরুদ্দীন পাটওয়ারী",
   "শুক্রবার জবির ‘এ’ ইউনিটের ভর্তি পরীক্ষা, আসনপ্রতি লড়াই ৭৩ জন",
   "শীতেও সবজির দাম চড়া, নতুন বছরে স্বস্তি চান ক্রেতারা",
   "২০২৭ সালে উড্ডয়ন করে ২০২৬ সালে অবতরণ করছে ৩৭টি ফ্লাইট",
@@ -13179,7 +13183,10 @@
   "নতুন বছর ঘিরে ১ হাজার ৪০০ যুদ্ধবন্দী বিনিময় রাশিয়া-ইউক্রেনের",
   "সন্ধ্যায় সারা দিনের খবর",
   "গাজীপুরবাসীকে নতুন বছরের শুভেচ্ছা জানিয়ে নতুন বাংলাদেশ গড়ার আহ্বান জাহাঙ্গীর আলমের",
-  "‘ডিয়ার পিএম আঙ্কেল’ লেখা শিশুর চিরকুট পেলেন প্রধানমন্ত্রী"
+  "‘ডিয়ার পিএম আঙ্কেল’ লেখা শিশুর চিরকুট পেলেন প্রধানমন্ত্রী",
+  "ডক্টরস শু কি সত্যিই পায়ের জন্য ভালো",
+  "বাসসের সাবেক প্রধান সম্পাদক আমান উল্লাহ আর নেই",
+  "ইজতেমা ময়দানে আইনশৃঙ্খলার অবনতির সম্ভাবনা নেই: মীর শাহে আলম"
  ],
  "seeded": [
   "banglanews24",
