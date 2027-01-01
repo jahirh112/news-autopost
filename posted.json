@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/economy/news/1195223",
   "https://www.mzamin.com/article/75056",
   "https://www.prothomalo.com/bangladesh/t6lulrimlk",
   "https://www.prothomalo.com/lifestyle/health/2guti03dpx",
@@ -4999,45 +4998,10 @@
   "https://www.prothomalo.com/onnoalo/books/itltvdm7k1",
   "https://www.prothomalo.com/entertainment/hollywood/ub33pv0syq",
   "https://www.jagonews24.com/politics/news/1196395",
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WdTFXM0FlQ0J2VExLeUlLMzF3YkI1ekIwemhBaXJNWW9VVTl0UVZwZ2VwckUxSjluRTFDZmN0eEFKMWdDQkxaNE5oRWp2bmYzcUhEYjlPbGc0VWQ5VmJDUUtDUUlhRlotS2RiZmxPcw"
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WdTFXM0FlQ0J2VExLeUlLMzF3YkI1ekIwemhBaXJNWW9VVTl0UVZwZ2VwckUxSjluRTFDZmN0eEFKMWdDQkxaNE5oRWp2bmYzcUhEYjlPbGc0VWQ5VmJDUUtDUUlhRlotS2RiZmxPcw",
+  "https://www.prothomalo.com/sports/football/ogxex8j9g2"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73806",
-   "time": "2026-12-25T18:31:04.874660+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73804",
-   "time": "2026-12-25T18:31:16.754010+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73584",
-   "time": "2026-12-25T18:31:29.357990+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73583",
-   "time": "2026-12-25T18:31:39.478441+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73582",
-   "time": "2026-12-25T18:31:49.891409+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73581",
-   "time": "2026-12-25T18:31:59.242696+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73580",
-   "time": "2026-12-25T18:32:09.331324+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73579",
-   "time": "2026-12-25T18:32:19.048358+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73853",
-   "time": "2026-12-25T18:40:35.673773+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73852",
    "time": "2026-12-25T18:40:45.087678+00:00"
@@ -12947,10 +12911,14 @@
    "url": "https://www.prothomalo.com/entertainment/hollywood/ub33pv0syq",
    "source": "prothomalo",
    "time": "2027-01-01T18:30:57.806082+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/football/ogxex8j9g2",
+   "source": "prothomalo",
+   "time": "2027-01-01T18:40:39.403493+00:00"
   }
  ],
  "titles": [
-  "হঠাৎ বিকট শব্দ, মহাসড়কে গাড়ি থামতেই গলায় ছুরি ধরে ডাকাত দল",
   "সুদ ২–৩ শতাংশ কমলে ৮১ শতাংশ উদ্যোক্তা ঋণ ৫০ শতাংশ বেশি নেবেন",
   "টানা ৮ বছর গ্রাহকের কাছে দেশসেরা ব্র্যান্ড বিকাশ",
   "যশোর ও নড়াইলের ডিসিকেও সরানো হলো",
@@ -13249,7 +13217,8 @@
   "নাশকতায় জড়িতদের খোঁজ, অস্ত্র উদ্ধারে বিশেষ জোর",
   "কৃষি গুচ্ছের ভর্তি পরীক্ষায় জালিয়াতির ছক, চক্রের মূল হোতাসহ গ্রেপ্তার ২",
   "নতুন বছরে নজর কাড়বে যে ১০ বই",
-  "২০২৭ সালে হলিউডে তারকার মেলা, যে ১০ সিনেমার অপেক্ষা"
+  "২০২৭ সালে হলিউডে তারকার মেলা, যে ১০ সিনেমার অপেক্ষা",
+  "অনুশীলনে মাথায় গুরুতর চোট, মারা গেলেন ব্রাজিলিয়ান ফুটবলার"
  ],
  "seeded": [
   "banglanews24",
