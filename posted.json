@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCQTRQdGM1QjZtNjZlYVlISEVHU0xUUm1vc0RNTVo4bmo5MmVNb2F0RVlRREt5NE9pckZjTVkteXV6Sk84VDBnTjdVSWFtYjlVbUVn",
   "https://www.jugantor.com/national/1205573",
   "https://news.google.com/rss/articles/CBMiowRBVV95cUxNN1NBeXdKX2otOGY2c2dUcWtHREpVVHpSZkg4SF9HV280QnlKZ1dzQWRuTGszeVFXd1JfVXhleGRxNUVXTDdIWk1COUVTaHNEMGNlbm1xeklkMHAxdk10WTBiM3J6VGRZeVFQeC1TcDBVTlVnNlFZZjUtVF9rSXkzRHdrbkYxUkxCUjZuMVhRLW9hS0NyZWYtbEswd3JSbUdkNko1ZldtVHctaDR1cUhDbldIREY1ZTljM2NLX0ZpTG5pNHpNT3N4WlJWOW9nZ282eHJ3MndSTmJuUkRPaDJMeWl0Q0VIcEJhTzhwQTR4TnJCU1VxazNJOHJjb0NTQXAxNGZySG42RDJWY2hhTWJVR2N4UFloTWh1TlBmUkYydllBOVZxSDlqY0hZQWw5bnhMeXFDVU1hS1M0eUszTmxtWkRERTdHMl9MSjBhQndOb1RpUHlzcktwdlF5YXZub2t5Xy1CMnp2OEFsTExnSzVNdXh5dDJxcFd1MEJmTXlFXzh5MTlYNWRLQTRWVVh5cFVaYkIyM25aY0VpdHBKc0U3dDJMY3BENVdDbjFXWkJqRVNEZks3aE94cDhpcjVyWUY4anVRUjJxZFFJeWFVeDIycGoxU2t6dkpoTWV6VkdLd0FYamZGLVBQbk42Qkd3S1piTUdpSkxMeTMyaGJKSzdOcUZ3eW1tbkdLX0VEcG9IeGJ4bEJHZWN1eXJrSkV1Z1l2bk9N0gGoBEFVX3lxTE5SdFlNLXhPRDFBdjZVclUyS294ZzFwRWFMU1RPNjZNLXFpX0Q4NzNUckI0clhZZGlPUjNQR29URFFzblowUDNSRDNxbzdUcXhDUDREYnhqdVVia1UxRkt5djhobWdsOTBZUktNQno5ODUyWDdJaElQSGZDQl9CMHdVY2FCNXhncHB2UDdHVzcteEsxX0x4TE9ESFlsRTBZZm5MSmYzUlNWNkw1OWRxYjVQQm9QSHBybmZ2X01TVW1XN1hqZDZlLTR5dUhkcG1MYkFlclhVcnYyc3YwalZzd2RMTGtzVloyX3cwaVJCQ0V6YzhsaE5IXzIyX1ZnWTk1dWl1MG90RV9sMGpiX2w4a2FCakxWNGc4YjBja1paUjlTTGcxQUFvU2FoVC15QkEwNlQ3MmdUT0pZc21vd1dHXzNhdjEtUUh6eThLVHZvZ2pvRE9UTFZSVzI0YWVDWkVjUDh0UlYxYXZMeldNUG9EREo4aVhiOEd5MUFaZm1NeFhkN0FYdExFb2tKU1FmQ2d1ekFBbFdPcF9TWG1TNENELU81eEpPSERQZE04NWsweXNiMzhKeU9SYlphZWNjM3hFbi1CUXdlT1luOWRTb1M5M2k0NEV0TDJCWmtKRVo1enE5emhOeVhnMDJuUE1rUWRlckJKMjlCdTgtZXh3WXNxT0l4b1ZpZjRPaDlvclJFMGd5d3Q5UUJlSWhtek9GMENZWTA4MGd5ajg1eA",
   "https://www.mzamin.com/article/74999",
@@ -4999,7 +4998,8 @@
   "https://www.jagonews24.com/international/news/1196232",
   "https://www.prothomalo.com/business/bank/pdmaa-byaank-kiibhaabe-ddubl",
   "https://www.jagonews24.com/sports/football/1196231",
-  "https://www.jagonews24.com/country/news/1196230"
+  "https://www.jagonews24.com/country/news/1196230",
+  "https://www.kishoralo.com/feature/ul8zqvjbmw"
  ],
  "posts": [
   {
@@ -12659,10 +12659,14 @@
    "url": "https://www.dhakapost.com/national/509623",
    "source": "dhakapost",
    "time": "2027-01-01T07:01:41.768427+00:00"
+  },
+  {
+   "url": "https://www.kishoralo.com/feature/ul8zqvjbmw",
+   "source": "prothomalo",
+   "time": "2027-01-01T07:10:47.370779+00:00"
   }
  ],
  "titles": [
-  "মনোবলে ধাক্কা, অনিশ্চয়তায় কার্যক্রম নিষিদ্ধ আ.লীগের নেতা–কর্মীরা",
   "বিতর্ক-বিসংবাদ, ভারতের ‘ট্রিপল’, অস্ট্রেলিয়ার সাত আর সূর্যবংশীর বছর",
   "বিশ্বকাপের ফাইনাল নিয়ে স্পেন-মরক্কোর লড়াই",
   "ইউক্রেন যুদ্ধ : নতুন বছর উপলক্ষে ৪৮ ঘণ্টার যুদ্ধবিরতি ঘোষণা করল রাশিয়া",
@@ -12961,7 +12965,8 @@
   "বিমায় আস্থা ফেরাতে দ্রুত দাবি নিষ্পত্তি জরুরি",
   "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান",
   "নতুন বছরে আরও ভালো গল্প নিয়ে আসতে চাই : মোস্তফা কামাল রাজ",
-  "আজ থেকে ট্রেনের অগ্রিম টিকিট বিক্রি ৭ দিন আগে"
+  "আজ থেকে ট্রেনের অগ্রিম টিকিট বিক্রি ৭ দিন আগে",
+  "নাবিল মুহতাসিমের গল্প—মন-জানালা"
  ],
  "seeded": [
   "banglanews24",
