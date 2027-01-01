@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/national/508878",
   "https://www.dhakapost.com/country/508877",
   "https://www.dhakapost.com/national/508876",
   "https://www.dhakapost.com/national/508874",
@@ -4999,13 +4998,10 @@
   "https://www.prothomalo.com/bangladesh/jjk72ulrnk",
   "https://dailysangram.com/bangladesh/politics/zFP13LjASwnTBCf2/",
   "https://www.jagonews24.com/campus/news/1196334",
-  "https://www.jagonews24.com/sports/news/1196333"
+  "https://www.jagonews24.com/sports/news/1196333",
+  "https://dailysangram.com/bangladesh/country-news/UHtJ0u7VJ6wSh6wO/"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/education-campus/pObaD6RjIxb6fqEy/",
-   "time": "2026-12-25T13:00:56.238610+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/8aHAxlUDTVZORAC1/",
    "time": "2026-12-25T13:01:05.759293+00:00"
@@ -12875,10 +12871,14 @@
    "url": "https://www.prothomalo.com/bangladesh/jjk72ulrnk",
    "source": "prothomalo",
    "time": "2027-01-01T12:51:05.273251+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/UHtJ0u7VJ6wSh6wO/",
+   "source": "dailysangram",
+   "time": "2027-01-01T13:00:53.159202+00:00"
   }
  ],
  "titles": [
-  "বছরের শেষ প্রান্তে দাঁড়িয়ে মুমিনের ৭ করণীয়",
   "প্ল্যাটফর্ম অব মেডিকেল অ্যান্ড ডেন্টাল সোসাইটির নতুন সভাপতি স্বর্ণা, সম্পাদক ইরফানুর",
   "পৃথিবীর সব মানুষ একসঙ্গে লাফ দিলে কী হবে",
   "নববর্ষে জাতীয় ঐক্য ও অর্থনৈতিক সমৃদ্ধি অর্জনে রাষ্ট্রপতির আহ্বান",
@@ -13177,7 +13177,8 @@
   "সিনেমা বানাবেন নির্মাতা অমি, যা বললেন",
   "মোদিকে নববর্ষের শুভেচ্ছা তারেক রহমানের, সম্পর্কে নতুন শুরুর আশা",
   "নতুন বছর ঘিরে ১ হাজার ৪০০ যুদ্ধবন্দী বিনিময় রাশিয়া-ইউক্রেনের",
-  "সন্ধ্যায় সারা দিনের খবর"
+  "সন্ধ্যায় সারা দিনের খবর",
+  "গাজীপুরবাসীকে নতুন বছরের শুভেচ্ছা জানিয়ে নতুন বাংলাদেশ গড়ার আহ্বান জাহাঙ্গীর আলমের"
  ],
  "seeded": [
   "banglanews24",
