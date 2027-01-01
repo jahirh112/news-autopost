@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzcC1qTHhJT2Y1QTZZUGRSbGtCWldsVXZtWW1zUU5halI3V2tlU3MyTk5hVzY4Qk9NRkdfcDM0TERtdExycmNJLWZzMFJwTFVvbGVWM3hPdWR6V1Zvc2xjMC1MWkpCS0x2THNlZjNVaw",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tdlZYYU9qeHR1aTNYNURrQUNTU1dkYV8tR0YwYVRncmEwSVk5RTJab2NsdW9TTl9tT29tOG81VGNEV0N1ajlmWmpBMTJnOWRSTUhfdFFnR0ZJZw",
-  "https://www.prothomalo.com/bangladesh/district/1udczoppl6",
   "https://www.dhakapost.com/international/508830",
   "https://www.prothomalo.com/entertainment/bollywood/plfyrt4c3c",
   "https://www.dhakapost.com/opinion/508828",
@@ -4999,13 +4996,12 @@
   "https://www.dhakapost.com/probash/509671",
   "https://www.jagonews24.com/jago-jobs/news/1196298",
   "https://www.jagonews24.com/country/news/1196296",
-  "https://www.jagonews24.com/politics/news/1196294"
+  "https://www.jagonews24.com/politics/news/1196294",
+  "https://www.dhakapost.com/country/509673",
+  "https://dailysangram.com/bangladesh/politics/OC79nwY4NtYJlmdH/",
+  "https://www.jagonews24.com/politics/news/1196301"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/national/F0ktJ1hwZKvOt5B8/",
-   "time": "2026-12-25T11:10:45.896466+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73537",
    "time": "2026-12-25T11:20:37.209169+00:00"
@@ -12856,10 +12852,14 @@
    "url": "https://www.dhakapost.com/probash/509671",
    "source": "dhakapost",
    "time": "2027-01-01T11:01:16.187536+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509673",
+   "source": "dhakapost",
+   "time": "2027-01-01T11:10:46.535967+00:00"
   }
  ],
  "titles": [
-  "ওয়ার্ডভিত্তিক মাস্টারপ্ল্যানের মাধ্যমে নাগরিক সেবা নিশ্চিত করা হবে: মেয়রপ্রার্থী সেলিম উদ্দিন",
   "সংসদ ভবনে বেগম খালেদা জিয়ার স্মরণসভায় মোনাজাত করলেন ডা. শফিকুর রহমান",
   "কালোর আভিজাত্যে সাফা, দেখুন ৫টি ছবি",
   "কক্সবাজারে নেই পর্যটকদের ঢল, উন্মুক্ত আয়োজনে নিষেধাজ্ঞা",
@@ -13158,7 +13158,8 @@
   "বার্সেলোনার বেঞ্চ থেকে ইতিহাসের পাতায় তোরেস",
   "তেঁতুলিয়ায় বাংলাদেশে অনুপ্রবেশ করা বিএসএফ সদস্য স্থানীয়দের হাতে আটক",
   "ফারাক্কা চুক্তির প্রভাবে শুধু বাংলাদেশ নয়, ভারতও ক্ষতিগ্রস্ত হবে",
-  "আমিরাতে বেগম খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষ্যে দোয়া মাহফিল"
+  "আমিরাতে বেগম খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষ্যে দোয়া মাহফিল",
+  "চুয়াডাঙ্গায় ইউএনওর হস্তক্ষেপে বন্ধ হলো ১৪ বছরের কিশোরীর বাল্যবিবাহ"
  ],
  "seeded": [
   "banglanews24",
