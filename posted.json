@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/jobs-career/508912",
-  "https://www.jagonews24.com/probash/news/1195183",
-  "https://www.dhakapost.com/sports/508911",
-  "https://www.prothomalo.com/chakri/employment/aq0rfvi45t",
-  "https://www.jagonews24.com/international/news/1195181",
-  "https://www.jagonews24.com/country/news/1195180",
   "https://www.jagonews24.com/national/news/1195179",
   "https://www.bondhushava.com/feature/9xqnnv7ii6",
   "https://www.prothomalo.com/fun/ann0yz0y9p",
@@ -4999,13 +4993,15 @@
   "https://www.jagonews24.com/campus/news/1196360",
   "https://www.dhakapost.com/country/509716",
   "https://dailysangram.com/bangladesh/capital/Eb8ok7eTwmGPeevx/",
-  "https://www.prothomalo.com/bangladesh/eh1f88dqhp"
+  "https://www.prothomalo.com/bangladesh/eh1f88dqhp",
+  "https://www.bbc.com/bengali/articles/cqn44gxw1d2ko",
+  "https://www.dhakapost.com/sports/509718",
+  "https://www.prothomalo.com/bangladesh/district/dmmngeocc3",
+  "https://www.jagonews24.com/national/news/1196365",
+  "https://www.dhakapost.com/politics/509719",
+  "https://www.jagonews24.com/national/news/1196364"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73588",
-   "time": "2026-12-25T14:57:49.436766+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73790",
    "time": "2026-12-25T15:10:42.962355+00:00"
@@ -12933,11 +12929,19 @@
    "url": "https://www.prothomalo.com/bangladesh/eh1f88dqhp",
    "source": "prothomalo",
    "time": "2027-01-01T14:50:56.230558+00:00"
+  },
+  {
+   "url": "https://www.bbc.com/bengali/articles/cqn44gxw1d2ko",
+   "source": "bbc_bn",
+   "time": "2027-01-01T15:00:54.589011+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509718",
+   "source": "dhakapost",
+   "time": "2027-01-01T15:01:03.754916+00:00"
   }
  ],
  "titles": [
-  "নতুন বছরের উপহার হিসেবে ভারতের প্রধানমন্ত্রী মোদিকে জামদানির কুর্তা পাঠালেন প্রধানমন্ত্রী তারেক রহমান",
-  "আন্তর্জাতিক ইংলিশ অলিম্পিয়াডে স্বর্ণ জিতলেন নাগেশ্বরীর আরিশা",
   "ভূরুঙ্গামারীতে যুক্ত হচ্ছে বিজিবির নতুন একটি ব্যাটালিয়ন",
   "২০২৬ সালের কোন কোন সৌন্দর্যচর্চার ধারা ২০২৭ সালেও ধরে রাখবেন জেন-জি ও মিলেনিয়ালরা",
   "এক দিনে লাখ বৃক্ষরোপণ, সবুজ চট্টগ্রাম গড়তে ডিসির উদ্যোগ",
@@ -13235,7 +13239,9 @@
   "নতুন বছরের প্রথম দিনেই পাহাড়ের সৌন্দর্য উপভোগে খাগড়াছড়িতে পর্যটকের ঢল",
   "“হিংসা নয়, পরিবর্তনের রাজনীতি চান তারেক রহমান”- আবু তাহের প্রধান",
   "জনগণের অধিকার প্রতিষ্ঠা ও দুর্নীতিমুক্ত ঢাকা গড়তে সৎ নেতৃত্বের বিকল্প নেই: ডা. শফিকুর রহমান",
-  "খ্রিষ্টীয় নববর্ষ উদ্‌যাপনকে কেন্দ্র করে শব্দদূষণ, ৯৯৯–এ ৬৮৯ কল"
+  "খ্রিষ্টীয় নববর্ষ উদ্‌যাপনকে কেন্দ্র করে শব্দদূষণ, ৯৯৯–এ ৬৮৯ কল",
+  "অবৈধ আগ্নেয়াস্ত্র উদ্ধার কতটা সম্ভব, চ্যালেঞ্জ কোথায়?",
+  "৬৪ জেলায় ২০ খেলার অভিন্ন ক্যালেন্ডার"
  ],
  "seeded": [
   "banglanews24",
