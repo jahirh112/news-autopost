@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/sports/508758",
-  "https://www.prothomalo.com/bangladesh/district/zouzlkryfa",
-  "https://www.dhakapost.com/national/508757",
-  "https://www.dhakapost.com/sports/508756",
-  "https://www.dhakapost.com/international/508750",
-  "https://www.dhakapost.com/national/508749",
-  "https://www.dhakapost.com/entertainment/508748",
-  "https://www.dhakapost.com/national/508747",
-  "https://www.dhakapost.com/national/508740",
-  "https://dailysangram.com/bangladesh/national/6WDDqqkHTXHz/",
   "https://www.jagonews24.com/country/news/1194986",
   "https://www.jagonews24.com/politics/news/1194985",
   "https://www.jagonews24.com/sports/cricket/1194984",
@@ -4999,7 +4989,17 @@
   "https://www.dhakapost.com/country/509574",
   "https://www.jagonews24.com/law-courts/news/1196167",
   "https://www.jagonews24.com/country/news/1196166",
-  "https://www.jagonews24.com/national/news/1196165"
+  "https://www.jagonews24.com/national/news/1196165",
+  "https://www.prothomalo.com/onnoalo/poem/6o4vdpqekm",
+  "https://www.dhakapost.com/national/509578",
+  "https://www.prothomalo.com/world/asia/mjykfhknc8",
+  "https://www.prothomalo.com/business/economics/w0pdwdonq5",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HbFM2WlExaDhDS0xwQnpfOUFNQWJoWk1ERU82SFpBZ2R2NDg0bXhZd1VIai1sMWpjWkkzVzFuUllTWXk3VHNSTTBzMk1SSFFXN1lOQ0FOajhlczlUazVJYnh6OThyWUFwc2w5YlI1Tk4ydGJS",
+  "https://www.banglanews24.com/international/news/bd/1703155.details",
+  "https://www.prothomalo.com/entertainment/dhallywood/kyo56pwp4q",
+  "https://www.jagonews24.com/law-courts/news/1196169",
+  "https://www.jagonews24.com/religion/islam/1196168",
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVYkFrYlFsSHZrOFVsNXI3T2FOd1Q2dkJDa0FaX0RpN3Zpem8zdDZ4b1Vta1NETk9VOXBWUEJxdUExVGhZVHl2d3A3VjYwVDd4Wl9SZA"
  ],
  "posts": [
   {
@@ -12236,15 +12236,39 @@
    "url": "https://www.dhakapost.com/country/509574",
    "source": "dhakapost",
    "time": "2027-01-01T02:21:37.822592+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/poem/6o4vdpqekm",
+   "source": "prothomalo",
+   "time": "2027-01-01T02:28:31.051369+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509578",
+   "source": "dhakapost",
+   "time": "2027-01-01T02:28:40.671171+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/asia/mjykfhknc8",
+   "source": "prothomalo",
+   "time": "2027-01-01T02:28:50.468987+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/w0pdwdonq5",
+   "source": "prothomalo",
+   "time": "2027-01-01T02:29:01.767508+00:00"
+  },
+  {
+   "url": "https://www.banglanews24.com/international/news/bd/1703155.details",
+   "source": "banglanews24",
+   "time": "2027-01-01T02:29:13.038350+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/dhallywood/kyo56pwp4q",
+   "source": "prothomalo",
+   "time": "2027-01-01T02:29:22.245244+00:00"
   }
  ],
  "titles": [
-  "দিয়াবাড়িতে বাহারি ফুলের চারার বাজার",
-  "আউটলেট ইনচার্জ পদে নিয়োগ দেবে অগোরা",
-  "ইসরায়েলে বাড়ছে অভ্যন্তরীণ সংঘাত, গৃহযুদ্ধের আশঙ্কা",
-  "দুই গোলে পিছিয়ে পড়ার পর ভিলাকে উড়িয়ে দিলো লিভারপুল",
-  "হাসিনা ইস্যুতে ভারতের কৌশলগত ভুল: কী ঘটেছে, এরপর কী",
-  "খালেদা জিয়ার আপসহীন নেতৃত্ব জাতির কাছে স্মরণীয় হয়ে থাকবে : ধর্মমন্ত্রী",
   "আশায় শুরু বছর, অস্থিরতায় শেষ",
   "সকালেই পড়ুন আলোচিত ৫ খবর",
   "‘মোজাইক ডিফেন্স’ ও ‘ডেড হ্যান্ড’—ইরানের যে দুই কৌশলেই আটকে গেল যুক্তরাষ্ট্র",
@@ -12538,7 +12562,13 @@
   "কেন খ্রিষ্টীয় নববর্ষ একেক দেশে একেক সময়ে আসে",
   "২০২৬: বিশ্বজুড়ে আলোচিত কিছু ঘটনার নির্বাচিত ছবি",
   "২০২৭ সাল কোন রাশির জাতকের কেমন যাবে",
-  "সীমান্তের বেড়িবাঁধে খেজুরগাছের সারি, রস সংগ্রহে ব্যস্ত গাছিরা"
+  "সীমান্তের বেড়িবাঁধে খেজুরগাছের সারি, রস সংগ্রহে ব্যস্ত গাছিরা",
+  "অচেনা আয়না",
+  "সার্কের ছয় সরকার প্রধানসহ ৭৭ বিদেশি কূটনীতিক পেলেন প্রধানমন্ত্রীর নববর্ষের উপহার",
+  "তাইওয়ান দখলে চীনের প্রস্তুতি: কেন বড় যুদ্ধে জড়িয়ে পড়তে পারে যুক্তরাষ্ট্র, জাপান ও রাশিয়া",
+  "রিজার্ভে স্বস্তি, রপ্তানি ও প্রবাসী আয়ে প্রবৃদ্ধি, কিন্তু অর্থনীতির ভেতরে পুরোনো দুর্বলতা",
+  "জার্মানিতে বিস্ফোরণের পর চারতলা ভবনধস, নিহত ৮",
+  "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা"
  ],
  "seeded": [
   "banglanews24",
