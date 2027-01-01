@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ldkoxZEQ5aVdHalBJcFA5c2ZMdG9oNFhQUmUzU0dWOFo2TW1LT1dOczdxbE1tNFJ1cXJBWnZMcnk3NzlLcTc3U084QlFCN1VMb2Q4",
-  "https://news.google.com/rss/articles/CBMivARBVV95cUxQUWlXY0JTckR3M0R6UE4wVUhFeTZZQnRsY2RwNHg4eVZtd2s2ZkVpamFIcXhRX2xfRno5M0w1WF9FczBmQjJIYUp3Nlg1cmREMmpkdnNUZDFvUHk1YWtnYkxoSWViTW1yMkxYRGJQdzFad2hxRkc4Zi1oTzB4N1lPVjdtVUVfR0dUYjFOX094Yjh1RWJLWGtuMEN0NDZGNm9ub0tULTFMQ3dacy1KT0VQcmFpaF80bjBXQ2h3ZnI2RENBaFN0ZFpndFdmTTZsV0p5NlVZMHJWcDgtUUFjTmIyMjBnQ2VOQjdfdWhCQzBxT2h1ek9LNXRBdERENzhOaFpZeGtnLUdZOFA1NWhiUFowLS1XUXN2MEZ1dWJaVzhOVnA2QU1oaVNvdmlSTkZvYlRyN1ZVdEdZR1BOaFp1S3AxM2dwSmN1aXE0SktiY1NSVzRieWgwWXd6N2xISDlLRGtPUE5welRDdG5qY1pQc1oyYnZGc2UzUzJNSnRzalRmOVFiUzlsLThmZEE2UUMxeDRQcTB4ZHhUbGx3N0pJMkxGNy1vZEVJdmpHTmtXWXNUX3FwaHhMczJvaEZqanRCUUJKc0hqUEFXRWQtYTFLYVROQ21QUHIxUGNjYnRpY1dLT2R1WVFnU3BGeFRSXzA4dlNfMUxqQXBKY1dVREFJVTNYeXM0Z3RHR0dwYVh1eUI0Q01DdGttMDVKTE1mdzEwUW92Wk8tNmg4NlpCYldEZXBPWnRpU3BMQkhVVzNsadIBwgRBVV95cUxPU2psQWZYa2ZZa21NbG84MjFvM2d4MjVEMG5zVDRuNFpQZ1FiYjFVaG9zRExodFVTblR4ZW1HdWxRSkdCRDRCcjZxaHhOWk5qWHNKb2g3N2V2dWVCdzB5eVRSWWtockNPVENZQXJVbWlxTmZHME92VXBDUy10VlUzcDUwVFNoUHFZRWFMNURyRWJ0WG1pbV9PRGhxRmJYVW9OQXpXcWROV3ZkazN4b0UtaW45bEtuNzl2YjhFXy1uT3JCdS04NldqT2ZkbF9rNjVCdG1JZkNzQXhrUlZ6d1VaOWIzRWdtUDVpMHI5clhjQWZISlZlMWVvUkJHNTMtM2Qyak9heHQwLTBkblliaDFRdG5EajMwMHlHS2NvVThsYk1HQ1JUZG5UbTZ0OGo5SF9jTVJXMW9vSEtnS0k4ZkI3N0VYUDl5dHV3RFNJSDJ0ak1rc09ka0QxLVNDNkFhY1hZNTY0S2U1dHRNNHVFNGI3OTBJZjUwbkFIemx3ckhyVFNzaVFZUTlCWFJKaWsyY2NQS3dwYjJvcWh2aVpad213eVNadllDbzF0aGM1VVlJWkJOS1o3cTdSUExfY2plQ0t0YkloQWd1Nk5mOU01T0tDcy03eElmaDNIR2RFdkxFQVVrTnNpdHRZQXlUd2x5ZTNFZHJVQ3JGVER0dlo0bi1zM2w3Nkd3VGFyZkVTT193RzVQY3c5RHliSmFRN2FPdHg3MjNIS3hfZUpIQUxGdVd0eTZ0LWxOS1Z3RGt5THdvcEp6Zw",
-  "https://news.google.com/rss/articles/CBMiiAdBVV95cUxNNk11SjVjUlpIQjlBSFhYZ3JCZkhFLUp2a2RIZmRrN2dQN1IxY25tT2JVVkZ1S1NscXJBOXdTWUpCemZTbVhIRU1QbFZNc0VUdWNBU3hHaU1ITEFhcUNUNnJLWTlsTE5PMWh4ZHNXTWhicy1Da3o3WmV4Y2RBNENmUjZrMVNXbEwyNnR2RkNmZHJRNUppOE9TNzB2cHJyb29QQ0hXRkY2VDRkQUU2ekRGOTBFbHVOSlpMcVFSMk51aGI4dHFVZlQ3bTdPbFhFSEFYWFBTYkJLS01IYmh5aW1uTE5oaEk3M2czQTdwQlVwUElGbjhYRlJMTDRNbXhnZVhDdFdmanV1M1JXRUxrR29ITmRkUFFFU0J6bFJkTU9kNUNiYktMbzU3Y01PMWxQOXBETjJwMS1kWEtJME9HbkM4SW9pQVROODVOQ2FpVGluaUROX2VNd3U0MTRENUxCd0FDTkozWU9vdC1xRUJtWWwxTGJPemttZDZxellMa0ZXYnNZQlJQWnRPVVFja1VJZWJWQ1JSR2xUOUNqVTU2ektDTUtPTzVkUHhFY0dXekNpVGUtdjdVNGlUWVQ2bEliMlltNlNrOHVBMjFUdFpOaVlyeXVQTC02QzlmbnlFUnJqcmFVNl9kc3Jwenh2c2hjWVBjYTM5a3ZIeDlST1FNZlViWkpHZGRSamY4YnhDQ3VsVFFDckYyZkZkWmNja09OdnVjSFFxM0N3YWZlUlhxTl9UV3BLdHZ3eGhBc3k3VTZzQlhWRlcyaXRZRXFNazk3NVc1T2VqTUpfY0VQazRPaVBXdGlval80aWt0OFRxSFJWUWhNSU9yQXlyRlBkejJjR1pJTHhmNnQwSUNTd19uQ2VDZ0lIYzlfYUk4OHYxaEk1S1RoYlVwSmRsTGpHcE5idWNqR2ZLNWNBOWplaEU0dVpXbktya1p0dXNLS2NyS0tKNi1TMjg3NEdVTzV2Wk5RSWpNS05JYlp1NHlibTExbm1yS3Y5SVoxLVhJOVE4X290dzFPNm1MQTFmWFlYRlZMbUFpOTRWb2htNDJBOE00UE9hb3hhRnFGaXN1WHU5eDU0ZGJJZTkyZFBWQTZWRlY2aG05dmE4cUNLcExPRVBDNjBCdkdmTEIyLUdWUGxhTUFwV243YkdubE45VkVhWWFuMVRNTDlRaXFaRF9NclhDNWZrSS1mRENNU3R0",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YcThmNVRuV29qZGR1MTNtUUN1XzZZdU5JMkRvbjhNSW1pWFVIQWxhWjZLRVhHV2lkaVZXSGdHUjh5Z1NfSE5hMTB3Z1dEQklBQ2l5RWY3XzlFMTRqWFdCZ29Xb3BsUkxscy1YZDd3",
   "https://www.dhakapost.com/country/508779",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0cHhCX3Z5MTNEcEtETy1sOWhOSTR6ZldobzhrRElob3U1b2hDMnRVaUZPa1J6TDZRQTkxVmRlVDN0WG1EOTlkalBxY2hOSFhhNy00",
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QY19mR1h6Z1FIUzBXNlo2NnVRUzgwZmh2LU4zTmJFaWlnaHhycWVhX2RBX3R4bHZHaWROZXFkRFIzWVU3Vk15em14aUZNc0dXVEVCX0djQUJ1aVJFaDNLcll3RHNsUHM",
@@ -4999,13 +4995,13 @@
   "https://www.jagonews24.com/entertainment/news/1196228",
   "https://www.dhakapost.com/country/509621",
   "https://www.jagonews24.com/politics/news/1196227",
-  "https://www.dhakapost.com/sports/509619"
+  "https://www.dhakapost.com/sports/509619",
+  "https://www.prothomalo.com/bangladesh/district/zmd3ttzl0i",
+  "https://www.dhakapost.com/international/509625",
+  "https://www.prothomalo.com/business/economics/o2amclm91q",
+  "https://www.dhakapost.com/country/509624"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73515",
-   "time": "2026-12-25T06:50:40.043542+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/I8ZcGjkrOyE1/",
    "time": "2026-12-25T07:00:52.492505+00:00"
@@ -12620,13 +12616,29 @@
    "url": "https://www.prothomalo.com/sports/football/ztnk0vqbu6",
    "source": "prothomalo",
    "time": "2027-01-01T06:42:39.836752+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/zmd3ttzl0i",
+   "source": "prothomalo",
+   "time": "2027-01-01T06:50:45.188238+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509625",
+   "source": "dhakapost",
+   "time": "2027-01-01T06:50:54.102231+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/o2amclm91q",
+   "source": "prothomalo",
+   "time": "2027-01-01T06:51:03.201476+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509624",
+   "source": "dhakapost",
+   "time": "2027-01-01T06:51:12.799912+00:00"
   }
  ],
  "titles": [
-  "অর্থনীতিতে স্বস্তি ফিরল, নাকি সংকট শুধু পিছিয়ে গেল",
-  "অভিজ্ঞতা ছাড়াও সিটি ব্যাংকে চাকরি পেতে দ্রুত আবেদন করুন",
-  "তিন মহাতারকার অবসর ও সিংহাসনে নতুন রাজার অভিষেকের বছর",
-  "‘আকাশে টাকা পোড়াচ্ছেন, অথচ নিচে ক্ষুধার্ত-শীতার্ত কত মানুষ’",
   "এসিআই মটরসে ম্যানেজার নিয়োগ, ৪০ বছরেও আবেদন",
   "ইটভাটার পাশ থেকে অটোচালকের মরদেহ উদ্ধার",
   "পেট্রাপোল থেকে হাসিনার ফিরে যাওয়া, বিপাকে আ.লীগের নেতা-কর্মীরা",
@@ -12922,7 +12934,11 @@
   "ধর্মমন্ত্রীর উপস্থিতিতে হেফাজত আমিরের কাছে ক্ষমা চাইলেন সংসদ সদস্য সরোয়ার আলমগীর",
   "৪০ কোটি টাকা মূল্যের ১৫ লাখ করোনার টিকা নষ্ট হলো",
   "মেশিন ভাড়ার টাকা চাইতে গিয়ে খুন, প্রধান আসামি গ্রেপ্তার",
-  "মেসি নন, ‘কিং অব আমেরিকা’ পারেদেস"
+  "মেসি নন, ‘কিং অব আমেরিকা’ পারেদেস",
+  "‘শিক্ষার সঙ্গে কর্মবাজারের চাহিদার সমন্বয় ঘটানো হোক’",
+  "ইরানে এখনই হামলার পরিকল্পনা নেই, তবে তারা ‘বাড়াবাড়ি’ করছে : ট্রাম্প",
+  "১০০ বিলিয়ন ডলার: বাংলাদেশের রপ্তানির পরবর্তী অধ্যায়",
+  "বিদ্যুৎমন্ত্রীর বাড়িতে আগুনের ঘটনায় আ.লীগ ও যুবলীগের আরও ৪ নেতা গ্রেপ্তার"
  ],
  "seeded": [
   "banglanews24",
