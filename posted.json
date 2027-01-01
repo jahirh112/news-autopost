@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/jobs-career/508842",
   "https://www.prothomalo.com/business/economics/x75e44xfp5",
   "https://www.jagonews24.com/entertainment/news/1195087",
   "https://www.jagonews24.com/sports/football/1195086",
@@ -4999,13 +4998,10 @@
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nUkwwSUhTZjlOcFUxQU14ZThScGFuZ2huZy15UUFRN055Q3N0VkpHbEdwWWJkSFF0VUFfOXVtOHU1Q0x5aHVIX0VzSHFtdXN2S1ZOSm9UQU5OTlF3UHAzM1lrZVlzeGpZdUxRYm53",
   "https://www.prothomalo.com/world/europe/n7nsri3zf2",
   "https://www.mzamin.com/article/76145",
-  "https://www.mzamin.com/article/76144"
+  "https://www.mzamin.com/article/76144",
+  "https://www.prothomalo.com/entertainment/dhallywood/p4c42h3ip3"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73537",
-   "time": "2026-12-25T11:20:37.209169+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/5dM3LQuz1uNUmCTF/",
    "time": "2026-12-25T11:50:42.825680+00:00"
@@ -12857,10 +12853,14 @@
    "url": "https://www.dhakapost.com/country/509673",
    "source": "dhakapost",
    "time": "2027-01-01T11:10:46.535967+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/dhallywood/p4c42h3ip3",
+   "source": "prothomalo",
+   "time": "2027-01-01T11:30:42.288476+00:00"
   }
  ],
  "titles": [
-  "সংসদ ভবনে বেগম খালেদা জিয়ার স্মরণসভায় মোনাজাত করলেন ডা. শফিকুর রহমান",
   "কালোর আভিজাত্যে সাফা, দেখুন ৫টি ছবি",
   "কক্সবাজারে নেই পর্যটকদের ঢল, উন্মুক্ত আয়োজনে নিষেধাজ্ঞা",
   "কিছু ইতিবাচক উদ্যোগ সত্ত্বেও স্বস্তি আসেনি",
@@ -13159,7 +13159,8 @@
   "তেঁতুলিয়ায় বাংলাদেশে অনুপ্রবেশ করা বিএসএফ সদস্য স্থানীয়দের হাতে আটক",
   "ফারাক্কা চুক্তির প্রভাবে শুধু বাংলাদেশ নয়, ভারতও ক্ষতিগ্রস্ত হবে",
   "আমিরাতে বেগম খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষ্যে দোয়া মাহফিল",
-  "চুয়াডাঙ্গায় ইউএনওর হস্তক্ষেপে বন্ধ হলো ১৪ বছরের কিশোরীর বাল্যবিবাহ"
+  "চুয়াডাঙ্গায় ইউএনওর হস্তক্ষেপে বন্ধ হলো ১৪ বছরের কিশোরীর বাল্যবিবাহ",
+  "সমুদ্রসৈকতে অন্য রকম অপু, রইল নতুন ছবি"
  ],
  "seeded": [
   "banglanews24",
