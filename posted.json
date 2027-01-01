@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/country/508877",
   "https://www.dhakapost.com/national/508876",
   "https://www.dhakapost.com/national/508874",
   "https://www.dhakapost.com/country/508873",
@@ -4999,13 +4998,10 @@
   "https://dailysangram.com/bangladesh/politics/zFP13LjASwnTBCf2/",
   "https://www.jagonews24.com/campus/news/1196334",
   "https://www.jagonews24.com/sports/news/1196333",
-  "https://dailysangram.com/bangladesh/country-news/UHtJ0u7VJ6wSh6wO/"
+  "https://dailysangram.com/bangladesh/country-news/UHtJ0u7VJ6wSh6wO/",
+  "https://www.prothomalo.com/video/bangladesh/nni22oxhgu"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/8aHAxlUDTVZORAC1/",
-   "time": "2026-12-25T13:01:05.759293+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73543",
    "time": "2026-12-25T13:20:38.830627+00:00"
@@ -12876,10 +12872,14 @@
    "url": "https://dailysangram.com/bangladesh/country-news/UHtJ0u7VJ6wSh6wO/",
    "source": "dailysangram",
    "time": "2027-01-01T13:00:53.159202+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/nni22oxhgu",
+   "source": "prothomalo",
+   "time": "2027-01-01T13:10:58.333468+00:00"
   }
  ],
  "titles": [
-  "প্ল্যাটফর্ম অব মেডিকেল অ্যান্ড ডেন্টাল সোসাইটির নতুন সভাপতি স্বর্ণা, সম্পাদক ইরফানুর",
   "পৃথিবীর সব মানুষ একসঙ্গে লাফ দিলে কী হবে",
   "নববর্ষে জাতীয় ঐক্য ও অর্থনৈতিক সমৃদ্ধি অর্জনে রাষ্ট্রপতির আহ্বান",
   "দলমত নির্বিশেষে আমাদের লড়াই আধিপত্যবাদের বিরুদ্ধে : নাসীরুদ্দীন পাটওয়ারী",
@@ -13178,7 +13178,8 @@
   "মোদিকে নববর্ষের শুভেচ্ছা তারেক রহমানের, সম্পর্কে নতুন শুরুর আশা",
   "নতুন বছর ঘিরে ১ হাজার ৪০০ যুদ্ধবন্দী বিনিময় রাশিয়া-ইউক্রেনের",
   "সন্ধ্যায় সারা দিনের খবর",
-  "গাজীপুরবাসীকে নতুন বছরের শুভেচ্ছা জানিয়ে নতুন বাংলাদেশ গড়ার আহ্বান জাহাঙ্গীর আলমের"
+  "গাজীপুরবাসীকে নতুন বছরের শুভেচ্ছা জানিয়ে নতুন বাংলাদেশ গড়ার আহ্বান জাহাঙ্গীর আলমের",
+  "‘ডিয়ার পিএম আঙ্কেল’ লেখা শিশুর চিরকুট পেলেন প্রধানমন্ত্রী"
  ],
  "seeded": [
   "banglanews24",
