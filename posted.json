@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74997",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YMmVCankxanVpaWE5NHJWdlBoamhQbndUalZTY29WdU9ROVR5WjQ2ZXJ2SUdUQWtJNVdnSTJ3cHdkZDlJSmJramQ3bXJhOXpTR3hj",
-  "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPaFJvZWIwdDZNdThtY05CeGNEZFdubU84U1ZpQkQ4YUZncWtMRXZWVDlxRkFDTjRNaUFqV1JoNFdZZXV4Z2JtUE1WVEVoTDhzRzdEUE00b2UwM3ktSU12UUxodWYtVUdvanFtcVd2cDFVOWMyaEstY1M4YjVod1o2Ul8yN3BHY3pPbDBfUGxrZGVCYTIzQ0VWTmM3RjY4SnZTMVhiVVlPQWhKZ2Fwbms1S3p3VDNSY3dNdTR0eVVyX1pFb05nbGgxLWF0dzRldTFsN2tpTzgyVVUycUJKYUIwTUlHSHhHM012a2VkdWVTN2pER0k0d3gwSXNMZW9DRnhFRUxlTjB6a3ZRNEV1cGFrc0R6blBpTTN4eHVNWUd4UlhRN3MtaEh4bkpWTkxyTnEtYlMxbGNIYlpyMDdELThIOUFFdFdBc3l4cllLdG96cmRpdWJ5bEF4dFJ1azNxZ0dNZnIySGJNS2V2VE9BMkdCUndiZS0wMWlVdlIyOTh6N3p0eXBpRlZycnBndFl0ekxTSjFBMkxGb0lNYnlxOVZoRklQRU1VOEpFWXRSSG9zYzE2UVJwV1RUS0kzLW1VY1lJWFE0SmgwVzY4c1NaMHN3dEJwOW1tM2FtQ080dWlnZTRjdENVS1kxWUhBRjBST3M",
-  "https://news.google.com/rss/articles/CBMixwJBVV95cUxPRnR0b1A3WTF2dDI2a1htQ1REenVJemgtX3pydFpXdXhRekdYaE9IdDNrVlJFQlByUjZNMElNU3ZYbWFjZUhWbUhXdEdKZjhHcnZlLUJxY29CeEVDRGJ5dFZjcW83LUlqdWNZQWQ1b1U3RUpUd2hEejVGQVprMm5ScVBzMDR3Z0ZIaW1zLWZUUUVOdmV1MTRVeHJFcTNCM09RZ0RKZGtKVG9iSDhaQkpiLTAtMHZoTFVlakVpbWRJVURwNW1aOTEzY0syNm13QWJtREx0bTVVMjBPRUZRbUd5Zkt1OGZOVmQyQ21BdlR1ZmV5VHlXYVJ4a29KRGI4X19VOXd6blVQMUlWOVpWSElLQXNiX3FUTzBJdF9VN3ljWlNOV3ZPSnprNUppZzRYWVQwekd5WjhEYU56RE1LamZld25GQkZKS3M",
-  "https://www.mzamin.com/article/74973",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OMVU3ek1XcElsNmZCeEw0WGxBOVJ2cnpnZWxkMjFnbW94M3otSlUwSGxCT0FZNzNOUi1YN3EtWTh3R0w1clNhQUZzcHNvRWFIVjJYOWNGVVBlZU9VVVhIa21pQzVnZzZ3WUZFSXV5U1pVa0R3",
-  "https://www.dhakapost.com/country/508771",
-  "https://www.jagonews24.com/national/news/1194997",
-  "https://news.google.com/rss/articles/CBMimgRBVV95cUxQWXRYdjltRE5LMGNmejNfc0pEbWhHY1N0Y2k2T0xNeXpCX0pzNjNFel9RaGNJWEcwMDBabnJRcTZ2N09LSzBfbm9FX2ttRC1CZENxVS1rU0U1dWhjd0l0aUxJNEhDZ1N2dDlpMGlRQlhqS0hRR1VNb2N5WktZc2VWSG1HaXBZVFZNOGRaVllMQ0pibVFfazYyVl82SjlZX0ZKLU5xV2dFckJMa3dHOW1XNFhFLTRwZXphdnNuSVpfUUVmekRueEFSbG1mdjZOMFR6VUd4QTQ4bVU5RzhDNEd1SHlFQUs0T2JzVmpyNjQ4V20wTFg5d2tUdUZLaEtka05MUm85TzJHWkdNSTlBSUM3dWNKRjZCMFBWMWgwMUZLbFhWYlVKdGpPTW1wWGFkck5aWEhUSk5ZWjlMMEdqQ0JBSW9NQlRCTmdneFBSRXYwWkZKMWtuQWFkcF9MZnhYQWFNLVJ4T3RUeTRWYnVncXNXdXVPY2QzaXhkeFhXbXVERFhzcWl6OWhMTFhwV0l3VlBqZl9Bd0FPcE5kaWJjXzFQaEtFWTZPR0lYS293bWhvOE5GWGlWT0ZQXzV1QjQwNnA5eVZMMDBZMC01b1E3VTVmdDNvb1A0RDREaVZwS29laXp6dUtfSkJzMndkTUEwWXNkb3kzejBZbXRjYURCdE4wZVJkNkdxZHZ3U3RIY29BMWpsN3BEdGM3MmFR0gGfBEFVX3lxTE9JeGN2d0VSbEpqaWpPbFB5eXpuVWdMbi1rTXBrWEs3OElfV3ItYTgwYXZ6UGljVm9ocXg0M05rOTB1OGdTZi1jcC1mS0MwbDhBdDUyeVBpQV9PQjdVQmI5TVlLNzdTdUc2ZjlrQjBLcXhNbHNIaGpScGxXczlNZnFoblp4ZDExY0FZb0IyV3ZXbjRvTk1lUGNxZ1dNbHVmWXBBTjJza0xBSnB2eUd6TjlCY2RrRUNHMWtqYmFVdk94WU56RXQ4eEtPX1NlUFg2SDd4RWgycjZuRUhSZlpOSjh2eS05TDFTdFFhbE94a3BVektyakVmZ2E3M2taWkpLUzRaQlVjbnBfNmc2Rm1tbjZ1ZkdkaG5hUUtkdEJoRFFlaG5uUFRCYUhaMUlxMjNLRlVNVDRGYWpsdTljOTB4RXRjLVNPM3hCa0x3ei0zRzEwVXpYeGpyRXE1N2tWbHJURnRkX3J3WjRwM25za21PSElUdEtwbDRVOGRoWXVOMkNPcnpmemVqZGVlR3BfOU1yczJMTnZqdnRLaktBZjA5bDNudlBXUzhtbHhjcnN5ekJzb0FicXZoZG1QLVM5N2M1NWEwTV9rSUl1d2VwZVdBUlJBNlVXV1ZId24tMElDWERQcGlzZDJSbjJWVjFWbGsybjRYcTNTemR0aW01dVE5MFlKNTE3dlNDYWRaRHBMOERhUGt5UWplbDFUcE1KdFI0UQ",
   "https://www.mzamin.com/article/74985",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50Z3Z3b3pSWV9PTFZNQ1h1ZmxJbnd0WFNQREkyRWN3MEJZXzNxQTVDUlJ0RmRhOXFkZUloQlRlWEhzSUFVSHJfT2ZnTVdwUndxS2s0b3NKOHZnSDg",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTko0WkhheURVb1ZTWm5reVhDTGJialdvYlJLaDVHUGNQRXptQTNIVG9wR3F3RlRiZEV1S1Q4NDFMWFJtSkJLM3g4a2gybW9mSFdXaWZ4NmZGYUU3Tlp2WkZEN2I4SWltYnYxTFpiYkl1VHYyWEQ0ZG45bFQxTWFsY2lSRE0",
@@ -4999,7 +4990,16 @@
   "https://www.prothomalo.com/lifestyle/recipe/a349hfqhg1",
   "https://www.kishoralo.com/feature/inu8a35dmm",
   "https://www.jagonews24.com/international/news/1196185",
-  "https://www.dhakapost.com/country/509592"
+  "https://www.dhakapost.com/country/509592",
+  "https://www.prothomalo.com/onnoalo/treatise/57mc3huu7c",
+  "https://www.dhakapost.com/country/509596",
+  "https://www.dhakapost.com/national/509595",
+  "https://www.dhakapost.com/campus/509594",
+  "https://www.prothomalo.com/video/bangladesh/z7et4ojtiu",
+  "https://www.prothomalo.com/sports/cricket/x793l0p5su",
+  "https://www.jagonews24.com/sports/cricket/1196189",
+  "https://www.prothomalo.com/video/bangladesh/i77zqt3v5r",
+  "https://www.prothomalo.com/business/economics/0ao33rlhev"
  ],
  "posts": [
   {
@@ -12406,15 +12406,39 @@
    "url": "https://www.kishoralo.com/feature/inu8a35dmm",
    "source": "prothomalo",
    "time": "2027-01-01T04:21:09.414412+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/treatise/57mc3huu7c",
+   "source": "prothomalo",
+   "time": "2027-01-01T04:32:02.811515+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509596",
+   "source": "dhakapost",
+   "time": "2027-01-01T04:32:13.365929+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509595",
+   "source": "dhakapost",
+   "time": "2027-01-01T04:32:23.445514+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/campus/509594",
+   "source": "dhakapost",
+   "time": "2027-01-01T04:32:45.013355+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/z7et4ojtiu",
+   "source": "prothomalo",
+   "time": "2027-01-01T04:32:55.979693+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/cricket/x793l0p5su",
+   "source": "prothomalo",
+   "time": "2027-01-01T04:33:05.681193+00:00"
   }
  ],
  "titles": [
-  "প্রিমিয়ার লিগ: বছর শেষে কে কোথায়, চ্যাম্পিয়ন হবে কে",
-  "৭১ বছরের চিরঞ্জীবীর সঙ্গে ২৯ বছরের ফারিয়ার রোমান্স নিয়ে বিতর্ক দক্ষিণে",
-  "টাইটানিক: উচ্চাকাঙ্ক্ষার প্রতীক থেকে সমুদ্রের অতলে, যে গল্প আজও রহস্যময়",
-  "মাদ্রিদে খালেদা জিয়ার মৃত্যুবার্ষিকী উপলক্ষ্যে দোয়া ও মিলাদ মাহফিল",
-  "২০২৬ সালে প্রাণিজগতের সবচেয়ে অদ্ভুত ৮টি আবিষ্কার",
-  "বন্দরে কনটেইনার ওঠানামায় রেকর্ড, ইয়ার্ডের জটে সংকটে পণ্য সরবরাহ",
   "নামাজ শেষে বাড়ি ফিরে দেখেন মেঝেতে স্ত্রী ও ছেলের রক্তাক্ত লাশ",
   "‘খালেদা জিয়ার চাওয়ার বাস্তব প্রতিফলনই হবে তার প্রতি প্রকৃত শ্রদ্ধা’",
   "সাফিয়া সাথী মানেই আলাদা ফ্যাশন স্টেটমেন্ট, দেখুন বছরজুড়ে তারকাদের যত আকর্ষণীয় লুক",
@@ -12708,7 +12732,13 @@
   "চা-বাগানের নারীদের নীরব সংকটে পাশে আছে তরুণদের ‘নির্ভয়া’",
   "জমির বাজারমূল্য নির্ধারণে সময় বাড়ল, পুরোনো মূল্যতালিকা বহাল ৩০ জুন পর্যন্ত",
   "মাচা লাতে বাড়িতে বানিয়েছেন কখনো? জেনে নিন রেসিপি",
-  "মস্তিষ্ক কি ভুল স্মৃতি তৈরি করতে পারে"
+  "মস্তিষ্ক কি ভুল স্মৃতি তৈরি করতে পারে",
+  "জসীমউদ্‌দীনের প্রথম প্রকাশিত কবিতা উদ্ধার",
+  "ডিম আছে, বাচ্চা নেই; মহাবিপন্ন ঘড়িয়ালের বংশবিস্তার নিয়ে শঙ্কা",
+  "ডিএমপির অভিযানে ২৪ ঘণ্টায় গ্রেপ্তার ৩৯২, মামলা ২৮",
+  "যানজটে পরীক্ষার্থীদের ভোগান্তি, জবির ভর্তি পরীক্ষা আধা ঘণ্টা পেছাল",
+  "হামের প্রাদুর্ভাব কি নতুন বছরেও থাকবে?",
+  "বিশ্বকাপের বছরে সর্বোচ্চটা দেওয়ার প্রতিশ্রুতি"
  ],
  "seeded": [
   "banglanews24",
