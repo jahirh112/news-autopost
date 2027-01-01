@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04UG80ckEweXRLeVRMMjZodktYb284cnVzclpZZEFRWDhKSXdWWDVHVm9tNFhqcXlQTFBBVWZkY0xoSi1nMGdBa3RBOFNub3FUeFdwRFV0a1E",
-  "https://www.ntvbd.com/bangladesh/news-1859141",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpdXdVMW1PUHIyQTItUUdKUHdqZGJNSk5TQlF3dlctSnRjZjBqdUprWjZFX1pTV28yY0xNTDNyNXNuLU1aa0M3THlVOWVIMlZHWkFIRXNteDY",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRGpjVnhLRERzRU1nbWdxUHg2dGZZVElwLXduYVVFVWFaZWp4Vm5fcS1IbmlENjVnemUwQ0REdzlrSXUzRG5qVWt4TUhYZ3pyVWZN",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44SXc4dVVPYXBXQmUwQ2RuSWtUTzNJdUZMY1BVT3NpOTd0OUNZZGpmNUZORkZWU01yS2FjYktzQ1d3allIVVQzVkNjcFpNN09LRmRN",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zaDd6RlJ4bGlrYTU3UzRGek9SeFdac1FBRnFWYmQwYk1vTDhBeEVTSmUxVVlRWWhNVkNYa21DRWpDWE9CUV9OdXo5LXdTRThBYlZKMHhRd0M",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Cb3B5VllDMEJWOXpiODhlbkRVUk1fS2pVRDhOalJJTU1IUENhWEgwTC1RWkoyOENuVVdKTUYtbGN1cVBfQjRNYTYyclBFa002dHRuempBel80cDBXX3FkaDZXUlBPOTRmT1ZZ",
   "https://www.dhakapost.com/country/508787",
@@ -4999,13 +4994,14 @@
   "https://www.dhakapost.com/politics/509646",
   "https://www.prothomalo.com/education/examination/k4wjv246sc",
   "https://www.jagonews24.com/entertainment/news/1196247",
-  "https://www.mzamin.com/article/76131"
+  "https://www.mzamin.com/article/76131",
+  "https://www.dhakapost.com/sports/509648",
+  "https://dailysangram.com/bangladesh/politics/lbrUU3E2Tb5D/",
+  "https://www.jagonews24.com/international/news/1196254",
+  "https://www.dhakapost.com/politics/509649",
+  "https://www.jagonews24.com/country/news/1196253"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73526",
-   "time": "2026-12-25T09:00:54.762721+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73528",
    "time": "2026-12-25T09:10:54.816681+00:00"
@@ -12807,10 +12803,14 @@
    "url": "https://www.dhakapost.com/national/509641",
    "source": "dhakapost",
    "time": "2027-01-01T08:50:56.324703+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509648",
+   "source": "dhakapost",
+   "time": "2027-01-01T09:01:14.087134+00:00"
   }
  ],
  "titles": [
-  "পাঁচ দিন পর গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় যান চলাচল শুরু",
   "জাবি শিক্ষক রেজওয়ানা করিমের কক্ষে তালা-ভাঙচুরের ঘটনায় তদন্ত কমিটি, শাস্তি দাবি বিভাগের শিক্ষকদের",
   "বছরজুড়ে মব সহিংসতায় ১১৩ জন, রাজনৈতিক সহিংসতায় ১৪৭ জন নিহত",
   "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা",
@@ -13109,7 +13109,8 @@
   "রংপুরে ভূমিকম্প, উৎপত্তিস্থল জেলার ভেতরেই",
   "সম্ভাবনা আছে, বাধা শুধু নিয়মকানুনে",
   "ইংল্যান্ডের রাজা কীভাবে উইলিয়ামসনকে নাইট উপাধি দিলেন, ইমরান-গাভাস্কাররা কেন কখনো ‘স্যার’ হতে পারবেন না",
-  "এনইআইআর চালুর এক বছর : অবৈধ ফোন বন্ধে অগ্রগতি কতটা?"
+  "এনইআইআর চালুর এক বছর : অবৈধ ফোন বন্ধে অগ্রগতি কতটা?",
+  "নতুন বছরে নারী ক্রিকেটে ব্যস্ত সূচি, মাঠে গড়াবে একাধিক টুর্নামেন্ট"
  ],
  "seeded": [
   "banglanews24",
