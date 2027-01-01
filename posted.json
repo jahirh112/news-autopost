@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.bondhushava.com/feature/cg9q3uavc9",
-  "https://www.jagonews24.com/national/news/1195225",
   "https://www.dhakapost.com/country/508941",
   "https://www.prothomalo.com/business/corporate/ncnb2qgxnc",
   "https://www.jagonews24.com/country/news/1195224",
@@ -4999,45 +4997,11 @@
   "https://www.mzamin.com/article/76476",
   "https://www.jagonews24.com/politics/news/1196394",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zVXlFOTlsNWdubGZFT0VuNG9WMTczM1J4azdQeDVpQ3JiRkZmNDlZRWhtYTV1Y3hNUDFiN2pMTVhPTE1BOGhNUENLWE04VlFUUUxZN2F1TEsxQldnb1YybW45MUZPMDJhaFFqWFplR3VoZFBQ",
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJaDZCMFNIMWQ4UWxIdURBcnJla2FuOUtIZUZiel9RcXVvZVJmMmc3ZlNTOWtranRfRzQ5TENJbkhfTWJsbk94UEFQNzhKVGdsOTRack5vVXBXblV3eVFiR2RrdTVqanZzZEc4"
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJaDZCMFNIMWQ4UWxIdURBcnJla2FuOUtIZUZiel9RcXVvZVJmMmc3ZlNTOWtranRfRzQ5TENJbkhfTWJsbk94UEFQNzhKVGdsOTRack5vVXBXblV3eVFiR2RrdTVqanZzZEc4",
+  "https://www.prothomalo.com/bangladesh/crime/dvp7qhusvr",
+  "https://www.dhakapost.com/national/509741"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73795",
-   "time": "2026-12-25T18:10:55.637922+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73832",
-   "time": "2026-12-25T18:11:06.727767+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73794",
-   "time": "2026-12-25T18:11:17.695918+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73586",
-   "time": "2026-12-25T18:11:28.504670+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73831",
-   "time": "2026-12-25T18:11:37.704680+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73793",
-   "time": "2026-12-25T18:11:50.187711+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73829",
-   "time": "2026-12-25T18:12:01.543400+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73792",
-   "time": "2026-12-25T18:12:12.320086+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73828",
-   "time": "2026-12-25T18:12:21.517478+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73789",
    "time": "2026-12-25T18:21:39.560321+00:00"
@@ -13011,11 +12975,19 @@
    "url": "https://dailysangram.com/bangladesh/immigrants/yfCxJaskr83c/",
    "source": "dailysangram",
    "time": "2027-01-01T18:07:40.088711+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/crime/dvp7qhusvr",
+   "source": "prothomalo",
+   "time": "2027-01-01T18:20:46.986549+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509741",
+   "source": "dhakapost",
+   "time": "2027-01-01T18:20:56.432020+00:00"
   }
  ],
  "titles": [
-  "খালেদা জিয়া দেশের মানুষকে মাথা উঁচু করে দাঁড়াতে শিখিয়েছেন    --রাষ্ট্রপতি",
-  "সম্ভাবনার মানচিত্রে নতুন স্বপ্ন",
   "সামরিক সক্ষমতায় আরেক ধাপ এগিয়ে গেল বাংলাদেশ",
   "প্রপদের কার্যালয় দখল ঘিরে মারামারি: ঢাবিতে ছাত্রশক্তি ও বাম ছাত্রসংগঠনগুলোর পাল্টাপাল্টি বিক্ষোভ মিছিল",
   "হঠাৎ বিকট শব্দ, মহাসড়কে গাড়ি থামতেই গলায় ছুরি ধরে ডাকাত দল",
@@ -13313,7 +13285,9 @@
   "‘আগামী বছর সবার মাঝে নাও থাকতে পারি’ লিখে পোস্ট, দুদিন পরই যুবকের মৃত্যু",
   "বরেন্দ্র অঞ্চলে তীব্র হচ্ছে পানি সংকট ॥ ভুগছে ২১ লাখ মানুষ",
   "ফ্রান্সে বাংলাদেশের ঐতিহ্য ও সংস্কৃতির মিলনমেলায় ‘উইথ দ্য মাইন্ড’-এর পিঠা উৎসব",
-  "আনন্দ-উচ্ছ্বাস আর পারিবারিক মিলনমেলায় অনুষ্ঠিত হলো হবিগঞ্জ জেলা পিঠা উৎসব"
+  "আনন্দ-উচ্ছ্বাস আর পারিবারিক মিলনমেলায় অনুষ্ঠিত হলো হবিগঞ্জ জেলা পিঠা উৎসব",
+  "নাশকতায় জড়িতদের খোঁজ, অস্ত্র উদ্ধারে বিশেষ জোর",
+  "কৃষি গুচ্ছের ভর্তি পরীক্ষায় জালিয়াতির ছক, চক্রের মূল হোতাসহ গ্রেপ্তার ২"
  ],
  "seeded": [
   "banglanews24",
