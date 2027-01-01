@@ -1,16 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/onnoalo/1c6vsc5uoi",
-  "https://www.dhakapost.com/country/508811",
-  "https://dailysangram.com/international/NzhIHAlXlXLy/",
-  "https://www.prothomalo.com/bangladesh/district/2vx2we2yl9",
-  "https://www.dhakapost.com/jobs-career/508810",
-  "https://www.prothomalo.com/religion/islam/1856slggtx",
-  "https://www.bondhushava.com/writings/38lcwo24ag",
-  "https://www.jagonews24.com/country/news/1195026",
-  "https://www.jagonews24.com/sports/football/1195025",
-  "https://www.jagonews24.com/international/news/1195024",
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Cb01xVUN1YWVOaGdVT2NydXAxN2xuUFJmZkpJMUg1cjhYMEZVQzcwQWpTbm9MdDI5c25LdXRmVHZja1hnSks3b2h1a0QwMjhVOHhVRUFpZWFGNThT",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XYmpqUnh4TDlEZGdaTUdCUXl1d0pMeXhJRk81TFluYWVlaFFJblI3QUo2Mi1obWVGcFdkc3J0VEZlZFZXaWloZ243c0o4RVFMU0gzMWZKYzRXZVJhWVdBeEJDUlV5UlhTZkE0b3k5WjB5djc3d3VsMFFaWQ",
   "https://news.google.com/rss/articles/CBMiowNBVV95cUxORUhsUjBzMDloLW5zNzdyc255R09MZncwOGNoeDQwbENDYWtVUnZTS2NXYkpSX3RaZ1laN3drcm05X253RER6a1NCal9TanJfNDBwTmhxaWZXcm11cGkyd25tTTlkSW1vMDRGRk9oNDdSRHA5MGstejUtMjRQMmRfSmtULVZ2UDBPQ1lXTzFZVER0X2hmengtWGdQeVRoN0h0bTJma0lSSjBNN0xtQjFYelhwU3QtcmZoZjlKVnZxRWNkSDV1eXlzSjhUMFQtQjFZc2NkdVJVLVEtSHZtXzhrNU1EdnlVZXRZZUFmUlZidkVnNVRXSkZydm0wNmw2TDg1dllZaUszUEdUaUNQaWk3enJFNmVRdmdDNm5obW43dzhiMXdiRzE4RG9xRC1NclJUS0dYN2dKUENXd2pWZldIdW1BcFpaLXc3UDFXODl4NjI2Y1pGakkzak96UG96M3RqR085VFY4c202NlZpWU9oUTRaZzFsaV80d0hUOTY5XzROU1dJMDRaQjVyMVhSNG9QanBDTlJSUGFXVjA4QmFFTl9aSQ",
   "https://www.dhakapost.com/international/508812",
@@ -4999,7 +4988,18 @@
   "https://www.mzamin.com/article/76136",
   "https://www.mzamin.com/article/76135",
   "https://www.mzamin.com/article/76134",
-  "https://www.mzamin.com/article/76133"
+  "https://www.mzamin.com/article/76133",
+  "https://www.prothomalo.com/bangladesh/environment/0z31e42uz9",
+  "https://www.dhakapost.com/national/509656",
+  "https://www.dhakapost.com/national/509655",
+  "https://www.jagonews24.com/international/news/1196271",
+  "https://www.jagonews24.com/national/news/1196278",
+  "https://www.jagonews24.com/entertainment/bollywood/1196277",
+  "https://www.jagonews24.com/politics/news/1196276",
+  "https://www.mzamin.com/article/76139",
+  "https://www.jagonews24.com/country/news/1196275",
+  "https://www.jagonews24.com/probash/news/1196274",
+  "https://www.jagonews24.com/economy/news/1196273"
  ],
  "posts": [
   {
@@ -12805,13 +12805,29 @@
    "url": "https://www.dhakapost.com/entertainment/509654",
    "source": "dhakapost",
    "time": "2027-01-01T09:30:48.037983+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/environment/0z31e42uz9",
+   "source": "prothomalo",
+   "time": "2027-01-01T09:50:42.105500+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509656",
+   "source": "dhakapost",
+   "time": "2027-01-01T09:50:51.604394+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509655",
+   "source": "dhakapost",
+   "time": "2027-01-01T09:51:01.268644+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/international/news/1196271",
+   "source": "jagonews24",
+   "time": "2027-01-01T09:51:11.706644+00:00"
   }
  ],
  "titles": [
-  "বছরজুড়ে মব সহিংসতায় ১১৩ জন, রাজনৈতিক সহিংসতায় ১৪৭ জন নিহত",
-  "ভারতের কাশ্মিরে তুষার ধসে চাপা পড়ল পুরো এক গ্রাম, ৬০ জন নিহতের শঙ্কা",
-  "এনসিপি নেতা রনির বাড়িতে মুখোশধারীদের হামলা",
-  "জাতীয় সংসদের আয়োজনে খালেদা জিয়ার মৃত্যুবার্ষিকীর স্মরণসভায় প্রধানমন্ত্রী",
   "১৫০ প্রতিষ্ঠানে চাকরির আবেদন করে প্রত্যাখ্যাত, ব্যবসা গড়ে এখন বছরে আয় ১০ কোটি রুপি",
   "ইমরান খানের স্বাক্ষরিত এক ব্যাট বিক্রি হলো ৮ কোটিতে",
   "চট্টগ্রামে বিমানবন্দরে ৩ জনের কারাদণ্ড, ১১ জনকে অর্থদণ্ড",
@@ -13107,7 +13123,11 @@
   "ইংল্যান্ডের রাজা কীভাবে উইলিয়ামসনকে নাইট উপাধি দিলেন, ইমরান-গাভাস্কাররা কেন কখনো ‘স্যার’ হতে পারবেন না",
   "এনইআইআর চালুর এক বছর : অবৈধ ফোন বন্ধে অগ্রগতি কতটা?",
   "নতুন বছরে নারী ক্রিকেটে ব্যস্ত সূচি, মাঠে গড়াবে একাধিক টুর্নামেন্ট",
-  "ঘরে ঘরে যেন শিল্প আর শিল্পীর কদর হয় : মোস্তাফিজুর নূর ইমরান"
+  "ঘরে ঘরে যেন শিল্প আর শিল্পীর কদর হয় : মোস্তাফিজুর নূর ইমরান",
+  "অতি চঞ্চল মোচাটুনির গল্প",
+  "থার্টি ফার্স্ট নাইটে শব্দদূষণ ও আতশবাজি নিয়ে ৯৯৯-এ ৬৮৯ কল",
+  "‘প্রিয় প্রধানমন্ত্রী আঙ্কেল, আপনাকে খুব মনে পড়বে’",
+  "যুক্তরাষ্ট্রের হামলার মুখে কিউবার পাশে উত্তর কোরিয়া"
  ],
  "seeded": [
   "banglanews24",
