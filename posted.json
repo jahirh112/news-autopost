@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/sports/508872",
-  "https://www.jagonews24.com/international/news/1195128",
-  "https://www.jagonews24.com/national/news/1195127",
-  "https://www.dhakapost.com/jobs-career/508880",
   "https://dailysangram.com/bangladesh/politics/B2fp0AIs4ANJ/",
   "https://www.prothomalo.com/technology/cyberworld/vcj37g3tx2",
   "https://www.jagonews24.com/national/news/1195143",
@@ -4999,7 +4995,11 @@
   "https://www.jagonews24.com/country/news/1196344",
   "https://www.prothomalo.com/fun/33e3lsp6ia",
   "https://www.dhakapost.com/politics/509700",
-  "https://www.prothomalo.com/sports/cricket/454rgcuhy2"
+  "https://www.prothomalo.com/sports/cricket/454rgcuhy2",
+  "https://www.dhakapost.com/sports/509706",
+  "https://www.prothomalo.com/video/bangladesh/2pka8vrpt7",
+  "https://www.jagonews24.com/country/news/1196349",
+  "https://www.jagonews24.com/politics/news/1196347"
  ],
  "posts": [
   {
@@ -12885,11 +12885,19 @@
    "url": "https://www.prothomalo.com/sports/cricket/454rgcuhy2",
    "source": "prothomalo",
    "time": "2027-01-01T13:30:53.392726+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509706",
+   "source": "dhakapost",
+   "time": "2027-01-01T13:41:21.856135+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/2pka8vrpt7",
+   "source": "prothomalo",
+   "time": "2027-01-01T13:41:30.784988+00:00"
   }
  ],
  "titles": [
-  "শীতেও সবজির দাম চড়া, নতুন বছরে স্বস্তি চান ক্রেতারা",
-  "২০২৭ সালে উড্ডয়ন করে ২০২৬ সালে অবতরণ করছে ৩৭টি ফ্লাইট",
   "২০২৬ সালের জলবায়ু বিপর্যয় নিয়ে বিজ্ঞানীদের সতর্কতা",
   "মুক্তিযোদ্ধাদের তালিকা থেকে ভুয়া নাম বাদ দেওয়ার দাবি আব্দুস সালামের",
   "তৌসিফ মাহবুবের সঙ্গে নীল হুরেজাহান ও মৌসুমী মৌয়ের জমজমাট আড্ডা",
@@ -13187,7 +13195,9 @@
   "ডক্টরস শু কি সত্যিই পায়ের জন্য ভালো",
   "বাসসের সাবেক প্রধান সম্পাদক আমান উল্লাহ আর নেই",
   "ইজতেমা ময়দানে আইনশৃঙ্খলার অবনতির সম্ভাবনা নেই: মীর শাহে আলম",
-  "নতুন বছরে ফখরের একটাই স্বপ্ন, পাকিস্তানকে বিশ্বকাপ জেতানো"
+  "নতুন বছরে ফখরের একটাই স্বপ্ন, পাকিস্তানকে বিশ্বকাপ জেতানো",
+  "শুরু হচ্ছে জাতীয় দলের ১৭ দিনের ক্যাম্প",
+  "ব্রহ্মপুত্রের চরে এক দিনের জীবন, নতুন বছরে মানুষের যত আশা"
  ],
  "seeded": [
   "banglanews24",
