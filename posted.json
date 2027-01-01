@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMickFVX3lxTE4waVlMUXk5V3RLM3IySFlTdzhXbmdnODMxT2tCYlVjT2E3aGtYQ0tnTnlQRldoTU1SZFlUUnVDQlMxWFp4SWRtSlZWd1pYZlNCTzR2dDg3VEN6c1FjS3pNYUgxRTBKSFBXQ01zYjhsVEtodw",
-  "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5laFFWR2ZaenBCMVZhZ3RrTDd0SXI4c0pyb0g0Z2gzQ1R5M3N5QXk2eEJ3TzNVRm15WWZLWmFJSnJ0dw",
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12M2EzR2xLZzlDa2s1ZmVXVGxFRnZ3eF92TTNvamJTWFQ0eFFHdk5kTHpGNTN3NjhJYjBPaEJENklvWmxCWU1TUXYyeHQ4M0ZaTzlFNmk4S0hYYTc2WWdiTkpvWWZ3UzA",
   "https://www.dhakapost.com/probash/508786",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14NHJGTldLbmlHOUR0RFg1YjBEUUloVE1oVHk3NUtoSUZZQlVmS1VlaUZPNXY0NXhZY0gxU1hSZ0k0X2lKU2tXaWlZanEydVhIOUF2QTJIVmg",
   "https://www.ntvbd.com/bangladesh/news-1859181",
@@ -4999,13 +4996,12 @@
   "https://www.prothomalo.com/lifestyle/recipe/8y88dpjy60",
   "https://www.dhakapost.com/country/509639",
   "https://www.prothomalo.com/religion/islam/3j59du45q5",
-  "https://www.jagonews24.com/national/news/1196240"
+  "https://www.jagonews24.com/national/news/1196240",
+  "https://www.dhakapost.com/entertainment/509642",
+  "https://www.prothomalo.com/bangladesh/99l8ne8gsc",
+  "https://www.bondhushava.com/activities/65rhgf91hb"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/0Zx2z14fnPXp/",
-   "time": "2026-12-25T08:30:50.224727+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73522",
    "time": "2026-12-25T08:40:47.450399+00:00"
@@ -12787,11 +12783,19 @@
    "url": "https://www.prothomalo.com/religion/islam/3j59du45q5",
    "source": "prothomalo",
    "time": "2027-01-01T08:21:17.283653+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509642",
+   "source": "dhakapost",
+   "time": "2027-01-01T08:30:57.490140+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/99l8ne8gsc",
+   "source": "prothomalo",
+   "time": "2027-01-01T08:31:06.458650+00:00"
   }
  ],
  "titles": [
-  "‘গণতন্ত্র প্রতিষ্ঠায় আজীবন লড়াই করেছেন বেগম খালেদা জিয়া’",
-  "থার্টি ফার্স্ট নাইটে আতশবাজি নিয়ে শাকিব খানের বার্তা",
   "কেএনএফের হাতে জিম্মিদের উদ্ধারে সর্বাত্মক চেষ্টা চলছে: বিজিবির মহাপরিচালক",
   "ভোট ফিরেছে, ভরসা ফিরল না",
   "ত্বকের যত্নে কী করেন ‘দার-ই-নিজাত’-এর জারিয়াব",
@@ -13089,7 +13093,9 @@
   "ঘুমন্ত হেলপারকে বাসে পুড়িয়ে হত্যার ঘটনায় যুবলীগ নেতা গ্রেপ্তার",
   "মাচা তিরামিসুর রেসিপি",
   "চাঁপাইনবাবগঞ্জে জমি নিয়ে দুই পক্ষের সংঘর্ষ, আহত ৮",
-  "জুমার দিনে সুরা কাহাফ: ৪ ফিতনা থেকে বাঁচার ব্যবস্থাপত্র"
+  "জুমার দিনে সুরা কাহাফ: ৪ ফিতনা থেকে বাঁচার ব্যবস্থাপত্র",
+  "২০২৬-এর শুরুটা অসাধারণ না হলেও শেষটা খুব ভালো : সামিরা খান মাহি",
+  "কম্বোডিয়ায় আটকা দেড় হাজারের বেশি বাংলাদেশি কর্মী, দেশে ফিরতে আকুতি, হাসপাতালে ২৫ জনের মরদেহ"
  ],
  "seeded": [
   "banglanews24",
