@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FTFY5TDhKUkZ1SlhGTVdqMGFGQUJ0V1VVcU9GRVFpLVJEY0dvZHdVU3gybGZ1Zy0xUXBpRGIzMUIwT1ByMFY2OGZGcE9wWG42MHN5RExjdmpUTVRTYUY2RUgzLTdRTUc2M0tlUVo0SkxlcGl1U25BVndYbFI",
-  "https://news.google.com/rss/articles/CBMipARBVV95cUxNZkJnTlpyTG1UUF9qZmxOVFhwZnBjdDF4dy0xbmt4NFFIWmNMa0NsOVZJVW5aMF85TWxQd1BObEROclZLNUFyUjd1MTdXeG5UYTIwSjVRaC11d0pWMS1WRXowdnJaQ2dOdkExWmo0d3VoN1pFV0tPMEJ6czg3cVk5anAwakpZTkdPb2FnRnltQmhTQTBmOV92XzA5X1BWa1pfOGFCMGZjZ0VWNmRQQUJYVF9uanloaks3MnJTOE1FdGFWMWFhNEp6WUo1bzVPQ0RoQndZLVprcEFoeFg0Q3VJclVicE51Zzh2MV9zVWRTenVzLUR1V1IxOEhleC1iQjJHT0pZVmEzZHlzUVV4VGJvT1k3Tk5LdFhHb2pLSWdybjN1aHNHdms2eGtQRGtIVmdzU1RpYlVNZFR4OFNySFdWTlFRMDlqSmtLb0dDTWJlYzBxWUhuS3Z0ZDU1UFRxRmxheGZEbVFsZjFvWlRCemVzQWxxVGkyeHU3OEExNXJyM2V0aFg4VUYwQ01PVEdob2RaM25KMEE5SGdkcTZnRnluMFNkWXhOaEp4V3c2WTdqanI2SWNZTFZRT29ZR0hvLTlneFpSSjZYZDVRTHVTSTVCTzdsLTJjVjloanhPUGdWNnhLRjRfMTJvX3JtandjMUNKZm1nc1gwVF9nai05MG9OUnVhdEpiU1JLU1BOenRNemNxaUxkQjQ3Mnl4UEw2Rk91VHZVaw",
-  "https://www.jagonews24.com/country/news/1195131",
-  "https://www.dhakapost.com/sports/508875",
-  "https://www.jagonews24.com/national/news/1195130",
-  "https://www.jagonews24.com/politics/news/1195129",
   "https://www.dhakapost.com/national/508878",
   "https://www.dhakapost.com/country/508877",
   "https://www.dhakapost.com/national/508876",
@@ -4999,21 +4993,15 @@
   "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPbWhTQ1kxOGEyQThJdzFOeFVIalZtM2I3QTlHeDNHN1E2bUJLaE11QTkxTUhEUElyb1pYVWVIeTU4X2lqdXVDeGRIX1FQQVBGb3FKU0JRRHRlMkZaSFFhQWwtM3lBaGxybWhOQXZwUkRRWnJ6RGdUWGE2T1JhZVRSY0tFc1M1M3pmNTEyQVkwZDhWb3YwalRPd3R4dFJ3NEFQRVJEWjFORG5ZU29mbG9pVnBVeWExUkRENGlDSFNhajdDSmtWRUp4OGtfQ3VSQmJEU2VOM3NkWXVRRjZYSWpFV0RaZUh0eFZtVnVNYlU5UlNRVDcyaTk4SDhiSFZjZURibU9xTlJfZkZfeVJEWS1LbjR4dXNJaGZwN1YwUzBTMmR1VTVHa2R2VFpLWmZmTF9OUGxTS2lNQTcxY3c1eTBXQmprRlFZSGRjVGJkY2d2XzQwcU04MVZZa0Y4MDZfMUk2RHYxM0k3WFVYQ0pDWTU3T0lVSTVsWnNaMTZsZ1E1NXBxaF9ndmlIQVdUNTZ1QUk4bkN4UUQ0WmFkVlZBUUg2aFpuTEtZdExhcm5BZU40Tk5SVFgwWHdQNVVVZVllenlHVzkwNFkyVzZ1a05oN2FDS3F5U3piZ2VJWVZQR2xhaE5mWTFHYmhEb1U4SXRtUGVIZmhmMjFCeEVhVlJzUDk4WkliRFVhNlk5S3F5WEhRNTA0T3Vta2tkMFdPa0dvMnRCZUZRWk5Rbmp6V2hfZFJpWGtKZjh3SnVmcUFzRlN6cXdyNnhMbTEtcmlJaXNrMGl3RXU3SWpjWdIB3ARBVV95cUxNTzVabDZqWm81YnhRY05QR3RRdDVvTFlqZHVHN3VWd05rVUNmOFJTRThqZDdob29LZ1Q4cnZFQTBDcVRFLTVDcWRBb1FiQkYyd2ZlRW1MbWZjVzQxQnA0VXRtSzVxa0JTZVdOaXZ5bVhTOEpYSllneWItUmlZWEpOcHJDQWNNQ3A3M3JvRXhGRlpMNVJib1M4a0NLVjd4ZVlaRngyNDRCa0lQQndIQklSdTJLSHo1ek9ma1BNYWZHcEJHcmJjRmtESWVRSEMxSE5DNG5sVjBreVAxQ3BGQlNJcUxKSmJISThsa0FSbG1MZTVYc1dIbkR6bEhRaXMwbjFYUm5HZW9VZzBQM1dadjdoQnc4bkNtZXJnblZ6VjhlN2Y2THhoUFlCRG9sLWpwZFgyNUE2Sks2UmxKdTJwWTRBbEdRcHNGT21kV1BLb2p3a3lRam1iX2ltUzQzaEtiOE8yQ3hEbE9VZ0gtYnhCd0N2dndyeXR1YXg3aGVaS2JBQmI0UUg5SmZjdDA0elZfVmJRZWJfVWRFd2g5OHJVMnFNVmNpOGZ1TUJqYnhObmJxdjVQWFQ4S042RFdqV0M3WnpOVUEya3lsTWwzb09idWIwUU5LdXp3VmFqTk1EN0otZG1sNDFtZExUei16Z2xSUVczQVNkNS1ia0JSV1o0c0xXMmdEMjFrMEpuTy12bGVKNUloMkY5cXk5QnBTQnZOUlBRa0hjeE1NcTlCVXNoU0lzYXB2UDBOR0FXSmx3VXBudlB0MzBTZHMxT3BtUk8xdTBES1NQczFKMGt5NTZx",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aZXRtTC1lYXVyQmVXQi1xNzlCUk9HNlFOUDhkQ01GRTYyUTF4MGZQWFN0aU9KQVNIeHk4c0NZUXAxd1hlZktWdkU3MXByVElwX3RFOXBPRTdLZw",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LYzVnMGxadXFRU3k1VkNpUUtVSUxGWkxZVmo0SE1FU0M3RVd0LURDU3J5WFJvOHIwQVVPMlFZZ01GS2cwWWUtNDdQbWFoY1pMNG0wM2Q2Zw",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EQmdYdDVuSTlZaFF6YXBUSm1hbS1CaUNhN1pkTjNvWEJ5eWhseHNUQ3JXN2d5VWxtVGdWc2pjbmhTMVoyT0hGU2MwQ3gzTGRyemZMOTBZSW02QQ"
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EQmdYdDVuSTlZaFF6YXBUSm1hbS1CaUNhN1pkTjNvWEJ5eWhseHNUQ3JXN2d5VWxtVGdWc2pjbmhTMVoyT0hGU2MwQ3gzTGRyemZMOTBZSW02QQ",
+  "https://www.prothomalo.com/bangladesh/w1ok9unwr2",
+  "https://www.prothomalo.com/video/international/h9fote8bxn",
+  "https://www.prothomalo.com/bangladesh/jjk72ulrnk",
+  "https://dailysangram.com/bangladesh/politics/zFP13LjASwnTBCf2/",
+  "https://www.jagonews24.com/campus/news/1196334",
+  "https://www.jagonews24.com/sports/news/1196333"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/DwmvaQ4JpPi1aHhp/",
-   "time": "2026-12-25T12:41:11.163833+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73540",
-   "time": "2026-12-25T12:41:23.851045+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73541",
-   "time": "2026-12-25T12:50:38.805793+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/education-campus/pObaD6RjIxb6fqEy/",
    "time": "2026-12-25T13:00:56.238610+00:00"
@@ -12872,12 +12860,24 @@
    "url": "https://www.dhakapost.com/entertainment/509694",
    "source": "dhakapost",
    "time": "2027-01-01T12:30:58.231830+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/w1ok9unwr2",
+   "source": "prothomalo",
+   "time": "2027-01-01T12:50:47.544014+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/international/h9fote8bxn",
+   "source": "prothomalo",
+   "time": "2027-01-01T12:50:56.265250+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/jjk72ulrnk",
+   "source": "prothomalo",
+   "time": "2027-01-01T12:51:05.273251+00:00"
   }
  ],
  "titles": [
-  "চালকের মাথা থেঁতলানো মরদেহের পাঁচ কিমি দূরে অটোরিকশা, ছিল না শুধু ব্যাটারি",
-  "মালয়েশিয়ায় খালেদা জিয়ার মৃত্যুবার্ষিকীতে এতিম শিশুদের সহায়তা প্রদান",
-  "২০২৭ সালের পরিকল্পনা করবেন যেভাবে, রইল ৯ পরামর্শ",
   "বছরের শেষ প্রান্তে দাঁড়িয়ে মুমিনের ৭ করণীয়",
   "প্ল্যাটফর্ম অব মেডিকেল অ্যান্ড ডেন্টাল সোসাইটির নতুন সভাপতি স্বর্ণা, সম্পাদক ইরফানুর",
   "পৃথিবীর সব মানুষ একসঙ্গে লাফ দিলে কী হবে",
@@ -13174,7 +13174,10 @@
   "অপু বিশ্বাসের থার্টি ফার্স্ট নাইট লুক নিয়ে নেটমাধ্যমে শোরগোল",
   "নাটোরে জাল এনটিআরসিএ সনদে চাকরির অভিযোগ অস্বীকার, মাদ্রাসা শিক্ষকের সংবাদ সম্মেলন",
   "জগন্নাথ বিশ্ববিদ্যালয়ের ‘এ’ ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত, ২ দিনের মধ্যে ফল প্রকাশের আশা",
-  "সিনেমা বানাবেন নির্মাতা অমি, যা বললেন"
+  "সিনেমা বানাবেন নির্মাতা অমি, যা বললেন",
+  "মোদিকে নববর্ষের শুভেচ্ছা তারেক রহমানের, সম্পর্কে নতুন শুরুর আশা",
+  "নতুন বছর ঘিরে ১ হাজার ৪০০ যুদ্ধবন্দী বিনিময় রাশিয়া-ইউক্রেনের",
+  "সন্ধ্যায় সারা দিনের খবর"
  ],
  "seeded": [
   "banglanews24",
