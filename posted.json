@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/74758",
-  "https://www.mzamin.com/article/74757",
-  "https://www.mzamin.com/article/74756",
-  "https://www.mzamin.com/article/74755",
-  "https://www.mzamin.com/article/74754",
   "https://www.mzamin.com/article/74753",
   "https://www.mzamin.com/article/74752",
   "https://www.mzamin.com/article/74751",
@@ -4999,7 +4994,12 @@
   "https://dailysangram.com/economy/0fWgPV3H3BWsA1A1/",
   "https://www.dhakapost.com/country/509739",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNZ3ZMcThxT1p6UG1nRDRLbk9qZ1dubFBYSWJtM0xOQ2RGdE5ibmhza1N1bXNvWUxqSlRkLVZ3el9mdGxaSEZWejBPU3poZjlYRDJKNjRJWEFlVm95aE5NdTRZVnNYT25zc1ItMkx3",
-  "https://dailysangram.com/bangladesh/country-news/yeGWsIms27DojnfT/"
+  "https://dailysangram.com/bangladesh/country-news/yeGWsIms27DojnfT/",
+  "https://www.dhakapost.com/country/509740",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE55bVhmUWxXRWN6MVAwazdJczJRN3c1RkN4OVduWTZTcndnQjc1YXRMWkxSclFzeGNsQk0zYWI1dUhycXhYdWJYaXRTcnRSX25QUnl4WmtoWXo1ME4yYUozUkxPQTFlVkRQcmJ3",
+  "https://www.jagonews24.com/country/news/1196392",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mWEpIdDNZSlhnRUg2QkR3dWpmUzJDVG9VaTZqWUhwOExObnVSY3Y5Z0lSWDZjdXJqWnhpeWRCMXVJZHpaOUs0RHI0MXE3MUVXdm9LRGNacVhndjNxeVVjelhLcXVMZHFYNlhaSXFudw",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BcFA2NGpPcHZVVHpmX2pjaWdRN1M2eWxyYTNsLWx4TEFGT1ZNbDlBVW9wbFUwWVJfTHBnUmZvd0U2bngzazUxRmJtYVQ2QU5FdXRKN2NqYVpxVWNlMTVZSFVGT0FHR2pGaGVB"
  ],
  "posts": [
   {
@@ -13035,10 +13035,14 @@
    "url": "https://www.dhakapost.com/country/509739",
    "source": "dhakapost",
    "time": "2027-01-01T17:40:44.893241+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509740",
+   "source": "dhakapost",
+   "time": "2027-01-01T17:50:46.466523+00:00"
   }
  ],
  "titles": [
-  "শীতে কাঁপতে পারে দেশ, জানুয়ারিতে ৫ শৈত্যপ্রবাহের আভাস",
   "একমিকে হারিয়ে প্লে অফের স্বপ্ন টিকে থাকলো ব্লুষ্টারের",
   "১০ জনের ভিলাকে উড়িয়ে লিভারপুলের অবিশ্বাস্য প্রত্যাবর্তন",
   "অনিশ্চয়তা আর বকেয়ায় নড়বড়ে শুরু নারী ফুটবল লিগের, দায় এড়াল বাফুফে",
@@ -13337,7 +13341,8 @@
   "সবজির দাম কিছুটা কমলেও বেড়েছে মুরগির",
   "রক্তপাত, রাজনৈতিক উত্তাপ আর শোকের দীর্ঘ উপাখ্যান",
   "পঞ্চগড় ও লালমনিরহাটে ঘনকুয়াশা ও হিমেল হাওয়া, জনজীবন বিপর্যস্ত",
-  "চাঁদপুরে শীতার্তদের মাঝে কম্বল ও মেধাবী শিক্ষার্থীদের পুরস্কার বিতরণ"
+  "চাঁদপুরে শীতার্তদের মাঝে কম্বল ও মেধাবী শিক্ষার্থীদের পুরস্কার বিতরণ",
+  "‘আগামী বছর সবার মাঝে নাও থাকতে পারি’ লিখে পোস্ট, দুদিন পরই যুবকের মৃত্যু"
  ],
  "seeded": [
   "banglanews24",
