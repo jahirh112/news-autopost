@@ -1,16 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/entertainment/ott/vl1fenmtxr",
-  "https://www.jagonews24.com/education/news/1195000",
-  "https://news.google.com/rss/articles/CBMipwRBVV95cUxQcFdtUnl0VE9FUDFZV2xoMmR2NVRiRTJtbTRCaGJmaV9wWjlacHlMTk05Wi1sS3pZbVR1WnRnQ056dktzRUE3WjNqNHBPZjNQeHEyNXJzOEx6akV4aTNYZThQOHN3VWRjOGdERS0yZi1sb2VWd0thWXpsYVdBd0NRR2gtUHJnRVNyaVhHam53SEt4QjIycjZVWjZjTDFwMktKLVU4VkVMRVZIUTFsTlcyY2JfTGJxOG0wdWdQT1UwVnk3Nm9PeGFKMkE3U1B6a3lralFXRHlJTl9zbDNqdGtTNTFtcFM4RnpURmZfcVBLa2JWNnVsY0hCSVFNRFBRZndxZnBpcTl4dnRUMllJajM3YTJjQ2FOV0xHeXJES3pTdjdtZ2g3ZlNpdXVWRHJFVlJ2WTZCblpwOHE1bk5ZQm9STnNkNnBDZkNpUG9ZMElJNzBmTmRWYXBCRENtSlBoYS1reUZwM3hKa2V5Z1VkRkZtTU1UNFBwc2l6Tms3aWt0ZEhtd3NPWFR2WU5hblJsc0hpLU1ocTg4WXlVS0NLUy0yX3plVDctWXpKdGU1UDl0UHc4V2VGc05kdjhiOFBRMEVSOGMwcVNESDYwUXhiZkstd2FnSWhyQ1VsZUExdkxBTFNnaTZkdDhQanNwYXBpSkRsanMxbDc4ck1jdVQtbGhicnZMUkV3Z3hWbnpDVm0tMzRqWVNaVHRZaU1CdENQQTNwVFBOMFduZ9IBrARBVV95cUxQeEtobDBOVXFtVngyZWFzSm52dk5DZDF5SXlOeXNLRGFIYkRRV3diZXBrYkhRVzdLM3o2RUE2TDRYX1FWYmZGU3Bwajh2SDM5ZmNGcE5vYzRCWlRyNVRuTjdSNXhKZHdtbjFyYm53UF93cHV0Q1ZKdVdqbVJNUHFEdWdsMEhhcC1nakpxTlJUSkMtMnBRcTljbFN0NEhNZTZ6RFFRWjVKYVRhazhkeDQyNkpjbXNkZU1NdW55MVZEVjlCcm9UNHFlUnZ2VV80WWZQR0xUUzM4b1MxbE5OeU9RUnp4TlRTX2pFTkRzQ0UtNzVBZnBjSHlScm5BWDBZNHZfNXdBcFRMdVIxWHZCV283RnJCSXdCYmxWdEVmT0x1MDctZ2RKWDFGRFUycUpFaGZJelpCcmZONWtnNTZNVjhvSUNoMXR3aXhsbzBCRm5EMnRxNHlaTjFDQldZT1ItMEdTNWdoMDI4cERMV2NEamxlcHhQZjIxRlMtemJTTm9VMDREd0E5Q1FiYUZXMnpIbU16Vkx1ZDBrdWRnYmEteEc1Zkc5ZWhKTWd3UzdlZzNyeElpdmZRVG1XZXA3ZDRKUTNQZlZjTGFnTHd3dVBaWnNOaTFKWjE0MTBPc2VKMGsybDNvUGVUaXZnbXJpT0RJRGhaekJMVVEwNWtqOFg5TmlpMk40enFoU2ZhLVViS0tZTUYtRnVHWmV2TkNjd0N0UVpRRGM2RWltM0dFVzNo",
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqTUF3b3Vkei1RZFNzRURiRnFWSDBEUTN0ZkRrY3lMSDloTXJIVzZoQ0JuU3JJS05Pa2pmdXcwSWIyVXRhY3BoV2lydmFkdjJfeE9aWmNNbnBZX2dFbVNpZkpFd0M2YWpRMkFKYkdNRlU",
-  "https://www.prothomalo.com/sports/cricket/s2egknv9sq",
-  "https://www.dhakapost.com/national/508773",
-  "https://www.jagonews24.com/sports/cricket/1195001",
-  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pcUp4alg4bENBRDAxMnRSZDdVMjZVUkxjQXE0MHd0YWlZV21iS0tRRk5aNkFRTG1qMHlaZFVDWUN4T0JtR2hZZElmNkgzNHlWRkRRVUpFakVndGRyLXc",
-  "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOVkVxVXJYeGNxeGV3NlhFTVV4MmN4TS1UZXd4NTlWY3hRT1hYSWpQWXZiTDZJbldISnRqWjJPLWNPelc3U1lpQVA1UjEtQTFUeFN0WlJhQlRnVlh3UDlsQWpCYlYxaWVnZzVnSHZlRks2UWRJd0lpZkNMZlRKUUdYYnVEU3BZbUxZUGF1akstb2FubWR0cmxLczdVXzhQVGJzbGVUSHpuNHlBRzh0SmJJRkFwZG1mR3REdFRYaVMwRjFYeTczNzRmS1ZadC1HZWstcDZiWkQ5Y0pvZVpaZE1tSFNULW9GRUVybTNkTkxhNlRha0VBSWc3M2d4Zm5VVHlUV052TGg5VERoeE1kSWF1ZXgyRTNQcGRjV2xnZms3SHduclZGNS15TWFveWxzSTVIcWhLVDY2QnJmYmRuODJtaWJHdW5iY3hjRjZCSHBMRUItNE9nYnNKa1dFbXB0V3ljdlE3Yzl0TlFqRG9qZmQ5ZUFHbGVMVi12WFBHaFd4WnFZbjlOYS1lNU8zcmt5ZE1TOW8weGxTMzE4NzJjRm1WWXVpekU3NWlmSGtDZTQ3RjdMbHp2emgzbjJqdHdHemwwckdXdmlaTVFmdkpjSFZxVW1mS01mQ0dCajVyTjFtTFRSNTYtSllGT2c5dFdnQnRr",
-  "https://news.google.com/rss/articles/CBMi8gNBVV95cUxQZGYtRkR0bTFLY1lteGJuVm1rWk95SzFUekpqZzJkZzVLQzM2QWJuLWFpdlRlUG9LT21kUXBqM3JFV09MYm9jX3gtTVJFUGFFaEg5QmpvQ0RtODdFckxjckVZUERTZE0xM3VwZHM3VDhadVJVUjFWbnpfT1RvVmxWVnE4R0c4am91WTFqZXFZTmhMeVRIcjh2TndESk00X2N3ckVMNXJOdVczQWt6QUJJOVQ2cmhVeW1wREFPTDFyMl9PWFVzR1FRelNiMlYzSTVDSkFncHhWbjdkeEhZalR2aFRnczd0Tkl0NlZnUGdYbkRSYzZOMm9LZGJXVDZmcUFEM0kwYm1MQ1lreC1nTkRUTWd0VjFFU2JCZDlrSGc0TWlNOVJfRG56M2JSUDVENGRZNVU0V1lERTYxYV95VVBDbUc3MEZNSnZrcFREQ190QWhLT2NfSWZZR1g3VUo2RUxRRmdFenIzaURjWUZ0aFpFX01qOE1rNGtpdVlITTVQdUdndEpQb0hzSHYxd0VISVljUExncWI2RFBjcXRITklHcVVKazhucll3WHhtZ2wxWVN2T0FjSXNkaU44MUR0TjI3XzZsbWw1Si1TYWhQVGt1WmhUc2ttcmhmbjNLM25YRjk3eWM0dDFMTDcwT1VOM29KNXfSAfcDQVVfeXFMTktUSy11d0d5ZmpwRE1MTGY0N0JfdWlyc3pYeVA4WkNad0pOSks4SXgzZzJKWVc0RXYyZXpCa2hUZWdiRnhibUxmeWk2YXFreHRPSlAxOXY2ekk5eDdMeE5UQU1PZW0zZk4tczF4QVRfSlNPdDZaNWNJU084UDVaTXVEN1J4S0kzRmZTemd2WVN2b3hWclBBaEg1RzA3LXlmUzRsWDNzNmRmdzcydXZ0dEVFSG4ySmtLb282a3Y5eE1JbHpTeUMxbUpUU3U3VTgwaE8wbHVBbmtRZGowd01RMllTM0JjRE9DamRUSDI5MVpUSS1QbHB0ZGxNeWFNZ0xSSFM1bFBMVXUyWXFiQXhJUEl0WV9uQ05SOVQtcXJuZTlHQWRSQkI0MWJVcHVrTzV0bGYxZ3pWLVoxU0VvOWpuMGo3MDc4WWV3ZF9GU2RvbExlQUJnV1ZYeVJyMmdMLWEzdkI4NWNXaTlnWmlRMHZzSG5haWdMak51UExYeWhGVUpaUExiZ0ppTXFWOTR5bGlKbFRMMHNxQ2pCTW9lc1hjQXJpMG5NdUlWRmFULXF0OXlUMWZsVWd3eWFaSkM0MVdDQmxqUlFqeXkwQmIwT0pidkw5UWU3YXQ5VXNCT3loS2UtRVp5VFN6N0dfOS1sRTN0X0YwUkptMzQ",
-  "https://www.dhakapost.com/national/508774",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WQm9DOTNzSndOOS1XU1lTc0kyZHdXbEJKWWdvUXhhMkNqaklIaG1XeWE5TTNsc1RieXZkenFxUDhUd3A2ajBqLXZyQ0lpaUFGN3VfY3RVUndYY3ZI",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fVkI1TjJWeGtxdUVielg5X25BSmxXNG9tdjVrVGNSYkJuWDdvR3dnMjBEa3F5X29LN0k3ak8wYi01a0Q3MU5LQjdjc3podDNxTUVKU0Nwbw",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XUGg4amt2ODVVYV9iaVYyZkFFUGVDN0g3ZzFHVVd3Rm85MjhHbUd0TlkzUzItUnB3Ym0xNnNoaXNzeE1fTDdwVVY5SkZ5bmdwYkFrbGhaVWtTSnZiczEyYXhvb0JidWltVkhnUlF6OA",
@@ -4999,17 +4988,20 @@
   "https://www.mzamin.com/article/76118",
   "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1kLWhzOVhvUENCQzhqeVpjTE9icF81Z0tkMlRUdW5RcGc5TVFNLVZYcDlZRzl5WFZmcUtUbGNB",
   "https://www.mzamin.com/article/74985",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sTFBUWWVEN1JFSHpxUGE0M2p0cGVKODJ5RVJkQVFlbENPclZzeUphdXM1Z1NZVktQdzdqWGZ5YjRLRy1GWFIxVFo0bWItSVpyNy1XbzlOZm1oQzhxZUt1QVNaUGkwejk5QWMxY3RLT0czaWVJ"
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sTFBUWWVEN1JFSHpxUGE0M2p0cGVKODJ5RVJkQVFlbENPclZzeUphdXM1Z1NZVktQdzdqWGZ5YjRLRy1GWFIxVFo0bWItSVpyNy1XbzlOZm1oQzhxZUt1QVNaUGkwejk5QWMxY3RLT0czaWVJ",
+  "https://www.dhakapost.com/opinion/509598",
+  "https://www.dhakapost.com/entertainment/509597",
+  "https://www.prothomalo.com/religion/rjrcu7f56t",
+  "https://dailysangram.com/bangladesh/country-news/isogubZQ1IZx/",
+  "https://www.jagonews24.com/national/news/1196197",
+  "https://www.jagonews24.com/economy/news/1196194",
+  "https://www.prothomalo.com/religion/84jw2nxbns",
+  "https://dailysangram.com/bangladesh/country-news/jxdbxSnxgg94YaMt/",
+  "https://dailysangram.com/bangladesh/capital/Vc3JvlT59YLHiWhh/",
+  "https://dailysangram.com/bangladesh/capital/gPkEEhXlNdClBLgE/",
+  "https://www.mzamin.com/article/76119"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73497",
-   "time": "2026-12-25T04:50:45.968736+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73496",
-   "time": "2026-12-25T04:51:05.059778+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73500",
    "time": "2026-12-25T05:01:33.534743+00:00"
@@ -12432,13 +12424,29 @@
    "url": "https://www.prothomalo.com/sports/cricket/x793l0p5su",
    "source": "prothomalo",
    "time": "2027-01-01T04:33:05.681193+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/opinion/509598",
+   "source": "dhakapost",
+   "time": "2027-01-01T05:00:52.709103+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509597",
+   "source": "dhakapost",
+   "time": "2027-01-01T05:01:01.575251+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/religion/rjrcu7f56t",
+   "source": "prothomalo",
+   "time": "2027-01-01T05:01:11.183597+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/country-news/isogubZQ1IZx/",
+   "source": "dailysangram",
+   "time": "2027-01-01T05:01:20.243433+00:00"
   }
  ],
  "titles": [
-  "নামাজ শেষে বাড়ি ফিরে দেখেন মেঝেতে স্ত্রী ও ছেলের রক্তাক্ত লাশ",
-  "‘খালেদা জিয়ার চাওয়ার বাস্তব প্রতিফলনই হবে তার প্রতি প্রকৃত শ্রদ্ধা’",
-  "সাফিয়া সাথী মানেই আলাদা ফ্যাশন স্টেটমেন্ট, দেখুন বছরজুড়ে তারকাদের যত আকর্ষণীয় লুক",
-  "আবুল কালামের সাইকেলের ঘণ্টা বাজতেই খাবারের জন্য ছুটে আসে ৪০-৫০টি কুকুর",
   "৯৬ রান করেও জয়ের আশা ছিল খালেদের",
   "আগেই হার্ট অ্যাটাক শনাক্ত করবে এআই",
   "ইরানে নতুন করে বড় হামলার চিন্তা ট্রাম্পের",
@@ -12734,7 +12742,11 @@
   "ডিএমপির অভিযানে ২৪ ঘণ্টায় গ্রেপ্তার ৩৯২, মামলা ২৮",
   "যানজটে পরীক্ষার্থীদের ভোগান্তি, জবির ভর্তি পরীক্ষা আধা ঘণ্টা পেছাল",
   "হামের প্রাদুর্ভাব কি নতুন বছরেও থাকবে?",
-  "বিশ্বকাপের বছরে সর্বোচ্চটা দেওয়ার প্রতিশ্রুতি"
+  "বিশ্বকাপের বছরে সর্বোচ্চটা দেওয়ার প্রতিশ্রুতি",
+  "নতুন বছরে আমাদের প্রত্যাশা",
+  "বছরটা আমার জন্য ছিল খুবই মর্মান্তিক ও চ্যালেঞ্জিং : মেঘলা মুক্তা",
+  "পৃথিবীর প্রধান ধর্মগুলো যেভাবে নতুন বছরকে স্বাগত জানায়",
+  "২০২৬ সালজুড়ে  খুলনায় ৯২ জন খুন"
  ],
  "seeded": [
   "banglanews24",
