@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/campus/508969",
   "https://www.jagonews24.com/country/news/1195276",
   "https://www.dhakapost.com/national/508968",
   "https://www.jagonews24.com/health/news/1195275",
@@ -4999,7 +4998,8 @@
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PMGZ3Mk5Ma2wxMllDMVN3Q05aWmFNOFFxQWpjTWg4c1o4WXZBaE9Lek44NTcxZWZHYTdtY2hpUGtET0Z1YUxpUjBVYkp5Wk1WdEV3S1lsVHdReVoySmlVcFMyNWxUaEZjSnUw",
   "https://www.dhakapost.com/international/509749",
   "https://news.google.com/rss/articles/CBMimwRBVV95cUxOMVUxdlY4RWZDUGYxMy13QmQxTW5zMTRSLTdUNTVVejU1WVpJTVEzTnA4MkxSVk12cFRZd3FBY3ZiSkVObHNEdFBWby13ZnJJQjZnQnZCdm1Ha3AwTVF0NlJxTXNSZ2Z4eGRDWEtUalM1TDFubS1jV3pqVjdrd09xWTVSNFh6cGstM0ZtUzd3UDJ1SV9RYll6YTRhMnVWdER1TGJFNF9vdkk5Wk9hQmZScmFmV0NhOGRnWjhLUEdGMEpqUUI1YWlEblRySHNqMERPZjZ1ZHhtcEczcWdzVzRUMndhR1FGWEVRcGw1LWdsTjNHM0cwc1pnRXozRjRVRmpxMENUaVVNQXB3TmVGakY0X0t0NmdubmJOLWptSHhqTWNPTUpqb0xQOUxJNk1rRDUzWkJXUDh6VEtWYTJzdE5hMnRZLWtZZnRITThzbXk1ejZEX3VwME84UG1sYmdubkdzclZ1MEFCUllYQmIwZV9leGZ2SkNTdkUzZVpyYko2c1Y0TjVRN0xhRkFjRmt6ZEhKYVNuMXVKcmk5T2EzMTVid1JJR1Vnc0pvblk0UzlTVWpaSGNtNU1FWGY5TFk4QXhpeDl0eUpmZDY2MVR6c09WSnp4YVhxcVp6NFRsRmh2MUJ0VUdsY1p1OUtjb3N3R3UycXJuLUQzaHdtdWhES2xxX0JudVdtVVd3Z1lZV2FuQnFPZTN5TUxFZ3Rudw",
-  "https://news.google.com/rss/articles/CBMickFVX3lxTFBWR3RFOWo2YVk4WF90Y2xueUVPcndCWWRiYWVfTHg5dUprZktXcjlGT1NxYjdkY2Q2MjlZN050eGs0YnZYeGRaRUh2QWlZY3pNdmkyTHNkLWtHdnZXTXFfVW9yeVB3dDdOdk05VlNQY1k1UQ"
+  "https://news.google.com/rss/articles/CBMickFVX3lxTFBWR3RFOWo2YVk4WF90Y2xueUVPcndCWWRiYWVfTHg5dUprZktXcjlGT1NxYjdkY2Q2MjlZN050eGs0YnZYeGRaRUh2QWlZY3pNdmkyTHNkLWtHdnZXTXFfVW9yeVB3dDdOdk05VlNQY1k1UQ",
+  "https://www.dhakapost.com/international/509750"
  ],
  "posts": [
   {
@@ -13045,10 +13045,14 @@
    "url": "https://www.dhakapost.com/international/509749",
    "source": "dhakapost",
    "time": "2027-01-01T23:30:40.090118+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509750",
+   "source": "dhakapost",
+   "time": "2027-01-01T23:40:55.074325+00:00"
   }
  ],
  "titles": [
-  "এসআই বাবলা হত্যা : চার দিন পর মামলা, আসামি ১২০ জন",
   "সহোদর কোটায় ভর্তির সুযোগ মেলেনি, ইউএনওর হস্তক্ষেপে ভর্তি হলো শিক্ষার্থী",
   "আটচল্লিশে ছাত্রদল: সংগ্রাম, ঐতিহ্য ও প্রত্যয়ের অভিযাত্রা",
   "সিদ্ধান্ত বদল, ১ জানুয়ারি চলবে ঢাকা-খুলনা নকশীকাঁথা কমিউটার",
@@ -13347,7 +13351,8 @@
   "ইরানের দ্বিতীয় জনবহুল শহর মাশহাদে বিকট বিস্ফোরণ",
   "ইরানজুড়ে যুক্তরাষ্ট্র-ইসরায়েলের যৌথ হামলা",
   "ইরানের সুপ্রিম লিডার মোজতবা খামেনিকে লক্ষ্য করে হামলা",
-  "ইরানের পাল্টা হামলার শঙ্কায় ইসরায়েলজুড়ে বাজছে সাইরেন"
+  "ইরানের পাল্টা হামলার শঙ্কায় ইসরায়েলজুড়ে বাজছে সাইরেন",
+  "ইসরায়েলে ব্যালিস্টিক মিসাইল ছুড়ল ইরান"
  ],
  "seeded": [
   "banglanews24",
