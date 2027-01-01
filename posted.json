@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/national/508761",
-  "https://www.dhakapost.com/national/508760",
-  "https://www.dhakapost.com/country/508759",
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YWUV6VVl2TWEzSVVEZlBwU3Fpa2ZRQ09jM2VvZjRLOENwZ0QzSFRqN050OXJpN1pQSm9zekFPZWFaTjVXV1dteDdaRVJhYmRx",
   "https://www.banglanews24.com/topic/4377",
   "https://www.jagonews24.com/law-courts/news/1194987",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zc2VIZElGVkd4Z0pEdVN6UnRLSFVfNS1XSDB5d0NFMFZqTzNDdGlpZTdObi11OWMwNkUwZUpJQ3ZoNlo1UHU3LXV1c01aa0pkejN2WmFXZGExdDQ",
@@ -4999,7 +4995,11 @@
   "https://www.prothomalo.com/world/usa/pb52kheaan",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXplcmhJRllKVF8tTHNhSTFUbEpZY25Rdk9nUUV1ZTlfX3NnQlRWcDBiV3JFTV9aTjc3T0ZoVGdBZ1hHUmRRMnVEVzZWZGZLU2lCYVFsbTdMR00wUFpXZlFlc2JEOXFkZFBlb3BuRjdyQk5oa0xjX0JPZmMzeVFrek5VZmE",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVkRra3NudkVJZ0VrR0pqMHlWcEJJV0VLYnB3OWhJZHVETFBFcTNsbTQzaWhHeHFjaXp2OW52OThrakE5OG9JT2xjRkNPazdsM0QxRHhsMk1NOUNmRzRQZHgzT1A2T2JJV192dElQQ09HWjU5aTdlMkE4cjEyOFZoZGFnYkE",
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15dC13WVVCV2IxOXRBVV96dmFZWVlNRWprRTRCN2dyb0FOSWVxNURPLWVRMVdzTGRTSWpnUkN1VENPSHY1VHlwYkh4S3M1VjkxTHV2XzRFMF8"
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15dC13WVVCV2IxOXRBVV96dmFZWVlNRWprRTRCN2dyb0FOSWVxNURPLWVRMVdzTGRTSWpnUkN1VENPSHY1VHlwYkh4S3M1VjkxTHV2XzRFMF8",
+  "https://www.prothomalo.com/bangladesh/district/zrbplv1s3m",
+  "https://www.dhakapost.com/international/509582",
+  "https://www.prothomalo.com/bangladesh/8kkbj32o41",
+  "https://www.jagonews24.com/religion/islam/1196172"
  ],
  "posts": [
   {
@@ -12266,12 +12266,24 @@
    "url": "https://www.prothomalo.com/entertainment/dhallywood/kyo56pwp4q",
    "source": "prothomalo",
    "time": "2027-01-01T02:29:22.245244+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/zrbplv1s3m",
+   "source": "prothomalo",
+   "time": "2027-01-01T02:41:01.193728+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509582",
+   "source": "dhakapost",
+   "time": "2027-01-01T02:41:12.176091+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/8kkbj32o41",
+   "source": "prothomalo",
+   "time": "2027-01-01T02:41:22.361184+00:00"
   }
  ],
  "titles": [
-  "আশায় শুরু বছর, অস্থিরতায় শেষ",
-  "সকালেই পড়ুন আলোচিত ৫ খবর",
-  "‘মোজাইক ডিফেন্স’ ও ‘ডেড হ্যান্ড’—ইরানের যে দুই কৌশলেই আটকে গেল যুক্তরাষ্ট্র",
   "গ্যাস–সংকট থেকে ব্যাংকে সাইবার হামলা, অর্থনীতিতে আলোচিত পাঁচ ঘটনা",
   "ওয়াশিং মেশিন বিক্রিতে ওয়ালটনের রেকর্ড ৪৬ শতাংশ প্রবৃদ্ধি",
   "ইউটিউবে দেখে ‘আনারকলি’ ফল চাষ, মাসে আয় তিন লাখ টাকা",
@@ -12568,7 +12580,10 @@
   "তাইওয়ান দখলে চীনের প্রস্তুতি: কেন বড় যুদ্ধে জড়িয়ে পড়তে পারে যুক্তরাষ্ট্র, জাপান ও রাশিয়া",
   "রিজার্ভে স্বস্তি, রপ্তানি ও প্রবাসী আয়ে প্রবৃদ্ধি, কিন্তু অর্থনীতির ভেতরে পুরোনো দুর্বলতা",
   "জার্মানিতে বিস্ফোরণের পর চারতলা ভবনধস, নিহত ৮",
-  "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা"
+  "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
+  "বরেন্দ্র অঞ্চলের প্রথম ‘মিয়াওয়াকি বন’ নওগাঁয়, ৫৫ শতকে ৫০০ প্রজাতির গাছ",
+  "নতুন বছর উপলক্ষ্যে ১ হাজার ৪০০ যুদ্ধবন্দিকে মুক্তি দিলো রাশিয়া-ইউক্রেন",
+  "বিদায়ী বছরে প্রথম আলোর বাছাই করা ১০ ছবি"
  ],
  "seeded": [
   "banglanews24",
