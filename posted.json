@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMirARBVV95cUxPeUlfN3ZhSk5nZkFXY3NVa1RaenpRazJOc2RULVBXRjVYUXI4cHhiWjU3Q3JHS2VvS05qdUNxdVBKVDJCUmZpTEo5V2JfalRSMW1WdV9rdTNMOHg1WXk1N0JmTFQ2TkpIQk5JZzZoOXFtRElKQWpqUmFaTkdfaWpEcGhWcGVVdV9jYkJPb1didUoxTHp3SklMYy02c1ZMQTVfeTVBTjNSaURjZzVFUWtSUjVfQ0h6ZW95U29YRm9pUG9obk1UMW5vdkRteHN1Wk1Vb000RFRGNGtUZm1XT1JDY09CeU9HRTJYSGRVMXNpYnZWYnpJcFBzWWdTYmZRLXdyUVJtWDlvbmZQWDBLVjBRdXkyVmdUUU16ZF9UMW9FemZxRVJFWUgxeER3UjRxYk13N3B2R0E3VVd2Q2lyMWNGTGFRN0ZWaUxfc3loV0FXUXVtSU1lX0o2NnRIX0E0TGxaXy16WHF4RmR0SzhUbXA4cjFRemZQRi1Zc0U2UXZRTG8yNk0zaTYwNTR1SzcyUFQ0LWxRT3dmaVd0LV9xVEdleGhiclNKV1cycHhGNjVVN2w5cUQ0RlZib1JSeHV3ZENJUmotNEF0dHFESGRsdU10TG1RMEVReDhaNGJTd0VtLXg4aDUxR2lOOWhwQk1pSjdHQTZXVjZhOERyaUE3NFg3S0RrWnFBdEFuXzZvS2pjdUxncWNteVViazlOSUlJQW54ZEcxY045bXNDaWdi",
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aQmlHNEg1cUVpcWktWGwtMGQ1ek80VEFFdTdDVEhpcEx1V1N6WUs5bm1KLThiY1FjamlVSXNjbHI5aE1HV3EtN3k2S3lpT3F6Uk53RlhBYzJYWkc5X3hibS1FUGJWNzQ",
-  "https://dailysangram.com/bangladesh/politics/oZXoRogg6reRU5Vz/",
-  "https://www.dhakapost.com/country/508765",
-  "https://www.dhakapost.com/entertainment/508764",
-  "https://www.prothomalo.com/video/bangladesh/kp9ixk4fwq",
-  "https://www.jagonews24.com/sports/cricket/1194990",
   "https://www.jagonews24.com/country/news/1194989",
   "https://news.google.com/rss/articles/CBMickFVX3lxTE5vSExlZ3R2NF9jZ2xFYjI0NVJhUG5YVm5aYVBnM1g5MUxEbTBCRHo5enZsNUdrUjd6OGg3V2NUcTRQR3NNMTExNmFzZGZJVXZWUFhXX0NWSkJsUXl1QkhqMVdZNnc3VEdHUmNMTUd6NzViZw",
   "https://www.jagonews24.com/sports/football/1194988",
@@ -4999,13 +4992,16 @@
   "https://www.jagonews24.com/sports/cricket/1196176",
   "https://www.jagonews24.com/international/news/1196175",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ycjU1SzRJaUxqWUYwX1F5NTlQcGZuUUl3Z0tNWXF1OFpRR0NRSzJFek9WeU5nNzFOeUoyOW0weDRBaE5Uc21NazZhcFRIOU5vS2RqMm5wRUZURERE",
-  "https://www.mzamin.com/article/76103"
+  "https://www.mzamin.com/article/76103",
+  "https://www.prothomalo.com/video/bangladesh/md5p6bsnjx",
+  "https://www.dhakapost.com/country/509585",
+  "https://www.prothomalo.com/sports/e13msrju51",
+  "https://www.dhakapost.com/religion/509584",
+  "https://www.bigganchinta.com/rommo/9kmbo9s2ip",
+  "https://www.jagonews24.com/campus/news/1196178",
+  "https://www.prothomalo.com/politics/50thxatrkq"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73488",
-   "time": "2026-12-25T03:10:44.497929+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/national/B2466uXZSG5R/",
    "time": "2026-12-25T03:30:51.556981+00:00"
@@ -12308,14 +12304,34 @@
    "url": "https://www.bbc.com/bengali/articles/cm5yy4nx2lngo",
    "source": "bbc_bn",
    "time": "2027-01-01T03:01:03.058658+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/md5p6bsnjx",
+   "source": "prothomalo",
+   "time": "2027-01-01T03:10:42.996848+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509585",
+   "source": "dhakapost",
+   "time": "2027-01-01T03:10:52.753810+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/e13msrju51",
+   "source": "prothomalo",
+   "time": "2027-01-01T03:11:01.628681+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/religion/509584",
+   "source": "dhakapost",
+   "time": "2027-01-01T03:11:10.646457+00:00"
+  },
+  {
+   "url": "https://www.bigganchinta.com/rommo/9kmbo9s2ip",
+   "source": "prothomalo",
+   "time": "2027-01-01T03:11:19.479477+00:00"
   }
  ],
  "titles": [
-  "নামাজের সময়সূচি - ৩১ ডিসেম্বর ২০২৬",
-  "সবুজ পোশাকের গ্ল্যামারাস লুকে শ্রীমা",
-  "বছরের শেষে স্থিতিশীল রয়েছে কম্পিউটার পণ্যের দাম",
-  "মার্জার",
-  "প্রাণীদের আনন্দ প্রকাশের নানা ‘ভাষা’, গবেষণায় কী কী জানা গেল",
   "শিক্ষক বারিক মৃধার প্রতি সাধুবাদ",
   "পিএসসির নন-ক্যাডারে ৯৮৮ পদে নিয়োগ, আবেদন করবেন যেভাবে",
   "পত্রিকার খবর (৩১শে ডিসেম্বর): 'সহিংসতায় যুক্তদের শিগগির গ্রেপ্তার, সীমান্তেও নজরদারি'",
@@ -12610,7 +12626,12 @@
   "এ বছর প্রতি মাসে একটি করে গান প্রকাশ করব : তাসরিফ খান",
   "শেখ হাসিনার ফেরা ঘিরে উত্তেজনা, সহিংস কর্মসূচি ও বলপ্রয়োগে কার কী লাভ?",
   "সহিংসতার জেরে বন্ধ হয়ে যাওয়া অধিকাংশ ট্রেন আবার চালুর সিদ্ধান্ত",
-  "পত্রিকা (পহেলা জানুয়ারি): 'দিল্লির সঙ্গে টানাপোড়েনের মাঝে নতুন বন্ধু বাড়াচ্ছে ঢাকা'"
+  "পত্রিকা (পহেলা জানুয়ারি): 'দিল্লির সঙ্গে টানাপোড়েনের মাঝে নতুন বন্ধু বাড়াচ্ছে ঢাকা'",
+  "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
+  "কুড়িগ্রামে তাপমাত্রা নামল ১১ দশমিক ৫ ডিগ্রিতে",
+  "ওয়ানডে বিশ্বকাপ, এশিয়া কাপ, নারী বিশ্বকাপ ফুটবল, অ্যাশেজ—২০২৭ সালে চোখ রাখবেন আরও যত টুর্নামেন্টে",
+  "জুমার খুতবা দেননি এমন ব্যক্তি জুমার ইমামতি করতে পারবেন?",
+  "বিজ্ঞানী যখন পালান!"
  ],
  "seeded": [
   "banglanews24",
