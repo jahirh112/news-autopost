@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qOTFzZHEyOG9ydks3UTEzeGQ3NXlwT0NPMTd2UnVwWnpGWHU3ZEVPYTc5b3Nta0l1NVZ4OUVjbHhrcWM0THR1aU1YRFY3N09tUTI0",
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jb1VwODlGSEJqR2xSZXhDTTB0MlVqQWwyZy1VbnVTYTAxMFo4c3E5azBWbThHVGkzVWUzN0xhRWtXTXZjbE1sUTcxRXd0NzludkxZbU53TGU4ZDVhVWFYS0VPeWhaS2xScnFRcUMzeldHOHdZWHliTA",
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FNnJNVFVjRVNhWkVzdXNWQ1o2bkdKa2hmUUEyWU9TaEFvbUNsRGRmOXFiNmhVVVZTSnN4RExOLWJvV2thN0EzRHoyTXdnU0RnVlcyQW1jV1N5Rm5JcXlHR3NzVjR1b0ZYOUN6Z25xZw",
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvWjJ6dUREYUlWQVRTeXh0WkF3ckFNSWR4QWJPZHcxaWlIN3BMcUVJQmlhRVc3MFhZUEZ1SXNrMlB6TktpX0ExcDdPaXlKa285ZzBkV09qTHlvS0oxeUxYcURJNW5yQ180VjhLcQ",
-  "https://www.prothomalo.com/video/international/7ndvoe7gxj",
-  "https://www.dhakapost.com/entertainment/509034",
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HQjZ1ZW51N0JDbkF2ZTJiQngwX0o4cDdWZUZjT19Zc2NJY2JpRVBvQkVVSGI4MWpaYm9NZUgwVWNvQTVUazRLcmxMX3FtdUkzWXlwN3N4bw",
-  "https://bangla.bdnews24.com/world/ycppxwaknf",
-  "https://dailysangram.com/bangladesh/national/ESNp6rJcubCxzTvM/",
-  "https://www.prothomalo.com/politics/oypljnezgl",
   "https://www.prothomalo.com/video/international/zw1mi4olql",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90MTl6MnpZdFFoU3ZUNjdBVmd6RW1OOEJ0RjFzWFFGWDQ2RE1CdzQta2NYa2tjOTg0Ni1xdS04dnVIdkRqV1ZwWUFxZTdPd1BMZlk0",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kU2JKOFJCVGRlQnc5ZXpqRVRzbGNlOUtfdmVTVkFlSjRnQjlrem9sWDhheUdsUFRfOGQxSldWM1RFMWVGTy14SGFVbEptYjc0QVFxUjJFWXNWdw",
@@ -4999,13 +4989,19 @@
   "https://www.dhakapost.com/politics/509840",
   "https://www.mzamin.com/article/76513",
   "https://www.jagonews24.com/country/news/1196518",
-  "https://www.jagonews24.com/politics/news/1196517"
+  "https://www.jagonews24.com/politics/news/1196517",
+  "https://dailysangram.com/bangladesh/national/Hj7QM0kW8xai/",
+  "https://www.dhakapost.com/national/509842",
+  "https://www.prothomalo.com/technology/uafzofp50a",
+  "https://www.prothomalo.com/education/study/8n6cw8ef09",
+  "https://www.prothomalo.com/onnoalo/travel/uwat5n4g2s",
+  "https://www.prothomalo.com/bangladesh/okienhujaf",
+  "https://www.jagonews24.com/national/news/1196524",
+  "https://www.jagonews24.com/country/news/1196523",
+  "https://www.jagonews24.com/international/news/1196522",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaU9EX3FKa205RmRBS3ZCQ2d3TVh2VzdyM3h1dnBrYS1DM09Ecng1ckt5eHdzM3FkcGVjcGNmVUpOZmIwODBiZm1tWTludXJXMUljaVVyM2h5UFBRbTc3VEtlT1BoX3UxOWtNSEh6N3RvNnMwNkFQY3Y0NFREYzZIaGM1N21ieXVKOFVxdFNUNUg"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/pkunWkeNh4iI/",
-   "time": "2026-12-26T07:50:37.207561+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/c3Jev0wlm9X4/",
    "time": "2026-12-26T08:00:56.597955+00:00"
@@ -13661,15 +13657,39 @@
    "url": "https://www.dhakapost.com/national/509839",
    "source": "dhakapost",
    "time": "2027-01-02T07:40:55.651065+00:00"
+  },
+  {
+   "url": "https://dailysangram.com/bangladesh/national/Hj7QM0kW8xai/",
+   "source": "dailysangram",
+   "time": "2027-01-02T07:50:46.507155+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509842",
+   "source": "dhakapost",
+   "time": "2027-01-02T07:50:55.471636+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/technology/uafzofp50a",
+   "source": "prothomalo",
+   "time": "2027-01-02T07:51:03.896522+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/education/study/8n6cw8ef09",
+   "source": "prothomalo",
+   "time": "2027-01-02T07:51:13.250534+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/travel/uwat5n4g2s",
+   "source": "prothomalo",
+   "time": "2027-01-02T07:51:21.859206+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/okienhujaf",
+   "source": "prothomalo",
+   "time": "2027-01-02T07:51:32.459249+00:00"
   }
  ],
  "titles": [
-  "‘জ্বালানির দাম বাড়ে, চালকের আয় বাড়ে না’",
-  "আপনার এবারের নিউ ইয়ার রেজোল্যুশন কী?",
-  "অর্থনৈতিক প্রবৃদ্ধি ও সংস্কার নিয়ে প্রত্যাশা কি পূর্ণ হলো",
-  "গোপালগঞ্জে খুলছে দোকানপাট, সড়কে ফিরেছে যানবাহন, জনজীবনে স্বস্তি",
-  "ক্ষেপণাস্ত্র তৈরির অজুহাতে কিউবায় হামলা চালিয়েছেন ট্রাম্প, অথচ প্রমাণ পাননি মার্কিন গোয়েন্দারা",
-  "লিথিয়াম-আয়ন ব্যাটারি ও রাইস কুকারেও লাগবে বিএসটিআইয়ের মান সনদ",
   "নতুন বছরে ভিন্ন কনসেপ্টের কিছু কাজ করতে চাই : ইরফান সাজ্জাদ",
   "বিদিশা এরশাদ Writer related all news",
   "শাসক বদলানোর পরিণতি আজও বোঝেনি যুক্তরাষ্ট্র",
@@ -13963,7 +13983,13 @@
   "শিক্ষার্থীদের পুনর্ভর্তিতে সেশন চার্জ ও উন্নয়ন ফি আদায়ের যৌক্তিকতা কতটুকু?",
   "দেশের স্বার্থে কোনো ফ্যাসিবাদকে ছাড় দেওয়া হবে না : প্রধানমন্ত্রী",
   "ক্লড ব্যবহারকারীদের তথ্যের নিরাপত্তা নিয়ে শঙ্কা, ক্ষমা চাইল অ্যানথ্রোপিক",
-  "কাতারে বাংলাদেশি মালিকানাধীন কোম্পানির অফিস উদ্বোধন"
+  "কাতারে বাংলাদেশি মালিকানাধীন কোম্পানির অফিস উদ্বোধন",
+  "১০ জেলায় বিশেষ অপারেশনের সিদ্ধান্ত, গোপালগঞ্জে শুরু: স্বরাষ্ট্রমন্ত্রী",
+  "যশোরের সাবেক এসপি রফিকুল ইসলামকে গ্রেপ্তার করতে আইনি নোটিশ",
+  "নিউরালিস কী, এর কাজ আসলে কী",
+  "এসএসসি পরীক্ষা ২০২৭। তথ্য ও যোগাযোগ প্রযুক্তি (অধ্যায়–১)— বিশ্বের প্রথম নেটওয়ার্ক হলো ‘আরপানেট’",
+  "মরক্কোর হলিউড",
+  "শীতের সকালে গণিতের আনন্দে চার হাজারের বেশি শিক্ষার্থী"
  ],
  "seeded": [
   "banglanews24",
