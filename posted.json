@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/economy/industry-commerce/yH1O39j51Edn/",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jUFFYbnRLbWtGSEZkNEJmZGRMR0ZYVWk5VEtOUGZ4Vmp3b3pXU3JKLVB4aVdBZXRfMlQ4Mk9MX2EtelJyaElIZDVJUzJEeFR3TVZGcUd2b3RrVy1TM3ZBTFdNZ1FmWDJDNllkaGZ3",
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE11aWU2OElxV3ZMcm5qV3l1MzZZenZXenV0WVA4bEtIaElwWW9TZDdHWWxFN3NNQ21kVWtqSGFfX1hoaGJaUUtKd2ZuOGxiV1RJRFNHelJTakw5ZmFpamc2ZU9ONEZpeW54ZjNoY1MtY3FxSTlPYjdfcEN2Zw",
-  "https://www.bbc.com/bengali/articles/cmy55ndr372wo",
-  "https://www.jagonews24.com/jago-jobs/news/1195447",
   "https://www.dhakapost.com/jobs-career/509095",
   "https://www.jagonews24.com/country/news/1195446",
   "https://www.jagonews24.com/politics/news/1195445",
@@ -4999,17 +4994,14 @@
   "https://dailysangram.com/bangladesh/health/0AUzORYIrXxbo8jo/",
   "https://www.mzamin.com/article/76571",
   "https://www.mzamin.com/article/76545",
-  "https://www.mzamin.com/article/76544"
+  "https://www.mzamin.com/article/76544",
+  "https://www.prothomalo.com/bangladesh/district/8zp3u4ag6h",
+  "https://www.jagonews24.com/sports/football/1196715",
+  "https://www.jagonews24.com/education/news/1196714",
+  "https://www.jagonews24.com/sports/football/1196713",
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xWW5IVzBRY0tqaVhwaEhkUklyMVV4czhUbFZjaTJUUjJ5MGxKWjg4dUlyLTlOXzVRU2RoNUxEVHhNYzlRd3dpLUI2ZzNwd0hUcnpobWljZTE"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/tU0DkHsJ00580841/",
-   "time": "2026-12-26T14:41:44.651456+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73923",
-   "time": "2026-12-26T14:50:45.964131+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73924",
    "time": "2026-12-26T15:00:51.418880+00:00"
@@ -13821,10 +13813,14 @@
    "url": "https://www.prothomalo.com/business/corporate/zhp57xuey6",
    "source": "prothomalo",
    "time": "2027-01-02T14:31:31.175876+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/8zp3u4ag6h",
+   "source": "prothomalo",
+   "time": "2027-01-02T14:50:46.124105+00:00"
   }
  ],
  "titles": [
-  "নতুন বছরের প্রথম দিনেই পাহাড়ের সৌন্দর্য উপভোগে খাগড়াছড়িতে পর্যটকের ঢল",
   "“হিংসা নয়, পরিবর্তনের রাজনীতি চান তারেক রহমান”- আবু তাহের প্রধান",
   "জনগণের অধিকার প্রতিষ্ঠা ও দুর্নীতিমুক্ত ঢাকা গড়তে সৎ নেতৃত্বের বিকল্প নেই: ডা. শফিকুর রহমান",
   "খ্রিষ্টীয় নববর্ষ উদ্‌যাপনকে কেন্দ্র করে শব্দদূষণ, ৯৯৯–এ ৬৮৯ কল",
@@ -14123,7 +14119,8 @@
   "‘বিসিএসের তোফায়েল ক্যাডাররা শেখ মুজিবকে রক্ষা করতে পারেনি, আপনাদেরও পারবে না’",
   "সংকটকালীন নেতৃত্ব, সমন্বয় ও চেইন অব কমান্ডের বাস্তবতা",
   "গোপালগঞ্জে রাজনৈতিক নিয়ন্ত্রণ প্রতিষ্ঠা না করলে সরকার ব্যর্থ হবে",
-  "এনআরবি ব্যাংকের ডিএমডি হলেন অলী আহাদ চৌধুরী"
+  "এনআরবি ব্যাংকের ডিএমডি হলেন অলী আহাদ চৌধুরী",
+  "‘টাকা কোথায় রেখেছিস’ বলেই নারী চিকিৎসককে মারধর, কারও কারও গায়ে ছিল পুলিশের ভেস্ট"
  ],
  "seeded": [
   "banglanews24",
