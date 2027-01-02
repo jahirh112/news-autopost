@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/bangladesh/o3mndif4g7",
-  "https://www.prothomalo.com/bangladesh/za3vsm3wgk",
-  "https://www.prothomalo.com/bangladesh/dy0lyibd9u",
-  "https://www.mzamin.com/article/75069",
-  "https://www.mzamin.com/article/75068",
-  "https://dailysangram.com/bangladesh/national/lD5C2TxOS5oczm7m/",
-  "https://www.prothomalo.com/lifestyle/3zlu70gsbt",
   "https://www.dhakapost.com/national/508994",
   "https://www.prothomalo.com/world/south-america/006ggotpo8",
   "https://www.jagonews24.com/national/news/1195320",
@@ -4999,17 +4992,16 @@
   "https://www.mzamin.com/article/76493",
   "https://www.prothomalo.com/video/international/p6fb3ogv2a",
   "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1WdnFtN1gwUVprdTM3WWVWM0I4MFdnWG1Jd1BRN3lTb0lWWFFmN3g3V3d0MzdzTENMLTl1MA",
-  "https://www.jagonews24.com/economy/news/1196449"
+  "https://www.jagonews24.com/economy/news/1196449",
+  "https://www.dhakapost.com/country/509795",
+  "https://www.dhakapost.com/sports/509794",
+  "https://www.dhakapost.com/international/509793",
+  "https://www.dhakapost.com/country/509792",
+  "https://www.jagonews24.com/national/news/1196456",
+  "https://www.jagonews24.com/sports/cricket/1196455",
+  "https://www.jagonews24.com/international/news/1196453"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/pqN6D7xCvrIv/",
-   "time": "2026-12-26T04:30:52.821751+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73867",
-   "time": "2026-12-26T04:31:08.433531+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/zP7kyutye53X/",
    "time": "2026-12-26T04:40:38.084339+00:00"
@@ -13358,13 +13350,29 @@
    "url": "https://www.prothomalo.com/fun/6m379x8er4",
    "source": "prothomalo",
    "time": "2027-01-02T04:21:19.329839+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509795",
+   "source": "dhakapost",
+   "time": "2027-01-02T04:31:57.249330+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509794",
+   "source": "dhakapost",
+   "time": "2027-01-02T04:32:06.374480+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509793",
+   "source": "dhakapost",
+   "time": "2027-01-02T04:32:15.327598+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509792",
+   "source": "dhakapost",
+   "time": "2027-01-02T04:32:23.774151+00:00"
   }
  ],
  "titles": [
-  "চা-বাগানের নারীদের নীরব সংকটে পাশে আছে তরুণদের ‘নির্ভয়া’",
-  "জমির বাজারমূল্য নির্ধারণে সময় বাড়ল, পুরোনো মূল্যতালিকা বহাল ৩০ জুন পর্যন্ত",
-  "মাচা লাতে বাড়িতে বানিয়েছেন কখনো? জেনে নিন রেসিপি",
-  "মস্তিষ্ক কি ভুল স্মৃতি তৈরি করতে পারে",
   "জসীমউদ্‌দীনের প্রথম প্রকাশিত কবিতা উদ্ধার",
   "ডিম আছে, বাচ্চা নেই; মহাবিপন্ন ঘড়িয়ালের বংশবিস্তার নিয়ে শঙ্কা",
   "ডিএমপির অভিযানে ২৪ ঘণ্টায় গ্রেপ্তার ৩৯২, মামলা ২৮",
@@ -13660,7 +13668,11 @@
   "সঙ্গীর প্রতারণা, জীবনদর্শনের অমিলসহ কী কারণে এই তারকাদের বিচ্ছেদ ঘোষণা",
   "১৩৭ দিন পর আমিরাতে আবার ক্ষেপণাস্ত্র সতর্কতা",
   "চট্টগ্রাম বন্দরে রাজস্ব প্রবৃদ্ধি ৬৭ শতাংশ, ১৮৮ দিন জিরো ওয়েটিং টাইম",
-  "বর্ষসেরা অজুহাত অ্যাওয়ার্ড ২০২৬"
+  "বর্ষসেরা অজুহাত অ্যাওয়ার্ড ২০২৬",
+  "ঘন কুয়াশায় বন্ধ থাকার পর দৌলতদিয়া-পাটুরিয়ায় ফেরি চলাচল শুরু",
+  "বিপিএলে নিয়মিত খেলতে না পারার আক্ষেপ ম্যাচসেরা ইমনের",
+  "ইরানের নিরাপত্তা পরিষদের উপসচিব আলী বাঘেরি নিহত",
+  "প্রধানমন্ত্রীর আগমন ঘিরে বাউফলে উৎসবের আমেজ, প্রস্তুত জনসভার মঞ্চ"
  ],
  "seeded": [
   "banglanews24",
