@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSGlCb0hHOWxEQ2huQ21lSi1TZmV2MTVoeF85dTVoVUNvTWV2c1VNUjBQdFFuZDlxcHBZUU1qRXBpaWZXejN6ZEx2UjhmYUtxNzZ3QkxyNzdRMTN5YUhrYll4S0JMMW9XNWdoTFBYRldHSC1zeThWVk5oRlhRZ0FSYXM0SjlSQlVXYnFqMzVwdXNUX09CSHFwNXljOWlRdmVDZDREMmxiU0FDcEFlZlhnU3dvQWdFSmlQb3otRnBnRXM4amtKWml3ZHdXUlRGMVQ4MnpMbUU0Xy1YMWRURG9QNE0wZWZQaURSVXFaODBodVJLUFRQR3JYdnIxYnFzR09XcjBOajVjTHpNRmE4R1p6RXg5UWJiaEd6VURSNlA3MDl6ZWZld1pIZEFnMlpjb0w3NXIzbXhVaTJXLUJUUzI4blRmaEd3UFlPRkZwOEVTSTlRR3ZYUkMzbDdqSHp3ak5Sbl9XMA",
-  "https://bangla.bdnews24.com/tube/news/%E0%A6%95%E0%A6%AC%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A6%93-%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%BE%E0%A6%A4_9fd9c64a8.html",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SQXhIVE9zdlFCaXRVOHFQZUxOWW5veHZfanJaVVlCR08wVjZSZlg0SmZEZlprTlNtbEdfYnhvVThwcllWQ0YxbDBLTEc1Zm5YN3k4",
-  "https://www.jugantor.com/national/1205581",
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DSG43QjJ1NzhHbnhWRllOZWZaWTY3aW9sbkJDWTN2Zzc1QmhqY1VEbWctYl9ZbXNDNjlWZm4zMm9BdG9BdlpVc0FZNHhHVFl4QWNyR2wyNHB6d1N6WjNFd0VqRF9EQkhKcEgw",
-  "https://www.prothomalo.com/bangladesh/district/ycjqzyf2lh",
-  "https://www.prothomalo.com/bangladesh/senaabaahinii-pulish-bijibir-smnbyye-yauth-abhiyaan-shuru",
   "https://www.dhakapost.com/country/509037",
   "https://www.prothomalo.com/video/bangladesh/s4nb4bxnua",
   "https://www.prothomalo.com/bangladesh/shekh-haasinaake-pettraapole-aanaar-byaakhyaa-dilen-jyysoyyaal",
@@ -4999,13 +4992,16 @@
   "https://www.jagonews24.com/international/news/1196530",
   "https://www.dhakapost.com/politics/509847",
   "https://www.jagonews24.com/sports/cricket/1196527",
-  "https://www.dhakapost.com/politics/509845"
+  "https://www.dhakapost.com/politics/509845",
+  "https://www.dhakapost.com/country/509848",
+  "https://www.prothomalo.com/education/examination/awb71jqbwi",
+  "https://www.jagonews24.com/national/news/1196534",
+  "https://www.jagonews24.com/national/news/1196533",
+  "https://www.jagonews24.com/country/news/1196532",
+  "https://www.mzamin.com/article/76518",
+  "https://www.jagonews24.com/international/news/1196531"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73888",
-   "time": "2026-12-26T08:20:38.040778+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73889",
    "time": "2026-12-26T08:30:46.399272+00:00"
@@ -13709,11 +13705,19 @@
    "url": "https://www.prothomalo.com/bangladesh/environment/9rt2m0qpit",
    "source": "prothomalo",
    "time": "2027-01-02T08:11:23.295323+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509848",
+   "source": "dhakapost",
+   "time": "2027-01-02T08:20:39.984331+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/education/examination/awb71jqbwi",
+   "source": "prothomalo",
+   "time": "2027-01-02T08:20:49.654876+00:00"
   }
  ],
  "titles": [
-  "৮ জানুয়ারি শুরু বিশ্ব ইজতেমা",
-  "পদ্মায় ১৫-২০ নৌকায় ডাকাতি, অস্ত্রের মুখে জেলেদের সর্বস্ব লুট",
   "তাইওয়ান দখল নিয়ে বাড়ছে চীনা হুমকি",
   "আইফোনের নিরাপত্তা ত্রুটি কাজে লাগাতে সক্রিয় হ্যাকাররা",
   "প্রতিটি উপজেলায় পূর্ণাঙ্গ স্টেডিয়াম গড়ে তুলতে চায় সরকার : আমিনুল হক",
@@ -14011,7 +14015,9 @@
   "রাজশাহী বিশ্ববিদ্যালয়ে ভর্তি: আবেদনের সময় বৃদ্ধি, পরীক্ষা শুরু ১২ ফেব্রুয়ারি",
   "মধুমেলা থেকে রাসমেলা কোন উৎসবে কখন যাবেন, বছরের শুরুতেই টুকে রাখুন তারিখ",
   "ইতালিতে ফিরতে চান লুকাকু",
-  "উষ্ণ হচ্ছে ডিসেম্বর, জানুয়ারি মাসেও কম শীতের পূর্বাভাস"
+  "উষ্ণ হচ্ছে ডিসেম্বর, জানুয়ারি মাসেও কম শীতের পূর্বাভাস",
+  "বগুড়ায় বসতঘর থেকে একই পরিবারের তিনজনের মরদেহ উদ্ধার",
+  "এসএসসি পরীক্ষা ২০২৭। অনুচ্ছেদ রচনায় নিয়ম ১১টি, নম্বর ১০"
  ],
  "seeded": [
   "banglanews24",
