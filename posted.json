@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/national/news/1195268",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xalJjZEI5ZzRpMkMteHdfak1kZlhzUkVQZzBVbGhtSVVmdExXTU1WWHBnT1NJWVFHbV84Zm9SaEZrUGVYOTdjMHZqcHI3Z19XZV9jaTlpQjVTakdqSTVLYzJPTFZQV3ZwS0RLN1N4TDg",
   "https://news.google.com/rss/articles/CBMi8gVBVV95cUxONmlJMDJQU3FLUzBSay0zdFBEcDlZTk5wZmVYVkp2SVkzV2F6Rm1ySUNhUFJoTXRHOUhBSThfVGZxZWJ1QnZsMVREM1JRYmNkbDVuYjhPRE9wTWZTS3ZKaVY3V1N2bndhWWlBQkJ0TFNmaW4xQXoyejE5WnI5eUdHbUlBeFRkR2NzOVFkemNkVVFiZVVlRzlyeXJITGVqMWNtYjFOSGlrTjVQaEl1XzlsX1dMelgwNk9vVkFzZVc3NlNneHAtYndYMVczOF9OOXNud2k5cVFGekRVR1c1ekF1T1ViYlJJWFF1UERraWZNN19IZFpHWDcyQ2d0OTlsX1pHQ3R6VHdUdDIwSUQxQXJlRmNUQUpNTjdSZGdPMnVFdzBubWZuTXFfZXM0SHVoOVNNbUVtaVFLYlh2enhHT2JMQzlOS1AwV2RfZWdsTk1pa0plSzB0S2xRZVlSLUhMYVJMemlOenluekphS29VMHFzejdUMUx0alZYb1BKdy1tMTVmMDM2cnpwbUZoeEVleGJsM0xhb1JvUktWazhHVy1udDg3TXNyZnZadU85SlFuNWRPSW5mYkdOZV9QaFAtakoxX05XT2xabHBNVktXUGdPXzJxWmtTTlBMRmVLZjJUMnRPbVlUakJpbFJNT2J4VHQ1OEdWcUFUSWhhMDRqcmhLQUdKQ3ZFaWduS24yWHc4MHMzSVRpQy1sajZJZUhldjB6MmpfQlZYQTdkTVljc3p0TlVuUFpjd1psTE5zeG12aXo3YjVNWi1zWlVQNXBDeWpreXNoQ1BuUDE5NGxGQmo3Njg3Vjg5UWF0eHdvd1ZOTjVLTVN6YzdBeWFzblRKTEt2R1dkZ3R2T1hSeV9fN3hKZjl1Zm5zY0thanNEdE5iUGN4WXBpSHlWdGlldGpvRUlUU2Z3dllpenNiUXRrckpBaGh5TlpQODAwUWRRSXk5ZlZwOVNoRnBKTjcyUW94SjIzRmtwVUFEcUNPTTI3Tm1Zem5B",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzWDFzVHR6dU9pWUhBU1A2aHJOdGI5SjROSncxeXJrbS1ia3FiaUwwRVRnbnktY25iRllYWG1mSDhFZXNPeC1CSDVfb0lNZ1F4RmNvN2FwMGVMUQ",
@@ -4999,7 +4998,8 @@
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96WHJQRWd0TDktS3A3TTEwaWtoZXViSjlXdl94NEtlZ0JfTUtBbWFoaGJfT2V4QjkyOUJSOEM1SXRWUUI3Y2lCQ1BQQnpkdi0tQlYxVzg3ZWhHS05IVURVa09hckdKTjQ",
   "https://bangla.bdnews24.com/samagrabangladesh/x5q95ujf3l",
   "https://dailysangram.com/international/mNPeb3EfaVwB/",
-  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HbmJYRXZGMlhFM1VkTXpIbkZ5bTkyU0M2a2hKTWhIVkh4eDlFMWxTY1ZVLU1DRGRRWUNCWVFhc1VFLTNJMzM3RnQ5Q0Zad0pKZmRqZ1RJV3BCNFRsQ1E"
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HbmJYRXZGMlhFM1VkTXpIbkZ5bTkyU0M2a2hKTWhIVkh4eDlFMWxTY1ZVLU1DRGRRWUNCWVFhc1VFLTNJMzM3RnQ5Q0Zad0pKZmRqZ1RJV3BCNFRsQ1E",
+  "https://www.dhakapost.com/international/509753"
  ],
  "posts": [
   {
@@ -13060,10 +13060,14 @@
    "url": "https://bangla.bdnews24.com/samagrabangladesh/x5q95ujf3l",
    "source": "bdnews24",
    "time": "2027-01-02T00:51:01.741394+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509753",
+   "source": "dhakapost",
+   "time": "2027-01-02T01:00:49.244645+00:00"
   }
  ],
  "titles": [
-  "সিদ্ধান্ত বদল, ১ জানুয়ারি চলবে ঢাকা-খুলনা নকশীকাঁথা কমিউটার",
   "হত্যা মামলায় কারাগারে মোরশেদুল ইসলাম",
   "বছরের প্রথম দিনেই সংযুক্ত আরব আমিরাতে বৃষ্টির পূর্বাভাস, বাড়বে শীত",
   "গোপালগঞ্জ থেকে ফেরার পথে আ. লীগের ১১ নেতাকর্মী আটক",
@@ -13362,7 +13366,8 @@
   "ইরানের পাল্টা হামলার শঙ্কায় ইসরায়েলজুড়ে বাজছে সাইরেন",
   "ইসরায়েলে ব্যালিস্টিক মিসাইল ছুড়ল ইরান",
   "তেহরানসহ ইরানজুড়ে যুক্তরাষ্ট্র-ইসরায়েলের হামলা",
-  "‘খালেদা জিয়া গণতন্ত্রের জন্য আজীবন লড়াই করেছেন’"
+  "‘খালেদা জিয়া গণতন্ত্রের জন্য আজীবন লড়াই করেছেন’",
+  "ইরানে হামলার পর দুবাইয়ে বিস্ফোরণ"
  ],
  "seeded": [
   "banglanews24",
