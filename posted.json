@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/video/international/zw1mi4olql",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90MTl6MnpZdFFoU3ZUNjdBVmd6RW1OOEJ0RjFzWFFGWDQ2RE1CdzQta2NYa2tjOTg0Ni1xdS04dnVIdkRqV1ZwWUFxZTdPd1BMZlk0",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kU2JKOFJCVGRlQnc5ZXpqRVRzbGNlOUtfdmVTVkFlSjRnQjlrem9sWDhheUdsUFRfOGQxSldWM1RFMWVGTy14SGFVbEptYjc0QVFxUjJFWXNWdw",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0SG5vbFdJb3hXMVhSRU04UUw0Yll2cmFqVWgzS0xmRlBac3pneVF4dVlPSHlXR2JnUE1pMFRnVl9wUDVyVEViYTZWNnlyQkkyODIyX3RnSXV4TmdIRkU3c05JZWZWQlY3SHVuS1BMZE9kbmtXY3c",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SMnRMVDltNGFablFwTUItRHVRdkxkUnJlOXlQVWY5RGVvZGtCRFN6SjZsYTJMLVUtUkF5ejJBc2g0MjB4QVlJb0xsYXZ1MDVNOTdCRmxDRm9lQzlWNlk1U2I5ZVdIUk4wZ2FMSXlR",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yeHozeVk3QVlsdUJsd1FvWko3RWtoM1ZLTEhVRTVreGJJRTJMQlJnbHJQaU9KWnZIUGF1T3d5c3FIWUNEellLVW9jalBrZVdBY2R0VmJwOA",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yVUppcFpqY2s0eDY2QVYtaWs3V0FZT2pPbXlaNE9HcTNKM3l1U2pHLU1WRURGWGlFdnhFaEw1b3VOMDRVdTNSY0tmRVFxN3hzSjFlVlhFcVR4c2pxZEE4bml5em0zT3Z2dlVCRkxB",
   "https://www.prothomalo.com/business/industry/3q0igkg3pq",
@@ -4999,13 +4994,14 @@
   "https://www.jagonews24.com/national/news/1196524",
   "https://www.jagonews24.com/country/news/1196523",
   "https://www.jagonews24.com/international/news/1196522",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaU9EX3FKa205RmRBS3ZCQ2d3TVh2VzdyM3h1dnBrYS1DM09Ecng1ckt5eHdzM3FkcGVjcGNmVUpOZmIwODBiZm1tWTludXJXMUljaVVyM2h5UFBRbTc3VEtlT1BoX3UxOWtNSEh6N3RvNnMwNkFQY3Y0NFREYzZIaGM1N21ieXVKOFVxdFNUNUg"
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaU9EX3FKa205RmRBS3ZCQ2d3TVh2VzdyM3h1dnBrYS1DM09Ecng1ckt5eHdzM3FkcGVjcGNmVUpOZmIwODBiZm1tWTludXJXMUljaVVyM2h5UFBRbTc3VEtlT1BoX3UxOWtNSEh6N3RvNnMwNkFQY3Y0NFREYzZIaGM1N21ieXVKOFVxdFNUNUg",
+  "https://www.prothomalo.com/business/personal-finance/1so85z8ikh",
+  "https://www.prothomalo.com/world/usa/ndbla38avf",
+  "https://dailysangram.com/bangladesh/politics/3ZZlQDG3bvMP/",
+  "https://www.jagonews24.com/politics/news/1196525",
+  "https://www.dhakapost.com/politics/509843"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/c3Jev0wlm9X4/",
-   "time": "2026-12-26T08:00:56.597955+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73887",
    "time": "2026-12-26T08:01:09.024292+00:00"
@@ -13687,11 +13683,19 @@
    "url": "https://www.prothomalo.com/bangladesh/okienhujaf",
    "source": "prothomalo",
    "time": "2027-01-02T07:51:32.459249+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/personal-finance/1so85z8ikh",
+   "source": "prothomalo",
+   "time": "2027-01-02T08:00:53.723296+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/usa/ndbla38avf",
+   "source": "prothomalo",
+   "time": "2027-01-02T08:01:03.668417+00:00"
   }
  ],
  "titles": [
-  "নতুন বছরে ভিন্ন কনসেপ্টের কিছু কাজ করতে চাই : ইরফান সাজ্জাদ",
-  "বিদিশা এরশাদ Writer related all news",
   "শাসক বদলানোর পরিণতি আজও বোঝেনি যুক্তরাষ্ট্র",
   "শেখ হাসিনার সীমান্ত পার হওয়ার গুজবে উখিয়া-টেকনাফে ছড়িয়ে পড়ে সহিংসতা",
   "বছরের প্রথম কয় দিন কেমন থাকবে আবহাওয়া",
@@ -13989,7 +13993,9 @@
   "নিউরালিস কী, এর কাজ আসলে কী",
   "এসএসসি পরীক্ষা ২০২৭। তথ্য ও যোগাযোগ প্রযুক্তি (অধ্যায়–১)— বিশ্বের প্রথম নেটওয়ার্ক হলো ‘আরপানেট’",
   "মরক্কোর হলিউড",
-  "শীতের সকালে গণিতের আনন্দে চার হাজারের বেশি শিক্ষার্থী"
+  "শীতের সকালে গণিতের আনন্দে চার হাজারের বেশি শিক্ষার্থী",
+  "নতুন বছরে ব্যাংক হিসাব থেকে টাকা কেটে রাখা হচ্ছে কেন",
+  "ট্রাম্পের বিরুদ্ধে আগামীকালই অভিশংসনের প্রস্তাব আনতে পারেন ডেমোক্র্যাট সদস্য"
  ],
  "seeded": [
   "banglanews24",
