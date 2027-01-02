@@ -1,18 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/campus/508987",
-  "https://www.prothomalo.com/entertainment/song/ithrwk7deu",
-  "https://www.jagonews24.com/sports/cricket/1195310",
-  "https://www.dhakapost.com/entertainment/508986",
-  "https://www.prothomalo.com/bangladesh/district/0ihfc2120n",
-  "https://www.jagonews24.com/country/news/1195309",
-  "https://www.dhakapost.com/country/508985",
-  "https://dailysangram.com/bangladesh/education-campus/UsLR0dLWvJ3tbRWI/",
-  "https://www.bigganchinta.com/technology/ew5i5q52r3",
-  "https://www.jagonews24.com/jago-jobs/news/1195308",
-  "https://www.dhakapost.com/country/508984",
-  "https://www.jagonews24.com/national/news/1195307",
-  "https://www.dhakapost.com/economy/508983",
   "https://www.jagonews24.com/national/news/1195306",
   "https://www.prothomalo.com/business/economics/064v651cu1",
   "https://www.jagonews24.com/international/news/1195305",
@@ -4999,7 +4986,20 @@
   "https://www.prothomalo.com/world/middle-east/wosa7igx34",
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kN29VNVRKbU4xdHpzUFVZVDd3RDBDR1VzNTE3RlVxNHJZMXNyQlo2SUM3QnZOU2RaZ3BWVk9fdDZxOU01aXdKWXhxeW80cFh1bFRZRWo5MVJzd1loOFE",
   "https://bangla.bdnews24.com/bangladesh/a8c7tdxbxk",
-  "https://www.jagonews24.com/politics/news/1196419"
+  "https://www.jagonews24.com/politics/news/1196419",
+  "https://www.dhakapost.com/country/509774",
+  "https://www.prothomalo.com/onnoalo/stories/h8b7x5zugf",
+  "https://www.dhakapost.com/national/509773",
+  "https://www.prothomalo.com/lifestyle/horoscope/be1oldr4s0",
+  "https://www.prothomalo.com/bangladesh/district/07dy4l4548",
+  "https://www.prothomalo.com/photo/bangladesh/q59n911fiz",
+  "https://www.haal.fashion/celeb/style/j061zu9ppr",
+  "https://www.prothomalo.com/opinion/column/a9mjy3mn3g",
+  "https://www.prothomalo.com/world/usa/y4vxreyujg",
+  "https://www.prothomalo.com/sports/cricket/cjv531u5nf",
+  "https://www.jagonews24.com/sports/news/1196422",
+  "https://www.jagonews24.com/international/news/1196421",
+  "https://www.jagonews24.com/religion/islam/1196420"
  ],
  "posts": [
   {
@@ -13170,19 +13170,59 @@
    "url": "https://bangla.bdnews24.com/bangladesh/a8c7tdxbxk",
    "source": "bdnews24",
    "time": "2027-01-02T02:20:58.307456+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509774",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:31:10.954507+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/onnoalo/stories/h8b7x5zugf",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:31:20.765755+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509773",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:31:30.299116+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/horoscope/be1oldr4s0",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:31:40.357932+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/07dy4l4548",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:31:50.151624+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/photo/bangladesh/q59n911fiz",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:32:00.445201+00:00"
+  },
+  {
+   "url": "https://www.haal.fashion/celeb/style/j061zu9ppr",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:32:10.276594+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/column/a9mjy3mn3g",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:32:19.910899+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/usa/y4vxreyujg",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:32:29.833314+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/cricket/cjv531u5nf",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:32:39.616878+00:00"
   }
  ],
  "titles": [
-  "ট্রাম্পের বেপরোয়া যুদ্ধে চীন–রাশিয়া যেভাবে ফায়দা তুলছে",
-  "আওয়ামী লীগ বাংলাদেশের স্বাধীনতা-স্বার্বভৌমত্ব চায় না : এমপি খায়ের ভূঁইয়া",
-  "কেন খ্রিষ্টীয় নববর্ষ একেক দেশে একেক সময়ে আসে",
-  "২০২৬: বিশ্বজুড়ে আলোচিত কিছু ঘটনার নির্বাচিত ছবি",
-  "২০২৭ সাল কোন রাশির জাতকের কেমন যাবে",
-  "সীমান্তের বেড়িবাঁধে খেজুরগাছের সারি, রস সংগ্রহে ব্যস্ত গাছিরা",
-  "অচেনা আয়না",
-  "সার্কের ছয় সরকার প্রধানসহ ৭৭ বিদেশি কূটনীতিক পেলেন প্রধানমন্ত্রীর নববর্ষের উপহার",
-  "তাইওয়ান দখলে চীনের প্রস্তুতি: কেন বড় যুদ্ধে জড়িয়ে পড়তে পারে যুক্তরাষ্ট্র, জাপান ও রাশিয়া",
-  "রিজার্ভে স্বস্তি, রপ্তানি ও প্রবাসী আয়ে প্রবৃদ্ধি, কিন্তু অর্থনীতির ভেতরে পুরোনো দুর্বলতা",
   "জার্মানিতে বিস্ফোরণের পর চারতলা ভবনধস, নিহত ৮",
   "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
   "বরেন্দ্র অঞ্চলের প্রথম ‘মিয়াওয়াকি বন’ নওগাঁয়, ৫৫ শতকে ৫০০ প্রজাতির গাছ",
@@ -13472,7 +13512,17 @@
   "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ",
   "রাজবাড়ীতে বিএনপি নেতাকে কুপিয়ে হত্যা, ৩৪ জনের নাম উল্লেখ করে মামলা",
   "শত্রুদের নতজানু হতে হবে: ইরানের হুঁশিয়ারি",
-  "অস্বস্তি নিয়েই মাথা তুলছে বইমেলার স্টল"
+  "অস্বস্তি নিয়েই মাথা তুলছে বইমেলার স্টল",
+  "টাঙ্গাইলে মাটিবাহী ট্রাক খাদে পড়ে নিহত ২",
+  "বায়োনিক ওম্যান",
+  "‘ঝুঁকিপূর্ণ’ ঢাকার বাতাস, বিশ্বে দূষিত শহরের তালিকায় শীর্ষে",
+  "এ সপ্তাহে কোন রাশির জাতকের নিজের প্রতিভার ওপর আস্থা রাখা প্রয়োজন",
+  "টমেটো চাষ শুরু করেছিলেন শখে, এখন সবজি থেকে বছরে আয় ১২ লাখ টাকা",
+  "বনের সৌন্দর্যে চিত্রা হরিণ",
+  "সিকুইনসের ঝলক, নীল আই মেকআপে নজর কাড়লেন নুসরাত জাহান",
+  "২০২৭ সালে মধ্যপ্রাচ্যর সামনে ৫ কঠিন পরীক্ষা",
+  "আল-সাইয়েদকে পবিত্র কোরআন হাতে শপথ পড়ানো নিয়ে কী ভাবছেন জেডি ভ্যান্স",
+  "ভাই–বোনের বিয়ের খরচ জোগাতে চেয়েছিলেন পিএসএল খেলে, এখন তিনি টি-টুয়েন্টির এক নম্বর ব্যাটসম্যান"
  ],
  "seeded": [
   "banglanews24",
