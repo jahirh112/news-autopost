@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yeHozeVk3QVlsdUJsd1FvWko3RWtoM1ZLTEhVRTVreGJJRTJMQlJnbHJQaU9KWnZIUGF1T3d5c3FIWUNEellLVW9jalBrZVdBY2R0VmJwOA",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yVUppcFpqY2s0eDY2QVYtaWs3V0FZT2pPbXlaNE9HcTNKM3l1U2pHLU1WRURGWGlFdnhFaEw1b3VOMDRVdTNSY0tmRVFxN3hzSjFlVlhFcVR4c2pxZEE4bml5em0zT3Z2dlVCRkxB",
-  "https://www.prothomalo.com/business/industry/3q0igkg3pq",
-  "https://www.dhakapost.com/sports/509036",
-  "https://www.bondhushava.com/activities/iwek9bchfg",
-  "https://www.prothomalo.com/bangladesh/district/trk4o6f6n9",
-  "https://www.dhakapost.com/country/509035",
-  "https://dailysangram.com/bangladesh/politics/jm6J40UXOrXTrLBI/",
-  "https://www.prothomalo.com/bangladesh/xvpppkipzo",
   "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSGlCb0hHOWxEQ2huQ21lSi1TZmV2MTVoeF85dTVoVUNvTWV2c1VNUjBQdFFuZDlxcHBZUU1qRXBpaWZXejN6ZEx2UjhmYUtxNzZ3QkxyNzdRMTN5YUhrYll4S0JMMW9XNWdoTFBYRldHSC1zeThWVk5oRlhRZ0FSYXM0SjlSQlVXYnFqMzVwdXNUX09CSHFwNXljOWlRdmVDZDREMmxiU0FDcEFlZlhnU3dvQWdFSmlQb3otRnBnRXM4amtKWml3ZHdXUlRGMVQ4MnpMbUU0Xy1YMWRURG9QNE0wZWZQaURSVXFaODBodVJLUFRQR3JYdnIxYnFzR09XcjBOajVjTHpNRmE4R1p6RXg5UWJiaEd6VURSNlA3MDl6ZWZld1pIZEFnMlpjb0w3NXIzbXhVaTJXLUJUUzI4blRmaEd3UFlPRkZwOEVTSTlRR3ZYUkMzbDdqSHp3ak5Sbl9XMA",
   "https://bangla.bdnews24.com/tube/news/%E0%A6%95%E0%A6%AC%E0%A6%B0-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%BE%E0%A7%9F%E0%A6%97%E0%A6%BE%E0%A6%93-%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%BE%E0%A6%A4_9fd9c64a8.html",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SQXhIVE9zdlFCaXRVOHFQZUxOWW5veHZfanJaVVlCR08wVjZSZlg0SmZEZlprTlNtbEdfYnhvVThwcllWQ0YxbDBLTEc1Zm5YN3k4",
@@ -4999,13 +4990,18 @@
   "https://www.prothomalo.com/world/usa/ndbla38avf",
   "https://dailysangram.com/bangladesh/politics/3ZZlQDG3bvMP/",
   "https://www.jagonews24.com/politics/news/1196525",
-  "https://www.dhakapost.com/politics/509843"
+  "https://www.dhakapost.com/politics/509843",
+  "https://www.prothomalo.com/education/admission/c30l4jzag5",
+  "https://www.prothomalo.com/lifestyle/travel/g1fk9fw2yp",
+  "https://www.dhakapost.com/sports/509846",
+  "https://www.prothomalo.com/bangladesh/environment/9rt2m0qpit",
+  "https://dailysangram.com/bangladesh/politics/NVa8eIZDwtFf/",
+  "https://www.jagonews24.com/international/news/1196530",
+  "https://www.dhakapost.com/politics/509847",
+  "https://www.jagonews24.com/sports/cricket/1196527",
+  "https://www.dhakapost.com/politics/509845"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73887",
-   "time": "2026-12-26T08:01:09.024292+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73888",
    "time": "2026-12-26T08:20:38.040778+00:00"
@@ -13693,13 +13689,29 @@
    "url": "https://www.prothomalo.com/world/usa/ndbla38avf",
    "source": "prothomalo",
    "time": "2027-01-02T08:01:03.668417+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/education/admission/c30l4jzag5",
+   "source": "prothomalo",
+   "time": "2027-01-02T08:10:54.758108+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/lifestyle/travel/g1fk9fw2yp",
+   "source": "prothomalo",
+   "time": "2027-01-02T08:11:04.726818+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509846",
+   "source": "dhakapost",
+   "time": "2027-01-02T08:11:13.542814+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/environment/9rt2m0qpit",
+   "source": "prothomalo",
+   "time": "2027-01-02T08:11:23.295323+00:00"
   }
  ],
  "titles": [
-  "শাসক বদলানোর পরিণতি আজও বোঝেনি যুক্তরাষ্ট্র",
-  "শেখ হাসিনার সীমান্ত পার হওয়ার গুজবে উখিয়া-টেকনাফে ছড়িয়ে পড়ে সহিংসতা",
-  "বছরের প্রথম কয় দিন কেমন থাকবে আবহাওয়া",
-  "জবির ‘এ’ ইউনিটের ভর্তি পরীক্ষায় মোবাইল ফোনসহ শিক্ষার্থী আটক",
   "৮ জানুয়ারি শুরু বিশ্ব ইজতেমা",
   "পদ্মায় ১৫-২০ নৌকায় ডাকাতি, অস্ত্রের মুখে জেলেদের সর্বস্ব লুট",
   "তাইওয়ান দখল নিয়ে বাড়ছে চীনা হুমকি",
@@ -13995,7 +14007,11 @@
   "মরক্কোর হলিউড",
   "শীতের সকালে গণিতের আনন্দে চার হাজারের বেশি শিক্ষার্থী",
   "নতুন বছরে ব্যাংক হিসাব থেকে টাকা কেটে রাখা হচ্ছে কেন",
-  "ট্রাম্পের বিরুদ্ধে আগামীকালই অভিশংসনের প্রস্তাব আনতে পারেন ডেমোক্র্যাট সদস্য"
+  "ট্রাম্পের বিরুদ্ধে আগামীকালই অভিশংসনের প্রস্তাব আনতে পারেন ডেমোক্র্যাট সদস্য",
+  "রাজশাহী বিশ্ববিদ্যালয়ে ভর্তি: আবেদনের সময় বৃদ্ধি, পরীক্ষা শুরু ১২ ফেব্রুয়ারি",
+  "মধুমেলা থেকে রাসমেলা কোন উৎসবে কখন যাবেন, বছরের শুরুতেই টুকে রাখুন তারিখ",
+  "ইতালিতে ফিরতে চান লুকাকু",
+  "উষ্ণ হচ্ছে ডিসেম্বর, জানুয়ারি মাসেও কম শীতের পূর্বাভাস"
  ],
  "seeded": [
   "banglanews24",
