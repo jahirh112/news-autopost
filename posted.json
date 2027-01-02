@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/sports/cricket/e02c6vbc1t",
-  "https://news.google.com/rss/articles/CBMivAVBVV95cUxObUNMSF9mWjAxV1pPSl8tX09velNCWVN1S01VQVlITTBFQVV4RjhEOXJZVjJGZEY4cTJ5OXRJLVRHVlROOERUOXNzeDc1LWZwWkRrOG5Na2hzQUpRcVY2RHRQM2dORHFDaTJkYVR1MWRDbEtRSEl4YU9HY3d6Wmhnd0l5dEtKS0xMVFc4TUFhNWxGVUJYRVpZOXRLSHJGSTdmZUhzM0RVWUVnWG55aEJIbVVzcy1Pd1ZGWlFtZzRreWhqYTFYZVNEcUNpVTJUQ3BUbFJHMENGQUhmSG5yWFRvVFZJSUFMd2xMQjZEOUZEem5YNGJjVEp1cVZSUmRPV0l0bFZqd0p0aG1oMkF3cGdRUnMyb2tIdDV5WGV3bG8xTWhNYktCb3hHRmlFRV9jLUpSMWdVcHBZZm5nQ2NFdkxadjRLa0tpeGtSWFFnWVM2RHRxLUw4X3JQR1RVSzhnNHAzS3pLOVlvRkRVRVV3M19MTnVDYnJHaU8yb0NWbncxZVlhLUhmV1djYWlPRURhTFZvLTNrc0RWbm9NVE5xMFM1azktZllXWUVJSjhxUmdXeHJyaU5IRGlvZlc1eHBpaWFUTG9lOUVIODJfaEJUY25rcDRiWW5rX3RQbDE2akxxd0tjNDZCY2hpQTBQd2xHME0wTDNzSG1zMy1GaHRXNVNOZ1E4WG9NUmdmMmxUajdIN0xtTWhVcFFsaERpOHVTX1FSSnhfRHh4OEYxZVU0Y0ZaNXJrVjBQNHh3eDRmSXh3REZ5ZDJWWlFtQmhlbXR0cVJWSFlkcWRXQXlLb0wwMkhBT3dHTldYZ1RRVXp2OGg1NFFaM3kwY3dVZUs4N21CVFlMLVB1Y29keHQxQTZ1MEFIRkNEelZSdGRzanZlelhlQkE1ZnlSMUY1WUo1aWpTLTN5TWwtaGNwNW0xWjhQ",
-  "https://www.jagonews24.com/law-courts/news/1195297",
-  "https://www.dhakapost.com/country/508975",
-  "https://www.prothomalo.com/video/bangladesh/t0s3c5ewyt",
   "https://www.jagonews24.com/economy/news/1195296",
   "https://www.dhakapost.com/national/508974",
   "https://www.jagonews24.com/country/news/1195295",
@@ -4999,13 +4994,14 @@
   "https://www.jagonews24.com/country/news/1196428",
   "https://www.mzamin.com/article/76483",
   "https://www.jagonews24.com/international/news/1196426",
-  "https://www.jagonews24.com/international/news/1196423"
+  "https://www.jagonews24.com/international/news/1196423",
+  "https://www.prothomalo.com/bangladesh/district/q3ku3brayo",
+  "https://www.prothomalo.com/business/economics/4j144yqie8",
+  "https://www.dhakapost.com/sports/509781",
+  "https://www.jagonews24.com/country/news/1196435",
+  "https://www.dhakapost.com/country/509782"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73856",
-   "time": "2026-12-26T03:10:37.778938+00:00"
-  },
   {
    "url": "https://dailysangram.com/economy/international-business/RlO8hPRBzOSV/",
    "time": "2026-12-26T03:20:44.064479+00:00"
@@ -13265,12 +13261,24 @@
    "url": "https://www.dhakapost.com/national/509775",
    "source": "dhakapost",
    "time": "2027-01-02T03:01:32.456009+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/q3ku3brayo",
+   "source": "prothomalo",
+   "time": "2027-01-02T03:10:42.452339+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/business/economics/4j144yqie8",
+   "source": "prothomalo",
+   "time": "2027-01-02T03:10:52.768235+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509781",
+   "source": "dhakapost",
+   "time": "2027-01-02T03:11:02.012320+00:00"
   }
  ],
  "titles": [
-  "শেখ হাসিনার ফেরা ঘিরে উত্তেজনা, সহিংস কর্মসূচি ও বলপ্রয়োগে কার কী লাভ?",
-  "সহিংসতার জেরে বন্ধ হয়ে যাওয়া অধিকাংশ ট্রেন আবার চালুর সিদ্ধান্ত",
-  "পত্রিকা (পহেলা জানুয়ারি): 'দিল্লির সঙ্গে টানাপোড়েনের মাঝে নতুন বন্ধু বাড়াচ্ছে ঢাকা'",
   "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
   "কুড়িগ্রামে তাপমাত্রা নামল ১১ দশমিক ৫ ডিগ্রিতে",
   "ওয়ানডে বিশ্বকাপ, এশিয়া কাপ, নারী বিশ্বকাপ ফুটবল, অ্যাশেজ—২০২৭ সালে চোখ রাখবেন আরও যত টুর্নামেন্টে",
@@ -13567,7 +13575,10 @@
   "পত্রিকার খবর (২রা জানুয়ারি): 'আলোচিত 'যশোর ষড়যন্ত্র'; কী ঘটেছিল পর্দার আড়ালে'",
   "প্রধানমন্ত্রী তারেক রহমান আজ পটুয়াখালী যাচ্ছেন",
   "প্রধানমন্ত্রীর সেলফিতে ন্যানসি, আপ্লুত শিল্পী",
-  "সকালে ঢাকায় তাপমাত্রা ১৫.৪ ডিগ্রি, দিনে বাড়ার আভাস"
+  "সকালে ঢাকায় তাপমাত্রা ১৫.৪ ডিগ্রি, দিনে বাড়ার আভাস",
+  "দৃষ্টিশক্তি নেই, দুর্ঘটনায় হারিয়েছেন পা, ২১ বছর ধরে বাঁশিই শোভানন্দের সম্বল",
+  "সমুদ্রপথে পণ্য পরিবহনে আরও ৩৯ জাহাজ কিনতে চায় শিপিং করপোরেশন",
+  "হামজাকে ধারে নিতে আগ্রহী তিন ইউরোপীয় ক্লাব"
  ],
  "seeded": [
   "banglanews24",
