@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/economy/news/1195312",
-  "https://www.dhakapost.com/national/508988",
-  "https://www.kishoralo.com/feature/qnwg3d2335",
-  "https://www.jagonews24.com/country/news/1195311",
   "https://www.dhakapost.com/campus/508987",
   "https://www.prothomalo.com/entertainment/song/ithrwk7deu",
   "https://www.jagonews24.com/sports/cricket/1195310",
@@ -4999,7 +4995,11 @@
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wSHVEdXptR0E2WjdWYW1MSDgtcjJNWjJMVk5tQWhkYTlYZVpyQlUyT0Iwa2M0SWl0NG00dllRQnpYRWktZVp4QXI0VDVIVWc4d1JtZjJINnJRWi1qYXJUMzFzWDItTjVxeE9Dc0NnUjgtUDNBUlZ2LUF1WEk",
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GZ1hXbjhESl9YVF9NbExnbTIwdUI1RG9menlsZkhTVlpVVGxwdTM5V1B3MVhmVzV2enE5Vl9VNWt4emhNNUEzM1R2NE5vS09kS0c0QUVYdkJRSG5OYTZLeS1SSERRUUJWa0Q5STRLUDRoWHV3OWc",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE84S2VBYkFreEZrVU5DUm1kUjNaNGticE5La2ROTWcxWW5NUmd0RkJ2ZHpnQ013NjVhWkU3anVualRNU3NQeEdaalFpV2JLY3YzNm5DR3dwLXU2SktYUl9BbzZlaUM3eGxEUzZrVEJNOVhjMjQ",
-  "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTFFVTE9lUE8wRTl2Q1ZJdURqNWY1TVV5LW56UkJZeTFSR0ZFTEJhSkJISUQwN1EyeEVjTTI4Q3dDRzByUFRDUl9URjY4XzFxMXdXX0hmaF9vWXJkSFhoTjZXejB0Y3NneEZraGhaUE1jdlNTTTBHeHJnaFN3N3pQV2tXbVBiMkZtNjREdHRnWWRYMDEtTWdjLUR6WGYyTHBvbndiME1kNWdqYUZLOGw3aUNIYmFOc3JKVW41TkwyWVFVOWszbmRLNk1McnB3TmtnWTNxZUtMZDdOdXVjMGRUN3MyOExKYS0teDNfU1ljekRQLXdYY052ZVNGRnMxUEQ4cHlQY3ZuNVlZM2tNTEhHdVlpSmplWGNNa09Ka3hwWDQ4el85SHAtTVUwTGVNdU5MY0l0V09wdEVzQkNZcmFrNjRR"
+  "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTFFVTE9lUE8wRTl2Q1ZJdURqNWY1TVV5LW56UkJZeTFSR0ZFTEJhSkJISUQwN1EyeEVjTTI4Q3dDRzByUFRDUl9URjY4XzFxMXdXX0hmaF9vWXJkSFhoTjZXejB0Y3NneEZraGhaUE1jdlNTTTBHeHJnaFN3N3pQV2tXbVBiMkZtNjREdHRnWWRYMDEtTWdjLUR6WGYyTHBvbndiME1kNWdqYUZLOGw3aUNIYmFOc3JKVW41TkwyWVFVOWszbmRLNk1McnB3TmtnWTNxZUtMZDdOdXVjMGRUN3MyOExKYS0teDNfU1ljekRQLXdYY052ZVNGRnMxUEQ4cHlQY3ZuNVlZM2tNTEhHdVlpSmplWGNNa09Ka3hwWDQ4el85SHAtTVUwTGVNdU5MY0l0V09wdEVzQkNZcmFrNjRR",
+  "https://www.prothomalo.com/world/middle-east/wosa7igx34",
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kN29VNVRKbU4xdHpzUFVZVDd3RDBDR1VzNTE3RlVxNHJZMXNyQlo2SUM3QnZOU2RaZ3BWVk9fdDZxOU01aXdKWXhxeW80cFh1bFRZRWo5MVJzd1loOFE",
+  "https://bangla.bdnews24.com/bangladesh/a8c7tdxbxk",
+  "https://www.jagonews24.com/politics/news/1196419"
  ],
  "posts": [
   {
@@ -13160,11 +13160,19 @@
    "url": "https://www.dhakapost.com/country/509763",
    "source": "dhakapost",
    "time": "2027-01-02T02:02:07.872674+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/middle-east/wosa7igx34",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:20:46.633950+00:00"
+  },
+  {
+   "url": "https://bangla.bdnews24.com/bangladesh/a8c7tdxbxk",
+   "source": "bdnews24",
+   "time": "2027-01-02T02:20:58.307456+00:00"
   }
  ],
  "titles": [
-  "শিক্ষার্থীদের প্রত্নতাত্ত্বিক জাদুঘর পরিদর্শনের নির্দেশ মাউশির",
-  "মুস্তাফিজ-রিশাদদের ম্যাচসহ টিভিতে যত খেলা দেখবেন",
   "ট্রাম্পের বেপরোয়া যুদ্ধে চীন–রাশিয়া যেভাবে ফায়দা তুলছে",
   "আওয়ামী লীগ বাংলাদেশের স্বাধীনতা-স্বার্বভৌমত্ব চায় না : এমপি খায়ের ভূঁইয়া",
   "কেন খ্রিষ্টীয় নববর্ষ একেক দেশে একেক সময়ে আসে",
@@ -13462,7 +13470,9 @@
   "১৪ বছর পর শ্রীলঙ্কা ক্রিকেটের দায়িত্ব ছাড়লেন ডি সিলভা",
   "শিশুর টিকা না দিলে ২০ হাজার দিরহাম জরিমানা",
   "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ",
-  "রাজবাড়ীতে বিএনপি নেতাকে কুপিয়ে হত্যা, ৩৪ জনের নাম উল্লেখ করে মামলা"
+  "রাজবাড়ীতে বিএনপি নেতাকে কুপিয়ে হত্যা, ৩৪ জনের নাম উল্লেখ করে মামলা",
+  "শত্রুদের নতজানু হতে হবে: ইরানের হুঁশিয়ারি",
+  "অস্বস্তি নিয়েই মাথা তুলছে বইমেলার স্টল"
  ],
  "seeded": [
   "banglanews24",
