@@ -1,7 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/onnoalo/others/nan7ijlugg",
-  "https://www.prothomalo.com/bangladesh/district/byxika8enh",
   "https://www.jagonews24.com/national/news/1195283",
   "https://dailysangram.com/bangladesh/national/qvrqswOICvt5B1NF/",
   "https://www.prothomalo.com/lifestyle/health/lzqt3xqt2v",
@@ -4999,7 +4997,9 @@
   "https://www.prothomalo.com/sports/a0aso8zij0",
   "https://www.jagonews24.com/probash/news/1196414",
   "https://www.dhakapost.com/international/509754",
-  "https://dailysangram.com/bangladesh/country-news/rF0wIZXRfYhv/"
+  "https://dailysangram.com/bangladesh/country-news/rF0wIZXRfYhv/",
+  "https://www.dhakapost.com/international/509755",
+  "https://www.prothomalo.com/world/middle-east/owcuggg8o1"
  ],
  "posts": [
   {
@@ -13085,10 +13085,14 @@
    "url": "https://www.bigganchinta.com/technology/c049uof5hr",
    "source": "prothomalo",
    "time": "2027-01-02T01:11:17.389580+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509755",
+   "source": "dhakapost",
+   "time": "2027-01-02T01:20:42.603539+00:00"
   }
  ],
  "titles": [
-  "নতুন বছরেও পর্যটকশূন্য রাঙামাটি, লোকসানে ব্যবসায়ীরা",
   "সামঞ্জস্যপূর্ণ এভিয়েশন নীতিমালা চাই: আবদুল্লাহ আল মামুন",
   "আজ টিভিতে যা দেখবেন (১ জানুয়ারি ২০২৭)",
   "পল্লীকবি জসীমউদ্দীনের ১২৪তম জন্মবার্ষিকী আজ, ফরিদপুরে নানা আয়োজন",
@@ -13387,7 +13391,8 @@
   "ঘুমানোর আগে মশারি টানায় যে মাছ",
   "আয়রনের ঘাটতির কারণে চুল পড়ছে না তো?",
   "‘পানি পায়ের কাছে দাও’ মন্তব্য নিয়ে বিতর্ক, ক্ষমা চাইলেন নায়িকা",
-  "একসঙ্গে পৃথিবীর কোটি কোটি ফোনে বেজে উঠত যে সুর"
+  "একসঙ্গে পৃথিবীর কোটি কোটি ফোনে বেজে উঠত যে সুর",
+  "ইরানে ‘মাদার অব অল বোম্বস’ নিক্ষেপ করেছে যুক্তরাষ্ট্র"
  ],
  "seeded": [
   "banglanews24",
