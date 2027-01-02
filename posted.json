@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lSzNYQ19jY1dLeC1DSkhwZFl2SW9nX3pvVlpzZzlRQ1RvZmhTLWR6ejE5VTNJak5XdXZxLUE4TUhCZTBCLVMzOVRSajFuLTloaTFrR2hVMFl5MzFlVV9Cb2pnMWF6MVlreWcw",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOMEI2eXVfeFRZeWtqc1QxMlNRYUdaSFNnQzZMRjdnaUpOX3gwYzJmRDZscnhtOFktVUlncnBwdURtWjBzZVNLT0MydHJZYWttUHlEdGFTY1drbUdMejRSc0t5VDgtZ25q",
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zX2lQU3gyRnJaZHpEdk9fWHVIM0I2U1hteXZBZ0hydlNpRXdvQTE0QV9wVlFXTG1sdUFkTWJiekc4YlZsTTdqUzJpNTZvNDlvbC1VVHp2bkJseHcxaHowRzdxd2VJMkpreE5hSlVjT05qTjFRVEoyTA",
-  "https://www.mzamin.com/article/75072",
-  "https://www.prothomalo.com/bangladesh/frhagh301m",
-  "https://www.dhakapost.com/education/509002",
-  "https://www.jagonews24.com/country/news/1195332",
-  "https://www.prothomalo.com/sports/cricket/rvftssmg8o",
-  "https://www.prothomalo.com/world/usa/wn85gkpf5v",
-  "https://dailysangram.com/bangladesh/country-news/1lfY4wnTaOdzs5c3/",
-  "https://www.jagonews24.com/country/news/1195337",
-  "https://www.dhakapost.com/politics/509005",
   "https://www.mzamin.com/article/75076",
   "https://dailysangram.com/bangladesh/politics/LF2OwC0oUxY7W2u3/",
   "https://www.prothomalo.com/bangladesh/district/yl2czqyhi2",
@@ -4999,7 +4987,19 @@
   "https://www.jagonews24.com/country/news/1196469",
   "https://www.jagonews24.com/sports/cricket/1196468",
   "https://www.jagonews24.com/international/news/1196467",
-  "https://www.jagonews24.com/country/news/1196466"
+  "https://www.jagonews24.com/country/news/1196466",
+  "https://www.bondhushava.com/monobondu/96l6truq4o",
+  "https://www.prothomalo.com/bangladesh/crime/xvfs0gbulf",
+  "https://www.dhakapost.com/probash/509801",
+  "https://www.prothomalo.com/opinion/column/1rt4tmgmir",
+  "https://www.prothomalo.com/world/middle-east/e098jylshh",
+  "https://dailysangram.com/bangladesh/politics/AbfxM8BveT0G/",
+  "https://www.jagonews24.com/country/news/1196474",
+  "https://www.dhakapost.com/country/509802",
+  "https://www.jagonews24.com/jago-jobs/news/1196473",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nSm5QYXNCLWoxeHZMZlM1ZGZPR0hJYjY5M3J1T0tLZkhHLW5FZ2ZMcWU4d2loMENPdXhhaVJxekVXVVZhb3JXSHJreThWNDMwNVgxQ2FCREMzM0U",
+  "https://www.jagonews24.com/national/news/1196465",
+  "https://news.google.com/rss/articles/CBMivwRBVV95cUxOaURzQ01RRGh5VmJEMUg3NXBMTkdLQU9YeTIxblpQYzBsSmdiWE51N3VLbWNrNHRTazE2X0xWY3BrMExOVHpoaWpZWFdIUWxVSDN6X3VMQ2ZYXzY2YUFmbzZRLThqQUQ4a3hZcGJZX2RicHA1STNNYVhjdWZzUXhIQWlENnNHa2pUaDFUY25vdWVIZlJLcjlaMzNoUGJENFNqbmZCWmlvSXR4aHUteWg5Skt0TTZsb3N1YUdjNk1rd21aWUlXdXdia215djZmNGVBYmlQWFRTYTlPUDlkdFNvYldmNmZvUWZMWUltbUtmckZJaEhyZ1hRWUxLc3pjb2dpaTVNVndmSWtYcTZmMjNZMk5weHljWWY2NE82Ql9JZlM0aVJjQXItVGNDYlg5Z09iR3JLR2pUcEp4TFpnVWlSQWFOSTItSktONUlZcnJLcFJtSU5BVnZ1dFMtazlPUHZtSmpVd2s4R0JjbXVSSlMwX05mSE9uM3hiRWZLNFJvaVRiQXk4R3o3alVRVHR6RllMVlkxWnp5N3pkTmZSRzlpVXIyS0tUN2VXQUFrX282dXZ4SmpTdzRUVkFaNlg4WkNWcnZhVjNJZFRscG5DcjIwUzNoWmlXLVBKU2lyejQ5QzNpa0FleS05c1c1N2w0aHRPVkJpclBrMEF4RWRCWm5GbW0xRHpfZUhBbGlFQTVoMkJqSDRhem9ORTZRekJPd2tXeDdlczhGRmp3LVRXdEhsTWtub3lNbzhEc09GLWFrQdIBxARBVV95cUxQWVBsbmljU0hQbVpLVkRaSHZXQ2hFaVVzTzdlcnVrT3JERGo1eHV2VDAzVko0Z05FS04xbkNGRkpoVll0R1F1bTV2U2ZabkstU3FfN0lIanBjRFZKR2M4aWlaOExqcTVjUGFRbTdnZGZaUDA1clZwLXdLTGZTcUhGU0JodkNIZDA0QUtwckhIQm5iRHk3MWlsWUtjQTlGMVpXN2E5NVNBMlBWTkNaelktOTBPTHNobTktNS1JSk45MFphRTJlUUhTMlpfNWQtZEFZUnAweHB1bkpIa21nZjZnVVd2QmhNQWpqUV9teVE0WlU1WUFFV1NOdjJVOVpRMVYyaDlSNTdPcEdfaFo3WVNRYnZybFA5ZEw4dUM0bUw1X1NRREtsZlJyNkNEYUx2aUpUYkpsQ05oVEp6YzZ2Q0pFRTRvc3YyTlV6Um1TcHdrNXN5YUhBcUtCdGZFVnZpb0JyWU1ZbWJHdUNvNU1ibUxGdjhkNl9TZWZyV012UHNvSmxjR0FmOTEtRHdnZXgzWjc1bjFuNUZlVEdCVVJjdUFPT1J6ZGMtR1U5VmJnOFJvdWJwckJrTWxLNkhJdDVyR19FdlIxSVJBSnZMcWZSY0NoMU1YR3VXWExEMTNNMEROSHhFUlpEZlczZktzakVkNTRXVGp3c3Y5NTRuZnNPWXNManZzbWZ4MC1paFIwVHBfeVVhdEg5QW15ODZCZEp3bW5XdV9TWGszTW9PdmpheFBFZHpVb3h0WW85UGlXLWNXdE80QlBO"
  ],
  "posts": [
   {
@@ -13379,14 +13379,34 @@
    "url": "https://www.prothomalo.com/business/bank/ttiuotuiyz",
    "source": "prothomalo",
    "time": "2027-01-02T05:11:02.834562+00:00"
+  },
+  {
+   "url": "https://www.bondhushava.com/monobondu/96l6truq4o",
+   "source": "prothomalo",
+   "time": "2027-01-02T05:20:47.323930+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/crime/xvfs0gbulf",
+   "source": "prothomalo",
+   "time": "2027-01-02T05:20:57.744000+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509801",
+   "source": "dhakapost",
+   "time": "2027-01-02T05:21:07.109897+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/opinion/column/1rt4tmgmir",
+   "source": "prothomalo",
+   "time": "2027-01-02T05:21:16.020937+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/world/middle-east/e098jylshh",
+   "source": "prothomalo",
+   "time": "2027-01-02T05:21:24.909738+00:00"
   }
  ],
  "titles": [
-  "২০২৬ সালজুড়ে  খুলনায় ৯২ জন খুন",
-  "বেনাপোলসহ পশ্চিমাঞ্চলে ট্রেন চলাচল শুরু",
-  "ব্ল্যাক ইজ দ্য লুক, গোল্ডেন ইজ দ্য মুড: বছর শেষে ব্রেথটেকিং লুকে সাফা",
-  "‘মাহমুদউল্লাহ দলের বোঝা কি না’ প্রশ্নে যা বললেন কোচ",
-  "হাইস্কুল ডিপ্লোমার জন্য ৪৮ বছর বয়সে দিনে ছয়–সাত ঘণ্টা পড়াশোনা করছেন বুফন",
   "১৭৫ ঘণ্টায় গ্রিডে যুক্ত হলো ৬ কোটি ৩৩ লাখ ৫০ হাজার ইউনিট বিদ্যুৎ",
   "পদ্মা ব্যাংক যেভাবে ডুবল",
   "বছরের শুরুর দিনে বাড়তি মুরগির দাম",
@@ -13681,7 +13701,12 @@
   "দর্শকের প্রশংসায় শিশুশিল্পী মান্যতা, মাহিরা চরিত্রই কি ভাগ্য বদলে দেবে?",
   "বাবার কাঁধে মাথা সুহানার, আদরমাখা ছবিতে শাহরুখের বার্তা",
   "ইরানে হামলা : শত্রুদের ওপর ‘বিধ্বংসী আঘাতের’ ঘোষণা ঘালিবাফের",
-  "ব্যাংকের অর্ধেক আমানতই এখন এফডিআর"
+  "ব্যাংকের অর্ধেক আমানতই এখন এফডিআর",
+  "‘আগে গুছিয়ে নিই’ বলে বাঁচতেই ভুলে যাচ্ছেন না তো",
+  "‘তিন দিনে ফ্লাইট, পৌঁছানোর পর পেমেন্ট’, চটকদার বিজ্ঞাপনে প্রতারিত অভিবাসন প্রত্যাশীরা",
+  "পর্তুগালে খালেদা জিয়ার মৃত্যুবার্ষিকীতে যুবদলের আলোচনা ও দোয়া মাহফিল",
+  "আবার বিসিএসে সেই বিশেষ নিয়োগ!",
+  "ইরানে হামলা দীর্ঘায়িত হতে পারে: ইসরায়েলের প্রধানমন্ত্রী"
  ],
  "seeded": [
   "banglanews24",
