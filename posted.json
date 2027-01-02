@@ -1,12 +1,5 @@
 {
  "seen": [
-  "https://www.bigganchinta.com/technology/7i8hs418go",
-  "https://www.prothomalo.com/photo/bangladesh/ilzganwzmv",
-  "https://www.jagonews24.com/national/news/1195398",
-  "https://www.jagonews24.com/national/news/1195397",
-  "https://www.prothomalo.com/sports/a8osk8dbzp",
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkZXRPbDJJa25aUVVlLXBsSDZnVWVvcXpfMXdiTENsV0lXTVlEVm9xX3FxUDN6MVRrYnFxZDQ2R2diTTRWb1g1UVVCVThuejg",
-  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sVGxaZmx1QWJnbGtNcG5BUXNjckhoSVY3VWVoWEhnMVlJcUtNcy1JTGpFemxleWtfbUJOTGQwV01sbHFVRVVLLUszQjhmSjNzTjhFbWZn",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02YjIyTUFZeTVYUWhvdXhYaTJ6UFM1VTk3aVRiU0plMWJDczBvQ0IzZEU3eFZucWVMYXBNWGdfUFlTNVdfYjFvdGJIeVlxV003U2FPZ2k4MVZmNmFW",
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sMEQ3VlNnbl9VelN4bzBzTUZveXlyNFB0Ulc2UFRjY0dwMmNIRW04MmU0blQ1dWRSTGNBTWhjdTJpQXFMaEtVbHZaMjlCSlEyMEdmaENrdTdBYmc",
   "https://www.dhakapost.com/sports/509058",
@@ -4999,13 +4992,16 @@
   "https://www.jagonews24.com/country/news/1196600",
   "https://www.jagonews24.com/country/news/1196599",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pUnZoMHZVNG5nZkx4Q3BlVTJpakxtLTExQmk4RUpPbHNIUUU2MnhjLUZoN0hIWDBmOWNSNHNkQy1FQ3duQmt1TjBfRG9PR2dIelJ3bHZ2bDhwSXJxcTJ0Ykl3N1E1a3AyajRsNFFKUQ",
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qWC1sSFhaVFE5dmdfdDVpS0lPd01CTVR5cGZTQTc0U0R3dW5PTkMtYnUxaGVXWTI5OFFXbkFRUnl6bWdGa2xYblRqWXBQakhHdkJQay1raTJGbXpFeWV6eU5qaWZxM1B1WWYtVll0UQ"
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qWC1sSFhaVFE5dmdfdDVpS0lPd01CTVR5cGZTQTc0U0R3dW5PTkMtYnUxaGVXWTI5OFFXbkFRUnl6bWdGa2xYblRqWXBQakhHdkJQay1raTJGbXpFeWV6eU5qaWZxM1B1WWYtVll0UQ",
+  "https://www.prothomalo.com/bangladesh/district/uk05wie0cc",
+  "https://www.dhakapost.com/country/509899",
+  "https://www.kishoralo.com/entertainment/7f3bpf393j",
+  "https://dailysangram.com/bangladesh/national/t03dF5vzYasco0mh/",
+  "https://www.jagonews24.com/country/news/1196606",
+  "https://www.dhakapost.com/international/509900",
+  "https://www.jagonews24.com/country/news/1196605"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/country-news/yknLvDRO5AnWpX71/",
-   "time": "2026-12-26T10:40:43.559587+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/mlEbN6cMBZYjUNlf/",
    "time": "2026-12-26T11:00:53.979616+00:00"
@@ -13748,12 +13744,24 @@
    "url": "https://www.dhakapost.com/national/509887",
    "source": "dhakapost",
    "time": "2027-01-02T10:21:00.869303+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/uk05wie0cc",
+   "source": "prothomalo",
+   "time": "2027-01-02T10:50:02.208478+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509899",
+   "source": "dhakapost",
+   "time": "2027-01-02T10:50:11.643045+00:00"
+  },
+  {
+   "url": "https://www.kishoralo.com/entertainment/7f3bpf393j",
+   "source": "prothomalo",
+   "time": "2027-01-02T10:50:21.365922+00:00"
   }
  ],
  "titles": [
-  "কম্বোডিয়ায় আটকে পড়া বাংলাদেশি কর্মীদের ফেরার আকুতি",
-  "আস্থার ওপর দাঁড়াক আর্থিক ব্যবস্থা",
-  "নারী কি চিরকালই পিছিয়ে ছিল? ‘বাংলার নারী আন্দোলন’ কী বলে",
   "শৈশবে যে সুন্দর বাংলাদেশ দেখেছি, সেটাই আবার দেখতে চাই : নাজিফা তুষি",
   "বার্সেলোনার বেঞ্চ থেকে ইতিহাসের পাতায় তোরেস",
   "তেঁতুলিয়ায় বাংলাদেশে অনুপ্রবেশ করা বিএসএফ সদস্য স্থানীয়দের হাতে আটক",
@@ -14050,7 +14058,10 @@
   "আয়কর রিফান্ডের নামে প্রতারণা, সতর্কতা এনবিআরের",
   "গোপালগঞ্জে সন্ত্রাসীরা যৌথ বাহিনীকে ঘিরে গুলি ও বোমা হামলা চালায়, এ পর্যন্ত নিহত ৯: আইজিপি",
   "ইরানে যুক্তরাষ্ট্র-ইসরায়েলের হামলায় নিহত ২৩, ইরাকেও বহু হতাহত",
-  "চট্টগ্রামে দুই সাংবাদিকদের নামে মামলা প্রত্যাহারের দাবিতে মানববন্ধন"
+  "চট্টগ্রামে দুই সাংবাদিকদের নামে মামলা প্রত্যাহারের দাবিতে মানববন্ধন",
+  "তিনজনের লাশ উদ্ধার, পুলিশের ধারণা—স্ত্রী ও ছেলেকে হত্যার পর আত্মহত্যা করেছেন শিক্ষক",
+  "রাজবাড়ীতে বিএনপি নেতা চুন্নু হত্যা: সাবেক রেলমন্ত্রীসহ ২০০ জনের বিরুদ্ধে",
+  "ভ্যান গঘের বিখ্যাত ছবিতে লাল রং ছুড়ে মারলেন এক ব্যক্তি"
  ],
  "seeded": [
   "banglanews24",
