@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.dhakapost.com/national/508981",
-  "https://www.prothomalo.com/chakri/chakri-news/nndu2x1k21",
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oRXFObkgyeE9GZkk5QlNvZUlXbk5UUXE1eW9iVWQ2UWxrTFk1QUt4YW1tbXNvOXk5N0hFMmw3a1kweU0wMG1LMmJCeEpVa0pKODhhTHRGRQ",
-  "https://www.jagonews24.com/sports/cricket/1195303",
-  "https://www.dhakapost.com/country/508980",
-  "https://www.prothomalo.com/video/bangladesh/l6u2pbr515",
   "https://news.google.com/rss/articles/CBMi3AZBVV95cUxQNUk2TE1WcllHci0wMk9Vd3d5UEwwUUxEMDVqd0Q5LWhYQzFBdEpwbkVDYjB3cWRoMVhlYUYwVDNyaVh3UzZhdDNzM2I1bjhPSTRDWHJ0NzQxM3dlcmwxQVpZcWdHUF93ZWR2dXhaM2VPLU9qU3BqblRSUHlBNmliM2xFQ01TaGd3MWlpdmJJTFBsSGw2TS1hQ0lkRmw0eGdnYVlOMy1UWklucHdWM3JWbl93Y19HTVlxNFJvV1YzT1dvQkNXSTFOUEhvX3YtYWxGWmgybU5jY1BTMDRiVF9wa05VVkE3a2QxSTNtZ0F2cTVoWHdBUVRmNktodnliLUg1YWt6dGg4WDVZdHNBTlQyX3RXd2M2UnI5TUNvSmwwRktBXzkwV08zVExkSm9lcElMQ215LXdQSXhrR1B3Z05Lal83UG5IdmFDaXFzeUd0R0hxX1Z1U2ZQMExkLWNtN1FOVWZEcFd3LUZhV1pLUDVlWkZuTnNZYnRrTFNnMTdOUTNOVzdISlFJbktTWUdMeXlqTDNWVk4tSi1ycjYwalF6N2xPY254RWhJeERSNXVpZHpKXzB1RHRhYUtaUTF0VGdPdVh0RlJBSlJZNUxmYnppaWJobUxpV1ZmallYYnlGa0hXakowM0p0LTdZZkdzUFcwQlBFV08zbHFtYVMyVlFLVnQwOUZKbk4wQ3J2bW4yRUN6eVd2WHphOHNMTzRBdzJKTlJGdlpyeE1HZkpyVlAzd0hCUXg5cHE1YmtZWndaMTZySEQ2RjhyOGRfR3I5OElfTjNGc0xvQ2NrYVhLaWxkWGttc1o0dXhUZDhwV01Kd3Nhdjk3TXlZWUoyOTFaVVJuVlFmTVRSMnc1UTVadnNuX1JRMDR2bUVmbzVqX2kxWmhMYUVGdFRvcEY0YUU2ckFmWXFJLVlMRjdvRTFHMldUdlFfVlFtelowbm1idW45Yk5tVXphT0FkbVRIOGFJZUk3QUdsajRhV0t4Q3U0dVktaWExQzZ6NlRZVnl0bUNsckxFeXdIc0NmVXRXdlZESWJneURkU1dJVTBOcklMNE56Qng4N25jWlFXTno0RGZVa2tmdFE5TmpNcEd3TklfUUQ1TEk0M0wxWkZFU2dWNVJlRkVrTkVuQzRTOXZYQg",
   "https://www.dhakapost.com/education/508979",
   "https://www.prothomalo.com/video/bangladesh/l5rtv4dsy7",
@@ -4999,7 +4993,13 @@
   "https://www.jagonews24.com/religion/islam/1196420",
   "https://www.prothomalo.com/entertainment/bollywood/5rbhptvo4u",
   "https://www.dhakapost.com/country/509779",
-  "https://www.jagonews24.com/education/news/1196425"
+  "https://www.jagonews24.com/education/news/1196425",
+  "https://www.dhakapost.com/international/509780",
+  "https://www.prothomalo.com/bangladesh/district/ykaoo4ylym",
+  "https://www.bbc.com/bengali/articles/ck200xzw651vo",
+  "https://dailysangram.com/bangladesh/politics/fekDbiX1XVXJ/",
+  "https://www.jagonews24.com/sports/cricket/1196429",
+  "https://www.jagonews24.com/politics/news/1196427"
  ],
  "posts": [
   {
@@ -13230,12 +13230,24 @@
    "url": "https://www.dhakapost.com/country/509779",
    "source": "dhakapost",
    "time": "2027-01-02T02:40:46.348638+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/international/509780",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:50:44.002170+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/district/ykaoo4ylym",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:50:53.232522+00:00"
+  },
+  {
+   "url": "https://www.bbc.com/bengali/articles/ck200xzw651vo",
+   "source": "bbc_bn",
+   "time": "2027-01-02T02:51:02.966494+00:00"
   }
  ],
  "titles": [
-  "বরেন্দ্র অঞ্চলের প্রথম ‘মিয়াওয়াকি বন’ নওগাঁয়, ৫৫ শতকে ৫০০ প্রজাতির গাছ",
-  "নতুন বছর উপলক্ষ্যে ১ হাজার ৪০০ যুদ্ধবন্দিকে মুক্তি দিলো রাশিয়া-ইউক্রেন",
-  "বিদায়ী বছরে প্রথম আলোর বাছাই করা ১০ ছবি",
   "দুপুরে শহীদ মিনারে ছাত্রদলের সমাবেশে যোগ দেবেন প্রধানমন্ত্রী",
   "২০২৬ সালে ঢাকা পোস্টের ২১ অর্জন, পুরস্কার-স্বীকৃতিতে উজ্জ্বল ৭ সাংবাদিক",
   "রিয়াল ছাড়তে চাওয়া এন্ড্রিকের জন্য বড় দুঃসংবাদ",
@@ -13532,7 +13544,10 @@
   "আল-সাইয়েদকে পবিত্র কোরআন হাতে শপথ পড়ানো নিয়ে কী ভাবছেন জেডি ভ্যান্স",
   "ভাই–বোনের বিয়ের খরচ জোগাতে চেয়েছিলেন পিএসএল খেলে, এখন তিনি টি-টুয়েন্টির এক নম্বর ব্যাটসম্যান",
   "রাশমিকার পর মামিথা, দক্ষিণে নতুন তারকার উত্থান",
-  "স্বামীর স্বপ্ন পূরণে গহনা বিক্রি, ৬০০ হাঁস থেকে এখন খামারে ১১০০"
+  "স্বামীর স্বপ্ন পূরণে গহনা বিক্রি, ৬০০ হাঁস থেকে এখন খামারে ১১০০",
+  "ইরানে হামলা : মোজতবার ভাগ্যে কী ঘটেছে, এখনও অজানা",
+  "মাষকলাইয়ের বড়িতে যেভাবে বদলে গেল নীলফামারীর এক গ্রাম",
+  "'বাংলাদেশের রাজনীতি চব্বিশের গণ-অভ্যুত্থানের পক্ষ-বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত'"
  ],
  "seeded": [
   "banglanews24",
