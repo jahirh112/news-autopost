@@ -1,11 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/politics/news/1195345",
-  "https://dailysangram.com/bangladesh/country-news/lJWsTaBFn4poPFYP/",
-  "https://www.prothomalo.com/video/bangladesh/i698176yey",
-  "https://www.dhakapost.com/national/509007",
-  "https://www.prothomalo.com/lifestyle/fashion/tmmhzwwri2",
-  "https://www.jagonews24.com/country/news/1195348",
   "https://dailysangram.com/bangladesh/politics/aCgM91q8hjjdGaZX/",
   "https://dailysangram.com/bangladesh/education-campus/LVS8HgwF8g8TmclS/",
   "https://www.jagonews24.com/national/news/1195352",
@@ -4999,17 +4993,15 @@
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaWNWT0oxVF81OWhJRktHRjBxSkhUby12ejd5dU9iU3ZodXg3WUJteWR6OVc5clpjdThKOXZqTlNOZEJudkFpWUNuVVlraUNZVE5yRXJPWTBxUHVwZXAySHJ5ZWYyeUUxNThDY1pMZk9BcW02Y1FySlRtSkg4a2JscnBtVXN1WlVqYlg0",
   "https://news.google.com/rss/articles/CBMilANBVV95cUxOSkhNaW1fcV9lTUVPR0dHWW42aThVMVY2TjUyMkdMb2RWcTM0cnk5bkxBYm9aSEZpclctakpWamJiUTBkcHNkN2t5X09XUTJ0VG85bXRzZEV1dEpDMWtCY05PZ19MSDMxNW16TWhYckozQmQ1OHJVY0RSYVJFZjlxT2hqRU1sZ3VYUkxkeGE1elZFLWlaNUxwOVVCTTJXd084bVBuR29yZi1uU3hhZjBwVldGMDJIcGNuLWxrYU9FWFIzZkxXWVllVkZKbzlRaVRycDF5Z2J6d1lsOV91anpIbGVkdng1RElYc3lmc19YWXp5LXhydDcySDdVRzNXU1FwS0pjQV9IS19sUHRFbmtDa3Z1dDUzbmxFbHQzZndHVTJHODBiMVVpdUpuYkhTWE96ejdiY2R3ckpDMEJtb2dOOVI5M1oyMW8tZTN5TnFEaDlYVW9LUWdmOEZjTW1BNWpQREN1NWpLNVQyUGNTYllTVW1jWndDNHZHWG5CY2hNakV6czUydjVYWGoyYlVISklkVG1oZg",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLN1EzeFpIMXhSNlp0ZDNweU9qS0J0V2VpZFpUemEzVlI0ZlhkZ2JaclhqVURyMVZmU0dWRElaM1VhRnl3cDdBZ1VabHd5OFV0SW1JeU1UQUVTSWMzVHFkNVhZNEFzX0MxOVdndHhWSFFHU3o5",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IQUxYUG1fUDRPb1U5RjN4UVRiWjg2bmNxQXRvOFBqOVlJOVJJSHBnbTNnbkFJTGdQVFYzVG50amkwZVZGbFQtSXg2LUxlV3p1U3pMRHZNMW5XUEdKa0lQZ0FKUDhELTRzWEJ6WHF3UWp2NDdT"
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IQUxYUG1fUDRPb1U5RjN4UVRiWjg2bmNxQXRvOFBqOVlJOVJJSHBnbTNnbkFJTGdQVFYzVG50amkwZVZGbFQtSXg2LUxlV3p1U3pMRHZNMW5XUEdKa0lQZ0FKUDhELTRzWEJ6WHF3UWp2NDdT",
+  "https://www.prothomalo.com/bangladesh/o6e83cw7k5",
+  "https://www.dhakapost.com/lifestyle/509805",
+  "https://trust.prothomalo.com/activities/drug-abuse/6m1sbnkdl5",
+  "https://www.dhakapost.com/sports/509804",
+  "https://www.jagonews24.com/economy/news/1196482",
+  "https://www.jagonews24.com/sports/football/1196481"
  ],
  "posts": [
-  {
-   "url": "https://www.mzamin.com/article/73876",
-   "time": "2026-12-26T05:31:20.429150+00:00"
-  },
-  {
-   "url": "https://www.mzamin.com/article/73878",
-   "time": "2026-12-26T05:40:40.331621+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/Es2PvLOfp2cp/",
    "time": "2026-12-26T05:50:48.747621+00:00"
@@ -13402,13 +13394,29 @@
    "url": "https://www.prothomalo.com/sports/cricket/h8i93y8gsi",
    "source": "prothomalo",
    "time": "2027-01-02T05:31:00.859433+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/o6e83cw7k5",
+   "source": "prothomalo",
+   "time": "2027-01-02T05:40:42.466686+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/lifestyle/509805",
+   "source": "dhakapost",
+   "time": "2027-01-02T05:40:51.874660+00:00"
+  },
+  {
+   "url": "https://trust.prothomalo.com/activities/drug-abuse/6m1sbnkdl5",
+   "source": "prothomalo",
+   "time": "2027-01-02T05:41:01.012679+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509804",
+   "source": "dhakapost",
+   "time": "2027-01-02T05:41:10.230442+00:00"
   }
  ],
  "titles": [
-  "বছরের শুরুর দিনে বাড়তি মুরগির দাম",
-  "দুর্বল ব্যাংক বাঁচিয়ে রেখে লাভ নেই",
-  "ঢালিউড সালতামামি: বছরের সফল সিনেমা কোনটি, সেরা অভিনয়শিল্পী কারা",
-  "আওয়ামী লীগকে কেন্দ্র করে রাজনৈতিক অস্থিরতা-সংঘাতের দিকে এগোচ্ছে বাংলাদেশ?",
   "খণ্ডকালীন কাজে যে ভাষা জানা বাধ্যতামূলক করার পরিকল্পনা দক্ষিণ কোরিয়ার",
   "ভালোটা গ্রহণ করতে হলে খারাপটাও করতে হবে : ফারিন খান",
   "৬১৭ দিন পর বাড়ি ফিরলেন মাসুম, সঙ্গে নিয়ে গেলেন বাবার ‘ঈদ’",
@@ -13704,7 +13712,11 @@
   "আবার বিসিএসে সেই বিশেষ নিয়োগ!",
   "ইরানে হামলা দীর্ঘায়িত হতে পারে: ইসরায়েলের প্রধানমন্ত্রী",
   "তেঁতুলিয়া সীমান্তে আটক বিএসএফ সদস্যকে ফেরত দিল বিজিবি",
-  "কোহলিকে দেখতে গিয়ে পুলিশের হাতে কামড়, আটক দম্পতি"
+  "কোহলিকে দেখতে গিয়ে পুলিশের হাতে কামড়, আটক দম্পতি",
+  "কুড়িয়ে পাওয়া সোনার আংটি ও মায়ের শিক্ষা",
+  "শীতকালে চা-কফি বেশি খেতে ইচ্ছা করে কেন?",
+  "শুধু অভিভাবক না হয়ে সন্তানের ভালো বন্ধু হওয়ার চেষ্টা করুন",
+  "দিয়ালোকে পেতে ম্যানইউর সঙ্গে আলোচনায় এসি মিলান"
  ],
  "seeded": [
   "banglanews24",
