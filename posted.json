@@ -1,17 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/economy/news/1195296",
-  "https://www.dhakapost.com/national/508974",
-  "https://www.jagonews24.com/country/news/1195295",
-  "https://www.dhakapost.com/national/508973",
-  "https://dailysangram.com/bangladesh/crime/KEWEfywiRH41wrOQ/",
-  "https://www.prothomalo.com/video/bangladesh/u3b1jvbthy",
-  "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNZFpYc0s2aXNUZjlIUk0yQjZwNE1qbGYxOVhab2IwRVIyLXQ0VXhwZkhXQzlsa3dZb05mYmZGeG9NcnZWQ1RPUkZTZFpqa05MTUdWcVRzUWhDVFdWbjFzNExnSEl3enZVQTdBQUZpZzVqbEYzdlhmQXg1Y01EZUlnQlU5TzNRU29oZXZiSFZna2s0bzFQU1BoN3cwV19hdmNoTHBfSnhRVC02cmVRZjR4WEk3Z3J4YmJBMEhpZGtCeU9BaGZ5ckdLc0tNdDRnLU54aTN6SFJhaWdEU2tmWHFBWDBxZTMtdmpvQmQwRHFzb3owcnFfUENncVAtM1lJT1lUNWE0MzZ3WjBYaERlNG1OV1lmdktmaGUzaXoyeXdoYTE1V1ctWG11dGtqeTgyelZKWTBXYWRxbi1sS2lYOGNOVGdNaEZVc2N0dTRKUm9iV19odFBLOUo2Qkk3el9rWnNOSmdLNw",
-  "https://www.jagonews24.com/international/news/1195294",
-  "https://www.jagonews24.com/mass-media/news/1195293",
-  "https://www.prothomalo.com/opinion/column/cta1y5w0lk",
-  "https://www.jagonews24.com/country/news/1195292",
-  "https://www.prothomalo.com/entertainment/dhallywood/k0yj7sbadx",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WckZEcktZaU1yM3V4WEFLeGo2ZVNoZXNJN0xuUF8yUmlXZUZQVGpyTWdBRmJ2M19WOTN2WnBKUXpnWEYyX2xmcGNROUMxZ2RLVF9XclZCUngycnYwczdaX1ZlRmZRMHZBMUxuVnhMM3VXZVBlajdZeEVfNEk",
   "https://www.jagonews24.com/international/news/1195291",
   "https://dailysangram.com/bangladesh/country-news/bAtFvW53O4koI11b/",
@@ -4999,13 +4987,21 @@
   "https://www.prothomalo.com/business/economics/4j144yqie8",
   "https://www.dhakapost.com/sports/509781",
   "https://www.jagonews24.com/country/news/1196435",
-  "https://www.dhakapost.com/country/509782"
+  "https://www.dhakapost.com/country/509782",
+  "https://www.dhakapost.com/entertainment/509783",
+  "https://www.prothomalo.com/bangladesh/88nvsyab4u",
+  "https://www.prothomalo.com/sports/football/xqnrdvl60f",
+  "https://www.prothomalo.com/video/bangladesh/zhx8g7n9kl",
+  "https://www.bbc.com/bengali/articles/c6m223l83173o",
+  "https://www.jagonews24.com/country/news/1196437",
+  "https://www.jagonews24.com/national/news/1196436",
+  "https://www.prothomalo.com/video/bangladesh/zfgxi6enxp",
+  "https://www.bondhushava.com/writings/pwi87569wo",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FWnE3VDFveUJCVHF1VW5XalJETmJYa3JOMVVrc1g4RTZHcnk1Zng3NldKSUtfUURpWER3d2FNR2Zic3RTOHRXN3VkS1NXRlZJQjhmaEpqYVhGX2tDbzlwNEdDREkwVENIc1ZMT1lQZFluM1Rv",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRSEN5M0Z4SEdoWExuTzdvYmhCMDlfVDVXZUVhR2NlX2lsRVVrc2J6c1NmbWNoTVhqaTdfUWczZjdYWmFwaG00MUswaUxTU1FKXzBKeXJjVGFFV1ZMSWRlcDdXZjIxY1RGaGlz",
+  "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQSDliRFJ1R0w2MkZkbDNraElhQzJnQ3RBSThJb3hIWDBpRlRWQUY2a1ptaDZDdGpPNUh4ZWRQWE1NZkRMT3Y4S2xtd1RGdkNwRTFfWnZXbl9PVEcxTmJLMU40SEEzcmRWcXVORmdVem1TTC14eEZuY3pjX3dSQ2JpU0dEbEpqcWdBc3FISGphOXVPeXZwQ0Y5dkp0SndIT0xPblhTVjlRYTJPVHpxN1RxcFFXMkdQaWM1OGItRS1lOUtzSkNaYUZOWFZjNmZQOHExempRYlFuWUZVQXdCUjhodnhyMEgtOFBQUnFsR1lkd0hWY1pvcXYxLTcxZ3gwa3FaUWJVVW9nREMzX3RfMEJ2YXd2dHFTaDcySXlZMEwtSjFMVlZmOWozb2JYVjNyVFptZktSaEJDTE0zdUxrZDNBUHE0VGIzOFhvUndqWnh0WlNzMV9xSnJIWVpRdUtrRnRXWkpSWXEyUnAxTV9HMUlrMS1OcndTZ0tFRmx6UDNKVU1NNXpKR3J1NHFlYW1zZFhsQXBQdVpjZE1KWHJGc3EzeHBnQzZOa0ljaVUxUXpQSl9reHdaRTc0Y1M5eHRFS0VZekZaZUd6RHo2QTNuS1VKa2l6Zmg1czFjY0dZZUpfeVVJcll2LUljWVdYQUhXS1d5"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/economy/international-business/RlO8hPRBzOSV/",
-   "time": "2026-12-26T03:20:44.064479+00:00"
-  },
   {
    "url": "https://www.mzamin.com/article/73860",
    "time": "2026-12-26T03:50:44.535348+00:00"
@@ -13276,13 +13272,29 @@
    "url": "https://www.dhakapost.com/sports/509781",
    "source": "dhakapost",
    "time": "2027-01-02T03:11:02.012320+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509783",
+   "source": "dhakapost",
+   "time": "2027-01-02T03:20:50.990650+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/88nvsyab4u",
+   "source": "prothomalo",
+   "time": "2027-01-02T03:20:59.757254+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/sports/football/xqnrdvl60f",
+   "source": "prothomalo",
+   "time": "2027-01-02T03:21:08.955773+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/video/bangladesh/zhx8g7n9kl",
+   "source": "prothomalo",
+   "time": "2027-01-02T03:21:19.080237+00:00"
   }
  ],
  "titles": [
-  "অতিথি পাখির কলতানে মুখর নওগাঁর জবই বিল, প্রকৃতিপ্রেমীদের ভিড়",
-  "কুড়িগ্রামে তাপমাত্রা নামল ১১ দশমিক ৫ ডিগ্রিতে",
-  "ওয়ানডে বিশ্বকাপ, এশিয়া কাপ, নারী বিশ্বকাপ ফুটবল, অ্যাশেজ—২০২৭ সালে চোখ রাখবেন আরও যত টুর্নামেন্টে",
-  "জুমার খুতবা দেননি এমন ব্যক্তি জুমার ইমামতি করতে পারবেন?",
   "বিজ্ঞানী যখন পালান!",
   "ছোট্ট দুই মেয়েকে হারিয়েছেন হামে, প্রবাস থেকে বাড়ি ফেরার পথে মারা গেলেন বাবাও",
   "‘কিড মেসি’ গ্যাব্রিয়েল এখন রিয়াল মাদ্রিদের",
@@ -13578,7 +13590,11 @@
   "সকালে ঢাকায় তাপমাত্রা ১৫.৪ ডিগ্রি, দিনে বাড়ার আভাস",
   "দৃষ্টিশক্তি নেই, দুর্ঘটনায় হারিয়েছেন পা, ২১ বছর ধরে বাঁশিই শোভানন্দের সম্বল",
   "সমুদ্রপথে পণ্য পরিবহনে আরও ৩৯ জাহাজ কিনতে চায় শিপিং করপোরেশন",
-  "হামজাকে ধারে নিতে আগ্রহী তিন ইউরোপীয় ক্লাব"
+  "হামজাকে ধারে নিতে আগ্রহী তিন ইউরোপীয় ক্লাব",
+  "শুধু ভয় নয়, ‘আন্ধার’-এ আরও যা থাকছে",
+  "তারেক–মোদির শুভেচ্ছা বিনিময়, দুই দেশের সম্পর্ক এগিয়ে নেওয়ার প্রত্যাশা",
+  "ভবিষ্যতের ফুটবল কেমন হবে, বদলে দিতে পারে এই ৪ উদ্ভাবন",
+  "গরুর গাড়ির দৌড়ে জমজমাট গ্রামীণ উৎসব"
  ],
  "seeded": [
   "banglanews24",
