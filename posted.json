@@ -1,6 +1,5 @@
 {
  "seen": [
-  "https://www.mzamin.com/article/75365",
   "https://www.mzamin.com/article/75151",
   "https://www.mzamin.com/article/75138",
   "https://www.mzamin.com/article/75364",
@@ -4999,7 +4998,8 @@
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yQUItLWhhTmgwckx6NWZSUWQ3RzVEZ0I0eElzN1pYTi05S01RQlJJRmV2NkxSblEwam9WNE13elpDLWljLWlvRnBwY1ZiX3ZSbFEtVE1OYkRsZl91",
   "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOcVhXTWRic085aEJqMHk0dW5RZkJ6SDRMRm9udGNqaGxSTnV3MlFuNnpWME9NUFZ3eDNBYVB1VDByb28weEdWYUM5eDhiaFdHeE5nNVpRRFdVWjNqZ0V2TF8yUDFQYjNDTnVfOV84NVhybmY4X3daRWtFYXVucDhrYjdnZ3E2YmlEQXAzNUppWEEzSUIxMW9MaGFnVGhfdHNHU095LTNFTTRBT0Q4LThmNGhDSmZzOHhTZ3FRT0g4bGRSdG84T1g4V1JJWUw5Sm1fby1BMTZIVG5xRjR1am9vZmRJSHJNOGRJQ295YkQxTi05b01weGc3TElwV1AzeFpvUnQ1bHd1clJuS1Q1aFhGYVZYOFRBd05UdjRCcFNHaFZnRmplQ0o0Y3V1c0hOQ21EM1o0QzBndE03SEVWWmVXMEM1TlhXdmo2RlYta0NmWUt4SnJObjJpTlNOM0lMdw",
   "https://www.jagonews24.com/country/news/1196545",
-  "https://www.dhakapost.com/politics/509853"
+  "https://www.dhakapost.com/politics/509853",
+  "https://www.prothomalo.com/bangladesh/nwv73gn9zz"
  ],
  "posts": [
   {
@@ -13759,10 +13759,14 @@
    "url": "https://www.prothomalo.com/entertainment/dhallywood/mbaprgah10",
    "source": "prothomalo",
    "time": "2027-01-02T09:01:23.069813+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/nwv73gn9zz",
+   "source": "prothomalo",
+   "time": "2027-01-02T09:10:38.248707+00:00"
   }
  ],
  "titles": [
-  "নতুন বছরে নারী ক্রিকেটে ব্যস্ত সূচি, মাঠে গড়াবে একাধিক টুর্নামেন্ট",
   "ঘরে ঘরে যেন শিল্প আর শিল্পীর কদর হয় : মোস্তাফিজুর নূর ইমরান",
   "অতি চঞ্চল মোচাটুনির গল্প",
   "থার্টি ফার্স্ট নাইটে শব্দদূষণ ও আতশবাজি নিয়ে ৯৯৯-এ ৬৮৯ কল",
@@ -14061,7 +14065,8 @@
   "অস্ট্রেলিয়ার নেতৃত্বে আগ্রহ নেই, পিএসএলের প্রস্তাবে গুরুত্ব দিচ্ছেন হেড",
   "ড্রোনকাণ্ডের পর বন্ধ, আট দিন পর ভারতের সঙ্গে ট্রেন চলাচল শুরু",
   "শেহতাজ-জেফারের মাঝে রাফসান, নেটিজেনদের নানা মন্তব্য",
-  "২০২৬ সালে নিজেকে ভেঙে অপু বিশ্বাস কী পেলেন"
+  "২০২৬ সালে নিজেকে ভেঙে অপু বিশ্বাস কী পেলেন",
+  "এক আসন থেকে গিয়ে অন্য আসন নাড়াচাড়া করছিলেন যাত্রী, পাওয়া গেল ৬ কোটি টাকার সোনা"
  ],
  "seeded": [
   "banglanews24",
