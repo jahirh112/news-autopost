@@ -1,8 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/national/news/1195306",
-  "https://www.prothomalo.com/business/economics/064v651cu1",
-  "https://www.jagonews24.com/international/news/1195305",
   "https://www.dhakapost.com/national/508981",
   "https://www.prothomalo.com/chakri/chakri-news/nndu2x1k21",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oRXFObkgyeE9GZkk5QlNvZUlXbk5UUXE1eW9iVWQ2UWxrTFk1QUt4YW1tbXNvOXk5N0hFMmw3a1kweU0wMG1LMmJCeEpVa0pKODhhTHRGRQ",
@@ -4999,7 +4996,10 @@
   "https://www.prothomalo.com/sports/cricket/cjv531u5nf",
   "https://www.jagonews24.com/sports/news/1196422",
   "https://www.jagonews24.com/international/news/1196421",
-  "https://www.jagonews24.com/religion/islam/1196420"
+  "https://www.jagonews24.com/religion/islam/1196420",
+  "https://www.prothomalo.com/entertainment/bollywood/5rbhptvo4u",
+  "https://www.dhakapost.com/country/509779",
+  "https://www.jagonews24.com/education/news/1196425"
  ],
  "posts": [
   {
@@ -13220,11 +13220,19 @@
    "url": "https://www.prothomalo.com/sports/cricket/cjv531u5nf",
    "source": "prothomalo",
    "time": "2027-01-02T02:32:39.616878+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/entertainment/bollywood/5rbhptvo4u",
+   "source": "prothomalo",
+   "time": "2027-01-02T02:40:37.238433+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509779",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:40:46.348638+00:00"
   }
  ],
  "titles": [
-  "জার্মানিতে বিস্ফোরণের পর চারতলা ভবনধস, নিহত ৮",
-  "শাকিব, নিশো, সিয়াম থেকে তমা, নতুন বছরে চমক নিয়ে আসছেন তারকারা",
   "বরেন্দ্র অঞ্চলের প্রথম ‘মিয়াওয়াকি বন’ নওগাঁয়, ৫৫ শতকে ৫০০ প্রজাতির গাছ",
   "নতুন বছর উপলক্ষ্যে ১ হাজার ৪০০ যুদ্ধবন্দিকে মুক্তি দিলো রাশিয়া-ইউক্রেন",
   "বিদায়ী বছরে প্রথম আলোর বাছাই করা ১০ ছবি",
@@ -13522,7 +13530,9 @@
   "সিকুইনসের ঝলক, নীল আই মেকআপে নজর কাড়লেন নুসরাত জাহান",
   "২০২৭ সালে মধ্যপ্রাচ্যর সামনে ৫ কঠিন পরীক্ষা",
   "আল-সাইয়েদকে পবিত্র কোরআন হাতে শপথ পড়ানো নিয়ে কী ভাবছেন জেডি ভ্যান্স",
-  "ভাই–বোনের বিয়ের খরচ জোগাতে চেয়েছিলেন পিএসএল খেলে, এখন তিনি টি-টুয়েন্টির এক নম্বর ব্যাটসম্যান"
+  "ভাই–বোনের বিয়ের খরচ জোগাতে চেয়েছিলেন পিএসএল খেলে, এখন তিনি টি-টুয়েন্টির এক নম্বর ব্যাটসম্যান",
+  "রাশমিকার পর মামিথা, দক্ষিণে নতুন তারকার উত্থান",
+  "স্বামীর স্বপ্ন পূরণে গহনা বিক্রি, ৬০০ হাঁস থেকে এখন খামারে ১১০০"
  ],
  "seeded": [
   "banglanews24",
