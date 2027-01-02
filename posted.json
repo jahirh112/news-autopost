@@ -1,14 +1,5 @@
 {
  "seen": [
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zOEJqLV9JT1gtNmtWRHFzNVdmVWZYakJpbW9HODZfdHVOT2lsZi1FV0pIR2dIZUtTYTZJUGtTRVB0Uzdyb1lPU0otaHhpVDF2N1dnMnd5Vks",
-  "https://www.ntvbd.com/bangladesh/news-1859057",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ITWtqa1RRQVpfenNOSHhlVHZ5RjJKX1hmQi1sV2NVUEtZX3ZIMXlfcVVOVzI5Z3NRc2hXTGVWYXRPZ0htTDljTmRJMlZyUVdrWEljVEhGdklVZw",
-  "https://www.jugantor.com/international/1206100",
-  "https://www.dhakapost.com/national/509032",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zNFZqU2tZeUZuVkd2LXp2UkpvdXRYaUJHRzRmYnZjYkZyX3cxcGc4LVRzWktvY3JKRkJDWFZnQjJjMVpwX3F0TWlXVEFPTVU3aFdRTlBTN1dNR3ZaSndRQUZHOEVzR0t5",
-  "https://news.google.com/rss/articles/CBMijAVBVV95cUxQdWJ6WC1pX19KcHNaZ0FHM256RXpOY1BWQ0hLNXZpTGlUVVB6WWlya2JvZHJhN3cyR2xDVFJudkZWTGQzckVGMGZpb0hzaDl0Q2VfSDktX09sRVdLS2d2MjJ6dWczdDFDZ1hXemQxVFFsRU9ReTlUMUFiRmxXQlRlR1JoVUpha1JnN1hfNld1TU14VWUydGJNUGJoUVIwZ1F3SzQ2T1l2THo2ZS1wbFNPUUZ4bHo5aHAwUXFyanU5VnBwUUI1blFyMmNKOTIyazE0dHBjNXF3dE5sWURvdjc1Mm4tTC10T3RaZEFvdHg0VFNrYlAtTE1zLXBPenRrLWd4bnotYmxPeThncjRmLWVIVC1LUThaU19zaW5ET19xeTN4SHJPVGkwX2FXMW84LTd1SnNwYnVUeFd3ZThYRTNVNlJWRTNIY1g3Z0JST0N5azl3WDA0c0hNeGNBOTBLV1RYYjh3cDU4bVdqaGprSUNEMzc3SlhEcGp5RFMwSmJEdEdkUHhGaWROVS00NG1CNzhBU3hWWnZwV1haMVp2aFdHRzEzbGpiY00xV0tWWkUwZkQ5eTNVNnRJaDZHcnk3US0yYTNqME01Wmh4anpCRFI2NWFvd3Z4Wk1vSFFlWFNPVDViaTdBeXk4bXVYVFByTEhoX2pmY2ZEa0V0eWFsUFMxdy03Z0ZIc1VYVm9QRGpDQ0lHR2JqVVhQbmpPMkEwc1U0SVRUYmNuREZBNjZqSklzVEpnNXhRMVJzU3lyZE82dXdOcEFYWHpjQ2JuUW5Rc0t3VmxqNDF2Vm5jNkRJMHB3a0F5VENQMVhRc2FQR0MxN2hldDVONDQ0VG5HMkUyc3VBeW55N09LWEd6clFM",
-  "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPdkZMeXVPYnZ5NWNmLUFzUUFXcnl0Y0tyYTc3Slc1aDNiYThQQ2IzOTRiZHpEdVhNbkpSWE05ZlVBbVVFV3hLWkhkTklaUThCLVR3ZGdLcVh6TFNzMXFGcTNMNnFIY051YktGVUJQLWRaYkNGb2lxNFpvMkVEbmhUTDlIMmFBamJSbDg2czNaRWtNOFV4ZkE0dHdxLVZjbUZQanpCajUyOGx0RGtxSXBFTElBR0w1cXljWC1oWjZTMGJYV3FWazZlVy14LWRLMGdkSXkzQkJtemh6VklKc2NkcUlvVlpKN0pvSEJ1ZkU4MVFsUE96SnMwbHRRSmU5SkNuUkd3aV9VMmVEUC1FSHFzckRIakowclI4UjRwRUZmM2hKTnRtXy1pa2NhdGtBVDZ6dkdyNTA3cnRRbXpMSlFFamVydU1rbUY1NmIxUjhhbWZUdEh5bzZtOE9RQV9VeG9wSDZhSGpIVHRGSWFUTTNZQm1PeUVvbmZpMmtZWnFOcUE2LVhrNmVZdTdMLXRPMFBkTEotSDlCSDNhc2tZcURyclN4YVFNamtLNGN4TXVhVVg5ZHpoMXg4Wmd4eDQxVXA0Z21vdnlZZDFYNmhwTkZtci1oRkJ2THRjX3VMUThhV2tqdG9HVnl2UEY1b19XVHZlRldUYmZSN3PSAf4DQVVfeXFMTzdpQlJKUDhXTnZRUUN1WE1XdmJtOXRBSTQ1N0hwWnpxU3FHZzlVYXBURWE0VXJuS2dsX0NwaEZ0UXgySTk4LUI0U1RUSUNYSUx4TzRNaFFJSEdhREZXdk9tVHRJN3VQU0VtN1p6MXNreGRvdmZrMTJQZlhfdW40QWhIeGpPcDNmMlVpTG1GR2hZbUZkX3p4SUZQSll4dU5LcEJ2UnVDQy1XVlIydkpDLUtfNnZFeXRabWxCN0VrWE5VTm5TeUhEZzhhLXBWOUhDdUJrT25keFkxWkkzRVdfZ1FnNDhzRVhLOVFuVnhFRGVjYnE1aWlFVnZFVEhtdWF4NExmdkxXbmFJZUJRWHhEZFktVm02RzZ2cDJ6Qlh4OHRmSk80ZzFncnFoa2ZpVjMxUDJEZWZMZlZ3Q0hkN2QwQktvck1CRjljR3RIblluVjNYNDNHUnVYWDY3YUMwZkNROHZSQ2drY2FvZ2ZIOUx5aEgtbEpZaU12Y2NTRHJ6dWpqanY0R0I4R2tDZmxHbjFackVDN2JlNEo5RExiLVp2bUhEQi1LUnJGcFpWcEpBSmtZTXIyX0hfT2NacE9OZk10bERoUzh3cElzUnpSYnpadklHSWU2M2FIUUw2WGhSWUktZFM2bHFsb2tYX19BVjlJaEI0OEdnQVY5ZE1ldS1n",
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FS0tmSVdOdHZoM25kNGJQdDgwdHJYamY0RU9vVW9vakVmbHU1UTVvb2M5RXdiOHYwakxxWjM2ZF9DQ0kzYTdrNDVlUDE2NHJNVWpF",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qOTFzZHEyOG9ydks3UTEzeGQ3NXlwT0NPMTd2UnVwWnpGWHU3ZEVPYTc5b3Nta0l1NVZ4OUVjbHhrcWM0THR1aU1YRFY3N09tUTI0",
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jb1VwODlGSEJqR2xSZXhDTTB0MlVqQWwyZy1VbnVTYTAxMFo4c3E5azBWbThHVGkzVWUzN0xhRWtXTXZjbE1sUTcxRXd0NzludkxZbU53TGU4ZDVhVWFYS0VPeWhaS2xScnFRcUMzeldHOHdZWHliTA",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FNnJNVFVjRVNhWkVzdXNWQ1o2bkdKa2hmUUEyWU9TaEFvbUNsRGRmOXFiNmhVVVZTSnN4RExOLWJvV2thN0EzRHoyTXdnU0RnVlcyQW1jV1N5Rm5JcXlHR3NzVjR1b0ZYOUN6Z25xZw",
@@ -4999,7 +4990,16 @@
   "https://www.jagonews24.com/entertainment/news/1196514",
   "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTZzFXQzdJcEQwVk01UU1GbWdRQTFzUEZpLTdhSVpKNm9rUjZsOHM1Vm01MGhzSUVVRXBrOTRDLWtoemlMcG9QRUdR",
   "https://www.dhakapost.com/politics/509835",
-  "https://dailysangram.com/bangladesh/politics/LJOdheuQO2Xz/"
+  "https://dailysangram.com/bangladesh/politics/LJOdheuQO2Xz/",
+  "https://www.prothomalo.com/technology/artificial-intelligence/yhii5ddouy",
+  "https://www.dhakapost.com/national/509839",
+  "https://www.jagonews24.com/politics/news/1196520",
+  "https://www.dhakapost.com/international/509841",
+  "https://www.jagonews24.com/education/news/1196519",
+  "https://www.dhakapost.com/politics/509840",
+  "https://www.mzamin.com/article/76513",
+  "https://www.jagonews24.com/country/news/1196518",
+  "https://www.jagonews24.com/politics/news/1196517"
  ],
  "posts": [
   {
@@ -13651,11 +13651,19 @@
    "url": "https://www.dhakapost.com/country/509837",
    "source": "dhakapost",
    "time": "2027-01-02T07:31:09.368523+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/technology/artificial-intelligence/yhii5ddouy",
+   "source": "prothomalo",
+   "time": "2027-01-02T07:40:45.793380+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509839",
+   "source": "dhakapost",
+   "time": "2027-01-02T07:40:55.651065+00:00"
   }
  ],
  "titles": [
-  "হবিগঞ্জে মাইকে ঘোষণা দিয়ে দুই এলাকাবাসীর সংঘর্ষ, আহত অন্তত ৫০",
-  "নতুন বছরে ঐক্য ও সম্প্রীতির আহ্বান রাষ্ট্রপতি ও প্রধানমন্ত্রীর",
   "‘জ্বালানির দাম বাড়ে, চালকের আয় বাড়ে না’",
   "আপনার এবারের নিউ ইয়ার রেজোল্যুশন কী?",
   "অর্থনৈতিক প্রবৃদ্ধি ও সংস্কার নিয়ে প্রত্যাশা কি পূর্ণ হলো",
@@ -13953,7 +13961,9 @@
   "গান চলছিল, হঠাৎ আগুনে প্রাণ যায় ২৪২ জনের",
   "লোহালিয়া নদীর ঐতিহ্য তুলে ধরে প্রধানমন্ত্রীকে ইলিশের প্রতীকী উপহার",
   "শিক্ষার্থীদের পুনর্ভর্তিতে সেশন চার্জ ও উন্নয়ন ফি আদায়ের যৌক্তিকতা কতটুকু?",
-  "দেশের স্বার্থে কোনো ফ্যাসিবাদকে ছাড় দেওয়া হবে না : প্রধানমন্ত্রী"
+  "দেশের স্বার্থে কোনো ফ্যাসিবাদকে ছাড় দেওয়া হবে না : প্রধানমন্ত্রী",
+  "ক্লড ব্যবহারকারীদের তথ্যের নিরাপত্তা নিয়ে শঙ্কা, ক্ষমা চাইল অ্যানথ্রোপিক",
+  "কাতারে বাংলাদেশি মালিকানাধীন কোম্পানির অফিস উদ্বোধন"
  ],
  "seeded": [
   "banglanews24",
