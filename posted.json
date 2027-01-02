@@ -1,10 +1,5 @@
 {
  "seen": [
-  "https://dailysangram.com/bangladesh/country-news/Ruw7FlHoJrKKJJvC/",
-  "https://www.prothomalo.com/technology/8lrwn2sycx",
-  "https://dailysangram.com/bangladesh/capital/YAeJ3w6uNkuQPd9e/",
-  "https://dailysangram.com/bangladesh/country-news/tgnPkNKyVlLFIPcO/",
-  "https://www.dhakapost.com/education/508989",
   "https://www.jagonews24.com/entertainment/news/1195313",
   "https://www.prothomalo.com/politics/g7d62wckgv",
   "https://dailysangram.com/bangladesh/politics/heANnmC7bnbGiITX/",
@@ -4999,7 +4994,12 @@
   "https://www.dhakapost.com/sports/509757",
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qLU91cU1NOGhKUGJ4bG5sekJNM1BNTzVyWEZxQmZyTTlnZmhIUTlYNS1nRmhEYlEyTGExWHF2cTJuV3lBTzhmRDlPTkRGUHdmclhfRnBQMkhhZWx6Nl9OQXNPdVdUZDg",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJZXQ2WmxfX1hoNmFlMTdMcHo0Vk1qakZzTE44ZFB1cEgwMFpXOHZ3UF9tVTNuakEwdXhlRWJUZUppUno2dGo5eHpZT1ZZb0Nkd01fQXoyTHZUZmNQZ3N4RnhrYkZmWnhTZkV1YzRxQVgxcl9pdXg2d0NNWQ",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56cFdKYmV4bWZuOTFwY0NzOEFoZDJyUmY0b0JjZUF5SGp0Q09pVHlval8xV210U1U0UFR1T1Z2ZV9meFB4ZjlKZjlEbzRrbkItY2RSc0ZlaHNGaGc"
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56cFdKYmV4bWZuOTFwY0NzOEFoZDJyUmY0b0JjZUF5SGp0Q09pVHlval8xV210U1U0UFR1T1Z2ZV9meFB4ZjlKZjlEbzRrbkItY2RSc0ZlaHNGaGc",
+  "https://www.prothomalo.com/fun/bocyd5uxnm",
+  "https://www.dhakapost.com/national/509762",
+  "https://www.dhakapost.com/sports/509761",
+  "https://www.jagonews24.com/politics/news/1196416",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pOGZZRUtiOE9BWmZMTGNVSUVqajJwS3M1eDd6dTBpWHdJLUtURzVpUEtCaDNvNHFSTWVJMVNWVWpmbE4teXlSZzlELTM2WFFNT0I3Mm4tUElWNlpmaGJVcnNwMHdaVkZXNGpSSlM1dm5YMy1a"
  ],
  "posts": [
   {
@@ -13110,12 +13110,24 @@
    "url": "https://www.dhakapost.com/sports/509757",
    "source": "dhakapost",
    "time": "2027-01-02T01:41:09.684273+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/fun/bocyd5uxnm",
+   "source": "prothomalo",
+   "time": "2027-01-02T01:51:03.673565+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509762",
+   "source": "dhakapost",
+   "time": "2027-01-02T01:51:12.926462+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509761",
+   "source": "dhakapost",
+   "time": "2027-01-02T01:51:22.729166+00:00"
   }
  ],
  "titles": [
-  "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
-  "প্রতিদিন সকালে ঘুম থেকে উঠে যে একটি কাজ জীবন বদলে দিতে পারে",
-  "আমদানিনির্ভর পণ্য দেশে উৎপাদনের উৎসাহ দিতে হবে: আমীর আলিহোসাইন",
   "তারেক রহমানের স্বদেশ প্রত্যাবর্তন দিবসে বিএনপির বর্ণাঢ্য শোভাযাত্রা",
   "প্রত্যাশা পূরণ ও ভবিষ্যতের ভিত্তি গড়ার বছর হোক ২০২৭",
   "নতুন বছরে চমক হবে বাংলাদেশে তৈরি বৈদ্যুতিক গাড়ি",
@@ -13412,7 +13424,10 @@
   "পাকিস্তানের নতুন কোচ অ্যালেক্স রস",
   "শেরপুরে যুবদল নেতাকে এলোপাতাড়ি কুপিয়ে হত্যা",
   "আমিরাতে টানা তৃতীয় মাসে কমল পেট্রোলের দাম",
-  "নিউজিল্যান্ড সিরিজের দল ঘোষণা শ্রীলঙ্কার, অধিনায়ক রাথনায়েকে"
+  "নিউজিল্যান্ড সিরিজের দল ঘোষণা শ্রীলঙ্কার, অধিনায়ক রাথনায়েকে",
+  "নিউ ইয়ার কামব্যাক ২০২৭!",
+  "বছরের প্রথম দিনে জেলেপল্লির ক্ষতিগ্রস্তদের পাশে ডিসি জাহিদ",
+  "দুই মাস পর ফিরছেন সাকা"
  ],
  "seeded": [
   "banglanews24",
