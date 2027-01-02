@@ -1,15 +1,5 @@
 {
  "seen": [
-  "https://www.jagonews24.com/entertainment/news/1195313",
-  "https://www.prothomalo.com/politics/g7d62wckgv",
-  "https://dailysangram.com/bangladesh/politics/heANnmC7bnbGiITX/",
-  "https://www.jagonews24.com/law-courts/news/1195316",
-  "https://www.dhakapost.com/sports/508992",
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aM1U2Y1BkUjd1ZnlmNkwzbV9SUW5RU2NqTk9ydUkxN3BXX2lfajR3cmRVOU9JV0RaemhTV2RIeHVmSVpaOUdwMXUtZUxGbkVCNFJsUGw1cVB6VVll",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KbDZZd1F3aUZEOC0tbVpmMV9veDFMSGhWbF8waUl0YTk2aUlzZklJck5rRG96Yl96VEk3NWc0X3ZtLUwxR2wxN3dEMUZCLTJaRENxaUVVVTRlUQ",
-  "https://www.jagonews24.com/politics/news/1195315",
-  "https://www.dhakapost.com/politics/508991",
-  "https://www.mzamin.com/article/75070",
   "https://www.prothomalo.com/video/cafelive/gbwx58x5if",
   "https://www.bbc.com/bengali/articles/c6grr2x08zejo",
   "https://www.jagonews24.com/country/news/1195314",
@@ -4999,7 +4989,17 @@
   "https://www.dhakapost.com/national/509762",
   "https://www.dhakapost.com/sports/509761",
   "https://www.jagonews24.com/politics/news/1196416",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pOGZZRUtiOE9BWmZMTGNVSUVqajJwS3M1eDd6dTBpWHdJLUtURzVpUEtCaDNvNHFSTWVJMVNWVWpmbE4teXlSZzlELTM2WFFNT0I3Mm4tUElWNlpmaGJVcnNwMHdaVkZXNGpSSlM1dm5YMy1a"
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pOGZZRUtiOE9BWmZMTGNVSUVqajJwS3M1eDd6dTBpWHdJLUtURzVpUEtCaDNvNHFSTWVJMVNWVWpmbE4teXlSZzlELTM2WFFNT0I3Mm4tUElWNlpmaGJVcnNwMHdaVkZXNGpSSlM1dm5YMy1a",
+  "https://www.dhakapost.com/probash/509770",
+  "https://www.dhakapost.com/entertainment/509769",
+  "https://www.dhakapost.com/national/509767",
+  "https://www.dhakapost.com/sports/509766",
+  "https://www.dhakapost.com/probash/509765",
+  "https://www.dhakapost.com/country/509764",
+  "https://www.dhakapost.com/country/509763",
+  "https://www.jagonews24.com/politics/news/1196417",
+  "https://www.mzamin.com/article/76482",
+  "https://www.dhakapost.com/probash/509768"
  ],
  "posts": [
   {
@@ -13125,16 +13125,44 @@
    "url": "https://www.dhakapost.com/sports/509761",
    "source": "dhakapost",
    "time": "2027-01-02T01:51:22.729166+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509770",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:01:08.860436+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/entertainment/509769",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:01:18.899136+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509767",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:01:29.442319+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/sports/509766",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:01:39.278066+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/probash/509765",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:01:49.035247+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509764",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:01:58.091709+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/country/509763",
+   "source": "dhakapost",
+   "time": "2027-01-02T02:02:07.872674+00:00"
   }
  ],
  "titles": [
-  "তারেক রহমানের স্বদেশ প্রত্যাবর্তন দিবসে বিএনপির বর্ণাঢ্য শোভাযাত্রা",
-  "প্রত্যাশা পূরণ ও ভবিষ্যতের ভিত্তি গড়ার বছর হোক ২০২৭",
-  "নতুন বছরে চমক হবে বাংলাদেশে তৈরি বৈদ্যুতিক গাড়ি",
-  "নিরাপত্তা, মর্যাদা ও স্বস্তির আকাঙ্ক্ষা",
-  "আতশবাজি ও নানা আয়োজনে বিশ্বজুড়ে নতুন বছর বরণ",
-  "দেশে প্রথম ব্যাংক বন্ধের সিদ্ধান্ত, অবসায়ন হচ্ছে পদ্মা",
-  "গোপালগঞ্জে সেনাবাহিনী, সড়কে গাছের গুঁড়ি অপসারণ, স্বাভাবিক হচ্ছে জনজীবন",
   "শিক্ষার্থীদের প্রত্নতাত্ত্বিক জাদুঘর পরিদর্শনের নির্দেশ মাউশির",
   "মুস্তাফিজ-রিশাদদের ম্যাচসহ টিভিতে যত খেলা দেখবেন",
   "ট্রাম্পের বেপরোয়া যুদ্ধে চীন–রাশিয়া যেভাবে ফায়দা তুলছে",
@@ -13427,7 +13455,14 @@
   "নিউজিল্যান্ড সিরিজের দল ঘোষণা শ্রীলঙ্কার, অধিনায়ক রাথনায়েকে",
   "নিউ ইয়ার কামব্যাক ২০২৭!",
   "বছরের প্রথম দিনে জেলেপল্লির ক্ষতিগ্রস্তদের পাশে ডিসি জাহিদ",
-  "দুই মাস পর ফিরছেন সাকা"
+  "দুই মাস পর ফিরছেন সাকা",
+  "বিশ্বের সবচেয়ে নিরাপদ শহরের তালিকায় শীর্ষে আবুধাবি",
+  "বিপরীত স্বভাবের দুজনের গল্প নিয়ে ‘অপরিচিতা’",
+  "নিজস্ব শক্তিতে পরিবর্তন ঘটানোই জিয়াউর রহমানের স্বনির্ভর দেশ গড়ার দর্শন : প্রধানমন্ত্রী",
+  "১৪ বছর পর শ্রীলঙ্কা ক্রিকেটের দায়িত্ব ছাড়লেন ডি সিলভা",
+  "শিশুর টিকা না দিলে ২০ হাজার দিরহাম জরিমানা",
+  "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল বন্ধ",
+  "রাজবাড়ীতে বিএনপি নেতাকে কুপিয়ে হত্যা, ৩৪ জনের নাম উল্লেখ করে মামলা"
  ],
  "seeded": [
   "banglanews24",
