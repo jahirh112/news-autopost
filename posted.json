@@ -1,9 +1,5 @@
 {
  "seen": [
-  "https://www.prothomalo.com/bangladesh/t1xl5gdzck",
-  "https://news.google.com/rss/articles/CBMickFVX3lxTE1nc3dHOEo1ZVZNbjQ2MV9aeE1BcjZoWEhDNDBjMWtnUzREcy1oWFhyVjBYd0txWU1oVlBYdzhHYU1CbHN4aDZUaFpmLVotRjl2SktjYzlXdGVJQm1iQzRNcU9zYUtsNTM1SXpmVHR3UEU4dw",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iMFdXdUZSRlRsUkpLc0VWUC1xYVVSTkh3OUJiUWhBbDE4WUZHNzJaZWNlUzRYdVlQdThmbF9NTTM5YnBmeVlXUkNqT09lMF8zczhOSk01WHpobGs3STh6YzNqMkJvN0tVQlhEd2M5UGdaWFRaTHc",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMzlwN1dXZXQ1WEo1d3B0MFRjeGpFQm9CMERCWTJmSnlkWDhOSG1fSnlrcF9WdjNsakJhTkJCUW95ZHcxc2ppYjZWRGQxYXNRRVNpMnZzVE41YXZYRGtNMXJ0RHBXLWJwcXB5cW9n",
   "https://www.dhakapost.com/campus/509045",
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Uc1NPM0dQQnVJUjNMRl8zbzNXOGhoUzh3QnBuMVJ6OXBYRlRIb0g4bktXeHVka1RaTG1Qd2JnTkFPaHQtVVJoUzUxRnpnc2pZcFkyN3o3NG8",
   "https://bangla.bdnews24.com/stocks/q9h6hyetuo",
@@ -4999,13 +4995,13 @@
   "https://www.jagonews24.com/politics/news/1196587",
   "https://www.jagonews24.com/politics/news/1196586",
   "https://www.dhakapost.com/politics/509881",
-  "https://www.dhakapost.com/politics/509877"
+  "https://www.dhakapost.com/politics/509877",
+  "https://www.prothomalo.com/bangladesh/m9tln2li37",
+  "https://www.jagonews24.com/international/news/1196593",
+  "https://www.dhakapost.com/national/509887",
+  "https://www.dhakapost.com/politics/509886"
  ],
  "posts": [
-  {
-   "url": "https://dailysangram.com/bangladesh/crime/Ou4N4oBRGqp5KDEg/",
-   "time": "2026-12-26T10:20:44.004823+00:00"
-  },
   {
    "url": "https://dailysangram.com/bangladesh/country-news/yknLvDRO5AnWpX71/",
    "time": "2026-12-26T10:40:43.559587+00:00"
@@ -13737,12 +13733,24 @@
    "url": "https://www.dhakapost.com/economy/509883",
    "source": "dhakapost",
    "time": "2027-01-02T10:11:34.620810+00:00"
+  },
+  {
+   "url": "https://www.prothomalo.com/bangladesh/m9tln2li37",
+   "source": "prothomalo",
+   "time": "2027-01-02T10:20:41.824069+00:00"
+  },
+  {
+   "url": "https://www.jagonews24.com/international/news/1196593",
+   "source": "jagonews24",
+   "time": "2027-01-02T10:20:51.597555+00:00"
+  },
+  {
+   "url": "https://www.dhakapost.com/national/509887",
+   "source": "dhakapost",
+   "time": "2027-01-02T10:21:00.869303+00:00"
   }
  ],
  "titles": [
-  "দোকানে তো ডিম বাইরে থাকে, তবে বাসায় কেন ফ্রিজে রাখতে হয়",
-  "দুই বছরের রেকর্ড ভেঙে সৌদিতে কমল মৃত্যুদণ্ড কার্যকরের হার",
-  "শিক্ষায় মাঝপথে পিছিয়ে পড়ছে মেয়েরা",
   "কম্বোডিয়ায় আটকে পড়া বাংলাদেশি কর্মীদের ফেরার আকুতি",
   "আস্থার ওপর দাঁড়াক আর্থিক ব্যবস্থা",
   "নারী কি চিরকালই পিছিয়ে ছিল? ‘বাংলার নারী আন্দোলন’ কী বলে",
@@ -14039,7 +14047,10 @@
   "দেশে আর অস্থিরতা তৈরি করতে দেবো না: মুক্তিযুদ্ধবিষয়ক মন্ত্রী",
   "এলডিসি উত্তরণে বাড়তি সময় কাজে লাগাতে হবে",
   "বিবিসি বাংলা লাইভ: ইরানের ১৫৯টি স্থানে হামলার অবস্থান দেখিয়ে মানচিত্র প্রকাশ ট্রাম্পেরর",
-  "আয়কর রিফান্ডের নামে প্রতারণা, সতর্কতা এনবিআরের"
+  "আয়কর রিফান্ডের নামে প্রতারণা, সতর্কতা এনবিআরের",
+  "গোপালগঞ্জে সন্ত্রাসীরা যৌথ বাহিনীকে ঘিরে গুলি ও বোমা হামলা চালায়, এ পর্যন্ত নিহত ৯: আইজিপি",
+  "ইরানে যুক্তরাষ্ট্র-ইসরায়েলের হামলায় নিহত ২৩, ইরাকেও বহু হতাহত",
+  "চট্টগ্রামে দুই সাংবাদিকদের নামে মামলা প্রত্যাহারের দাবিতে মানববন্ধন"
  ],
  "seeded": [
   "banglanews24",
